@@ -21,6 +21,7 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import ImageStrip from "@/components/ImageStrip";
+import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { getFeatureIcon } from "@/lib/iconUtils";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { getApartmentBySlug } from "@/data/appData";
@@ -128,7 +129,11 @@ export default function ApartmentDetail() {
             </Badge>
           </header>
 
-          <ImageStrip images={apartment.images} alt={translatedName} />
+          <ImageStrip
+            images={apartment.images}
+            alt={translatedName}
+            transitionName={APARTMENT_PHOTO_TRANSITION}
+          />
 
           {/* Left: description + 4 InfoTiles stacked · Right: features */}
           <section className="grid lg:grid-cols-2 gap-10 mt-10">

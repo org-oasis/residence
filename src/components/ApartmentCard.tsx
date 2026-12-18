@@ -1,5 +1,6 @@
 import { useState, lazy, Suspense } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useNavigate, useViewTransitionState } from "react-router";
+import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { useLocalizedHref } from "@/lib/i18n";
 import { COMMON_FEATURES } from "@/data/appData";
 import { Button } from "@/components/ui/button";
@@ -67,7 +68,9 @@ export default function ApartmentCard({
   // build-day rate; the weekly scheduled rebuild keeps it aligned with the
   // season windows, and hydration corrects it client-side on boundary days.
   const currentRateDz = rateDzd(tierForType(apartment.type), currentSeasonKey());
-  const goToDetail = () => navigate(detailHref);
+  const goToDetail = () => navigate(detailHref, { viewTransition: true });
+  // Named only while navigating to this apartment: one name per page.
+  const isLeaving = useViewTransitionState(detailHref);
 
   const specificFeatures = apartment.features.filter(
     (f) => !(COMMON_FEATURES as readonly string[]).includes(f),
@@ -101,6 +104,7 @@ export default function ApartmentCard({
           sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) 50vw, 33vw"
           loading={priority ? "eager" : "lazy"}
           fetchPriority={priority ? "high" : "auto"}
+          style={isLeaving ? { viewTransitionName: APARTMENT_PHOTO_TRANSITION } : undefined}
           className={cn(
             "w-full h-full object-cover transition-transform duration-700 cursor-pointer",
             isHovered ? "scale-110" : "scale-100",

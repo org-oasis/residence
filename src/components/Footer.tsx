@@ -14,12 +14,12 @@ export default function Footer() {
     <footer className="bg-card text-card-foreground pt-16 pb-8 border-t">
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-          <div className="animate-fade-in [animation-delay:100ms]">
-            <h4 className="text-xl font-bold mb-4">{siteConfig.name} 🏖️</h4>
+          <div>
+            <h4 className="text-xl font-bold mb-4">{siteConfig.name}</h4>
             <p className="text-muted-foreground mb-4">
               {t.footer.description}
             </p>
-            <div className="flex space-x-4">
+            <div className="flex gap-4">
               <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.facebook} className="text-muted-foreground hover:text-primary transition-colors">
                 <Facebook size={20} />
                 <span className="sr-only">Facebook</span>
@@ -35,7 +35,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="animate-fade-in [animation-delay:200ms]">
+          <div>
             <h4 className="text-xl font-bold mb-4">{t.footer.quickLinks}</h4>
             <ul className="space-y-2">
               {[
@@ -58,11 +58,11 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="animate-fade-in [animation-delay:300ms]">
+          <div>
             <h4 className="text-xl font-bold mb-4">{t.footer.contact}</h4>
             <ul className="space-y-3">
               <li className="flex items-start">
-                <MapPin className="w-6 h-6 mr-2 mt-0.5 text-primary" />
+                <MapPin className="w-6 h-6 me-2 mt-0.5 text-primary" />
                 <a
                   href={googleMapsUrl}
                   target="_blank"
@@ -75,16 +75,17 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center">
-                <Phone className="w-6 h-6 mr-2 text-primary" />
+                <Phone className="w-6 h-6 me-2 text-primary" />
                 <a
                   href={`tel:${contactInfo.phone.primary.replace(/[^+\d]/g, "")}`}
+                  dir="ltr"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
                   {contactInfo.phone.primary}
                 </a>
               </li>
               <li className="flex items-center">
-                <MessageCircle className="w-6 h-6 mr-2 text-primary" />
+                <MessageCircle className="w-6 h-6 me-2 text-primary" />
                 <a
                   href={contactInfo.social.whatsapp}
                   target="_blank"
@@ -95,7 +96,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center">
-                <Send className="w-6 h-6 mr-2 text-primary" />
+                <Send className="w-6 h-6 me-2 text-primary" />
                 <a
                   href={contactInfo.social.telegram}
                   target="_blank"
@@ -107,7 +108,7 @@ export default function Footer() {
               </li>
 {/*
               <li className="flex items-center">
-                <Mail className="w-6 h-6 mr-2 text-primary" />
+                <Mail className="w-6 h-6 me-2 text-primary" />
                 <span className="text-muted-foreground">info@residenceoasis.com</span>
               </li>
 */}

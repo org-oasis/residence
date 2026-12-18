@@ -1,12 +1,12 @@
-import { PRICE_EUR_MIN } from "../data/appData";
+import { PRICE_DZD_MIN, PRICE_EUR_MIN } from "../data/appData";
 import { landingAr } from "./landing.ar";
 
 export const ar = {
   landing: landingAr,
   seo: {
     home: {
-      title: "إقامة الواحة - شقق حديثة على البحر في سكيكدة",
-      description: `ستوديوهات وشقق F2 وF3 مفروشة في سكيكدة بالقرب من الشواطئ. واي فاي عالي السرعة، مكيف، مطبخ مجهز. احجز إقامتك ابتداءً من ${PRICE_EUR_MIN} € لليلة.`
+      title: "كراء شقق في فلفلة، سكيكدة، على بعد 700 م من البحر | إقامة الواحة",
+      description: `استوديو، F2 بجاكوزي أو F3 بشرفة في فلفلة، سكيكدة، على بعد 10 دقائق مشيًا من الشاطئ. ألياف، مكيف، موقف سيارات. احجز عبر واتساب ابتداءً من ${PRICE_DZD_MIN.toLocaleString("fr-FR")} دج لليلة.`
     },
     apartments: {
       title: "شقق وستوديوهات مفروشة على البحر | إقامة الواحة",

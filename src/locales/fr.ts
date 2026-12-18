@@ -1,12 +1,12 @@
-import { PRICE_EUR_MIN } from "../data/appData";
+import { PRICE_DZD_MIN, PRICE_EUR_MIN } from "../data/appData";
 import { landingFr } from "./landing.fr";
 
 export const fr = {
   landing: landingFr,
   seo: {
     home: {
-      title: "Résidence Oasis - Appartements modernes en bord de mer à Skikda",
-      description: `Studios, F2 et F3 meublés à Skikda près des plages. Wi-Fi haut débit, climatisation, cuisine équipée. Réservez votre séjour à partir de ${PRICE_EUR_MIN} €/nuit.`
+      title: "Location appartement Filfila Skikda, 700 m de la mer | Résidence Oasis",
+      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, à 10 min à pied de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
     },
     apartments: {
       title: "Appartements & studios meublés en bord de mer | Résidence Oasis",

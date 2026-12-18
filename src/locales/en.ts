@@ -5,8 +5,8 @@ export const en = {
   landing: landingEn,
   seo: {
     home: {
-      title: "Oasis Residence - Modern Beachfront Apartments in Skikda",
-      description: `Furnished studios, F2 and F3 apartments in Skikda near the beaches. High-speed Wi-Fi, AC, equipped kitchen. Book your stay from €${PRICE_EUR_MIN}/night.`
+      title: "Apartments in Filfila, Skikda, 700 m from the Sea | Résidence Oasis",
+      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, a 10-minute walk from the beach. Fibre Wi-Fi, AC, parking. Book on WhatsApp from €${PRICE_EUR_MIN} a night.`
     },
     apartments: {
       title: "Beachfront Furnished Apartments & Studios | Oasis Residence",

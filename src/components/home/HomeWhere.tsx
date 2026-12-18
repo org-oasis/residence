@@ -8,8 +8,6 @@ import { contactInfo, googleMapsUrl } from "@/data/appData";
 const STOP_KM = [0, 0.7, 20, 100] as const;
 /** Ruler height in the SVG's own units; the CSS draws it 26rem tall (416px at 16px). */
 const RULER_UNITS = 416;
-/** Length of the drawing of the whole ruler, in ms. */
-const DRAW_MS = 1600;
 
 /**
  * Where each stop sits on the ruler, on a log scale so 700 m and 100 km both
@@ -54,21 +52,16 @@ export default function HomeWhere() {
       ruler,
       () => {
         stopWatching();
-        void import("animejs").then(({ animate, svg }) => {
+        void import("./drawRuler").then(({ drawRuler }) => {
           if (cancelled) return;
           line.style.opacity = "";
-          const [drawable] = svg.createDrawable(line);
-          const ease = "inOut(2)";
-          const shift = ruler.closest("[dir='rtl']") ? 10 : -10;
-          const draws = [animate(drawable, { draw: ["0 0", "0 1"], duration: DRAW_MS, ease })];
-          STOP_KM.forEach((km, i) => {
-            const delay = rulerPosition(km) * DRAW_MS * 0.9;
-            draws.push(
-              animate(dots[i], { opacity: [0, 1], scale: [0, 1], duration: 520, delay, ease: "out(3)" }),
-              animate(stops[i], { opacity: [0, 1], x: [shift, 0], duration: 700, delay: delay + 80, ease: "out(3)" }),
-            );
+          reveal = drawRuler({
+            line,
+            dots,
+            stops,
+            positions: STOP_KM.map(rulerPosition),
+            rtl: Boolean(ruler.closest("[dir='rtl']")),
           });
-          reveal = () => draws.forEach((a) => a.complete());
         });
       },
       { amount: 0.4 },

@@ -9,9 +9,14 @@ interface ImageStripProps {
   images: string[];
   alt: string;
   className?: string;
+  /**
+   * view-transition-name for the first photograph, so the picture the guest
+   * clicked in a list flies to its place here (see APARTMENT_PHOTO_TRANSITION).
+   */
+  transitionName?: string;
 }
 
-export default function ImageStrip({ images, alt, className }: ImageStripProps) {
+export default function ImageStrip({ images, alt, className, transitionName }: ImageStripProps) {
   const [startIndex, setStartIndex] = useState(0);
   const [fullscreenIndex, setFullscreenIndex] = useState<number | null>(null);
   const isDesktop = useMediaQuery("(min-width: 768px)");
@@ -63,6 +68,7 @@ export default function ImageStrip({ images, alt, className }: ImageStripProps) 
                 fetchPriority={i === 0 ? "high" : "auto"}
                 width={800}
                 height={600}
+                style={index === 0 && transitionName ? { viewTransitionName: transitionName } : undefined}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <span className="absolute top-3 right-3 bg-black/50 hover:bg-black/70 text-white p-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">

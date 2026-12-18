@@ -1,13 +1,34 @@
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link, useViewTransitionState } from "react-router";
 import { ArrowRight } from "@/components/icons";
 import { NumberTicker } from "@/components/motion/NumberTicker";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments } from "@/data/appData";
+import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { fill, formatNumber, NUMBER_LOCALE } from "./format";
 
 type Currency = "dzd" | "eur";
+
+const photoName = (on: boolean) => (on ? { viewTransitionName: APARTMENT_PHOTO_TRANSITION } : undefined);
+
+/** A row's own photograph (phones), named while navigating to its apartment. */
+function RowThumb({ href, src }: { href: string; src: string }) {
+  const leaving = useViewTransitionState(href);
+  return (
+    <span className="board__thumb hover-zoom">
+      <img
+        src={src.replace(".avif", "-480w.avif")}
+        alt=""
+        width={480}
+        height={360}
+        loading="lazy"
+        decoding="async"
+        style={photoName(leaving)}
+      />
+    </span>
+  );
+}
 
 /**
  * The seven apartments as one board: name, guests, size and the off-season
@@ -31,6 +52,9 @@ export default function ApartmentBoard() {
   };
 
   const euroFirst = language === "en";
+  const hrefOf = (i: number) => loc(`/apartments/${allApartments[i].slug}`);
+  // The preview shows the row under the pointer, which is the row clicked.
+  const previewLeaving = useViewTransitionState(hrefOf(active));
 
   return (
     <section id="apartments" className="home-section" aria-labelledby="board-title">
@@ -64,6 +88,7 @@ export default function ApartmentBoard() {
                 loading="lazy"
                 decoding="async"
                 data-active={i === active ? "" : undefined}
+                style={photoName(i === active && previewLeaving)}
               />
             ))}
           </div>
@@ -78,22 +103,13 @@ export default function ApartmentBoard() {
                 <li key={apartment.id}>
                   <Link
                     viewTransition
-                    to={loc(`/apartments/${apartment.slug}`)}
+                    to={hrefOf(i)}
                     className="board__row"
                     data-active={i === active ? "" : undefined}
                     onPointerEnter={() => show(i)}
                     onFocus={() => show(i)}
                   >
-                    <span className="board__thumb hover-zoom">
-                      <img
-                        src={apartment.image.replace(".avif", "-480w.avif")}
-                        alt=""
-                        width={480}
-                        height={360}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </span>
+                    <RowThumb href={hrefOf(i)} src={apartment.image} />
                     <span className="board__num" aria-hidden="true">
                       {apartment.id.padStart(2, "0")}
                     </span>
