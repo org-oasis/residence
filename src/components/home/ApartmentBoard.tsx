@@ -6,7 +6,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments } from "@/data/appData";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
-import { fill, formatNumber, NUMBER_LOCALE } from "./format";
+import { DZD_UNIT, fill, formatNumber, NUMBER_LOCALE } from "./format";
 
 type Currency = "dzd" | "eur";
 
@@ -98,7 +98,7 @@ export default function ApartmentBoard() {
               const name =
                 t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] ?? apartment.name;
               const amount = currency === "dzd" ? apartment.pricedz : apartment.priceeur;
-              const unit = currency === "dzd" ? "DA" : "€";
+              const unit = currency === "dzd" ? DZD_UNIT[language] : "€";
               return (
                 <li key={apartment.id}>
                   <Link

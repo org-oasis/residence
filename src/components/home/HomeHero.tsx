@@ -4,7 +4,7 @@ import { Star, Whatsapp } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { contactInfo, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
-import { formatNumber } from "./format";
+import { DZD_UNIT, formatNumber } from "./format";
 
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
@@ -84,7 +84,7 @@ export default function HomeHero() {
           <li className="fact">
             <span className="fact__value">
               <span className="fact__pre">{t.landing.board.from}</span>
-              {formatNumber(language, PRICE_DZD_MIN)} DA
+              {formatNumber(language, PRICE_DZD_MIN)} {DZD_UNIT[language]}
             </span>
             <span className="fact__label">{h.fromLabel}</span>
           </li>

@@ -5,7 +5,10 @@
  * the Arabic subsets, an Arabic page never fetches Lora.
  *
  * Lora: the display serif, warm and brushed, variable 400 to 700.
- * Amiri: the Arabic display face (700), same calligraphic root as Lora.
+ * Amiri: the Arabic display face (700), same calligraphic root as Lora. Cut
+ *   to the basic Arabic block with only the shaping features (joining forms,
+ *   required ligatures, marks, kerning): 75 KB instead of 98 KB, as it is the
+ *   face of every Arabic h1 and is preloaded there.
  * Readex Pro: the text face for Latin and Arabic alike, variable 160 to 700.
  */
 @font-face {
@@ -30,7 +33,7 @@
   font-weight: 700;
   font-display: swap;
   src: url("/fonts/amiri-arabic.woff2") format("woff2");
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+204F, U+2E41;
 }
 @font-face {
   font-family: "Readex Pro";

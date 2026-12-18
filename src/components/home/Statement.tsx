@@ -5,8 +5,13 @@ import { scroll } from "motion";
 import { animate } from "motion/mini";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-/** Opacity of a word not yet read; still about 4:1 on the cream ground. */
-const UNREAD = 0.38;
+/**
+ * Opacity of a word not yet read: the lowest that keeps 3:1 on the cream
+ * ground at this size (large text), for the ink and for the accent words.
+ * Must match .wh-word in motion.css.
+ */
+const UNREAD = 0.52;
+const UNREAD_STRONG = 0.68;
 
 /**
  * The seller's argument in one sentence, set large. Word by word it turns to
@@ -32,9 +37,10 @@ export default function Statement() {
     const stops = words.map((word, i) => {
       const start = i / n;
       const end = (i + 1) / n;
+      const unread = word.classList.contains("wh-word--strong") ? UNREAD_STRONG : UNREAD;
       const animation = animate(
         word,
-        { opacity: [UNREAD, UNREAD, 1, 1] },
+        { opacity: [unread, unread, 1, 1] },
         { times: [0, start, end, 1], ease: "linear" },
       );
       return scroll(animation, { target: text, offset: ["start 0.78", "end 0.5"] });

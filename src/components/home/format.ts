@@ -10,6 +10,9 @@ export const NUMBER_LOCALE: Record<Lang, string> = {
   ar: "ar-DZ-u-nu-latn",
 };
 
+/** How the dinar is written on each page. */
+export const DZD_UNIT: Record<Lang, string> = { fr: "DA", en: "DA", ar: "دج" };
+
 export function formatNumber(lang: Lang, value: number, options?: Intl.NumberFormatOptions): string {
   return new Intl.NumberFormat(NUMBER_LOCALE[lang], options).format(value);
 }

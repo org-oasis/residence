@@ -15,7 +15,7 @@ export default function Footer() {
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           <div>
-            <h4 className="text-xl font-bold mb-4">{siteConfig.name}</h4>
+            <h2 className="text-xl font-bold mb-4">{siteConfig.name}</h2>
             <p className="text-muted-foreground mb-4">
               {t.footer.description}
             </p>
@@ -36,7 +36,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xl font-bold mb-4">{t.footer.quickLinks}</h4>
+            <h2 className="text-xl font-bold mb-4">{t.footer.quickLinks}</h2>
             <ul className="space-y-2">
               {[
                 { name: t.nav.home, path: loc("/") },
@@ -59,7 +59,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xl font-bold mb-4">{t.footer.contact}</h4>
+            <h2 className="text-xl font-bold mb-4">{t.footer.contact}</h2>
             <ul className="space-y-3">
               <li className="flex items-start">
                 <MapPin className="w-6 h-6 me-2 mt-0.5 text-primary" />

@@ -188,7 +188,7 @@ a.fact:hover .fact__label { text-decoration: underline; text-underline-offset: 3
 .board__name { grid-area: name; font-family: var(--font-display); font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.75rem); line-height: 1.15; transition: transform 360ms var(--ease-out-soft); }
 .board__meta { grid-area: meta; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.95rem; color: hsl(var(--muted-foreground)); }
 .board__price { grid-area: price; display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.35rem; }
-.board__amount { display: inline-flex; align-items: baseline; gap: 0.3rem; font-family: var(--font-display); font-size: 1.4rem; color: hsl(var(--foreground)); direction: ltr; }
+.board__amount { display: inline-flex; align-items: baseline; gap: 0.3rem; font-family: var(--font-display); font-size: 1.4rem; color: hsl(var(--foreground)); }
 .board__small { font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
 .board__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
 .board__note { font-size: 0.875rem; color: hsl(var(--muted-foreground)); min-height: 1.4em; }

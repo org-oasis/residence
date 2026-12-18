@@ -32,9 +32,12 @@
 .line-mask > span { display: block; }
 
 @media (prefers-reduced-motion: no-preference) {
+  /* The h1 is the page's LCP element (Chrome counts the full-bleed photo as
+     a background). Each line starts only partly lowered in its mask, so it is
+     painted, and counted, from the first frame, then rises into place. */
   .enter-line > span {
     animation: enter-line var(--dur-enter) var(--ease-settle) both;
-    animation-delay: calc(var(--i, 0) * var(--stagger) + 120ms);
+    animation-delay: calc(var(--i, 0) * var(--stagger));
   }
   .enter-rise {
     animation: enter-rise var(--dur-enter) var(--ease-settle) both;
@@ -47,7 +50,7 @@
   }
 }
 
-@keyframes enter-line { from { transform: translateY(108%); } }
+@keyframes enter-line { from { transform: translateY(46%); } }
 @keyframes enter-rise { from { opacity: 0; transform: translateY(16px); } }
 @keyframes enter-settle { from { transform: scale(1.1); } }
 
@@ -97,10 +100,12 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 /* ---------- 4. Moment: word highlight (one statement, scroll-linked) ---------- */
 
 /* The statement is in full ink in the HTML. With scripting on, each word
-   starts at half ink (still about 4:1 on the cream) and Motion brings it to
-   full ink as it crosses the middle of the screen. */
+   starts lighter, at the lowest opacity that still keeps 3:1 on the cream
+   (large text), and Motion brings it to full ink as it crosses the middle of
+   the screen. Statement.tsx holds the same two values. */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  .wh-word { opacity: 0.38; }
+  .wh-word { opacity: 0.52; }
+  .wh-word--strong { opacity: 0.68; }
 }
 .wh-word--strong { color: hsl(var(--primary)); }
 
@@ -137,7 +142,8 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 
 /* ---------- 6. Number ticker (adapted from affectUI's Number Ticker, MIT) ---------- */
 
-.nt { position: relative; display: inline-flex; line-height: 1.15em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Digits always run left to right, also inside an Arabic sentence. */
+.nt { direction: ltr; unicode-bidi: isolate; position: relative; display: inline-flex; line-height: 1.15em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .nt__track { display: inline-flex; align-items: flex-start; height: 1.15em; }
 .nt__col {
   display: inline-block;

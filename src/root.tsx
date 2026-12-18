@@ -14,6 +14,12 @@ import "./index.css";
 /** Only the home route paints the hero background; every other page ignores it. */
 const HOME_PATH = /^\/(fr|en|ar)\/?$/;
 
+/** Fonts the first screen paints with, by script, in the order they are needed. */
+const FONT_PRELOADS = {
+  latin: ["/fonts/readex-latin.woff2", "/fonts/lora-latin.woff2"],
+  ar: ["/fonts/amiri-arabic.woff2", "/fonts/readex-arabic.woff2", "/fonts/lora-latin.woff2", "/fonts/readex-latin.woff2"],
+} as const;
+
 /** Anchor target of the skip link, assigned to the page's <main> on mount. */
 const MAIN_CONTENT_ID = "main-content";
 
@@ -70,9 +76,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
             fetchPriority="high"
           />
         )}
-        {/* The text face of the first screen, so the hero does not reflow on swap. */}
-        <link rel="preload" as="font" type="font/woff2" href={lang === "ar" ? "/fonts/readex-arabic.woff2" : "/fonts/readex-latin.woff2"} crossOrigin="anonymous" />
-        {lang !== "ar" && <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-latin.woff2" crossOrigin="anonymous" />}
+        {/* The faces of the first screen, so the hero does not reflow on swap.
+            An Arabic page needs all four: Amiri and Readex for the script, and
+            the Latin files for the digits and the F2/F3 names inside it. */}
+        {FONT_PRELOADS[lang === "ar" ? "ar" : "latin"].map((href) => (
+          <link key={href} rel="preload" as="font" type="font/woff2" href={href} crossOrigin="anonymous" />
+        ))}
         <Meta />
         <Links />
       </head>
