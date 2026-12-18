@@ -1,49 +1,61 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, type CSSProperties } from "react";
 import { Link, Navigate, useParams } from "react-router";
-import { currentSeasonKey, rateDzd, tierForType } from "@/data/pricing";
+import type { MetaFunction } from "react-router";
 import {
-  Users,
-  Expand,
-  Building,
-  Whatsapp,
-  Telegram,
-  Phone,
   ArrowLeft,
-  Info,
-  Price,
+  Building,
+  Check,
+  CookingPot,
+  Expand,
+  MapPin,
+  Phone,
+  Shield,
+  Snowflake,
+  Star,
+  Telegram,
+  Users,
+  Waves,
+  Whatsapp,
+  Wifi,
   Airbnb,
 } from "@/components/icons";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import type { MetaFunction } from "react-router";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Separator } from "@/components/ui/separator";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import ImageStrip from "@/components/ImageStrip";
+import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
+import PhotoStage from "@/components/kit/PhotoStage";
+import CompareTable from "@/components/kit/CompareTable";
+import FaqList from "@/components/kit/FaqList";
+import { nameOf, nightlyDzd, thumbOf } from "@/components/kit/apartment";
+import { whatsappHref } from "@/components/kit/whatsapp";
+import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { getFeatureIcon } from "@/lib/iconUtils";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { getApartmentBySlug } from "@/data/appData";
-import {
-  dictFor,
-  isLang,
-  DEFAULT_LANG,
-  useLocalizedHref,
-  type Lang,
-} from "@/lib/i18n";
+import { allApartments, getApartmentBySlug, googleReviews } from "@/data/appData";
+import { currentSeasonKey, eurFrom, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
+import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import { buildApartmentSchema, buildBreadcrumbList } from "@/lib/jsonld";
 
-// Same pattern as ApartmentCard: the calendar pulls in date-fns + react-day-picker
-// and its own stylesheet, none of which are needed for the above-the-fold content.
+// The calendar pulls in date-fns + react-day-picker and its own stylesheet,
+// none of which the first screen needs.
 const CalendarAvailability = lazy(() => import("@/components/CalendarAvailability"));
 
-// Warm the chunk as soon as the visitor approaches the availability section, so
-// the Suspense fallback is rarely seen.
+// Warm the chunk as soon as the visitor approaches the availability section,
+// so the Suspense fallback is rarely seen.
 const preloadCalendar = () => {
   void import("@/components/CalendarAvailability");
 };
+
+/** The beach as the gallery files it: "Plage - Jeanne d'Arc". */
+const BEACH_PHOTO = "/assets/COMMON/02.avif";
+const STRIP = [
+  { key: "wifi", Icon: Wifi, deco: "rings" },
+  { key: "ac", Icon: Snowflake, deco: "dots" },
+  { key: "kitchen", Icon: CookingPot, deco: "rays" },
+  { key: "beachfront", Icon: Waves, deco: "rings" },
+] as const satisfies ReadonlyArray<{ key: string; Icon: unknown; deco: BadgeDeco }>;
+const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -51,12 +63,9 @@ export const meta: MetaFunction = ({ params }) => {
   const slug = (params.slug ?? "") as string;
   const apt = getApartmentBySlug(slug);
   if (!apt) return [];
-  const name =
-    t.apartmentNames[apt.name as keyof typeof t.apartmentNames] || apt.name;
+  const name = t.apartmentNames[apt.name as keyof typeof t.apartmentNames] || apt.name;
   const desc =
-    t.apartmentDescriptionsShort[
-      apt.description as keyof typeof t.apartmentDescriptionsShort
-    ] || apt.description;
+    t.apartmentDescriptionsShort[apt.description as keyof typeof t.apartmentDescriptionsShort] || apt.description;
   const pathname = `/apartments/${apt.slug}`;
   return buildMeta({
     lang,
@@ -70,19 +79,21 @@ export const meta: MetaFunction = ({ params }) => {
         { name: t.nav.apartments, url: `/${lang}/apartments` },
         { name, url: `/${lang}${pathname}` },
       ]),
-      buildApartmentSchema({
-        apartment: apt,
-        pathname: `/${lang}${pathname}`,
-        name,
-        description: desc,
-      }),
+      buildApartmentSchema({ apartment: apt, pathname: `/${lang}${pathname}`, name, description: desc }),
     ],
   });
 };
 
+/**
+ * One apartment, laid out as a product page: the buy panel beside its
+ * photographs at full size, the seven apartments as swatches, a feature strip
+ * lifted over the hero, then the essentials, the beach on foot, the year's
+ * prices, the calendar, the four booking steps, the comparison and the
+ * questions. The booking bar (BookingBar, in the layout) follows the reader.
+ */
 export default function ApartmentDetail() {
   const { slug = "" } = useParams<{ slug: string }>();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const apartment = getApartmentBySlug(slug);
 
@@ -90,282 +101,338 @@ export default function ApartmentDetail() {
     return <Navigate to={loc("/apartments")} replace />;
   }
 
-  const translatedName =
-    t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] ||
-    apartment.name;
-  const translatedDescription =
-    t.apartmentDescriptionsShort[
-      apartment.description as keyof typeof t.apartmentDescriptionsShort
-    ] || apartment.description;
-  const apartmentLabel =
+  const d = t.kit.detail;
+  const name = nameOf(t, apartment);
+  const tagline =
+    t.apartmentDescriptions[apartment.id as keyof typeof t.apartmentDescriptions]?.description ?? "";
+  const longDescription =
+    t.apartmentDescriptionsShort[apartment.description as keyof typeof t.apartmentDescriptionsShort] ||
+    apartment.description;
+  const label =
     t.apartmentNumber[apartment.id as keyof typeof t.apartmentNumber] ||
     `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apartment.id}`;
-
-  const steps = [
-    { n: 1, title: t.apartments.bookingSteps.step1Title, desc: t.apartments.bookingSteps.step1Desc },
-    { n: 2, title: t.apartments.bookingSteps.step2Title, desc: t.apartments.bookingSteps.step2Desc },
-    { n: 3, title: t.apartments.bookingSteps.step3Title, desc: t.apartments.bookingSteps.step3Desc },
-    { n: 4, title: t.apartments.bookingSteps.step4Title, desc: t.apartments.bookingSteps.step4Desc },
-  ];
+  const tier = tierForType(apartment.type);
+  const extra = tier === "f2jacuzzi" || tier === "f3" ? t.kit.compare.extras[tier] : null;
+  const unit = DZD_UNIT[language];
+  const price = `${formatNumber(language, nightlyDzd(apartment))} ${unit}`;
+  const rating = formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 });
+  const floor = t.floors[String(apartment.floor) as keyof typeof t.floors] || String(apartment.floor);
+  const book = whatsappHref(t.contact.messagePrefix, { name, id: apartment.id, phone: apartment.contactPhone });
+  const telegram = `https://t.me/residence_oasis?text=${encodeURIComponent(`${t.contact.messagePrefix} "${name}" [N°${apartment.id}]`)}`;
+  const season = currentSeasonKey();
+  const amenities = t.home.amenities.features;
+  const steps = [1, 2, 3, 4].map((n) => ({
+    n,
+    title: t.apartments.bookingSteps[`step${n}Title` as "step1Title"],
+    text: t.apartments.bookingSteps[`step${n}Desc` as "step1Desc"],
+  }));
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar />
 
-      <main className="flex-1 pt-24 pb-12">
-        <div className="container">
-          <Link viewTransition
-            to={loc("/apartments")}
-            className="inline-flex items-center text-sm text-muted-foreground hover:text-primary mb-6"
-          >
-            <ArrowLeft className="h-6 w-6 mr-1" />
-            {t.nav.apartments}
-          </Link>
-
-          <header className="flex items-start justify-between gap-4 mb-6">
-            <h1 className="text-3xl md:text-4xl font-bold">{translatedName}</h1>
-            <Badge variant="secondary" className="text-sm font-semibold px-3 py-1.5 shrink-0">
-              {apartmentLabel}
-            </Badge>
-          </header>
-
-          <ImageStrip
-            images={apartment.images}
-            alt={translatedName}
-            transitionName={APARTMENT_PHOTO_TRANSITION}
-          />
-
-          {/* Left: description + 4 InfoTiles stacked · Right: features */}
-          <section className="grid lg:grid-cols-2 gap-10 mt-10">
-            <div className="flex flex-col justify-between gap-6 h-full">
-              <div>
-                <h2 className="text-2xl font-bold mb-4">{t.labels.description}</h2>
-                <p className="text-muted-foreground leading-relaxed">{translatedDescription}</p>
+      <main className="flex-1">
+        {/* ---------- Buy panel beside the photographs ---------- */}
+        <section className="pdp-hero" aria-labelledby="apt-title">
+          <div className="container">
+            <Link viewTransition to={loc("/apartments")} className="text-link mb-6 inline-flex items-center gap-1.5 text-sm">
+              <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
+              {t.nav.apartments}
+            </Link>
+            <div className="pdp-hero__grid">
+              <div className="pdp-panel">
+                <ul className="chips enter-rise" style={step(0)}>
+                  <li className="chip">{label}</li>
+                  <li className="chip">
+                    <Waves aria-hidden="true" />
+                    {d.chipBeach}
+                  </li>
+                  {extra && <li className="chip">{extra}</li>}
+                </ul>
+                <h1 id="apt-title" className="pdp-title enter-lift" style={step(1)}>
+                  {name}
+                </h1>
+                {tagline && (
+                  <p className="pdp-tagline enter-rise" style={step(2)}>
+                    {tagline}
+                  </p>
+                )}
+                <a className="pdp-rating enter-rise" style={step(2)} href={googleReviews.url} target="_blank" rel="noopener noreferrer">
+                  <span className="pdp-rating__stars" aria-hidden="true">
+                    {[0, 1, 2, 3, 4].map((i) => (
+                      <Star key={i} />
+                    ))}
+                  </span>
+                  <span>{fill(d.rating, { rating })}</span>
+                </a>
+                <ul className="pdp-facts enter-rise" style={step(3)}>
+                  <li>
+                    <Users aria-hidden="true" />
+                    {fill(d.guests, { n: apartment.capacity })}
+                  </li>
+                  <li>
+                    <Expand aria-hidden="true" />
+                    {fill(d.size, { n: apartment.size })}
+                  </li>
+                  <li>
+                    <Building aria-hidden="true" />
+                    {floor}
+                  </li>
+                </ul>
+                <nav className="pdp-pick enter-rise" style={step(4)} aria-label={d.pick}>
+                  <p className="pdp-pick__label">
+                    <span>{d.pick}</span>
+                    <strong>{name}</strong>
+                  </p>
+                  <ul className="swatches">
+                    {allApartments.map((a) => {
+                      const aName = nameOf(t, a);
+                      const current = a.slug === apartment.slug;
+                      return (
+                        <li key={a.slug}>
+                          <Link
+                            viewTransition
+                            to={loc(`/apartments/${a.slug}`)}
+                            className="swatch"
+                            aria-current={current ? "page" : undefined}
+                            title={`${aName} · N°${a.id}`}
+                          >
+                            <img src={thumbOf(a.image)} alt={`${aName}, N°${a.id}`} width={40} height={40} loading="lazy" decoding="async" />
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </nav>
+                <div className="pdp-actions enter-rise" style={step(5)}>
+                  <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
+                    <span className="btn-split__do">
+                      <Whatsapp aria-hidden="true" />
+                      <span className="lbl-long">{t.kit.bar.bookOn}</span>
+                      <span className="lbl-short">{t.kit.bar.book}</span>
+                    </span>
+                    <span className="btn-split__price">
+                      {price} <small>{t.kit.bar.perNight}</small>
+                    </span>
+                  </a>
+                  <p className="trust">
+                    <span>
+                      <Shield aria-hidden="true" />
+                      {d.trustDeposit}
+                    </span>
+                    <span>
+                      <Check aria-hidden="true" />
+                      {d.trustArrival}
+                    </span>
+                  </p>
+                </div>
               </div>
-              <p className="text-xs text-muted-foreground leading-relaxed mt-1">
-                {t.apartments.capacityPolicy.note}
-              </p>
-              <div className="grid grid-cols-2 gap-4">
-                <InfoTile
-                  icon={<Users className="h-6 w-6 text-primary" />}
-                  label={t.apartments.filters.guests}
-                  value={String(apartment.capacity)}
-                  hint={t.apartments.capacityPolicy.tooltip}
-                  hintLabel={t.apartments.capacityPolicy.ariaLabel}
-                />
-                <InfoTile
-                  icon={<Expand className="h-6 w-6 text-primary" />}
-                  label={t.apartments.filters.size}
-                  value={`${apartment.size} m²`}
-                />
-                <InfoTile
-                  icon={<Building className="h-6 w-6 text-primary" />}
-                  label={t.apartments.filters.floor}
-                  value={
-                    t.floors[String(apartment.floor) as keyof typeof t.floors] ||
-                    String(apartment.floor)
-                  }
-                />
-                <InfoTile
-                  icon={<Price className="h-6 w-6 text-primary" />}
-                  label={t.apartments.pricingPerNight}
-                  value={`${rateDzd(
-                    tierForType(apartment.type),
-                    currentSeasonKey(),
-                  ).toLocaleString("fr-DZ")} DA`}
+
+              <div className="pdp-stage">
+                <PhotoStage
+                  images={apartment.images}
+                  alt={name}
+                  transitionName={APARTMENT_PHOTO_TRANSITION}
+                  labels={{ photo: d.photo, prev: d.prevPhoto, next: d.nextPhoto, fullscreen: d.fullscreen }}
                 />
               </div>
             </div>
-            <div>
-              <h2 className="text-2xl font-bold mb-6">
+          </div>
+        </section>
+
+        {/* ---------- Feature strip lifted over the hero ---------- */}
+        <div className="container">
+          <h2 className="sr-only">{d.essentials}</h2>
+          <ul className="strip rv">
+            {STRIP.map(({ key, Icon, deco }) => (
+              <li key={key} className="strip__item">
+                <IconBadge icon={<Icon />} deco={deco} />
+                <h3 className="strip__title">{amenities[key].title}</h3>
+                <p className="strip__text">{amenities[key].description}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* ---------- Everything in the apartment ---------- */}
+        <section className="kit-section" aria-labelledby="apt-equipment">
+          <div className="container split">
+            <div className="section-head rv">
+              <span className="kicker">{d.essentials}</span>
+              <h2 id="apt-equipment" className="h-section">
                 {t.apartments.featuresAndAmenities}
               </h2>
-              <ul className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                {apartment.features.map((feature) => (
-                  <li
-                    key={feature}
-                    className="flex items-center gap-2 p-3 rounded-lg border bg-card"
-                  >
-                    <span className="text-primary shrink-0">{getFeatureIcon(feature, "h-6 w-6")}</span>
-                    <span className="text-sm">
-                      {t.features[feature as keyof typeof t.features] || feature}
-                    </span>
+              <p className="lead">{longDescription}</p>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{t.apartments.capacityPolicy.note}</p>
+            </div>
+            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 rv-stagger">
+              {apartment.features.map((feature, i) => (
+                <li
+                  key={feature}
+                  style={step(i % 6)}
+                  className="hover-lift flex items-center gap-3 rounded-2xl border bg-card p-4"
+                >
+                  <span className="shrink-0 text-[var(--color-lagoon)]">{getFeatureIcon(feature, "h-6 w-6")}</span>
+                  <span className="text-[0.9375rem]">{t.features[feature as keyof typeof t.features] || feature}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* ---------- The beach, on foot ---------- */}
+        <section className="kit-section band-tint" aria-labelledby="apt-beach">
+          <div className="container split split--flip">
+            <figure className="split__media rv-photo">
+              <img src={BEACH_PHOTO} srcSet={`/assets/COMMON/02-768w.avif 768w, ${BEACH_PHOTO} 1000w`} sizes="(max-width: 56rem) 100vw, 55vw" alt={t.landing.chapters.items[0].alt} width={1000} height={563} loading="lazy" decoding="async" />
+              <p className="split__stat glass">
+                <strong>{d.beachStat}</strong>
+                <span>{d.beachStatLabel}</span>
+              </p>
+            </figure>
+            <div className="rv">
+              <span className="kicker">{d.beachEyebrow}</span>
+              <h2 id="apt-beach" className="h-section">
+                {d.beachTitle}
+              </h2>
+              <p className="lead">{d.beachText}</p>
+              <ul className="split__points">
+                {t.landing.where.stops.slice(2).map((stop, i) => (
+                  <li key={stop.label}>
+                    <IconBadge icon={<MapPin />} deco={i === 0 ? "rings" : "dots"} size="sm" />
+                    <div>
+                      <h3>{stop.distance}</h3>
+                      <p>{stop.label}</p>
+                    </div>
                   </li>
                 ))}
               </ul>
             </div>
-          </section>
+          </div>
+        </section>
 
-          <Separator className="my-12" />
-
-          <section
-            onMouseEnter={preloadCalendar}
-            onTouchStart={preloadCalendar}
-            onFocus={preloadCalendar}
-          >
-            <h2 className="text-2xl font-bold mb-6">{t.apartments.availability}</h2>
-            <Suspense
-              fallback={
-                <div className="py-10 text-center text-sm text-muted-foreground">
-                  {t.apartments.loadingCalendar}
-                </div>
-              }
-            >
-              <CalendarAvailability
-                apartmentId={apartment.id}
-                apartmentName={translatedName}
-              />
-            </Suspense>
-          </section>
-
-          <Separator className="my-12" />
-
-          {/* Réserver maintenant — sans Airbnb (canal direct privilégié) */}
-          <section className="text-center">
-            <h2 className="text-2xl font-bold mb-6">{t.apartments.bookNow}</h2>
-            <div className="flex flex-wrap justify-center gap-3">
-              <Button
-                asChild
-                className="bg-[#FF5A5F] hover:bg-[#E31C5F] text-white [&_svg]:size-6"
-              >
-                <a
-                  href={apartment.airbnbLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Airbnb className="mr-2" />
-                  Airbnb
-                </a>
-              </Button>
-              <Button
-                asChild
-                className="bg-green-500 hover:bg-green-600 text-white [&_svg]:size-6"
-              >
-                <a
-                  href={`https://wa.me/${apartment.contactPhone || "213561472990"}?text=${encodeURIComponent(`${t.contact.messagePrefix} "${translatedName}" [N°${apartment.id}]`)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Whatsapp className="mr-2" />
-                  WhatsApp
-                </a>
-              </Button>
-              <Button
-                asChild
-                className="bg-blue-500 hover:bg-blue-600 text-white [&_svg]:size-6"
-              >
-                <a
-                  href={`https://t.me/residence_oasis?text=${encodeURIComponent(`${t.contact.messagePrefix} "${translatedName}" [N°${apartment.id}]`)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Telegram className="mr-2" />
-                  Telegram
-                </a>
-              </Button>
-              <Button asChild className="bg-primary hover:bg-primary/90 text-white [&_svg]:size-6">
-                <a href={`tel:+${apartment.contactPhone || "213561472990"}`}>
-                  <Phone className="mr-2" />
-                  {t.contact.phone}
-                </a>
-              </Button>
+        {/* ---------- The year's prices ---------- */}
+        <section className="kit-section" aria-labelledby="apt-prices">
+          <div className="container">
+            <div className="section-head rv">
+              <h2 id="apt-prices" className="h-section">
+                {d.pricesTitle}
+              </h2>
+              <p className="lead">{d.pricesLead}</p>
             </div>
-          </section>
+            <ul className="rates rv-stagger">
+              {SEASON_DISPLAY_ORDER.map((s, i) => {
+                const dzd = rateDzd(tier, s);
+                const now = s === season;
+                return (
+                  <li key={s} className="rate" data-now={now ? "" : undefined} style={step(i)}>
+                    <span className="rate__when">
+                      {t.apartments.seasons[s]}
+                      {now && <span className="rate__now">{d.now}</span>}
+                    </span>
+                    <span className="rate__price">
+                      {formatNumber(language, dzd)} {unit}
+                    </span>
+                    <span className="rate__eur">≈ {formatNumber(language, eurFrom(dzd))} €</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
 
-          <Separator className="my-16" />
-
-          <section aria-labelledby="booking-steps-title">
-            <h2 id="booking-steps-title" className="text-2xl md:text-3xl font-bold text-center mb-8">
-              {t.apartments.bookingSteps.title}
+        {/* ---------- Availability ---------- */}
+        <section
+          className="kit-section band-tint"
+          aria-labelledby="apt-calendar"
+          onMouseEnter={preloadCalendar}
+          onTouchStart={preloadCalendar}
+          onFocus={preloadCalendar}
+        >
+          <div className="container">
+            <h2 id="apt-calendar" className="h-section rv mb-10">
+              {t.apartments.availability}
             </h2>
-            <ol className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-              {steps.map((step) => (
-                <li
-                  key={step.n}
-                  className="flex flex-col items-center text-center p-6 bg-muted/40 rounded-xl border"
-                >
-                  <div className="flex items-center justify-center h-10 w-10 rounded-full bg-primary text-primary-foreground font-bold text-lg mb-3">
-                    {step.n}
-                  </div>
-                  <h3 className="font-semibold text-lg mb-2">{step.title}</h3>
-                  <p className="text-sm text-muted-foreground">{step.desc}</p>
+            <Suspense fallback={<div className="py-10 text-center text-sm text-muted-foreground">{t.apartments.loadingCalendar}</div>}>
+              <CalendarAvailability apartmentId={apartment.id} apartmentName={name} />
+            </Suspense>
+          </div>
+        </section>
+
+        {/* ---------- Four steps, then the other ways to reach us ---------- */}
+        <section className="kit-section band-palm" aria-labelledby="apt-steps">
+          <div className="container">
+            <div className="section-head section-head--center rv">
+              <h2 id="apt-steps" className="h-section">
+                {d.stepsTitle}
+              </h2>
+              <p className="lead">{d.stepsLead}</p>
+            </div>
+            <ol className="steps rv-stagger">
+              {steps.map((s, i) => (
+                <li key={s.n} className="step" style={step(i)}>
+                  <span className="step__n">{String(s.n).padStart(2, "0")}</span>
+                  <h3>{s.title}</h3>
+                  <p>{s.text}</p>
                 </li>
               ))}
             </ol>
-          </section>
+            <div className="mt-12 flex flex-wrap justify-center gap-3">
+              <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
+                <span className="btn-split__do">
+                  <Whatsapp aria-hidden="true" />
+                  {t.kit.bar.bookOn}
+                </span>
+                <span className="btn-split__price">
+                  {price} <small>{t.kit.bar.perNight}</small>
+                </span>
+              </a>
+              <a className="btn btn--glass press" href={telegram} target="_blank" rel="noopener noreferrer">
+                <Telegram className="h-5 w-5" aria-hidden="true" />
+                Telegram
+              </a>
+              <a className="btn btn--glass press" href={apartment.airbnbLink} target="_blank" rel="noopener noreferrer">
+                <Airbnb className="h-5 w-5" aria-hidden="true" />
+                Airbnb
+              </a>
+              <a className="btn btn--glass press" href={`tel:+${apartment.contactPhone || "213561472990"}`}>
+                <Phone className="h-5 w-5" aria-hidden="true" />
+                {t.contact.phone}
+              </a>
+            </div>
+          </div>
+        </section>
 
-          <Separator className="my-16" />
+        {/* ---------- The other apartments ---------- */}
+        <section className="kit-section" aria-labelledby="apt-compare">
+          <div className="container">
+            <div className="section-head rv">
+              <h2 id="apt-compare" className="h-section">
+                {t.kit.compare.title}
+              </h2>
+              <p className="lead">{t.kit.compare.lead}</p>
+            </div>
+            <CompareTable headingId="apt-compare" current={tier} />
+          </div>
+        </section>
 
-          <section aria-labelledby="faq-title">
-            <h2 id="faq-title" className="text-2xl md:text-3xl font-bold text-center mb-8">
+        {/* ---------- Questions ---------- */}
+        <section className="kit-section band-tint" aria-labelledby="apt-faq">
+          <div className="container">
+            <h2 id="apt-faq" className="h-section text-center rv">
               {t.apartments.faq.title}
             </h2>
-            <div className="max-w-3xl mx-auto space-y-3">
-              {([1, 2, 3, 4, 5, 6] as const).map((i) => {
-                const q = t.apartments.faq[`q${i}` as `q${typeof i}`];
-                const a = t.apartments.faq[`a${i}` as `a${typeof i}`];
-                return (
-                  <details
-                    key={i}
-                    className="group rounded-lg border bg-card p-4 [&_summary::-webkit-details-marker]:hidden"
-                  >
-                    <summary className="flex cursor-pointer items-center justify-between gap-3 font-medium text-base">
-                      <span>{q}</span>
-                      <span
-                        className="shrink-0 text-muted-foreground transition-transform group-open:rotate-180"
-                        aria-hidden="true"
-                      >
-                        ▼
-                      </span>
-                    </summary>
-                    <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{a}</p>
-                  </details>
-                );
-              })}
-            </div>
-          </section>
-        </div>
+            <FaqList
+              items={([1, 2, 3, 4, 5, 6] as const).map((i) => ({
+                question: t.apartments.faq[`q${i}`],
+                answer: t.apartments.faq[`a${i}`],
+              }))}
+            />
+          </div>
+        </section>
       </main>
 
       <Footer />
-    </div>
-  );
-}
-
-interface InfoTileProps {
-  icon: React.ReactNode;
-  label: string;
-  value: string;
-  hint?: string;
-  hintLabel?: string;
-}
-
-function InfoTile({ icon, label, value, hint, hintLabel }: InfoTileProps) {
-  return (
-    <div className="flex items-center space-x-2 p-3 bg-muted rounded-lg">
-      <div className="shrink-0">{icon}</div>
-      <div className="min-w-0 flex-1">
-        <p className="text-sm text-muted-foreground">{label}</p>
-        <div className="flex items-center gap-1.5">
-          <p className="font-semibold">{value}</p>
-          {hint && (
-            <Tooltip>
-              <TooltipTrigger asChild>
-                <button
-                  type="button"
-                  aria-label={hintLabel ?? label}
-                  className="text-muted-foreground hover:text-primary transition-colors shrink-0 cursor-help"
-                >
-                  <Info className="h-3 w-3" />
-                </button>
-              </TooltipTrigger>
-              <TooltipContent className="max-w-[240px] text-xs leading-snug">
-                {hint}
-              </TooltipContent>
-            </Tooltip>
-          )}
-        </div>
-      </div>
     </div>
   );
 }
