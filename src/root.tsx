@@ -49,7 +49,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           content="width=device-width, initial-scale=1.0"
         />
         <meta name="author" content="Résidence Oasis" />
-        <meta name="theme-color" content="#0ea5e9" />
+        <meta name="theme-color" content="#125665" />
         <link rel="manifest" href="/manifest.json" />
         <link
           rel="apple-touch-icon"
@@ -70,6 +70,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             fetchPriority="high"
           />
         )}
+        {/* The text face of the first screen, so the hero does not reflow on swap. */}
+        <link rel="preload" as="font" type="font/woff2" href={lang === "ar" ? "/fonts/readex-arabic.woff2" : "/fonts/readex-latin.woff2"} crossOrigin="anonymous" />
+        {lang !== "ar" && <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-latin.woff2" crossOrigin="anonymous" />}
         <Meta />
         <Links />
       </head>

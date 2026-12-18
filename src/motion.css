@@ -1,0 +1,161 @@
+/*
+ * Motion layer. Four rules hold everywhere:
+ *  1. Only transform, opacity and clip-path move. Nothing animates layout.
+ *  2. What arrives on load is CSS only, so it plays from the prerendered HTML
+ *     before any script and always ends visible, scripting on or off.
+ *  3. Scroll-linked work (the two moments) runs through Motion's scroll(),
+ *     which hands it to the browser's ScrollTimeline where one exists.
+ *  4. Under prefers-reduced-motion everything rests in its finished state.
+ */
+
+:root {
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-soft: cubic-bezier(0.7, 0, 0.84, 0);
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+  --dur-enter: 1100ms;
+  --dur-settle: 2200ms;
+  --stagger: 90ms;
+}
+
+/* ---------- 1. Entrance (the hero, once, on load) ---------- */
+
+/* A heading line rises out of its own mask. The span inside the mask moves;
+   the mask keeps a little room under the baseline for descenders. */
+.line-mask {
+  display: block;
+  overflow: clip;
+  padding-block-end: 0.12em;
+  margin-block-end: -0.12em;
+}
+.line-mask > span { display: block; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter-line > span {
+    animation: enter-line var(--dur-enter) var(--ease-settle) both;
+    animation-delay: calc(var(--i, 0) * var(--stagger) + 120ms);
+  }
+  .enter-rise {
+    animation: enter-rise var(--dur-enter) var(--ease-settle) both;
+    animation-delay: calc(var(--i, 0) * var(--stagger) + 380ms);
+  }
+  /* The photograph is painted at once (it is the LCP element), then settles
+     from a slight zoom: the movement never delays the paint. */
+  .enter-settle {
+    animation: enter-settle var(--dur-settle) var(--ease-settle) both;
+  }
+}
+
+@keyframes enter-line { from { transform: translateY(108%); } }
+@keyframes enter-rise { from { opacity: 0; transform: translateY(16px); } }
+@keyframes enter-settle { from { transform: scale(1.1); } }
+
+/* ---------- 2. The hover layer ---------- */
+
+/* A linked card lifts 2px; its photograph zooms inside the frame. */
+.hover-lift {
+  transition: transform var(--dur-short) var(--ease-out-soft), box-shadow var(--dur-short) var(--ease-out-soft);
+}
+.hover-lift:hover { transform: translateY(-2px); box-shadow: 0 18px 40px -24px hsl(191 60% 15% / 0.35); }
+
+.hover-zoom { overflow: clip; }
+.hover-zoom img { transition: transform 900ms var(--ease-settle); }
+.hover-zoom:hover img,
+.hover-lift:hover .hover-zoom img,
+a:focus-visible .hover-zoom img { transform: scale(1.03); }
+
+/* Buttons step on hover and press on click. */
+.press { transition: transform var(--dur-micro) var(--ease-out-soft), background-color var(--dur-short) var(--ease-out-soft), color var(--dur-short) var(--ease-out-soft), border-color var(--dur-short) var(--ease-out-soft); }
+.press:hover { transform: translateY(-1px); }
+.press:active { transform: translateY(1px) scale(0.985); }
+
+/* An underline that draws from the reading start, either script direction. */
+.draw-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  transition: background-size 360ms var(--ease-out-soft);
+}
+[dir="rtl"] .draw-underline { background-position: 100% 100%; }
+.draw-underline:hover,
+.draw-underline:focus-visible,
+:hover > .draw-underline { background-size: 100% 1px; }
+
+/* ---------- 3. Between pages (View Transitions API, <Link viewTransition>) ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) { animation: 220ms var(--ease-in-soft) both vt-out; }
+  ::view-transition-new(root) { animation: 560ms var(--ease-settle) both vt-in; }
+  /* A named photograph (a card's picture) flies to its place on the next page. */
+  ::view-transition-group(*) { animation-duration: 560ms; animation-timing-function: var(--ease-settle); }
+}
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+
+/* ---------- 4. Moment: word highlight (one statement, scroll-linked) ---------- */
+
+/* The statement is in full ink in the HTML. With scripting on, each word
+   starts at half ink (still about 4:1 on the cream) and Motion brings it to
+   full ink as it crosses the middle of the screen. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .wh-word { opacity: 0.38; }
+}
+.wh-word--strong { color: hsl(var(--primary)); }
+
+/* ---------- 5. Moment: photo chapters (one pinned story) ---------- */
+
+/* At rest (no script, reduced motion, a short screen): chapters stacked,
+   each photograph over its words. */
+.chapters__list { display: grid; gap: 3rem; }
+.chapters__frame { position: relative; aspect-ratio: 16 / 10; border-radius: 1.25rem; overflow: clip; }
+.chapters__frame img { width: 100%; height: 100%; object-fit: cover; }
+.chapters__panel { margin-block-start: 1.25rem; }
+
+/* Live: the section holds the screen while each photograph is uncovered from
+   its foot over the last, settling from a slight zoom; the panel changes to
+   that chapter. About two thirds of a screen of scroll per chapter. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .chapters { height: calc((var(--n, 4) - 1) * 70svh + 100svh); }
+  .chapters__sticky { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 5rem 2rem; }
+  .chapters__list { position: relative; flex: 1; min-height: 0; display: block; }
+  .chapters__item { position: absolute; inset: 0; }
+  .chapters__frame { position: absolute; inset: 0; aspect-ratio: auto; }
+  .chapters__item:not(:first-child) .chapters__frame { clip-path: inset(100% 0 0 0); }
+  .chapters__frame img { transform-origin: 50% 100%; }
+  .chapters__panel {
+    position: absolute;
+    inset-block-end: clamp(1rem, 3vw, 2.5rem);
+    inset-inline-start: clamp(1rem, 3vw, 2.5rem);
+    max-width: min(26rem, calc(100% - 2rem));
+    margin: 0;
+  }
+  .chapters__item:not(:first-child) .chapters__panel { opacity: 0; }
+}
+
+/* ---------- 6. Number ticker (adapted from affectUI's Number Ticker, MIT) ---------- */
+
+.nt { position: relative; display: inline-flex; line-height: 1.15em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nt__track { display: inline-flex; align-items: flex-start; height: 1.15em; }
+.nt__col {
+  display: inline-block;
+  height: 1.15em;
+  overflow: clip;
+  -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
+}
+.nt__stack { display: flex; flex-direction: column; will-change: transform; }
+.nt__cell, .nt__static { display: block; height: 1.15em; text-align: center; }
+.nt__static { white-space: pre; }
+
+/* ---------- 7. Reduced motion: everything ends at once ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

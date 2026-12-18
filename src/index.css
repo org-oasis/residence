@@ -1,5 +1,7 @@
 
 @import 'tailwindcss';
+@import './fonts.css';
+@import './motion.css';
 
 /* Inter-route animations powered by the browser View Transitions API.
    Activated per <Link viewTransition> in Navbar / Footer / cards.
@@ -159,6 +161,17 @@
 
   --color-card: hsl(var(--card));
   --color-card-foreground: hsl(var(--card-foreground));
+  /* The logo's own inks, sampled from logo-only.avif: the palm and ring, the
+     two seas, the sun and the sand. Grounds, fills and accents; body text
+     stays on --foreground so contrast never rests on them. */
+  --color-palm: #125665;
+  --color-lagoon: #38a0a9;
+  --color-lagoon-light: #61bac1;
+  --color-sun: #fbc958;
+  --color-dune: #f6d082;
+  --color-shell: #fffbe9;
+  --font-display: "Lora", "Amiri", ui-serif, Georgia, serif;
+  --font-body: "Readex Pro", ui-sans-serif, system-ui, sans-serif;
 
   --color-sea-light: hsl(185, 45%, 85%);
   --color-sea: hsl(185, 60%, 30%);
@@ -432,11 +445,16 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-family: var(--font-body);
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: var(--font-display);
+    font-synthesis: none;
+    text-wrap: balance;
   }
+  /* Amiri carries the Arabic heads, and 700 is the only weight it ships. */
+  :lang(ar) :is(h1, h2, h3, h4, h5, h6) { font-weight: 700; }
+  html, body { overflow-x: clip; }
 }
 
 /* Seasonal pricing — typography driven by the site theme tokens (lagoon/sand) */
