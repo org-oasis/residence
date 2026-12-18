@@ -1,6 +1,8 @@
 import { PRICE_EUR_MIN } from "../data/appData";
+import { landingEn } from "./landing.en";
 
 export const en = {
+  landing: landingEn,
   seo: {
     home: {
       title: "Oasis Residence - Modern Beachfront Apartments in Skikda",

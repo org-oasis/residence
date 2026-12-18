@@ -1,0 +1,133 @@
+import { useState } from "react";
+import { Link } from "react-router";
+import { ArrowRight } from "@/components/icons";
+import { NumberTicker } from "@/components/motion/NumberTicker";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { useLocalizedHref } from "@/lib/i18n";
+import { allApartments } from "@/data/appData";
+import { fill, formatNumber, NUMBER_LOCALE } from "./format";
+
+type Currency = "dzd" | "eur";
+
+/**
+ * The seven apartments as one board: name, guests, size and the off-season
+ * rate. On a wide screen the photograph of the row under the pointer (or the
+ * keyboard) stands beside the list; on a phone each row carries its own.
+ * The dinar/euro switch rolls every price like an odometer (NumberTicker).
+ */
+export default function ApartmentBoard() {
+  const { t, language } = useLanguage();
+  const loc = useLocalizedHref();
+  const b = t.landing.board;
+  const [currency, setCurrency] = useState<Currency>("dzd");
+  const [active, setActive] = useState(0);
+  // Photographs the preview has needed so far: loaded on demand, then kept
+  // so the cross-fade always has the previous picture underneath.
+  const [seen, setSeen] = useState<readonly number[]>([0]);
+
+  const show = (i: number) => {
+    setActive(i);
+    setSeen((list) => (list.includes(i) ? list : [...list, i]));
+  };
+
+  const euroFirst = language === "en";
+
+  return (
+    <section id="apartments" className="home-section" aria-labelledby="board-title">
+      <div className="container">
+        <div className="board__head">
+          <div>
+            <h2 id="board-title" className="h-section">
+              {b.title}
+            </h2>
+            <p className="lead">{b.lead}</p>
+          </div>
+          <div className="seg" role="group" aria-label={b.currency}>
+            <button type="button" aria-pressed={currency === "dzd"} onClick={() => setCurrency("dzd")}>
+              {b.dzd}
+            </button>
+            <button type="button" aria-pressed={currency === "eur"} onClick={() => setCurrency("eur")}>
+              {b.eur}
+            </button>
+          </div>
+        </div>
+
+        <div className="board__grid">
+          <div className="board__preview" aria-hidden="true">
+            {seen.map((i) => (
+              <img
+                key={allApartments[i].id}
+                src={allApartments[i].image}
+                srcSet={`${allApartments[i].image.replace(".avif", "-768w.avif")} 768w, ${allApartments[i].image} 1000w`}
+                sizes="(min-width: 64rem) 40vw, 1px"
+                alt=""
+                loading="lazy"
+                decoding="async"
+                data-active={i === active ? "" : undefined}
+              />
+            ))}
+          </div>
+
+          <ol className="board__list" aria-label={b.label}>
+            {allApartments.map((apartment, i) => {
+              const name =
+                t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] ?? apartment.name;
+              const amount = currency === "dzd" ? apartment.pricedz : apartment.priceeur;
+              const unit = currency === "dzd" ? "DA" : "€";
+              return (
+                <li key={apartment.id}>
+                  <Link
+                    viewTransition
+                    to={loc(`/apartments/${apartment.slug}`)}
+                    className="board__row"
+                    data-active={i === active ? "" : undefined}
+                    onPointerEnter={() => show(i)}
+                    onFocus={() => show(i)}
+                  >
+                    <span className="board__thumb hover-zoom">
+                      <img
+                        src={apartment.image.replace(".avif", "-480w.avif")}
+                        alt=""
+                        width={480}
+                        height={360}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </span>
+                    <span className="board__num" aria-hidden="true">
+                      {apartment.id.padStart(2, "0")}
+                    </span>
+                    <span className="board__name">{name}</span>
+                    <span className="board__meta">
+                      <span>{fill(b.guests, { n: apartment.capacity })}</span>
+                      <span>{fill(b.size, { n: formatNumber(language, apartment.size) })}</span>
+                    </span>
+                    <span className="board__price">
+                      <span className="board__small">{b.from}</span>
+                      <span className="board__amount">
+                        {euroFirst && currency === "eur" && <span>{unit}</span>}
+                        <NumberTicker value={amount} locale={NUMBER_LOCALE[language]} />
+                        {!(euroFirst && currency === "eur") && <span>{unit}</span>}
+                      </span>
+                      <span className="board__small">{b.perNight}</span>
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+
+        <div className="board__foot">
+          <p className="board__note" aria-live="polite">
+            {currency === "eur" ? b.approx : ""}
+          </p>
+          <Link viewTransition to={loc("/apartments")} className="text-link draw-underline">
+            {b.all}
+            <ArrowRight aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}

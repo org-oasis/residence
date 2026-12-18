@@ -2,6 +2,7 @@
 @import 'tailwindcss';
 @import './fonts.css';
 @import './motion.css';
+@import './home.css';
 
 /* Inter-route animations powered by the browser View Transitions API.
    Activated per <Link viewTransition> in Navbar / Footer / cards.

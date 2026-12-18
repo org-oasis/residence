@@ -1,6 +1,8 @@
 import { PRICE_EUR_MIN } from "../data/appData";
+import { landingFr } from "./landing.fr";
 
 export const fr = {
+  landing: landingFr,
   seo: {
     home: {
       title: "Résidence Oasis - Appartements modernes en bord de mer à Skikda",

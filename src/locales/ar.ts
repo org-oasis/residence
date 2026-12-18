@@ -1,6 +1,8 @@
 import { PRICE_EUR_MIN } from "../data/appData";
+import { landingAr } from "./landing.ar";
 
 export const ar = {
+  landing: landingAr,
   seo: {
     home: {
       title: "إقامة الواحة - شقق حديثة على البحر في سكيكدة",

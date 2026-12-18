@@ -1,4 +1,4 @@
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { Link } from "react-router";
 import { Menu, X } from "@/components/icons";
 import { cn } from "@/lib/utils";
@@ -25,7 +25,17 @@ const menuAriaLabels = {
   ar: { open: "فتح القائمة", close: "إغلاق القائمة" },
 } as const;
 
-export default function Navbar() {
+/** Scroll distance (px) under which the bar never hides, and the jitter it ignores. */
+const HIDE_AFTER = 160;
+const SCROLL_JITTER = 8;
+
+/**
+ * Site header. `overlay` is for a page that opens on a full-bleed photograph
+ * (the home page): the bar starts transparent with light text over the photo,
+ * then turns solid once the page scrolls. On every page the bar slides away
+ * while reading down and comes back on the way up or on keyboard focus.
+ */
+export default function Navbar({ overlay = false }: { overlay?: boolean }) {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -33,6 +43,20 @@ export default function Navbar() {
   // Handles SSR, hydration, and scroll restoration timing without any setTimeout/RAF hack.
   // https://react.dev/reference/react/useSyncExternalStore#subscribing-to-a-browser-api
   const scrolled = useSyncExternalStore(subscribeScroll, getScrollSnapshot, getServerSnapshot);
+  const [hidden, setHidden] = useState(false);
+  const onPhoto = overlay && !scrolled && !mobileMenuOpen;
+
+  useEffect(() => {
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (Math.abs(y - last) < SCROLL_JITTER) return;
+      setHidden(y > last && y > HIDE_AFTER);
+      last = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const navLinks = [
     { name: t.nav.home, path: loc("/") },
@@ -41,7 +65,14 @@ export default function Navbar() {
     { name: t.nav.contact, path: loc("/contact") },
   ];
 
-  return <header className={cn("fixed top-0 left-0 right-0 z-50 transition-all duration-300", scrolled ? "bg-white/80 backdrop-blur-lg py-3 shadow-md" : "bg-transparent py-5")}
+  return <header
+    className={cn(
+      "fixed top-0 left-0 right-0 z-50 transition-[background-color,box-shadow,padding,transform,color] duration-300 ease-out",
+      scrolled || mobileMenuOpen ? "bg-background/85 backdrop-blur-lg py-3 shadow-sm" : "bg-transparent py-5",
+      onPhoto ? "text-shell" : "text-foreground",
+      hidden && !mobileMenuOpen ? "-translate-y-full" : "translate-y-0",
+    )}
+    onFocusCapture={() => setHidden(false)}
     dir={language === "ar" ? "rtl" : "ltr"}>
       {/* No flex-row-reverse here: the header already carries dir="rtl", so the
           flex axis is flipped by the document direction. Reversing on top of it
@@ -62,7 +93,10 @@ export default function Navbar() {
         {/* gap-* is direction-agnostic, unlike space-x-* which needs space-x-reverse in RTL */}
         <ul className="hidden md:flex items-center justify-center gap-8">
           {navLinks.map(link => <li key={link.name} className="relative">
-              <Link viewTransition to={link.path} className="font-medium transition-colors hover:text-oasis-teal after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:w-0 after:bg-oasis-teal after:transition-all hover:after:w-full">
+              <Link viewTransition to={link.path} className={cn(
+                "font-medium transition-colors after:absolute after:-bottom-1 after:inset-x-0 after:h-0.5 after:origin-[var(--underline-from)] after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100 [--underline-from:left] rtl:[--underline-from:right]",
+                onPhoto ? "hover:text-sun after:bg-sun" : "hover:text-primary after:bg-primary",
+              )}>
                 {link.name}
               </Link>
             </li>)}

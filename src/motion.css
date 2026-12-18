@@ -109,7 +109,7 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 /* At rest (no script, reduced motion, a short screen): chapters stacked,
    each photograph over its words. */
 .chapters__list { display: grid; gap: 3rem; }
-.chapters__frame { position: relative; aspect-ratio: 16 / 10; border-radius: 1.25rem; overflow: clip; }
+.chapters__frame { position: relative; aspect-ratio: 16 / 10; border-radius: 1.25rem; overflow: clip; background: hsl(var(--muted)); }
 .chapters__frame img { width: 100%; height: 100%; object-fit: cover; }
 .chapters__panel { margin-block-start: 1.25rem; }
 
@@ -118,8 +118,9 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
    that chapter. About two thirds of a screen of scroll per chapter. */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
   .chapters { height: calc((var(--n, 4) - 1) * 70svh + 100svh); }
-  .chapters__sticky { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 5rem 2rem; }
-  .chapters__list { position: relative; flex: 1; min-height: 0; display: block; }
+  .chapters__sticky { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; padding-block: 5.5rem 1.5rem; }
+  .chapters__stage { flex: 1; min-height: 0; display: flex; }
+  .chapters__list { position: relative; flex: 1; display: block; }
   .chapters__item { position: absolute; inset: 0; }
   .chapters__frame { position: absolute; inset: 0; aspect-ratio: auto; }
   .chapters__item:not(:first-child) .chapters__frame { clip-path: inset(100% 0 0 0); }
@@ -128,7 +129,7 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
     position: absolute;
     inset-block-end: clamp(1rem, 3vw, 2.5rem);
     inset-inline-start: clamp(1rem, 3vw, 2.5rem);
-    max-width: min(26rem, calc(100% - 2rem));
+    max-width: min(27rem, calc(100% - 2rem));
     margin: 0;
   }
   .chapters__item:not(:first-child) .chapters__panel { opacity: 0; }
