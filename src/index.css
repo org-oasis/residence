@@ -491,6 +491,12 @@
   max-width: 100%;
 }
 
+/* Past days stay legible (4.5:1 on the tinted band); the library default of
+   0.5, set on .rdp-root itself, left them below contrast. */
+.rdp-shell .rdp-root {
+  --rdp-disabled-opacity: 0.8;
+}
+
 /* Keep 3 months on a single row on desktop */
 .rdp-shell .rdp-months {
   flex-wrap: nowrap;

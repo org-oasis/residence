@@ -8,7 +8,8 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, galleryImages } from "@/data/appData";
 import PageHero from "@/components/kit/PageHero";
 import { fill } from "@/components/home/format";
-import { useGalleryFilters } from "@/hooks/useGalleryFilters";
+import { useGalleryFilters, type GalleryImage } from "@/hooks/useGalleryFilters";
+import { nameOf } from "@/components/kit/apartment";
 import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
@@ -42,6 +43,15 @@ export default function Gallery() {
   const { activeCategory, activeApartment, filteredImages, setCategory, setApartment } =
     useGalleryFilters();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  // Apartment photographs carry no alt text in the data: name them after
+  // their apartment and their place in the list, so every button says what it opens.
+  const labelOf = (image: GalleryImage, index: number): string => {
+    if (image.alt) return image.alt;
+    const photo = fill(t.kit.detail.photo, { i: index + 1, n: filteredImages.length });
+    const apartment = "apartment" in image ? allApartments.find((a) => a.id === image.apartment) : undefined;
+    return apartment ? `${nameOf(t, apartment)}, ${photo}` : photo;
+  };
 
   const categoryLabel = (key: string): string => {
     if (key === "all") return t.gallery.filters.all;
@@ -128,13 +138,13 @@ export default function Gallery() {
                   type="button"
                   className="relative block w-full overflow-hidden rounded-2xl aspect-4/3 cursor-zoom-in group text-start"
                   onClick={() => setLightboxIndex(index)}
-                  aria-label={image.alt}
+                  aria-label={labelOf(image, index)}
                 >
                   <img
                     src={image.src}
                     srcSet={`${image.src.replace(/\.avif$/, "-480w.avif")} 480w, ${image.src.replace(/\.avif$/, "-768w.avif")} 768w, ${image.src} 1000w`}
                     sizes="(min-width: 64rem) 25vw, (min-width: 48rem) 33vw, 50vw"
-                    alt={image.alt}
+                    alt={labelOf(image, index)}
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
@@ -153,7 +163,7 @@ export default function Gallery() {
         {lightboxIndex !== null && (
           <FullscreenImageViewer
             images={filteredImages.map((img) => img.src)}
-            alt={filteredImages[lightboxIndex]?.alt ?? ""}
+            alt={filteredImages[lightboxIndex] ? labelOf(filteredImages[lightboxIndex], lightboxIndex) : ""}
             currentIndex={lightboxIndex}
             isOpen
             onClose={() => setLightboxIndex(null)}

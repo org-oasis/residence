@@ -158,7 +158,9 @@ export default function Contact() {
         {/* Every way in, beside the map */}
         <section className="kit-section" aria-labelledby="contact-ways">
           <div className="container split">
-            <div className="rv">
+            {/* No reveal here: the list starts at the fold, where a half-faded
+                line would read as low contrast. */}
+            <div>
               <h2 id="contact-ways" className="sr-only">
                 {t.contact.title}
               </h2>
