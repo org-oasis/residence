@@ -3,6 +3,7 @@
 @import './fonts.css';
 @import './motion.css';
 @import './home.css';
+@import './immersive.css';
 
 /* Inter-route animations powered by the browser View Transitions API.
    Activated per <Link viewTransition> in Navbar / Footer / cards.
@@ -461,11 +462,9 @@
 /* Seasonal pricing — typography driven by the site theme tokens (lagoon/sand) */
 .seasonal-pricing-title {
   font-weight: 600;
-  font-size: 13px;
+  font-size: 0.875rem;
   color: hsl(var(--primary));
   line-height: 1.5;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .seasonal-pricing-date {

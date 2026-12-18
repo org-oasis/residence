@@ -1,6 +1,6 @@
 import { Navigate, Outlet, useParams } from "react-router";
 import { isLang } from "@/lib/i18n";
-import FloatingWhatsapp from "@/components/FloatingWhatsapp";
+import BookingBar from "@/components/kit/BookingBar";
 
 export default function LangLayout() {
   const { lang } = useParams<{ lang?: string }>();
@@ -13,7 +13,7 @@ export default function LangLayout() {
   return (
     <>
       <Outlet />
-      <FloatingWhatsapp />
+      <BookingBar />
     </>
   );
 }

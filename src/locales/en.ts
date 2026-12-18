@@ -1,8 +1,10 @@
 import { PRICE_EUR_MIN } from "../data/appData";
 import { landingEn } from "./landing.en";
+import { kitEn } from "./kit.en";
 
 export const en = {
   landing: landingEn,
+  kit: kitEn,
   seo: {
     home: {
       title: "Apartments in Filfila, Skikda, 700 m from the Sea | Résidence Oasis",

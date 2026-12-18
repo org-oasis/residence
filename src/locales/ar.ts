@@ -1,8 +1,10 @@
 import { PRICE_DZD_MIN, PRICE_EUR_MIN } from "../data/appData";
 import { landingAr } from "./landing.ar";
+import { kitAr } from "./kit.ar";
 
 export const ar = {
   landing: landingAr,
+  kit: kitAr,
   seo: {
     home: {
       title: "كراء شقق في فلفلة، سكيكدة، على بعد 700 م من البحر | إقامة الواحة",

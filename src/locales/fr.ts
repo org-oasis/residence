@@ -1,8 +1,10 @@
 import { PRICE_DZD_MIN, PRICE_EUR_MIN } from "../data/appData";
 import { landingFr } from "./landing.fr";
+import { kitFr } from "./kit.fr";
 
 export const fr = {
   landing: landingFr,
+  kit: kitFr,
   seo: {
     home: {
       title: "Location appartement Filfila Skikda, 700 m de la mer | Résidence Oasis",
