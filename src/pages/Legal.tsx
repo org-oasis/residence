@@ -1,6 +1,7 @@
 import type { MetaFunction } from "react-router";
 import { useParams, Navigate } from "react-router";
 import Navbar from "@/components/Navbar";
+import PageHero from "@/components/kit/PageHero";
 import Footer from "@/components/Footer";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
@@ -57,21 +58,12 @@ export default function Legal() {
   const block = t.legal[key];
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-1 pt-20">
-        <section className="relative py-10 bg-gradient-to-r from-sea-light to-white overflow-hidden">
-          <div className="container relative z-10">
-            <div className="max-w-3xl mx-auto text-center animate-fade-in">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                {block.title}
-              </h1>
-              <p className="text-muted-foreground text-lg">{block.subtitle}</p>
-            </div>
-          </div>
-        </section>
+    <div className="min-h-screen flex flex-col overflow-x-clip">
+      <Navbar overlay />
+      <main className="flex-1">
+        <PageHero title={block.title} lead={block.subtitle} />
 
-        <section className="section py-12">
+        <section className="kit-section">
           <div className="container max-w-3xl">
             <article className="prose prose-slate max-w-none">
               {block.sections.map((s, i) => (

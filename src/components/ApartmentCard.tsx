@@ -21,6 +21,7 @@ import OverlayFeatures from "./apartment-card/OverlayFeatures";
 import SeasonalPricing from "./apartment-card/SeasonalPricing";
 import { currentSeasonKey, eurFrom, rateDzd, tierForType } from "@/data/pricing";
 import ContactButtons from "./apartment-card/ContactButtons";
+import { DZD_UNIT, formatNumber } from "./home/format";
 import { ResponsiveImage } from "./ResponsiveImage";
 
 const CalendarAvailability = lazy(() => import("./CalendarAvailability"));
@@ -51,7 +52,7 @@ export default function ApartmentCard({
   /** Set on the first card only: its image is the LCP element above the fold. */
   priority?: boolean;
 }) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const navigate = useNavigate();
   const [isHovered, setIsHovered] = useState(false);
@@ -82,7 +83,7 @@ export default function ApartmentCard({
 
   return (
     <div
-      className="rounded-xl overflow-hidden shadow-lg transition-all duration-500 hover:shadow-xl bg-card group"
+      className="hover-lift h-full rounded-3xl overflow-hidden border bg-card group"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -107,7 +108,7 @@ export default function ApartmentCard({
           style={isLeaving ? { viewTransitionName: APARTMENT_PHOTO_TRANSITION } : undefined}
           className={cn(
             "w-full h-full object-cover transition-transform duration-700 cursor-pointer",
-            isHovered ? "scale-110" : "scale-100",
+            isHovered ? "scale-[1.03]" : "scale-100",
           )}
           onClick={goToDetail}
         />
@@ -148,23 +149,23 @@ export default function ApartmentCard({
       </div>
 
       {/* Trust strip */}
-      <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2 bg-muted/30 border-y text-xs text-muted-foreground">
+      <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-2.5 border-b text-xs text-muted-foreground">
         <span className="inline-flex items-center gap-1">
-          <Snowflake className="w-6 h-6 text-emerald-600" />
+          <Snowflake className="w-4 h-4 text-[var(--color-lagoon)]" />
           {t.apartments.trust.gatedResidence}
         </span>
         <span className="text-muted-foreground/40" aria-hidden="true">
           ·
         </span>
         <span className="inline-flex items-center gap-1">
-          <Parking className="w-6 h-6 text-emerald-600" />
+          <Parking className="w-4 h-4 text-[var(--color-lagoon)]" />
           {t.apartments.trust.freeParking}
         </span>
         <span className="text-muted-foreground/40" aria-hidden="true">
           ·
         </span>
         <span className="inline-flex items-center gap-1">
-          <Wifi className="w-6 h-6 text-emerald-600" />
+          <Wifi className="w-4 h-4 text-[var(--color-lagoon)]" />
           {t.apartments.trust.fastWifi}
         </span>
       </div>
@@ -179,14 +180,14 @@ export default function ApartmentCard({
         {/* Price — current-season rate in DA, € + per-person secondary */}
         <div className="flex flex-col items-center pt-2">
           <div className="flex items-baseline gap-1">
-            <span className="text-2xl font-bold">
-              {currentRateDz.toLocaleString("fr-DZ")} DA
+            <span className="font-display text-[1.75rem] font-semibold text-[var(--color-palm)]">
+              {formatNumber(language, currentRateDz)} {DZD_UNIT[language]}
             </span>
             <span className="text-muted-foreground text-sm">/ {t.booking.summary.night}</span>
           </div>
           <div className="text-sm text-muted-foreground mt-1">
             ≈ €{eurFrom(currentRateDz)} · ~
-            {Math.round(currentRateDz / apartment.capacity).toLocaleString("fr-DZ")} DA /{" "}
+            {formatNumber(language, Math.round(currentRateDz / apartment.capacity))} {DZD_UNIT[language]} /{" "}
             {t.apartments.perPerson}
           </div>
           <div className="mt-1.5 inline-flex items-center rounded-full bg-secondary/60 px-2.5 py-0.5 text-xs font-medium text-secondary-foreground">
@@ -199,14 +200,15 @@ export default function ApartmentCard({
         <hr className="my-4" />
 
         <div className="flex flex-row justify-center gap-3">
-          <Button asChild className="btn-primary flex-1 min-w-0 [&_svg]:size-6">
+          <Button asChild className="btn-primary flex-1 min-w-0 [&_svg]:size-5">
             <Link viewTransition to={detailHref}>
-              <Images className="mr-2 shrink-0" />
+              <Images className="me-2 shrink-0" />
               <span className="truncate">{t.apartments.filters.viewDetails}</span>
             </Link>
           </Button>
           <Button
-            className="btn-primary bg-green-700 hover:bg-green-800 text-white flex-1 min-w-0 [&_svg]:size-6"
+            variant="outline"
+            className="flex-1 min-w-0 border-[var(--color-palm)] text-[var(--color-palm)] hover:bg-[var(--color-palm)]/5 [&_svg]:size-5"
             onClick={() => setCalendarOpen(true)}
             onMouseEnter={() => {
               void import("./CalendarAvailability");
@@ -215,7 +217,7 @@ export default function ApartmentCard({
               void import("./CalendarAvailability");
             }}
           >
-            <Calendar className="mr-2 shrink-0" />
+            <Calendar className="me-2 shrink-0" />
             <span className="truncate">{t.apartments.availability || "Availability"}</span>
           </Button>
         </div>

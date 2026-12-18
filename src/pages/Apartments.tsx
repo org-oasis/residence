@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ApartmentCard from "@/components/ApartmentCard";
@@ -13,13 +13,29 @@ import {
 import { Slider } from "@/components/ui/slider";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useApartmentFilters } from "@/hooks/useApartmentFilters";
-import { allApartments, PRICE_EUR_MIN, PRICE_EUR_MAX, COMMON_FEATURES } from "@/data/appData";
+import { allApartments, PRICE_EUR_MIN, PRICE_EUR_MAX, PRICE_DZD_MIN, COMMON_FEATURES } from "@/data/appData";
 import { getFeatureIcon } from "@/lib/iconUtils";
-import { ChevronDown, ChevronUp, Filter } from "@/components/icons";
+import { ChevronDown, ChevronUp, Filter, Parking, Snowflake, Utensils, Whatsapp, Wifi } from "@/components/icons";
+import PageHero from "@/components/kit/PageHero";
+import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
+import CompareTable from "@/components/kit/CompareTable";
+import { whatsappHref } from "@/components/kit/whatsapp";
+import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
+
+/** The F3's living room: the widest interior the residence has. */
+const HERO_PHOTO = "/assets/7-F3/01.avif";
+/** Four amenities every apartment shares, lifted into the strip; the others follow as pills. */
+const STRIP = [
+  { feature: "Wi-Fi", Icon: Wifi, deco: "rings" },
+  { feature: "Air Conditioning", Icon: Snowflake, deco: "dots" },
+  { feature: "Kitchen", Icon: Utensils, deco: "rays" },
+  { feature: "Parking", Icon: Parking, deco: "rings" },
+] as const satisfies ReadonlyArray<{ feature: (typeof COMMON_FEATURES)[number]; Icon: unknown; deco: BadgeDeco }>;
+const REST = COMMON_FEATURES.filter((f) => !STRIP.some((s) => s.feature === f));
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -40,7 +56,7 @@ export const meta: MetaFunction = ({ params }) => {
 };
 
 export default function Apartments() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const filters = useApartmentFilters();
   const [showFilters, setShowFilters] = useState<boolean>(false);
   const {
@@ -57,51 +73,62 @@ export default function Apartments() {
     floorOptions: floors,
   } = filters;
 
+  const unit = DZD_UNIT[language];
+  // "Parking" has no entry in the features dictionary; the hero's own label says it.
+  const featureLabel = (feature: string) =>
+    feature === "Parking"
+      ? t.hero.features.freeParking
+      : t.features[feature as keyof typeof t.features] || feature;
+  const fromPrice = `${t.kit.bar.from} ${formatNumber(language, PRICE_DZD_MIN)} ${unit} ${t.kit.bar.perNight}`;
+
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
+    <div className="min-h-screen flex flex-col overflow-x-clip">
+      <Navbar overlay />
 
-      <main className="flex-1 pt-20">
-        {/* Header Section */}
-        <section className="relative py-10 bg-linear-to-r from-sea-light to-white overflow-hidden">
-          <div className="container relative z-10">
-            <div className="max-w-3xl mx-auto text-center animate-fade-in">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                {t.apartments.title}
-              </h1>
-              <p className="text-muted-foreground text-lg mb-6">
-                {t.apartments.subtitle}
-              </p>
+      <main className="flex-1">
+        <PageHero
+          title={t.apartments.title}
+          lead={t.apartments.subtitle}
+          image={HERO_PHOTO}
+          chips={[fromPrice, fill(t.kit.count.apartments, { n: allApartments.length }), t.kit.detail.chipBeach]}
+          actions={
+            <>
+              <a className="btn-split" href={whatsappHref(t.contact.messagePrefix)} target="_blank" rel="noopener noreferrer">
+                <span className="btn-split__do">
+                  <Whatsapp aria-hidden="true" />
+                  {t.kit.bar.bookOn}
+                </span>
+              </a>
+              <a className="btn btn--glass press" href="#compare">
+                {t.kit.compare.title}
+              </a>
+            </>
+          }
+        />
 
-              {/* Common features bandeau — évite la duplication sur chaque card. Seuls les features spécifiques (jacuzzi, terrasse, etc.) restent visibles sur chaque logement. */}
-              <div className="mt-6">
-                <div className="text-xs uppercase tracking-wider text-muted-foreground mb-3 font-medium">
-                  {t.apartments.commonFeaturesTitle}
-                </div>
-                <ul className="flex flex-wrap items-center justify-center gap-2">
-                  {COMMON_FEATURES.map((feature) => (
-                    <li
-                      key={feature}
-                      className="inline-flex items-center gap-1.5 text-sm bg-white/70 backdrop-blur-sm border border-border px-3 py-1.5 rounded-full"
-                    >
-                      <span className="text-primary">{getFeatureIcon(feature, "h-6 w-6")}</span>
-                      <span>{t.features[feature as keyof typeof t.features] || feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {/* Decorative elements */}
-          <div className="absolute bottom-0 right-0 w-1/2 h-1/2 opacity-10">
-            <div className="absolute bottom-0 right-0 w-64 h-64 rounded-full bg-primary/50 blur-3xl" />
-            <div className="absolute top-10 right-40 w-48 h-48 rounded-full bg-sea-light blur-3xl" />
-          </div>
-        </section>
+        {/* What every apartment has: lifted over the hero, then the rest as pills. */}
+        <div className="container">
+          <h2 className="sr-only">{t.apartments.commonFeaturesTitle}</h2>
+          <ul className="strip">
+            {STRIP.map(({ feature, Icon, deco }) => (
+              <li key={feature} className="strip__item">
+                <IconBadge icon={<Icon />} deco={deco} />
+                <h3 className="strip__title">{featureLabel(feature)}</h3>
+              </li>
+            ))}
+          </ul>
+          <ul className="mt-8 flex flex-wrap justify-center gap-2 rv">
+            {REST.map((feature) => (
+              <li key={feature} className="chip">
+                {getFeatureIcon(feature, "h-4 w-4")}
+                {featureLabel(feature)}
+              </li>
+            ))}
+          </ul>
+        </div>
 
         {/* Filter Toggle Section */}
-        <section className="py-6 border-b">
+        <section className="pt-12 pb-6 border-b">
           <div className="container">
             <div className="flex justify-between items-center">
               <div className="flex items-center gap-2">
@@ -221,18 +248,16 @@ export default function Apartments() {
         </section>
 
         {/* Apartments Grid */}
-        <section className="section py-10">
+        <section className="section pt-10 pb-20">
           <div className="container">
             {filteredApartments.length > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 rv-stagger">
                 {filteredApartments.map((apartment, index) => (
-                  <ApartmentCard
-                    key={apartment.id}
-                    apartment={apartment}
-                    priority={index === 0}
-                  />
+                  <li key={apartment.id} style={{ "--i": index % 3 } as CSSProperties}>
+                    <ApartmentCard apartment={apartment} />
+                  </li>
                 ))}
-              </div>
+              </ul>
             ) : (
               <div className="text-center py-12 animate-fade-in">
                 <h3 className="text-xl font-semibold mb-2">{t.apartments.filters.noMatch}</h3>
@@ -247,6 +272,18 @@ export default function Apartments() {
                 </Button>
               </div>
             )}
+          </div>
+        </section>
+
+        <section id="compare" className="kit-section band-tint" aria-labelledby="list-compare">
+          <div className="container">
+            <div className="section-head rv">
+              <h2 id="list-compare" className="h-section">
+                {t.kit.compare.title}
+              </h2>
+              <p className="lead">{t.kit.compare.lead}</p>
+            </div>
+            <CompareTable headingId="list-compare" />
           </div>
         </section>
       </main>

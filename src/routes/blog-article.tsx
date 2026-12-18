@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { Link, Navigate, useLoaderData, useParams } from "react-router";
 import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import { ArrowLeft } from "@/components/icons";
@@ -79,29 +80,30 @@ export default function BlogArticle() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col overflow-x-clip">
+      <span className="read-progress" aria-hidden="true" />
       <Navbar />
-      <main className="flex-1 pt-24 pb-12">
+      <main className="flex-1 pt-28 pb-20">
         <article className="container max-w-3xl">
           <Link viewTransition
             to={loc("/blog")}
-            className="inline-flex items-center text-sm text-muted-foreground hover:text-primary mb-6"
+            className="text-link mb-8 inline-flex items-center gap-1.5 text-sm"
           >
-            <ArrowLeft className="h-6 w-6 mr-1" />
+            <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
             {t.nav.blog}
           </Link>
 
           <header className="mb-8">
-            <div className="text-xs text-primary font-medium uppercase tracking-wider mb-3">
+            <div className="chip mb-4 enter-rise" style={{ "--i": 0 } as CSSProperties}>
               {article.cluster}
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
+            <h1 className="phero__title article-title mb-5 enter-lift" style={{ "--i": 1 } as CSSProperties}>
               {article.title}
             </h1>
-            <p className="text-lg text-muted-foreground mb-4">
+            <p className="lead mb-5 enter-rise" style={{ "--i": 2 } as CSSProperties}>
               {article.description}
             </p>
-            <div className="flex items-center gap-4 text-sm text-muted-foreground">
+            <div className="flex items-center gap-4 text-sm text-muted-foreground enter-rise" style={{ "--i": 3 } as CSSProperties}>
               <time dateTime={article.datePublished}>
                 {article.datePublished}
               </time>
@@ -116,7 +118,7 @@ export default function BlogArticle() {
             <img
               src={article.heroImage}
               alt={article.heroAlt || article.title}
-              className="w-full aspect-[16/9] object-cover rounded-2xl mb-10"
+              className="mb-12 aspect-[16/9] w-full rounded-3xl object-cover"
               loading="eager"
               fetchPriority="high"
             />

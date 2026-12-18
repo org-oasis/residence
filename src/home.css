@@ -251,7 +251,7 @@ a.fact:hover .fact__label { text-decoration: underline; text-underline-offset: 3
 
 .amen__grid { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 3rem; margin-top: clamp(2rem, 4vw, 3rem); }
 .amen__item { padding-block: 1.75rem; border-top: 1px solid hsl(var(--border)); }
-.amen__icon { width: 1.75rem; height: 1.75rem; color: hsl(var(--primary)); }
+.amen__item .ib { margin-inline-start: -0.35rem; }
 .amen__title { margin-top: 1rem; font-family: var(--font-display); font-weight: 500; font-size: 1.35rem; line-height: 1.25; }
 .amen__text { margin-top: 0.5rem; color: hsl(var(--muted-foreground)); line-height: 1.6; }
 @media (min-width: 48rem) { .amen__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

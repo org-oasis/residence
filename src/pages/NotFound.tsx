@@ -2,7 +2,9 @@
 import { useEffect } from "react";
 import { Link, useLocation } from "react-router";
 import type { MetaFunction } from "react-router";
-import { Button } from "@/components/ui/button";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import PageHero from "@/components/kit/PageHero";
 import { Home } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { log } from "@/lib/logger";
@@ -31,20 +33,27 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-background">
-      <div className="glass-card p-10 max-w-md text-center animate-fade-in">
-        <h1 className="text-9xl font-bold text-primary mb-4">404</h1>
-        <h2 className="text-2xl font-semibold mb-4">{t.notFound.title}</h2>
-        <p className="text-muted-foreground mb-8">
-          {t.notFound.description}
-        </p>
-        <Button asChild className="btn-primary">
-          <Link viewTransition to={loc("/")}>
-            <Home className="mr-2 h-6 w-6" />
-            {t.notFound.returnHome}
-          </Link>
-        </Button>
-      </div>
+    <div className="min-h-screen flex flex-col overflow-x-clip">
+      <Navbar overlay />
+      <main className="flex-1">
+        <PageHero
+          title={t.notFound.title}
+          lead={t.notFound.description}
+          chips={["404"]}
+          actions={
+            <>
+              <Link viewTransition to={loc("/")} className="btn btn--sun press">
+                <Home className="h-5 w-5" aria-hidden="true" />
+                {t.notFound.returnHome}
+              </Link>
+              <Link viewTransition to={loc("/apartments")} className="btn btn--glass press">
+                {t.nav.apartments}
+              </Link>
+            </>
+          }
+        />
+      </main>
+      <Footer />
     </div>
   );
 };

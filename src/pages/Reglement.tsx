@@ -1,11 +1,16 @@
 import type { MetaFunction } from "react-router";
 import { Clock, Cigarette, PawPrint, Volume2, Users, FileCheck, Wrench, Shield } from "@/components/icons";
+import type { CSSProperties } from "react";
 import Navbar from "@/components/Navbar";
+import PageHero from "@/components/kit/PageHero";
+import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
 import Footer from "@/components/Footer";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
+
+const DECOS: readonly BadgeDeco[] = ["rings", "dots", "rays"];
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -40,58 +45,32 @@ export default function Reglement() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-1 pt-20">
-        <section className="relative py-10 bg-gradient-to-r from-sea-light to-white overflow-hidden">
-          <div className="container relative z-10">
-            <div className="max-w-3xl mx-auto text-center animate-fade-in">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                {t.reglement.title}
-              </h1>
-              <p className="text-muted-foreground text-lg">
-                {t.reglement.subtitle}
-              </p>
-            </div>
-          </div>
-        </section>
+    <div className="min-h-screen flex flex-col overflow-x-clip">
+      <Navbar overlay />
+      <main className="flex-1">
+        <PageHero title={t.reglement.title} lead={t.reglement.subtitle} />
 
-        <section className="section py-12">
+        <section className="kit-section" aria-label={t.reglement.title}>
           <div className="container">
-            <div className="max-w-3xl mx-auto mb-10 glass-card p-6 border-l-4 border-primary text-center">
-              <p className="text-muted-foreground italic">
-                {t.reglement.intro}
-              </p>
-            </div>
+            <p className="lead mx-auto max-w-3xl text-center rv">{t.reglement.intro}</p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {sections.map(({ icon: Icon, key }) => (
-                <article
-                  key={key}
-                  className="glass-card p-6 animate-fade-in"
-                >
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center">
-                      <Icon className="h-6 w-6 text-primary" />
+            <ul className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 rv-stagger">
+              {sections.map(({ icon: Icon, key }, i) => (
+                <li key={key} style={{ "--i": i % 3 } as CSSProperties}>
+                  <article className="flex h-full items-start gap-4 rounded-3xl border bg-card p-6">
+                    <IconBadge icon={<Icon />} deco={DECOS[i % DECOS.length]} size="sm" />
+                    <div className="pt-1">
+                      <h2 className="mb-2 text-lg font-semibold">{t.reglement.sections[key].title}</h2>
+                      <p className="text-sm leading-relaxed text-muted-foreground">{t.reglement.sections[key].body}</p>
                     </div>
-                    <div>
-                      <h2 className="text-lg font-semibold mb-2">
-                        {t.reglement.sections[key].title}
-                      </h2>
-                      <p className="text-muted-foreground text-sm">
-                        {t.reglement.sections[key].body}
-                      </p>
-                    </div>
-                  </div>
-                </article>
+                  </article>
+                </li>
               ))}
-            </div>
+            </ul>
 
-            <div className="mt-12 glass-card p-6 border-l-4 border-primary">
-              <p className="text-sm text-muted-foreground italic">
-                {t.reglement.acknowledgement}
-              </p>
-            </div>
+            <p className="mx-auto mt-12 max-w-3xl border-s-4 border-[var(--color-lagoon)] ps-5 text-sm text-muted-foreground rv">
+              {t.reglement.acknowledgement}
+            </p>
           </div>
         </section>
       </main>

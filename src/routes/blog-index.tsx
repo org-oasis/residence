@@ -1,6 +1,8 @@
 import { Link } from "react-router";
 import type { MetaFunction } from "react-router";
+import type { CSSProperties } from "react";
 import Navbar from "@/components/Navbar";
+import PageHero from "@/components/kit/PageHero";
 import Footer from "@/components/Footer";
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
@@ -13,6 +15,9 @@ import {
 import { buildMeta, SITE_URL } from "@/lib/seo";
 import { buildBreadcrumbList, buildBlogSchema } from "@/lib/jsonld";
 import { getAllArticles } from "@/lib/blog";
+
+/** Rusica Park from the air, beside the residence: the leisure the guides are about. */
+const HERO_PHOTO = "/assets/COMMON/01.avif";
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -51,35 +56,33 @@ export default function BlogIndex() {
   const articles = getAllArticles(language);
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-1 pt-20">
-        <section className="relative py-10 bg-gradient-to-r from-sea-light to-white overflow-hidden">
-          <div className="container relative z-10">
-            <div className="max-w-3xl mx-auto text-center animate-fade-in">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                {t.blog.title}
-              </h1>
-              <p className="text-muted-foreground text-lg mb-2">
-                {t.blog.subtitle}
-              </p>
-            </div>
-          </div>
-        </section>
+    <div className="min-h-screen flex flex-col overflow-x-clip">
+      <Navbar overlay />
+      <main className="flex-1">
+        <PageHero
+          title={t.blog.title}
+          lead={t.blog.subtitle}
+          image={HERO_PHOTO}
+          actions={
+            <Link viewTransition to={loc("/apartments")} className="btn btn--sun press">
+              {t.nav.apartments}
+            </Link>
+          }
+        />
 
-        <section className="section py-10">
+        <section className="kit-section">
           <div className="container">
             {articles.length === 0 ? (
               <p className="text-center text-muted-foreground py-20">
                 {t.blog.empty}
               </p>
             ) : (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {articles.map((a) => (
+              <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 rv-stagger">
+                {articles.map((a, i) => (
+                  <li key={a.slug} style={{ "--i": i % 3 } as CSSProperties}>
                   <Link
-                    key={a.slug}
                     to={loc(`/blog/${a.slug}`)}
-                    className="group rounded-xl overflow-hidden bg-card shadow-md hover:shadow-xl transition-shadow"
+                    className="group hover-lift flex h-full flex-col overflow-hidden rounded-3xl border bg-card"
                   >
                     {a.heroImage && (
                       <div className="aspect-[16/9] overflow-hidden">
@@ -87,12 +90,12 @@ export default function BlogIndex() {
                           src={a.heroImage}
                           alt={a.heroAlt || a.title}
                           loading="lazy"
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                         />
                       </div>
                     )}
                     <div className="p-6 space-y-3">
-                      <div className="text-xs text-primary font-medium uppercase tracking-wider">
+                      <div className="text-sm font-medium text-[var(--color-lagoon)]">
                         {a.cluster}
                       </div>
                       <h2 className="text-xl font-bold line-clamp-2 group-hover:text-primary transition-colors">
@@ -107,8 +110,9 @@ export default function BlogIndex() {
                       </div>
                     </div>
                   </Link>
+                  </li>
                 ))}
-              </div>
+              </ul>
             )}
           </div>
         </section>
