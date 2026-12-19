@@ -1,150 +1,106 @@
-import { useCallback, useEffect, useRef, useState } from "react";
-import { X } from "@/components/icons";
-import { createPortal } from "react-dom";
+import { useRef, useState } from "react";
+import * as Dialog from "@radix-ui/react-dialog";
+import { ChevronLeft, ChevronRight, X } from "@/components/icons";
+import { fill, formatNumber } from "@/components/home/format";
+import { usePhotoNavigation } from "@/components/kit/usePhotoNavigation";
+import { useLanguage } from "@/contexts/LanguageContext";
 
-interface FullscreenImageViewerProps {
-  images: string[];
+export interface FullscreenImageViewerProps {
+  images: readonly string[];
   currentIndex: number;
   isOpen: boolean;
   onClose: () => void;
   alt: string;
+  imageAlt?: (index: number) => string;
+  returnFocusTo?: HTMLElement;
 }
 
-export default function FullscreenImageViewer({
+export default function FullscreenImageViewer(props: FullscreenImageViewerProps) {
+  if (!props.isOpen || props.images.length === 0) return null;
+  return <OpenImageViewer {...props} />;
+}
+
+function OpenImageViewer({
   images,
-  currentIndex: initialIndex,
-  isOpen,
+  currentIndex,
   onClose,
-  alt
+  alt,
+  imageAlt,
+  returnFocusTo,
 }: FullscreenImageViewerProps) {
-  const [currentIndex, setCurrentIndex] = useState(initialIndex);
-  const [touchStart, setTouchStart] = useState<number | null>(null);
-  const [touchEnd, setTouchEnd] = useState<number | null>(null);
-  const containerRef = useRef<HTMLDivElement>(null);
+  const { t, language } = useLanguage();
+  const labels = t.kit.detail;
+  const [selected, setSelected] = useState(currentIndex);
+  const count = images.length;
+  const index = Math.min(Math.max(selected, 0), count - 1);
+  const opener = useRef(returnFocusTo ?? (typeof document === "undefined" ? null : document.activeElement));
+  const photo = fill(labels.photo, {
+    i: formatNumber(language, index + 1),
+    n: formatNumber(language, count),
+  });
 
-  // Minimum swipe distance (in px)
-  const minSwipeDistance = 50;
+  const go = (offset: -1 | 1) =>
+    setSelected((current) => (Math.min(Math.max(current, 0), count - 1) + offset + count) % count);
+  const navigation = usePhotoNavigation(go, language === "ar");
 
-  // Update current index when initialIndex changes
-  useEffect(() => {
-    setCurrentIndex(initialIndex);
-  }, [initialIndex]);
-
-  const goToPrevious = useCallback(() => {
-    setCurrentIndex((prevIndex) => (prevIndex === 0 ? images.length - 1 : prevIndex - 1));
-  }, [images.length]);
-
-  const goToNext = useCallback(() => {
-    setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
-  }, [images.length]);
-
-  // Keyboard navigation: Escape closes, arrow keys cycle.
-  useEffect(() => {
-    if (!isOpen) return;
-
-    const handleKeyDown = (e: KeyboardEvent) => {
-      switch (e.key) {
-        case "Escape":
-          onClose();
-          break;
-        case "ArrowLeft":
-          goToPrevious();
-          break;
-        case "ArrowRight":
-          goToNext();
-          break;
-      }
-    };
-
-    document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, onClose, goToPrevious, goToNext]);
-
-  const handleClose = () => {
-    onClose();
-  };
-
-  const onTouchStart = (e: React.TouchEvent) => {
-    setTouchEnd(null);
-    setTouchStart(e.targetTouches[0].clientX);
-  };
-
-  const onTouchMove = (e: React.TouchEvent) => {
-    setTouchEnd(e.targetTouches[0].clientX);
-  };
-
-  const onTouchEnd = () => {
-    if (!touchStart || !touchEnd) return;
-    
-    const distance = touchStart - touchEnd;
-    const isLeftSwipe = distance > minSwipeDistance;
-    const isRightSwipe = distance < -minSwipeDistance;
-
-    if (isLeftSwipe) {
-      goToNext();
-    }
-    if (isRightSwipe) {
-      goToPrevious();
-    }
-  };
-
-  if (!isOpen) return null;
-
-  return createPortal(
-    <div 
-      ref={containerRef}
-      className="fixed inset-0 z-9999 bg-black/90 animate-fade-in"
-      onTouchStart={onTouchStart}
-      onTouchMove={onTouchMove}
-      onTouchEnd={onTouchEnd}
-    >
-      {/* Close button */}
-      <div 
-        className="absolute top-4 right-4 z-50 text-white p-3 rounded-full hover:bg-white/20 transition-colors bg-black/30 cursor-pointer"
-        onClick={handleClose}
-        style={{ pointerEvents: 'auto' }}
-      >
-        <X className="h-6 w-6" />
-        <span className="sr-only">Close</span>
-      </div>
-
-      {/* Navigation arrows */}
-      {images.length > 1 && (
-        <>
-          <div 
-            className="absolute left-4 top-1/2 -translate-y-1/2 z-50 text-white p-4 rounded-full hover:bg-white/20 transition-colors bg-black/30 cursor-pointer"
-            onClick={goToPrevious}
-            style={{ pointerEvents: 'auto' }}
-          >
-            <span className="sr-only">Previous</span>
-            <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-            </svg>
-          </div>
-          <div 
-            className="absolute right-4 top-1/2 -translate-y-1/2 z-50 text-white p-4 rounded-full hover:bg-white/20 transition-colors bg-black/30 cursor-pointer"
-            onClick={goToNext}
-            style={{ pointerEvents: 'auto' }}
-          >
-            <span className="sr-only">Next</span>
-            <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-            </svg>
-          </div>
-        </>
-      )}
-
-      {/* Main image container */}
-      <div className="flex items-center justify-center h-full p-4">
-        <div className="max-w-5xl max-h-[80vh] overflow-hidden">
-          <img
-            src={images[currentIndex]}
-            alt={`${alt} - Image ${currentIndex + 1}`}
-            className="max-w-full max-h-[80vh] object-contain"
+  return (
+    <Dialog.Root open onOpenChange={(open) => { if (!open) onClose(); }}>
+      <Dialog.Portal>
+        <Dialog.Overlay className="image-viewer__overlay" />
+        <Dialog.Content
+          className="image-viewer"
+          aria-modal="true"
+          aria-describedby={undefined}
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            if (opener.current instanceof HTMLElement && opener.current.isConnected) {
+              opener.current.focus({ preventScroll: true });
+            }
+          }}
+          {...(count > 1 ? navigation : undefined)}
+        >
+          <Dialog.Title className="sr-only">{alt}</Dialog.Title>
+          <Dialog.Close className="image-viewer__button image-viewer__close" aria-label={labels.closePhoto}>
+            <X aria-hidden="true" />
+          </Dialog.Close>
+          <FullscreenPhoto
+            key={images[index]}
+            src={images[index]}
+            alt={imageAlt?.(index) ?? `${alt}, ${photo}`}
+            unavailable={labels.photoUnavailable}
           />
-        </div>
-      </div>
-    </div>,
-    document.body
+          <div className="image-viewer__controls">
+            {count > 1 && (
+              <button type="button" className="image-viewer__button image-viewer__prev" onClick={() => go(-1)} aria-label={labels.prevPhoto}>
+                <ChevronLeft aria-hidden="true" />
+              </button>
+            )}
+            <span className="image-viewer__count" aria-live="polite">{photo}</span>
+            {count > 1 && (
+              <button type="button" className="image-viewer__button image-viewer__next" onClick={() => go(1)} aria-label={labels.nextPhoto}>
+                <ChevronRight aria-hidden="true" />
+              </button>
+            )}
+          </div>
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
   );
-} 
+}
+
+function FullscreenPhoto({ src, alt, unavailable }: { src: string; alt: string; unavailable: string }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) {
+    return <output className="grid place-items-center p-4 text-center">{unavailable}</output>;
+  }
+  return (
+    <img
+      className="image-viewer__photo"
+      src={src}
+      alt={alt}
+      draggable={false}
+      decoding="async"
+      onError={() => setFailed(true)}
+    />
+  );
+}

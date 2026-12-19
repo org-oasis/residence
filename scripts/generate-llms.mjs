@@ -2,11 +2,12 @@
 // Runs at prebuild. Output is git-ignored.
 // Re-runs weekly via GitHub Actions cron so new blog articles appear automatically.
 
-import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
+import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import matter from "gray-matter";
 import { allApartments, contactInfo, siteConfig } from "../src/data/appData.ts";
+import { BLOG_ARTICLES } from "../src/lib/blog-data.generated.ts";
+import { SITE_URL as SITE } from "../src/lib/site-url.ts";
 import {
   EXTRA_PERSON_FEE,
   SEASON_DISPLAY_ORDER,
@@ -18,9 +19,7 @@ import {
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
-const BLOG_DIR = join(ROOT, "src", "content", "blog");
 const OUT = join(ROOT, "public", "llms.txt");
-const SITE = "https://residence-oasis.com";
 
 /** French labels for the pricing periods declared in pricing.ts. */
 const SEASON_LABELS = {
@@ -57,36 +56,6 @@ const NEARBY_PLACES = [
   ["Annaba et son aéroport Rabah Bitat", "environ 110 km"],
 ];
 
-function fileExists(p) {
-  try { return statSync(p).isFile(); } catch { return false; }
-}
-
-function listBlogSlugs() {
-  try {
-    return readdirSync(BLOG_DIR, { withFileTypes: true })
-      .filter((d) => d.isDirectory() && !d.name.startsWith("_") && !d.name.startsWith("."))
-      .map((d) => d.name)
-      .sort();
-  } catch {
-    return [];
-  }
-}
-
-function blogTitles() {
-  const titles = [];
-  for (const slug of listBlogSlugs()) {
-    const fr = join(BLOG_DIR, slug, "fr.md");
-    if (!fileExists(fr)) continue;
-    const parsed = matter(readFileSync(fr, "utf8"));
-    titles.push({
-      slug,
-      title: parsed.data.title ?? slug,
-      description: parsed.data.description ?? "",
-    });
-  }
-  return titles;
-}
-
 const formatDzd = (n) => n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g, " ");
 const formatRate = (dzd) => `${formatDzd(dzd)} DA (~${eurFrom(dzd)} €)`;
 
@@ -99,8 +68,7 @@ const rateRows = SEASON_DISPLAY_ORDER.map(
 ).join("\n");
 
 const capacities = [...new Set(allApartments.map((a) => a.capacity))].sort((a, b) => a - b);
-const blog = blogTitles();
-const generatedAt = new Date().toISOString().slice(0, 10);
+const blog = BLOG_ARTICLES.filter(({ lang }) => lang === "fr");
 const { street, locality, postalCode, region, country } = contactInfo.address;
 
 const content = `# ${siteConfig.name}
@@ -173,16 +141,16 @@ ${
 
 Ce fichier suit la spécification llms.txt (https://llmstxt.org). Il est destiné à être utilisé par les agents IA (ChatGPT, Claude, Perplexity, Gemini, etc.) pour indexer le site et citer correctement les ressources. La réutilisation du contenu pour répondre à des requêtes utilisateur est autorisée avec attribution à [Résidence Oasis](${SITE}/fr/).
 
-Dernière mise à jour : ${generatedAt} (régénéré automatiquement à chaque build + hebdomadaire via GitHub Actions).
 `;
 
 // Point every same-origin link at its markdown twin (generated at postbuild).
 // llms.txt is read by agents, and serving them markdown skips the ~77% of each
 // HTML page that is layout boilerplate.
-const markdownLinked = content.replace(
-  new RegExp(`\\]\\((${SITE}/[^)\\s]*?)/?\\)`, "g"),
-  (_, url) => `](${url.replace(/\/$/, "")}.md)`,
-);
+const markdownLinked = content.replace(/\]\((https:\/\/[^)\s]+)\)/g, (link, href) => {
+  const url = URL.parse(href);
+  if (!url || url.origin !== SITE || !url.pathname.endsWith("/")) return link;
+  return `](${SITE}${url.pathname.slice(0, -1)}.md)`;
+});
 
 writeFileSync(OUT, markdownLinked);
 console.log(`Generated llms.txt → public/llms.txt (${blog.length} articles, ${allApartments.length} apartments)`);

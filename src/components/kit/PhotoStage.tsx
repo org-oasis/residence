@@ -1,125 +1,140 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { ChevronLeft, ChevronRight, Maximize2 } from "@/components/icons";
-import FullscreenImageViewer from "@/components/FullscreenImageViewer";
-import { fill } from "@/components/home/format";
+import { fill, formatNumber } from "@/components/home/format";
+import { useLanguage } from "@/contexts/LanguageContext";
+import DeferredImageViewer from "./DeferredImageViewer";
+import ResponsivePhoto from "./ResponsivePhoto";
+import { usePhotoNavigation } from "./usePhotoNavigation";
 
 interface PhotoStageProps {
   images: readonly string[];
   alt: string;
-  /** View-transition name, so the photo clicked in a list flies into this stage. */
+  /** View-transition name shared with the apartment's card photo. */
   transitionName?: string;
   labels: { photo: string; prev: string; next: string; fullscreen: string };
 }
 
-/** A swipe shorter than this is a tap, not a turn. */
-const SWIPE_PX = 40;
-
-function variants(src: string) {
-  const base = src.replace(/\.avif$/, "");
-  return `${base}-768w.avif 768w, ${src} 1000w`;
+export default function PhotoStage(props: PhotoStageProps) {
+  if (props.images.length === 0) return null;
+  // Apartment swatches reuse the route, but each apartment starts a new album.
+  return <PhotoAlbum key={props.images.join("\n")} {...props} />;
 }
 
-/**
- * The apartment's photographs at full size, one at a time and crossfaded,
- * like a product turned in the hand: arrows, swipe, dots and a full-screen
- * view. Only the photographs already asked for are in the page (the first,
- * then each one as it is reached, plus the next), so the hero loads one image.
- */
-export default function PhotoStage({ images, alt, transitionName, labels }: PhotoStageProps) {
-  const [index, setIndex] = useState(0);
-  const [loaded, setLoaded] = useState<ReadonlySet<number>>(() => new Set([0]));
-  const [fullscreen, setFullscreen] = useState(false);
-  const swipeFrom = useRef<number | null>(null);
+function PhotoAlbum({ images, alt, transitionName, labels }: PhotoStageProps) {
+  const { t, language } = useLanguage();
+  const [stage, setStage] = useState({
+    requested: 0,
+    visible: 0,
+    ready: new Set([0]),
+    unavailable: new Set<number>(),
+  });
+  const [viewer, setViewer] = useState<{ index: number; trigger: HTMLButtonElement } | null>(null);
   const count = images.length;
 
-  const go = (to: number) => {
-    const next = (to + count) % count;
-    setIndex(next);
-    setLoaded((seen) => new Set([...seen, next, (next + 1) % count]));
+  const go = (offset: -1 | 1) => {
+    setStage((current) => {
+      const requested = (current.requested + offset + count) % count;
+      return {
+        ...current,
+        requested,
+        visible: current.ready.has(requested) ? requested : current.visible,
+      };
+    });
   };
 
-  // Once the first photograph is up, fetch the second so the first turn is instant.
-  useEffect(() => {
-    const id = window.setTimeout(() => setLoaded((seen) => new Set([...seen, 1 % count])), 1200);
-    return () => window.clearTimeout(id);
-  }, [count]);
+  const reveal = (i: number) => {
+    setStage((current) => {
+      if (current.ready.has(i) && !current.unavailable.has(i)) return current;
+      return {
+        ...current,
+        ready: new Set([...current.ready, i]),
+        unavailable: new Set([...current.unavailable].filter((j) => j !== i)),
+        visible: i === current.requested ? i : current.visible,
+      };
+    });
+  };
+
+  const navigation = usePhotoNavigation(go, language === "ar");
+  const photoLabel = (i: number) => fill(labels.photo, {
+    i: formatNumber(language, i + 1),
+    n: formatNumber(language, count),
+  });
 
   return (
     <>
       <div
         className="stage"
         style={transitionName ? { viewTransitionName: transitionName } : undefined}
-        onPointerDown={(e) => {
-          swipeFrom.current = e.clientX;
-        }}
-        onPointerCancel={() => {
-          swipeFrom.current = null;
-        }}
-        onPointerUp={(e) => {
-          if (swipeFrom.current === null) return;
-          const dx = e.clientX - swipeFrom.current;
-          swipeFrom.current = null;
-          if (Math.abs(dx) < SWIPE_PX) return;
-          const rtl = document.documentElement.dir === "rtl";
-          go(index + ((dx < 0) !== rtl ? 1 : -1));
-        }}
+        role="group"
+        aria-label={alt}
+        {...(count > 1 ? navigation : undefined)}
       >
-        {images.map((src, i) =>
-          loaded.has(i) ? (
-            <img
+        {images.map((src, i) => {
+          if (!stage.ready.has(i) && i !== stage.requested) return null;
+          const visible = i === stage.visible;
+          return (
+            <ResponsivePhoto
               key={src}
               className="stage__img"
-              data-on={i === index ? "" : undefined}
+              data-on={visible ? "" : undefined}
               src={src}
-              srcSet={variants(src)}
-              sizes="(max-width: 64rem) 100vw, 58vw"
-              alt={i === index ? `${alt}, ${fill(labels.photo, { i: i + 1, n: count })}` : ""}
-              aria-hidden={i === index ? undefined : true}
-              width={1000}
-              height={750}
+              sizes="(max-width: 64rem) calc(100vw - 2rem), (max-width: 1400px) 54vw, 760px"
+              alt={visible ? `${alt}, ${photoLabel(i)}` : ""}
+              aria-hidden={visible ? undefined : true}
               fetchPriority={i === 0 ? "high" : undefined}
-              loading={i === 0 ? "eager" : "lazy"}
-              decoding="async"
+              loading="eager"
               draggable={false}
+              onLoad={() => reveal(i)}
+              onError={() => setStage((current) => ({
+                ...current,
+                unavailable: new Set([...current.unavailable, i]),
+              }))}
             />
-          ) : null,
-        )}
+          );
+        })}
         <span className="stage__shade" aria-hidden="true" />
+        {stage.unavailable.has(stage.requested) && (
+          <output className="stage__status glass">{t.kit.detail.photoUnavailable}</output>
+        )}
 
         {count > 1 && (
           <>
-            <button type="button" className="stage__nav stage__nav--prev glass" onClick={() => go(index - 1)} aria-label={labels.prev}>
+            <button type="button" className="stage__nav stage__nav--prev glass" onClick={() => go(-1)} aria-label={labels.prev}>
               <ChevronLeft aria-hidden="true" />
             </button>
-            <button type="button" className="stage__nav stage__nav--next glass" onClick={() => go(index + 1)} aria-label={labels.next}>
+            <button type="button" className="stage__nav stage__nav--next glass" onClick={() => go(1)} aria-label={labels.next}>
               <ChevronRight aria-hidden="true" />
             </button>
           </>
         )}
 
         <div className="stage__foot">
-          <span className="stage__count glass" aria-live="polite">
-            {fill(labels.photo, { i: index + 1, n: count })}
-          </span>
+          <span className="stage__count glass" aria-live="polite">{photoLabel(stage.visible)}</span>
           <span className="stage__dots" aria-hidden="true">
             {images.map((src, i) => (
-              <span key={src} data-on={i === index ? "" : undefined} />
+              <span key={src} data-on={i === stage.visible ? "" : undefined} />
             ))}
           </span>
-          <button type="button" className="stage__full glass" onClick={() => setFullscreen(true)}>
+          <button
+            type="button"
+            className="stage__full glass"
+            aria-haspopup="dialog"
+            onClick={(event) => setViewer({ index: stage.visible, trigger: event.currentTarget })}
+          >
             <Maximize2 aria-hidden="true" />
             <span className="stage__full-text">{labels.fullscreen}</span>
           </button>
         </div>
       </div>
 
-      {fullscreen && (
-        <FullscreenImageViewer
-          images={[...images]}
+      {viewer && (
+        <DeferredImageViewer
+          images={images}
           alt={alt}
-          currentIndex={index}
-          isOpen={fullscreen}
-          onClose={() => setFullscreen(false)}
+          currentIndex={viewer.index}
+          isOpen
+          returnFocusTo={viewer.trigger}
+          onClose={() => setViewer(null)}
         />
       )}
     </>

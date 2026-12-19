@@ -6,7 +6,6 @@ import type { Booking } from "./types";
 interface Props {
   bookings: Booking[];
   selectedDates: Date[];
-  actionError: string | null;
   localeCode: string;
   onClearSelection: () => void;
   onCreateBooking: () => void;
@@ -15,12 +14,11 @@ interface Props {
 
 /**
  * Admin-only UI: selection toolbar + list of existing bookings with edit affordance.
- * Surfaced below the calendar when `useAdminGate` returns true.
+ * Surfaced below the calendar after the owner permission check.
  */
 export default function AdminPanel({
   bookings,
   selectedDates,
-  actionError,
   localeCode,
   onClearSelection,
   onCreateBooking,
@@ -44,8 +42,6 @@ export default function AdminPanel({
         </div>
       )}
 
-      {actionError && <div className="text-xs text-red-600 text-center">{actionError}</div>}
-
       {bookings.length > 0 && (
         <div className="border-t border-border pt-3">
           <div className="text-xs font-medium text-muted-foreground mb-2 text-center">
@@ -56,7 +52,7 @@ export default function AdminPanel({
               <li key={booking.id}>
                 <button
                   type="button"
-                  className="w-full text-left px-3 py-2 rounded-md border border-border hover:bg-muted transition-colors flex items-center justify-between gap-3"
+                  className="w-full text-start px-3 py-2 rounded-md border border-border hover:bg-muted transition-colors flex items-center justify-between gap-3"
                   onClick={() => onEditBooking(booking)}
                 >
                   <span className="font-medium">{formatBookingRange(booking, localeCode)}</span>

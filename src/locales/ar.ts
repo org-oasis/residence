@@ -275,9 +275,25 @@ export const ar = {
     available: "متاح",
     unavailable: "غير متاح",
     loadingCalendar: "تحميل التقويم",
+    showCalendar: "عرض التوفر",
+    calendarLoadError: "تواصل معنا للاستفسار عن التوفر.",
     loadingData: "تحميل بيانات التوفر...",
     saving: "حفظ...",
     calendar: {
+      manageCalendar: "إدارة التقويم",
+      email: "البريد الإلكتروني",
+      sendCode: "إرسال رمز الدخول",
+      code: "رمز الدخول",
+      signIn: "تسجيل الدخول",
+      signOut: "تسجيل الخروج",
+      codeSent: "إذا كان هذا البريد مصرحًا به، فتحقق من صندوق الوارد للحصول على رمز الدخول.",
+      signInFailed: "تعذر تسجيل الدخول. تحقق من الرمز وحاول مجددًا.",
+      signOutFailed: "تعذر تسجيل الخروج. حاول مجددًا.",
+      accessDenied: "لا يملك هذا الحساب صلاحية إدارة التقويم.",
+      saveFailed: "تعذر حفظ الحجز. حدّث التوفر وحاول مجددًا.",
+      deleteFailed: "تعذر حذف الحجز. حدّث التوفر وحاول مجددًا.",
+      retry: "إعادة المحاولة",
+      useAnotherEmail: "استخدام بريد آخر",
       addBooking: "إضافة حجز",
       editBooking: "تعديل الحجز",
       deleteBooking: "حذف",
@@ -578,4 +594,4 @@ export const ar = {
     type: "النوع",
     description: "الوصف"
   }
-}; 
+};

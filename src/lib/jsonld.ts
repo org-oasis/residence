@@ -6,7 +6,6 @@ import {
   siteConfig,
 } from "@/data/appData";
 import {
-  eurFrom,
   SEASON_RATES_DZD,
   tierForType,
   type TierKey,
@@ -55,17 +54,13 @@ const ALL_RATES_DZD = Object.values(SEASON_RATES_DZD).flatMap((r) =>
  * No `availability`: real availability comes from the booking calendar, so a
  * hardcoded `InStock` would be a claim the markup cannot honour.
  */
-function buildAggregateOffer(
-  tier: TierKey,
-  currency: "EUR" | "DZD",
-  url: string,
-): JsonLd {
-  const { low, high } = seasonRangeDzd(tier);
-  const lowPrice = currency === "EUR" ? eurFrom(low) : low;
-  const highPrice = currency === "EUR" ? eurFrom(high) : high;
+function buildAggregateOffer(tier: TierKey, url: string): JsonLd {
+  const { low: lowPrice, high: highPrice } = seasonRangeDzd(tier);
   return {
     "@type": "AggregateOffer",
-    priceCurrency: currency,
+    businessFunction: "http://purl.org/goodrelations/v1#LeaseOut",
+    // DZD is the published rate. The booking panel presents euros as an estimate.
+    priceCurrency: "DZD",
     lowPrice,
     highPrice,
     offerCount: SEASON_COUNT,
@@ -74,7 +69,7 @@ function buildAggregateOffer(
       "@type": "UnitPriceSpecification",
       minPrice: lowPrice,
       maxPrice: highPrice,
-      priceCurrency: currency,
+      priceCurrency: "DZD",
       unitCode: "DAY",
     },
   };
@@ -108,7 +103,7 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
     "@id": `${SITE_URL}#lodging`,
     name: siteConfig.name,
     url: SITE_HOME,
-    image: `${SITE_URL}${siteConfig.heroImage}`,
+    image: allApartments.map((apt) => `${SITE_URL}${apt.image}`),
     logo: `${SITE_URL}${siteConfig.logoOnly}`,
     telephone: contactInfo.phone.primary.split("(")[0].trim(),
     address: {
@@ -140,52 +135,43 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
     },
     checkinTime: "14:00",
     checkoutTime: "12:00",
-    numberOfRooms: allApartments.length,
     currenciesAccepted: "DZD, EUR",
     paymentAccepted: "CCP transfer, Cash",
     availableLanguage: ["fr", "en", "ar"],
     petsAllowed: false,
-    smokingAllowed: false,
     // Spans the whole season grid, not just the base tier: the summer rate is
     // several times the low-season one and must be inside the advertised range.
-    priceRange: `€${eurFrom(Math.min(...ALL_RATES_DZD))}–€${eurFrom(Math.max(...ALL_RATES_DZD))}`,
-    // No aggregateRating on purpose: Google does not accept a business
-    // publishing a rating about itself, and a wrong one risks a manual action
-    // against every rich result on the domain. The real score stays visible on
-    // the page and on the Google listing linked from sameAs.
+    priceRange: `${Math.min(...ALL_RATES_DZD)}–${Math.max(...ALL_RATES_DZD)} DZD`,
     amenityFeature: RESIDENCE_AMENITIES.map((name) => ({
       "@type": "LocationFeatureSpecification",
       name,
       value: true,
     })),
-    makesOffer: allApartments.map((apt) => ({
-      // Points at the on-site listing, which is the canonical page for this
-      // offer; the Airbnb links stay in the UI but are not the offer URL.
-      ...buildAggregateOffer(
-        tierForType(apt.type),
-        "EUR",
-        ensureTrailingSlash(`${SITE_URL}/${lang}/apartments/${apt.slug}`),
-      ),
-      itemOffered: {
-        "@type": "Accommodation",
-        name: apartmentName(apt, lang),
-        accommodationCategory: apt.type,
-        floorSize: {
-          "@type": "QuantitativeValue",
-          value: apt.size,
-          unitCode: "MTK",
+    makesOffer: allApartments.map((apt) => {
+      const url = `${SITE_URL}/${lang}/apartments/${apt.slug}/`;
+      return {
+        ...buildAggregateOffer(tierForType(apt.type), url),
+        itemOffered: {
+          "@type": ["Apartment", "Product"],
+          "@id": url,
+          name: apartmentName(apt, lang),
+          accommodationCategory: apt.type,
+          floorSize: {
+            "@type": "QuantitativeValue",
+            value: apt.size,
+            unitCode: "MTK",
+          },
+          occupancy: {
+            "@type": "QuantitativeValue",
+            maxValue: apt.capacity,
+          },
         },
-        occupancy: {
-          "@type": "QuantitativeValue",
-          maxValue: apt.capacity,
-        },
-      },
-    })),
+      };
+    }),
     sameAs: [
       googleMapsUrl,
       contactInfo.social.facebook,
       contactInfo.social.telegram,
-      ...allApartments.map((a) => a.airbnbLink),
     ].filter(Boolean),
   };
 }
@@ -237,26 +223,6 @@ export function buildBreadcrumbList(items: BreadcrumbItem[]): JsonLd {
       item: ensureTrailingSlash(
         item.url.startsWith("http") ? item.url : `${SITE_URL}${item.url}`,
       ),
-    })),
-  };
-}
-
-export interface FaqItem {
-  question: string;
-  answer: string;
-}
-
-export function buildFaqPage(items: FaqItem[]): JsonLd {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: items.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer,
-      },
     })),
   };
 }
@@ -393,8 +359,6 @@ export function buildApartmentSchema({
       "@id": `${SITE_URL}#lodging`,
       name: siteConfig.name,
     },
-    offers: (["EUR", "DZD"] as const).map((currency) =>
-      buildAggregateOffer(tierForType(apartment.type), currency, url),
-    ),
+    offers: buildAggregateOffer(tierForType(apartment.type), url),
   };
 }

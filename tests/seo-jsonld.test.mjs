@@ -7,7 +7,6 @@ import {
   buildArticleSchema,
   buildBlogSchema,
   buildBreadcrumbList,
-  buildFaqPage,
   buildLodgingBusiness,
   buildOrganization,
   buildWebSite,
@@ -27,7 +26,6 @@ const sampleSchemas = () => ({
     { name: "Accueil", url: "/fr" },
     { name: "Appartements", url: `${SITE_URL}/fr/apartments` },
   ]),
-  FAQPage: buildFaqPage([{ question: "Q ?", answer: "A." }]),
   Apartment: buildApartmentSchema({
     apartment,
     pathname: `/fr/apartments/${apartment.slug}/`,
@@ -140,19 +138,13 @@ describe("JSON-LD builders", () => {
     }
   });
 
-  test("buildApartmentSchema quotes a season price band in both currencies", () => {
+  test("buildApartmentSchema publishes the nightly rental price band in DZD", () => {
     const schema = schemas.Apartment;
-    const currencies = schema.offers.map((o) => o.priceCurrency);
-    expect(currencies).toContain("EUR");
-    expect(currencies).toContain("DZD");
-    for (const offer of schema.offers) {
-      // A single price would carry the base-season rate only, several times
-      // below the summer one; the band has to span the whole grid.
-      expect(offer.lowPrice, offer.priceCurrency).toBeGreaterThan(0);
-      expect(offer.highPrice, offer.priceCurrency).toBeGreaterThanOrEqual(offer.lowPrice);
-    }
-    const dzd = schema.offers.find((o) => o.priceCurrency === "DZD");
-    expect(dzd.lowPrice).toBe(apartment.pricedz);
+    expect(schema.offers.priceCurrency).toBe("DZD");
+    expect(schema.offers.businessFunction).toBe("http://purl.org/goodrelations/v1#LeaseOut");
+    expect(schema.offers.lowPrice).toBe(apartment.pricedz);
+    expect(schema.offers.highPrice).toBeGreaterThan(schema.offers.lowPrice);
+    expect(schema.offers.availability).toBeUndefined();
     expect(schema.occupancy.maxValue).toBe(apartment.capacity);
   });
 
@@ -177,14 +169,26 @@ describe("JSON-LD builders", () => {
   test("LodgingBusiness advertises one priced offer per apartment, none claiming stock", () => {
     const schema = schemas.LodgingBusiness;
     expect(schema.makesOffer).toHaveLength(allApartments.length);
-    expect(schema.numberOfRooms).toBe(allApartments.length);
+    expect(schema.numberOfRooms).toBeUndefined();
+    expect(schema.aggregateRating).toBeUndefined();
+    expect(schema.sameAs).not.toContain(apartment.airbnbLink);
     for (const offer of schema.makesOffer) {
       // Availability lives in the booking calendar. Hardcoding `InStock` here
       // would be a claim the markup cannot honour, so it must stay absent.
       expect(offer.availability).toBeUndefined();
+      expect(offer.priceCurrency).toBe("DZD");
       expect(offer.lowPrice).toBeGreaterThan(0);
     }
     expect(schema.name).toBe(siteConfig.name);
+  });
+
+  test("localized lodging offers refer to their corresponding canonical detail page", () => {
+    for (const lang of LOCALES) {
+      const lodging = buildLodgingBusiness(lang);
+      const listingUrl = `${SITE_URL}/${lang}/apartments/${apartment.slug}/`;
+      expect(lodging.makesOffer[0].url).toBe(listingUrl);
+      expect(lodging.makesOffer[0].itemOffered["@id"]).toBe(listingUrl);
+    }
   });
 });
 
@@ -233,6 +237,28 @@ describe("buildMeta", () => {
     );
   });
 
+  test("only known share cards get declared dimensions and file type", () => {
+    const base = { lang: "fr", pathname: "/apartments", title: "T", description: "D" };
+    const imageDetails = (image) => Object.fromEntries(
+      buildMeta({ ...base, image })
+        .filter((tag) => /^og:image:(width|height|type)$/.test(tag.property ?? ""))
+        .map((tag) => [tag.property, tag.content]),
+    );
+
+    expect(imageDetails("/og/og-home.png")).toEqual({
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/png",
+    });
+    expect(imageDetails("/og/apartment-studio-deluxe-1.jpg")).toEqual({
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg",
+    });
+    expect(imageDetails("/assets/1-STUDIO/01.avif")).toEqual({});
+    expect(imageDetails("https://cdn.example.com/photo.png")).toEqual({});
+  });
+
   test("noindex flips the robots directive", () => {
     const indexed = buildMeta({ lang: "fr", pathname: "", title: "T", description: "D" });
     expect(findTag(indexed, (t) => t.name === "robots").content).toBe("index, follow");
@@ -244,6 +270,7 @@ describe("buildMeta", () => {
       noindex: true,
     });
     expect(findTag(hidden, (t) => t.name === "robots").content).toBe("noindex, nofollow");
+    expect(allTags(hidden, (t) => t.rel === "canonical" || t.rel === "alternate")).toHaveLength(0);
   });
 
   test("jsonLd payloads ride along as valid script:ld+json entries", () => {

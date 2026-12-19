@@ -11,8 +11,8 @@ export interface Booking {
    * reservation:
    *   `airbnb:<apt>:<uid>`   one guest reservation — unique, so never merges
    *   `airbnb:<apt>:block`   blocked-off days — shared, so consecutive ones merge
-   *   `manual:<fingerprint>` manual block, fingerprinted from its note so blocks
-   *                          group without the note ever reaching visitors
+   *   `manual:<id>`         manual block group, independent of private notes.
+   *                         Older qualified values also keep their grouping.
    * Bare `airbnb` / `manual` predate this and simply never merge.
    */
   source?: string | null;

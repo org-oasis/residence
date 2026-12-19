@@ -4,15 +4,14 @@ import {
   Outlet,
   Scripts,
   ScrollRestoration,
+  isRouteErrorResponse,
   useLocation,
+  useRouteError,
+  type MetaFunction,
 } from "react-router";
-import { useEffect } from "react";
-import ErrorBoundary from "@/components/ErrorBoundary";
+import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import { dictFor, dirFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import "./index.css";
-
-/** Only the home route paints the hero background; every other page ignores it. */
-const HOME_PATH = /^\/(fr|en|ar)\/?$/;
 
 /** Fonts the first screen paints with, by script, in the order they are needed. */
 const FONT_PRELOADS = {
@@ -20,31 +19,27 @@ const FONT_PRELOADS = {
   ar: ["/fonts/amiri-arabic.woff2", "/fonts/readex-arabic.woff2", "/fonts/lora-latin.woff2", "/fonts/readex-latin.woff2"],
 } as const;
 
-/** Anchor target of the skip link, assigned to the page's <main> on mount. */
+/** Anchor target rendered by each route, available before hydration. */
 const MAIN_CONTENT_ID = "main-content";
 
-function langFromPath(pathname: string): Lang {
-  const m = pathname.match(/^\/(fr|en|ar)(\/|$)/);
-  return m && isLang(m[1]) ? (m[1] as Lang) : DEFAULT_LANG;
+function langFromPath(pathname: string): Lang | undefined {
+  const [, lang] = pathname.split("/", 2);
+  return isLang(lang) ? lang : undefined;
+}
+
+export const meta: MetaFunction = ({ error, location }) =>
+  error ? routeFailureMeta(langFromPath(location.pathname) ?? DEFAULT_LANG, isMissing(error)) : [];
+
+function isMissing(error: unknown): boolean {
+  return isRouteErrorResponse(error) && error.status === 404;
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const { pathname } = useLocation();
-  const lang = langFromPath(pathname);
+  const routeLanguage = langFromPath(pathname);
+  const lang = routeLanguage ?? DEFAULT_LANG;
   const dir = dirFor(lang);
   const t = dictFor(lang);
-
-  // The skip link lives here so it is the first focusable element of every page,
-  // but its target <main> is rendered by each route. Tagging it from the layout
-  // keeps the anchor working without duplicating the id in all ten page files.
-  // tabIndex=-1 is what actually moves focus (not just the scroll position) into
-  // <main> on browsers that ignore the sequential focus navigation starting point.
-  useEffect(() => {
-    const main = document.querySelector("main");
-    if (!main || main.id) return;
-    main.id = MAIN_CONTENT_ID;
-    main.tabIndex = -1;
-  }, [pathname]);
 
   return (
     <html lang={lang} dir={dir}>
@@ -66,23 +61,23 @@ export function Layout({ children }: { children: React.ReactNode }) {
           href="/assets/logo-only-without-bg.avif"
           type="image/avif"
         />
-        {/* Scoped to the home route: emitted from the shared head it cost every
-            prerendered page — including the 186 articles — a useless image fetch. */}
-        {HOME_PATH.test(pathname) && (
-          <link
-            rel="preload"
-            as="image"
-            href="/assets/COMMON/00-background.avif"
-            fetchPriority="high"
-          />
-        )}
+        {/* React emits the hero's matching responsive preload from the image's
+            fetchPriority; an additional unresponsive preload downloads it twice. */}
         {/* The faces of the first screen, so the hero does not reflow on swap.
             An Arabic page needs all four: Amiri and Readex for the script, and
             the Latin files for the digits and the F2/F3 names inside it. */}
         {FONT_PRELOADS[lang === "ar" ? "ar" : "latin"].map((href) => (
           <link key={href} rel="preload" as="font" type="font/woff2" href={href} crossOrigin="anonymous" />
         ))}
-        <Meta />
+        {/* A matched child can supply metadata even when the language layout
+            displays its fallback. Keep invalid locale URLs out of the index. */}
+        {!routeLanguage && pathname !== "/" ? (
+          <>
+            <title>{t.seo.notFound.title}</title>
+            <meta name="description" content={t.seo.notFound.description} />
+            <meta name="robots" content="noindex, nofollow" />
+          </>
+        ) : <Meta />}
         <Links />
       </head>
       <body>
@@ -109,8 +104,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
             whiteSpace: "nowrap",
           }}
         >
-          This page is available as markdown at the same URL with{" "}
-          <code>.md</code> appended. Full index:{" "}
+          This page is available as markdown: remove the trailing slash from its
+          URL and append <code>.md</code>. Full index:{" "}
           <a href="/llms.txt" tabIndex={-1}>
             llms.txt
           </a>
@@ -124,11 +119,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function Root() {
-  return (
-    <ErrorBoundary>
-      {/* No TooltipProvider here: `Tooltip` provides its own, so the 17 KB
-          Radix bundle stays out of the 186 blog pages that never show one. */}
-      <Outlet />
-    </ErrorBoundary>
-  );
+  return <Outlet />;
+}
+
+export function ErrorBoundary() {
+  const error = useRouteError();
+  const { pathname } = useLocation();
+  return <RouteFailurePage language={langFromPath(pathname) ?? DEFAULT_LANG} missing={isMissing(error)} />;
 }

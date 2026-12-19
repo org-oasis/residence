@@ -16,7 +16,6 @@ import {
   findBookingForDate,
   getCalendarStartMonth,
   groupBookingsIntoStays,
-  manualGroupKey,
   parseIsoDate,
   reservationKey,
   splitContiguousRuns,
@@ -59,6 +58,15 @@ const visibleBookings = (rows, todayIso) => {
 };
 
 describe("three full months of calendar history", () => {
+  test("does not expand booked nights past the last month users can reach", () => {
+    const floor = parseIsoDate("2026-07-01");
+    const ceiling = parseIsoDate("2026-10-02");
+    const rows = [booking("2026-09-30", "2026-10-04")];
+    expect(expandBookingsToDates(rows, floor, ceiling).map(toIsoDate)).toEqual([
+      "2026-09-30", "2026-10-01", "2026-10-02",
+    ]);
+  });
+
   test.each([
     ["2026-10-01", "2026-07-01"],
     ["2026-10-27", "2026-07-01"],
@@ -280,36 +288,12 @@ describe("occupied-day expansion", () => {
   });
 });
 
-describe("grouping fingerprint for manual blocks", () => {
-  test("the same note yields the same key, a different note a different one", () => {
-    expect(manualGroupKey("7", "Famille Bensalem")).toBe(manualGroupKey("7", "Famille Bensalem"));
-    expect(manualGroupKey("7", "Famille Bensalem")).not.toBe(manualGroupKey("7", "Karim"));
-  });
-
-  test("ignores case and surrounding spaces", () => {
-    expect(manualGroupKey("7", "  Famille Bensalem ")).toBe(manualGroupKey("7", "famille bensalem"));
-  });
-
-  test("the same note in two apartments never groups across them", () => {
-    expect(manualGroupKey("6", "Karim")).not.toBe(manualGroupKey("7", "Karim"));
-  });
-
-  test("an empty note stays unqualified, so such blocks never group", () => {
-    for (const empty of ["", "   ", null]) {
-      expect(manualGroupKey("7", empty)).toBe("manual");
-      expect(reservationKey({ source: manualGroupKey("7", empty) })).toBeNull();
-    }
-  });
-
+describe("reservation grouping keys", () => {
   test("legacy rows written before the scheme never group", () => {
     expect(reservationKey({ source: "airbnb" })).toBeNull();
     expect(reservationKey({ source: "manual" })).toBeNull();
     expect(reservationKey({})).toBeNull();
     expect(reservationKey({ source: "airbnb:6:block" })).toBe("airbnb:6:block");
-  });
-
-  test("never contains the note itself", () => {
-    expect(manualGroupKey("7", "Famille Bensalem")).not.toContain("Bensalem");
   });
 });
 
@@ -333,6 +317,15 @@ describe("one pill per reservation", () => {
     expect(stayPills(rows, TODAY)).toEqual(["2026-08-07..2026-08-09"]);
   });
 
+  test("keeps touching rows of the same reservation grouped across an overlapping event", () => {
+    const rows = [
+      booking("2026-08-07", "2026-08-09", "airbnb:7:block"),
+      booking("2026-08-08", "2026-08-08", "airbnb:7:reservation"),
+      booking("2026-08-10", "2026-08-11", "airbnb:7:block"),
+    ];
+    expect(stayPills(rows, TODAY)).toEqual(["2026-08-07..2026-08-11", "2026-08-08..2026-08-08"]);
+  });
+
   test("blocks sharing a key but separated by a free night stay apart", () => {
     const rows = [
       booking("2026-08-07", "2026-08-08", "airbnb:7:block"),
@@ -344,8 +337,8 @@ describe("one pill per reservation", () => {
     ]);
   });
 
-  test("manual blocks carrying the same note become one reservation", () => {
-    const key = manualGroupKey("7", "Famille Bensalem");
+  test("adjacent manual blocks with one group key become one reservation", () => {
+    const key = "manual:group-a";
     const rows = [
       booking("2026-08-07", "2026-08-09", key),
       booking("2026-08-10", "2026-08-12", key),
@@ -353,10 +346,10 @@ describe("one pill per reservation", () => {
     expect(stayPills(rows, TODAY)).toEqual(["2026-08-07..2026-08-12"]);
   });
 
-  test("manual blocks carrying different notes stay two reservations", () => {
+  test("manual blocks with separate group keys stay two reservations", () => {
     const rows = [
-      booking("2026-08-07", "2026-08-09", manualGroupKey("7", "Famille Bensalem")),
-      booking("2026-08-10", "2026-08-12", manualGroupKey("7", "Karim")),
+      booking("2026-08-07", "2026-08-09", "manual:group-a"),
+      booking("2026-08-10", "2026-08-12", "manual:group-b"),
     ];
     expect(stayPills(rows, TODAY)).toEqual([
       "2026-08-07..2026-08-09",

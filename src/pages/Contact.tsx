@@ -12,7 +12,7 @@ import { contactInfo, googleMapsUrl } from "@/data/appData";
 import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
-import { buildBreadcrumbList, buildFaqPage } from "@/lib/jsonld";
+import { buildBreadcrumbList } from "@/lib/jsonld";
 
 const FAQ_KEYS = [
   "checkInOut",
@@ -37,12 +37,6 @@ export const meta: MetaFunction = ({ params }) => {
         { name: t.nav.home, url: `/${lang}` },
         { name: t.nav.contact, url: `/${lang}/contact` },
       ]),
-      buildFaqPage(
-        FAQ_KEYS.map((key) => ({
-          question: t.contact.questions[key].question,
-          answer: t.contact.questions[key].answer,
-        })),
-      ),
     ],
   });
 };
@@ -131,7 +125,7 @@ export default function Contact() {
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
 
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           title={t.contact.title}
           lead={t.contact.subtitle}
@@ -156,7 +150,7 @@ export default function Contact() {
         />
 
         {/* Every way in, beside the map */}
-        <section className="kit-section" aria-labelledby="contact-ways">
+        <section className="kit-section">
           <div className="container split">
             {/* No reveal here: the list starts at the fold, where a half-faded
                 line would read as low contrast. */}

@@ -3,9 +3,8 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import matter from "gray-matter";
-
 import { WEEKLY_DISCOUNT_PCT } from "../src/data/pricing.ts";
+import { parseBlogSource } from "../scripts/blog-frontmatter.mjs";
 
 const BLOG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "content", "blog");
 
@@ -22,7 +21,7 @@ function loadArticles() {
         .filter((file) => file.endsWith(".md"))
         .map((file) => {
           const path = join(BLOG_DIR, slug, file);
-          const { data, content } = matter(readFileSync(path, "utf8"));
+          const { data, content } = parseBlogSource(readFileSync(path, "utf8"), path);
           const { keywords: _keywords, ...claims } = data;
           return {
             id: `${slug}/${file}`,

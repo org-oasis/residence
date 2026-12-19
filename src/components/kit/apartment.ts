@@ -17,7 +17,7 @@ export function nightlyDzd(apartment: ApartmentProps): number {
   return rateDzd(tierForType(apartment.type), currentSeasonKey());
 }
 
-/** The 480 px variant every photograph ships with, for thumbnails. */
+/** The centered square variant generated for each apartment cover. */
 export function thumbOf(src: string): string {
-  return src.replace(/\.avif$/, "-480w.avif");
+  return src.replace(/\.avif$/, "-square-288w.avif");
 }

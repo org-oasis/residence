@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 
 interface PageHeroProps {
   title: ReactNode;
@@ -24,16 +25,13 @@ export default function PageHero({ title, lead, image, chips, actions, id = "pag
     <section className={image ? "phero" : "phero phero--plain"} aria-labelledby={id}>
       {image && (
         <>
-          <img
+          <ResponsiveImage
             className="phero__img enter-settle"
             src={image}
-            srcSet={`${image.replace(/\.avif$/, "-480w.avif")} 480w, ${image.replace(/\.avif$/, "-768w.avif")} 768w, ${image} 1000w`}
             sizes="100vw"
             alt=""
-            width={1000}
-            height={667}
+            loading="eager"
             fetchPriority="high"
-            decoding="async"
           />
           <span className="phero__scrim" aria-hidden="true" />
         </>

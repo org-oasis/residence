@@ -20,6 +20,7 @@
  */
 
 const MARKDOWN_TYPE = "text/markdown; charset=utf-8";
+const HTTP_QUALITY_VALUE = /^(?:0(?:\.\d{0,3})?|1(?:\.0{0,3})?)$/;
 
 /** The .md twin the build emits for a page URL. "/a/b/" -> "/a/b.md" */
 function markdownPathFor(pathname) {
@@ -29,21 +30,39 @@ function markdownPathFor(pathname) {
 }
 
 function wantsMarkdown(request) {
-  const accept = request.headers.get("Accept") || "";
-  if (!accept.includes("text/markdown")) return false;
-  // An `Accept: */*` client that merely lists markdown among many types is not
-  // asking for it; only honour it when markdown outranks html.
-  const html = accept.indexOf("text/html");
-  const md = accept.indexOf("text/markdown");
-  return html === -1 || md < html;
+  const entries = (request.headers.get("Accept") ?? "").split(",").map((entry, order) => {
+    const [type, ...parameters] = entry.trim().toLowerCase().split(";");
+    const quality = parameters.find((parameter) => /^\s*q\s*=/.test(parameter));
+    const value = quality?.slice(quality.indexOf("=") + 1).trim() ?? "1";
+    const weight = HTTP_QUALITY_VALUE.test(value) ? Number(value) : 0;
+    return { type: type.trim(), order, weight };
+  });
+  const preference = (type) => entries.find((entry) => entry.type === type);
+  // Wildcards can express an HTML preference, but markdown requires opt-in.
+  const markdown = preference("text/markdown");
+  if (!markdown?.weight) return false;
+  const html = preference("text/html") ?? preference("text/*") ?? preference("*/*");
+  if (!html) return true;
+  if (markdown.weight !== html.weight) return markdown.weight > html.weight;
+  return html.type !== "text/html" || markdown.order < html.order;
 }
 
 /** Always advertise that the response varies, so caches stay correct. */
 function withVary(response, contentType) {
   const headers = new Headers(response.headers);
-  headers.set("Vary", "Accept");
+  const vary = headers.get("Vary")?.toLowerCase().split(",").map((field) => field.trim()) ?? [];
+  if (!vary.includes("*") && !vary.includes("accept")) headers.append("Vary", "Accept");
   if (contentType) headers.set("content-type", contentType);
-  return new Response(response.body, { status: response.status, headers });
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
+function isMarkdownAsset(response) {
+  return response.ok && !response.headers.get("Content-Type")?.toLowerCase().startsWith("text/html");
+}
+
+function markdownResponse(response) {
+  const multipart = response.headers.get("Content-Type")?.toLowerCase().startsWith("multipart/");
+  return withVary(response, isMarkdownAsset(response) && !multipart ? MARKDOWN_TYPE : undefined);
 }
 
 export default {
@@ -55,7 +74,7 @@ export default {
     }
 
     if (url.pathname.endsWith(".md")) {
-      return withVary(await fetch(request), MARKDOWN_TYPE);
+      return markdownResponse(await fetch(request));
     }
 
     if (wantsMarkdown(request)) {
@@ -64,7 +83,7 @@ export default {
         const twin = new URL(url);
         twin.pathname = target;
         const response = await fetch(new Request(twin, request));
-        if (response.ok) return withVary(response, MARKDOWN_TYPE);
+        if (isMarkdownAsset(response) || response.status === 304) return markdownResponse(response);
       }
     }
 

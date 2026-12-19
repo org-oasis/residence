@@ -26,17 +26,19 @@ export function getCalendarStartMonth(today: Date): Date {
  * `from` clips the result to the visible history window. Past occupied dates
  * can still be displayed while remaining unavailable for selection.
  */
-export function expandBookingsToDates(bookings: Booking[], from?: Date): Date[] {
+export function expandBookingsToDates(bookings: Booking[], from?: Date, until?: Date): Date[] {
   const seen = new Set<string>();
   const out: Date[] = [];
   const floor = from ? startOfDay(from) : null;
+  const ceiling = until ? startOfDay(until) : null;
   for (const booking of bookings) {
-    const start = parseIsoDate(booking.start_date);
-    const end = parseIsoDate(booking.end_date);
+    const bookingStart = parseIsoDate(booking.start_date);
+    const bookingEnd = parseIsoDate(booking.end_date);
+    const start = floor && bookingStart < floor ? floor : bookingStart;
+    const end = ceiling && bookingEnd > ceiling ? ceiling : bookingEnd;
     const span = differenceInCalendarDays(end, start);
     for (let i = 0; i <= span; i += 1) {
       const day = addDays(start, i);
-      if (floor && day < floor) continue;
       const key = toIsoDate(day);
       if (seen.has(key)) continue;
       seen.add(key);
@@ -47,29 +49,17 @@ export function expandBookingsToDates(bookings: Booking[], from?: Date): Date[] 
 }
 
 export function findBookingForDate(date: Date, bookings: Booking[]): Booking | null {
-  const d = startOfDay(date).getTime();
-  for (const booking of bookings) {
-    const start = parseIsoDate(booking.start_date).getTime();
-    const end = parseIsoDate(booking.end_date).getTime();
-    if (d >= start && d <= end) return booking;
-  }
-  return null;
+  const day = toIsoDate(date);
+  return bookings.find((booking) => day >= booking.start_date && day <= booking.end_date) ?? null;
 }
 
-/**
- * Grouping fingerprint for a manually blocked run. The note itself never
- * reaches visitors, so blocks belonging to the same reservation are matched on
- * this instead. An empty note yields no key, so such blocks never merge.
- */
-export function manualGroupKey(apartmentId: string, note: string | null): string {
-  const normalised = (note ?? "").trim().toLowerCase();
-  if (!normalised) return "manual";
-  let hash = 0x811c9dc5;
-  for (const char of `${apartmentId}|${normalised}`) {
-    hash ^= char.codePointAt(0) ?? 0;
-    hash = Math.imul(hash, 0x01000193) >>> 0;
-  }
-  return `manual:${hash.toString(16).padStart(8, "0")}`;
+export function isManualBooking(booking: Booking): boolean {
+  return booking.source === "manual" || booking.source?.startsWith("manual:") === true;
+}
+
+export function isIsoDate(value: unknown): value is string {
+  return typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value)
+    && toIsoDate(parseIsoDate(value)) === value;
 }
 
 /**
@@ -105,21 +95,18 @@ export function groupBookingsIntoStays(bookings: Booking[]): BookingStay[] {
     .sort((a, b) => a.start.getTime() - b.start.getTime() || a.end.getTime() - b.end.getTime());
 
   const stays: BookingStay[] = [];
+  const latestByGroup = new Map<string, BookingStay>();
   for (const { booking, start, end } of sorted) {
-    const previous = stays[stays.length - 1];
-    const key = reservationKey(booking);
-    const previousKey = previous ? reservationKey(previous.bookings[0]) : null;
-    const joinsPrevious =
-      previous !== undefined &&
-      key !== null &&
-      key === previousKey &&
-      differenceInCalendarDays(start, previous.end) <= 1;
-
-    if (joinsPrevious) {
+    const source = reservationKey(booking);
+    const key = source && JSON.stringify([booking.apartment_id, source]);
+    const previous = key ? latestByGroup.get(key) : null;
+    if (previous && differenceInCalendarDays(start, previous.end) <= 1) {
       if (end > previous.end) previous.end = end;
       previous.bookings.push(booking);
     } else {
-      stays.push({ start, end, bookings: [booking] });
+      const stay = { start, end, bookings: [booking] };
+      stays.push(stay);
+      if (key) latestByGroup.set(key, stay);
     }
   }
   return stays;

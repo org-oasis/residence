@@ -1,219 +1,158 @@
-import { useEffect, useMemo, useState } from "react";
-import { DayPicker, type DayButtonProps } from "react-day-picker";
-import "react-day-picker/style.css";
-import { ar, enUS, fr } from "date-fns/locale";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { DayPicker, labelDayButton, labelGridcell, type DayPickerProps } from "@daypicker/react";
+import "@daypicker/react/style.css";
+import { ar, enUS, fr } from "@daypicker/react/locale";
 import { isSameDay, startOfDay } from "date-fns";
 import { useLanguage } from "@/contexts/LanguageContext";
-import type { Lang } from "@/lib/i18n";
+import { useLocalizedHref } from "@/lib/i18n";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
+import { Button } from "@/components/ui/button";
+import { calendarConfigured } from "@/services/supabase";
 import { useBookings } from "./calendar/useBookings";
 import { useAdminGate } from "./calendar/useAdminGate";
+import { CalendarSignIn } from "./calendar/CalendarSignIn";
 import {
   expandBookingsToDates,
   findBookingForDate,
   formatDateRange,
   getCalendarStartMonth,
   groupBookingsIntoStays,
+  isManualBooking,
   splitContiguousRuns,
   toIsoDate,
 } from "./calendar/utils";
 import type { Booking, BookingRange } from "./calendar/types";
 import { BookingDialog } from "./calendar/BookingDialog";
-import CustomDayButton from "./calendar/CustomDayButton";
+import CustomDayButton, { BookingDayContext } from "./calendar/CustomDayButton";
 import AdminPanel from "./calendar/AdminPanel";
 
 const localeMap = { fr, en: enUS, ar } as const;
+const localeCodeMap = { fr: "fr-FR", en: "en-US", ar: "ar-EG" } as const;
+const ownerDayComponents = { DayButton: CustomDayButton };
 
 interface CalendarAvailabilityProps {
   apartmentId: string;
   apartmentName?: string;
 }
 
-const LOCALE_CODE: Record<Lang, string> = {
-  fr: "fr-FR",
-  en: "en-US",
-  ar: "ar-EG",
-};
+type Dialog = { mode: "create"; runs: BookingRange[] } | { mode: "edit"; booking: Booking };
 
-export default function CalendarAvailability({
-  apartmentId,
-  apartmentName,
-}: CalendarAvailabilityProps) {
+export default function CalendarAvailability({ apartmentId, apartmentName }: CalendarAvailabilityProps) {
   const { language, t } = useLanguage();
+  const loc = useLocalizedHref();
   const isDesktop = useMediaQuery("(min-width: 768px)");
-  const isAdmin = useAdminGate();
+  const animate = useMediaQuery("(prefers-reduced-motion: no-preference)");
+  const access = useAdminGate();
+  const isAdmin = access.owner !== null;
 
-  // Every route is prerendered to static HTML, which would freeze "today" and
-  // the desktop month count at build time and mismatch on hydration. Bookings
-  // load in the browser anyway, so the grid is worth nothing until mounted.
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-
+  const [today, setToday] = useState(() => startOfDay(new Date()));
+  const [month, setMonth] = useState(today);
   const [selectedDates, setSelectedDates] = useState<Date[]>([]);
-  const [dialogMode, setDialogMode] = useState<null | "create" | "edit">(null);
-  const [editingBooking, setEditingBooking] = useState<Booking | null>(null);
-  const [pendingRuns, setPendingRuns] = useState<BookingRange[]>([]);
-  const [actionError, setActionError] = useState<string | null>(null);
+  const [dialog, setDialog] = useState<Dialog | null>(null);
+  const grid = useRef<HTMLDivElement>(null);
 
-  const {
-    bookings,
-    error: fetchError,
-    createBookingsFromRuns,
-    updateBookingNote,
-    deleteBooking,
-  } = useBookings(apartmentId, isAdmin);
-
-  const today = useMemo(() => startOfDay(new Date()), []);
-  const startMonth = useMemo(() => getCalendarStartMonth(today), [today]);
-  const maxDate = useMemo(() => {
-    const d = new Date();
-    return new Date(d.getFullYear() + 2, 11, 31);
+  useEffect(() => {
+    const update = () => {
+      const next = startOfDay(new Date());
+      setToday((previous) => isSameDay(previous, next) ? previous : next);
+    };
+    const timer = setInterval(update, 60_000);
+    document.addEventListener("visibilitychange", update);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", update);
+    };
   }, []);
 
+  useEffect(() => {
+    if (!isAdmin) {
+      setSelectedDates([]);
+      setDialog(null);
+    }
+  }, [isAdmin]);
+
+  const startMonth = useMemo(() => getCalendarStartMonth(today), [today]);
+  const maxDate = useMemo(() => new Date(today.getFullYear() + 2, 11, 31), [today]);
+  const todayIso = toIsoDate(today);
+  const { bookings, loading, error, refresh, createBookingsFromRuns, updateBookingNote, deleteBooking } = useBookings({
+    apartmentId,
+    owner: access.owner,
+    from: toIsoDate(startMonth),
+    through: toIsoDate(maxDate),
+    today: todayIso,
+  });
+
   const unavailableDates = useMemo(
-    () => expandBookingsToDates(bookings, startMonth),
-    [bookings, startMonth],
+    () => expandBookingsToDates(bookings, startMonth, maxDate),
+    [bookings, startMonth, maxDate],
   );
-
-  // Keep the existing edit list limited to current and upcoming reservations.
   const editableBookings = useMemo(
-    () => bookings.filter((booking) => booking.end_date >= toIsoDate(today)),
-    [bookings, today],
+    () => bookings.filter((booking) => isManualBooking(booking) && booking.end_date >= todayIso),
+    [bookings, todayIso],
+  );
+  const unavailableForOwner = useMemo(
+    () => isAdmin ? expandBookingsToDates(bookings.filter((booking) => !isManualBooking(booking)), startMonth, maxDate) : [],
+    [bookings, isAdmin, startMonth, maxDate],
   );
 
-  // One pill per reservation: rounded on the arrival day, rounded on the last
-  // night, so two guests following one another read as two stays while a run of
-  // blocked days reads as one. A stay beginning before the visible window keeps
-  // a square left edge rather than suggesting an arrival on the window's first day.
-  const shapeRuns = useMemo(
-    () =>
-      groupBookingsIntoStays(bookings)
-        .filter((stay) => stay.end >= startMonth)
-        .map((stay) => ({
-          start: stay.start < startMonth ? startMonth : stay.start,
-          end: stay.end,
-          startsBeforeWindow: stay.start < startMonth,
-        })),
-    [bookings, startMonth],
-  );
-
-  const isStandalone = (run: { start: Date; end: Date; startsBeforeWindow: boolean }) =>
-    !run.startsBeforeWindow && isSameDay(run.start, run.end);
-
-  const bookingStartDates = useMemo(
-    () =>
-      shapeRuns
-        .filter((run) => !run.startsBeforeWindow && !isSameDay(run.start, run.end))
-        .map((run) => run.start),
-    [shapeRuns],
-  );
-  const bookingEndDates = useMemo(
-    () => shapeRuns.filter((run) => !isStandalone(run)).map((run) => run.end),
-    [shapeRuns],
-  );
-  const bookingStandaloneDates = useMemo(
-    () => shapeRuns.filter(isStandalone).map((run) => run.start),
-    [shapeRuns],
-  );
-
-  const locale = localeMap[language];
-  const localeCode = LOCALE_CODE[language];
-
-  // Past days are always disabled. Public visitors also have all booked dates disabled.
-  const disabledDates = useMemo(() => {
-    const out: Array<Date | { before: Date }> = [{ before: today }];
-    if (!isAdmin) for (const d of unavailableDates) out.push(d);
-    return out;
-  }, [isAdmin, today, unavailableDates]);
-
-  const handleSelect = (dates: Date[] | undefined) => {
-    if (!isAdmin) return;
-    const next = (dates ?? []).filter((d) => d >= today && !findBookingForDate(d, bookings));
-    setSelectedDates(next);
-  };
-
-  const handleBookingClick = (date: Date) => {
-    if (!isAdmin || date < today) return;
-    const existing = findBookingForDate(date, bookings);
-    if (existing) {
-      setEditingBooking(existing);
-      setDialogMode("edit");
-    }
-  };
-
-  const openCreateDialog = () => {
-    if (selectedDates.length === 0) return;
-    setPendingRuns(splitContiguousRuns(selectedDates));
-    setDialogMode("create");
-  };
-
-  const summariseRuns = (runs: BookingRange[]): string =>
-    runs.map((run) => formatDateRange(run.start, run.end, localeCode)).join(" · ");
-
-  const handleSubmitDialog = async (note: string) => {
-    try {
-      setActionError(null);
-      if (dialogMode === "create") {
-        await createBookingsFromRuns(pendingRuns, note);
-        setSelectedDates([]);
-        setPendingRuns([]);
-      } else if (dialogMode === "edit" && editingBooking) {
-        await updateBookingNote(editingBooking.id, note);
+  // A stay overlapping the visible floor retains its square leading edge.
+  const modifiers = useMemo(() => {
+    const bookingStart: Date[] = [];
+    const bookingEnd: Date[] = [];
+    const bookingStandalone: Date[] = [];
+    for (const stay of groupBookingsIntoStays(bookings)) {
+      if (stay.end < startMonth || stay.start > maxDate) continue;
+      if (stay.start >= startMonth && stay.end <= maxDate && isSameDay(stay.start, stay.end)) {
+        bookingStandalone.push(stay.start);
+      } else {
+        if (stay.start >= startMonth) bookingStart.push(stay.start);
+        if (stay.end <= maxDate) bookingEnd.push(stay.end);
       }
-    } catch (err) {
-      setActionError(err instanceof Error ? err.message : String(err));
-      throw err;
     }
-  };
+    return { booked: unavailableDates, bookingStart, bookingEnd, bookingStandalone };
+  }, [bookings, maxDate, startMonth, unavailableDates]);
 
-  const handleDeleteDialog = async () => {
-    if (!editingBooking) return;
-    try {
-      setActionError(null);
-      await deleteBooking(editingBooking.id);
-    } catch (err) {
-      setActionError(err instanceof Error ? err.message : String(err));
-      throw err;
-    }
-  };
-
-  const closeDialog = () => {
-    setDialogMode(null);
-    setEditingBooking(null);
-    setPendingRuns([]);
-  };
-
-  const sharedDayPickerProps = {
-    disabled: disabledDates,
-    modifiers: {
-      booked: unavailableDates,
-      bookingStart: bookingStartDates,
-      bookingEnd: bookingEndDates,
-      bookingStandalone: bookingStandaloneDates,
+  const localeCode = localeCodeMap[language];
+  const locale = localeMap[language];
+  const labelBookedDay = (label: string, booked?: boolean) => booked ? `${label}, ${t.apartments.unavailable}` : label;
+  const labels: DayPickerProps["labels"] = {
+    labelDayButton: (...args) => {
+      const localized = locale.labels?.labelDayButton;
+      return labelBookedDay((typeof localized === "function" ? localized : labelDayButton)(...args), args[1].booked);
     },
+    labelGridcell: (...args) => {
+      const localized = locale.labels?.labelGridcell;
+      return labelBookedDay((typeof localized === "function" ? localized : labelGridcell)(...args), args[1]?.booked);
+    },
+  };
+  const selectableDates = selectedDates.filter((day) => day >= today && !findBookingForDate(day, bookings));
+  const handleBookingClick = (day: Date) => {
+    if (day < today) return;
+    const booking = findBookingForDate(day, bookings);
+    if (booking && isManualBooking(booking)) setDialog({ mode: "edit", booking });
+  };
+
+  const sharedProps = {
+    disabled: [{ before: today }, ...(isAdmin ? unavailableForOwner : unavailableDates)],
+    modifiers,
     modifiersClassNames: {
       booked: isAdmin ? "rdp-booked-admin" : "rdp-booked-public",
       bookingStart: "rdp-booking-start",
       bookingEnd: "rdp-booking-end",
       bookingStandalone: "rdp-booking-standalone",
     },
-    components: {
-      DayButton: (props: DayButtonProps) => (
-        <CustomDayButton
-          {...props}
-          isAdmin={isAdmin}
-          bookings={bookings}
-          onBookingClick={handleBookingClick}
-        />
-      ),
-    },
     locale,
+    labels,
+    dir: language === "ar" ? "rtl" as const : "ltr" as const,
     weekStartsOn: 1 as const,
+    today,
+    month: month < startMonth ? startMonth : month,
+    onMonthChange: setMonth,
     startMonth,
     endMonth: maxDate,
     showOutsideDays: false,
     fixedWeeks: true,
-    animate: true,
+    animate,
     navLayout: "around" as const,
     captionLayout: "label" as const,
     numberOfMonths: isDesktop ? 3 : 1,
@@ -221,60 +160,68 @@ export default function CalendarAvailability({
   };
 
   return (
-    <div className="flex flex-col items-center w-full">
+    <div className="flex w-full flex-col items-center">
       {apartmentName && (
-        <div className="text-center mb-4">
-          <span className="bg-secondary text-secondary-foreground font-semibold text-sm sm:text-base px-3 sm:px-4 py-1.5 sm:py-2 rounded-full shadow-xs border border-secondary/20">
+        <div className="mb-4 text-center">
+          <span className="rounded-full border border-secondary/20 bg-secondary px-3 py-1.5 text-sm font-semibold text-secondary-foreground shadow-xs sm:px-4 sm:py-2 sm:text-base">
             {apartmentName}
           </span>
         </div>
       )}
 
-      {fetchError && <div className="text-xs text-red-600 mb-2">{fetchError}</div>}
-
-      <div className="rdp-shell mx-auto" dir={language === "ar" ? "rtl" : "ltr"}>
-        {!mounted ? (
-          <div className="py-10 text-center text-sm text-muted-foreground">
-            {t.apartments.loadingCalendar}
+      <div ref={grid} tabIndex={-1} className="rdp-shell mx-auto" dir={language === "ar" ? "rtl" : "ltr"}>
+        {loading ? (
+          <p role="status" className="py-10 text-center text-sm text-muted-foreground">{t.apartments.loadingCalendar}</p>
+        ) : error ? (
+          <div className="space-y-3 py-10 text-center">
+            <p role="alert"><a className="text-link underline" href={loc("/contact")}>{t.apartments.calendarLoadError}</a></p>
+            {calendarConfigured && <Button type="button" variant="outline" onClick={() => {
+              grid.current?.focus({ preventScroll: true });
+              refresh();
+            }}>{t.apartments.calendar.retry}</Button>}
           </div>
         ) : isAdmin ? (
-          <DayPicker
-            mode="multiple"
-            required={false}
-            selected={selectedDates}
-            onSelect={handleSelect}
-            {...sharedDayPickerProps}
-          />
+          <BookingDayContext.Provider value={{ bookings, onBookingClick: handleBookingClick }}>
+            <DayPicker mode="multiple" selected={selectableDates} onSelect={(dates) => setSelectedDates(dates ?? [])}
+              components={ownerDayComponents} {...sharedProps} />
+          </BookingDayContext.Provider>
         ) : (
-          <DayPicker {...sharedDayPickerProps} />
+          <DayPicker {...sharedProps} />
         )}
       </div>
 
-      {isAdmin && (
+      {isAdmin && !loading && !error && (
         <AdminPanel
           bookings={editableBookings}
-          selectedDates={selectedDates}
-          actionError={actionError}
+          selectedDates={selectableDates}
           localeCode={localeCode}
           onClearSelection={() => setSelectedDates([])}
-          onCreateBooking={openCreateDialog}
-          onEditBooking={(b) => {
-            setEditingBooking(b);
-            setDialogMode("edit");
-          }}
+          onCreateBooking={() => setDialog({ mode: "create", runs: splitContiguousRuns(selectableDates) })}
+          onEditBooking={(booking) => setDialog({ mode: "edit", booking })}
         />
       )}
 
-      <BookingDialog
-        open={dialogMode !== null}
-        mode={dialogMode ?? "create"}
-        booking={editingBooking}
-        rangeSummary={summariseRuns(pendingRuns)}
-        onClose={closeDialog}
-        onSubmit={handleSubmitDialog}
-        onDelete={dialogMode === "edit" && editingBooking ? handleDeleteDialog : undefined}
-      />
+      {isAdmin && dialog && (
+        <BookingDialog
+          open
+          mode={dialog.mode}
+          booking={dialog.mode === "edit" ? dialog.booking : null}
+          rangeSummary={dialog.mode === "create" ? dialog.runs.map((run) => formatDateRange(run.start, run.end, localeCode)).join(" · ") : undefined}
+          onClose={() => setDialog(null)}
+          onSubmit={async (note) => {
+            if (dialog.mode === "edit") {
+              await updateBookingNote(dialog.booking.id, note);
+            } else {
+              await createBookingsFromRuns(dialog.runs, note);
+              setSelectedDates([]);
+            }
+          }}
+          onDelete={dialog.mode === "edit" && dialog.booking.start_date >= todayIso
+            ? () => deleteBooking(dialog.booking.id) : undefined}
+        />
+      )}
 
+      {calendarConfigured && <CalendarSignIn access={access} />}
     </div>
   );
 }

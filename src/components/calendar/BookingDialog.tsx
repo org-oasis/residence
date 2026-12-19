@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -27,13 +27,10 @@ export function BookingDialog({
   onDelete,
 }: BookingDialogProps) {
   const { t, language } = useLanguage();
-  const [note, setNote] = useState<string>("");
-  const [busy, setBusy] = useState<boolean>(false);
-
-  useEffect(() => {
-    if (!open) return;
-    setNote(mode === "edit" ? booking?.note ?? "" : "");
-  }, [open, mode, booking]);
+  const [note, setNote] = useState(booking?.note ?? "");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<"saveFailed" | "deleteFailed" | null>(null);
+  const submitting = useRef(false);
 
   const localeCode = language === "fr" ? "fr-FR" : language === "ar" ? "ar-EG" : "en-US";
   const displayedRange =
@@ -41,37 +38,35 @@ export function BookingDialog({
       ? formatBookingRange(booking, localeCode)
       : rangeSummary ?? "";
 
-  const handleSave = async () => {
+  const submit = async (operation: () => Promise<void>, failure: NonNullable<typeof error>) => {
+    if (submitting.current) return;
+    submitting.current = true;
     setBusy(true);
+    setError(null);
     try {
-      await onSubmit(note);
+      await operation();
       onClose();
+    } catch {
+      setError(failure);
     } finally {
+      submitting.current = false;
       setBusy(false);
     }
   };
 
-  const handleDelete = async () => {
-    if (!onDelete) return;
-    const ok = typeof window !== "undefined" ? window.confirm(t.apartments.calendar.deleteConfirm) : true;
-    if (!ok) return;
-    setBusy(true);
-    try {
-      await onDelete();
-      onClose();
-    } finally {
-      setBusy(false);
-    }
+  const handleDelete = () => {
+    if (!onDelete || submitting.current || !window.confirm(t.apartments.calendar.deleteConfirm)) return;
+    void submit(onDelete, "deleteFailed");
   };
 
   return (
-    <Dialog open={open} onOpenChange={(next) => (next ? null : onClose())}>
+    <Dialog open={open} onOpenChange={(next) => { if (!next && !submitting.current) onClose(); }}>
       <DialogContent className="max-w-md">
         <DialogHeader>
           <DialogTitle>
             {mode === "edit" ? t.apartments.calendar.editBooking : t.apartments.calendar.addBooking}
           </DialogTitle>
-          {displayedRange && <DialogDescription>{displayedRange}</DialogDescription>}
+          <DialogDescription>{displayedRange}</DialogDescription>
         </DialogHeader>
         <div className="space-y-2">
           <label htmlFor="booking-note" className="text-sm font-medium">
@@ -90,6 +85,7 @@ export function BookingDialog({
             {t.apartments.calendar.noteHelp}
           </p>
         </div>
+        {error && <p role="alert" className="text-sm text-destructive">{t.apartments.calendar[error]}</p>}
         <DialogFooter className="flex-row justify-between sm:justify-between gap-2">
           <div>
             {mode === "edit" && onDelete && (
@@ -102,7 +98,7 @@ export function BookingDialog({
             <Button variant="outline" onClick={onClose} disabled={busy}>
               {t.apartments.calendar.cancel}
             </Button>
-            <Button onClick={handleSave} disabled={busy}>
+            <Button onClick={() => { void submit(() => onSubmit(note), "saveFailed"); }} disabled={busy}>
               {t.apartments.calendar.save}
             </Button>
           </div>

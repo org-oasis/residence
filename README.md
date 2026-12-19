@@ -1,124 +1,64 @@
 # Résidence Oasis
 
-Beachfront-apartment rental site for Résidence Oasis (Filfila, Skikda, Algérie). Static-rendered multilingual (fr / en / ar) SPA with per-apartment landing pages, full SEO (meta, OG, JSON-LD, hreflang, sitemap), and built-in prerendering.
+Résidence Oasis offers seven apartments near the beach in Filfila, Skikda. The site is prerendered in French, English, and Arabic. [Visit Résidence Oasis](https://residence-oasis.com/).
 
-Live: https://residence-oasis.com
+## Local development
 
-## Stack
+Use Node.js 24 and the Bun version declared in `package.json`. `bun.lock` records the exact dependencies.
 
-- **Bun** — package manager + runtime. `bun.lockb` is the source of truth. **Do not use `npm install`.**
-- **Vite 7** + **React 19** + **TypeScript 5**
-- **React Router 7** (framework mode, `ssr: false` + full-route prerender)
-- **Tailwind CSS 4** (CSS-first config via `@theme`, no `tailwind.config.ts`)
-- **shadcn/ui** (Radix primitives)
-- **Supabase** (availability calendar data)
-- **Satori + @resvg/resvg-js** — OG image generation at build time
-
-## Prerequisites
-
-- [Bun](https://bun.sh) ≥ 1.3 (`curl -fsSL https://bun.sh/install | bash`)
-- Node.js ≥ 20 (for the Satori OG script)
-
-> **Why not npm/pnpm/yarn?** The repo only ships `bun.lockb`. Running `npm i` or `yarn` will fail with peer-dependency conflicts (e.g. `ERESOLVE` on `react-router`) because they regenerate their own lockfile against the loose `^` ranges and pick up stale transitive versions. If you *must* use npm, delete `package-lock.json` first and pass `--legacy-peer-deps`, but the supported path is Bun.
-
-## Environment
-
-Copy `.env.example` → `.env` and fill in:
-
-```
-VITE_SUPABASE_URL=...
-VITE_SUPABASE_ANON_KEY=...
+```bash
+bun install --frozen-lockfile
+cp .env.example .env.local
+bun run dev
 ```
 
-Without these, the availability calendar on apartment detail pages stays disabled but the rest of the site works.
-
-## Commands
+The dev server listens on `http://127.0.0.1:5173`. To enable availability, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` to the public project URL and publishable key. Both can stay empty to browse the site without a calendar connection. A `VITE_` variable is part of the browser build, so keep service credentials in the sync workflow's secrets.
 
 | Command | What it does |
 |---|---|
-| `bun install` | Install dependencies |
-| `bun run dev` | Start the React Router dev server at `http://localhost:5173` |
-| `bun run build` | Generate OG images (prebuild) → prerender every route to static HTML under `build/client/` |
-| `bun run og` | Regenerate OG social-preview PNGs only |
-| `bun run blog:gen` | Regenerate `src/lib/blog-data.generated.ts` + `src/lib/blog-content/` from `src/content/blog/` (both gitignored) |
-| `bun run images:gen` | Regenerate the responsive image variants |
-| `bun run typecheck` | `tsc --noEmit` on the app project |
-| `bun run lint` | ESLint on `src/**/*.{ts,tsx}` |
-| `bun test` | Bun test suites under `tests/` (calendar, pricing, SEO/JSON-LD, blog facts) |
-| `bun run check` | Typecheck + lint + tests in one go — same gate the CI runs before deploying |
-| `bun run preview` | Serve the built `build/client/` with `vite preview` |
+| `bun run generate` | Generate blog data, social cards, responsive images, sitemap and crawler files. |
+| `bun run check` | Generate build inputs, then run TypeScript, Oxlint and unit tests. |
+| `bun run test:coverage` | Run unit and integration tests with coverage. |
+| `bun run build` | Generate inputs, prerender the site and finish the static assets in `build/client/`. |
+| `bun run preview` | Preview the built site locally. |
+| `bun run audit` | Check the locked dependencies against advisory data. |
 
-`bun run check` regenerates the blog data first (via its `precheck` hook), so it works
-from a clean checkout. Run it before pushing: the deploy workflow runs the same three
-steps and refuses to publish if any of them fails.
+Oxlint enforces correctness rules, hook dependencies and accessibility checks. The configuration omits React Compiler diagnostics for render purity and effect state updates because the project does not use React Compiler. It allows semantic roles where appropriate instead of enforcing the syntax preference for particular tags.
 
-## Invariants
+The coverage command reports line and function coverage for the modules loaded by the unit and integration suite. Bun's summary averages the reported percentages across those files. Browser tests separately exercise navigation, calendar permissions, and recovery from failed requests.
 
-Two rules keep the static build honest — break either and the site ships wrong pages:
+The browser suite uses the production build and intercepts calendar and authentication requests. To run it without connecting a Supabase project, build with the same synthetic settings as pull request CI.
 
-- **Every new route must be added to the prerender list in `react-router.config.ts`.**
-  The app is `ssr: false` + full prerender on GitHub Pages: a route missing from
-  `prerender()` produces no HTML file and 404s in production, even though it works
-  in `bun run dev`.
-- **`src/data/pricing.ts` is the single source of truth for prices and capacities.**
-  Apartment cards, detail pages, the price filter bounds, the JSON-LD offers and the
-  generated blog price tables all derive from it. Never hardcode a rate elsewhere;
-  edit the grid there and rerun `bun run blog:gen`.
-
-## Routes
-
-All content lives under a locale prefix. `/` redirects to `/fr`.
-
-- `/fr`, `/en`, `/ar`
-- `/{lang}/apartments`
-- `/{lang}/apartments/{slug}` — 7 units (see `src/data/appData.ts`)
-- `/{lang}/gallery`
-- `/{lang}/contact`
-
-Build produces 34 static HTML files (1 root redirect + 3 locales × 11 pages) plus `sitemap.xml` (33 unique URLs) and `robots.txt`.
-
-## Project structure
-
-```
-src/
-├── root.tsx              # RR7 document shell (<html>, <head>, <Meta/>, <Scripts/>)
-├── routes.ts             # RR7 RouteConfig (nested under :lang)
-├── routes/
-│   ├── lang-layout.tsx   # Validates :lang param, renders <Outlet/>
-│   └── root-redirect.tsx # / → /fr (meta-refresh + JS fallback)
-├── pages/                # Index, Apartments, ApartmentDetail, Gallery, Contact, NotFound
-├── components/           # Navbar, Footer, HeroSection, ApartmentCard, ui/* (shadcn)
-├── contexts/
-│   └── LanguageContext.tsx # URL-driven hook (reads :lang param, no Provider state)
-├── lib/
-│   ├── i18n.ts           # LOCALES, useLang, useLocalizedHref, useSwitchLanguage
-│   ├── seo.ts            # buildMeta() → title, description, canonical, OG, Twitter, hreflang
-│   └── jsonld.ts         # LodgingBusiness, Apartment+Offer, BreadcrumbList, FAQPage builders
-├── locales/              # fr.ts, en.ts, ar.ts
-├── data/appData.ts       # Apartments, contact info, site config
-└── index.css             # Tailwind 4 @import + @theme + @plugin directives
-
-react-router.config.ts    # ssr: false, prerender: all locale × route combos
-vite.config.ts            # reactRouter() + tailwindcss() + Sitemap() plugins
-scripts/generate-og.mjs   # Satori → 1200×630 PNG OG cards (runs on prebuild)
+```bash
+VITE_SUPABASE_URL=https://residence-calendar.example.test \
+VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_test_fixture \
+  bun run build
+bun run playwright install chromium
+bun run test:e2e
 ```
 
-## SEO
+## Routes and content
 
-Every prerendered page emits:
+The root page leads to `/fr/`. The `/fr/`, `/en/`, and `/ar/` sites each include apartment listings and details, a gallery, contact and house rules, legal pages, and a paginated blog. Every public page receives localized metadata, a canonical URL, reciprocal language alternates and an appropriate share image. Articles are rendered from `src/content/blog/`. A sitemap and Markdown copies are generated during the build.
 
-- Unique `<title>` and `<meta name="description">` (per locale, per page)
-- `<link rel="canonical">`
-- `<link rel="alternate" hrefLang>` × 4 (fr, en, ar, x-default)
-- Full Open Graph + Twitter Card set
-- JSON-LD: `LodgingBusiness` on home, `BreadcrumbList` on interior, `FAQPage` on `/contact`, `Apartment` + two `Offer` nodes (EUR + DZD) on each apartment detail
+- Add each new public route to `react-router.config.ts` so it is included in the static build. Update the sitemap generator when adding a new page type.
+- Edit rates and capacities in `src/data/pricing.ts`. The apartment pages, price filters, structured data and generated blog tables use that data.
+- `src/lib/seo.ts` and `src/lib/jsonld.ts` contain shared metadata and structured data. `scripts/generate-sitemap.mjs` and `scripts/generate-markdown.mjs` handle the corresponding static files.
 
-Sitemap is generated by `vite-plugin-sitemap` at `build/client/sitemap.xml`.
+## Availability and Airbnb sync
 
-## Deployment
+Each apartment calendar displays the current month, future availability, and the previous three complete calendar months of saved reservations. Use **Manage calendar** to request a sign-in code for the authorized owner account. Supabase verifies the code, and its booking policies check owner access through `calendar_is_admin()`. The public calendar uses a separate read-only connection.
 
-Deploy `build/client/` as a static site. `_redirects` and `_headers` are included for Netlify / Cloudflare Pages. For true 404 status on unknown paths, configure the host — the SPA fallback currently returns 200.
+The [Airbnb sync workflow](.github/workflows/sync-airbnb.yml) uses server-side credentials and the configured feed for each apartment. It checks the feed before reconciling changes, preserves past and started reservations, and leaves manual blocks alone. If an empty feed would clear saved future reservations, the job fails and keeps those rows. Review that apartment's feed and the failed job before making any manual correction. For local investigation, the fixture tests exercise the reconciliation without accessing a real database.
+
+## Deployment and rollback
+
+The [pull request workflow](.github/workflows/quality.yml) installs locked dependencies, audits them, generates the build inputs once, and runs type checking, lint, test coverage and Chromium checks. It uses synthetic calendar settings. The [deployment workflow](.github/workflows/deploy.yml) runs the same checks on `main` with the public production calendar settings and uploads the tested `build/client/` directory to GitHub Pages. Configure the existing `github-pages` environment with `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
+
+After deployment, verify the production homepage, an apartment's availability, a blog link, and the sitemap. To roll back a release, revert the site change on `main` and let the deployment workflow publish again. Check the deployed commit and the same public pages after the rollback.
+
+The Cloudflare [Markdown worker](infra/cloudflare-markdown-worker.js) is deployed separately through `infra/wrangler.toml`. Direct `.md` URLs are available on GitHub Pages. GitHub Pages does not apply `public/_headers`; configure any production header or cache changes at the serving layer and verify the actual response.
 
 ## License
 
-Private — © Résidence Oasis.
+Private. © Résidence Oasis.

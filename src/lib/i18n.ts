@@ -2,9 +2,9 @@ import { useLocation, useNavigate, useParams } from "react-router";
 import { en } from "@/locales/en";
 import { fr } from "@/locales/fr";
 import { ar } from "@/locales/ar";
+import { LOCALES, type Lang } from "./locales";
 
-export const LOCALES = ["fr", "en", "ar"] as const;
-export type Lang = (typeof LOCALES)[number];
+export { LOCALES, type Lang };
 export const DEFAULT_LANG: Lang = "fr";
 
 const dicts = { fr, en, ar } as const;

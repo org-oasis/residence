@@ -1,49 +1,46 @@
-import { useState, useEffect } from "react";
+import { useSyncExternalStore } from "react";
+import { Link, useLocation } from "react-router";
 import { useLanguage } from "@/contexts/LanguageContext";
 import type { Lang } from "@/lib/i18n";
 
 interface Language {
   code: Lang;
   name: string;
-  flag: string;
+  label: string;
 }
 
 const languages: Language[] = [
-  { code: "fr", name: "Français", flag: "🇫🇷" },
-  { code: "en", name: "English", flag: "🇬🇧" },
-  { code: "ar", name: "العربية", flag: "🇩🇿" },
+  { code: "fr", name: "Français", label: "FR" },
+  { code: "en", name: "English", label: "EN" },
+  { code: "ar", name: "العربية", label: "عربي" },
 ];
 
+const subscribe = () => () => {};
+const getClientSnapshot = () => true;
+const getServerSnapshot = () => false;
+
 export default function LanguageSelector() {
-  const { language, setLanguage } = useLanguage();
-  const [mounted, setMounted] = useState(false);
-
-  // Hydration guard: avoid mismatched render between SSG and client.
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  const handleLanguageChange = (langCode: Lang) => {
-    setLanguage(langCode);
-  };
-
-  if (!mounted) {
-    return null;
-  }
+  const { language } = useLanguage();
+  const { pathname, search, hash } = useLocation();
+  const path = pathname.replace(/^\/(fr|en|ar)(\/|$)/, "/");
+  // Static HTML has no request query or fragment. Match its links during
+  // hydration, then preserve both parts of the visitor's actual URL.
+  const hydrated = useSyncExternalStore(subscribe, getClientSnapshot, getServerSnapshot);
+  const suffix = hydrated ? search + hash : "";
 
   return (
-    <div className="flex items-center space-x-2">
+    <div className="language-links">
       {languages.map((lang) => (
-        <button
+        <Link
           key={lang.code}
-          onClick={() => handleLanguageChange(lang.code)}
-          className={`text-2xl transition-all duration-200 hover:scale-110 ${
-            language === lang.code ? 'opacity-100' : 'opacity-60 hover:opacity-80'
-          }`}
-          aria-label={`Switch to ${lang.name}`}
+          to={`/${lang.code}${path}${suffix}`}
+          lang={lang.code}
+          hrefLang={lang.code}
+          aria-label={`${lang.label} — ${lang.name}`}
+          aria-current={language === lang.code ? "page" : undefined}
         >
-          {lang.flag}
-        </button>
+          {lang.label}
+        </Link>
       ))}
     </div>
   );

@@ -1,25 +1,45 @@
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import { reactRouter } from "@react-router/dev/vite";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
+import { validateClientEnv } from "./scripts/client-env.ts";
 
 // Sitemap and robots.txt are generated in the prebuild step by
 // scripts/generate-sitemap.mjs, which writes into public/ and is then
 // copied into build/client/ by Vite's static asset handling. This replaces
-// vite-plugin-sitemap, whose closeBundle hook fired before react-router v7
+// vite-plugin-sitemap, whose closeBundle hook fired before React Router
 // created build/client/ and so crashed the build with ENOENT.
 
-// https://vitejs.dev/config/
-export default defineConfig(() => ({
-  base: "/",
-  server: {
-    host: "::",
-    port: 5173,
-  },
-  plugins: [tailwindcss(), reactRouter()],
-  resolve: {
-    alias: {
-      "@": path.resolve(__dirname, "./src"),
+// https://vite.dev/config/
+export default defineConfig(({ mode }) => {
+  validateClientEnv(loadEnv(mode, process.cwd(), "VITE_"));
+  return {
+    base: "/",
+    server: {
+      host: "127.0.0.1",
+      port: 5173,
+      watch: { ignored: [path.resolve(import.meta.dirname, "build")] },
     },
-  },
-}));
+    // Discovering the deferred calendar dependencies on first use reloads the
+    // page in a cold dev session. Prebundle them along with shared UI imports.
+    optimizeDeps: {
+      include: [
+        "@daypicker/react",
+        "@daypicker/react/locale",
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-slot",
+        "@supabase/supabase-js",
+        "class-variance-authority",
+        "clsx",
+        "date-fns",
+        "tailwind-merge",
+      ],
+    },
+    plugins: [tailwindcss(), reactRouter()],
+    resolve: {
+      alias: {
+        "@": path.resolve(import.meta.dirname, "./src"),
+      },
+    },
+  };
+});

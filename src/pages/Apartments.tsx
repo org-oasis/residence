@@ -85,7 +85,7 @@ export default function Apartments() {
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
 
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           title={t.apartments.title}
           lead={t.apartments.subtitle}

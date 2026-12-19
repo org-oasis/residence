@@ -1,11 +1,12 @@
-import { Navigate, Outlet, useParams } from "react-router";
-import { isLang } from "@/lib/i18n";
+import { Outlet, useParams } from "react-router";
+import { DEFAULT_LANG, isLang } from "@/lib/i18n";
 import BookingBar from "@/components/kit/BookingBar";
+import RouteFailurePage from "@/components/RouteFailurePage";
 
 export default function LangLayout() {
   const { lang } = useParams<{ lang?: string }>();
   if (!isLang(lang)) {
-    return <Navigate to="/fr/" replace />;
+    return <RouteFailurePage language={DEFAULT_LANG} alternateLanguages />;
   }
   // Inter-route animations are handled by the browser View Transitions API:
   // every <Link> in this layout opts in via the `viewTransition` prop.

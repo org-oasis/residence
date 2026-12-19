@@ -1,5 +1,4 @@
 import { useEffect, useRef, type CSSProperties } from "react";
-import { inView } from "motion";
 import { ArrowRight, Clock, MapPin } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { contactInfo, googleMapsUrl } from "@/data/appData";
@@ -20,60 +19,29 @@ function rulerPosition(km: number): number {
 
 /**
  * Filfila on a ruler: the residence at the top, the beach, Skikda and
- * Constantine below at their distances. When the ruler first comes into view
- * anime.js (loaded only then) draws the line down and drops each stop as the
- * line reaches it. Without script or under reduced motion it is simply drawn.
+ * Constantine below at their distances. CSS draws the ruler once it enters
+ * view. The complete ruler is also in the page before hydration.
  */
 export default function HomeWhere() {
   const { t } = useLanguage();
   const w = t.landing.where;
-  const rulerRef = useRef<HTMLDivElement>(null);
+  const rulerRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const ruler = rulerRef.current;
-    if (!ruler) return;
-    if (!window.matchMedia("(prefers-reduced-motion: no-preference)").matches) return;
+    if (!ruler || typeof IntersectionObserver === "undefined") return;
+    const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+    if (!motion.matches) return;
 
-    const line = ruler.querySelector<SVGPathElement>(".ruler__line");
-    const dots = Array.from(ruler.querySelectorAll<SVGCircleElement>(".ruler__dot"));
-    const stops = Array.from(ruler.querySelectorAll<HTMLElement>(".ruler__stop"));
-    if (!line) return;
-
-    // Only hide what is still below the fold: a reader already looking at
-    // the ruler during hydration keeps it as it is.
-    const box = ruler.getBoundingClientRect();
-    if (box.top < window.innerHeight) return;
-    line.style.opacity = "0";
-    for (const el of [...dots, ...stops]) el.style.opacity = "0";
-
-    let cancelled = false;
-    let reveal: (() => void) | undefined;
-    const stopWatching = inView(
-      ruler,
-      () => {
-        stopWatching();
-        void import("./drawRuler").then(({ drawRuler }) => {
-          if (cancelled) return;
-          line.style.opacity = "";
-          reveal = drawRuler({
-            line,
-            dots,
-            stops,
-            positions: STOP_KM.map(rulerPosition),
-            rtl: Boolean(ruler.closest("[dir='rtl']")),
-          });
-        });
-      },
-      { amount: 0.4 },
-    );
-
-    return () => {
-      cancelled = true;
-      stopWatching();
-      reveal?.();
-      line.style.opacity = "";
-      for (const el of [...dots, ...stops]) el.style.opacity = "";
-    };
+    // Keep the ruler steady when a reader reaches it before hydration.
+    if (ruler.getBoundingClientRect().top < window.innerHeight) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.intersectionRatio < 0.15) return;
+      observer.disconnect();
+      if (motion.matches) ruler.dataset.draw = "";
+    }, { threshold: 0.15 });
+    observer.observe(ruler);
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -119,7 +87,7 @@ export default function HomeWhere() {
 
         <figure ref={rulerRef} className="ruler" aria-label={w.rulerLabel}>
           <svg viewBox={`0 0 24 ${RULER_UNITS}`} aria-hidden="true" focusable="false">
-            <path className="ruler__line" d={`M12 0 V${RULER_UNITS}`} />
+            <path className="ruler__line" d={`M12 0 V${RULER_UNITS}`} pathLength={1} />
             {STOP_KM.map((km, i) => (
               <circle
                 key={km}
@@ -127,6 +95,7 @@ export default function HomeWhere() {
                 cx={12}
                 cy={rulerPosition(km) * RULER_UNITS}
                 r={i === 0 ? 9 : 7}
+                style={{ "--p": rulerPosition(km) } as CSSProperties}
               />
             ))}
           </svg>

@@ -2,12 +2,13 @@ import { useState, type CSSProperties } from "react";
 import { Link } from "react-router";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import FullscreenImageViewer from "@/components/FullscreenImageViewer";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, galleryImages } from "@/data/appData";
 import PageHero from "@/components/kit/PageHero";
-import { fill } from "@/components/home/format";
+import DeferredImageViewer from "@/components/kit/DeferredImageViewer";
+import ResponsivePhoto from "@/components/kit/ResponsivePhoto";
+import { fill, formatNumber } from "@/components/home/format";
 import { useGalleryFilters, type GalleryImage } from "@/hooks/useGalleryFilters";
 import { nameOf } from "@/components/kit/apartment";
 import type { MetaFunction } from "react-router";
@@ -38,17 +39,20 @@ const CATEGORIES = ["all", "exterior", "apartments", "proximity"] as const;
 const HERO_PHOTO = "/assets/COMMON/05.avif";
 
 export default function Gallery() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const { activeCategory, activeApartment, filteredImages, setCategory, setApartment } =
     useGalleryFilters();
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const [lightbox, setLightbox] = useState<{ index: number; opener: HTMLButtonElement } | null>(null);
 
   // Apartment photographs carry no alt text in the data: name them after
   // their apartment and their place in the list, so every button says what it opens.
   const labelOf = (image: GalleryImage, index: number): string => {
     if (image.alt) return image.alt;
-    const photo = fill(t.kit.detail.photo, { i: index + 1, n: filteredImages.length });
+    const photo = fill(t.kit.detail.photo, {
+      i: formatNumber(language, index + 1),
+      n: formatNumber(language, filteredImages.length),
+    });
     const apartment = "apartment" in image ? allApartments.find((a) => a.id === image.apartment) : undefined;
     return apartment ? `${nameOf(t, apartment)}, ${photo}` : photo;
   };
@@ -60,11 +64,20 @@ export default function Gallery() {
     return t.gallery.filters.proximity;
   };
 
+  const selectCategory = (category: string) => {
+    setLightbox(null);
+    setCategory(category);
+  };
+  const selectApartment = (id: string) => {
+    setLightbox(null);
+    setApartment(id);
+  };
+
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
 
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           title={t.gallery.title}
           lead={t.gallery.subtitle}
@@ -85,7 +98,8 @@ export default function Gallery() {
                 <button
                   key={category}
                   type="button"
-                  onClick={() => setCategory(category)}
+                  onClick={() => selectCategory(category)}
+                  aria-pressed={activeCategory === category}
                   className={cn(
                     "px-6 py-2 rounded-full transition-all border",
                     activeCategory === category
@@ -102,7 +116,8 @@ export default function Gallery() {
               <div className="flex flex-wrap justify-center gap-2 mb-8 animate-fade-in">
                 <button
                   type="button"
-                  onClick={() => setApartment("all")}
+                  onClick={() => selectApartment("all")}
+                  aria-pressed={activeApartment === null || activeApartment === "all"}
                   className={cn(
                     "px-4 py-2 rounded-full transition-all text-sm border",
                     activeApartment === null || activeApartment === "all"
@@ -116,7 +131,8 @@ export default function Gallery() {
                   <button
                     key={apartment.id}
                     type="button"
-                    onClick={() => setApartment(apartment.id)}
+                    onClick={() => selectApartment(apartment.id)}
+                    aria-pressed={activeApartment === apartment.id}
                     className={cn(
                       "px-4 py-2 rounded-full transition-all text-sm border",
                       activeApartment === apartment.id
@@ -134,25 +150,26 @@ export default function Gallery() {
             <ul className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4 rv-stagger">
               {filteredImages.map((image, index) => (
                 <li key={image.id} style={{ "--i": index % 4 } as CSSProperties}>
-                <button
-                  type="button"
-                  className="relative block w-full overflow-hidden rounded-2xl aspect-4/3 cursor-zoom-in group text-start"
-                  onClick={() => setLightboxIndex(index)}
-                  aria-label={labelOf(image, index)}
-                >
-                  <img
-                    src={image.src}
-                    srcSet={`${image.src.replace(/\.avif$/, "-480w.avif")} 480w, ${image.src.replace(/\.avif$/, "-768w.avif")} 768w, ${image.src} 1000w`}
-                    sizes="(min-width: 64rem) 25vw, (min-width: 48rem) 33vw, 50vw"
-                    alt={labelOf(image, index)}
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                  />
-                  <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-                    <p className="text-white">{image.alt}</p>
-                  </div>
-                </button>
+                  <button
+                    type="button"
+                    className="relative block w-full overflow-hidden rounded-2xl aspect-4/3 cursor-zoom-in group text-start"
+                    onClick={(event) => setLightbox({ index, opener: event.currentTarget })}
+                    aria-haspopup="dialog"
+                  >
+                    <ResponsivePhoto
+                      src={image.src}
+                      sizes="(min-width: 64rem) 25vw, (min-width: 48rem) 33vw, 50vw"
+                      alt={labelOf(image, index)}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    />
+                    <div
+                      aria-hidden="true"
+                      className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 flex items-end p-4"
+                    >
+                      <p className="text-white">{image.alt}</p>
+                    </div>
+                  </button>
                 </li>
               ))}
             </ul>
@@ -160,13 +177,15 @@ export default function Gallery() {
         </section>
 
         {/* Lightbox — shared component handles keyboard, touch, navigation. */}
-        {lightboxIndex !== null && (
-          <FullscreenImageViewer
+        {lightbox && (
+          <DeferredImageViewer
             images={filteredImages.map((img) => img.src)}
-            alt={filteredImages[lightboxIndex] ? labelOf(filteredImages[lightboxIndex], lightboxIndex) : ""}
-            currentIndex={lightboxIndex}
+            alt={t.gallery.title}
+            imageAlt={(index) => labelOf(filteredImages[index], index)}
+            currentIndex={lightbox.index}
             isOpen
-            onClose={() => setLightboxIndex(null)}
+            returnFocusTo={lightbox.opener}
+            onClose={() => setLightbox(null)}
           />
         )}
       </main>

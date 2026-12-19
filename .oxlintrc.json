@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "react-hooks", "jsx-a11y", "oxc"],
+  "categories": { "correctness": "error" },
+  "rules": {
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "error",
+    "typescript/no-explicit-any": "error",
+    "react/purity": "off",
+    "react/set-state-in-effect": "off",
+    "jsx-a11y/prefer-tag-over-role": "off"
+  },
+  "env": { "browser": true, "node": true },
+  "ignorePatterns": ["build/**", "dist/**", ".react-router/**", "src/lib/blog-content/**", "src/lib/blog-data.generated.ts", "coverage/**", "test-results/**", "playwright-report/**"]
+}

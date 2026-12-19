@@ -1,37 +1,43 @@
-import { createClient } from "@supabase/supabase-js";
-import { log } from "@/lib/logger";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
-// New Supabase key model (recommended as of 2025):
-// - publishable key  (sb_publishable_...) → safe to expose in the client bundle
-// - secret key       (sb_secret_...)      → server-side only, NEVER ship to the client
-//
-// For this SPA (ssr:false) only the publishable key belongs in the bundle.
-// Fallback to the legacy anon key keeps older local .env files working during
-// the key rotation window; emit a console warning so we notice the migration.
+const url = import.meta.env.VITE_SUPABASE_URL?.trim() ?? "";
+const key = (
+  import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || import.meta.env.VITE_SUPABASE_ANON_KEY || ""
+).trim();
+const ownerStorageKey = "residence-calendar-owner";
 
-const url = import.meta.env.VITE_SUPABASE_URL ?? "";
+export const calendarConfigured = Boolean(url && key);
 
-const publishableKey =
-  import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ??
-  import.meta.env.VITE_SUPABASE_ANON_KEY ?? // legacy fallback
-  "";
+let publicClient: SupabaseClient | undefined;
+let ownerClient: SupabaseClient | undefined;
 
-if (!url || !publishableKey) {
-  log.error(
-    "Supabase: missing VITE_SUPABASE_URL or VITE_SUPABASE_PUBLISHABLE_KEY — database features disabled.",
-  );
+export function getPublicCalendarClient(): SupabaseClient {
+  return (publicClient ??= createClient(url, key, {
+    auth: {
+      storageKey: "residence-calendar-public",
+      persistSession: false,
+      autoRefreshToken: false,
+      detectSessionInUrl: false,
+    },
+  }));
 }
 
-if (
-  !import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY &&
-  import.meta.env.VITE_SUPABASE_ANON_KEY
-) {
-  log.warn(
-    "Supabase: using legacy VITE_SUPABASE_ANON_KEY. Rotate to VITE_SUPABASE_PUBLISHABLE_KEY (sb_publishable_…).",
-  );
+export function hasStoredCalendarSession(): boolean {
+  try {
+    return Boolean(window.sessionStorage.getItem(ownerStorageKey));
+  } catch {
+    return false;
+  }
 }
 
-export const supabase = createClient(
-  url || "https://placeholder.supabase.co",
-  publishableKey || "placeholder-key"
-);
+// Owner authentication is created on demand and expires with the browser tab.
+// The separate public client always sends an anonymous availability request.
+export function getOwnerCalendarClient(): SupabaseClient {
+  return (ownerClient ??= createClient(url, key, {
+    auth: {
+      storageKey: ownerStorageKey,
+      storage: window.sessionStorage,
+      detectSessionInUrl: false,
+    },
+  }));
+}

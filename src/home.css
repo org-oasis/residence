@@ -86,9 +86,12 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background:
-    linear-gradient(180deg, color-mix(in oklab, var(--home-ink) 55%, transparent) 0%, transparent 24%),
-    linear-gradient(0deg, color-mix(in oklab, var(--home-ink) 88%, transparent) 0%, color-mix(in oklab, var(--home-ink) 55%, transparent) 42%, transparent 72%);
+  /* The heading and lead wrap over the sky on phones. Keep a minimum scrim
+     across the photograph instead of leaving its brightest area uncovered. */
+  background: linear-gradient(180deg,
+    color-mix(in oklab, var(--home-ink) 65%, transparent) 0%,
+    color-mix(in oklab, var(--home-ink) 70%, transparent) 50%,
+    color-mix(in oklab, var(--home-ink) 93%, transparent) 100%);
 }
 .hero__content { width: 100%; padding-block: 7rem clamp(2rem, 5vh, 4rem); }
 .hero__title {
@@ -242,10 +245,6 @@ a.fact:hover .fact__label { text-decoration: underline; text-underline-offset: 3
 .chapters__num { display: block; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: hsl(var(--primary)); }
 .chapters__title { margin-top: 0.35rem; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.35rem, 1.15rem + 0.6vw, 1.7rem); line-height: 1.2; }
 .chapters__text { margin-top: 0.5rem; color: hsl(var(--muted-foreground)); line-height: 1.55; }
-.chapters { padding-block: clamp(5rem, 10vw, 8.5rem); }
-@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
-  .chapters { padding-block: 0; }
-}
 
 /* ---------- Amenities ---------- */
 

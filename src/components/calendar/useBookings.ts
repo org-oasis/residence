@@ -1,128 +1,144 @@
-import { useCallback, useEffect, useState } from "react";
-import { supabase } from "@/services/supabase";
-import { log } from "@/lib/logger";
+import { useEffect, useState } from "react";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { calendarConfigured, getPublicCalendarClient } from "@/services/supabase";
 import type { Booking, BookingRange } from "./types";
-import { getCalendarStartMonth, manualGroupKey, toIsoDate } from "./utils";
+import { isIsoDate, toIsoDate } from "./utils";
 
-/**
- * Stable codes surfaced to the UI in place of the raw PostgREST message, which
- * can name the table, a column or the policy that rejected the call. The
- * technical detail goes to the logger instead. Codes are language-neutral on
- * purpose: they are meant to be mapped to a locale key later on.
- */
-const ERROR_CODE = {
-  load: "calendar-unavailable",
-  create: "calendar-save-failed",
-  update: "calendar-save-failed",
-  delete: "calendar-delete-failed",
-} as const;
+const PUBLIC_COLUMNS = "id,apartment_id,start_date,end_date,source";
+const ADMIN_COLUMNS = `${PUBLIC_COLUMNS},note`;
+const EMPTY_BOOKINGS: Booking[] = [];
+const TIMEOUT_MS = 12_000;
 
-/** Logs the technical cause and returns the code the UI is allowed to show. */
-function reportBookingError(
-  operation: keyof typeof ERROR_CODE,
-  cause: unknown,
-): string {
-  log.error(cause, { context: `calendar.bookings.${operation}` });
-  return ERROR_CODE[operation];
+type BookingScope = {
+  apartmentId: string;
+  owner: SupabaseClient | null;
+  from: string;
+  through: string;
+  today: string;
+};
+
+type Snapshot = BookingScope & {
+  version: number;
+  bookings: Booking[] | null;
+};
+
+function readRows(value: unknown, apartmentId: string, withNotes: boolean): Booking[] {
+  if (!Array.isArray(value)) throw new Error("Invalid booking response");
+  const ids = new Set<string>();
+  return value.map((value: unknown) => {
+    if (typeof value !== "object" || value === null) throw new Error("Invalid booking row");
+    const row = value as Record<string, unknown>;
+    if (typeof row.id !== "string" || !row.id || ids.has(row.id) || row.apartment_id !== apartmentId
+      || !isIsoDate(row.start_date) || !isIsoDate(row.end_date) || row.end_date < row.start_date
+      || (row.source !== null && typeof row.source !== "string")
+      || (withNotes && row.note !== null && typeof row.note !== "string")) {
+      throw new Error("Invalid booking row");
+    }
+    ids.add(row.id);
+    return {
+      id: row.id,
+      apartment_id: apartmentId,
+      start_date: row.start_date,
+      end_date: row.end_date,
+      source: row.source,
+      ...(withNotes && typeof row.note === "string" ? { note: row.note } : {}),
+    };
+  });
 }
 
-/**
- * @param withNotes Admin only. Notes hold guest names and booking references,
- *   and the UI promises they are never shown to visitors — so they must not be
- *   in the payload a visitor's browser receives either.
- */
-export function useBookings(apartmentId: string, withNotes = false) {
-  const [bookings, setBookings] = useState<Booking[]>([]);
-  const [loading, setLoading] = useState<boolean>(true);
-  const [error, setError] = useState<string | null>(null);
-
-  const fetchBookings = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      // Include stored history and stays overlapping the first visible month.
-      // Past dates remain read-only in the calendar.
-      const columns = withNotes
-        ? "id, apartment_id, start_date, end_date, note, source, created_at"
-        : "id, apartment_id, start_date, end_date, source, created_at";
-      const { data, error: queryError } = await supabase
-        .from("bookings")
-        .select(columns)
-        .eq("apartment_id", apartmentId)
-        .gte("end_date", toIsoDate(getCalendarStartMonth(new Date())))
-        .order("start_date", { ascending: true });
-      if (queryError) {
-        setError(reportBookingError("load", queryError));
-        setBookings([]);
-      } else {
-        setBookings((data ?? []) as unknown as Booking[]);
-      }
-    } catch (err) {
-      setError(reportBookingError("load", err));
-      setBookings([]);
-    } finally {
-      setLoading(false);
-    }
-  }, [apartmentId, withNotes]);
+export function useBookings({ apartmentId, owner, from, through, today }: BookingScope) {
+  const [version, setVersion] = useState(0);
+  const [state, setState] = useState<Snapshot | null>(null);
 
   useEffect(() => {
-    fetchBookings();
-  }, [fetchBookings]);
+    if (!calendarConfigured) return;
+    const controller = new AbortController();
+    const settle = (bookings: Booking[] | null) => {
+      if (!controller.signal.aborted) {
+        setState({ apartmentId, owner, from, through, today, version, bookings });
+      }
+    };
+    const timer = setTimeout(() => {
+      settle(null);
+      controller.abort();
+    }, TIMEOUT_MS);
+    void (async () => {
+      try {
+        const client = owner ?? getPublicCalendarClient();
+        const { data, error, count } = await client.from("bookings")
+          .select(owner ? ADMIN_COLUMNS : PUBLIC_COLUMNS, { count: "exact" })
+          .eq("apartment_id", apartmentId)
+          .gte("end_date", from)
+          .lte("start_date", through)
+          .order("start_date", { ascending: true })
+          .order("id", { ascending: true })
+          .abortSignal(controller.signal);
+        if (controller.signal.aborted) return;
+        // Never show partial availability if a server response was truncated.
+        if (error || !data || (count !== null && count !== data.length)) throw new Error("Incomplete availability");
+        settle(readRows(data, apartmentId, Boolean(owner)));
+      } catch {
+        settle(null);
+      } finally {
+        clearTimeout(timer);
+      }
+    })();
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [apartmentId, owner, from, through, today, version]);
 
-  const createBookingsFromRuns = useCallback(
-    async (runs: BookingRange[], note: string | null) => {
-      if (runs.length === 0) return;
-      const cleanNote = note && note.trim().length > 0 ? note.trim() : null;
-      const rows = runs.map((run) => ({
-        apartment_id: apartmentId,
-        start_date: toIsoDate(run.start),
-        end_date: toIsoDate(run.end),
-        note: cleanNote,
-        // Blocks carrying the same note share a source, so they read as one
-        // reservation without the note ever reaching a visitor's browser.
-        source: manualGroupKey(apartmentId, cleanNote),
-      }));
-      const { error: insertError } = await supabase.from("bookings").insert(rows);
-      // Callers render `err.message` verbatim, so it carries the code, not the
-      // PostgREST wording.
-      if (insertError) throw new Error(reportBookingError("create", insertError));
-      await fetchBookings();
-    },
-    [apartmentId, fetchBookings],
-  );
+  // Check the scope during render. Effects run later, so deriving it from the
+  // request prevents prior dates or private notes flashing on route/auth changes.
+  const current = state?.version === version && state.apartmentId === apartmentId
+    && state.owner === owner && state.from === from && state.through === through && state.today === today
+    ? state : null;
+  const bookings = current?.bookings ?? EMPTY_BOOKINGS;
+  const refresh = () => setVersion((value) => value + 1);
 
-  const updateBookingNote = useCallback(
-    async (id: string, note: string | null) => {
-      const cleanNote = note && note.trim().length > 0 ? note.trim() : null;
-      // The grouping follows the note: renaming a block regroups it with
-      // whatever now shares that note, and parts it from what no longer does.
-      const payload = { note: cleanNote, source: manualGroupKey(apartmentId, cleanNote) };
-      const { error: updateError } = await supabase
-        .from("bookings")
-        .update(payload)
-        .eq("id", id);
-      if (updateError) throw new Error(reportBookingError("update", updateError));
-      await fetchBookings();
-    },
-    [apartmentId, fetchBookings],
-  );
+  const createBookingsFromRuns = async (runs: BookingRange[], note: string) => {
+    if (!owner || !current?.bookings || runs.length === 0 || note.length > 200) throw new Error("Invalid booking");
+    const source = `manual:${crypto.randomUUID()}`;
+    const rows = runs.map((run) => ({
+      apartment_id: apartmentId,
+      start_date: toIsoDate(run.start),
+      end_date: toIsoDate(run.end),
+      note: note.trim() || null,
+      source,
+    }));
+    if (rows.some((row) => !isIsoDate(row.start_date) || !isIsoDate(row.end_date)
+      || row.start_date < today || row.end_date > through || row.end_date < row.start_date
+      || bookings.some((booking) => booking.start_date <= row.end_date && booking.end_date >= row.start_date))) {
+      throw new Error("Invalid booking range");
+    }
+    const { error } = await owner.from("bookings").insert(rows);
+    if (error) throw new Error("Booking could not be saved");
+    refresh();
+  };
 
-  const deleteBooking = useCallback(
-    async (id: string) => {
-      const { error: deleteError } = await supabase.from("bookings").delete().eq("id", id);
-      if (deleteError) throw new Error(reportBookingError("delete", deleteError));
-      await fetchBookings();
-    },
-    [fetchBookings],
-  );
+  const changeBooking = async (id: string, note?: string) => {
+    if (!owner || !current?.bookings || (note !== undefined && note.length > 200)) throw new Error("Invalid booking");
+    const table = owner.from("bookings");
+    const mutation = note === undefined ? table.delete() : table.update({ note: note.trim() || null });
+    const { error, data } = await mutation
+      .eq("id", id)
+      .eq("apartment_id", apartmentId)
+      .gte(note === undefined ? "start_date" : "end_date", today)
+      .or("source.eq.manual,source.like.manual:*")
+      .select("id")
+      .maybeSingle();
+    if (error || data?.id !== id) throw new Error("Booking could not be changed");
+    refresh();
+  };
 
   return {
     bookings,
-    loading,
-    error,
-    refresh: fetchBookings,
+    loading: calendarConfigured && current === null,
+    error: !calendarConfigured || current?.bookings === null,
+    refresh,
     createBookingsFromRuns,
-    updateBookingNote,
-    deleteBooking,
+    updateBookingNote: (id: string, note: string) => changeBooking(id, note),
+    deleteBooking: (id: string) => changeBooking(id),
   };
 }

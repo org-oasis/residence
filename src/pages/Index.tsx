@@ -12,20 +12,10 @@ import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import {
-  buildFaqPage,
   buildLodgingBusiness,
   buildOrganization,
   buildWebSite,
 } from "@/lib/jsonld";
-
-const HOME_FAQ_KEYS = [
-  "checkInOut",
-  "parking",
-  "pets",
-  "restaurant",
-  "capacity",
-  "amenities",
-] as const;
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -39,13 +29,7 @@ export const meta: MetaFunction = ({ params }) => {
     jsonLd: [
       buildWebSite(),
       buildOrganization(),
-      buildLodgingBusiness(),
-      buildFaqPage(
-        HOME_FAQ_KEYS.map((key) => ({
-          question: t.contact.questions[key].question,
-          answer: t.contact.questions[key].answer,
-        })),
-      ),
+      buildLodgingBusiness(lang),
     ],
   });
 };
@@ -61,7 +45,7 @@ export default function Index() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <HomeHero />
         <Statement />
         <ApartmentBoard />

@@ -1,8 +1,8 @@
 /*
  * Self-hosted faces (SIL Open Font License), subset exactly as Google Fonts
- * serves them. The CSP allows fonts from 'self' only, and unicode-range keeps
- * every page to the files its own script needs: a French page never fetches
- * the Arabic subsets, an Arabic page never fetches Lora.
+ * serves them. The CSP allows fonts from 'self' only. Unicode ranges limit
+ * downloads to the scripts on the page; Arabic pages also use Latin faces
+ * for mixed text.
  *
  * Lora: the display serif, warm and brushed, variable 400 to 700.
  * Amiri: the Arabic display face (700), same calligraphic root as Lora. Cut
@@ -58,4 +58,15 @@
   font-display: swap;
   src: url("/fonts/readex-arabic.woff2") format("woff2");
   unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+/* Refresh this four-letter label after changing it in LanguageSelector:
+   python3 -m fontTools.subset public/fonts/readex-arabic.woff2 --text=عربي --layout-features='*' --flavor=woff2 --output-file=public/fonts/readex-arabic-switch.woff2 */
+@font-face {
+  font-family: "Readex Locale Label";
+  font-style: normal;
+  font-weight: 160 700;
+  font-display: swap;
+  src: url("/fonts/readex-arabic-switch.woff2") format("woff2");
+  unicode-range: U+0628, U+0631, U+0639, U+064A;
 }

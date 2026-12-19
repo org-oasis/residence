@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router";
-import { ChevronLeft, ChevronRight, MessageCircle, Shield, Star, Waves, Whatsapp } from "@/components/icons";
+import { ChevronLeft, ChevronRight, Shield, Star, Whatsapp } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
@@ -10,16 +10,14 @@ import { whatsappHref } from "./whatsapp";
 
 /** The bar rises once the reader is this far down the first screen. */
 const SHOW_AFTER = 0.6;
-const LINE_MS = 4200;
-const LINE_ICONS = [Shield, Waves, MessageCircle];
 const DETAIL_PATH = /\/apartments\/([^/]+)\/?$/;
 
 /**
  * The booking bar that follows the reader on every page, after the product
  * page school: on an apartment page it steps to the neighbouring apartments
  * and books that one; elsewhere it shows the Google rating, and the button
- * carries the lowest nightly rate. The middle turns through the three reasons
- * to book direct. It replaces the floating WhatsApp button, and is inert while
+ * carries the lowest nightly rate. The middle keeps the deposit terms visible.
+ * It replaces the floating WhatsApp button, and is inert while
  * it waits below the screen.
  */
 export default function BookingBar() {
@@ -27,8 +25,6 @@ export default function BookingBar() {
   const loc = useLocalizedHref();
   const { pathname } = useLocation();
   const [shown, setShown] = useState(false);
-  const [line, setLine] = useState(0);
-  const lines = t.kit.bar.lines;
 
   const slug = DETAIL_PATH.exec(pathname)?.[1];
   const index = slug ? allApartments.findIndex((a) => a.slug === slug) : -1;
@@ -40,12 +36,6 @@ export default function BookingBar() {
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
   }, [pathname]);
-
-  useEffect(() => {
-    if (!shown || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setInterval(() => setLine((l) => (l + 1) % lines.length), LINE_MS);
-    return () => window.clearInterval(timer);
-  }, [shown, lines.length]);
 
   const price = apartment ? nightlyDzd(apartment) : PRICE_DZD_MIN;
   const priceText = `${formatNumber(language, price)} ${DZD_UNIT[language]}`;
@@ -71,15 +61,8 @@ export default function BookingBar() {
         )}
 
         <p className="bbar__lines">
-          {lines.map((text, i) => {
-            const Icon = LINE_ICONS[i % LINE_ICONS.length];
-            return (
-              <span key={text} className="bbar__line" data-on={i === line ? "" : undefined}>
-                <Icon aria-hidden="true" />
-                {text}
-              </span>
-            );
-          })}
+          <Shield aria-hidden="true" />
+          {t.kit.bar.lines[0]}
         </p>
 
         <a className="btn-split bbar__cta" href={href} target="_blank" rel="noopener noreferrer">
@@ -89,6 +72,7 @@ export default function BookingBar() {
             <span className="lbl-short">{t.kit.bar.book}</span>
           </span>
           <span className="btn-split__price">
+            {!apartment && <small>{t.kit.bar.from} </small>}
             {priceText} <small>{t.kit.bar.perNight}</small>
           </span>
         </a>

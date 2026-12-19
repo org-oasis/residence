@@ -1,5 +1,5 @@
-import { useEffect, useState, useSyncExternalStore } from "react";
-import { Link } from "react-router";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { Link, useLocation } from "react-router";
 import { Menu, X } from "@/components/icons";
 import { cn } from "@/lib/utils";
 import LanguageSelector from "./LanguageSelector";
@@ -38,13 +38,41 @@ const SCROLL_JITTER = 8;
 export default function Navbar({ overlay = false }: { overlay?: boolean }) {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
+  const { key: locationKey } = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [previousLocationKey, setPreviousLocationKey] = useState(locationKey);
+  if (locationKey !== previousLocationKey) {
+    setPreviousLocationKey(locationKey);
+    setMobileMenuOpen(false);
+  }
+  const menuButton = useRef<HTMLButtonElement>(null);
   // React's official pattern for subscribing to a browser API (window scroll position).
   // Handles SSR, hydration, and scroll restoration timing without any setTimeout/RAF hack.
   // https://react.dev/reference/react/useSyncExternalStore#subscribing-to-a-browser-api
   const scrolled = useSyncExternalStore(subscribeScroll, getScrollSnapshot, getServerSnapshot);
   const [hidden, setHidden] = useState(false);
   const onPhoto = overlay && !scrolled && !mobileMenuOpen;
+
+  useEffect(() => {
+    // Match the md breakpoint used by the desktop and mobile menu styles.
+    const desktop = window.matchMedia("(min-width: 48rem)");
+    function closeOnDesktop(event: MediaQueryListEvent) {
+      if (event.matches) setMobileMenuOpen(false);
+    }
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      setMobileMenuOpen(false);
+      menuButton.current?.focus();
+    }
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [mobileMenuOpen]);
 
   useEffect(() => {
     let last = window.scrollY;
@@ -70,9 +98,8 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
       "fixed top-0 left-0 right-0 z-50 transition-[background-color,box-shadow,padding,transform,color] duration-300 ease-out",
       scrolled || mobileMenuOpen ? "bg-background/85 backdrop-blur-lg py-3 shadow-sm" : "bg-transparent py-5",
       onPhoto ? "text-shell" : "text-foreground",
-      hidden && !mobileMenuOpen ? "-translate-y-full" : "translate-y-0",
+      hidden && !mobileMenuOpen ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0",
     )}
-    onFocusCapture={() => setHidden(false)}
     dir={language === "ar" ? "rtl" : "ltr"}>
       {/* No flex-row-reverse here: the header already carries dir="rtl", so the
           flex axis is flipped by the document direction. Reversing on top of it
@@ -84,6 +111,8 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
             <img
               src="/assets/logo.avif"
               alt="Résidence Oasis"
+              width={40}
+              height={40}
               className="h-10 w-10 rounded-full"
             />
           </Link>
@@ -107,12 +136,14 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
           <LanguageSelector />
           <div className="md:hidden">
             <Button
+              ref={menuButton}
               variant="ghost"
               size="icon"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              onClick={() => setMobileMenuOpen((open) => !open)}
               className="rounded-full"
               aria-label={mobileMenuOpen ? menuAriaLabels[language].close : menuAriaLabels[language].open}
               aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-navigation"
             >
               {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
@@ -121,7 +152,8 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
       </nav>
 
       {/* Mobile Menu */}
-      <div className={cn("absolute top-full left-0 right-0 z-40 bg-card shadow-lg border-t border-border md:hidden transition-all duration-300", mobileMenuOpen ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-2 pointer-events-none")}
+      <div id="mobile-navigation" hidden={!mobileMenuOpen}
+        className="absolute top-full left-0 right-0 z-40 bg-card shadow-lg border-t border-border md:hidden"
         dir={language === "ar" ? "rtl" : "ltr"}>
         <div className="container py-4">
           <ul className="space-y-4">

@@ -2,8 +2,8 @@ name: Sync Airbnb calendars
 
 on:
   schedule:
-    # Every 3 hours; Airbnb bookings then appear on the site without a redeploy
-    # (the calendar reads Supabase live from the browser).
+    # Midnight UTC and hourly 07:00–23:00 UTC. The calendar reads Supabase
+    # live, so Airbnb changes appear without a site deploy.
     - cron: '0 0,7-23 * * *'
   workflow_dispatch:
 
@@ -14,12 +14,17 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: '1.5.0'
 
       - name: Install dependencies (frozen lockfile)
         run: bun install --frozen-lockfile

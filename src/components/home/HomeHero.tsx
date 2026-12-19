@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { Link } from "react-router";
 import { Star, Whatsapp } from "@/components/icons";
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { contactInfo, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
@@ -12,7 +13,7 @@ const step = (i: number) => ({ "--i": i }) as CSSProperties;
  * The first screen: the Filfila shore full-bleed, what is sold and where in
  * the h1, the booking action, and three hard facts. It enters once, in CSS,
  * so it plays from the prerendered HTML; the photograph is painted at once
- * (it is the LCP image, preloaded in root.tsx) and only settles from a slight
+ * (React preloads the eager image) and only settles from a slight
  * zoom.
  */
 export default function HomeHero() {
@@ -23,13 +24,12 @@ export default function HomeHero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero__media">
-        <img
+        <ResponsiveImage
           src={siteConfig.heroImage}
+          sizes="100vw"
           alt={h.imageAlt}
-          width={1000}
-          height={577}
+          loading="eager"
           fetchPriority="high"
-          decoding="async"
           className="hero__img enter-settle"
         />
       </div>

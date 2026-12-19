@@ -1,17 +1,17 @@
-// Verifies that every top-menu page has a matching OG image file at
-// public/og/og-<slug>.png. Throws if any is missing.
-//
-// Source of truth: src/data/navigation.ts — TOP_MENU_PAGES.
-// No dynamic generation: OG images are hand-authored and committed to public/og/.
-// Replace them there to update social previews.
+// Validate the hand-authored menu cards and generate each apartment card
+// from the existing cover photo. These assets are used for link previews.
 
 import { statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import sharp from "sharp";
+import { allApartments } from "../src/data/appData.ts";
 import { TOP_MENU_PAGES } from "../src/data/navigation.ts";
+import { apartmentShareImage, SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH } from "../src/lib/seo.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const OG_DIR = join(__dirname, "..", "public", "og");
+const PUBLIC_DIR = join(__dirname, "..", "public");
+const OG_DIR = join(PUBLIC_DIR, "og");
 
 function fileStat(p) {
   try {
@@ -31,6 +31,10 @@ for (const page of TOP_MENU_PAGES) {
     missing.push(`og-${page.slug}.png`);
     continue;
   }
+  const { format, width, height } = await sharp(file).metadata();
+  if (format !== "png" || width !== SHARE_CARD_WIDTH || height !== SHARE_CARD_HEIGHT) {
+    throw new Error(`og-${page.slug}.png must be a ${SHARE_CARD_WIDTH}×${SHARE_CARD_HEIGHT} PNG`);
+  }
   const kb = (stat.size / 1024).toFixed(1);
   console.log(`✓ og-${page.slug}.png  ${kb} KB`);
   ok++;
@@ -43,6 +47,14 @@ if (missing.length) {
   process.exit(1);
 }
 
+for (const apartment of allApartments) {
+  const destination = join(PUBLIC_DIR, apartmentShareImage(apartment.slug));
+  await sharp(join(PUBLIC_DIR, apartment.image))
+    .resize(SHARE_CARD_WIDTH, SHARE_CARD_HEIGHT, { fit: "cover" })
+    .jpeg({ quality: 82, mozjpeg: true })
+    .toFile(destination);
+}
+
 console.log(
-  `All ${ok} OG image${ok > 1 ? "s" : ""} present for top-menu pages.`,
+  `Verified ${ok} menu cards and generated ${allApartments.length} apartment cards.`,
 );

@@ -1,0 +1,25 @@
+import process from "node:process";
+import { defineConfig } from "@playwright/test";
+
+export default defineConfig({
+  testDir: "./tests/e2e",
+  testMatch: "**/*.e2e.ts",
+  forbidOnly: !!process.env.CI,
+  retries: 0,
+  workers: 2,
+  use: {
+    baseURL: "http://127.0.0.1:43128",
+    browserName: "chromium",
+    serviceWorkers: "block",
+    reducedMotion: "reduce",
+    actionTimeout: 7_500,
+    timezoneId: "Africa/Algiers",
+    launchOptions: { executablePath: process.env.E2E_CHROMIUM_EXECUTABLE },
+  },
+  webServer: {
+    command: "node tests/e2e/static-server.mjs",
+    url: "http://127.0.0.1:43128/fr/",
+    reuseExistingServer: false,
+    timeout: 10_000,
+  },
+});

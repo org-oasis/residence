@@ -1,5 +1,6 @@
 
 @import 'tailwindcss';
+@import 'tw-animate-css';
 @import './fonts.css';
 @import './motion.css';
 @import './home.css';
@@ -15,6 +16,24 @@
     animation-timing-function: ease-out;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none !important; }
+  [role="dialog"], .oasis-dialog-overlay { animation: none !important; }
+}
+
+/* Native links remain available before hydration and have stable tap targets. */
+.language-links { display: flex; gap: 0.125rem; align-items: center; }
+.language-links a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.25rem; border-radius: 0.5rem; font-size: 0.8125rem; font-weight: 500; text-underline-offset: 0.35em; }
+html:not([lang="ar"]) .language-links a[lang="ar"] { font-family: "Readex Locale Label", var(--font-body); }
+.language-links a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
+.language-links a:hover { background: color-mix(in oklab, currentColor 12%, transparent); }
+:where(a, button, summary, input, select, textarea):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+main:focus { outline: none; }
+html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
+[hidden] { display: none !important; }
 
 /* Radix dialog — pure opacity fade for content + overlay (no translate / zoom).
    No Tailwind animate-* classes on Dialog components: this rule is the only animation. */
@@ -122,8 +141,6 @@
   padding-left: 0;
   padding-right: 1rem;
 }
-
-@plugin 'tailwindcss-animate';
 
 @utility container {
   margin-inline: auto;

@@ -1,5 +1,5 @@
-import { lazy, Suspense, type CSSProperties } from "react";
-import { Link, Navigate, useParams } from "react-router";
+import type { CSSProperties } from "react";
+import { Link, useParams } from "react-router";
 import type { MetaFunction } from "react-router";
 import {
   ArrowLeft,
@@ -23,8 +23,10 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
 import PhotoStage from "@/components/kit/PhotoStage";
+import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import CompareTable from "@/components/kit/CompareTable";
 import FaqList from "@/components/kit/FaqList";
+import DeferredCalendar from "@/components/calendar/DeferredCalendar";
 import { nameOf, nightlyDzd, thumbOf } from "@/components/kit/apartment";
 import { whatsappHref } from "@/components/kit/whatsapp";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
@@ -34,18 +36,8 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, getApartmentBySlug, googleReviews } from "@/data/appData";
 import { currentSeasonKey, eurFrom, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
-import { buildMeta } from "@/lib/seo";
+import { apartmentShareImage, buildMeta } from "@/lib/seo";
 import { buildApartmentSchema, buildBreadcrumbList } from "@/lib/jsonld";
-
-// The calendar pulls in date-fns + react-day-picker and its own stylesheet,
-// none of which the first screen needs.
-const CalendarAvailability = lazy(() => import("@/components/CalendarAvailability"));
-
-// Warm the chunk as soon as the visitor approaches the availability section,
-// so the Suspense fallback is rarely seen.
-const preloadCalendar = () => {
-  void import("@/components/CalendarAvailability");
-};
 
 /** The beach as the gallery files it: "Plage - Jeanne d'Arc". */
 const BEACH_PHOTO = "/assets/COMMON/02.avif";
@@ -62,24 +54,28 @@ export const meta: MetaFunction = ({ params }) => {
   const t = dictFor(lang);
   const slug = (params.slug ?? "") as string;
   const apt = getApartmentBySlug(slug);
-  if (!apt) return [];
+  if (!apt) return routeFailureMeta(lang);
   const name = t.apartmentNames[apt.name as keyof typeof t.apartmentNames] || apt.name;
-  const desc =
+  const summary =
     t.apartmentDescriptionsShort[apt.description as keyof typeof t.apartmentDescriptionsShort] || apt.description;
+  const label =
+    t.apartmentNumber[apt.id as keyof typeof t.apartmentNumber] ||
+    `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apt.id}`;
+  const description = `${label} · ${summary}`;
   const pathname = `/apartments/${apt.slug}`;
   return buildMeta({
     lang,
     pathname,
-    title: `${name} (${apt.type}, ${apt.size}m²) ${t.seo.apartmentDetailSuffix}`,
-    description: desc,
-    image: apt.image,
+    title: `${name} · ${label} ${t.seo.apartmentDetailSuffix}`,
+    description,
+    image: apartmentShareImage(apt.slug),
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
         { name: t.nav.apartments, url: `/${lang}/apartments` },
         { name, url: `/${lang}${pathname}` },
       ]),
-      buildApartmentSchema({ apartment: apt, pathname: `/${lang}${pathname}`, name, description: desc }),
+      buildApartmentSchema({ apartment: apt, pathname: `/${lang}${pathname}`, name, description: summary }),
     ],
   });
 };
@@ -98,7 +94,7 @@ export default function ApartmentDetail() {
   const apartment = getApartmentBySlug(slug);
 
   if (!apartment) {
-    return <Navigate to={loc("/apartments")} replace />;
+    return <RouteFailurePage language={language} />;
   }
 
   const d = t.kit.detail;
@@ -131,17 +127,43 @@ export default function ApartmentDetail() {
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar />
 
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         {/* ---------- Buy panel beside the photographs ---------- */}
         <section className="pdp-hero" aria-labelledby="apt-title">
           <div className="container">
-            <Link viewTransition to={loc("/apartments")} className="text-link mb-6 inline-flex items-center gap-1.5 text-sm">
+            <Link viewTransition to={loc("/apartments")} className="text-link pdp-back inline-flex items-center gap-1.5 text-sm">
               <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
               {t.nav.apartments}
             </Link>
             <div className="pdp-hero__grid">
               <div className="pdp-panel">
-                <ul className="chips enter-rise" style={step(0)}>
+
+                <h1 id="apt-title" className="pdp-title enter-lift" style={step(1)}>
+                  {name}
+                </h1>
+                <div className="pdp-actions">
+                  <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
+                    <span className="btn-split__do">
+                      <Whatsapp aria-hidden="true" />
+                      <span className="lbl-long">{t.kit.bar.bookOn}</span>
+                      <span className="lbl-short">{t.kit.bar.book}</span>
+                    </span>
+                    <span className="btn-split__price">
+                      {price} <small>{t.kit.bar.perNight}</small>
+                    </span>
+                  </a>
+                  <p className="trust">
+                    <span>
+                      <Shield aria-hidden="true" />
+                      {d.trustDeposit}
+                    </span>
+                    <span>
+                      <Check aria-hidden="true" />
+                      {d.trustArrival}
+                    </span>
+                  </p>
+                </div>
+                <ul className="chips">
                   <li className="chip">{label}</li>
                   <li className="chip">
                     <Waves aria-hidden="true" />
@@ -149,9 +171,6 @@ export default function ApartmentDetail() {
                   </li>
                   {extra && <li className="chip">{extra}</li>}
                 </ul>
-                <h1 id="apt-title" className="pdp-title enter-lift" style={step(1)}>
-                  {name}
-                </h1>
                 {tagline && (
                   <p className="pdp-tagline enter-rise" style={step(2)}>
                     {tagline}
@@ -204,28 +223,7 @@ export default function ApartmentDetail() {
                     })}
                   </ul>
                 </nav>
-                <div className="pdp-actions enter-rise" style={step(5)}>
-                  <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
-                    <span className="btn-split__do">
-                      <Whatsapp aria-hidden="true" />
-                      <span className="lbl-long">{t.kit.bar.bookOn}</span>
-                      <span className="lbl-short">{t.kit.bar.book}</span>
-                    </span>
-                    <span className="btn-split__price">
-                      {price} <small>{t.kit.bar.perNight}</small>
-                    </span>
-                  </a>
-                  <p className="trust">
-                    <span>
-                      <Shield aria-hidden="true" />
-                      {d.trustDeposit}
-                    </span>
-                    <span>
-                      <Check aria-hidden="true" />
-                      {d.trustArrival}
-                    </span>
-                  </p>
-                </div>
+
               </div>
 
               <div className="pdp-stage">
@@ -258,7 +256,6 @@ export default function ApartmentDetail() {
         <section className="kit-section" aria-labelledby="apt-equipment">
           <div className="container split">
             <div className="section-head rv">
-              <span className="kicker">{d.essentials}</span>
               <h2 id="apt-equipment" className="h-section">
                 {t.apartments.featuresAndAmenities}
               </h2>
@@ -291,7 +288,6 @@ export default function ApartmentDetail() {
               </p>
             </figure>
             <div className="rv">
-              <span className="kicker">{d.beachEyebrow}</span>
               <h2 id="apt-beach" className="h-section">
                 {d.beachTitle}
               </h2>
@@ -342,20 +338,12 @@ export default function ApartmentDetail() {
         </section>
 
         {/* ---------- Availability ---------- */}
-        <section
-          className="kit-section band-tint"
-          aria-labelledby="apt-calendar"
-          onMouseEnter={preloadCalendar}
-          onTouchStart={preloadCalendar}
-          onFocus={preloadCalendar}
-        >
+        <section className="kit-section band-tint" aria-labelledby="apt-calendar">
           <div className="container">
             <h2 id="apt-calendar" className="h-section rv mb-10">
               {t.apartments.availability}
             </h2>
-            <Suspense fallback={<div className="py-10 text-center text-sm text-muted-foreground">{t.apartments.loadingCalendar}</div>}>
-              <CalendarAvailability apartmentId={apartment.id} apartmentName={name} />
-            </Suspense>
+            <DeferredCalendar key={apartment.id} apartmentId={apartment.id} apartmentName={name} />
           </div>
         </section>
 

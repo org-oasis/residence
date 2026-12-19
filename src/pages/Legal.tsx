@@ -1,8 +1,9 @@
 import type { MetaFunction } from "react-router";
-import { useParams, Navigate } from "react-router";
+import { useParams } from "react-router";
 import Navbar from "@/components/Navbar";
 import PageHero from "@/components/kit/PageHero";
 import Footer from "@/components/Footer";
+import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
@@ -27,7 +28,8 @@ function isLegalSlug(s: unknown): s is LegalSlug {
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
-  const slug = isLegalSlug(params.slug) ? params.slug : "mentions-legales";
+  if (!isLegalSlug(params.slug)) return routeFailureMeta(lang);
+  const slug = params.slug;
   const key = SLUG_TO_KEY[slug];
   const t = dictFor(lang);
   const seo = t.seo.legal[key];
@@ -48,11 +50,11 @@ export const meta: MetaFunction = ({ params }) => {
 };
 
 export default function Legal() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const { slug } = useParams<{ slug?: string }>();
 
   if (!isLegalSlug(slug)) {
-    return <Navigate to="../mentions-legales" replace />;
+    return <RouteFailurePage language={language} />;
   }
   const key = SLUG_TO_KEY[slug];
   const block = t.legal[key];
@@ -60,7 +62,7 @@ export default function Legal() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero title={block.title} lead={block.subtitle} />
 
         <section className="kit-section">

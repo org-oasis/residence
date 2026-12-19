@@ -1,15 +1,15 @@
-import type { CSSProperties } from "react";
-import type { DayButtonProps } from "react-day-picker";
+import { createContext, useContext, type CSSProperties } from "react";
+import { DayButton, type DayButtonProps } from "@daypicker/react";
 import { differenceInCalendarDays, getDay } from "date-fns";
 import { cn } from "@/lib/utils";
-import { findBookingForDate, isFirstDayOfBooking, parseIsoDate } from "./utils";
+import { findBookingForDate, isFirstDayOfBooking, isManualBooking, parseIsoDate } from "./utils";
 import type { Booking } from "./types";
 
-interface Props extends DayButtonProps {
-  isAdmin: boolean;
+interface BookingDayContextValue {
   bookings: Booking[];
   onBookingClick: (date: Date) => void;
 }
+export const BookingDayContext = createContext<BookingDayContextValue | null>(null);
 
 /**
  * Custom DayPicker DayButton that:
@@ -22,20 +22,18 @@ export default function CustomDayButton({
   onClick,
   className,
   children,
-  isAdmin,
-  bookings,
-  onBookingClick,
   ...rest
-}: Props) {
+}: DayButtonProps) {
+  const calendar = useContext(BookingDayContext);
   const date = day.date;
-  const booking = isAdmin ? findBookingForDate(date, bookings) : null;
+  const booking = calendar && modifiers.booked ? findBookingForDate(date, calendar.bookings) : null;
   const note = booking?.note ?? null;
 
   // Monday-first weekday index (matches DayPicker's weekStartsOn={1}).
   const weekdayIndex = (getDay(date) + 6) % 7;
   const isFirstDay = booking ? isFirstDayOfBooking(date, booking) : false;
   const showNoteLabel = Boolean(
-    isAdmin && booking && note && (isFirstDay || weekdayIndex === 0),
+    booking && note && (isFirstDay || weekdayIndex === 0),
   );
 
   let noteSpan = 1;
@@ -46,22 +44,22 @@ export default function CustomDayButton({
     noteSpan = Math.max(1, Math.min(remainingInBooking, remainingInWeek));
   }
 
-  const tooltip = isAdmin && booking ? note ?? "" : undefined;
-
   const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
     if (modifiers.disabled) return;
     if (booking) {
-      onBookingClick(date);
+      if (isManualBooking(booking)) calendar?.onBookingClick(date);
       return;
     }
     onClick?.(e);
   };
 
   return (
-    <button
+    <DayButton
       {...rest}
+      day={day}
+      modifiers={modifiers}
       type="button"
-      title={tooltip}
+      title={note ?? undefined}
       onClick={handleClick}
       className={cn(className, "rdp-day-button-reset")}
     >
@@ -75,6 +73,6 @@ export default function CustomDayButton({
           <span>{note}</span>
         </span>
       )}
-    </button>
+    </DayButton>
   );
 }

@@ -6,7 +6,6 @@ export interface FaqItem {
 /**
  * Questions as native disclosure widgets: they open without script, the find
  * bar reaches the answers, and the plus turns to a cross when one is open.
- * Callers keep the FAQPage JSON-LD in their route meta.
  */
 export default function FaqList({ items }: { items: readonly FaqItem[] }) {
   return (

@@ -1,9 +1,8 @@
 import { useEffect } from "react";
 import type { MetaFunction } from "react-router";
-import { SITE_URL } from "@/lib/seo";
-import { LOCALES, DEFAULT_LANG, isLang } from "@/lib/i18n";
+import { buildMeta } from "@/lib/seo";
+import { DEFAULT_LANG, isLang } from "@/lib/i18n";
 import {
-  buildFaqPage,
   buildLodgingBusiness,
   buildOrganization,
   buildWebSite,
@@ -32,48 +31,13 @@ const TITLE =
 const DESCRIPTION =
   "Résidence Oasis : 7 appartements meublés (studio, F2, F2 jacuzzi, F3 terrasse) en bord de mer à Filfila, Skikda. Wi-Fi fibre, climatisation, parking. Réservation directe par WhatsApp.";
 
-export const meta: MetaFunction = () => {
-  const ogImage = `${SITE_URL}/og/og-home.png`;
-  return [
-    { title: TITLE },
-    { name: "description", content: DESCRIPTION },
-    { name: "robots", content: "index, follow" },
-    { tagName: "link", rel: "canonical", href: `${SITE_URL}/${DEFAULT_LANG}/` },
-    ...LOCALES.map((l) => ({
-      tagName: "link" as const,
-      rel: "alternate",
-      hrefLang: l,
-      href: `${SITE_URL}/${l}/`,
-    })),
-    {
-      tagName: "link",
-      rel: "alternate",
-      hrefLang: "x-default",
-      href: `${SITE_URL}/${DEFAULT_LANG}/`,
-    },
-    { property: "og:title", content: TITLE },
-    { property: "og:description", content: DESCRIPTION },
-    { property: "og:image", content: ogImage },
-    { property: "og:image:width", content: "1200" },
-    { property: "og:image:height", content: "630" },
-    { property: "og:image:type", content: "image/png" },
-    { property: "og:image:alt", content: TITLE },
-    { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_URL}/` },
-    { property: "og:locale", content: "fr_FR" },
-    { property: "og:locale:alternate", content: "en_US" },
-    { property: "og:locale:alternate", content: "ar_DZ" },
-    { property: "og:site_name", content: "Résidence Oasis" },
-    { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: TITLE },
-    { name: "twitter:description", content: DESCRIPTION },
-    { name: "twitter:image", content: ogImage },
-    { "script:ld+json": buildWebSite() } as never,
-    { "script:ld+json": buildOrganization() } as never,
-    { "script:ld+json": buildLodgingBusiness() } as never,
-    { "script:ld+json": buildFaqPage(HOME_FAQ) } as never,
-  ];
-};
+export const meta: MetaFunction = () => buildMeta({
+  lang: DEFAULT_LANG,
+  pathname: "",
+  title: TITLE,
+  description: DESCRIPTION,
+  jsonLd: [buildWebSite(), buildOrganization(), buildLodgingBusiness()],
+});
 
 const LANG_LINKS = [
   { code: "fr", label: "Français", url: "/fr/" },
@@ -110,7 +74,7 @@ export default function RootRedirect() {
   const phoneDigits = contactInfo.phone.primary.replace(/[^+\d]/g, "");
 
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center px-6 py-12 max-w-4xl mx-auto text-center">
+    <main id="main-content" tabIndex={-1} className="min-h-screen flex flex-col items-center justify-center px-6 py-12 max-w-4xl mx-auto text-center">
       <header className="mb-10">
         <img
           src="/assets/logo-only-without-bg.avif"

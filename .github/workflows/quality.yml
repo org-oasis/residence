@@ -1,0 +1,27 @@
+name: Verify pull request
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/verify-site
+        with:
+          # Playwright intercepts every booking/auth request. A .test address
+          # keeps the artifact suitable for fork PRs without real credentials.
+          supabase-url: https://residence-calendar.example.test
+          supabase-publishable-key: sb_publishable_test_fixture

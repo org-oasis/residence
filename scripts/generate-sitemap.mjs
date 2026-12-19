@@ -4,11 +4,12 @@ import { writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { allApartments } from "../src/data/appData.ts";
 import { BLOG_ARTICLES } from "../src/lib/blog-data.generated.ts";
+import { getBlogIndexPaths } from "../src/lib/blog-pagination.ts";
+import { LOCALES } from "../src/lib/locales.ts";
+import { SITE_URL as HOSTNAME } from "../src/lib/site-url.ts";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const HOSTNAME = "https://residence-oasis.com";
-const LOCALES = ["fr", "en", "ar"];
-const STATIC_PATHS = ["", "/apartments", "/gallery", "/contact", "/reglement", "/blog"];
+const STATIC_PATHS = ["", "/apartments", "/gallery", "/contact", "/reglement"];
 const LEGAL_SLUGS = ["mentions-legales", "confidentialite", "conditions"];
 const LEGAL_PATHS = LEGAL_SLUGS.map((s) => `/legal/${s}`);
 const APT_PATHS = allApartments.map((a) => `/apartments/${a.slug}`);
@@ -17,33 +18,36 @@ const APT_PATHS = allApartments.map((a) => `/apartments/${a.slug}`);
 // Every localized page also depends on its locale dictionary, so it is added
 // on top of the route-specific sources below.
 const PAGE_SOURCES = {
-  "": ["src/pages/Index.tsx"],
+  "": ["src/pages/Index.tsx", "src/data/appData.ts", "src/data/pricing.ts", "src/lib/jsonld.ts"],
   "/apartments": ["src/pages/Apartments.tsx", "src/data/appData.ts", "src/data/pricing.ts"],
   "/gallery": ["src/pages/Gallery.tsx", "src/data/appData.ts"],
   "/contact": ["src/pages/Contact.tsx", "src/data/appData.ts"],
   "/reglement": ["src/pages/Reglement.tsx"],
-  "/blog": ["src/routes/blog-index.tsx"],
 };
 const APT_DETAIL_SOURCES = [
   "src/pages/ApartmentDetail.tsx",
   "src/data/appData.ts",
   "src/data/pricing.ts",
+  "src/lib/jsonld.ts",
 ];
 const LEGAL_SOURCES = ["src/pages/Legal.tsx"];
 
 /**
  * Last commit date per tracked file, newest first from a single `git log` pass
  * (one `git log -1` per file would mean ~200 process spawns per build).
- * Returns an empty map when git is unavailable or the repo has no history —
- * callers then fall back to the build date.
+ * Returns an empty map when Git history is unavailable or shallow.
  */
 function lastCommitDates() {
   const dates = new Map();
   let log;
   try {
+    const shallow = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+      cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"],
+    });
+    if (shallow.trim() === "true") return dates;
     log = execFileSync(
       "git",
-      ["log", "--pretty=format:%x00%cI", "--name-only", "--no-renames"],
+      ["log", "--pretty=format:%x00%cI", "--name-only", "--no-renames", "--", "src"],
       { cwd: ROOT, encoding: "utf8", maxBuffer: 256 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] },
     );
   } catch {
@@ -52,7 +56,7 @@ function lastCommitDates() {
   let commitDate = null;
   for (const line of log.split("\n")) {
     if (line.startsWith("\0")) {
-      commitDate = line.slice(1).trim();
+      commitDate = new Date(line.slice(1).trim()).toISOString();
     } else if (line && commitDate && !dates.has(line)) {
       // First hit wins: git log walks from the newest commit down.
       dates.set(line, commitDate);
@@ -62,38 +66,57 @@ function lastCommitDates() {
 }
 
 const COMMIT_DATES = lastCommitDates();
-const BUILD_DATE = new Date().toISOString();
+const HOME_COMPONENT_SOURCES = [...COMMIT_DATES.keys()]
+  .filter((file) => file.startsWith("src/components/home/"));
 
-/** Newest commit date among the given sources, or the build date if untracked. */
-function lastmodFor(sources) {
-  const known = sources.map((f) => COMMIT_DATES.get(f)).filter(Boolean);
-  if (known.length === 0) return BUILD_DATE;
-  return known.reduce((a, b) => (a > b ? a : b));
+/** Use the latest known source date. The date need not advance on a rebuild. */
+function lastmodFor(sources, contentDate) {
+  const known = [contentDate, ...sources.map((file) => COMMIT_DATES.get(file))].filter(Boolean);
+  return known.sort().at(-1);
 }
 
 const baseLocalized = LOCALES.flatMap((lang) => {
-  const dict = `src/locales/${lang}.ts`;
+  const shared = [`src/locales/${lang}.ts`, `src/locales/kit.${lang}.ts`, "src/lib/seo.ts"];
   return [
     ...STATIC_PATHS.map((p) => ({
       path: `/${lang}${p}`,
-      sources: [...PAGE_SOURCES[p], dict],
+      sources: [...PAGE_SOURCES[p], ...(p === "" ? HOME_COMPONENT_SOURCES : []), ...shared],
     })),
     ...APT_PATHS.map((p) => ({
       path: `/${lang}${p}`,
-      sources: [...APT_DETAIL_SOURCES, dict],
+      sources: [...APT_DETAIL_SOURCES, ...shared],
     })),
     ...LEGAL_PATHS.map((p) => ({
       path: `/${lang}${p}`,
-      sources: [...LEGAL_SOURCES, dict],
+      sources: [...LEGAL_SOURCES, ...shared],
     })),
   ];
 });
 // Each article has its own markdown source, so its <lastmod> is exact.
 const blogPaths = BLOG_ARTICLES.map((a) => ({
+  lang: a.lang,
   path: `/${a.lang}/blog/${a.slug}`,
   sources: [`src/content/blog/${a.slug}/${a.lang}.md`],
+  contentDate: a.dateModified || a.datePublished || undefined,
 }));
-const routes = [...baseLocalized, ...blogPaths];
+const blogIndexPaths = getBlogIndexPaths(BLOG_ARTICLES);
+const blogIndexes = LOCALES.flatMap((lang) => {
+  const articles = blogPaths.filter((article) => article.lang === lang);
+  // A new article can shift entries on every catalog page in this language.
+  const sources = [
+    "src/routes/blog-index.tsx",
+    "src/lib/blog-pagination.ts",
+    `src/locales/${lang}.ts`,
+    ...articles.flatMap((article) => article.sources),
+  ];
+  const contentDate = articles.map((article) => article.contentDate).filter(Boolean).sort().at(-1);
+  return blogIndexPaths.filter((index) => index.lang === lang)
+    .map(({ path }) => ({ path, sources, contentDate }));
+});
+const routes = [...baseLocalized, ...blogIndexes, ...blogPaths].map(({ path, sources, contentDate }) => ({
+  path,
+  lastmod: lastmodFor(sources, contentDate),
+}));
 
 // Always emit URLs with a trailing slash — matches the prerendered file layout
 // (`<lang>/<path>/index.html`) and avoids the GitHub Pages 301 (no-slash → with-slash)
@@ -102,11 +125,8 @@ const withTrailingSlash = (path) => (path.endsWith("/") ? path : `${path}/`);
 
 const urlset = routes
   .map(
-    ({ path, sources }) => `  <url>
-    <loc>${HOSTNAME}${withTrailingSlash(path)}</loc>
-    <lastmod>${lastmodFor(sources)}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    ({ path, lastmod }) => `  <url>
+    <loc>${HOSTNAME}${withTrailingSlash(path)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ""}
   </url>`,
   )
   .join("\n");
@@ -154,7 +174,7 @@ Sitemap: ${HOSTNAME}/sitemap.xml
 await writeFile(resolve(ROOT, "public/sitemap.xml"), sitemap);
 await writeFile(resolve(ROOT, "public/robots.txt"), robots);
 
-const dated = routes.filter(({ sources }) => lastmodFor(sources) !== BUILD_DATE).length;
+const dated = routes.filter(({ lastmod }) => lastmod).length;
 console.log(
-  `Generated public/sitemap.xml (${routes.length} URLs, ${dated} dated from git) and public/robots.txt`,
+  `Generated public/sitemap.xml (${routes.length} URLs, ${dated} with content dates) and public/robots.txt`,
 );

@@ -1,12 +1,10 @@
-import { useState, lazy, Suspense } from "react";
-import { Link, useNavigate, useViewTransitionState } from "react-router";
+import { Link, useViewTransitionState } from "react-router";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { useLocalizedHref } from "@/lib/i18n";
 import { COMMON_FEATURES } from "@/data/appData";
 import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { cn } from "@/lib/utils";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
   Calendar,
@@ -23,8 +21,7 @@ import { currentSeasonKey, eurFrom, rateDzd, tierForType } from "@/data/pricing"
 import ContactButtons from "./apartment-card/ContactButtons";
 import { DZD_UNIT, formatNumber } from "./home/format";
 import { ResponsiveImage } from "./ResponsiveImage";
-
-const CalendarAvailability = lazy(() => import("./CalendarAvailability"));
+import DeferredCalendar from "./calendar/DeferredCalendar";
 
 export interface ApartmentProps {
   id: string;
@@ -54,9 +51,6 @@ export default function ApartmentCard({
 }) {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
-  const navigate = useNavigate();
-  const [isHovered, setIsHovered] = useState(false);
-  const [calendarOpen, setCalendarOpen] = useState(false);
 
   const translatedName =
     t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] || apartment.name;
@@ -69,7 +63,6 @@ export default function ApartmentCard({
   // build-day rate; the weekly scheduled rebuild keeps it aligned with the
   // season windows, and hydration corrects it client-side on boundary days.
   const currentRateDz = rateDzd(tierForType(apartment.type), currentSeasonKey());
-  const goToDetail = () => navigate(detailHref, { viewTransition: true });
   // Named only while navigating to this apartment: one name per page.
   const isLeaving = useViewTransitionState(detailHref);
 
@@ -82,11 +75,7 @@ export default function ApartmentCard({
     `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apartment.id}`;
 
   return (
-    <div
-      className="hover-lift h-full rounded-3xl overflow-hidden border bg-card group"
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-    >
+    <div className="hover-lift h-full rounded-3xl overflow-hidden border bg-card group">
       <div className="relative overflow-hidden h-64">
         {/* Apartment number — top-left */}
         <div className="absolute top-4 left-4 z-10">
@@ -106,30 +95,28 @@ export default function ApartmentCard({
           loading={priority ? "eager" : "lazy"}
           fetchPriority={priority ? "high" : "auto"}
           style={isLeaving ? { viewTransitionName: APARTMENT_PHOTO_TRANSITION } : undefined}
-          className={cn(
-            "w-full h-full object-cover transition-transform duration-700 cursor-pointer",
-            isHovered ? "scale-[1.03]" : "scale-100",
-          )}
-          onClick={goToDetail}
+          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
         />
 
         {/* Overlay — title (left) + capacity (right) */}
-        <div
-          className="absolute inset-0 bg-linear-to-b from-transparent to-black/60 flex items-end p-6 cursor-pointer"
-          onClick={goToDetail}
-        >
+        <div className="absolute inset-0 bg-linear-to-b from-transparent to-black/60 flex items-end p-6">
           <div className="w-full flex items-end justify-between gap-3">
             {/* h2: the card sits directly under the page h1, and skipping a
                 level breaks screen-reader outline navigation. */}
-            <h2 className="text-white text-xl font-bold leading-tight text-left">
-              {translatedName}
+            <h2 className="text-white text-xl font-bold leading-tight text-start">
+              <Link
+                viewTransition
+                to={detailHref}
+                className="after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-sun"
+              >
+                {translatedName}
+              </Link>
             </h2>
-            <div className="text-right shrink-0">
+            <div className="relative text-end shrink-0">
               <Tooltip>
                 <TooltipTrigger asChild>
                   <button
                     type="button"
-                    onClick={(e) => e.stopPropagation()}
                     className="inline-flex items-center justify-end gap-1.5 text-white text-sm cursor-help"
                   >
                     <Users className="h-6 w-6" aria-hidden="true" />
@@ -206,20 +193,28 @@ export default function ApartmentCard({
               <span className="truncate">{t.apartments.filters.viewDetails}</span>
             </Link>
           </Button>
-          <Button
-            variant="outline"
-            className="flex-1 min-w-0 border-[var(--color-palm)] text-[var(--color-palm)] hover:bg-[var(--color-palm)]/5 [&_svg]:size-5"
-            onClick={() => setCalendarOpen(true)}
-            onMouseEnter={() => {
-              void import("./CalendarAvailability");
-            }}
-            onFocus={() => {
-              void import("./CalendarAvailability");
-            }}
-          >
-            <Calendar className="me-2 shrink-0" />
-            <span className="truncate">{t.apartments.availability || "Availability"}</span>
-          </Button>
+          <Dialog>
+            <DialogTrigger asChild>
+              <Button
+                variant="outline"
+                className="flex-1 min-w-0 border-[var(--color-palm)] text-[var(--color-palm)] hover:bg-[var(--color-palm)]/5 [&_svg]:size-5"
+              >
+                <Calendar className="me-2 shrink-0" aria-hidden="true" />
+                <span className="truncate">{t.apartments.availability}</span>
+              </Button>
+            </DialogTrigger>
+            <DialogContent
+              className="max-h-[90svh] w-[calc(100vw-1rem)] max-w-[420px] overflow-y-auto p-0 sm:w-fit sm:max-w-[95vw]"
+              aria-describedby={undefined}
+            >
+              <DialogHeader className="px-12 py-3">
+                <DialogTitle className="text-center">{t.apartments.availability}</DialogTitle>
+              </DialogHeader>
+              <div className="px-2 pb-3 sm:px-4 sm:pb-4">
+                <DeferredCalendar apartmentId={apartment.id} apartmentName={apartmentLabel} />
+              </div>
+            </DialogContent>
+          </Dialog>
         </div>
 
         <hr className="my-4" />
@@ -232,21 +227,6 @@ export default function ApartmentCard({
         />
       </div>
 
-      {/* Calendar modal — direct open, fade animations via CSS override */}
-      <Dialog open={calendarOpen} onOpenChange={setCalendarOpen}>
-        <DialogContent className="w-[calc(100vw-1rem)] max-w-[420px] sm:w-fit sm:max-w-[95vw] p-0">
-          <DialogHeader className="px-4 py-3 text-center sm:text-center">
-            <DialogTitle className="text-center sm:text-center">
-              {t.apartments.availability || "Availability"}
-            </DialogTitle>
-          </DialogHeader>
-          <div className="px-2 pb-3 sm:px-4 sm:pb-4 overflow-x-auto">
-            <Suspense fallback={null}>
-              <CalendarAvailability apartmentId={apartment.id} apartmentName={apartmentLabel} />
-            </Suspense>
-          </div>
-        </DialogContent>
-      </Dialog>
     </div>
   );
 }

@@ -14,7 +14,9 @@ concurrency:
 
 jobs:
   build-and-deploy:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: read
       pages: write
@@ -25,39 +27,14 @@ jobs:
 
     steps:
       - uses: actions/checkout@v6
-
-      # Node is needed by the prebuild scripts (generate-og.mjs, generate-blog-data.mjs)
-      - uses: actions/setup-node@v6
         with:
-          node-version: 24
+          fetch-depth: 0
+          persist-credentials: false
 
-      - uses: oven-sh/setup-bun@v2
+      - uses: ./.github/actions/verify-site
         with:
-          bun-version: latest
-
-      - name: Install dependencies (frozen lockfile)
-        run: bun install --frozen-lockfile
-
-      # Typecheck and tests read src/lib/blog-data.generated.ts, which is gitignored
-      # and normally produced by prebuild — generate it before the quality gate.
-      - name: Generate blog data
-        run: bun run blog:gen
-
-      - name: Typecheck
-        run: bun run typecheck
-
-      - name: Lint
-        run: bun run lint
-
-      # A failing test must stop the deployment, not ship a regression.
-      - name: Tests
-        run: bun test
-
-      - name: Build (prebuild generates OG images + blog data, then react-router build prerenders all routes)
-        run: bun run build
-        env:
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          supabase-url: ${{ secrets.VITE_SUPABASE_URL }}
+          supabase-publishable-key: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
 
       - name: Write CNAME for custom domain
         run: echo "residence-oasis.com" > build/client/CNAME

@@ -2,12 +2,10 @@
 /**
  * Sync Airbnb iCal calendars into the Supabase `bookings` table.
  *
- * For each apartment with a configured AIRBNB_*_CALENDAR env var, fetches the
- * listing's iCal export, extracts busy ranges and upserts them as rows with
- * source='airbnb' (keyed by external_uid). Rows created manually via the
- * admin panel (source='manual') are never touched. Airbnb rows that disappear
- * from the feed (cancellations) are deleted, but only future ones — past
- * rows are kept as history.
+ * Fetch and validate each configured Airbnb iCal export, then upsert by
+ * external_uid. Only reservations that have yet to start can be removed as
+ * cancellations. Existing reservations are preserved when a feed is
+ * incomplete or unexpectedly empty, and manual rows are always left alone.
  *
  * Required env:
  *   SUPABASE_URL         (falls back to VITE_SUPABASE_URL)
@@ -29,6 +27,19 @@ const CALENDARS = [
 ];
 
 const DAY_MS = 24 * 60 * 60 * 1000;
+const FEED_TIMEOUT_MS = 20_000;
+const ALGIERS_DATE = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Africa/Algiers",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
+
+export function residenceDate(now = new Date()) {
+  const parts = ALGIERS_DATE.formatToParts(now);
+  const part = (type) => parts.find((entry) => entry.type === type).value;
+  return `${part("year")}-${part("month")}-${part("day")}`;
+}
 
 /** Unfold RFC 5545 folded lines (continuation lines start with space/tab). */
 export function unfoldIcsLines(text) {
@@ -46,9 +57,11 @@ export function unfoldIcsLines(text) {
 
 /** "20260710" or "20260710T120000Z" → "2026-07-10". */
 export function icsDateToIso(value) {
-  const m = /^(\d{4})(\d{2})(\d{2})/.exec(value.trim());
+  const m = /^(\d{4})(\d{2})(\d{2})(?:T(?:[01]\d|2[0-3])[0-5]\d(?:[0-5]\d|60)Z?)?$/i.exec(value.trim());
   if (!m) return null;
-  return `${m[1]}-${m[2]}-${m[3]}`;
+  const iso = `${m[1]}-${m[2]}-${m[3]}`;
+  const date = new Date(`${iso}T00:00:00Z`);
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === iso ? iso : null;
 }
 
 /** Shift an ISO date by n days (UTC-safe). */
@@ -58,33 +71,53 @@ export function shiftIsoDate(iso, days) {
 }
 
 /**
- * Parse an Airbnb iCal export into events.
- * Returns [{ uid, startDate, endDateExclusive, summary, description }].
+ * Parse Airbnb events, including bare VEVENT fragments for local callers.
+ * Sync requires a complete calendar and rejects an invalid event rather than
+ * interpreting its absence as a canceled reservation.
  */
-export function parseIcs(text) {
+export function parseIcs(text, { requireCalendar = false } = {}) {
+  const lines = unfoldIcsLines(text.trim()).filter(Boolean);
+  if (requireCalendar && (lines[0]?.toUpperCase() !== "BEGIN:VCALENDAR" || lines.at(-1)?.toUpperCase() !== "END:VCALENDAR")) {
+    throw new Error("incomplete iCal document");
+  }
+
   const events = [];
+  const components = [];
   let current = null;
-  for (const line of unfoldIcsLines(text)) {
-    if (line === "BEGIN:VEVENT") {
-      current = {};
-      continue;
-    }
-    if (line === "END:VEVENT") {
-      if (current?.startDate && current?.endDateExclusive) events.push(current);
-      current = null;
-      continue;
-    }
-    if (!current) continue;
+  for (const [index, line] of lines.entries()) {
     const colon = line.indexOf(":");
-    if (colon === -1) continue;
+    if (colon < 1) throw new Error("invalid iCal content line");
     const name = line.slice(0, colon).split(";")[0].toUpperCase();
     const value = line.slice(colon + 1);
-    if (name === "UID") current.uid = value.trim();
-    else if (name === "DTSTART") current.startDate = icsDateToIso(value);
-    else if (name === "DTEND") current.endDateExclusive = icsDateToIso(value);
-    else if (name === "SUMMARY") current.summary = value.trim();
-    else if (name === "DESCRIPTION") current.description = value;
+    const parent = components.at(-1);
+
+    if (name === "BEGIN") {
+      const component = value.toUpperCase();
+      if (component === "VCALENDAR" && index !== 0) throw new Error("unexpected iCal calendar");
+      if (component === "VEVENT") {
+        if (parent && parent !== "VCALENDAR") throw new Error("invalid iCal event nesting");
+        current = {};
+      }
+      components.push(component);
+    } else if (name === "END") {
+      if (!parent || parent !== value.toUpperCase()) throw new Error("unmatched iCal component");
+      if (parent === "VEVENT") {
+        if (!current?.startDate || !current?.endDateExclusive) throw new Error("invalid iCal event dates");
+        if (requireCalendar && (!current.uid || current.startDate >= current.endDateExclusive)) {
+          throw new Error("invalid iCal reservation");
+        }
+        events.push(current);
+        current = null;
+      }
+      components.pop();
+    } else if (parent === "VEVENT") {
+      if (name === "UID") current.uid = value.trim();
+      if (name === "DTSTART") current.startDate = icsDateToIso(value);
+      if (name === "DTEND") current.endDateExclusive = icsDateToIso(value);
+      if (name === "SUMMARY") current.summary = value.trim();
+    }
   }
+  if (components.length) throw new Error("unfinished iCal component");
   return events;
 }
 
@@ -94,49 +127,54 @@ export function parseIcs(text) {
  * Events already fully in the past are skipped.
  */
 export function buildRows(apartmentId, events, todayIso) {
-  const rows = [];
+  const rows = new Map();
   for (const event of events) {
     const endDate = shiftIsoDate(event.endDateExclusive, -1);
     if (endDate < event.startDate || endDate < todayIso) continue;
     const uid = event.uid ?? `${event.startDate}_${event.endDateExclusive}`;
-    // Nothing guest-identifying goes in `note`: Airbnb puts the reservation code
-    // and the guest's phone digits in DESCRIPTION, and this column is served to
-    // whoever queries the table. Only the kind of block is worth recording.
+    // Store the kind of block without importing the feed's guest details.
     const isBlock = /not available/i.test(event.summary ?? "");
     const externalUid = `airbnb:${apartmentId}:${uid}`;
-    rows.push({
+    const previous = rows.get(externalUid);
+    if (previous) {
+      if (previous.start_date !== event.startDate || previous.end_date !== endDate) {
+        throw new Error("conflicting iCal events share a reservation identifier");
+      }
+      continue;
+    }
+    rows.set(externalUid, {
       apartment_id: apartmentId,
       start_date: event.startDate,
       end_date: endDate,
       note: isBlock ? "Airbnb — Not available" : "Airbnb — Reserved",
-      // `source` doubles as the reservation key. Blocked-off days share one, so
-      // consecutive blocks read as a single unavailable stretch; every
-      // reservation keeps its own, so two guests arriving back to back are
-      // never drawn as one stay.
-      // Keyed per event, blocks included: `source` is what groups nights into
-      // one pill, so a shared key would merge two adjacent blocks into one.
+      // One pill per event, including separate adjacent unavailable blocks.
       source: externalUid,
       external_uid: externalUid,
     });
   }
-  return rows;
+  return [...rows.values()];
 }
 
-async function fetchIcs(url) {
-  const response = await fetch(url, { redirect: "follow" });
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status} ${response.statusText}`);
+export async function fetchIcs(url) {
+  const signal = AbortSignal.timeout(FEED_TIMEOUT_MS);
+  let response;
+  try {
+    response = await fetch(url, { redirect: "follow", signal });
+  } catch {
+    // Fetch errors may include the private calendar URL.
+    throw new Error(signal.aborted ? "iCal request timed out" : "could not reach iCal feed");
   }
-  const body = await response.text();
-  if (!body.includes("BEGIN:VCALENDAR")) {
-    throw new Error("response is not an iCal document");
+  if (!response.ok) throw new Error(`iCal feed returned HTTP ${response.status}`);
+  try {
+    return await response.text();
+  } catch {
+    throw new Error(signal.aborted ? "iCal request timed out" : "could not read iCal feed");
   }
-  return body;
 }
 
-async function syncApartment(supabase, apartmentId, icsText, todayIso, dryRun) {
-  const rows = buildRows(apartmentId, parseIcs(icsText), todayIso);
-  const keptUids = rows.map((row) => row.external_uid);
+export async function syncApartment(supabase, apartmentId, icsText, todayIso, dryRun) {
+  const rows = buildRows(apartmentId, parseIcs(icsText, { requireCalendar: true }), todayIso);
+  const keptUids = new Set(rows.map((row) => row.external_uid));
 
   const { data: existing, error: selectError } = await supabase
     .from("bookings")
@@ -147,8 +185,11 @@ async function syncApartment(supabase, apartmentId, icsText, todayIso, dryRun) {
   if (selectError) throw new Error(`select failed: ${selectError.message}`);
 
   const staleIds = (existing ?? [])
-    .filter((row) => !keptUids.includes(row.external_uid))
+    .filter((row) => row.start_date > todayIso && row.external_uid && !keptUids.has(row.external_uid))
     .map((row) => row.id);
+  if (rows.length === 0 && staleIds.length > 0) {
+    throw new Error("empty iCal snapshot with future reservations on record; verify the feed before clearing them");
+  }
 
   console.log(
     `  apartment ${apartmentId}: ${rows.length} busy range(s) in feed, ` +
@@ -169,6 +210,9 @@ async function syncApartment(supabase, apartmentId, icsText, todayIso, dryRun) {
     const { error: deleteError } = await supabase
       .from("bookings")
       .delete()
+      .eq("apartment_id", apartmentId)
+      .like("source", "airbnb%")
+      .gt("start_date", todayIso)
       .in("id", staleIds);
     if (deleteError) throw new Error(`delete failed: ${deleteError.message}`);
   }
@@ -182,15 +226,19 @@ async function main() {
     console.error("Missing SUPABASE_URL (or VITE_SUPABASE_URL) / SUPABASE_SECRET_KEY.");
     process.exit(1);
   }
+  if (!CALENDARS.some(({ envVar }) => process.env[envVar]?.trim())) {
+    console.error("No Airbnb calendars are configured.");
+    process.exit(1);
+  }
 
   const supabase = createClient(url, secretKey, { auth: { persistSession: false } });
-  const todayIso = new Date().toISOString().slice(0, 10);
+  const todayIso = residenceDate();
   const failures = [];
   let synced = 0;
 
   for (const { envVar, apartmentId } of CALENDARS) {
-    const icalUrl = process.env[envVar];
-    if (!icalUrl || icalUrl.trim().length === 0) {
+    const icalUrl = process.env[envVar]?.trim();
+    if (!icalUrl) {
       console.log(`- ${envVar} not set, skipping apartment ${apartmentId}`);
       continue;
     }

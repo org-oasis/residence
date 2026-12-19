@@ -50,7 +50,7 @@ export default function CompareTable({ headingId, current }: CompareTableProps) 
             <th scope="col">{c.count}</th>
             <th scope="col">{c.extra}</th>
             <th scope="col">{c.from}</th>
-            <td />
+            <th scope="col"><span className="sr-only">{c.see}</span></th>
           </tr>
         </thead>
         <tbody>

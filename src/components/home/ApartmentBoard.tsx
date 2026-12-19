@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link, useViewTransitionState } from "react-router";
 import { ArrowRight } from "@/components/icons";
 import { NumberTicker } from "@/components/motion/NumberTicker";
+import { ResponsiveImage } from "@/components/ResponsiveImage";
+import { thumbOf } from "@/components/kit/apartment";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments } from "@/data/appData";
@@ -18,10 +20,10 @@ function RowThumb({ href, src }: { href: string; src: string }) {
   return (
     <span className="board__thumb hover-zoom">
       <img
-        src={src.replace(".avif", "-480w.avif")}
+        src={thumbOf(src)}
         alt=""
-        width={480}
-        height={360}
+        width={288}
+        height={288}
         loading="lazy"
         decoding="async"
         style={photoName(leaving)}
@@ -66,27 +68,24 @@ export default function ApartmentBoard() {
             </h2>
             <p className="lead">{b.lead}</p>
           </div>
-          <div className="seg" role="group" aria-label={b.currency}>
+          <fieldset className="seg" aria-label={b.currency}>
             <button type="button" aria-pressed={currency === "dzd"} onClick={() => setCurrency("dzd")}>
               {b.dzd}
             </button>
             <button type="button" aria-pressed={currency === "eur"} onClick={() => setCurrency("eur")}>
               {b.eur}
             </button>
-          </div>
+          </fieldset>
         </div>
 
         <div className="board__grid">
           <div className="board__preview" aria-hidden="true">
             {seen.map((i) => (
-              <img
+              <ResponsiveImage
                 key={allApartments[i].id}
                 src={allApartments[i].image}
-                srcSet={`${allApartments[i].image.replace(".avif", "-768w.avif")} 768w, ${allApartments[i].image} 1000w`}
                 sizes="(min-width: 64rem) 40vw, 1px"
                 alt=""
-                loading="lazy"
-                decoding="async"
                 data-active={i === active ? "" : undefined}
                 style={photoName(i === active && previewLeaving)}
               />

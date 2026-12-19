@@ -1,8 +1,29 @@
 import type { MetaDescriptor } from "react-router";
+import { TOP_MENU_PAGES } from "@/data/navigation";
 import { LOCALES, ogLocaleFor, type Lang } from "@/lib/i18n";
+import { SITE_URL } from "./site-url";
 
-export const SITE_URL = "https://residence-oasis.com";
+export { SITE_URL } from "./site-url";
 const DEFAULT_OG = "/og/og-home.png";
+export const SHARE_CARD_WIDTH = 1200;
+export const SHARE_CARD_HEIGHT = 630;
+
+const menuShareCards = new Set(TOP_MENU_PAGES.map(({ slug }) => `/og/og-${slug}.png`));
+const apartmentShareCard = /^\/og\/apartment-[a-z\d-]+\.jpg$/;
+
+export function apartmentShareImage(slug: string): string {
+  return `/og/apartment-${slug}.jpg`;
+}
+
+function shareCardTags(image: string): MetaDescriptor[] {
+  const format = menuShareCards.has(image) ? "png" : apartmentShareCard.test(image) ? "jpeg" : null;
+  if (!format) return [];
+  return [
+    { property: "og:image:width", content: String(SHARE_CARD_WIDTH) },
+    { property: "og:image:height", content: String(SHARE_CARD_HEIGHT) },
+    { property: "og:image:type", content: `image/${format}` },
+  ];
+}
 
 export interface SeoInput {
   lang: Lang;
@@ -11,6 +32,7 @@ export interface SeoInput {
   title: string;
   description: string;
   image?: string;
+  type?: "website" | "article";
   noindex?: boolean;
   jsonLd?: Array<Record<string, unknown>>;
 }
@@ -35,28 +57,30 @@ export function buildMeta({
   title,
   description,
   image = DEFAULT_OG,
+  type = "website",
   noindex = false,
   jsonLd = [],
 }: SeoInput): MetaDescriptor[] {
-  const canonical = buildLocalizedUrl(lang, pathname);
-  const ogImage = image.startsWith("http") ? image : `${SITE_URL}${image}`;
   const tags: MetaDescriptor[] = [
     { title },
     { name: "description", content: description },
-    { tagName: "link", rel: "canonical", href: canonical },
     {
       name: "robots",
       content: noindex ? "noindex, nofollow" : "index, follow",
     },
+  ];
+  if (noindex) return tags;
+
+  const canonical = buildLocalizedUrl(lang, pathname);
+  const ogImage = image.startsWith("http") ? image : `${SITE_URL}${image}`;
+  tags.push(
+    { tagName: "link", rel: "canonical", href: canonical },
     { property: "og:title", content: title },
     { property: "og:description", content: description },
     { property: "og:image", content: ogImage },
-    // Explicit dimensions required by WhatsApp's preview bot (without them it skips the preview).
-    { property: "og:image:width", content: "1200" },
-    { property: "og:image:height", content: "630" },
-    { property: "og:image:type", content: "image/png" },
+    ...shareCardTags(image),
     { property: "og:image:alt", content: title },
-    { property: "og:type", content: "website" },
+    { property: "og:type", content: type },
     { property: "og:url", content: canonical },
     { property: "og:locale", content: ogLocaleFor(lang) },
     { property: "og:site_name", content: "Résidence Oasis" },
@@ -64,7 +88,7 @@ export function buildMeta({
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
     { name: "twitter:image", content: ogImage },
-  ];
+  );
 
   for (const altLang of LOCALES) {
     tags.push({
