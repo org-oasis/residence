@@ -1,5 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import ErrorBoundary from "@/components/ErrorBoundary";
+import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 
@@ -45,7 +46,16 @@ export default function DeferredCalendar({ apartmentId, apartmentName }: Deferre
   return (
     <div ref={region} tabIndex={-1} role="group" aria-label={t.apartments.availability} className="min-h-[27rem]">
       {requested ? (
-        <ErrorBoundary fallback={<p role="alert" className="pt-10 text-center">{contact}</p>}>
+        <ErrorBoundary fallback={
+          <div className="space-y-3 pt-10 text-center">
+            <p role="alert">{contact}</p>
+            {/* A script that failed once stays failed for this page (or was
+                replaced by a newer deployment): only a reload gets it back. */}
+            <Button type="button" variant="outline" onClick={() => window.location.reload()}>
+              {t.apartments.calendar.retry}
+            </Button>
+          </div>
+        }>
           <Suspense fallback={<p role="status" className="pt-10 text-center text-sm text-muted-foreground">{t.apartments.loadingCalendar}</p>}>
             <CalendarAvailability apartmentId={apartmentId} apartmentName={apartmentName} />
           </Suspense>

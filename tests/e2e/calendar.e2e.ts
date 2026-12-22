@@ -53,7 +53,8 @@ test("availability loads on scroll and exposes three full months of read-only bo
   }
   const blocked = page.locator(`[data-day="${historicalBooking.start_date}"].rdp-booked-public`);
   await expect(blocked).toHaveAttribute("data-disabled", "true");
-  await expect(blocked).toHaveCSS("background-color", "rgb(254, 226, 226)");
+  await expect(blocked).toHaveCSS("text-decoration-line", "line-through");
+  await expect(blocked).not.toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
   await expect(previous).toBeDisabled();
 });
 
@@ -96,6 +97,21 @@ test("listing availability opens from the keyboard and returns focus to the card
   expect(requests.filter((path) => path === "/rest/v1/bookings")).toHaveLength(1);
 });
 
+test("the sign-in form says so when codes cannot be sent", async ({ page, serveBookingRequests }) => {
+  serveBookingRequests(async (route, url) => {
+    if (url.pathname === "/auth/v1/otp") {
+      return bookingResponse(route, { code: 422, error_code: "email_provider_disabled", msg: "Email logins are disabled" }, 422);
+    }
+    return bookingResponse(route, []);
+  });
+  await page.goto(`${apartment}#apt-calendar`);
+  await page.locator("summary").filter({ hasText: /^Manage calendar$/ }).click();
+  await page.getByLabel("Email address", { exact: true }).fill("owner@example.test");
+  await page.getByRole("button", { name: "Send sign-in code" }).click();
+  await expect(page.locator("details").getByRole("alert")).toHaveText(/could not send a code/i);
+  await expect(page.getByLabel(/Sign-in code/)).toHaveCount(0);
+});
+
 for (const isOwner of [true, false]) {
   test(isOwner ? "owners can recover from an unsuccessful booking update" : "calendar notes stay private for signed-in non-owners", async ({
     page, serveBookingRequests,
@@ -121,6 +137,7 @@ for (const isOwner of [true, false]) {
       end_date: "2027-01-07",
     };
     let checked = false;
+    let accessChecks = 0;
     let privateReads = 0;
     let edits = 0;
     let storedNote = note;
@@ -140,7 +157,8 @@ for (const isOwner of [true, false]) {
       if (operation === "POST /rest/v1/rpc/calendar_is_admin") {
         expect(request.headers().authorization).toBe(`Bearer ${token}`);
         checked = true;
-        return bookingResponse(route, isOwner);
+        // The recheck after a token refresh fails: the owner's tools must stay open.
+        return ++accessChecks === 1 ? bookingResponse(route, isOwner) : bookingResponse(route, { message: "unavailable" }, 503);
       }
       if (operation === "POST /auth/v1/logout") return bookingResponse(route, {});
       if (operation === "PATCH /rest/v1/bookings") {
@@ -183,7 +201,17 @@ for (const isOwner of [true, false]) {
       await page.getByRole("button", { name: new RegExp(note) }).click();
       const dialog = page.getByRole("dialog", { name: "Edit booking" });
       const updatedNote = "Updated synthetic owner note";
-      await dialog.getByRole("textbox", { name: "Note (admin-only)" }).fill(updatedNote);
+      const noteField = dialog.getByRole("textbox", { name: "Note (admin-only)" });
+      await noteField.fill(updatedNote);
+      const recheck = page.waitForResponse((response) => response.url().endsWith("/rpc/calendar_is_admin") && response.status() === 503);
+      // The SDK refreshes the token every hour and tells every tab on this channel.
+      await page.evaluate(({ access_token, refreshedUser }) => {
+        const channel = new BroadcastChannel("residence-calendar-owner");
+        channel.postMessage({ event: "TOKEN_REFRESHED", session: { access_token, refresh_token: "next", expires_in: 3600, token_type: "bearer", user: refreshedUser } });
+        channel.close();
+      }, { access_token: `${token}-next`, refreshedUser: user });
+      await (await recheck).finished();
+      await expect(noteField).toHaveValue(updatedNote);
       await dialog.getByRole("button", { name: "Save", exact: true }).click();
       await expect(dialog.getByRole("alert")).toHaveText(/could not save this booking/i);
       await dialog.getByRole("button", { name: "Save", exact: true }).click();

@@ -13,8 +13,9 @@ export function CalendarSignIn({ access }: { access: CalendarAccess }) {
   const [code, setCode] = useState("");
   const [sent, setSent] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<"signInFailed" | "signOutFailed" | null>(null);
+  const [error, setError] = useState<"codeNotSent" | "signInFailed" | "signOutFailed" | null>(null);
   const submitting = useRef(false);
+  const panel = useRef<HTMLDivElement>(null);
 
   const perform = async (operation: () => Promise<void>, failure: NonNullable<typeof error>) => {
     if (submitting.current) return;
@@ -41,24 +42,34 @@ export function CalendarSignIn({ access }: { access: CalendarAccess }) {
       }
       await access.verifyCode(email.trim(), code);
       setCode("");
-    }, "signInFailed");
+    }, sent ? "signInFailed" : "codeNotSent");
   };
 
   if (access.hasSession || access.checking) {
     return (
-      <div className="mt-4 text-center text-sm">
+      <div ref={panel} tabIndex={-1} className="mt-4 text-center text-sm">
         {error && <p role="alert">{copy[error]}</p>}
         {access.checking && <p role="status">{t.apartments.loadingData}</p>}
-        {!access.owner && !access.checking && <p role="status">{copy.accessDenied}</p>}
-        <Button type="button" variant="outline" size="sm" disabled={busy} onClick={() => {
-          void perform(async () => {
-            await access.signOut();
-            setSent(false);
-            setEmail("");
-          }, "signOutFailed");
-        }}>
-          {copy.signOut}
-        </Button>
+        {access.checkFailed && <p role="alert">{copy.accessCheckFailed}</p>}
+        {!access.owner && !access.checking && !access.checkFailed && <p role="status">{copy.accessDenied}</p>}
+        <div className="mt-2 flex flex-wrap justify-center gap-2">
+          {access.checkFailed && (
+            <Button type="button" size="sm" disabled={busy} onClick={() => {
+              // This button leaves while the check runs: keep keyboard focus in the panel.
+              panel.current?.focus();
+              access.retryCheck();
+            }}>{copy.retry}</Button>
+          )}
+          <Button type="button" variant="outline" size="sm" disabled={busy} onClick={() => {
+            void perform(async () => {
+              await access.signOut();
+              setSent(false);
+              setEmail("");
+            }, "signOutFailed");
+          }}>
+            {copy.signOut}
+          </Button>
+        </div>
       </div>
     );
   }

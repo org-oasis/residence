@@ -1,7 +1,6 @@
 import { createContext, useContext, type CSSProperties } from "react";
 import { DayButton, type DayButtonProps } from "@daypicker/react";
 import { differenceInCalendarDays, getDay } from "date-fns";
-import { cn } from "@/lib/utils";
 import { findBookingForDate, isFirstDayOfBooking, isManualBooking, parseIsoDate } from "./utils";
 import type { Booking } from "./types";
 
@@ -61,7 +60,7 @@ export default function CustomDayButton({
       type="button"
       title={note ?? undefined}
       onClick={handleClick}
-      className={cn(className, "rdp-day-button-reset")}
+      className={className}
     >
       <span className="relative z-10">{children}</span>
       {showNoteLabel && booking && (

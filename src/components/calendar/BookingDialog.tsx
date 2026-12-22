@@ -61,7 +61,7 @@ export function BookingDialog({
 
   return (
     <Dialog open={open} onOpenChange={(next) => { if (!next && !submitting.current) onClose(); }}>
-      <DialogContent className="max-w-md">
+      <DialogContent className="max-w-md" closeLabel={t.a11y.close}>
         <DialogHeader>
           <DialogTitle>
             {mode === "edit" ? t.apartments.calendar.editBooking : t.apartments.calendar.addBooking}
@@ -86,7 +86,7 @@ export function BookingDialog({
           </p>
         </div>
         {error && <p role="alert" className="text-sm text-destructive">{t.apartments.calendar[error]}</p>}
-        <DialogFooter className="flex-row justify-between sm:justify-between gap-2">
+        <DialogFooter className="flex-row justify-between sm:justify-between">
           <div>
             {mode === "edit" && onDelete && (
               <Button variant="destructive" onClick={handleDelete} disabled={busy}>

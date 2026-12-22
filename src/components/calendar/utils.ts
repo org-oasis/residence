@@ -140,14 +140,6 @@ export function isFirstDayOfBooking(date: Date, booking: Booking): boolean {
   return isSameDay(date, parseIsoDate(booking.start_date));
 }
 
-export function isLastDayOfBooking(date: Date, booking: Booking): boolean {
-  return isSameDay(date, parseIsoDate(booking.end_date));
-}
-
-export function isSingleDayBooking(booking: Booking): boolean {
-  return booking.start_date === booking.end_date;
-}
-
 export function bookingDayCount(booking: Booking): number {
   const start = parseIsoDate(booking.start_date);
   const end = parseIsoDate(booking.end_date);
