@@ -6,6 +6,8 @@ function buildConfig(values) {
     VITE_SUPABASE_URL: "https://calendar.example.test",
     VITE_SUPABASE_PUBLISHABLE_KEY: "sb_publishable_test_fixture",
     VITE_SUPABASE_ANON_KEY: "",
+    VITE_GOOGLE_MAPS_API_KEY: "",
+    VITE_GOOGLE_PLACE_ID: "",
     ...values,
   };
   const previous = Object.fromEntries(Object.keys(env).map((key) => [key, process.env[key]]));
@@ -58,6 +60,25 @@ describe("Vite client credential boundary", () => {
       try { buildConfig({ VITE_SUPABASE_URL: endpoint }); } catch (error) { message = error.message; }
       expect(message).toContain("VITE_SUPABASE_URL");
       expect(message).not.toContain(endpoint);
+    }
+  });
+  test("accepts a Google browser key with its place ID, or neither", () => {
+    const key = `AIza${"x".repeat(35)}`;
+    expect(() => buildConfig({ VITE_GOOGLE_MAPS_API_KEY: key, VITE_GOOGLE_PLACE_ID: "ChIJfixturePlaceId0001" })).not.toThrow();
+    expect(() => buildConfig({ VITE_GOOGLE_MAPS_API_KEY: "", VITE_GOOGLE_PLACE_ID: "" })).not.toThrow();
+  });
+  test("rejects half a Google configuration and malformed values without echoing them", () => {
+    const key = `AIza${"x".repeat(35)}`;
+    for (const values of [
+      { VITE_GOOGLE_MAPS_API_KEY: key },
+      { VITE_GOOGLE_PLACE_ID: "ChIJfixturePlaceId0001" },
+      { VITE_GOOGLE_MAPS_API_KEY: "sk-not-a-browser-key-fixture", VITE_GOOGLE_PLACE_ID: "ChIJfixturePlaceId0001" },
+      { VITE_GOOGLE_MAPS_API_KEY: key, VITE_GOOGLE_PLACE_ID: "bad id/../x" },
+    ]) {
+      let message = "";
+      try { buildConfig(values); } catch (error) { message = error.message; }
+      expect(message).toContain("VITE_GOOGLE");
+      for (const value of Object.values(values)) expect(message).not.toContain(value);
     }
   });
 });

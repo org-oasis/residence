@@ -74,6 +74,8 @@ export const landingEn = {
     rating: "{rating} out of 5 on Google",
     readAll: "Read the reviews on Google",
     translated: "Translated from French",
+    googleTranslated: "Translated by Google",
+    source: "Reviews from",
   },
   where: {
     title: "Filfila, between Skikda and the sea",

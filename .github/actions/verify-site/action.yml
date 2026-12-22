@@ -8,6 +8,14 @@ inputs:
   supabase-publishable-key:
     description: Publishable client key, or a synthetic key for pull requests.
     required: true
+  google-maps-api-key:
+    description: Optional browser key for the live Google reviews (referrer-restricted, Places API (New) only).
+    required: false
+    default: ''
+  google-place-id:
+    description: Optional Google place ID of the residence, set together with the key.
+    required: false
+    default: ''
 
 runs:
   using: composite
@@ -48,6 +56,8 @@ runs:
       env:
         VITE_SUPABASE_URL: ${{ inputs.supabase-url }}
         VITE_SUPABASE_PUBLISHABLE_KEY: ${{ inputs.supabase-publishable-key }}
+        VITE_GOOGLE_MAPS_API_KEY: ${{ inputs.google-maps-api-key }}
+        VITE_GOOGLE_PLACE_ID: ${{ inputs.google-place-id }}
 
     - name: Install the locked Playwright browser
       run: bun run playwright install --with-deps chromium

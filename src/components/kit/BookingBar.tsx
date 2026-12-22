@@ -7,6 +7,7 @@ import { allApartments, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { nameOf, thumbOf } from "./apartment";
 import { whatsappHref } from "./whatsapp";
+import { useGoogleRating } from "@/lib/google-place";
 
 /** The bar rises once the reader is this far down the first screen. */
 const SHOW_AFTER = 0.6;
@@ -22,6 +23,7 @@ const DETAIL_PATH = /\/apartments\/([^/]+)\/?$/;
  */
 export default function BookingBar() {
   const { t, language } = useLanguage();
+  const googleRating = useGoogleRating(googleReviews.rating);
   const loc = useLocalizedHref();
   const { pathname } = useLocation();
   const [shown, setShown] = useState(false);
@@ -55,7 +57,7 @@ export default function BookingBar() {
             <small>{siteConfig.name}</small>
             <strong>
               <Star className="bbar__star" aria-hidden="true" />
-              {fill(t.kit.detail.rating, { rating: formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 }) })}
+              {fill(t.kit.detail.rating, { rating: formatNumber(language, googleRating, { minimumFractionDigits: 1 }) })}
             </strong>
           </p>
         )}

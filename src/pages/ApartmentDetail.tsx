@@ -42,6 +42,7 @@ import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { getFeatureIcon } from "@/lib/iconUtils";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, getApartmentBySlug, googleReviews } from "@/data/appData";
+import { useGoogleRating } from "@/lib/google-place";
 import { currentSeasonKey, eurFrom, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
 import { apartmentShareImage, buildMeta, fitTitle } from "@/lib/seo";
@@ -122,6 +123,7 @@ export default function ApartmentDetail() {
   // The active-season badge describes the visitor's date, which need not be
   // the date this static page was built. Keep the rate table itself crawlable.
   const season = useSyncExternalStore(subscribeSeason, currentSeasonKey, getPrerenderedSeason);
+  const googleRating = useGoogleRating(googleReviews.rating);
 
   if (!apartment) {
     return <RouteFailurePage language={language} />;
@@ -141,7 +143,7 @@ export default function ApartmentDetail() {
   const extra = tier === "f2jacuzzi" || tier === "f3" ? t.kit.compare.extras[tier] : null;
   const unit = DZD_UNIT[language];
   const price = `${formatNumber(language, apartment.pricedz)} ${unit}`;
-  const rating = formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 });
+  const rating = formatNumber(language, googleRating, { minimumFractionDigits: 1 });
   const floor = t.floors[String(apartment.floor) as keyof typeof t.floors] || String(apartment.floor);
   const book = whatsappHref(t.contact.messagePrefix, { name, id: apartment.id, phone: apartment.contactPhone });
   const telegram = `https://t.me/residence_oasis?text=${encodeURIComponent(`${t.contact.messagePrefix} "${name}" [N°${apartment.id}]`)}`;

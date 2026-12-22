@@ -6,6 +6,7 @@ import SeaToggle from "@/components/kit/SeaToggle";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { contactInfo, googleReviews, PRICE_DZD_MIN } from "@/data/appData";
+import { useGoogleRating } from "@/lib/google-place";
 import { DZD_UNIT, formatNumber } from "./format";
 
 const HERO_PHOTO = "/assets/COMMON/05.avif";
@@ -17,6 +18,7 @@ export default function HomeHero() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const h = t.landing.hero;
+  const googleRating = useGoogleRating(googleReviews.rating);
 
   return (
     <section className="hero" aria-labelledby="hero-title">
@@ -74,7 +76,7 @@ export default function HomeHero() {
             >
               <span className="fact__value">
                 <Star className="fact__star" aria-hidden="true" />
-                <bdi>{formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 })}</bdi>
+                <bdi>{formatNumber(language, googleRating, { minimumFractionDigits: 1 })}</bdi>
               </span>
               <span className="fact__label">{h.ratingLabel}</span>
             </a>

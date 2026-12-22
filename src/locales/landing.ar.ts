@@ -75,6 +75,8 @@ export const landingAr: typeof landingEn = {
     rating: "{rating} من 5 على Google",
     readAll: "اقرأ التقييمات على Google",
     translated: "مترجم من الفرنسية",
+    googleTranslated: "ترجمة Google",
+    source: "التقييمات من",
   },
   where: {
     title: "فلفلة، بين سكيكدة والبحر",
