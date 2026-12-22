@@ -33,7 +33,7 @@ The browser suite uses the production build and intercepts calendar and authenti
 VITE_SUPABASE_URL=https://residence-calendar.example.test \
 VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_test_fixture \
   bun run build
-bun run playwright install chromium
+bun run browser:install
 bun run test:e2e
 ```
 
@@ -43,6 +43,7 @@ The root page leads to `/fr/`. The `/fr/`, `/en/`, and `/ar/` sites each include
 
 - Add each new public route to `react-router.config.ts` so it is included in the static build. Update the sitemap generator when adding a new page type.
 - Edit rates and capacities in `src/data/pricing.ts`. The apartment pages, price filters, structured data and generated blog tables use that data.
+- After you add or replace a photo in `public/assets/`, run `bun run images:gen` and commit the smaller copies with `scripts/image-fingerprints.json`. Without them, every deployment encodes the photo again.
 - Read `WRITING.md` before you add or change an article. It lists the confirmed facts and what must never be written.
 - `src/lib/seo.ts` and `src/lib/jsonld.ts` contain shared metadata and structured data. `scripts/generate-sitemap.mjs` and `scripts/generate-markdown.mjs` handle the corresponding static files.
 

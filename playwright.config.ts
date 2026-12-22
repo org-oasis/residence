@@ -6,7 +6,9 @@ export default defineConfig({
   testMatch: "**/*.e2e.ts",
   forbidOnly: !!process.env.CI,
   retries: 0,
-  workers: 2,
+  // Every test opens its own page on a read-only static server.
+  fullyParallel: true,
+  workers: 4,
   use: {
     baseURL: "http://127.0.0.1:43128",
     browserName: "chromium",

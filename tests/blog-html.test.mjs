@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { joinThousands, renderBlogBody } from "../scripts/blog-html.mjs";
+import { joinThousands, readingMinutes, renderBlogBody } from "../scripts/blog-html.mjs";
 import { parseBlogSource } from "../scripts/blog-frontmatter.mjs";
 
 test("only accepts a YAML frontmatter mapping and preserves the article body", () => {
@@ -65,4 +65,14 @@ test("keeps a price in one piece, so Arabic text cannot show it backwards", () =
     const html = renderBlogBody("{{PRICING_TABLE}}\n\n{{EXTRA_PERSON_NOTE}} 12 500 DA", lang);
     expect(html).not.toMatch(/\d \d{3}(?!\d)/);
   }
+});
+
+test.each([
+  ["an empty article", "", 1],
+  ["one full minute", "plage ".repeat(200), 1],
+  ["one word more", "plage\n".repeat(201), 2],
+  ["Arabic text", "\u0634\u0627\u0637\u0626 ".repeat(401), 3],
+  ["a price held together by a no-break space", "13\u00a0000 ".repeat(200), 1],
+])("rounds the reading time up at 200 words a minute: %s", (_case, text, minutes) => {
+  expect(readingMinutes(text)).toBe(minutes);
 });

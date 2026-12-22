@@ -172,3 +172,11 @@ export function renderBlogBody(source, lang) {
     .replaceAll("{{EXTRA_PERSON_NOTE}}", I18N[lang].extraPersonNote);
   return frameTables(sanitizeHtml(marked.parse(markdown, { async: false }), editorialHtml), lang);
 }
+
+const WORDS_PER_MINUTE = 200;
+
+/** Whole minutes, at least one. A price joined by a no-break space is one word. */
+export function readingMinutes(text) {
+  const words = text.match(/[^ \n\r\t]+/g)?.length ?? 0;
+  return Math.max(1, Math.ceil(words / WORDS_PER_MINUTE));
+}

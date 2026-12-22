@@ -40,8 +40,11 @@ runs:
       run: bun run generate
       shell: bash
 
-    - name: Typecheck, lint and test
-      run: bun run typecheck && bun run lint && bun run test:coverage
+    # The runner image already has every library the headless browser needs, so
+    # no system package is installed: a slow Ubuntu mirror once took 7 minutes.
+    # The step fails if any of the four scripts fails.
+    - name: Typecheck, lint, test and download the test browser
+      run: bun run --parallel typecheck lint test:coverage browser:install
       shell: bash
 
     - name: Build the static site
@@ -58,10 +61,6 @@ runs:
         VITE_SUPABASE_PUBLISHABLE_KEY: ${{ inputs.supabase-publishable-key }}
         VITE_GOOGLE_MAPS_API_KEY: ${{ inputs.google-maps-api-key }}
         VITE_GOOGLE_PLACE_ID: ${{ inputs.google-place-id }}
-
-    - name: Install the locked Playwright browser
-      run: bun run playwright install --with-deps chromium
-      shell: bash
 
     - name: Test the production build in Chromium
       run: bun run test:e2e

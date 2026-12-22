@@ -47,13 +47,11 @@ if (missing.length) {
   process.exit(1);
 }
 
-for (const apartment of allApartments) {
-  const destination = join(PUBLIC_DIR, apartmentShareImage(apartment.slug));
-  await sharp(join(PUBLIC_DIR, apartment.image))
+await Promise.all(allApartments.map((apartment) =>
+  sharp(join(PUBLIC_DIR, apartment.image))
     .resize(SHARE_CARD_WIDTH, SHARE_CARD_HEIGHT, { fit: "cover" })
     .jpeg({ quality: 82, mozjpeg: true })
-    .toFile(destination);
-}
+    .toFile(join(PUBLIC_DIR, apartmentShareImage(apartment.slug)))));
 
 console.log(
   `Verified ${ok} menu cards and generated ${allApartments.length} apartment cards.`,

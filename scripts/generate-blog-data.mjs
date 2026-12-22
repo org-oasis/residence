@@ -7,8 +7,7 @@
 import { mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import readingTime from "reading-time";
-import { applyPriceTokens, renderBlogBody } from "./blog-html.mjs";
+import { applyPriceTokens, readingMinutes, renderBlogBody } from "./blog-html.mjs";
 import { parseBlogSource } from "./blog-frontmatter.mjs";
 import { LOCALES } from "../src/lib/locales.ts";
 
@@ -60,7 +59,6 @@ function loadOne(slug, lang, frFallback) {
   if (!bodyHtml.trim() || /\{\{[A-Z_][A-Z_\d]*\}\}/.test(bodyHtml)) {
     throw new Error(`${file}: the rendered body is empty or contains an unresolved content token`);
   }
-  const reading = readingTime(parsed.content);
   return {
     slug,
     lang,
@@ -74,7 +72,7 @@ function loadOne(slug, lang, frFallback) {
     heroAlt: parsed.data.heroAlt ?? "",
     ogImage: data.ogImage ?? data.heroImage ?? "",
     bodyHtml,
-    readingMinutes: Math.max(1, Math.ceil(reading.minutes)),
+    readingMinutes: readingMinutes(parsed.content),
   };
 }
 
