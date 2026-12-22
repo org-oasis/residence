@@ -82,8 +82,6 @@ export const kitAr: typeof kitEn = {
   },
   ticker: {
     label: "أبرز مزايا الإقامة",
-    pause: "إيقاف شريط المزايا مؤقتًا",
-    play: "استئناف شريط المزايا",
     items: [
       "على بعد 700 م من شاطئ جان دارك",
       "واي فاي ألياف 240 ميغابت",
@@ -99,10 +97,5 @@ export const kitAr: typeof kitEn = {
   count: {
     apartments: "{n} شقق",
     photos: "{n} صورة",
-  },
-  /** The one control that stops every looping wave and sun on the site. */
-  sea: {
-    pause: "أوقف حركة الأمواج",
-    play: "أعد تشغيل الأمواج",
   },
 };

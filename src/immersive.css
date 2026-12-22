@@ -568,35 +568,19 @@ header[data-on-photo] {
   border-radius: 50%;
   background: var(--color-sun);
 }
-.ticker__toggle {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 50%;
-  border: 1px solid color-mix(in oklab, var(--color-shell) 35%, transparent);
-  color: var(--color-shell);
-  background: transparent;
-}
-.ticker__toggle:hover { background: color-mix(in oklab, var(--color-shell) 12%, transparent); }
-.ticker__toggle:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 2px; }
-.ticker__toggle svg { width: 0.95rem; height: 0.95rem; }
 @media (prefers-reduced-motion: no-preference) {
   .ticker__track { animation: ticker-run 52s linear infinite; }
   [dir="rtl"] .ticker__track { animation-name: ticker-run-rtl; }
-  .ticker__viewport:hover .ticker__track,
-  .ticker[data-paused] .ticker__track { animation-play-state: paused; }
+  .ticker__viewport:hover .ticker__track { animation-play-state: paused; }
 }
 @keyframes ticker-run { to { transform: translateX(-50%); } }
 @keyframes ticker-run-rtl { to { transform: translateX(50%); } }
-/* Still: one readable, wrapped list and no control to work. */
+/* Still: one readable, wrapped list. */
 @media (prefers-reduced-motion: reduce) {
-  .ticker__list--echo, .ticker__toggle { display: none; }
+  .ticker__list--echo { display: none; }
   .ticker__viewport { mask-image: none; }
   .ticker__track, .ticker__list { width: auto; flex-wrap: wrap; justify-content: center; row-gap: 0.4rem; }
 }
-@media (scripting: none) { .ticker__toggle { display: none; } }
 
 /* ---------- Guides from the blog (kit/GuideRail) ---------- */
 
@@ -681,15 +665,13 @@ header[data-on-photo] {
 .waves__layer--front { --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 84C60 75 120 75 180 84S300 93 360 84C420 75 480 75 540 84S660 93 720 84C780 75 840 75 900 84S1020 93 1080 84C1140 75 1200 75 1260 84S1380 93 1440 84V120H0Z'/%3E%3C/svg%3E"); background: var(--wave-front, hsl(var(--background))); }
 
 /* Ambient loops rest on their first frame, a finished picture, until their
-   scene is on screen (data-live, set by useSea in src/lib/sea.ts), and stop for good under
-   a page's pause control (data-still). Reduced motion never starts them. */
+   scene is on screen (data-live, set by useSea in src/lib/sea.ts). Reduced
+   motion never starts them. */
 .sea-anim,
 .sea-anim > * { animation-play-state: paused; }
 [data-live] .sea-anim,
 [data-live] .sea-anim > *,
 .sea-anim[data-live] { animation-play-state: running; }
-[data-still] .sea-anim,
-[data-still] .sea-anim > * { animation-play-state: paused !important; }
 .split__more { margin-top: 1.5rem; }
 
 /* ---------- Shorelines: where the ground changes, the next block rises as a wave ----------
@@ -764,13 +746,11 @@ main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 +
   :is(main > section, main > div, main > aside, body footer)::after { animation: shore-roll 28s linear infinite, shore-bob 6s ease-in-out infinite alternate; animation-play-state: paused; }
   :is(main > section, main > div, main > aside, body footer)[data-live]::before,
   :is(main > section, main > div, main > aside, body footer)[data-live]::after { animation-play-state: running; }
-  [data-still] :is(main > section, main > div, main > aside, body footer)::before,
-  [data-still] :is(main > section, main > div, main > aside, body footer)::after { animation-play-state: paused; }
 }
 @keyframes shore-roll { to { transform: translateX(-50%); } }
 @keyframes shore-bob { to { translate: 0 10%; } }
 
-/* ---------- Heroes: a low sun over the photograph, a control to still the sea ---------- */
+/* ---------- Heroes: a low sun over the photograph ---------- */
 .phero:not(.phero--plain) { padding-bottom: clamp(8rem, 12vw, 10rem); }
 /* The sun is drawn by the hero itself, after its photograph and scrim and
    under its words, so it costs the page's HTML nothing. */
@@ -787,45 +767,12 @@ main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 +
   mix-blend-mode: screen;
   pointer-events: none;
 }
-.sea-toggle {
-  position: absolute;
-  z-index: 2;
-  inset-inline-end: clamp(1rem, 4vw, 2.5rem);
-  bottom: calc(var(--shore-h) * 1.35 + 0.75rem);
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 50%;
-  color: var(--color-shell);
-  background: color-mix(in oklab, var(--color-palm) 60%, transparent);
-  border: 1px solid color-mix(in oklab, var(--color-shell) 35%, transparent);
-  backdrop-filter: blur(8px);
-}
-.sea-toggle::before {
-  content: "";
-  width: 1.1rem;
-  height: 1.1rem;
-  background: currentColor;
-  -webkit-mask: var(--mark-pause) center / contain no-repeat;
-  mask: var(--mark-pause) center / contain no-repeat;
-}
-[data-still] .sea-toggle::before { -webkit-mask-image: var(--mark-play); mask-image: var(--mark-play); }
-:root {
-  --mark-pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='6' y='4' width='4' height='16' rx='1'/%3E%3Crect x='14' y='4' width='4' height='16' rx='1'/%3E%3C/svg%3E");
-  --mark-play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 4l14 8-14 8V4z'/%3E%3C/svg%3E");
-}
-.sea-toggle:hover { background: color-mix(in oklab, var(--color-palm) 80%, transparent); }
-.sea-toggle:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 2px; }
 @media (prefers-reduced-motion: no-preference) {
-  /* Paused in the shorthand, running while the hero is on screen, held when
-     the sea is stilled. */
+  /* Paused in the shorthand, running while the hero is on screen. */
   :is(.hero, .phero:not(.phero--plain), .pdp-hero)::after { animation: sun-breathe 8s ease-in-out infinite alternate paused; }
   :is(.hero, .phero:not(.phero--plain), .pdp-hero)[data-live]::after { animation-play-state: running; }
-  [data-still] :is(.hero, .phero:not(.phero--plain), .pdp-hero)::after { animation-play-state: paused; }
 }
 @keyframes sun-breathe { from { scale: 0.9; opacity: 0.75; } to { scale: 1.1; opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .sea-toggle { display: none; } }
 
 /* ---------- The apartment hero on its own photograph ----------
    The buy panel stays where it sells, now in shell on the apartment's blurred
@@ -865,11 +812,3 @@ main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 +
 /* The strip still lifts over the hero, but its block starts where the hero
    ends, so the wave rises from the hero's foot and the card floats on it. */
 .pdp-hero + .container { display: flow-root; }
-/* Top corner, on the row of the back link, clear of the photographs. */
-.pdp-hero .sea-toggle { bottom: auto; top: clamp(6.5rem, 10vw, 7.5rem); }
-@media (max-width: 64rem) { .pdp-hero .sea-toggle { top: 5.5rem; } }
-/* On a phone the foot of a hero is all words and buttons: the control moves
-   to the empty sky under the bar. */
-@media (max-width: 40rem) {
-  :is(.hero, .phero, .pdp-hero) .sea-toggle { bottom: auto; top: 5rem; }
-}

@@ -87,8 +87,6 @@ export const kitEn = {
   },
   ticker: {
     label: "Residence highlights",
-    pause: "Pause the scrolling highlights",
-    play: "Resume the scrolling highlights",
     items: [
       "700 m from Jeanne d’Arc beach",
       "240 Mbps fibre Wi-Fi",
@@ -104,10 +102,5 @@ export const kitEn = {
   count: {
     apartments: "{n} apartments",
     photos: "{n} photos",
-  },
-  /** The one control that stops every looping wave and sun on the site. */
-  sea: {
-    pause: "Pause the waves",
-    play: "Play the waves",
   },
 };

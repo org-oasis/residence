@@ -2,7 +2,6 @@ import { Fragment } from "react";
 import { Link } from "react-router";
 import { Star, Whatsapp } from "@/components/icons";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
-import SeaToggle from "@/components/kit/SeaToggle";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { contactInfo, googleReviews, PRICE_DZD_MIN } from "@/data/appData";
@@ -90,7 +89,6 @@ export default function HomeHero() {
           </li>
         </ul>
       </div>
-      <SeaToggle />
     </section>
   );
 }

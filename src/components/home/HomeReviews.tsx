@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
-import { ArrowRight, Pause, Play, Star } from "@/components/icons";
+import { useEffect, useRef, useSyncExternalStore, type CSSProperties } from "react";
+import { ArrowRight, Star } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { googleReviews, testimonials } from "@/data/appData";
 import { googlePlaceEnabled, loadGooglePlace, useGooglePlace, type GoogleReview } from "@/lib/google-place";
@@ -33,15 +33,13 @@ interface ReviewCard {
  * visitor can swipe. In the browser the list is copied to close the loop and
  * starts to run; when the section comes near, Google's five-star reviews and
  * live rating replace it (lib/google-place), credited to their authors and to
- * Google Maps as Google's terms require. Hover, keyboard focus, its button and
- * the sea control stop the band, and under reduced motion it stays a row.
+ * Google Maps as Google's terms require. Hover and keyboard focus stop the
+ * band, and under reduced motion it stays a row.
  */
 export default function HomeReviews() {
   const { t, language } = useLanguage();
   const r = t.landing.reviews;
-  const { pause, play } = t.kit.ticker;
   const looping = useSyncExternalStore(noSubscription, inBrowser, onServer);
-  const [paused, setPaused] = useState(false);
   const live = useGooglePlace();
   const section = useRef<HTMLElement>(null);
 
@@ -139,21 +137,11 @@ export default function HomeReviews() {
               </span>
               <ArrowRight aria-hidden="true" />
             </a>
-            {looping && (
-              <button
-                type="button"
-                className="reviews__toggle press"
-                aria-label={paused ? play : pause}
-                onClick={() => setPaused((value) => !value)}
-              >
-                {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-              </button>
-            )}
           </div>
         </div>
       </div>
 
-      <div className="reviews__viewport" data-loop={looping ? "" : undefined} data-paused={paused ? "" : undefined}>
+      <div className="reviews__viewport" data-loop={looping ? "" : undefined}>
         <div className="reviews__track" style={looping ? ({ "--n": cards.length * repeats } as CSSProperties) : undefined}>
           <ul className="reviews__list">{cards.map((review) => card(review, review.key))}</ul>
           {/* Copies that only close the loop: hidden from assistive technology and out of tab order. */}

@@ -1,44 +1,15 @@
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect } from "react";
 import { useLocation } from "react-router";
 
 /**
  * The sea across the site: the wave bands between sections, the hero suns and
- * the drawn beaches. Two rules hold everywhere:
- * - a loop runs only while its element is on screen (`data-live`), so a long
- *   page costs what one screen costs;
- * - one control, in every hero, stops them all
- *   (`html[data-still]`), and the choice follows the visitor from page to page.
- * Under reduced motion the CSS never starts them at all.
+ * the drawn beaches. A loop runs only while its element is on screen
+ * (`data-live`), so a long page costs what one screen costs. Under reduced
+ * motion the CSS never starts them at all.
  */
-const STILL_KEY = "oasis-sea-still";
-const listeners = new Set<() => void>();
 
 /** What the loops are bound to: drawn pieces (`[data-sea]`) and every stacked block. */
 const SEA_TARGETS = "[data-sea], main section, main > div, body footer";
-
-function readStill(): boolean {
-  return typeof document !== "undefined" && document.documentElement.hasAttribute("data-still");
-}
-
-function subscribe(listener: () => void): () => void {
-  listeners.add(listener);
-  return () => listeners.delete(listener);
-}
-
-export function setSeaStill(still: boolean): void {
-  document.documentElement.toggleAttribute("data-still", still);
-  try {
-    localStorage.setItem(STILL_KEY, still ? "1" : "0");
-  } catch {
-    // Private mode or storage disabled: the choice holds for this page only.
-  }
-  for (const listener of listeners) listener();
-}
-
-/** Whether the visitor has stopped the sea. Server render: moving. */
-export function useSeaStill(): boolean {
-  return useSyncExternalStore(subscribe, readStill, () => false);
-}
 
 let shared: IntersectionObserver | null = null;
 
@@ -53,19 +24,11 @@ function observer(): IntersectionObserver {
 }
 
 /**
- * Mount once, in the layout: restores the visitor's choice, then binds every
- * loop of the current page to its visibility, again after each navigation.
+ * Mount once, in the layout: binds every loop of the current page to its
+ * visibility, again after each navigation.
  */
 export function useSea(): void {
   const { pathname } = useLocation();
-
-  useEffect(() => {
-    try {
-      if (localStorage.getItem(STILL_KEY) === "1") setSeaStill(true);
-    } catch {
-      // Storage unavailable: the sea moves, and the control still stops it.
-    }
-  }, []);
 
   useEffect(() => {
     if (typeof IntersectionObserver === "undefined") return;

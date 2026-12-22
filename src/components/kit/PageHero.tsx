@@ -1,6 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
-import SeaToggle from "./SeaToggle";
 
 interface PageHeroProps {
   title: ReactNode;
@@ -69,7 +68,6 @@ export default function PageHero({ title, lead, image, imageAlt = "", compact = 
           )}
         </div>
       </div>
-      {image && <SeaToggle />}
     </section>
   );
 }

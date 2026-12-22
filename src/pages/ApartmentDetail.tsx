@@ -23,7 +23,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
 import PhotoStage from "@/components/kit/PhotoStage";
-import SeaToggle from "@/components/kit/SeaToggle";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import CompareTable from "@/components/kit/CompareTable";
@@ -172,7 +171,6 @@ export default function ApartmentDetail() {
             loading="eager"
           />
           <span className="pdp-hero__scrim" aria-hidden="true" />
-          <SeaToggle />
           <div className="container pdp-hero__body">
             <Link viewTransition to={loc("/apartments")} className="text-link pdp-back inline-flex items-center gap-1.5 text-sm">
               <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />

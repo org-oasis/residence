@@ -82,8 +82,6 @@ export const kitFr: typeof kitEn = {
   },
   ticker: {
     label: "Les points forts de la résidence",
-    pause: "Mettre en pause le défilement",
-    play: "Reprendre le défilement",
     items: [
       "À 700 m de la plage Jeanne d’Arc",
       "Wi-Fi fibre 240 Mbps",
@@ -99,10 +97,5 @@ export const kitFr: typeof kitEn = {
   count: {
     apartments: "{n} appartements",
     photos: "{n} photos",
-  },
-  /** The one control that stops every looping wave and sun on the site. */
-  sea: {
-    pause: "Mettre les vagues en pause",
-    play: "Relancer les vagues",
   },
 };
