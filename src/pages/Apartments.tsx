@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ApartmentCard from "@/components/ApartmentCard";
 import { Button } from "@/components/ui/button";
-import { ResponsiveImage } from "@/components/ResponsiveImage";
+import PageHero from "@/components/kit/PageHero";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useApartmentFilters } from "@/hooks/useApartmentFilters";
 import { useCatalogMotion } from "@/hooks/useCatalogMotion";
@@ -70,39 +70,27 @@ export default function Apartments() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
-      <Navbar />
+      <Navbar overlay />
 
       <main id="main-content" tabIndex={-1} className="flex-1">
-        <section className="catalog-hero" aria-labelledby="page-title">
-          <div className="container catalog-hero__grid">
-            <div className="catalog-hero__copy">
-              <h1 id="page-title">{t.apartments.title}</h1>
-              <p className="catalog-hero__lead">{copy.lead}</p>
-              <div className="catalog-hero__actions">
-                <a className="btn btn--palm" href="#logements">
-                  {copy.browse}
-                  <ChevronDown aria-hidden="true" />
-                </a>
-                <a className="text-link" href="#compare">
-                  {copy.compare}
-                  <ArrowRight aria-hidden="true" />
-                </a>
-              </div>
-              <ul className="catalog-hero__facts">
-                <li>{fromPrice}</li>
-                <li>{t.kit.detail.chipBeach}</li>
-              </ul>
-            </div>
-            <figure className="catalog-hero__photo">
-              <ResponsiveImage
-                src={HERO_PHOTO}
-                sizes="(min-width: 86rem) 740px, (min-width: 48rem) 52vw, calc(100vw - 2rem)"
-                alt={copy.heroAlt}
-                loading="eager"
-              />
-            </figure>
-          </div>
-        </section>
+        <PageHero
+          image={HERO_PHOTO}
+          chips={[fromPrice, t.kit.detail.chipBeach]}
+          title={t.apartments.title}
+          lead={copy.lead}
+          actions={
+            <>
+              <a className="btn btn--sun press" href="#logements">
+                {copy.browse}
+                <ChevronDown aria-hidden="true" />
+              </a>
+              <a className="btn btn--glass press" href="#compare">
+                {copy.compare}
+                <ArrowRight aria-hidden="true" />
+              </a>
+            </>
+          }
+        />
 
         <section id="logements" className="catalog-results container" aria-labelledby="catalog-results-title" tabIndex={-1}>
           <h2 id="catalog-results-title" className="sr-only">{t.kit.detail.pick}</h2>

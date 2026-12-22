@@ -9,8 +9,6 @@ export const beachesPageEn: typeof beachesPageFr = {
     range: "{min} to {max}",
   },
   toCoast: "See the coast",
-  pause: "Pause the waves",
-  play: "Play the waves",
   via: { east: "by road, east side", west: "by road, west side" },
   coast: {
     title: "The coast, from the residence",

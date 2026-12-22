@@ -1,16 +1,19 @@
 import type { CSSProperties, ReactNode } from "react";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
+import SeaToggle from "./SeaToggle";
 
 interface PageHeroProps {
   title: ReactNode;
   lead?: ReactNode;
   /** A photograph under a palm scrim; without one the hero is a plain palm band. */
   image?: string;
+  /** Words for the photograph when it shows the subject (an article's place); decorative otherwise. */
+  imageAlt?: string;
+  /** Long titles (articles) set a step smaller. */
+  compact?: boolean;
   /** Short pills above the title: facts, never labels. */
   chips?: readonly string[];
   actions?: ReactNode;
-  /** Decoration laid over the hero's lower edge, such as a band of waves. */
-  decor?: ReactNode;
   id?: string;
 }
 
@@ -19,10 +22,12 @@ const step = (i: number) => ({ "--i": i }) as CSSProperties;
 /**
  * The first screen of an inner page: the place full-bleed (or the palm band),
  * the page's h1 set large, one sentence and its actions. It enters once in
- * CSS, so it plays from the prerendered HTML. Pages using it pass
+ * CSS, so it plays from the prerendered HTML. Over a photograph a low sun
+ * breathes, the next block rises into its foot as a wave (immersive.css,
+ * Shorelines), and a control stills the sea for the whole site. Pages using it pass
  * `<Navbar overlay />`, as the bar sits on a dark ground here.
  */
-export default function PageHero({ title, lead, image, chips, actions, decor, id = "page-title" }: PageHeroProps) {
+export default function PageHero({ title, lead, image, imageAlt = "", compact = false, chips, actions, id = "page-title" }: PageHeroProps) {
   return (
     <section className={image ? "phero" : "phero phero--plain"} aria-labelledby={id}>
       {image && (
@@ -31,7 +36,7 @@ export default function PageHero({ title, lead, image, chips, actions, decor, id
             className="phero__img enter-settle"
             src={image}
             sizes="100vw"
-            alt=""
+            alt={imageAlt}
             loading="eager"
             fetchPriority="high"
           />
@@ -49,7 +54,7 @@ export default function PageHero({ title, lead, image, chips, actions, decor, id
               ))}
             </ul>
           )}
-          <h1 id={id} className="phero__title enter-lift" style={step(1)}>
+          <h1 id={id} className={compact ? "phero__title phero__title--compact enter-lift" : "phero__title enter-lift"} style={step(1)}>
             {title}
           </h1>
           {lead && (
@@ -64,7 +69,7 @@ export default function PageHero({ title, lead, image, chips, actions, decor, id
           )}
         </div>
       </div>
-      {decor}
+      {image && <SeaToggle />}
     </section>
   );
 }

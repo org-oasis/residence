@@ -54,7 +54,7 @@
 @keyframes enter-settle { from { transform: scale(1.1); } }
 
 /* Keyboard focus reveals an action immediately, even during its entrance. */
-:is(.enter-rise, .rv, .rv-stagger > *):focus-within {
+:is(.enter-rise, .rv, .rv-stagger > *, .article-body .prose-oasis > *):focus-within {
   animation: none;
 }
 

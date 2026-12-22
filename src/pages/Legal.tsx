@@ -9,6 +9,9 @@ import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
 
+/** Hero photograph: A calm stretch of the coast under the cliffs. */
+const HERO_PHOTO = "/assets/COMMON/00-background.avif";
+
 export const LEGAL_SLUGS = [
   "mentions-legales",
   "confidentialite",
@@ -63,13 +66,13 @@ export default function Legal() {
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
       <main id="main-content" tabIndex={-1} className="flex-1">
-        <PageHero title={block.title} lead={block.subtitle} />
+        <PageHero image={HERO_PHOTO} title={block.title} lead={block.subtitle} />
 
         <section className="kit-section">
           <div className="container max-w-3xl">
             <article className="prose prose-slate max-w-none">
               {block.sections.map((s, i) => (
-                <section key={i} className="mb-8">
+                <section key={i} className="mb-8 rv">
                   <h2 className="text-xl font-semibold mb-3">{s.heading}</h2>
                   <p className="text-muted-foreground whitespace-pre-line">
                     {s.body}

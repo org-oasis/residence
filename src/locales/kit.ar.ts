@@ -67,7 +67,6 @@ export const kitAr: typeof kitEn = {
     browse: "عرض الشقق",
     compare: "مقارنة",
     fromPrice: "{from} {price} {currency} {perNight}",
-    heroAlt: "المطبخ المفتوح وركن الطعام في شقة إف 3 بإقامة الواحة",
     all: "كل الشقق",
     allShort: "الكل",
     moreFilters: "المزيد من خيارات التصفية",
@@ -100,5 +99,10 @@ export const kitAr: typeof kitEn = {
   count: {
     apartments: "{n} شقق",
     photos: "{n} صورة",
+  },
+  /** The one control that stops every looping wave and sun on the site. */
+  sea: {
+    pause: "أوقف حركة الأمواج",
+    play: "أعد تشغيل الأمواج",
   },
 };

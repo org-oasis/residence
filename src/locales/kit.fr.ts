@@ -67,7 +67,6 @@ export const kitFr: typeof kitEn = {
     browse: "Voir les logements",
     compare: "Comparer",
     fromPrice: "{from} {price} {currency} {perNight}",
-    heroAlt: "Cuisine ouverte et coin repas de l’appartement F3 à la Résidence Oasis",
     all: "Tous les logements",
     allShort: "Tous",
     moreFilters: "Plus de filtres",
@@ -100,5 +99,10 @@ export const kitFr: typeof kitEn = {
   count: {
     apartments: "{n} appartements",
     photos: "{n} photos",
+  },
+  /** The one control that stops every looping wave and sun on the site. */
+  sea: {
+    pause: "Mettre les vagues en pause",
+    play: "Relancer les vagues",
   },
 };

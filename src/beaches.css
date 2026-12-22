@@ -6,41 +6,6 @@
  * reduced motion. Text is never faded: it rises out of a clip.
  */
 
-/* ---------- Hero: a low sun, waves rolling over the photograph ---------- */
-
-.beaches-page .phero { padding-bottom: clamp(8rem, 12vw, 10rem); }
-.phero__sun {
-  position: absolute;
-  z-index: 0;
-  top: 6%;
-  left: 10%;
-  width: clamp(10rem, 24vw, 22rem);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle, color-mix(in oklab, var(--color-sun) 60%, transparent) 0%, color-mix(in oklab, var(--color-sun) 18%, transparent) 38%, transparent 68%);
-  mix-blend-mode: screen;
-  pointer-events: none;
-}
-.phero__waves { position: absolute; z-index: 1; inset-inline: 0; bottom: -1px; }
-.sea-toggle {
-  position: absolute;
-  z-index: 2;
-  inset-inline-end: clamp(1rem, 4vw, 2.5rem);
-  bottom: calc(clamp(2.5rem, 6vw, 4.5rem) + 0.75rem);
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 50%;
-  color: var(--color-shell);
-  background: color-mix(in oklab, var(--color-palm) 60%, transparent);
-  border: 1px solid color-mix(in oklab, var(--color-shell) 35%, transparent);
-  backdrop-filter: blur(8px);
-}
-.sea-toggle svg { width: 1.1rem; height: 1.1rem; }
-.sea-toggle:hover { background: color-mix(in oklab, var(--color-palm) 80%, transparent); }
-.sea-toggle:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 2px; }
-
 /* ---------- The coast ---------- */
 
 .coast { margin-top: clamp(2rem, 4vw, 3rem); }
@@ -327,8 +292,6 @@
 
 .tips-band { position: relative; }
 .tips-band > .container { padding-block: clamp(3rem, 6vw, 5rem); }
-.tips-band__top { --wave-front: color-mix(in oklab, var(--color-palm) 5%, hsl(var(--background))); }
-.tips-band__bottom { --wave-front: hsl(var(--background)); }
 .tips { display: grid; gap: 1.75rem; margin-top: clamp(1.75rem, 3vw, 2.5rem); }
 @media (min-width: 56rem) { .tips { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; } }
 .tips li { display: flex; gap: 1rem; align-items: flex-start; }
@@ -339,10 +302,6 @@
 
 /* Ambient: the sea rolls, glints and laps; the residence sends out a pulse. */
 @media (prefers-reduced-motion: no-preference) {
-  .beaches-page .waves__layer.sea-anim { animation: wave-roll 26s linear infinite, wave-bob 7s ease-in-out infinite alternate; }
-  .beaches-page .waves__layer--back.sea-anim { animation-duration: 40s, 9s; animation-direction: reverse, alternate; }
-  .beaches-page .waves__layer--front.sea-anim { animation-duration: 19s, 6s; }
-  .phero__sun { animation: sun-breathe 8s ease-in-out infinite alternate; }
 
   .coast__glints { animation: glint 5.4s ease-in-out infinite; animation-delay: calc(var(--i) * -1.8s); }
   .coast__foam { animation: foam-lap 4.5s ease-in-out infinite alternate; }
@@ -362,8 +321,6 @@
   .scene__spray circle:nth-child(3) { animation-delay: -2s; }
 }
 @keyframes wave-roll { to { transform: translateX(-50%); } }
-@keyframes wave-bob { to { translate: 0 8%; } }
-@keyframes sun-breathe { from { scale: 0.9; opacity: 0.75; } to { scale: 1.1; opacity: 1; } }
 @keyframes glint { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.85; } }
 @keyframes foam-lap { to { translate: -0.4% -0.6%; } }
 @keyframes sonar { from { scale: 1; opacity: 0.7; } to { scale: 2.8; opacity: 0; } }

@@ -106,7 +106,9 @@
 @media (40rem < width < 64rem) {
   .hero__scrim { --hero-shade-mid: 0.76; }
 }
-.hero__content { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(1.75rem, 4vh, 2.75rem); }
+.hero__content { position: relative; z-index: 1; width: 100%; padding-block: 8rem calc(var(--shore-h) * 0.75 + clamp(1.75rem, 4vh, 2.75rem)); }
+/* The pause control sits above the ticker's wave, beside the facts. */
+.hero .sea-toggle { bottom: calc(var(--shore-h) * 0.75 + 0.75rem); }
 .hero__title {
   font-family: var(--font-display);
   font-weight: 500;

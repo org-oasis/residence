@@ -1,4 +1,4 @@
-import { useRef, useState, type CSSProperties } from "react";
+import type { CSSProperties } from "react";
 import { Link, useLoaderData, type LoaderFunctionArgs, type MetaFunction } from "react-router";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,13 +7,11 @@ import GuideRail from "@/components/kit/GuideRail";
 import IconBadge from "@/components/kit/IconBadge";
 import BookingClose from "@/components/home/BookingClose";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
-import { ArrowRight, Car, Pause, Play, Waves as WavesIcon } from "@/components/icons";
+import { ArrowRight, Car, Waves as WavesIcon } from "@/components/icons";
 import { fill, formatNumber } from "@/components/home/format";
 import BeachCard from "@/components/beaches/BeachCard";
 import { formatKm } from "@/components/beaches/km";
 import CoastMap from "@/components/beaches/CoastMap";
-import Waves from "@/components/beaches/Waves";
-import { useSeaLive } from "@/components/beaches/useSeaLive";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { beachCopy, useBeachCopy } from "@/components/beaches/useBeachCopy";
 import { BEACHES, MAX_BEACH_KM, NEXT_DOOR_BEACH, beachAnchor, beachesBy } from "@/data/beaches";
@@ -65,9 +63,6 @@ export default function Beaches() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const data = useLoaderData<typeof loader>() as Awaited<ReturnType<typeof loader>> | undefined;
-  const page = useRef<HTMLDivElement>(null);
-  const [still, setStill] = useState(false);
-  useSeaLive(page);
   const b = useBeachCopy();
   const km = (value: number) => formatKm(language, value, b.km);
 
@@ -79,7 +74,7 @@ export default function Beaches() {
   ];
 
   return (
-    <div ref={page} className="beaches-page min-h-screen flex flex-col overflow-x-clip" data-still={still ? "" : undefined}>
+    <div className="beaches-page min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
@@ -92,21 +87,6 @@ export default function Beaches() {
               {b.toCoast}
               <ArrowRight aria-hidden="true" />
             </a>
-          }
-          decor={
-            <>
-              <span className="phero__sun sea-anim" data-sea aria-hidden="true" />
-              <Waves className="phero__waves" />
-              <button
-                type="button"
-                className="sea-toggle press"
-                aria-label={still ? b.play : b.pause}
-                title={still ? b.play : b.pause}
-                onClick={() => setStill((value) => !value)}
-              >
-                {still ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-              </button>
-            </>
           }
         />
 
@@ -198,7 +178,6 @@ export default function Beaches() {
 
         {/* ---------- Before the road ---------- */}
         <section className="tips-band band-palm" aria-labelledby="tips-title">
-          <Waves className="tips-band__top" flip />
           <div className="container">
             <h2 id="tips-title" className="h-section rv">
               {b.tips.title}
@@ -218,7 +197,6 @@ export default function Beaches() {
               })}
             </ul>
           </div>
-          <Waves className="tips-band__bottom" />
         </section>
 
         <GuideRail id="beach-guides" title={b.guides.title} lead={b.guides.lead} guides={data?.guides ?? []} />

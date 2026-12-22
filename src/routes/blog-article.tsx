@@ -1,9 +1,9 @@
-import type { CSSProperties } from "react";
 import { Link, useLoaderData } from "react-router";
 import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import { ArrowLeft } from "@/components/icons";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import PageHero from "@/components/kit/PageHero";
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
   dictFor,
@@ -73,55 +73,36 @@ export default function BlogArticle() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <span className="read-progress" aria-hidden="true" />
-      <Navbar />
-      <main id="main-content" tabIndex={-1} className="flex-1 pt-28 pb-20">
-        <article className="container max-w-3xl">
-          <Link viewTransition
-            to={loc("/blog")}
-            className="text-link mb-8 inline-flex items-center gap-1.5 text-sm"
-          >
-            <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
-            {t.nav.blog}
-          </Link>
-
-          <header className="mb-8">
-            <div className="chip mb-4 enter-rise" style={{ "--i": 0 } as CSSProperties}>
-              {clusterLabel(article.cluster, language)}
-            </div>
-            <h1 className="phero__title article-title mb-5 enter-lift" style={{ "--i": 1 } as CSSProperties}>
-              {article.title}
-            </h1>
-            <p className="lead mb-5 enter-rise" style={{ "--i": 2 } as CSSProperties}>
-              {article.description}
-            </p>
-            <div className="flex items-center gap-4 text-sm text-muted-foreground enter-rise" style={{ "--i": 3 } as CSSProperties}>
-              <time dateTime={article.datePublished}>
-                {article.datePublished}
-              </time>
-              <span>·</span>
-              <span>
-                {article.readingMinutes} min {t.blog.readingTime}
-              </span>
-            </div>
-          </header>
-
-          {article.heroImage && (
-            <img
-              src={article.heroImage}
-              alt={article.heroAlt || article.title}
-              className="mb-12 aspect-[16/9] w-full rounded-3xl object-cover"
-              loading="eager"
-              fetchPriority="high"
+      <Navbar overlay={Boolean(article.heroImage)} />
+      <main id="main-content" tabIndex={-1} className="flex-1">
+        <PageHero
+          image={article.heroImage || undefined}
+          imageAlt={article.heroAlt || article.title}
+          compact
+          chips={[
+            clusterLabel(article.cluster, language),
+            `${article.readingMinutes} min ${t.blog.readingTime}`,
+            article.datePublished,
+          ]}
+          title={article.title}
+          lead={article.description}
+          actions={
+            <Link viewTransition to={loc("/blog")} className="btn btn--glass press">
+              <ArrowLeft className="rtl:-scale-x-100" aria-hidden="true" />
+              {t.nav.blog}
+            </Link>
+          }
+        />
+        <section className="kit-section article-body">
+          <article className="container max-w-3xl">
+            <div
+              className={
+                language === "ar" ? "prose-oasis prose-oasis-rtl" : "prose-oasis"
+              }
+              dangerouslySetInnerHTML={{ __html: bodyHtml }}
             />
-          )}
-
-          <div
-            className={
-              language === "ar" ? "prose-oasis prose-oasis-rtl" : "prose-oasis"
-            }
-            dangerouslySetInnerHTML={{ __html: bodyHtml }}
-          />
-        </article>
+          </article>
+        </section>
       </main>
       <Footer />
     </div>

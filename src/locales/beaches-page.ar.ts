@@ -9,8 +9,6 @@ export const beachesPageAr: typeof beachesPageFr = {
     range: "من {min} إلى {max}",
   },
   toCoast: "شاهد الساحل",
-  pause: "أوقف حركة الأمواج",
-  play: "أعد تشغيل الأمواج",
   via: { east: "بالطريق، الجهة الشرقية", west: "بالطريق، الجهة الغربية" },
   coast: {
     title: "الساحل انطلاقًا من الإقامة",

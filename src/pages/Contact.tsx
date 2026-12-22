@@ -14,6 +14,9 @@ import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
 
+/** Hero photograph: The residences of Filfila from the air, between the hills and the sea. */
+const HERO_PHOTO = "/assets/COMMON/04.avif";
+
 const FAQ_KEYS = [
   "checkInOut",
   "parking",
@@ -127,6 +130,7 @@ export default function Contact() {
 
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
+          image={HERO_PHOTO}
           title={t.contact.title}
           lead={t.contact.subtitle}
           actions={

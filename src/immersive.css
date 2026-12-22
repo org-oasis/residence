@@ -111,6 +111,12 @@
       animation-timeline: view();
       animation-range: entry calc(var(--i, 0) * 6%) entry calc(55% + var(--i, 0) * 6%);
     }
+    /* An article's landmarks rise as they arrive; its paragraphs stay put. */
+    .article-body .prose-oasis > :is(h2, h3, figure, img, blockquote, table) {
+      animation: rv-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
   }
 }
 /* Rises out of a horizon: the top shows first as the block moves up. Clip and
@@ -264,7 +270,7 @@
 
 /* ---------- Product-page hero ---------- */
 
-.pdp-hero { position: relative; padding-top: clamp(5.5rem, 9vw, 6.5rem); padding-bottom: clamp(3.5rem, 7vw, 5.75rem); background: radial-gradient(120% 90% at 75% 40%, color-mix(in oklab, var(--color-lagoon) 10%, hsl(var(--background))) 0%, hsl(var(--background)) 62%); }
+.pdp-hero { position: relative; }
 .pdp-hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; }
 .pdp-back { margin-bottom: 0.65rem; }
 .pdp-panel { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
@@ -296,7 +302,6 @@
 .swatch:focus-visible { outline: 2px solid var(--color-lagoon); outline-offset: 2px; }
 .pdp-actions { display: flex; flex-direction: column; gap: 0.9rem; align-items: flex-start; }
 @media (max-width: 64rem) {
-  .pdp-hero { padding-top: 5rem; }
   .pdp-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .pdp-stage { order: -1; }
 }
@@ -488,6 +493,7 @@ header[data-on-photo] {
 .phero__body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.1rem; max-width: 46rem; }
 .phero__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--color-shell); overflow-wrap: break-word; }
 :lang(ar) .phero__title { line-height: 1.35; letter-spacing: 0; font-weight: 700; }
+.phero__title--compact { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.4rem); line-height: 1.1; text-wrap: balance; }
 .phero__lead { font-size: 1.1875rem; line-height: 1.6; color: color-mix(in oklab, var(--color-shell) 86%, transparent); max-width: 38rem; }
 .phero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
 @media (max-width: 40rem) { .phero__actions .btn, .phero__actions .btn-split { flex: 1 1 100%; } }
@@ -691,7 +697,7 @@ header[data-on-photo] {
 .waves__layer--front { --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 84C60 75 120 75 180 84S300 93 360 84C420 75 480 75 540 84S660 93 720 84C780 75 840 75 900 84S1020 93 1080 84C1140 75 1200 75 1260 84S1380 93 1440 84V120H0Z'/%3E%3C/svg%3E"); background: var(--wave-front, hsl(var(--background))); }
 
 /* Ambient loops rest on their first frame, a finished picture, until their
-   scene is on screen (data-live, set by useSeaLive), and stop for good under
+   scene is on screen (data-live, set by useSea in src/lib/sea.ts), and stop for good under
    a page's pause control (data-still). Reduced motion never starts them. */
 .sea-anim,
 .sea-anim > * { animation-play-state: paused; }
@@ -701,3 +707,208 @@ header[data-on-photo] {
 [data-still] .sea-anim,
 [data-still] .sea-anim > * { animation-play-state: paused !important; }
 .split__more { margin-top: 1.5rem; }
+
+/* ---------- Shorelines: where the ground changes, the next block rises as a wave ----------
+   No markup: a block that starts a new ground draws two layers over the end of
+   the block above, a sea of lagoon behind and its own colour in front, so every
+   page reads as a run of beaches. Grounds: tint, palm, the home's statement,
+   chapters and reviews; photographs (the heroes) end the same way. A block on
+   the same ground as the one above rises nowhere. The ticker, a thin strip,
+   ends in a wave instead of letting the next block cover its words. */
+:root {
+  --shore-h: clamp(2.25rem, 5vw, 4rem);
+  --shore-front: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 34C60 24 120 24 180 34S300 44 360 34C420 24 480 24 540 34S660 44 720 34C780 24 840 24 900 34S1020 44 1080 34C1140 24 1200 24 1260 34S1380 44 1440 34V80H0Z'/%3E%3C/svg%3E");
+  --shore-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 108' preserveAspectRatio='none'%3E%3Cpath fill='%2338a0a9' fill-opacity='.42' d='M0 30C120 14 240 14 360 30S600 46 720 30C840 14 960 14 1080 30S1320 46 1440 30V108H0Z'/%3E%3Cpath fill='%2361bac1' fill-opacity='.5' d='M0 52C80 40 160 40 240 52S400 64 480 52C560 40 640 40 720 52S880 64 960 52C1040 40 1120 40 1200 52S1360 64 1440 52V108H0Z'/%3E%3C/svg%3E");
+}
+main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters):not(
+  .band-tint + .band-tint, :is(.band-palm, .close-band) + :is(.band-palm, .close-band), .ticker + *, :first-child
+),
+main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .phero, .hero, .pdp-hero)
+  + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker),
+main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer,
+main > .ticker:not(:first-child) {
+  position: relative;
+}
+:is(
+  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters):not(
+    .band-tint + .band-tint, :is(.band-palm, .close-band) + :is(.band-palm, .close-band), .ticker + *, :first-child
+  ),
+  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .phero, .hero, .pdp-hero)
+    + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker),
+  main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer
+)::before,
+:is(
+  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters):not(
+    .band-tint + .band-tint, :is(.band-palm, .close-band) + :is(.band-palm, .close-band), .ticker + *, :first-child
+  ),
+  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .phero, .hero, .pdp-hero)
+    + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker),
+  main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer,
+  main > .ticker:not(:first-child)
+)::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  bottom: calc(100% - 1px);
+  left: calc(50% - 50vw);
+  width: 200vw;
+  height: var(--shore-h);
+  pointer-events: none;
+  /* The block's own colour; a plain block takes the page's. */
+  background-color: var(--shore-ground, inherit);
+  -webkit-mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+  mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+}
+:is(
+  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters):not(
+    .band-tint + .band-tint, :is(.band-palm, .close-band) + :is(.band-palm, .close-band), .ticker + *, :first-child
+  ),
+  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .phero, .hero, .pdp-hero)
+    + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker),
+  main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer
+)::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  bottom: calc(100% - 1px);
+  left: calc(50% - 50vw);
+  width: 200vw;
+  height: calc(var(--shore-h) * 1.35);
+  pointer-events: none;
+  background: var(--shore-back) 0 100% / 50% 100% repeat-x;
+}
+main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .phero, .hero, .pdp-hero)
+  + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker) {
+  --shore-ground: hsl(var(--background));
+}
+/* The ticker: its top rises into the photograph above, its foot falls into the next block. */
+main > .ticker:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: calc(100% - 1px);
+  left: calc(50% - 50vw);
+  width: 200vw;
+  height: calc(var(--shore-h) * 0.75);
+  pointer-events: none;
+  background-color: var(--color-palm);
+  -webkit-mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+  mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+  scale: 1 -1;
+}
+main > .ticker:not(:first-child)::after { height: calc(var(--shore-h) * 0.75); }
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(main > section, main > div, main > aside, body footer)::before { animation: shore-roll 46s linear infinite reverse; animation-play-state: paused; }
+  :is(main > section, main > div, main > aside, body footer)::after { animation: shore-roll 28s linear infinite, shore-bob 6s ease-in-out infinite alternate; animation-play-state: paused; }
+  :is(main > section, main > div, main > aside, body footer)[data-live]::before,
+  :is(main > section, main > div, main > aside, body footer)[data-live]::after { animation-play-state: running; }
+  [data-still] :is(main > section, main > div, main > aside, body footer)::before,
+  [data-still] :is(main > section, main > div, main > aside, body footer)::after { animation-play-state: paused; }
+}
+@keyframes shore-roll { to { transform: translateX(-50%); } }
+@keyframes shore-bob { to { translate: 0 10%; } }
+
+/* ---------- Heroes: a low sun over the photograph, a control to still the sea ---------- */
+.phero:not(.phero--plain) { padding-bottom: clamp(8rem, 12vw, 10rem); }
+/* The sun is drawn by the hero itself, after its photograph and scrim and
+   under its words, so it costs the page's HTML nothing. */
+:is(.hero, .phero:not(.phero--plain), .pdp-hero)::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 6%;
+  left: 10%;
+  width: clamp(10rem, 24vw, 22rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--color-sun) 60%, transparent) 0%, color-mix(in oklab, var(--color-sun) 18%, transparent) 38%, transparent 68%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.sea-toggle {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: clamp(1rem, 4vw, 2.5rem);
+  bottom: calc(var(--shore-h) * 1.35 + 0.75rem);
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: var(--color-shell);
+  background: color-mix(in oklab, var(--color-palm) 60%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-shell) 35%, transparent);
+  backdrop-filter: blur(8px);
+}
+.sea-toggle::before {
+  content: "";
+  width: 1.1rem;
+  height: 1.1rem;
+  background: currentColor;
+  -webkit-mask: var(--mark-pause) center / contain no-repeat;
+  mask: var(--mark-pause) center / contain no-repeat;
+}
+[data-still] .sea-toggle::before { -webkit-mask-image: var(--mark-play); mask-image: var(--mark-play); }
+:root {
+  --mark-pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='6' y='4' width='4' height='16' rx='1'/%3E%3Crect x='14' y='4' width='4' height='16' rx='1'/%3E%3C/svg%3E");
+  --mark-play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 4l14 8-14 8V4z'/%3E%3C/svg%3E");
+}
+.sea-toggle:hover { background: color-mix(in oklab, var(--color-palm) 80%, transparent); }
+.sea-toggle:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Paused in the shorthand, running while the hero is on screen, held when
+     the sea is stilled. */
+  :is(.hero, .phero:not(.phero--plain), .pdp-hero)::after { animation: sun-breathe 8s ease-in-out infinite alternate paused; }
+  :is(.hero, .phero:not(.phero--plain), .pdp-hero)[data-live]::after { animation-play-state: running; }
+  [data-still] :is(.hero, .phero:not(.phero--plain), .pdp-hero)::after { animation-play-state: paused; }
+}
+@keyframes sun-breathe { from { scale: 0.9; opacity: 0.75; } to { scale: 1.1; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sea-toggle { display: none; } }
+
+/* ---------- The apartment hero on its own photograph ----------
+   The buy panel stays where it sells, now in shell on the apartment's blurred
+   light; the tokens it reads are turned for the dark ground, so every line of
+   it (facts, trust, tagline, rules) follows without a class of its own. */
+.pdp-hero {
+  isolation: isolate;
+  overflow: clip;
+  padding-top: clamp(6.5rem, 10vw, 7.5rem);
+  padding-bottom: calc(var(--shore-h) * 1.35 + clamp(1.5rem, 3vw, 2.5rem));
+  background: var(--color-palm);
+  color: var(--color-shell);
+  --foreground: 49 100% 96%;
+  --muted-foreground: 47 52% 85%;
+  --primary: 49 100% 96%;
+  --border: 49 100% 96% / 0.22;
+}
+.pdp-hero__bg { position: absolute; inset: -2rem; z-index: 0; width: calc(100% + 4rem); height: calc(100% + 4rem); object-fit: cover; filter: blur(22px) saturate(1.15); }
+.pdp-hero__scrim { position: absolute; inset: 0; z-index: 0; background:
+  linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 70%, transparent) 0%, transparent 9rem),
+  linear-gradient(var(--pdp-shade, 90deg), color-mix(in oklab, var(--color-palm) 92%, black) 0%, color-mix(in oklab, var(--color-palm) 78%, transparent) 45%, color-mix(in oklab, var(--color-palm) 55%, transparent) 100%); }
+[dir="rtl"] .pdp-hero__scrim { --pdp-shade: 270deg; }
+@media (max-width: 64rem) { .pdp-hero__scrim { --pdp-shade: 0deg; } [dir="rtl"] .pdp-hero__scrim { --pdp-shade: 0deg; } }
+.pdp-hero__body { position: relative; z-index: 1; }
+.pdp-hero::after { left: auto; right: 8%; top: 4%; }
+[dir="rtl"] .pdp-hero::after { right: auto; left: 8%; }
+.pdp-hero .chip { color: var(--color-shell); border-color: color-mix(in oklab, var(--color-shell) 38%, transparent); background: color-mix(in oklab, var(--color-palm) 40%, transparent); }
+.pdp-hero :is(.trust, .pdp-facts) svg { color: var(--color-lagoon-light); }
+.pdp-hero .btn-split:focus-visible,
+.pdp-hero .text-link:focus-visible,
+.pdp-hero .pdp-rating:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 3px; }
+.pdp-hero .swatch:hover { border-color: color-mix(in oklab, var(--color-shell) 55%, transparent); }
+.pdp-hero .swatch[aria-current="page"] { border-color: var(--color-sun); }
+.pdp-hero .swatch:focus-visible { outline-color: var(--color-sun); }
+.pdp-hero .stage { box-shadow: 0 1.5rem 3rem -1.5rem rgb(0 0 0 / 0.55); }
+@media (max-width: 64rem) { .pdp-hero { padding-top: 5.5rem; } }
+/* The strip still lifts over the hero, but its block starts where the hero
+   ends, so the wave rises from the hero's foot and the card floats on it. */
+.pdp-hero + .container { display: flow-root; }
+/* Top corner, on the row of the back link, clear of the photographs. */
+.pdp-hero .sea-toggle { bottom: auto; top: clamp(6.5rem, 10vw, 7.5rem); }
+@media (max-width: 64rem) { .pdp-hero .sea-toggle { top: 5.5rem; } }
+/* On a phone the foot of a hero is all words and buttons: the control moves
+   to the empty sky under the bar. */
+@media (max-width: 40rem) {
+  :is(.hero, .phero, .pdp-hero) .sea-toggle { bottom: auto; top: 5rem; }
+}

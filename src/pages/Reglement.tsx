@@ -10,6 +10,9 @@ import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
 
+/** Hero photograph: A bright living room of the residence: the rules keep it that way. */
+const HERO_PHOTO = "/assets/2-F2/01.avif";
+
 const DECOS: readonly BadgeDeco[] = ["rings", "dots", "rays"];
 
 export const meta: MetaFunction = ({ params }) => {
@@ -48,7 +51,7 @@ export default function Reglement() {
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
       <main id="main-content" tabIndex={-1} className="flex-1">
-        <PageHero title={t.reglement.title} lead={t.reglement.subtitle} />
+        <PageHero image={HERO_PHOTO} title={t.reglement.title} lead={t.reglement.subtitle} />
 
         <section className="kit-section" aria-label={t.reglement.title}>
           <div className="container">

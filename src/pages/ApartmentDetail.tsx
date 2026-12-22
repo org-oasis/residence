@@ -23,6 +23,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
 import PhotoStage from "@/components/kit/PhotoStage";
+import SeaToggle from "@/components/kit/SeaToggle";
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import CompareTable from "@/components/kit/CompareTable";
 import FaqList from "@/components/kit/FaqList";
@@ -152,12 +154,24 @@ export default function ApartmentDetail() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
-      <Navbar />
+      <Navbar overlay />
 
       <main id="main-content" tabIndex={-1} className="flex-1">
-        {/* ---------- Buy panel beside the photographs ---------- */}
+        {/* ---------- Buy panel beside the photographs ----------
+            The backdrop is the stage's first photograph, asked for with the
+            stage's own sizes so the browser fetches it once, then blurred
+            under a palm scrim: the apartment's own light, as on every hero. */}
         <section className="pdp-hero" aria-labelledby="apt-title">
-          <div className="container">
+          <ResponsiveImage
+            className="pdp-hero__bg"
+            src={apartment.images[0]}
+            sizes="(max-width: 64rem) calc(100vw - 2rem), (max-width: 1400px) 54vw, 760px"
+            alt=""
+            loading="eager"
+          />
+          <span className="pdp-hero__scrim" aria-hidden="true" />
+          <SeaToggle />
+          <div className="container pdp-hero__body">
             <Link viewTransition to={loc("/apartments")} className="text-link pdp-back inline-flex items-center gap-1.5 text-sm">
               <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
               {t.nav.apartments}

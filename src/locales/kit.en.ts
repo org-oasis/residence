@@ -72,7 +72,6 @@ export const kitEn = {
     browse: "See apartments",
     compare: "Compare",
     fromPrice: "{from} {price} {currency} {perNight}",
-    heroAlt: "Open kitchen and dining area of the F3 apartment at Résidence Oasis",
     all: "All apartments",
     allShort: "All",
     moreFilters: "More filters",
@@ -105,5 +104,10 @@ export const kitEn = {
   count: {
     apartments: "{n} apartments",
     photos: "{n} photos",
+  },
+  /** The one control that stops every looping wave and sun on the site. */
+  sea: {
+    pause: "Pause the waves",
+    play: "Play the waves",
   },
 };

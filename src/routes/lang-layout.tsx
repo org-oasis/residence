@@ -2,9 +2,11 @@ import { Outlet, useParams } from "react-router";
 import { DEFAULT_LANG, isLang } from "@/lib/i18n";
 import BookingBar from "@/components/kit/BookingBar";
 import RouteFailurePage from "@/components/RouteFailurePage";
+import { useSea } from "@/lib/sea";
 
 export default function LangLayout() {
   const { lang } = useParams<{ lang?: string }>();
+  useSea();
   if (!isLang(lang)) {
     return <RouteFailurePage language={DEFAULT_LANG} alternateLanguages />;
   }

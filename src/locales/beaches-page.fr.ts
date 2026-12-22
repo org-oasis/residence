@@ -10,8 +10,6 @@ export const beachesPageFr = {
     range: "De {min} à {max}",
   },
   toCoast: "Voir la côte",
-  pause: "Mettre les vagues en pause",
-  play: "Relancer les vagues",
   via: { east: "par la route, côté est", west: "par la route, côté ouest" } satisfies Record<BeachSide, string>,
   coast: {
     title: "La côte, depuis la résidence",

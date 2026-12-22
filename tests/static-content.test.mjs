@@ -8,6 +8,7 @@ import Beaches, { meta as beachesMeta } from "../src/pages/Beaches";
 import Contact, { meta as contactMeta } from "../src/pages/Contact";
 import Gallery, { meta as galleryMeta } from "../src/pages/Gallery";
 import Legal, { meta as legalMeta } from "../src/pages/Legal";
+import Reglement from "../src/pages/Reglement";
 import LangLayout from "../src/routes/lang-layout";
 import { allApartments, galleryImages } from "../src/data/appData";
 import { BEACHES } from "../src/data/beaches";
@@ -27,7 +28,7 @@ async function renderPage(lang, path, route, Component) {
   const router = createStaticRouter(dataRoutes, context);
   const html = renderToStaticMarkup(h(StaticRouterProvider, { router, context, hydrate: false }));
 
-  const page = { headings: [], links: [], fallbackLinks: [], photos: [], summaries: 0, mainText: "" };
+  const page = { headings: [], links: [], fallbackLinks: [], photos: [], summaries: 0, mainText: "", heroPhotos: [], seaToggles: [] };
   let noscript = "";
   new HTMLRewriter()
     .on("main#main-content", { text({ text }) { page.mainText += text; } })
@@ -41,6 +42,9 @@ async function renderPage(lang, path, route, Component) {
       page.photos.push({ src: el.getAttribute("src"), alt: el.getAttribute("alt") });
     } })
     .on("main details > summary", { element() { page.summaries++; } })
+    .on("main > .phero > img[src]", { element(el) { page.heroPhotos.push(el.getAttribute("src")); } })
+    .on("main > .pdp-hero > img[src]", { element(el) { page.heroPhotos.push(el.getAttribute("src")); } })
+    .on("main button.sea-toggle", { element(el) { page.seaToggles.push(el.getAttribute("aria-label")); } })
     .transform(html);
   // The streaming parser treats noscript as text. Inspect that fallback as
   // markup in its own pass, as a browser with scripting disabled would.
@@ -132,6 +136,24 @@ for (const lang of LOCALES) {
     expect(page.links.some((href) => href.startsWith("https://maps.app.goo.gl/"))).toBe(true);
     expect(page.mainText).toContain(t.contact.faq);
     expect(page.summaries).toBeGreaterThan(0);
+  });
+
+  test(`${lang}: every page opens on a photograph with the control that stills the sea`, async () => {
+    const pages = [
+      ["apartments", "apartments", Apartments],
+      ["apartments/f2-jacuzzi-3", "apartments/:slug", ApartmentDetail],
+      ["gallery", "gallery", Gallery],
+      ["beaches", "beaches", Beaches],
+      ["contact", "contact", Contact],
+      ["reglement", "reglement", Reglement],
+      ["legal/confidentialite", "legal/:slug", Legal],
+    ];
+    for (const [path, route, Component] of pages) {
+      const page = await renderPage(lang, path, route, Component);
+      expect({ path, photos: page.heroPhotos.length }).toEqual({ path, photos: 1 });
+      // One control per page, named for what it does now: the sea moves until stilled.
+      expect({ path, toggles: page.seaToggles }).toEqual({ path, toggles: [t.kit.sea.pause] });
+    }
   });
 
   test(`${lang}: the privacy policy exposes its localized body and dated revision`, async () => {

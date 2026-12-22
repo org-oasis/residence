@@ -36,7 +36,7 @@ export const meta: MetaFunction = ({ params }) => {
 
 const CATEGORIES = ["all", "exterior", "apartments", "proximity"] as const;
 /** Jeanne d'Arc beach at sunset, as the gallery files it. */
-const HERO_PHOTO = "/assets/COMMON/05.avif";
+const HERO_PHOTO = "/assets/COMMON/02-background.avif";
 
 export default function Gallery() {
   const { t, language } = useLanguage();
