@@ -43,6 +43,7 @@ The root page leads to `/fr/`. The `/fr/`, `/en/`, and `/ar/` sites each include
 
 - Add each new public route to `react-router.config.ts` so it is included in the static build. Update the sitemap generator when adding a new page type.
 - Edit rates and capacities in `src/data/pricing.ts`. The apartment pages, price filters, structured data and generated blog tables use that data.
+- Read `WRITING.md` before you add or change an article. It lists the confirmed facts and what must never be written.
 - `src/lib/seo.ts` and `src/lib/jsonld.ts` contain shared metadata and structured data. `scripts/generate-sitemap.mjs` and `scripts/generate-markdown.mjs` handle the corresponding static files.
 
 The homepage photo itinerary uses native radio controls, with a finite `motion/mini` transition after selection. Apartment filtering uses the same timing tokens in `src/lib/motion-tokens.ts`. Keep content visible in the prerendered page, preserve native navigation, and remove spatial effects when reduced motion is requested.
