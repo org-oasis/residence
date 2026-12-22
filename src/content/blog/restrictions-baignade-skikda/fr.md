@@ -1,8 +1,8 @@
 ---
-title: "Restrictions de baignade à Skikda : ce qu'il faut savoir"
-description: "Existe-t-il des restrictions de baignade à Skikda ? Réglementation réelle, zones à éviter, épisodes de fermeture ponctuelle et bons réflexes de sécurité."
+title: "Baignade interdite à Skikda : plages autorisées et règles"
+description: "Chaque été, un arrêté du wali fixe les plages de Skikda autorisées et interdites à la baignade. Ce que disaient les listes connues et comment vérifier."
 datePublished: "2026-08-11"
-dateModified: "2026-08-11"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -11,100 +11,89 @@ keywords:
   - baignade sécurisée skikda
   - réglementation plage skikda
   - baignade autorisée filfila
-heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Baigneurs dans une eau calme sur le littoral de Skikda en journée"
+heroImage: "/assets/COMMON/05.avif"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
-  - q: "Existe-t-il des restrictions de baignade à Skikda ?"
-    a: "Il n'existe pas de réglementation uniforme et documentée qui interdirait la baignade sur des portions précises du littoral de Skikda en temps normal. Les seules restrictions réelles sont ponctuelles : mer agitée, vent fort, pollution signalée après de fortes pluies, ou proximité immédiate d'un chenal de navigation à Stora. En dehors de ces cas, la baignade reste libre sur la quasi-totalité des plages de la wilaya, de juin à novembre."
-  - q: "Peut-on se baigner partout sur le littoral de Skikda ?"
-    a: "Dans la pratique, oui, sur la grande majorité du littoral entre Filfila, Skikda et Collo. Certaines zones restent toutefois déconseillées en permanence pour des raisons naturelles plutôt que réglementaires : abords rocheux instables, zones de courant marqué près des pointes, ou secteurs immédiatement adjacents aux quais et bateaux de pêche à Stora."
-  - q: "Y a-t-il des fermetures temporaires de plages à Skikda ?"
-    a: "Des restrictions ponctuelles peuvent survenir après un épisode de forte pluie, lorsque les rejets d'eaux pluviales troublent temporairement certaines zones côtières, ou lors d'un coup de vent qui rend la mer dangereuse pendant quelques heures à quelques jours. Ces épisodes sont limités dans le temps et localisés, sans commune mesure avec une interdiction permanente."
-  - q: "Les enfants ont-ils des restrictions de baignade spécifiques à Skikda ?"
-    a: "Aucune restriction légale spécifique aux enfants n'existe, mais la prudence recommandée diffère fortement de celle d'un adulte. En l'absence de surveillance permanente garantie sur les plages de la wilaya, la supervision directe et continue d'un adulte reste la seule véritable protection pour un enfant, quelle que soit la plage choisie."
-  - q: "La baignade est-elle limitée à certaines heures à Skikda ?"
-    a: "Non, aucune limitation horaire officielle ne s'applique à la baignade. En pratique, mieux vaut toutefois éviter la baignade après la tombée de la nuit, faute de visibilité et de tout témoin potentiel, et privilégier les heures où d'autres baigneurs sont présents sur les plages les plus fréquentées comme Larbi Ben M'hidi."
-  - q: "Où se renseigner sur l'état de la mer avant de se baigner à Skikda ?"
-    a: "Aucune signalétique officielle uniforme ne couvre tout le littoral. Le réflexe le plus fiable reste l'observation directe de la mer à l'arrivée, complétée par les informations locales : logement, commerces de plage ou riverains habitués donnent souvent une indication fiable sur les conditions du jour."
+  - q: "Existe-t-il des plages interdites à la baignade à Skikda ?"
+    a: "Oui. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. La liste publiée en juillet 2023 comptait 30 plages autorisées et 43 interdites. Elle change d'une année à l'autre."
+  - q: "Quelles plages étaient interdites ?"
+    a: "En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Certaines ont pu changer de statut depuis : vérifiez la liste de l'été en cours."
+  - q: "Peut-on se baigner à la plage Larbi Ben M'hidi ?"
+    a: "En 2023, la baignade y était autorisée entre les postes de la Protection civile, sauf à moins de 150 m du rejet d'eaux usées. Baignez-vous dans la zone balisée et surveillée, à pied depuis Filfila."
+  - q: "Comment savoir si une plage est autorisée cet été ?"
+    a: "Appelez la Protection civile au 14 ou au 1021, ou la mairie de la commune, et lisez le panneau à l'entrée de la plage. Sans poste de secours ni drapeau, considérez que la plage n'est pas surveillée."
+  - q: "À quelles heures les plages sont-elles surveillées ?"
+    a: "En 2023, la surveillance allait du 17 juin au 30 septembre, de 9 h à 19 h. En dehors de ces dates et de ces heures, personne n'est en poste."
+  - q: "Qui appeler en cas d'urgence en mer ?"
+    a: "La Protection civile au 14 ou au 1021, et les garde-côtes au 1054. Donnez le nom de la plage et un repère visible depuis la route."
 ---
 
-<p>Il n'existe <strong>pas de restriction générale de baignade</strong> à Skikda en temps normal : la quasi-totalité du littoral, de Filfila à Stora en passant par la Grande Plage, reste librement accessible durant toute la saison de baignade, de juin à novembre. Les seules limitations réelles sont ponctuelles et liées aux conditions de mer, à la météo ou à quelques zones naturellement déconseillées, plutôt qu'à un texte réglementaire uniforme couvrant toute la wilaya.</p>
+<p>Oui, <strong>la baignade est interdite sur une partie du littoral de Skikda</strong>. Chaque été, un arrêté du wali fixe la liste des plages autorisées et celle des plages interdites. En juillet 2023, la presse a publié 30 plages autorisées et 43 plages interdites dans la wilaya. La liste change d'une année à l'autre : vérifiez celle de l'été en cours avant de vous baigner, surtout sur une plage sauvage.</p>
 
-<p>Cette question revient pourtant souvent chez les voyageurs qui préparent un séjour, francophones ou membres de la diaspora peu familiers du littoral algérien : existe-t-il des zones interdites, des horaires limités, des fermetures officielles ? Cet article fait le point sur ce qui relève d'une restriction réelle, ce qui relève du bon sens, et comment s'informer sur l'état de la mer au jour le jour à Filfila et dans la wilaya de Skikda.</p>
+<p>Cet article explique qui décide, ce que disaient les dernières listes connues, comment vérifier et pourquoi une plage interdite n'est pas un simple conseil de prudence.</p>
 
-<h2>Ce que dit réellement la réglementation sur la baignade à Skikda</h2>
+<h2>Qui décide des plages interdites à Skikda</h2>
 
-<p>Contrairement à certaines destinations balnéaires très encadrées, la wilaya de Skikda ne dispose pas d'un dispositif uniforme de panneaux, drapeaux ou postes de secours actifs sur l'ensemble du littoral. Il n'existe pas de texte accessible au public qui listerait des plages formellement interdites à la baignade en dehors d'épisodes météorologiques ponctuels.</p>
+<p>En Algérie, une plage s'ouvre à la baignade par un arrêté du wali, et c'est aussi un arrêté du wali qui l'interdit. Une plage autorisée est aménagée et surveillée par la Protection civile pendant la saison. Une plage interdite ne l'est pas : personne n'y est en poste pour porter secours.</p>
 
-<h3>Absence de signalétique uniforme</h3>
+<p>Les raisons varient : eaux polluées, courants, accès difficile pour les secours. Une plage peut aussi n'être autorisée que sur une partie de sa longueur.</p>
 
-<p>Aucune signalétique officielle uniforme ne couvre l'ensemble des plages entre Skikda, Filfila et Collo. Certaines portions très fréquentées, comme la Grande Plage ou Larbi Ben M'hidi, bénéficient parfois d'une présence de sécurité en haute saison, sans que cela constitue un système de restriction formalisé et documenté. Ce constat rejoint celui détaillé dans notre article sur <a href="/fr/blog/plages-surveillees-skikda">les plages surveillées de la wilaya</a> : la sécurité dépend davantage de la vigilance individuelle que d'une réglementation écrite.</p>
+<h2>Ce que disait la liste de 2023</h2>
 
-<h3>Ce qui s'apparente à une restriction de fait</h3>
-
-<p>En pratique, trois situations créent une restriction de fait plutôt que légale : une mer trop agitée pour une baignade raisonnable, un secteur immédiatement adjacent à un chenal de navigation actif, ou une zone rocheuse instable où le risque de chute dépasse l'intérêt de la baignade. Aucune de ces situations n'est propre à la baignade « interdite » au sens légal, mais toutes justifient une prudence équivalente.</p>
-
-<h2>Les zones à éviter ou à aborder avec prudence</h2>
-
-<p>Certains secteurs du littoral de la wilaya de Skikda méritent une prudence renforcée, non pas parce qu'une interdiction officielle les vise, mais parce que leur configuration naturelle augmente le risque.</p>
+<p>Le tableau reprend les plages les plus citées sur ce site. Il date de juillet 2023 et sert de repère, pas d'autorisation.</p>
 
 <table>
   <thead>
-    <tr><th>Zone</th><th>Nature de la précaution</th><th>Raison</th></tr>
+    <tr><th>Plage</th><th>Secteur</th><th>Baignade en 2023</th></tr>
   </thead>
   <tbody>
-    <tr><td>Abords du port de Stora</td><td>Éviter la baignade près des quais</td><td>Trafic de bateaux de pêche</td></tr>
-    <tr><td>Pointes rocheuses (cap Bougaroun et environs)</td><td>Prudence, éviter de plonger</td><td>Fonds irréguliers, courants</td></tr>
-    <tr><td>Criques isolées des Calatines</td><td>Baignade en groupe recommandée</td><td>Encadrement quasi absent</td></tr>
-    <tr><td>Zones après forte pluie</td><td>Attendre 24 à 48 h</td><td>Eaux de ruissellement</td></tr>
-    <tr><td>Toute plage la nuit</td><td>Éviter la baignade nocturne</td><td>Absence totale de visibilité et de témoins</td></tr>
+    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Filfila et Skikda</td><td>Autorisée entre les postes de secours, interdite à 150 m du rejet d'eaux usées</td></tr>
+    <tr><td>Oued Righa</td><td>Filfila</td><td>Autorisée en partie, interdite vers l'embouchure</td></tr>
+    <tr><td>Miramar et Château Vert</td><td>Skikda</td><td>Autorisée</td></tr>
+    <tr><td>Grande Plage</td><td>Aïn Zouit</td><td>Autorisée</td></tr>
+    <tr><td>Oued Bibi</td><td>Aïn Zouit et Tamalous</td><td>Autorisée</td></tr>
+    <tr><td>Guerbaz</td><td>Est de Filfila</td><td>N° 1 et 2 autorisées, n° 3 à 8 interdites</td></tr>
+    <tr><td>Oued Saboune</td><td>Filfila</td><td>Interdite</td></tr>
+    <tr><td>Les Calatines et Oued Tanji</td><td>Aïn Zouit</td><td>Interdite</td></tr>
+    <tr><td>Oued El Hdjar</td><td>Kerkera</td><td>Interdite</td></tr>
+    <tr><td>Cap Bougaroun</td><td>Ouest de Collo</td><td>Interdite</td></tr>
   </tbody>
 </table>
 
-<h3>Le cas particulier des fortes pluies</h3>
+<h3>Et depuis 2023</h3>
 
-<p>Après un épisode de pluie soutenue, les écoulements vers la mer peuvent temporairement troubler l'eau à proximité des embouchures et des zones urbaines. Ce n'est pas une interdiction formelle, mais une précaution de bon sens consiste à laisser passer un jour ou deux avant de se rebaigner au même endroit, le temps que l'eau retrouve sa clarté habituelle.</p>
+<p>En juin 2025, la presse a annoncé 36 plages surveillées dans dix communes côtières, sans donner leur liste complète. Des plages ont donc changé de statut. Nous n'avons pas trouvé la liste de 2026 : ne vous fiez ni à ce tableau ni à un ancien article pour décider de vous baigner.</p>
 
-<h2>Fermetures ponctuelles : quand la baignade devient réellement déconseillée</h2>
-
-<p>Les seules restrictions qui s'appliquent réellement, de façon temporaire, concernent des épisodes météorologiques identifiables : coup de vent, houle inhabituelle ou mer formée. Ces conditions rendent la baignade dangereuse pour quelques heures à quelques jours, sans qu'un panneau officiel vienne systématiquement le signaler sur chaque plage.</p>
-
-<h3>Comment reconnaître une mer à éviter</h3>
+<h2>Comment vérifier avant de se baigner</h2>
 
 <ul>
-  <li>Vagues nettement plus hautes que la normale du secteur</li>
-  <li>Vent fort et constant, même sous un ciel dégagé</li>
-  <li>Courant visible perpendiculaire au rivage</li>
-  <li>Eau brutalement trouble après un épisode pluvieux</li>
-  <li>Absence inhabituelle de baigneurs à une heure normalement fréquentée</li>
+  <li>Appelez la Protection civile au 14 ou au 1021, ou demandez à la mairie de la commune</li>
+  <li>Lisez le panneau à l'entrée de la plage ; s'il n'y en a pas, posez la question avant d'entrer dans l'eau</li>
+  <li>Cherchez le poste de secours : sans poste ni drapeau, considérez que la plage n'est pas surveillée</li>
+  <li>Baignez-vous entre les postes, dans la zone balisée, jamais près d'un rejet d'eau</li>
 </ul>
 
-<p>Pour des repères pratiques complémentaires sur les gestes de sécurité au quotidien, notre article sur <a href="/fr/blog/precautions-sanitaires-skikda-ete">les précautions sanitaires à Skikda en été</a> détaille les réflexes utiles à combiner avec l'observation de la mer.</p>
+<p>Notre page sur <a href="/fr/attractions">les plages et attractions autour de Filfila</a> donne les distances depuis la résidence. Elle ne dit pas si la baignade est autorisée cet été.</p>
 
-<h2>La saison de baignade et ses conséquences pratiques</h2>
+<h2>Pourquoi une interdiction se respecte</h2>
 
-<p>La saison de baignade à Skikda s'étend de juin à novembre, avec une eau qui atteint environ 26 °C en août, ce qui la rend particulièrement confortable en cœur d'été. En dehors de cette période, la baignade reste possible mais moins agréable, sans qu'aucune restriction officielle n'interdise l'accès à l'eau le reste de l'année.</p>
+<p>Du 1er juin au 19 juillet 2025, la Protection civile a compté 75 noyades mortelles sur les plages d'Algérie, dont 36 sur des plages interdites. Un mois après l'ouverture de la saison 2024, 72 des 108 décès avaient eu lieu sur des plages non autorisées. La mer n'y est pas toujours plus forte : ce sont les secours qui manquent.</p>
 
-<h3>Effet de la saison sur la présence de témoins</h3>
+<h2>Horaires de surveillance et drapeaux</h2>
 
-<p>Plus la période est creuse, moins il y a de baigneurs alentour, ce qui réduit de fait le nombre de témoins potentiels en cas de problème. Ce facteur, plus que toute réglementation, doit peser dans la décision de se baigner seul ou non hors haute saison.</p>
+<p>En 2023, la surveillance allait du 17 juin au 30 septembre, de 9 h à 19 h. L'eau reste agréable en octobre, mais les postes sont alors fermés. Le drapeau vert autorise la baignade, l'orange demande de la prudence, le rouge l'interdit. Notre article sur <a href="/fr/blog/plages-surveillees-skikda">les plages surveillées de Skikda</a> détaille le sujet.</p>
 
-<h2>Restrictions et enfants : ce qui change vraiment</h2>
-
-<p>Aucune restriction légale spécifique ne vise les enfants sur les plages de la wilaya de Skikda. La différence tient à la vulnérabilité physique plutôt qu'à un cadre réglementaire : sans surveillance publique garantie, la supervision directe d'un adulte reste la seule protection réellement efficace pour un jeune enfant, quelle que soit la plage. Les familles qui logent à Filfila privilégient généralement les plages de sable proches de l'hébergement, plus faciles à surveiller au quotidien qu'une crique isolée.</p>
-
-<h2>Erreurs fréquentes autour des « restrictions » de baignade</h2>
-
-<p>Plusieurs idées reçues circulent chez les voyageurs qui découvrent le littoral de la wilaya pour la première fois. Les corriger en amont évite de mauvaises surprises comme un excès de confiance injustifié.</p>
+<h2>Ce qu'il faut éviter partout</h2>
 
 <ul>
-  <li>Penser qu'une plage sans drapeau visible signifie automatiquement une baignade sans risque</li>
-  <li>Ignorer un changement brutal de couleur de l'eau après une pluie récente</li>
-  <li>Se baigner près des quais de Stora en pensant que l'absence de panneau vaut autorisation sans risque</li>
-  <li>Sous-estimer le courant dans les zones rocheuses proches de pointes comme le cap Bougaroun</li>
-  <li>Laisser un enfant seul dans l'eau en pensant qu'une plage fréquentée équivaut à une plage surveillée</li>
+  <li>Les embouchures d'oueds et les rejets d'eaux usées, surtout dans les deux jours qui suivent une forte pluie</li>
+  <li>Les abords du port de Stora, à cause des bateaux</li>
+  <li>Les pointes rocheuses, où le fond et le courant changent vite</li>
+  <li>La baignade de nuit, seul ou après de longues heures au soleil</li>
 </ul>
+
+<p>Avec des enfants, restez à portée de bras, même sur une plage surveillée. Le poste de secours ne remplace pas un parent.</p>
 
 <h2>Où loger pour une baignade sereine à Filfila</h2>
 
@@ -116,24 +105,24 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Il n'existe pas de <strong>restriction de baignade</strong> générale ou permanente à Skikda : la liberté d'accès à la mer reste la règle sur la quasi-totalité du littoral, de juin à novembre. Les seules limites réelles sont ponctuelles, liées à la météo, à quelques zones naturellement à risque, ou à l'absence de surveillance permanente qui impose une vigilance personnelle accrue, en particulier pour les enfants. Pour compléter cette information, notre article sur <a href="/fr/blog/numeros-urgence-skikda">les numéros d'urgence à Skikda</a> et notre bilan sur <a href="/fr/blog/securite-skikda-vacances">la sécurité générale à Skikda en vacances</a> couvrent les autres aspects pratiques d'un séjour serein, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque plage individuellement.</p>
+<p>À Skikda, la baignade est autorisée sur certaines plages et interdite sur d'autres, et la liste change chaque été. Le plus simple reste la plage Larbi Ben M'hidi, à pied depuis Filfila, entre les postes de secours. Pour toute plage sauvage, appelez d'abord le 14 ou le 1021. En cas d'urgence, gardez aussi <a href="/fr/blog/numeros-urgence-skikda">les numéros d'urgence à Skikda</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Existe-t-il des restrictions de baignade à Skikda ?</h3>
-<p class="p2">Il n'existe pas de réglementation uniforme et documentée qui interdirait la baignade sur des portions précises du littoral en temps normal. Les seules restrictions réelles sont ponctuelles : mer agitée, vent fort, pollution signalée après de fortes pluies, ou proximité d'un chenal de navigation à Stora. En dehors de ces cas, la baignade reste libre de <strong>juin à novembre</strong>.</p>
+<h3 class="p1">Existe-t-il des plages interdites à la baignade à Skikda ?</h3>
+<p class="p2">Oui. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. La liste publiée en juillet 2023 comptait <strong>30 plages autorisées et 43 interdites</strong>. Elle change d'une année à l'autre.</p>
 
-<h3 class="p1">Peut-on se baigner partout sur le littoral de Skikda ?</h3>
-<p class="p2">Dans la pratique, oui, sur la grande majorité du littoral entre Filfila, Skikda et Collo. Certaines zones restent déconseillées en permanence pour des raisons naturelles : abords rocheux instables, courants marqués près des pointes, ou secteurs adjacents aux quais de pêche à Stora.</p>
+<h3 class="p1">Quelles plages étaient interdites ?</h3>
+<p class="p2">En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Certaines ont pu changer de statut depuis : <strong>vérifiez la liste de l'été en cours</strong>.</p>
 
-<h3 class="p1">Y a-t-il des fermetures temporaires de plages à Skikda ?</h3>
-<p class="p2">Des restrictions ponctuelles peuvent survenir après une <strong>forte pluie</strong>, lorsque les eaux de ruissellement troublent temporairement certaines zones côtières, ou lors d'un coup de vent qui rend la mer dangereuse pour quelques heures à quelques jours. Ces épisodes restent limités et localisés.</p>
+<h3 class="p1">Peut-on se baigner à la plage Larbi Ben M'hidi ?</h3>
+<p class="p2">En 2023, la baignade y était autorisée entre les postes de la Protection civile, sauf à moins de 150 m du rejet d'eaux usées. Baignez-vous <strong>dans la zone balisée et surveillée</strong>, à pied depuis Filfila.</p>
 
-<h3 class="p1">Les enfants ont-ils des restrictions de baignade spécifiques à Skikda ?</h3>
-<p class="p2">Aucune restriction légale spécifique aux enfants n'existe, mais la <strong>supervision directe et continue d'un adulte</strong> reste la seule véritable protection, en l'absence de surveillance permanente garantie sur les plages de la wilaya.</p>
+<h3 class="p1">Comment savoir si une plage est autorisée cet été ?</h3>
+<p class="p2">Appelez la Protection civile au <strong>14 ou au 1021</strong>, ou la mairie de la commune, et lisez le panneau à l'entrée de la plage. Sans poste de secours ni drapeau, considérez que la plage n'est pas surveillée.</p>
 
-<h3 class="p1">La baignade est-elle limitée à certaines heures à Skikda ?</h3>
-<p class="p2">Non, aucune limitation horaire officielle ne s'applique. En pratique, mieux vaut éviter la <strong>baignade nocturne</strong>, faute de visibilité et de témoins, et privilégier les heures où d'autres baigneurs sont présents sur les plages fréquentées comme Larbi Ben M'hidi.</p>
+<h3 class="p1">À quelles heures les plages sont-elles surveillées ?</h3>
+<p class="p2">En 2023, la surveillance allait du 17 juin au 30 septembre, <strong>de 9 h à 19 h</strong>. En dehors de ces dates et de ces heures, personne n'est en poste.</p>
 
-<h3 class="p1">Où se renseigner sur l'état de la mer avant de se baigner à Skikda ?</h3>
-<p class="p2">Aucune signalétique officielle uniforme ne couvre tout le littoral. L'observation directe de la mer à l'arrivée reste le réflexe le plus fiable, complétée par les informations locales du logement ou des commerces de plage. Voir aussi la <a href="/fr/contact">page contact et plan d'accès</a> pour toute question avant l'arrivée.</p>
+<h3 class="p1">Qui appeler en cas d'urgence en mer ?</h3>
+<p class="p2">La Protection civile au <strong>14 ou au 1021</strong>, et les garde-côtes au <strong>1054</strong>. Donnez le nom de la plage et un repère visible depuis la route.</p>

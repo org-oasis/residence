@@ -150,3 +150,15 @@ describe("resorts", () => {
     });
   }
 });
+
+describe("swimming bans", () => {
+  test("the page warns, in every language, that swimming is banned on some wild beaches", () => {
+    for (const lang of LOCALES) {
+      const { swim } = beachCopy(lang).wild;
+      // The year of the list, and the civil protection number to check the current one.
+      expect(swim.text).toContain("2023");
+      expect(swim.text).toContain("14");
+      expect(swim.link.length).toBeGreaterThan(0);
+    }
+  });
+});

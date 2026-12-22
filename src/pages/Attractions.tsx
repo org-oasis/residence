@@ -25,6 +25,8 @@ import "@/beaches.css";
 
 const HERO_PHOTO = "/assets/COMMON/02.avif";
 const MIN_BEACH_KM = Math.min(...BEACHES.map((b) => b.km));
+/** The article that says where swimming is authorised or banned, and how to check. */
+const SWIM_RULES_GUIDE = "restrictions-baignade-skikda";
 
 /** Only the four guide cards are serialized. */
 export function loader({ params }: LoaderFunctionArgs) {
@@ -185,6 +187,12 @@ export default function Attractions() {
                 {b.wild.title}
               </h2>
               <p className="lead">{b.wild.lead}</p>
+              <p className="swim-note">
+                {b.wild.swim.text}{" "}
+                <Link viewTransition to={loc(`/blog/${SWIM_RULES_GUIDE}`)}>
+                  {b.wild.swim.link}
+                </Link>
+              </p>
             </div>
             {(["east", "west"] as const).map((side) => (
               <div key={side} className="beach-side">

@@ -192,6 +192,9 @@
 @media (min-width: 80rem) { .beach-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .beach-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .beach-grid > li { display: flex; }
+/* The swimming ban, said before the wild beaches: a sun ground, so it is read as a warning. */
+.swim-note { margin-top: 1.5rem; padding: 1rem 1.25rem; border-radius: 1rem; background: color-mix(in oklab, var(--color-sun) 32%, var(--color-shell)); color: var(--color-palm); text-wrap: pretty; }
+.swim-note a { font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
 .beach-side + .beach-side { margin-top: clamp(3rem, 6vw, 4.5rem); }
 .beach-side__title { margin-top: clamp(2.5rem, 5vw, 3.5rem); font-family: var(--font-display); font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem); font-weight: 600; color: var(--color-palm); }
 .beach-side__title + .beach-grid { margin-top: 1.25rem; }

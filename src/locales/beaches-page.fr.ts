@@ -43,6 +43,10 @@ export const beachesPageFr = {
     lead: "Plus loin, plus sauvages : certaines se méritent. Pour chacune, l’état de la route depuis la résidence.",
     east: "Côté est, vers le cap de Fer",
     west: "Côté ouest, vers Oued Bibi",
+    swim: {
+      text: "La baignade est interdite sur une partie de ces plages. Oued Saboune, Oued Tanji et Oued El Hdjar étaient sur la liste des plages interdites de 2023, et cette liste change chaque été. Avant d’y aller, appelez la Protection civile au 14 ou au 1021.",
+      link: "Plages autorisées et interdites",
+    },
   },
   kind: { private: "Privée", public: "Publique", wild: "Sauvage" } satisfies Record<BeachKind, string>,
   side: { east: "Côté est", west: "Côté ouest" } satisfies Record<BeachSide, string>,

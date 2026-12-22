@@ -1,98 +1,87 @@
 ---
-title: "Swimming Restrictions in Skikda: What to Know"
-description: "Are there swimming restrictions in Skikda? Real regulations, areas to approach with caution, temporary closures and essential safety habits."
-heroAlt: "Swimmers in calm water along the Skikda coastline during the day"
+title: "Banned Beaches in Skikda: Where Swimming Is Allowed"
+description: "Each summer an order of the wali sets which Skikda beaches are open or banned for swimming. What the known lists said and how to check before you go."
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
-  - q: "Are there swimming restrictions in Skikda?"
-    a: "There is no uniform, documented regulation banning swimming on specific stretches of the Skikda coastline under normal conditions. The only real restrictions are occasional: rough sea, strong wind, reported pollution after heavy rain, or the immediate vicinity of the navigation channel at Stora harbour. Outside these cases, swimming remains free on almost the entire coastline of the region, from June to November."
-  - q: "Can you swim anywhere along the Skikda coastline?"
-    a: "In practice, yes, on the vast majority of the coastline between Filfila, Skikda and Collo. Some areas remain permanently discouraged for natural rather than regulatory reasons: unstable rocky edges, marked currents near headlands, or sectors immediately next to the docks and fishing boats at Stora."
-  - q: "Are there temporary beach closures in Skikda?"
-    a: "Occasional restrictions can occur after heavy rainfall, when runoff temporarily clouds certain coastal areas, or during a strong wind spell that makes the sea dangerous for a few hours to a few days. These episodes are limited in time and localised, nothing like a permanent ban."
-  - q: "Do children face specific swimming restrictions in Skikda?"
-    a: "No specific legal restriction targets children, but the recommended level of caution differs greatly from that of an adult. Without guaranteed permanent lifeguard coverage on the region's beaches, direct and continuous adult supervision remains the only real protection for a young child, whichever beach is chosen."
-  - q: "Is swimming limited to certain hours in Skikda?"
-    a: "No official time restriction applies to swimming. In practice, it is still best to avoid swimming after dark, for lack of visibility and any potential witnesses, and to favour hours when other swimmers are present on busier beaches such as Larbi Ben M'hidi."
-  - q: "Where can you check sea conditions before swimming in Skikda?"
-    a: "No uniform official signage covers the whole coastline. Direct observation of the sea on arrival remains the most reliable habit, complemented by local information: the accommodation, beach vendors or regular residents often give a reliable read on the day's conditions."
+  - q: "Are there beaches where swimming is banned in Skikda?"
+    a: "Yes. Each summer an order of the wali lists the authorised beaches and the banned ones. The list published in July 2023 had 30 authorised and 43 banned beaches. It changes from year to year."
+  - q: "Which beaches were banned?"
+    a: "In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Some may have changed status since: check the list for the current summer."
+  - q: "Can you swim at Larbi Ben M'hidi beach?"
+    a: "In 2023 swimming was authorised there between the civil protection posts, except within 150 m of the waste-water outlet. Swim inside the marked, supervised area, a walk from Filfila."
+  - q: "How do you know if a beach is authorised this summer?"
+    a: "Call the civil protection service on 14 or 1021, or the town hall, and read the sign at the entrance to the beach. With no rescue post and no flag, treat the beach as unsupervised."
+  - q: "At what times are the beaches supervised?"
+    a: "In 2023 supervision ran from 17 June to 30 September, from 9 am to 7 pm. Outside those dates and hours nobody is on duty."
+  - q: "Who should you call in an emergency at sea?"
+    a: "The civil protection service on 14 or 1021, and the coast guard on 1054. Give the name of the beach and a landmark visible from the road."
 ---
 
-<p>There is <strong>no general swimming restriction</strong> in Skikda under normal conditions: almost the entire coastline, from Filfila to Stora via Grande Plage, remains freely accessible throughout the swimming season, from June to November. The only real limitations are occasional and tied to sea conditions, weather, or a handful of naturally cautious spots, rather than to any uniform regulation covering the whole region.</p>
+<p>Yes, <strong>swimming is banned on part of the Skikda coast</strong>. Each summer an order of the wali, the head of the province, lists the beaches where swimming is authorised and those where it is banned. In July 2023 the press published 30 authorised beaches and 43 banned ones. The list changes from year to year, so check the current one before you swim, above all on a wild beach.</p>
 
-<p>The question still comes up often among travellers preparing a stay, whether French-speaking visitors or members of the diaspora unfamiliar with the Algerian coastline: are there banned zones, limited hours, official closures? This article clarifies what counts as a real restriction, what falls under common sense, and how to check sea conditions day to day in Filfila and across the Skikda region.</p>
+<p>This article explains who decides, what the last known lists said, how to check, and why a banned beach is more than a piece of advice.</p>
 
-<h2>What the regulations actually say about swimming in Skikda</h2>
+<h2>Who decides which beaches are banned in Skikda</h2>
 
-<p>Unlike some heavily regulated seaside destinations, the Skikda region does not have a uniform system of signs, flags or active lifeguard posts along the whole coastline. There is no publicly accessible text listing beaches formally banned from swimming outside of occasional weather episodes.</p>
+<p>In Algeria a beach opens to swimmers by an order of the wali, and it is also an order of the wali that bans it. An authorised beach is fitted out and watched by the civil protection service during the season. A banned beach is not: nobody is on duty there to help.</p>
 
-<h3>No uniform signage</h3>
+<p>The reasons vary: polluted water, currents, difficult access for rescuers. A beach can also be authorised on only part of its length.</p>
 
-<p>No uniform official signage covers all the beaches between Skikda, Filfila and Collo. Some very busy stretches, such as Grande Plage or Larbi Ben M'hidi, sometimes benefit from a security presence in high season, without this amounting to a formalised and documented restriction system. This matches what our article on <a href="/en/blog/plages-surveillees-skikda">lifeguarded beaches in the region</a> details: safety depends more on individual vigilance than on a written regulation.</p>
+<h2>What the 2023 list said</h2>
 
-<h3>What amounts to a de facto restriction</h3>
-
-<p>In practice, three situations create a de facto rather than legal restriction: a sea too rough for reasonable swimming, an area immediately next to an active navigation channel, or an unstable rocky zone where the fall risk outweighs the benefit of swimming. None of these situations counts as "banned" swimming in a legal sense, but all justify equivalent caution.</p>
-
-<h2>Areas to avoid or approach with caution</h2>
-
-<p>Some sectors of the Skikda region's coastline deserve extra caution, not because an official ban targets them, but because their natural configuration raises the risk.</p>
+<p>The table covers the beaches named most often on this site. It dates from July 2023: a reference, not a permission.</p>
 
 <table>
   <thead>
-    <tr><th>Area</th><th>Nature of the precaution</th><th>Reason</th></tr>
+    <tr><th>Beach</th><th>Area</th><th>Swimming in 2023</th></tr>
   </thead>
   <tbody>
-    <tr><td>Around Stora harbour</td><td>Avoid swimming near the docks</td><td>Fishing boat traffic</td></tr>
-    <tr><td>Rocky headlands (Cap Bougaroun and surroundings)</td><td>Caution, avoid diving in</td><td>Uneven seabed, currents</td></tr>
-    <tr><td>Isolated Les Calatines coves</td><td>Swim in a group</td><td>Almost no oversight</td></tr>
-    <tr><td>Areas after heavy rain</td><td>Wait 24 to 48 h</td><td>Runoff water</td></tr>
-    <tr><td>Any beach at night</td><td>Avoid night swimming</td><td>No visibility and no witnesses</td></tr>
+    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Filfila and Skikda</td><td>Authorised between the rescue posts, banned within 150 m of the waste-water outlet</td></tr>
+    <tr><td>Oued Righa</td><td>Filfila</td><td>Authorised in part, banned towards the river mouth</td></tr>
+    <tr><td>Miramar and Château Vert</td><td>Skikda</td><td>Authorised</td></tr>
+    <tr><td>Grande Plage</td><td>Aïn Zouit</td><td>Authorised</td></tr>
+    <tr><td>Oued Bibi</td><td>Aïn Zouit and Tamalous</td><td>Authorised</td></tr>
+    <tr><td>Guerbaz</td><td>East of Filfila</td><td>No. 1 and 2 authorised, no. 3 to 8 banned</td></tr>
+    <tr><td>Oued Saboune</td><td>Filfila</td><td>Banned</td></tr>
+    <tr><td>Les Calatines and Oued Tanji</td><td>Aïn Zouit</td><td>Banned</td></tr>
+    <tr><td>Oued El Hdjar</td><td>Kerkera</td><td>Banned</td></tr>
+    <tr><td>Cap Bougaroun</td><td>West of Collo</td><td>Banned</td></tr>
   </tbody>
 </table>
 
-<h3>The special case of heavy rain</h3>
+<h3>And since 2023</h3>
 
-<p>After a period of sustained rain, runoff toward the sea can temporarily cloud the water near river mouths and urban areas. This is not a formal ban, but a sensible precaution is to let a day or two pass before swimming at the same spot again, until the water regains its usual clarity.</p>
+<p>In June 2025 the press announced 36 supervised beaches in ten coastal communes, without the full list. Some beaches have therefore changed status. We have not found the 2026 list: do not rely on this table, or on any old article, to decide whether to swim.</p>
 
-<h2>Temporary closures: when swimming actually becomes ill-advised</h2>
-
-<p>The only restrictions that genuinely apply, on a temporary basis, involve identifiable weather episodes: a wind spell, unusual swell, or a rough sea. These conditions make swimming dangerous for a few hours to a few days, without an official sign systematically flagging it on every beach.</p>
-
-<h3>How to recognise a sea to avoid</h3>
+<h2>How to check before you swim</h2>
 
 <ul>
-  <li>Waves clearly higher than the local norm</li>
-  <li>Strong, constant wind, even under a clear sky</li>
-  <li>Visible current running perpendicular to the shore</li>
-  <li>Water suddenly cloudy after a rain episode</li>
-  <li>Unusual absence of swimmers at an otherwise busy time</li>
+  <li>Call the civil protection service on 14 or 1021, or ask the town hall</li>
+  <li>Read the sign at the entrance to the beach; if there is none, ask before you go in</li>
+  <li>Look for the rescue post: with no post and no flag, treat the beach as unsupervised</li>
+  <li>Swim between the posts, inside the marked area, never near a water outlet</li>
 </ul>
 
-<p>For further practical safety habits, our article on <a href="/en/blog/precautions-sanitaires-skikda-ete">summer health precautions in Skikda</a> details useful reflexes to combine with reading the sea.</p>
+<p>Our page on <a href="/en/attractions">beaches and attractions around Filfila</a> gives distances from the residence. It does not say whether swimming is authorised this summer.</p>
 
-<h2>The swimming season and its practical consequences</h2>
+<h2>Why a ban matters</h2>
 
-<p>The swimming season in Skikda runs from June to November, with water reaching around 26°C in August, making it particularly comfortable at the height of summer. Outside this period, swimming remains possible but less pleasant, without any official restriction banning access to the water the rest of the year.</p>
+<p>From 1 June to 19 July 2025 the civil protection service counted 75 fatal drownings on Algerian beaches, 36 of them on banned beaches. One month into the 2024 season, 72 of the 108 deaths had happened on beaches that were not authorised. The sea is not always rougher there: what is missing is help.</p>
 
-<h3>How the season affects the number of witnesses around</h3>
+<h2>Supervision hours and flags</h2>
 
-<p>The quieter the period, the fewer swimmers nearby, which reduces the number of potential witnesses in case of a problem. This factor, more than any regulation, should weigh into the decision to swim alone or not outside high season.</p>
+<p>In 2023 supervision ran from 17 June to 30 September, from 9 am to 7 pm. The water is still pleasant in October, but the posts are closed by then. A green flag allows swimming, orange asks for caution, red forbids it. Our article on <a href="/en/blog/plages-surveillees-skikda">lifeguarded beaches in Skikda</a> covers the subject in detail.</p>
 
-<h2>Restrictions and children: what actually changes</h2>
-
-<p>No specific legal restriction targets children on the beaches of the Skikda region. The difference lies in physical vulnerability rather than a regulatory framework: without guaranteed public lifeguard coverage, direct adult supervision remains the only truly effective protection for a young child, whichever beach is chosen. Families staying in Filfila generally favour the sandy beaches closest to their accommodation, easier to watch daily than an isolated cove.</p>
-
-<h2>Common misconceptions about swimming "restrictions"</h2>
-
-<p>Several misconceptions circulate among travellers discovering the region's coastline for the first time. Correcting them in advance avoids unpleasant surprises like unwarranted overconfidence.</p>
+<h2>What to avoid everywhere</h2>
 
 <ul>
-  <li>Assuming a beach with no visible flag automatically means risk-free swimming</li>
-  <li>Ignoring a sudden change in water colour after recent rain</li>
-  <li>Swimming near the Stora docks, assuming no sign means no risk</li>
-  <li>Underestimating the current in rocky areas near headlands such as Cap Bougaroun</li>
-  <li>Leaving a child alone in the water, assuming a busy beach equals a lifeguarded one</li>
+  <li>River mouths and waste-water outlets, above all in the two days after heavy rain</li>
+  <li>The surroundings of Stora harbour, because of the boats</li>
+  <li>Rocky headlands, where the seabed and the current change quickly</li>
+  <li>Swimming at night, alone, or after long hours in the sun</li>
 </ul>
+
+<p>With children, stay within arm's reach, even on a supervised beach. The rescue post does not replace a parent.</p>
 
 <h2>Where to stay for peaceful swimming in Filfila</h2>
 
@@ -104,24 +93,24 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>There is no general or permanent <strong>swimming restriction</strong> in Skikda: free access to the sea remains the rule along almost the entire coastline, from June to November. The only real limits are occasional, tied to weather, a few naturally risky spots, or the absence of permanent lifeguard coverage, which calls for increased personal vigilance, especially for children. To complete this information, our article on <a href="/en/blog/numeros-urgence-skikda">emergency numbers in Skikda</a> and our overview of <a href="/en/blog/securite-skikda-vacances">general safety in Skikda on holiday</a> cover the other practical aspects of a worry-free stay, and <a href="/en/blog">more tips on the blog</a> detail each beach individually.</p>
+<p>In Skikda swimming is authorised on some beaches and banned on others, and the list changes each summer. The simplest choice is Larbi Ben M'hidi beach, on foot from Filfila, between the rescue posts. For any wild beach, call 14 or 1021 first. Keep <a href="/en/blog/numeros-urgence-skikda">the emergency numbers for Skikda</a> at hand too.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Are there swimming restrictions in Skikda?</h3>
-<p class="p2">There is no uniform, documented regulation banning swimming on specific stretches of the coastline under normal conditions. The only real restrictions are occasional: rough sea, strong wind, reported pollution after heavy rain, or proximity to the navigation channel at Stora. Outside these cases, swimming remains free from <strong>June to November</strong>.</p>
+<h3 class="p1">Are there beaches where swimming is banned in Skikda?</h3>
+<p class="p2">Yes. Each summer an order of the wali lists the authorised beaches and the banned ones. The list published in July 2023 had <strong>30 authorised and 43 banned beaches</strong>. It changes from year to year.</p>
 
-<h3 class="p1">Can you swim anywhere along the Skikda coastline?</h3>
-<p class="p2">In practice, yes, on the vast majority of the coastline between Filfila, Skikda and Collo. Some areas remain permanently discouraged for natural reasons: unstable rocky edges, marked currents near headlands, or sectors next to the fishing docks at Stora.</p>
+<h3 class="p1">Which beaches were banned?</h3>
+<p class="p2">In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Some may have changed status since: <strong>check the list for the current summer</strong>.</p>
 
-<h3 class="p1">Are there temporary beach closures in Skikda?</h3>
-<p class="p2">Occasional restrictions can occur after <strong>heavy rainfall</strong>, when runoff temporarily clouds certain coastal areas, or during a strong wind spell that makes the sea dangerous for a few hours to a few days. These episodes remain limited and localised.</p>
+<h3 class="p1">Can you swim at Larbi Ben M'hidi beach?</h3>
+<p class="p2">In 2023 swimming was authorised there between the civil protection posts, except within 150 m of the waste-water outlet. Swim <strong>inside the marked, supervised area</strong>, a walk from Filfila.</p>
 
-<h3 class="p1">Do children face specific swimming restrictions in Skikda?</h3>
-<p class="p2">No specific legal restriction targets children, but <strong>direct and continuous adult supervision</strong> remains the only real protection, given the absence of guaranteed permanent lifeguard coverage on the region's beaches.</p>
+<h3 class="p1">How do you know if a beach is authorised this summer?</h3>
+<p class="p2">Call the civil protection service on <strong>14 or 1021</strong>, or the town hall, and read the sign at the entrance to the beach. With no rescue post and no flag, treat the beach as unsupervised.</p>
 
-<h3 class="p1">Is swimming limited to certain hours in Skikda?</h3>
-<p class="p2">No, no official time restriction applies. In practice, it is best to avoid <strong>night swimming</strong>, for lack of visibility and witnesses, and to favour hours when other swimmers are present on busy beaches such as Larbi Ben M'hidi.</p>
+<h3 class="p1">At what times are the beaches supervised?</h3>
+<p class="p2">In 2023 supervision ran from 17 June to 30 September, <strong>from 9 am to 7 pm</strong>. Outside those dates and hours nobody is on duty.</p>
 
-<h3 class="p1">Where can you check sea conditions before swimming in Skikda?</h3>
-<p class="p2">No uniform official signage covers the whole coastline. Direct observation of the sea on arrival remains the most reliable habit, complemented by local information from the accommodation or beach vendors. See also the <a href="/en/contact">contact page and directions</a> for any question before arrival.</p>
+<h3 class="p1">Who should you call in an emergency at sea?</h3>
+<p class="p2">The civil protection service on <strong>14 or 1021</strong>, and the coast guard on <strong>1054</strong>. Give the name of the beach and a landmark visible from the road.</p>

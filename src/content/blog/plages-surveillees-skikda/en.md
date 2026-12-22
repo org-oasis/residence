@@ -1,59 +1,56 @@
 ---
-title: "Are There Lifeguarded Beaches in Skikda? 2026 Guide"
-description: "Beach safety and lifeguard presence in Skikda and Filfila: which beaches, comparison, and practical tips for swimming safely."
-heroAlt: "View of the Skikda coastline with swimmers on a busy beach during high season"
+title: "Are There Lifeguarded Beaches in Skikda? Posts and Hours"
+description: "Yes: 36 supervised beaches were announced in Skikda in 2025, with civil protection posts in summer. Dates, hours, flags and banned beaches."
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Are there lifeguarded beaches in Skikda?"
-    a: "Some form of security presence exists on the busiest beaches of the wilaya, notably Grande Plage and Larbi Ben M'hidi (formerly Jeanne d'Arc), especially in high season. But no beach in Skikda has permanent, guaranteed supervision comparable to a continuously monitored pool. Security presence remains variable depending on the time, the day and the exact stretch of coastline."
-  - q: "Which Skikda beaches are most likely to be watched?"
-    a: "Grande Plage and Larbi Ben M'hidi see the most footfall in July-August, which statistically increases the likelihood of a security presence during the day. Stora, more oriented toward its fishing harbour, and the Les Calatines coves remain less supervised. Beaches near tourist complexes like Rusica Park or Royal Tulip sometimes benefit from extra vigilance linked to their own guests."
-  - q: "At what time is supervision most likely?"
-    a: "Security presence, when it exists, is generally concentrated around midday and on weekends during high season, between July and late August. Early morning, evening and off-season, you should not count on active supervision, even on the busiest beaches."
+    a: "Yes. In summer the civil protection service watches the beaches where swimming is authorised. The press announced 36 of them in the province in June 2025."
+  - q: "Which beaches are supervised?"
+    a: "The list is set each summer by an order of the wali. In 2023 it included Larbi Ben M'hidi, Grande Plage, Miramar and Château Vert. For the current summer, call 14 or 1021."
+  - q: "At what time are the beaches supervised?"
+    a: "In 2023, from 9 am to 7 pm, from 17 June to 30 September. Early in the morning, in the evening and out of season nobody is on duty."
   - q: "How do you know if swimming is safe on a given day?"
-    a: "Observing the state of the sea before entering the water remains the most reliable habit: significant waves, cloudy water, strong wind or a visible current are warning signs. Asking locally at the accommodation or beach shops usefully complements direct observation, given the absence of uniform official signage along the whole coastline."
-  - q: "What should you do on a beach with no visible supervision?"
-    a: "Adjust your caution accordingly: stay in a shallow, well-populated area, avoid swimming alone, watch children constantly, and favour busier times if you want more potential witnesses nearby in case of a problem. Carrying a charged phone and locating the nearest health facility before swimming is a useful precaution."
-  - q: "Are the beaches near Filfila better supervised than those near the city centre?"
-    a: "Not necessarily better supervised by an official authority, but often busier with guests from furnished residences and tourist complexes, which increases the number of potential witnesses in case of an incident. Proximity to accommodation also makes it easier to head back quickly if needed, a practical advantage distinct from formal supervision."
+    a: "Look at the flag on the post: green, swimming is allowed; orange, take care; red, swimming is forbidden. Look at the sea too: waves, cloudy water and strong wind are warning signs."
+  - q: "What should you do on an unsupervised beach?"
+    a: "First check that swimming is not banned there. If it is not, stay within your depth, with other people, keep your eyes on the children and carry a charged phone."
+  - q: "Is the beach nearest to Filfila supervised?"
+    a: "Larbi Ben M'hidi beach, 700 m from the residence, was authorised in 2023 between the civil protection posts. Settle near one of them."
 ---
 
-<p>The question comes up often before a beach holiday: <strong>are there lifeguarded beaches in Skikda</strong>? The direct answer is nuanced: a security presence is possible on the busiest beaches of the wilaya, particularly Grande Plage and Larbi Ben M'hidi (formerly Jeanne d'Arc), especially in high season and during the day. But no beach along the coastline has permanent, guaranteed supervision the way a continuously monitored pool does. Real safety depends on a combination of factors: the beach chosen, the time of day, the season, and above all each swimmer's own vigilance.</p>
+<p>Yes, <strong>there are lifeguarded beaches in Skikda</strong>. Each summer the civil protection service runs rescue posts on the beaches where swimming is authorised. In June 2025 the press announced 36 of them in the province, across ten coastal communes. The other beaches are not supervised, and on many of them swimming is banned.</p>
 
-<p>This guide reviews the actual level of supervision on the coastline between Skikda and Filfila, offers a beach-by-beach comparison, details the signals to watch before swimming, and lays out good habits to adopt when no supervision is visible. The goal is to give francophone travellers and the diaspora realistic information, without false promises or unnecessary alarm.</p>
+<p>This guide gives the known dates and hours, the situation at the main beaches, the signs to look for before you go in, and what to do when no post is open.</p>
 
-<h2>The real level of supervision along the Skikda coastline</h2>
+<h2>How beach supervision works</h2>
 
-<p>Unlike some highly structured beach destinations, the coastline of the Skikda wilaya does not have a uniform network of lifeguard posts active all day on every beach. The reality varies considerably depending on footfall, the season and the exact stretch of shore.</p>
+<p>Each summer an order of the wali, the head of the province, sets the beaches where swimming is authorised. The civil protection service sets up its posts there for the season. In 2023 they ran from 17 June to 30 September, from 9 am to 7 pm. Outside those dates and hours nobody is on duty, even on a large beach.</p>
 
-<h3>A presence tied to footfall, not a uniform official status</h3>
+<h3>A beach can be supervised only in part</h3>
 
-<p>The busiest beaches in high season, such as Grande Plage or Larbi Ben M'hidi, statistically have a better chance of a security presence during the day, particularly on weekends. This presence still varies from one day to the next and is never guaranteed at every hour. On more isolated coves and less developed stretches of coast, supervision is weak, irregular, or entirely absent.</p>
+<p>Larbi Ben M'hidi beach is about 7 km long. On the 2023 list, swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet on either side. So settle near a post, not just near a car park.</p>
 
-<h3>The effect of nearby tourist complexes</h3>
+<h3>The private beaches of the resorts</h3>
 
-<p>Areas near complexes such as Rusica Park 4★ or Royal Tulip 5★, or the Marina d'Or Water Park in Filfila, sometimes benefit from extra vigilance linked to their own guests and on-site staff. This presence does not replace a public lifeguard post, but it increases the number of potential witnesses in case of a problem, a practical safety factor worth considering for travellers.</p>
+<p>Rusica Park and the Royal Tulip each have a private beach with an entry fee. Ask at the desk whether there is a lifeguard that day, and at what times.</p>
 
-<h2>Supervision comparison by beach</h2>
+<h2>The situation beach by beach</h2>
 
-<p>The table below summarizes the situation observed on the main beaches between Skikda, Filfila and Stora. It reflects a general trend rather than a guarantee, as the situation can vary from one season to the next.</p>
+<p>The table follows the list published in July 2023, the last one we found with names. It changes each summer.</p>
 
 <table>
   <thead>
-    <tr><th>Beach</th><th>Footfall</th><th>Chance of supervision</th><th>Profile</th></tr>
+    <tr><th>Beach</th><th>Swimming in 2023</th><th>Good to know</th></tr>
   </thead>
   <tbody>
-    <tr><td>Grande Plage</td><td>High in summer</td><td>Moderate to good by day</td><td>Fine sand, family-friendly</td></tr>
-    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>High</td><td>Moderate to good by day</td><td>Long sandy beach, easy access</td></tr>
-    <tr><td>Filfila</td><td>Medium to high</td><td>Variable</td><td>Close to furnished residences</td></tr>
-    <tr><td>Les Calatines</td><td>Medium</td><td>Low</td><td>Wilder coves, variable seabed</td></tr>
-    <tr><td>Stora</td><td>Medium</td><td>Low, harbour-focused</td><td>Fishing harbour atmosphere</td></tr>
-    <tr><td>Collo</td><td>Local, more isolated</td><td>Low</td><td>Still-preserved coastline</td></tr>
+    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Authorised between the posts</td><td>On foot from Filfila</td></tr>
+    <tr><td>Miramar and Château Vert</td><td>Authorised</td><td>In the city of Skikda</td></tr>
+    <tr><td>Grande Plage</td><td>Authorised</td><td>In Aïn Zouit, about 33 km from Filfila</td></tr>
+    <tr><td>Les Calatines</td><td>Banned</td><td>In Aïn Zouit, no supervision</td></tr>
+    <tr><td>Oued Saboune</td><td>Banned</td><td>Wild beach east of Filfila</td></tr>
   </tbody>
 </table>
 
-<h3>What this comparison shows</h3>
-
-<p>None of the beaches listed reaches the level of permanent supervision. The main difference lies in the likelihood of a presence during peak summer hours and the number of potential witnesses nearby, two factors that weigh more heavily on actual safety than a simple "lifeguarded beach" sign.</p>
+<p>The fuller list is in our article on <a href="/en/blog/restrictions-baignade-skikda">authorised and banned beaches in Skikda</a>. For the current summer, call the civil protection service on 14 or 1021.</p>
 
 <h2>Signals to watch before swimming</h2>
 
@@ -80,13 +77,13 @@ faq:
   <li>Ask locally at the accommodation or beach shops about the day's sea conditions</li>
 </ul>
 
-<h2>Seasonality and the best windows for safe swimming</h2>
+<h2>When to swim on a supervised beach</h2>
 
-<p>The swimming season in Skikda generally runs from June to November, with the water reaching around 26 °C in August. July and August combine the most stable weather with the highest footfall, and therefore the greatest likelihood of informal security presence on the main beaches. June and September offer an already or still pleasant sea, with fewer people but also fewer potential witnesses on the sand, a trade-off worth weighing according to the traveller's profile.</p>
+<p>The water is pleasant from June to November, at about 26 °C in August. Supervision stops at the end of September. In October and November you therefore swim without a rescue post: stay within your depth, with other people, in a calm sea.</p>
 
 <h3>The case of isolated coves</h3>
 
-<p>The less accessible coves, particularly around Les Calatines or toward Collo, appeal for their preserved setting but call for extra caution: fewer people, often a more irregular seabed, and no realistic expectation of supervision. They suit confident swimmers better than a first family swim.</p>
+<p>A cove far from everything has no post and no guaranteed phone signal, and swimming there is often banned. Even a strong swimmer is alone there if a current takes hold. Enjoy the view and keep swimming for an authorised beach.</p>
 
 <h2>What to do in case of a problem on a beach</h2>
 
@@ -98,28 +95,28 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward. For any question about beach access or organizing the stay, the <a href="/en/contact">contact page and directions</a> remains the fastest channel.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward. For any question about beach access or organizing the stay, the <a href="/en/contact">contact page and directions</a> remains the fastest channel.</p>
 
 <h2>Conclusion</h2>
 
-<p>Some form of <strong>supervision exists on Skikda's busiest beaches</strong>, notably Grande Plage and Larbi Ben M'hidi in high season, but no beach in the wilaya offers permanent, guaranteed supervision. Real safety depends above all on the beach chosen, the time of day, reading the state of the sea, and each swimmer's personal vigilance. Applying these simple habits keeps the vast majority of beach stays in Skikda incident-free. To compare all the wilaya's beaches and prepare a relaxed stay, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover each site in more depth.</p>
+<p>Skikda has properly supervised beaches in summer, with civil protection posts on the authorised ones. Choose one, and swim near the post during its hours. The rest of the time, caution is up to you. Before your stay, save <a href="/en/blog/numeros-urgence-skikda">the emergency numbers for Skikda</a> in your phone.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Are there lifeguarded beaches in Skikda?</h3>
-<p class="p2">Some form of supervision exists on the busiest beaches, notably <strong>Grande Plage and Larbi Ben M'hidi</strong> (formerly Jeanne d'Arc), especially in high season. But no beach in Skikda has permanent, guaranteed supervision. Security presence remains variable by time and day.</p>
+<p class="p2">Yes. In summer the civil protection service watches the beaches where swimming is authorised. The press announced <strong>36 of them in the province in June 2025</strong>.</p>
 
-<h3 class="p1">Which Skikda beaches are most likely to be watched?</h3>
-<p class="p2"><strong>Grande Plage and Larbi Ben M'hidi</strong> see the most footfall in July-August, increasing the likelihood of a security presence. Stora and the Les Calatines coves remain less supervised.</p>
+<h3 class="p1">Which beaches are supervised?</h3>
+<p class="p2">The list is set each summer by an order of the wali. In 2023 it included <strong>Larbi Ben M'hidi, Grande Plage, Miramar and Château Vert</strong>. For the current summer, call 14 or 1021.</p>
 
-<h3 class="p1">At what time is supervision most likely?</h3>
-<p class="p2">Security presence, when it exists, concentrates around <strong>midday and on weekends</strong> during high season. Early morning, evening and off-season, don't count on it.</p>
+<h3 class="p1">At what time are the beaches supervised?</h3>
+<p class="p2">In 2023, <strong>from 9 am to 7 pm</strong>, from 17 June to 30 September. Early in the morning, in the evening and out of season nobody is on duty.</p>
 
 <h3 class="p1">How do you know if swimming is safe on a given day?</h3>
-<p class="p2">Observing the sea remains the most reliable habit: <strong>big waves, cloudy water or strong wind</strong> are warning signs. Asking locally at the accommodation usefully complements direct observation.</p>
+<p class="p2">Look at the flag on the post: green, swimming is allowed; orange, take care; <strong>red, swimming is forbidden</strong>. Look at the sea too: waves, cloudy water and strong wind are warning signs.</p>
 
-<h3 class="p1">What should you do on a beach with no visible supervision?</h3>
-<p class="p2">Adjust your caution: stay in a <strong>shallow, busy area</strong>, watch children constantly, and favour busier hours. See <a href="/en/contact">contact page and directions</a> to organize the stay.</p>
+<h3 class="p1">What should you do on an unsupervised beach?</h3>
+<p class="p2">First check that swimming is not banned there. If it is not, stay <strong>within your depth</strong>, with other people, keep your eyes on the children and carry a charged phone.</p>
 
-<h3 class="p1">Are the beaches near Filfila better supervised than those near the city centre?</h3>
-<p class="p2">Not necessarily by an official authority, but often <strong>busier with guests from furnished residences</strong> and tourist complexes, which increases potential witnesses in case of an incident.</p>
+<h3 class="p1">Is the beach nearest to Filfila supervised?</h3>
+<p class="p2">Larbi Ben M'hidi beach, 700 m from the residence, was authorised in 2023 <strong>between the civil protection posts</strong>. Settle near one of them.</p>

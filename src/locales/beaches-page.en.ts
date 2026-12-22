@@ -42,6 +42,10 @@ export const beachesPageEn: typeof beachesPageFr = {
     lead: "Further out and wilder: some have to be earned. For each one, what the road is like from the residence.",
     east: "East, towards Cap de Fer",
     west: "West, towards Oued Bibi",
+    swim: {
+      text: "Swimming is banned on some of these beaches. Oued Saboune, Oued Tanji and Oued El Hdjar were on the 2023 list of banned beaches, and that list changes every summer. Before you go, call the civil protection service on 14 or 1021.",
+      link: "Authorised and banned beaches",
+    },
   },
   kind: { private: "Private", public: "Public", wild: "Wild" },
   side: { east: "East side", west: "West side" },
