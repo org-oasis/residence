@@ -1,5 +1,5 @@
 ---
-title: "Quels sont les sites touristiques incontournables de la wilaya de Skikda ? Guide 2026"
+title: "Quels sites touristiques visiter dans la wilaya de Skikda ? Guide 2026"
 description: "Plages, patrimoine, cascades et excursions : le tour d'horizon des sites touristiques incontournables de la wilaya de Skikda pour organiser son séjour 2026."
 datePublished: "2026-07-23"
 dateModified: "2026-07-23"

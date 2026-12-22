@@ -39,7 +39,7 @@ faq:
 
 <h3>Une seule adresse pour tout le groupe</h3>
 
-<p>Loger tout le monde au même endroit simplifie considérablement l'organisation d'un séjour entre amis : pas de coordination entre plusieurs adresses en ville, un seul point de rendez-vous pour partir à la plage ou en excursion, et un parking gratuit et sécurisé partagé par tout le groupe à son arrivée.</p>
+<p>Loger tout le monde au même endroit simplifie considérablement l'organisation d'un séjour entre amis : pas de coordination entre plusieurs adresses en ville, un seul point de rendez-vous pour partir à la plage ou en excursion, et un parking gratuit partagé par tout le groupe à son arrivée.</p>
 
 <h2>Le F3 avec terrasse, pensé pour la vie de groupe</h2>
 

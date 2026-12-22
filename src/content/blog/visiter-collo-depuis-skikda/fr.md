@@ -102,7 +102,7 @@ faq:
 
 <h2>Organiser la journée depuis la Résidence Oasis</h2>
 
-<p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, un départ matinal vers Collo profite du parking gratuit et sécurisé de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les horaires recommandés selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, un départ matinal vers Collo profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les horaires recommandés selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
 <p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plages de Filfila et route côtière vers Collo.</p>
 

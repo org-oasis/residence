@@ -27,7 +27,7 @@ faq:
 
 <h3>One address for the whole group</h3>
 
-<p>Housing everyone in the same place considerably simplifies organizing a trip with friends: no coordination between several addresses in town, a single meeting point for heading to the beach or an excursion, and free, secure parking shared by the whole group on arrival.</p>
+<p>Housing everyone in the same place considerably simplifies organizing a trip with friends: no coordination between several addresses in town, a single meeting point for heading to the beach or an excursion, and free parking shared by the whole group on arrival.</p>
 
 <h2>The F3 with terrace, built for group living</h2>
 

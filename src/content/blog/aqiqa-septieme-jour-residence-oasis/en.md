@@ -67,7 +67,7 @@ faq:
 
 <h3>Parking for Relatives Coming for the Day</h3>
 
-<p>The residence's free, secure parking makes it easier for relatives arriving only for the ceremony without staying overnight, a useful point to share with the extended family ahead of the day.</p>
+<p>The free parking opposite the residence makes it easier for relatives arriving only for the ceremony without staying overnight, a useful point to share with the extended family ahead of the day.</p>
 
 <h3>Refrigerator and Freezer for the Sacrificial Meat</h3>
 

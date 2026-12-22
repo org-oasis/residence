@@ -1,6 +1,6 @@
 ---
 title: "Peut-on observer des dauphins au large de Skikda ?"
-description: "Observation des dauphins à Skikda : espèces présentes en Méditerranée algérienne, meilleures conditions, excursions en bateau depuis Stora et attentes réalistes."
+description: "Voir des dauphins à Skikda : espèces présentes en Méditerranée algérienne, meilleures conditions, excursions en bateau depuis Stora et attentes réalistes."
 datePublished: "2026-08-29"
 dateModified: "2026-08-29"
 cluster: "que faire"

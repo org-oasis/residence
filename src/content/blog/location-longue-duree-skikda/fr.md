@@ -24,7 +24,7 @@ faq:
   - q: "Quel format d'appartement choisir pour plusieurs semaines à Skikda ?"
     a: "Le choix dépend du nombre de voyageurs et du besoin d'espace au quotidien. Le studio (3 personnes) convient à une personne seule ou un couple pour un séjour simple. Le F2 (4 personnes) offre plus de recul pour une famille ou deux personnes en télétravail. Le F3 avec terrasse (8 personnes) est le format le plus confortable pour un séjour prolongé en groupe ou en famille élargie, avec un vrai espace extérieur privatif."
   - q: "Les charges sont-elles incluses dans un long séjour ?"
-    a: "Oui. Eau, électricité, Wi-Fi, climatisation et accès au parking sécurisé sont inclus dans le tarif nuit affiché, sans surcoût lié à la durée du séjour. Seul un dépassement de la capacité de base de l'appartement entraîne un supplément par personne additionnelle, plafonné à {{EXTRA_PERSON_MAX}} personnes."
+    a: "Oui. Eau, électricité, Wi-Fi, climatisation et stationnement gratuit sont inclus dans le tarif nuit affiché, sans surcoût lié à la durée du séjour. Seul un dépassement de la capacité de base de l'appartement entraîne un supplément par personne additionnelle, plafonné à {{EXTRA_PERSON_MAX}} personnes."
   - q: "Un long séjour à Filfila convient-il pour du télétravail ?"
     a: "Oui, à condition de vérifier la stabilité du Wi-Fi avant de fixer les dates, en particulier hors saison de baignade (juin à novembre) lorsque la fréquentation baisse et que la connexion est généralement plus stable. Un F2 ou un F3 offre un espace séparé pour installer un poste de travail sans empiéter sur l'espace de vie du reste du foyer."
 ---
@@ -43,7 +43,7 @@ faq:
 
 <h3>Ce que couvre le tarif nuit, y compris sur un long séjour</h3>
 
-<p>Le tarif affiché reste net de charges, quelle que soit la durée. Eau, électricité, Wi-Fi, climatisation, entretien courant et accès au parking sécurisé sont compris, sans facturation additionnelle liée à la longueur du séjour. Seul un dépassement de la capacité de base entraîne un supplément, plafonné à {{EXTRA_PERSON_MAX}} personnes supplémentaires par appartement, à {{EXTRA_PERSON_EUR}} € ({{EXTRA_PERSON_DZD}} DA) par nuit et par personne au-delà de la capacité indiquée.</p>
+<p>Le tarif affiché reste net de charges, quelle que soit la durée. Eau, électricité, Wi-Fi, climatisation, entretien courant et stationnement gratuit sont compris, sans facturation additionnelle liée à la longueur du séjour. Seul un dépassement de la capacité de base entraîne un supplément, plafonné à {{EXTRA_PERSON_MAX}} personnes supplémentaires par appartement, à {{EXTRA_PERSON_EUR}} € ({{EXTRA_PERSON_DZD}} DA) par nuit et par personne au-delà de la capacité indiquée.</p>
 
 {{PRICING_TABLE}}
 
@@ -127,7 +127,7 @@ faq:
 <p class="p2">Le choix dépend du nombre de voyageurs. Le <strong>studio (3 personnes)</strong> convient à une personne seule ou un couple. Le <strong>F2 (4 personnes)</strong> offre plus de recul pour une famille ou un télétravail à deux. Le <strong>F3 avec terrasse (8 personnes)</strong> est le format le plus confortable pour un séjour prolongé en groupe ou en famille élargie.</p>
 
 <h3 class="p1">Les charges sont-elles incluses dans un long séjour ?</h3>
-<p class="p2">Oui. Eau, électricité, Wi-Fi, climatisation et parking sécurisé sont inclus dans le tarif nuit, sans surcoût lié à la durée. Seul un dépassement de la capacité de base entraîne un supplément par personne additionnelle, plafonné à {{EXTRA_PERSON_MAX}} personnes.</p>
+<p class="p2">Oui. Eau, électricité, Wi-Fi, climatisation et parking gratuit sont inclus dans le tarif nuit, sans surcoût lié à la durée. Seul un dépassement de la capacité de base entraîne un supplément par personne additionnelle, plafonné à {{EXTRA_PERSON_MAX}} personnes.</p>
 
 <h3 class="p1">Un long séjour à Filfila convient-il pour du télétravail ?</h3>
 <p class="p2">Oui, à condition de vérifier la stabilité du Wi-Fi avant de fixer les dates, en particulier <strong>hors saison de baignade</strong> (juin à novembre) lorsque la fréquentation baisse. Un F2 ou un F3 offre un espace séparé pour installer un poste de travail sans empiéter sur l'espace de vie commun.</p>

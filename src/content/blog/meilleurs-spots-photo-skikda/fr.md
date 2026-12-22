@@ -109,7 +109,7 @@ faq:
 
 <h2>Où loger pour rayonner facilement vers ces spots</h2>
 
-<p>La Résidence Oasis, à <strong>700 m de la mer</strong> dans le quartier Jeanne d'Arc à Filfila, sert de base pratique pour organiser des sorties photo sur l'ensemble de ces sites : plage à quelques minutes à pied pour les séances au lever ou au coucher du soleil, et parking gratuit et sécurisé pour les excursions plus longues vers Stora, le centre-ville, Collo ou le cap Bougaroun. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour un voyageur en solo au F3 avec terrasse privative pour une famille élargie.</p>
+<p>La Résidence Oasis, à <strong>700 m de la mer</strong> dans le quartier Jeanne d'Arc à Filfila, sert de base pratique pour organiser des sorties photo sur l'ensemble de ces sites : plage à quelques minutes à pied pour les séances au lever ou au coucher du soleil, et parking gratuit pour les excursions plus longues vers Stora, le centre-ville, Collo ou le cap Bougaroun. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour un voyageur en solo au F3 avec terrasse privative pour une famille élargie.</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP, solde à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui facilite l'organisation d'un séjour incluant plusieurs journées consacrées à ces différents spots. Toutes les modalités figurent sur la <a href="/fr/contact">page contact et plan d'accès</a>.</p>
 

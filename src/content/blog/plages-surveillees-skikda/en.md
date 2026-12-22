@@ -94,7 +94,7 @@ faq:
 
 <h2>Where to stay to enjoy the beaches with peace of mind</h2>
 
-<p>Choosing accommodation indirectly affects perceived safety during a stay: the closer it is to the sea, the shorter the trips, and the easier it is to head back quickly in case of tiredness, sunburn or changing weather. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc district of Filfila, with Larbi Ben M'hidi beach reachable about 7 km away, roughly a fifteen-minute drive, to vary the outings. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families, and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits a family planning several beach outings a day particularly well.</p>
+<p>Choosing accommodation indirectly affects perceived safety during a stay: the closer it is to the sea, the shorter the trips, and the easier it is to head back quickly in case of tiredness, sunburn or changing weather. Résidence Oasis sits 700 m from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila, an 8 to 10-minute walk. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families, and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits a family planning several beach outings a day particularly well.</p>
 
 <h3>Booking and practical terms</h3>
 

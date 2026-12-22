@@ -39,7 +39,7 @@ faq:
 
 <h3>Ce que les deux F2 ont en commun</h3>
 
-<p>Climatisation réversible, cuisine équipée, Wi-Fi haut débit, literie complète, parking gratuit et sécurisé, entretien entre deux séjours et absence totale de caution : ce socle est identique pour les deux formats. L'article sur les <a href="/fr/blog/equipements-appartements-skikda">équipements fournis dans les appartements à Skikda</a> détaille ce socle commun à l'ensemble de la résidence.</p>
+<p>Climatisation réversible, cuisine équipée, Wi-Fi haut débit, literie complète, parking gratuit, entretien entre deux séjours et absence totale de caution : ce socle est identique pour les deux formats. L'article sur les <a href="/fr/blog/equipements-appartements-skikda">équipements fournis dans les appartements à Skikda</a> détaille ce socle commun à l'ensemble de la résidence.</p>
 
 <h3>Ce qui les distingue vraiment</h3>
 

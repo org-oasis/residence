@@ -24,7 +24,7 @@ faq:
   - q: "Which apartment format should you choose for several weeks in Skikda?"
     a: "The choice depends on the number of travelers and the need for daily space. The studio (3 people) suits a solo traveler or a couple for a simple stay. The F2 (4 people) offers more breathing room for a family or two people working remotely. The F3 with terrace (8 people) is the most comfortable format for an extended stay with a group or extended family, with real private outdoor space."
   - q: "Are utilities included in an extended stay?"
-    a: "Yes. Water, electricity, Wi-Fi, air conditioning and access to secure parking are included in the nightly rate, with no extra charge linked to the length of stay. Only exceeding the apartment's base capacity triggers a surcharge per extra guest, capped at {{EXTRA_PERSON_MAX}} people."
+    a: "Yes. Water, electricity, Wi-Fi, air conditioning and free parking are included in the nightly rate, with no extra charge linked to the length of stay. Only exceeding the apartment's base capacity triggers a surcharge per extra guest, capped at {{EXTRA_PERSON_MAX}} people."
   - q: "Is an extended stay in Filfila suitable for remote work?"
     a: "Yes, provided you check Wi-Fi stability before fixing the dates, especially outside the swimming season (June to November) when footfall drops and the connection is generally more stable. An F2 or F3 offers a separate space to set up a workstation without encroaching on the rest of the household's living space."
 ---
@@ -43,7 +43,7 @@ faq:
 
 <h3>What the nightly rate covers, even on an extended stay</h3>
 
-<p>The listed rate remains all-inclusive regardless of duration. Water, electricity, Wi-Fi, air conditioning, routine upkeep and access to secure parking are included, with no additional billing tied to the length of stay. Only exceeding the base capacity triggers a surcharge, capped at {{EXTRA_PERSON_MAX}} extra guests per apartment, at {{EXTRA_PERSON_EUR}} € ({{EXTRA_PERSON_DZD}} DA) per night per person beyond the listed capacity.</p>
+<p>The listed rate remains all-inclusive regardless of duration. Water, electricity, Wi-Fi, air conditioning, routine upkeep and free parking are included, with no additional billing tied to the length of stay. Only exceeding the base capacity triggers a surcharge, capped at {{EXTRA_PERSON_MAX}} extra guests per apartment, at {{EXTRA_PERSON_EUR}} € ({{EXTRA_PERSON_DZD}} DA) per night per person beyond the listed capacity.</p>
 
 {{PRICING_TABLE}}
 
@@ -127,7 +127,7 @@ faq:
 <p class="p2">It depends on the number of travelers. The <strong>studio (3 people)</strong> suits a solo traveler or a couple. The <strong>F2 (4 people)</strong> offers more breathing room for a family or remote work for two. The <strong>F3 with terrace (8 people)</strong> is the most comfortable format for an extended stay with a group or extended family.</p>
 
 <h3 class="p1">Are utilities included in an extended stay?</h3>
-<p class="p2">Yes. Water, electricity, Wi-Fi and secure parking are included in the nightly rate, with no extra charge linked to duration. Only exceeding the base capacity triggers a surcharge per extra guest, capped at {{EXTRA_PERSON_MAX}} people.</p>
+<p class="p2">Yes. Water, electricity, Wi-Fi and free parking are included in the nightly rate, with no extra charge linked to duration. Only exceeding the base capacity triggers a surcharge per extra guest, capped at {{EXTRA_PERSON_MAX}} people.</p>
 
 <h3 class="p1">Is an extended stay in Filfila suitable for remote work?</h3>
 <p class="p2">Yes, provided you check Wi-Fi stability before fixing the dates, especially <strong>outside the swimming season</strong> (June to November) when footfall drops. An F2 or F3 offers a separate space to set up a workstation without encroaching on shared living space.</p>

@@ -43,7 +43,7 @@ faq:
     <tr><td>Équipement nécessaire</td><td>Tente, matelas, réchaud à prévoir ou louer</td><td>Aucun, tout est déjà sur place</td></tr>
     <tr><td>Sanitaires</td><td>Souvent partagés, variables selon le site</td><td>Salle de bain privée</td></tr>
     <tr><td>Cuisine</td><td>Réchaud portable, options limitées</td><td>Cuisine équipée complète</td></tr>
-    <tr><td>Sécurité et fermeture</td><td>Toile de tente, faible protection</td><td>Porte fermée à clé, résidence sécurisée</td></tr>
+    <tr><td>Sécurité et fermeture</td><td>Toile de tente, faible protection</td><td>Porte fermée à clé</td></tr>
     <tr><td>Dépendance à la météo</td><td>Forte (vent, pluie, chaleur)</td><td>Faible, climatisation incluse</td></tr>
     <tr><td>Budget nuit</td><td>Généralement plus bas</td><td>À partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA hors saison</td></tr>
   </tbody>

@@ -106,7 +106,7 @@ faq:
     <tr><td>Lave-linge</td><td>Oui</td><td>Inclus pour séjour long</td></tr>
     <tr><td>Wi-Fi haut débit</td><td>240 Mbps</td><td>Stable sur toute la surface</td></tr>
     <tr><td>Climatisation</td><td>Réversible</td><td>Pièces principales</td></tr>
-    <tr><td>Parking</td><td>Gratuit</td><td>Résidence sécurisée</td></tr>
+    <tr><td>Parking</td><td>Gratuit</td><td>Dans la rue, en face de la résidence</td></tr>
     <tr><td>Caution</td><td>Aucune</td><td>Pas de blocage bancaire</td></tr>
   </tbody>
 </table>

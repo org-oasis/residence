@@ -105,7 +105,7 @@ faq:
 
 <h3>No parking constraint without a vehicle</h3>
 
-<p>Not renting a car simplifies the stay all the more, since no parking question arises for the traveller. For those who nonetheless choose to arrive with a personal vehicle or rent one locally, the residence has free, secure parking, at no extra cost and no particular formality.</p>
+<p>Not renting a car simplifies the stay all the more, since no parking question arises for the traveller. For those who nonetheless choose to arrive with a personal vehicle or rent one locally, the residence has free parking, at no extra cost and no particular formality.</p>
 
 <h2>Budget for a stay without a car in Filfila</h2>
 

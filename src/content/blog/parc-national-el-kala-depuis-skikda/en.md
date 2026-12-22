@@ -83,7 +83,7 @@ faq:
 
 <h2>Where to stay to organise this trip from Résidence Oasis</h2>
 
-<p>Résidence Oasis, just 700 m from the sea in the Jeanne d'Arc district of Filfila, makes a practical base for organising a trip as long as El Kala's: an easy early start, free and secure on-site parking, and a return in the evening to still enjoy a seaside night. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>Résidence Oasis, just 700 m from the sea in the Jeanne d'Arc district of Filfila, makes a practical base for organising a trip as long as El Kala's: an easy early start, free parking opposite the residence, and a return in the evening to still enjoy a seaside night. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <h3>Rates and booking</h3>
 

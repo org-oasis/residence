@@ -2,7 +2,7 @@
 title: "Peut-on faire du sport pendant ses vacances à Filfila ?"
 description: "Jogging, vélo, natation, paddle : les activités sportives possibles à Filfila et Skikda, sans salle de sport dédiée, saison par saison."
 datePublished: "2026-09-19"
-dateModified: "2026-09-19"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -76,7 +76,7 @@ faq:
     <tr><th>Activité</th><th>Lieu</th><th>Meilleure saison</th><th>Niveau requis</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jogging</td><td>Plage Larbi Ben M'hidi (~7 km)</td><td>Toute l'année, tôt le matin en été</td><td>Tous niveaux</td></tr>
+    <tr><td>Jogging</td><td>Plage Larbi Ben M'hidi (7 km de long)</td><td>Toute l'année, tôt le matin en été</td><td>Tous niveaux</td></tr>
     <tr><td>Vélo</td><td>Filfila → Stora (~20 min)</td><td>Printemps, automne, matinées d'été</td><td>Intermédiaire</td></tr>
     <tr><td>Natation</td><td>Plages de Filfila</td><td>Juin à novembre</td><td>Tous niveaux</td></tr>
     <tr><td>Paddle / kayak</td><td>Front de mer Filfila</td><td>Juin à novembre, mer calme</td><td>Débutant à intermédiaire</td></tr>

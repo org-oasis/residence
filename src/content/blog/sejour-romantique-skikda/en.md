@@ -75,14 +75,14 @@ faq:
 
 <h2>Equipment included, whatever format is chosen</h2>
 
-<p>Beyond the jacuzzi and sauna reserved for the F2 Suite, every apartment in the residence shares a common set of <a href="/en/blog/equipements-appartements-skikda">standard equipment</a> that simplifies organising a stay, romantic or not: air conditioning, a fitted kitchen, Wi-Fi, a washing machine, and free secure parking.</p>
+<p>Beyond the jacuzzi and sauna reserved for the F2 Suite, every apartment in the residence shares a common set of <a href="/en/blog/equipements-appartements-skikda">standard equipment</a> that simplifies organising a stay, romantic or not: air conditioning, a fitted kitchen, Wi-Fi, a washing machine, and free parking.</p>
 
 <ul>
   <li>Reversible air conditioning in the bedroom and living room</li>
   <li>Fitted kitchen (hob, oven, fridge, coffee maker)</li>
   <li>High-speed Wi-Fi included</li>
   <li>Washing machine</li>
-  <li>Free, secure parking</li>
+  <li>Free parking</li>
   <li>No deposit required on arrival</li>
 </ul>
 

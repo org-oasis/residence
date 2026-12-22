@@ -79,7 +79,7 @@ faq:
 
 <h3>Parking et arrivée des invités</h3>
 
-<p>Le parking gratuit et sécurisé de la résidence facilite l'arrivée d'invités venus par leurs propres moyens, sans contrainte de stationnement dans les rues environnantes. Un point utile à communiquer aux participants qui ne logent pas sur place mais viennent uniquement pour la soirée.</p>
+<p>Le stationnement gratuit en face de la résidence facilite l'arrivée d'invités venus par leurs propres moyens, sans contrainte de stationnement dans les rues environnantes. Un point utile à communiquer aux participants qui ne logent pas sur place mais viennent uniquement pour la soirée.</p>
 
 <h2>Réserver un séjour autour d'une fête ou d'un anniversaire</h2>
 

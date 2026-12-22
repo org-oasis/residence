@@ -10,7 +10,7 @@ faq:
   - q: "What are road conditions like in the Skikda region?"
     a: "The coastline between Filfila, Skikda and Stora is generally well maintained and easy to follow. Roads climbing toward the inland plateau, notably toward Constantine, include more winding, mountainous stretches that call for more careful driving, particularly at night or in fog, common in winter on the highlands."
   - q: "Where can you park near Résidence Oasis and in Filfila?"
-    a: "Résidence Oasis has free, secure parking reserved for guests, which notably simplifies parking for the whole stay. On Filfila's busiest beaches during high season, seaside parking can fill up quickly by midday; arriving early in the morning remains the simplest approach."
+    a: "Résidence Oasis has free street parking right opposite, which notably simplifies parking for the whole stay. On Filfila's busiest beaches during high season, seaside parking can fill up quickly by midday; arriving early in the morning remains the simplest approach."
   - q: "How long is the drive from Constantine or Annaba airport to Filfila?"
     a: "Allow generally one to two hours from either airport, for around a hundred kilometres in both cases: about 100 km from Constantine, about 110 km from Annaba. The actual duration depends on traffic, the season and the flight's arrival time, coastal traffic noticeably lengthening the trip in high summer."
   - q: "Do you really need a car for a stay in Filfila?"
@@ -98,7 +98,7 @@ faq:
 
 <h2>Where to stay to limit car trips</h2>
 
-<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical solution for limiting daily car trips. Résidence Oasis sits 700 m from the sea, with free, secure parking reserved for guests, which simplifies parking for those arriving with a personal or rented vehicle. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people.</p>
+<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical solution for limiting daily car trips. Résidence Oasis sits 700 m from the sea, with free street parking right opposite, which simplifies parking for those arriving with a personal or rented vehicle. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people.</p>
 
 <p>Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio and from {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA for an F2, outside high-season periods. A 10% discount applies from 7 nights onward.</p>
 
@@ -122,7 +122,7 @@ faq:
 <p class="p2">The <strong>coast between Filfila, Skikda and Stora</strong> is generally well maintained. Roads toward Constantine include more winding, mountainous stretches that call for more careful driving.</p>
 
 <h3 class="p1">Where can you park near Résidence Oasis and in Filfila?</h3>
-<p class="p2">The residence has <strong>free, secure parking</strong> reserved for guests. On the busiest beaches, arriving early in the morning remains the simplest approach during high season.</p>
+<p class="p2">The residence has <strong>free parking</strong> reserved for guests. On the busiest beaches, arriving early in the morning remains the simplest approach during high season.</p>
 
 <h3 class="p1">How long is the drive from the airport to Filfila?</h3>
 <p class="p2">Allow <strong>one to two hours</strong> from Constantine (about 100 km) or Annaba (about 110 km). See <a href="/en/blog/quel-aeroport-pour-skikda">which airport for Skikda</a> for the full comparison.</p>

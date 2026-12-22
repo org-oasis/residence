@@ -45,7 +45,7 @@ faq:
 
 <p>Every unit has a private bathroom with continuous hot water, a point sometimes overlooked in certain coastal rentals but guaranteed across all residence apartments.</p>
 
-<h3>Free, secure parking</h3>
+<h3>Free parking</h3>
 
 <p>Free parking is available to all guests, a useful benefit for trips to and from the beaches of Filfila or excursions toward Stora and the surrounding area, at no extra cost and without searching for a spot.</p>
 

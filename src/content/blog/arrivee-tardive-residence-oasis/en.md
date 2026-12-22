@@ -92,7 +92,7 @@ faq:
 
 <h2>Good to know for a first evening that starts late</h2>
 
-<p>Filfila remains a quiet residential district, where shops close earlier than in downtown Skikda. Planning a snack before arriving, or stopping along the way, avoids having to look for an open shop once settled in. The residence's parking, free and secure, remains accessible at any hour, which simplifies unloading luggage after a long drive from Constantine or Annaba.</p>
+<p>Filfila remains a quiet residential district, where shops close earlier than in downtown Skikda. Planning a snack before arriving, or stopping along the way, avoids having to look for an open shop once settled in. Parking opposite the residence is free and remains accessible at any hour, which simplifies unloading luggage after a long drive from Constantine or Annaba.</p>
 
 <h2>Travelling with family and arriving late at night</h2>
 

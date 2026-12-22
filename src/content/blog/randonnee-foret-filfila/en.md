@@ -24,7 +24,7 @@ faq:
   - q: "Is hiking in Filfila suitable for families with children?"
     a: "The coastal trails closest to the shore, with limited elevation gain, suit a short family outing. For a longer forest walk, it's best to gauge the children's stamina beforehand and bring enough water."
   - q: "How do you reach the trails from Résidence Oasis?"
-    a: "The edges of the massif can be reached on foot or with a few minutes' drive from the Jeanne d'Arc neighborhood, depending on the chosen starting point. The residence has free, secure parking, handy for an early departure by car toward the more distant access points of the massif."
+    a: "The edges of the massif can be reached on foot or with a few minutes' drive from the Jeanne d'Arc neighborhood, depending on the chosen starting point. The residence has free parking, handy for an early departure by car toward the more distant access points of the massif."
   - q: "Can you combine hiking and the beach on the same day in Filfila?"
     a: "Yes, it's actually the most common approach. A morning walk in the massif followed by an afternoon back at Larbi Ben M'hidi beach lets you enjoy both activities without giving up the day's swim."
 ---
@@ -59,7 +59,7 @@ faq:
 
 <h2>Planning your hike from Résidence Oasis</h2>
 
-<p>The most practical starting point depends on the trail: some access points can be reached on foot from the Jeanne d'Arc neighborhood, others need a few minutes' drive to a more distant entry point into the massif. The residence has <a href="/en/blog/parking-residence-filfila">free, secure parking</a>, handy for an early car departure without worrying about parking on return.</p>
+<p>The most practical starting point depends on the trail: some access points can be reached on foot from the Jeanne d'Arc neighborhood, others need a few minutes' drive to a more distant entry point into the massif. The residence has <a href="/en/blog/parking-residence-filfila">free parking</a>, handy for an early car departure without worrying about parking on return.</p>
 
 <h3>Checking ahead before setting out</h3>
 
@@ -139,7 +139,7 @@ faq:
 <p class="p2">The <strong>coastal trails</strong> closest to the shore, with limited elevation, suit a short family outing. For a longer walk, gauge the children's stamina beforehand.</p>
 
 <h3 class="p1">How do you reach the trails from Résidence Oasis?</h3>
-<p class="p2">The edges of the massif can be reached on foot or with a few minutes' drive from the Jeanne d'Arc neighborhood. The residence has <a href="/en/blog/parking-residence-filfila">free, secure parking</a> for an early car departure.</p>
+<p class="p2">The edges of the massif can be reached on foot or with a few minutes' drive from the Jeanne d'Arc neighborhood. The residence has <a href="/en/blog/parking-residence-filfila">free parking</a> for an early car departure.</p>
 
 <h3 class="p1">Can you combine hiking and the beach on the same day in Filfila?</h3>
 <p class="p2">Yes, it's the most common approach. A <strong>morning walk</strong> followed by an afternoon at the beach lets you enjoy both activities without giving up the day's swim.</p>

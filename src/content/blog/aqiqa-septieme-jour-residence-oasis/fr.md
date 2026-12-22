@@ -79,7 +79,7 @@ faq:
 
 <h3>Parking pour les proches venus pour la journée</h3>
 
-<p>Le parking gratuit et sécurisé de la résidence facilite l'arrivée des proches qui viennent uniquement pour la cérémonie sans dormir sur place, un point utile à communiquer à la famille élargie avant le jour J.</p>
+<p>Le stationnement gratuit en face de la résidence facilite l'arrivée des proches qui viennent uniquement pour la cérémonie sans dormir sur place, un point utile à communiquer à la famille élargie avant le jour J.</p>
 
 <h3>Réfrigérateur et congélateur pour la viande du sacrifice</h3>
 

@@ -57,7 +57,7 @@ faq:
 
 <p>Chaque logement dispose d'une salle de bain privative avec eau chaude disponible en continu, un point parfois négligé dans certaines locations de la côte mais garanti dans l'ensemble des appartements de la résidence.</p>
 
-<h3>Parking gratuit et sécurisé</h3>
+<h3>Parking gratuit</h3>
 
 <p>Un parking gratuit est disponible pour l'ensemble des locataires, un atout appréciable pour les allers-retours vers les plages de Filfila ou les excursions vers Stora et les alentours, sans frais supplémentaire ni recherche de stationnement.</p>
 

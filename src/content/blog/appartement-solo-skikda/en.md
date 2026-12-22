@@ -12,7 +12,7 @@ faq:
   - q: "Can I work remotely from the studio?"
     a: "Yes. Wi-Fi is included in every apartment at the residence, along with air conditioning and a table to work at. The neighborhood stays residential and quiet, which suits work days broken up by breaks at the beach, 700 m away on foot."
   - q: "Is it safe to travel alone to Skikda?"
-    a: "The residence is gated and has parking, which is reassuring for a solo stay. For women traveling alone in particular, a dedicated article on the blog details precautions and good practices for a smooth stay in Algeria, alongside the practical details on the accommodation itself covered here."
+    a: "The district is residential and quiet, the team stays reachable on WhatsApp throughout the stay, and parking is free opposite the residence. For women traveling alone in particular, a dedicated article on the blog details precautions and good practices for a smooth stay in Algeria, alongside the practical details on the accommodation itself covered here."
   - q: "How do I book the studio for a solo stay?"
     a: "Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to secure the dates, then the balance paid on arrival in dinars or euros. No security deposit is required, which simplifies a solo arrival without having to advance a large blocked sum."
 ---
@@ -71,7 +71,7 @@ faq:
 
 <h2>Safety and peace of mind for a solo traveler</h2>
 
-<p>The residence has gated parking for travelers arriving by car, a reassuring point for anyone arriving alone, especially at night or after a long drive from Constantine or Annaba. For women traveling alone in particular, safety deserves dedicated treatment; <a href="/en/blog/voyage-femme-seule-algerie">a dedicated article on the blog</a> details precautions and good practices for a smooth stay in Algeria, alongside the practical accommodation details covered here.</p>
+<p>Travelers arriving by car park for free in the street right opposite the residence, a practical point for anyone arriving alone, especially at night or after a long drive from Constantine or Annaba. For women traveling alone in particular, safety deserves dedicated treatment; <a href="/en/blog/voyage-femme-seule-algerie">a dedicated article on the blog</a> details precautions and good practices for a smooth stay in Algeria, alongside the practical accommodation details covered here.</p>
 
 <h2>A typical solo day in Filfila</h2>
 
@@ -87,7 +87,7 @@ faq:
 
 <h3>Evening: back to a quiet residential setting</h3>
 
-<p>The Jeanne d'Arc district stays residential in the evening, which suits a traveler looking mainly for rest rather than a lively nightlife scene. The residence's secure parking makes a late return by car easy after a dinner or an evening excursion.</p>
+<p>The Jeanne d'Arc district stays residential in the evening, which suits a traveler looking mainly for rest rather than a lively nightlife scene. The free parking opposite the residence makes a late return by car easy after a dinner or an evening excursion.</p>
 
 <h2>Compare the residence's formats before booking</h2>
 
@@ -120,7 +120,7 @@ faq:
 <p class="p2">Yes. <strong>Wi-Fi</strong> is included in every apartment at the residence, along with air conditioning and a table to work at. The neighborhood stays residential and quiet, which suits work days broken up by breaks at the beach, 700 m away on foot.</p>
 
 <h3 class="p1">Is it safe to travel alone to Skikda?</h3>
-<p class="p2">The residence is gated and has parking, which is reassuring for a solo stay. For women traveling alone in particular, <a href="/en/blog/voyage-femme-seule-algerie">a dedicated article on the blog</a> details precautions and good practices for a smooth stay in Algeria.</p>
+<p class="p2">The district is residential and quiet, the team stays reachable on WhatsApp throughout the stay, and parking is free opposite the residence. For women traveling alone in particular, <a href="/en/blog/voyage-femme-seule-algerie">a dedicated article on the blog</a> details precautions and good practices for a smooth stay in Algeria.</p>
 
 <h3 class="p1">How do I book the studio for a solo stay?</h3>
 <p class="p2">Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by CCP bank transfer to secure the dates, then the balance paid on arrival in dinars or euros. <strong>No security deposit</strong> is required.</p>

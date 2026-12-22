@@ -2,7 +2,7 @@
 title: "Quel itinéraire de 3 jours à Skikda et alentours ? Guide 2026"
 description: "Itinéraire complet de 3 jours à Skikda : plages de Filfila, port de Stora, excursions alentour. Programme jour par jour, budget et conseils pratiques."
 datePublished: "2026-07-19"
-dateModified: "2026-07-19"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "MOFU"
 keywords:
@@ -39,7 +39,7 @@ faq:
 
 <h3>Matinée : installation et première plage</h3>
 
-<p>Après l'arrivée et l'installation dans l'appartement, direction la plage la plus proche pour une première baignade. La plage de Filfila et la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), à environ 7 km, restent les options les plus accessibles pour une matinée détente sans contrainte d'horaire.</p>
+<p>Après l'arrivée et l'installation dans l'appartement, direction la plage la plus proche pour une première baignade. La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), à 700 m de la Résidence Oasis, soit 8 à 10 minutes de marche, reste l'option la plus accessible pour une matinée détente sans contrainte d'horaire.</p>
 
 <h3>Après-midi : Marina d'Or Water Park ou plage prolongée</h3>
 

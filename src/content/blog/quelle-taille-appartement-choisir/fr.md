@@ -1,5 +1,5 @@
 ---
-title: "Quelle taille d'appartement choisir selon le nombre de voyageurs ? Guide 2026"
+title: "Quelle taille d'appartement pour combien de voyageurs ? Guide 2026"
 description: "Studio, F2, F2 jacuzzi ou F3 à Skikda : capacité réelle par format, règles pour personnes supplémentaires et conseils pour bien dimensionner son séjour."
 datePublished: "2026-07-21"
 dateModified: "2026-07-21"

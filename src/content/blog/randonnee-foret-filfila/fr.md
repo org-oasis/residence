@@ -24,7 +24,7 @@ faq:
   - q: "La randonnée à Filfila convient-elle aux familles avec enfants ?"
     a: "Les sentiers côtiers les plus proches du littoral, avec un dénivelé limité, conviennent à une sortie familiale courte. Pour une marche plus longue en forêt, mieux vaut évaluer l'endurance des enfants avant de partir et prévoir de l'eau en quantité suffisante."
   - q: "Comment se rendre aux sentiers depuis la Résidence Oasis ?"
-    a: "Les abords du massif se rejoignent à pied ou en quelques minutes de route depuis le quartier Jeanne d'Arc, selon le point de départ choisi. La résidence dispose d'un parking gratuit et sécurisé, pratique pour un départ matinal en voiture vers les accès les plus éloignés du massif."
+    a: "Les abords du massif se rejoignent à pied ou en quelques minutes de route depuis le quartier Jeanne d'Arc, selon le point de départ choisi. La résidence dispose d'un parking gratuit, pratique pour un départ matinal en voiture vers les accès les plus éloignés du massif."
   - q: "Peut-on combiner randonnée et plage le même jour à Filfila ?"
     a: "Oui, c'est même la formule la plus courante. Une marche en matinée dans le massif, suivie d'un retour à la plage Larbi Ben M'hidi l'après-midi, permet de profiter des deux activités sans sacrifier la journée de baignade."
 ---
@@ -59,7 +59,7 @@ faq:
 
 <h2>Organiser sa randonnée depuis la Résidence Oasis</h2>
 
-<p>Le point de départ le plus pratique dépend du sentier visé : certains accès se rejoignent à pied depuis le quartier Jeanne d'Arc, d'autres nécessitent quelques minutes de route jusqu'à un point d'entrée plus éloigné du massif. La résidence dispose d'un <a href="/fr/blog/parking-residence-filfila">parking gratuit et sécurisé</a>, pratique pour un départ matinal en voiture sans contrainte de stationnement au retour.</p>
+<p>Le point de départ le plus pratique dépend du sentier visé : certains accès se rejoignent à pied depuis le quartier Jeanne d'Arc, d'autres nécessitent quelques minutes de route jusqu'à un point d'entrée plus éloigné du massif. La résidence dispose d'un <a href="/fr/blog/parking-residence-filfila">parking gratuit</a>, pratique pour un départ matinal en voiture sans contrainte de stationnement au retour.</p>
 
 <h3>Se renseigner avant de partir</h3>
 
@@ -139,7 +139,7 @@ faq:
 <p class="p2">Les <strong>sentiers côtiers</strong> les plus proches du littoral, au dénivelé limité, conviennent à une sortie familiale courte. Pour une marche plus longue, évaluer l'endurance des enfants au préalable.</p>
 
 <h3 class="p1">Comment se rendre aux sentiers depuis la Résidence Oasis ?</h3>
-<p class="p2">Les abords du massif se rejoignent à pied ou en quelques minutes de route depuis le quartier Jeanne d'Arc. La résidence dispose d'un <a href="/fr/blog/parking-residence-filfila">parking gratuit et sécurisé</a> pour un départ matinal en voiture.</p>
+<p class="p2">Les abords du massif se rejoignent à pied ou en quelques minutes de route depuis le quartier Jeanne d'Arc. La résidence dispose d'un <a href="/fr/blog/parking-residence-filfila">parking gratuit</a> pour un départ matinal en voiture.</p>
 
 <h3 class="p1">Peut-on combiner randonnée et plage le même jour à Filfila ?</h3>
 <p class="p2">Oui, c'est la formule la plus courante. Une <strong>marche en matinée</strong> suivie d'un retour à la plage l'après-midi permet de profiter des deux activités sans sacrifier la journée de baignade.</p>

@@ -103,7 +103,7 @@ faq:
 
 <h2>Pool and budget: what choosing the sea actually changes</h2>
 
-<p>On the Algerian coast as elsewhere, an on-site pool almost always shows up in the nightly rate, whether billed as an extra or simply built into the advertised price. By relying on the sea, free and 700 m away, Résidence Oasis avoids that cost line and can put the amenity budget elsewhere: a full kitchen in all 7 units, reversible air conditioning, high-speed Wi-Fi, free and secure parking, and the private jacuzzi kept exclusive to the F2 Suite rather than a pool shared by every guest.</p>
+<p>On the Algerian coast as elsewhere, an on-site pool almost always shows up in the nightly rate, whether billed as an extra or simply built into the advertised price. By relying on the sea, free and 700 m away, Résidence Oasis avoids that cost line and can put the amenity budget elsewhere: a full kitchen in all 7 units, reversible air conditioning, high-speed Wi-Fi, free parking, and the private jacuzzi kept exclusive to the F2 Suite rather than a pool shared by every guest.</p>
 
 <p>For a traveler comparing two similarly priced listings, one with a shared pool and one 700 m from the sea, the real question is less about the amenity itself than about how it will actually be used. A modest residence pool, often crowded in midsummer, rarely offers more comfort than a 7 km beach like Larbi Ben M'hidi, walkable and open around the clock.</p>
 

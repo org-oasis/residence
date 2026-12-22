@@ -10,7 +10,7 @@ faq:
   - q: "How can I get around alone in Skikda safely?"
     a: "Walking during the day in busy areas is generally trouble-free. For evening or longer trips, favour a taxi booked through your host or an app rather than one hailed at random, and avoid isolated trips late at night in quiet areas, as with any unfamiliar city."
   - q: "What type of accommodation should I choose for a solo stay?"
-    a: "A gated residence with controlled access and secure parking, rather than isolated accommodation, brings welcome peace of mind for a woman travelling alone. Being able to reach the residence's team directly before and during the stay, via WhatsApp for instance, adds an extra layer of reassurance."
+    a: "A home in a lived-in district, with a door that locks and someone you can reach, rather than isolated accommodation, brings welcome peace of mind for a woman travelling alone. Being able to reach the residence's team directly before and during the stay, via WhatsApp for instance, adds an extra layer of reassurance."
   - q: "Are Algerians welcoming toward foreign or diaspora women travellers?"
     a: "Feedback from women travellers most often describes a warm welcome and friendly curiosity, particularly toward diaspora visitors returning to (re)discover the region. As everywhere, politeness and openness make for pleasant exchanges with shopkeepers, neighbours, and local hosts."
   - q: "Are there places to avoid as a woman travelling alone in Skikda?"
@@ -66,15 +66,15 @@ faq:
 
 <h2>Choosing accommodation suited to a solo stay</h2>
 
-<p>The choice of accommodation strongly affects comfort on a solo trip. A gated residence with controlled access and secure parking, rather than isolated or hard-to-reach accommodation, brings particularly welcome peace of mind for a woman travelling alone, especially on a first stay in the region.</p>
+<p>The choice of accommodation strongly affects comfort on a solo trip. A home in a lived-in district, with a door that locks and someone you can reach, rather than isolated or hard-to-reach accommodation, brings particularly welcome peace of mind for a woman travelling alone, especially on a first stay in the region.</p>
 
 <table>
   <thead>
     <tr><th>Criterion</th><th>Why it matters for a woman travelling alone</th></tr>
   </thead>
   <tbody>
-    <tr><td>Controlled access / gated residence</td><td>Limits unwanted outside comings and goings</td></tr>
-    <tr><td>Secure on-site parking</td><td>Avoids an exposed walk from a distant parking spot at night</td></tr>
+    <tr><td>Building access</td><td>Ask how the entrance locks and who holds the keys before booking</td></tr>
+    <tr><td>Parking outside the accommodation</td><td>Avoids an exposed walk from a distant parking spot at night</td></tr>
     <tr><td>Direct contact with the host (WhatsApp)</td><td>Lets you ask questions or flag a need at any time</td></tr>
     <tr><td>Location in a busy area</td><td>Reinforces a sense of safety through the presence of other visitors</td></tr>
     <tr><td>Equipped kitchen in the unit</td><td>Reduces the need for late-night outings to eat</td></tr>
@@ -108,7 +108,7 @@ faq:
 
 <h2>Oasis Residence for a worry-free solo stay</h2>
 
-<p>Oasis Residence, 700 m from the sea in Filfila, offers a gated residential setting with free, secure parking, particularly well suited to a woman travelling alone seeking peace of mind. The team stays directly reachable before and during the stay via WhatsApp, making it easy to ask practical questions or request assistance at any time. No deposit is required at booking, and payment stays simple: a one-night deposit by transfer, the balance on arrival in dinars or euros.</p>
+<p>Oasis Residence, 700 m from the sea in Filfila, is in a quiet residential district, with free parking in the street right opposite the building. The team stays directly reachable before and during the stay via WhatsApp, making it easy to ask practical questions or request assistance at any time. No deposit is required at booking, and payment stays simple: a one-night deposit by transfer, the balance on arrival in dinars or euros.</p>
 
 <p>The <a href="/en/apartments">available studios and F2/F3 units</a> suit a solo stay perfectly, with an equipped kitchen to limit late-night outings and high-speed Wi-Fi to stay in touch with loved ones. To picture the setting before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete sense of the place's calm, residential atmosphere.</p>
 
@@ -124,7 +124,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda remains an accessible destination for a woman travelling alone</strong>, provided the common-sense precautions valid for any solo stay are applied: secure accommodation, caution with evening travel, clothing suited to the context, and the usual attention to surroundings. Filfila, with its family atmosphere and gated residences 700 m from the sea, offers a particularly reassuring setting for a first solo travel experience in the region. To plan your stay with peace of mind, the <a href="/en/contact">contact page and directions</a> lets you talk directly with the team before booking, and <a href="/en/blog">more tips on the blog</a> cover the rest of the practical stay questions.</p>
+<p><strong>Skikda remains an accessible destination for a woman travelling alone</strong>, provided the common-sense precautions valid for any solo stay are applied: secure accommodation, caution with evening travel, clothing suited to the context, and the usual attention to surroundings. Filfila, with its family atmosphere and residential district 700 m from the sea, offers a particularly reassuring setting for a first solo travel experience in the region. To plan your stay with peace of mind, the <a href="/en/contact">contact page and directions</a> lets you talk directly with the team before booking, and <a href="/en/blog">more tips on the blog</a> cover the rest of the practical stay questions.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -138,7 +138,7 @@ faq:
 <p class="p2">Walking during the day in busy areas is generally trouble-free. For evening trips, favour a <strong>booked taxi</strong> through your host rather than one hailed at random, and avoid isolated trips late at night.</p>
 
 <h3 class="p1">What type of accommodation should I choose for a solo stay?</h3>
-<p class="p2">A <strong>gated residence with controlled access</strong> and secure parking, rather than isolated accommodation, brings welcome peace of mind. See the <a href="/en/apartments">available studios and F2/F3 units</a> for an example of a suitable setting.</p>
+<p class="p2">A <strong>home in a lived-in district</strong>, with someone you can reach, rather than isolated accommodation, brings welcome peace of mind. See the <a href="/en/apartments">available studios and F2/F3 units</a> for an example of a suitable setting.</p>
 
 <h3 class="p1">Are Algerians welcoming toward foreign or diaspora women travellers?</h3>
 <p class="p2">Feedback from women travellers most often describes a <strong>warm welcome</strong> and friendly curiosity, particularly toward diaspora visitors. Politeness and openness make for pleasant exchanges with shopkeepers and local hosts.</p>

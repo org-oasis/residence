@@ -98,7 +98,7 @@ faq:
     <tr><td>Deposit</td><td>Usually €100-300</td><td>None</td></tr>
     <tr><td>Kitchen</td><td>No, paid catering</td><td>Fitted, included</td></tr>
     <tr><td>Long-stay discount</td><td>Rarely automatic</td><td>-10% from 7 nights</td></tr>
-    <tr><td>Parking</td><td>Often paid in city centre</td><td>Free, secure residence</td></tr>
+    <tr><td>Parking</td><td>Often paid in city centre</td><td>Free, opposite the residence</td></tr>
     <tr><td>Distance to sea (Filfila)</td><td>Varies by hotel</td><td>700 m from the sea</td></tr>
   </tbody>
 </table>

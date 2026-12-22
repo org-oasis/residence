@@ -18,7 +18,7 @@ faq:
   - q: "Should I pay in dinars or euros in Skikda?"
     a: "Both are accepted. Rates are usually displayed in both currencies. Travellers from Europe often settle the deposit in euros by transfer, the balance on site in dinars. Official exchange happens at a bank or licensed bureau; avoid the black market."
   - q: "Are Filfila rentals more expensive than central Skikda?"
-    a: "Slightly, at equivalent equipment. Filfila benefits from its proximity to the beaches (2 km) and the tourist complexes, which justifies a 10 to 20 % premium over the city centre. In return, you save on daily trips to the sea."
+    a: "Slightly, at equivalent equipment. Filfila benefits from its proximity to the beaches (700 m) and the tourist complexes, which justifies a 10 to 20 % premium over the city centre. In return, you save on daily trips to the sea."
   - q: "Does the displayed price include all taxes and charges?"
     a: "For professional rentals in Filfila, the displayed rate is usually net: water, electricity, Wi-Fi, parking and maintenance included. On Airbnb, platform service fees apply (15-20 %). Always check the detail before validation, particularly the tourist tax if applicable."
 ---
@@ -148,7 +148,7 @@ faq:
 <p class="p2"><strong>Both are accepted</strong>. Rates are usually displayed in both currencies. Travellers from Europe often settle the deposit in euros by transfer, the balance on site in dinars. Official exchange happens at a bank or licensed bureau; avoid the black market.</p>
 
 <h3 class="p1">Are Filfila rentals more expensive than central Skikda?</h3>
-<p class="p2">Slightly, at equivalent equipment. <strong>Filfila benefits from its proximity to the beaches</strong> (2 km) and the tourist complexes, which justifies a 10 to 20 % premium over the city centre. In return, you save on daily trips to the sea.</p>
+<p class="p2">Slightly, at equivalent equipment. <strong>Filfila benefits from its proximity to the beaches</strong> (700 m) and the tourist complexes, which justifies a 10 to 20 % premium over the city centre. In return, you save on daily trips to the sea.</p>
 
 <h3 class="p1">Does the displayed price include all taxes and charges?</h3>
 <p class="p2">For <strong>professional rentals in Filfila</strong>, the displayed rate is usually net: water, electricity, Wi-Fi, parking and maintenance included. On Airbnb, platform service fees apply (15-20 %). Always check the detail before validation.</p>

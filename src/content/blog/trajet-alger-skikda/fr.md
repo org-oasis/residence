@@ -101,7 +101,7 @@ faq:
 
 <h2>Où loger une fois arrivé à Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, un emplacement pratique pour un séjour balnéaire quelle que soit la durée du trajet effectué pour y parvenir. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats, du couple à la famille élargie, avec un parking gratuit et sécurisé pour les voyageurs arrivant en voiture personnelle.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, un emplacement pratique pour un séjour balnéaire quelle que soit la durée du trajet effectué pour y parvenir. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats, du couple à la famille élargie, avec un parking gratuit pour les voyageurs arrivant en voiture personnelle.</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits.</p>
 

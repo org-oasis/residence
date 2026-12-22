@@ -103,7 +103,7 @@ faq:
 
 <h2>Piscine et budget : ce que le choix de la mer change concrètement</h2>
 
-<p>Sur le littoral algérien comme ailleurs, une piscine sur site se répercute presque toujours sur le tarif nuit, qu'elle soit facturée en supplément ou simplement intégrée au prix affiché. En s'appuyant sur la mer, gratuite et à 700 m, la Résidence Oasis évite cette ligne de coût et peut consacrer le budget équipement à d'autres postes : cuisine complète dans les 7 logements, climatisation réversible, Wi-Fi haut débit, parking gratuit et sécurisé, et le jacuzzi privatif réservé au seul F2 Suite plutôt qu'un bassin partagé par tous les résidents.</p>
+<p>Sur le littoral algérien comme ailleurs, une piscine sur site se répercute presque toujours sur le tarif nuit, qu'elle soit facturée en supplément ou simplement intégrée au prix affiché. En s'appuyant sur la mer, gratuite et à 700 m, la Résidence Oasis évite cette ligne de coût et peut consacrer le budget équipement à d'autres postes : cuisine complète dans les 7 logements, climatisation réversible, Wi-Fi haut débit, parking gratuit, et le jacuzzi privatif réservé au seul F2 Suite plutôt qu'un bassin partagé par tous les résidents.</p>
 
 <p>Pour un voyageur qui compare deux annonces à tarif proche, l'une avec piscine commune et l'autre à 700 m de la mer, la question à se poser porte moins sur l'équipement lui-même que sur l'usage réel qui en sera fait. Une piscine de résidence de taille modeste, souvent surchargée en plein été, apporte rarement plus de confort qu'une plage de 7 km comme Larbi Ben M'hidi, praticable à pied et sans limite d'horaire.</p>
 

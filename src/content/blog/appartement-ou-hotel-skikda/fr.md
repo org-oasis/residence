@@ -110,7 +110,7 @@ faq:
     <tr><td>Caution</td><td>100-300 € en général</td><td>Aucune</td></tr>
     <tr><td>Cuisine</td><td>Non, restauration payante</td><td>Équipée, incluse</td></tr>
     <tr><td>Remise long séjour</td><td>Rarement automatique</td><td>-10 % dès 7 nuits</td></tr>
-    <tr><td>Parking</td><td>Souvent payant en centre-ville</td><td>Gratuit, résidence sécurisée</td></tr>
+    <tr><td>Parking</td><td>Souvent payant en centre-ville</td><td>Gratuit, en face de la résidence</td></tr>
     <tr><td>Distance mer (Filfila)</td><td>Variable selon établissement</td><td>700 m de la mer</td></tr>
   </tbody>
 </table>

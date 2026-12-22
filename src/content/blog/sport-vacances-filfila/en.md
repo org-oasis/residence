@@ -64,7 +64,7 @@ faq:
     <tr><th>Activity</th><th>Location</th><th>Best season</th><th>Level required</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jogging</td><td>Larbi Ben M'hidi beach (~7 km)</td><td>Year-round, early morning in summer</td><td>All levels</td></tr>
+    <tr><td>Jogging</td><td>Larbi Ben M'hidi beach (7 km long)</td><td>Year-round, early morning in summer</td><td>All levels</td></tr>
     <tr><td>Cycling</td><td>Filfila → Stora (~20 min)</td><td>Spring, autumn, summer mornings</td><td>Intermediate</td></tr>
     <tr><td>Swimming</td><td>Filfila beaches</td><td>June to November</td><td>All levels</td></tr>
     <tr><td>Paddleboarding / kayaking</td><td>Filfila seafront</td><td>June to November, calm sea</td><td>Beginner to intermediate</td></tr>

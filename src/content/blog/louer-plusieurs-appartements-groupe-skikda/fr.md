@@ -39,7 +39,7 @@ faq:
 
 <h3>Sept logements indépendants sous un même toit</h3>
 
-<p>L'intérêt principal pour un groupe tient à la proximité immédiate entre les logements : tout le monde reste sur le même site, ce qui facilite les repas communs, les trajets vers la plage et l'organisation générale du séjour, sans avoir à coordonner plusieurs adresses dispersées dans la ville. Le parking gratuit et sécurisé de la résidence simplifie aussi les arrivées échelonnées d'un groupe venant parfois de plusieurs villes différentes.</p>
+<p>L'intérêt principal pour un groupe tient à la proximité immédiate entre les logements : tout le monde reste sur le même site, ce qui facilite les repas communs, les trajets vers la plage et l'organisation générale du séjour, sans avoir à coordonner plusieurs adresses dispersées dans la ville. Le stationnement gratuit en face de la résidence simplifie aussi les arrivées échelonnées d'un groupe venant parfois de plusieurs villes différentes.</p>
 
 <h3>Jusqu'à 45 personnes en réservant toute la résidence</h3>
 

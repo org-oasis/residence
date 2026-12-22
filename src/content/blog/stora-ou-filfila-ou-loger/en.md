@@ -69,7 +69,7 @@ faq:
 
 <h3>Parking, a detail that matters</h3>
 
-<p>Résidence Oasis has free, secure parking on site, which makes trips between the beach, occasional excursions to Stora and the rest of the stay's outings easier without any parking hassle on return. This point is often underestimated when comparing two areas, even though it directly affects the comfort of excursion days.</p>
+<p>Résidence Oasis has free parking opposite the residence, which makes trips between the beach, occasional excursions to Stora and the rest of the stay's outings easier without any parking hassle on return. This point is often underestimated when comparing two areas, even though it directly affects the comfort of excursion days.</p>
 
 <h2>Staying in Stora: a realistic option?</h2>
 

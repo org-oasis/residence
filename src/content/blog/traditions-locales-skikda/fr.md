@@ -1,6 +1,6 @@
 ---
 title: "Quelles traditions et fêtes locales découvrir à Skikda ?"
-description: "Traditions de Skikda : fêtes religieuses, artisanat, cuisine et vie de quartier à découvrir pendant un séjour à Filfila, entre héritage de Rusicade et usages algériens."
+description: "Traditions de Skikda : fêtes religieuses, artisanat, cuisine et vie de quartier à découvrir à Filfila, entre héritage de Rusicade et usages algériens."
 datePublished: "2026-08-29"
 dateModified: "2026-08-29"
 cluster: "culture"

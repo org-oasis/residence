@@ -73,7 +73,7 @@ faq:
 
 <h3>Parking a company vehicle</h3>
 
-<p>The residence has free, secure parking, a practical point for a rental car or a company vehicle used throughout the assignment, with no daily parking fee to manage on top of the accommodation.</p>
+<p>The residence has free parking, a practical point for a rental car or a company vehicle used throughout the assignment, with no daily parking fee to manage on top of the accommodation.</p>
 
 <h2>Organising daily life during a multi-week assignment</h2>
 
@@ -122,7 +122,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>business trip to Skikda</strong> is efficiently organised in a furnished apartment rather than a hotel, especially for an assignment of several days or several weeks in this port and industrial wilaya of eastern Algeria. Oasis Residence in Filfila combines a fitted kitchen, high-speed Wi-Fi, secure parking and a 10% discount from 7 nights onward, with easy access from Constantine or Annaba airport. To compare the available formats, <a href="/en/apartments">available studios and F2/F3 units</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> detail transport, booking and daily life in Filfila.</p>
+<p>A <strong>business trip to Skikda</strong> is efficiently organised in a furnished apartment rather than a hotel, especially for an assignment of several days or several weeks in this port and industrial wilaya of eastern Algeria. Oasis Residence in Filfila combines a fitted kitchen, high-speed Wi-Fi, free parking and a 10% discount from 7 nights onward, with easy access from Constantine or Annaba airport. To compare the available formats, <a href="/en/apartments">available studios and F2/F3 units</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> detail transport, booking and daily life in Filfila.</p>
 
 <h2 class="p3">FAQ</h2>
 

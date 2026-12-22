@@ -105,7 +105,7 @@ faq:
 
 <h3>Pas de contrainte de stationnement sans véhicule</h3>
 
-<p>Ne pas louer de voiture simplifie d'autant le séjour, puisqu'aucune question de stationnement ne se pose pour le voyageur. Pour ceux qui choisissent malgré tout d'arriver avec un véhicule personnel ou de louer sur place, la résidence dispose d'un parking gratuit et sécurisé, sans coût supplémentaire ni démarche particulière.</p>
+<p>Ne pas louer de voiture simplifie d'autant le séjour, puisqu'aucune question de stationnement ne se pose pour le voyageur. Pour ceux qui choisissent malgré tout d'arriver avec un véhicule personnel ou de louer sur place, la résidence dispose d'un parking gratuit, sans coût supplémentaire ni démarche particulière.</p>
 
 <h2>Budget d'un séjour sans voiture à Filfila</h2>
 

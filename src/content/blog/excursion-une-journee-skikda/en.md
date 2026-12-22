@@ -14,7 +14,7 @@ faq:
   - q: "Which excursion is best with young children?"
     a: "Stora remains the simplest with young children: a short trip, an easy-to-watch harbour atmosphere, and the option to cut the outing short if needed. Longer excursions to Collo, Constantine or Annaba suit children better from around age 6-7, once several hours of driving become manageable."
   - q: "How do you organise an excursion from Oasis Residence?"
-    a: "The front desk, reachable by WhatsApp, points guests toward local providers (car rental, boat excursions) and gives recommended departure times. The residence's free, secure car park makes an early morning start easy, with no need to worry about parking in town before returning."
+    a: "The front desk, reachable by WhatsApp, points guests toward local providers (car rental, boat excursions) and gives recommended departure times. The free parking opposite the residence makes an early morning start easy, with no need to worry about parking in town before returning."
 ---
 
 <p>From Filfila, the most common day trips range from Stora, about 20 minutes away, to Constantine, roughly a hundred kilometres and nearly two hours of driving. In between, Collo, Cap Bougaroun or the inland waterfalls cover very different types of outings, from wild coastline to the cool air of the hills.</p>
@@ -89,7 +89,7 @@ faq:
 
 <p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, the logistics of an excursion come down to a few essentials: a vehicle (own or rented locally), an early start for the more distant destinations, and a point of contact for practical questions. The front desk, reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>, can point you toward local providers and recommended times depending on the season.</p>
 
-<p>The residence's free, secure car park makes an early morning departure easy, with no need to worry about parking in town. To picture the setting between excursions, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the apartments and the immediate surroundings.</p>
+<p>The free parking opposite the residence makes an early morning departure easy, with no need to worry about parking in town. To picture the setting between excursions, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the apartments and the immediate surroundings.</p>
 
 <h2>Common mistakes to avoid</h2>
 
@@ -123,4 +123,4 @@ faq:
 <p class="p2"><strong>Stora</strong> remains the simplest with young children: a short trip, an easy-to-watch harbour atmosphere, and the option to cut the outing short if needed. Longer excursions suit children better from around age 6-7.</p>
 
 <h3 class="p1">How do you organise an excursion from Oasis Residence?</h3>
-<p class="p2">The front desk, reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>, points guests toward local providers and gives recommended departure times. The residence's <strong>free, secure car park</strong> makes an early morning start easy.</p>
+<p class="p2">The front desk, reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>, points guests toward local providers and gives recommended departure times. The residence's <strong>free parking</strong> makes an early morning start easy.</p>

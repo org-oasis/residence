@@ -137,7 +137,7 @@ faq:
 
 <h2>Où loger pour pêcher facilement depuis Filfila</h2>
 
-<p>Loger à proximité immédiate du rivage simplifie beaucoup une sortie pêche improvisée au lever du jour. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, ce qui permet de rejoindre le rivage rocheux à pied avant le petit-déjeuner, tout en restant à une distance raisonnable du port de Stora pour une sortie plus organisée. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, avec un parking gratuit et sécurisé qui facilite les allers-retours vers Stora.</p>
+<p>Loger à proximité immédiate du rivage simplifie beaucoup une sortie pêche improvisée au lever du jour. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, ce qui permet de rejoindre le rivage rocheux à pied avant le petit-déjeuner, tout en restant à une distance raisonnable du port de Stora pour une sortie plus organisée. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, avec un parking gratuit qui facilite les allers-retours vers Stora.</p>
 
 <h2>Conclusion</h2>
 

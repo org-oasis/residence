@@ -43,7 +43,7 @@ faq:
     <tr><td>Gear needed</td><td>Tent, mattress, stove to buy or rent</td><td>None, everything is already there</td></tr>
     <tr><td>Facilities</td><td>Often shared, varies by site</td><td>Private bathroom</td></tr>
     <tr><td>Kitchen</td><td>Portable stove, limited options</td><td>Fully equipped kitchen</td></tr>
-    <tr><td>Security and lockability</td><td>Tent fabric, weak protection</td><td>Locked door, secure residence</td></tr>
+    <tr><td>Security and lockability</td><td>Tent fabric, weak protection</td><td>Locked door</td></tr>
     <tr><td>Weather dependence</td><td>High (wind, rain, heat)</td><td>Low, air conditioning included</td></tr>
     <tr><td>Nightly budget</td><td>Generally lower</td><td>From {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA off-season</td></tr>
   </tbody>

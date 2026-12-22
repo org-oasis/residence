@@ -122,7 +122,7 @@ faq:
   <li>Quelles sont les conditions d'annulation par écrit ?</li>
   <li>Wi-Fi : débit réel garanti et stabilité en saison ?</li>
   <li>Climatisation : présente dans toutes les pièces et vérifiée récemment ?</li>
-  <li>Parking gratuit sécurisé sur place ?</li>
+  <li>Parking gratuit en face de la résidence ?</li>
   <li>Quels avis récents (moins de 6 mois) le propriétaire peut-il partager ?</li>
 </ul>
 

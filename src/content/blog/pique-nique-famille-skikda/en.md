@@ -127,7 +127,7 @@ faq:
 
 <h2>Where to stay to make family picnic outings easier</h2>
 
-<p>Staying close to both the beach and the forest makes organizing an impromptu picnic much easier. Résidence Oasis is located 700 m from the sea in the Jeanne d'Arc neighborhood of Filfila, letting you reach the beach on foot with the cooler and gear, while staying just minutes from Filfila forest and the Stora - Carrière trail for more organized outings. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, with free, secure parking convenient for families who prefer to drive their gear over.</p>
+<p>Staying close to both the beach and the forest makes organizing an impromptu picnic much easier. Résidence Oasis is located 700 m from the sea in the Jeanne d'Arc neighborhood of Filfila, letting you reach the beach on foot with the cooler and gear, while staying just minutes from Filfila forest and the Stora - Carrière trail for more organized outings. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, with free parking convenient for families who prefer to drive their gear over.</p>
 
 <h2>Conclusion</h2>
 

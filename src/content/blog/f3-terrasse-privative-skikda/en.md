@@ -94,7 +94,7 @@ faq:
     <tr><td>Washing machine</td><td>Yes</td><td>Included for long stays</td></tr>
     <tr><td>High-speed Wi-Fi</td><td>240 Mbps</td><td>Stable across the entire surface</td></tr>
     <tr><td>Air conditioning</td><td>Reversible</td><td>Main rooms</td></tr>
-    <tr><td>Parking</td><td>Free</td><td>Secure residence</td></tr>
+    <tr><td>Parking</td><td>Free</td><td>In the street, opposite the residence</td></tr>
     <tr><td>Deposit</td><td>None</td><td>No card hold</td></tr>
   </tbody>
 </table>

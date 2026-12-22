@@ -39,7 +39,7 @@ faq:
 
 <h3>Seven independent apartments under one roof</h3>
 
-<p>The main advantage for a group lies in how close the apartments sit to one another: everyone stays on the same site, which makes shared meals, trips to the beach, and general organization of the stay much easier, without having to coordinate several addresses scattered across town. The residence's free, secured parking also simplifies staggered arrivals for a group traveling in from several different cities.</p>
+<p>The main advantage for a group lies in how close the apartments sit to one another: everyone stays on the same site, which makes shared meals, trips to the beach, and general organization of the stay much easier, without having to coordinate several addresses scattered across town. The free parking opposite the residence also simplifies staggered arrivals for a group traveling in from several different cities.</p>
 
 <h3>Up to 45 people by booking the whole residence</h3>
 

@@ -14,7 +14,7 @@ faq:
   - q: "Is the stay balance paid in euros or dinars?"
     a: "Both are accepted. The balance, meaning the total stay amount minus the deposit already paid, is settled on arrival in Algerian dinars (DZD) or euros (EUR), whichever suits the guest. This flexibility is useful for diaspora families who arrive with part of their budget already in euros."
   - q: "Is parking available on arrival?"
-    a: "Yes, the residence has free, secure parking, available from arrival with no booking or extra charge. This is a practical point for travellers renting a car at Constantine or Annaba airport and driving straight to Filfila, or for those who go on to explore the Skikda wilaya by car."
+    a: "Yes, the residence has free parking, available from arrival with no booking or extra charge. This is a practical point for travellers renting a car at Constantine or Annaba airport and driving straight to Filfila, or for those who go on to explore the Skikda wilaya by car."
 ---
 
 <p>Arrival at an apartment of <strong>Oasis Residence</strong> is set up before departure, over WhatsApp: a one-night deposit confirms the booking, the balance is settled on-site in dinars or euros, and reception stays available 24/7, 700 m from the sea, with no deposit ever asked for during the stay.</p>
@@ -54,7 +54,7 @@ faq:
 
 <h3>Access to the residence and parking</h3>
 
-<p>Oasis Residence is located in the Jeanne d'Arc neighborhood of Filfila, 700 m from the sea. <strong>Free, secure parking</strong> is available from arrival, with no booking or extra charge, which makes things much easier for travellers arriving by rental car from either airport.</p>
+<p>Oasis Residence is located in the Jeanne d'Arc neighborhood of Filfila, 700 m from the sea. <strong>Free parking</strong> is available from arrival, with no booking or extra charge, which makes things much easier for travellers arriving by rental car from either airport.</p>
 
 <h3>Welcome, key handover and walk-through</h3>
 
@@ -157,4 +157,4 @@ faq:
 <p class="p2">Both are accepted. The <strong>balance</strong> is settled on arrival in Algerian dinars (DZD) or euros (EUR), whichever suits the guest.</p>
 
 <h3 class="p1">Is parking available on arrival?</h3>
-<p class="p2">Yes, the residence has <strong>free, secure parking</strong>, available from arrival with no booking or extra charge. See details of the <a href="/en/blog/parking-residence-filfila">residence parking in Filfila</a>.</p>
+<p class="p2">Yes, the residence has <strong>free parking</strong>, available from arrival with no booking or extra charge. See details of the <a href="/en/blog/parking-residence-filfila">residence parking in Filfila</a>.</p>

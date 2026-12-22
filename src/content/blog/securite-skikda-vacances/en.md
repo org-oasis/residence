@@ -8,7 +8,7 @@ faq:
   - q: "Are Skikda's beaches secured?"
     a: "Several of the province's beaches have lifeguard presence during high season, especially at the busiest spots. It remains advisable to swim in supervised areas, follow flag warnings, and keep a close eye on children even on a supervised beach."
   - q: "Is Skikda suitable for a family with children?"
-    a: "Yes, Skikda and Filfila suit families well. The atmosphere stays generally peaceful, beaches are accessible, and staying in a gated residence with secure parking is reassuring for stays with young children. The usual watchfulness remains recommended, as with any family destination."
+    a: "Yes, Skikda and Filfila suit families well. The atmosphere stays generally peaceful, beaches are accessible, and the residence's district is quiet, which suits stays with young children. The usual watchfulness remains recommended, as with any family destination."
   - q: "Can a woman travelling alone feel safe in Skikda?"
     a: "Many women travellers visit Skikda without particular difficulty, keeping the usual precautions: avoiding isolated trips late at night, favouring secure accommodation, and staying aware of surroundings, as with any trip to a city that isn't one's own."
   - q: "What health precautions should I take in Skikda?"
@@ -55,9 +55,9 @@ faq:
 
 <h2>Skikda with children: what to know</h2>
 
-<p>Skikda and Filfila generally suit a family stay well. The atmosphere stays peaceful, beaches are accessible, and many accommodations offer a secure setting, parking included, limiting exposed evening trips with young children. The usual precautions remain advisable though: care on the road, constant supervision near water, and caution around the summer heat for the youngest.</p>
+<p>Skikda and Filfila generally suit a family stay well. The atmosphere stays peaceful, beaches are accessible, and many accommodations sit in quiet residential districts, limiting exposed evening trips with young children. The usual precautions remain advisable though: care on the road, constant supervision near water, and caution around the summer heat for the youngest.</p>
 
-<p>Staying in a gated residence with controlled access, as is the case for most professional rentals in Filfila, brings welcome extra peace of mind for families, particularly on a first stay in the region.</p>
+<p>Staying in a gated residence with controlled access, where available, brings welcome extra peace of mind for families, particularly on a first stay in the region.</p>
 
 <h2>Travelling alone in Skikda: what women travellers say</h2>
 
@@ -92,7 +92,7 @@ faq:
 
 <h2>Oasis Residence: accommodation designed with safety in mind</h2>
 
-<p>Oasis Residence, 700 m from the sea in Filfila, offers a gated residential setting with free, secure parking — an asset appreciated by families and travellers who value peace of mind. No deposit is required at booking, and payment is simple: a one-night deposit by transfer to confirm the dates, the balance on arrival in dinars or euros.</p>
+<p>Oasis Residence, 700 m from the sea in Filfila, is in a quiet residential district, with free parking in the street opposite the building. The team stays reachable on WhatsApp throughout the stay. No deposit is required at booking, and payment is simple: a one-night deposit by transfer to confirm the dates, the balance on arrival in dinars or euros.</p>
 
 <p>To picture the setting before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete view of the <a href="/en/apartments">available studios and F2/F3 units</a>, suited to couples and families alike looking for a peaceful stay.</p>
 
@@ -108,7 +108,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda remains a safe destination for a holiday</strong>, provided common-sense precautions valid for any tourist stay are applied: care on the beach, caution on the road, secure accommodation, and the usual attention to personal belongings. Filfila, with its family atmosphere and gated residences 700 m from the sea, offers a particularly reassuring setting for a first stay in the region. To plan your trip with peace of mind, the <a href="/en/contact">contact page and directions</a> lets you talk directly with the team before booking, and <a href="/en/blog">more tips on the blog</a> cover the rest of the practical stay questions.</p>
+<p><strong>Skikda remains a safe destination for a holiday</strong>, provided common-sense precautions valid for any tourist stay are applied: care on the beach, caution on the road, secure accommodation, and the usual attention to personal belongings. Filfila, with its family atmosphere and residential district 700 m from the sea, offers a particularly reassuring setting for a first stay in the region. To plan your trip with peace of mind, the <a href="/en/contact">contact page and directions</a> lets you talk directly with the team before booking, and <a href="/en/blog">more tips on the blog</a> cover the rest of the practical stay questions.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -119,7 +119,7 @@ faq:
 <p class="p2">Several of the province's beaches have <strong>lifeguard presence during high season</strong>, especially at the busiest spots. It remains advisable to swim in supervised areas, follow flag warnings, and keep a close eye on children even on a supervised beach.</p>
 
 <h3 class="p1">Is Skikda suitable for a family with children?</h3>
-<p class="p2">Yes, Skikda and Filfila suit families well. The atmosphere stays generally <strong>peaceful</strong>, beaches are accessible, and staying in a gated residence with secure parking is reassuring for stays with young children. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
+<p class="p2">Yes, Skikda and Filfila suit families well. The atmosphere stays generally <strong>peaceful</strong>, beaches are accessible, and the residence's district is quiet, which suits stays with young children. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
 
 <h3 class="p1">Can a woman travelling alone feel safe in Skikda?</h3>
 <p class="p2">Many women travellers visit Skikda without particular difficulty, keeping the <strong>usual precautions</strong>: avoiding isolated trips late at night, favouring secure accommodation, and staying aware of surroundings.</p>

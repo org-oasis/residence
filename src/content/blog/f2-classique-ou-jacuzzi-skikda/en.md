@@ -27,7 +27,7 @@ faq:
 
 <h3>What the two F2 apartments have in common</h3>
 
-<p>Reversible air conditioning, equipped kitchen, high-speed Wi-Fi, full bedding, free secure parking, upkeep between stays and no security deposit at all: this base is identical for both formats. The article on <a href="/en/blog/equipements-appartements-skikda">equipment provided in Skikda apartments</a> details this shared base across the whole residence.</p>
+<p>Reversible air conditioning, equipped kitchen, high-speed Wi-Fi, full bedding, free parking, upkeep between stays and no security deposit at all: this base is identical for both formats. The article on <a href="/en/blog/equipements-appartements-skikda">equipment provided in Skikda apartments</a> details this shared base across the whole residence.</p>
 
 <h3>What actually sets them apart</h3>
 

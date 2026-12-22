@@ -1,6 +1,6 @@
 ---
 title: "Quelle excursion d'une journée faire depuis Skikda ?"
-description: "Excursions d'une journée depuis Skikda : Stora, Collo, cap Bougaroun, Constantine ou Annaba. Temps de trajet, ce qu'il y a à voir et comment organiser sa sortie."
+description: "Excursions d'une journée depuis Skikda : Stora, Collo, cap Bougaroun, Constantine ou Annaba. Temps de trajet, choses à voir et conseils d'organisation."
 datePublished: "2026-08-15"
 dateModified: "2026-08-15"
 cluster: "excursions"
@@ -26,7 +26,7 @@ faq:
   - q: "Quelle excursion privilégier avec de jeunes enfants ?"
     a: "Stora reste la plus simple avec de jeunes enfants : trajet court, ambiance de port facile à observer et possibilité d'écourter la sortie si besoin. Les excursions plus longues vers Collo, Constantine ou Annaba conviennent mieux à partir de 6-7 ans, quand plusieurs heures de route deviennent supportables."
   - q: "Comment organiser une excursion depuis la Résidence Oasis ?"
-    a: "La réception, joignable par WhatsApp, oriente vers les prestataires locaux (location de voiture, excursions en bateau) et donne les horaires de départ recommandés. Le parking gratuit et sécurisé de la résidence facilite un départ matinal sans contrainte de stationnement en ville avant le retour."
+    a: "La réception, joignable par WhatsApp, oriente vers les prestataires locaux (location de voiture, excursions en bateau) et donne les horaires de départ recommandés. Le stationnement gratuit en face de la résidence facilite un départ matinal sans contrainte de stationnement en ville avant le retour."
 ---
 
 <p>Depuis Filfila, les excursions d'une journée les plus courantes vont de Stora, à environ 20 minutes de route, jusqu'à Constantine, à une centaine de kilomètres et près de deux heures de trajet. Entre les deux, Collo, le cap Bougaroun ou les cascades de l'arrière-pays couvrent des profils de sortie très différents, du littoral sauvage à la fraîcheur des reliefs.</p>
@@ -101,7 +101,7 @@ faq:
 
 <p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, la logistique d'une excursion se résume à peu de choses : un véhicule (personnel ou loué sur place), un départ matinal pour les destinations les plus lointaines, et un point de contact pour les questions pratiques. La réception, joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, oriente sur les prestataires locaux et les horaires recommandés selon la saison.</p>
 
-<p>Le parking gratuit et sécurisé de la résidence simplifie un départ tôt le matin sans contrainte de stationnement en ville. Pour visualiser le cadre du séjour entre deux excursions, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu des logements et des environs immédiats.</p>
+<p>Le stationnement gratuit en face de la résidence simplifie un départ tôt le matin sans contrainte de stationnement en ville. Pour visualiser le cadre du séjour entre deux excursions, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu des logements et des environs immédiats.</p>
 
 <h2>Erreurs fréquentes à éviter</h2>
 
@@ -135,4 +135,4 @@ faq:
 <p class="p2"><strong>Stora</strong> reste la plus simple avec de jeunes enfants : trajet court, ambiance de port facile à observer et possibilité d'écourter la sortie si besoin. Les excursions plus longues conviennent mieux à partir de 6-7 ans.</p>
 
 <h3 class="p1">Comment organiser une excursion depuis la Résidence Oasis ?</h3>
-<p class="p2">La réception, joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, oriente vers les prestataires locaux et donne les horaires de départ recommandés. Le <strong>parking gratuit et sécurisé</strong> de la résidence facilite un départ matinal sans contrainte de stationnement en ville.</p>
+<p class="p2">La réception, joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, oriente vers les prestataires locaux et donne les horaires de départ recommandés. Le <strong>parking gratuit</strong> de la résidence facilite un départ matinal sans contrainte de stationnement en ville.</p>

@@ -2,7 +2,7 @@
 title: "Peut-on faire du vélo autour de Filfila et Stora ?"
 description: "Vélo à Filfila et Stora, wilaya de Skikda : route côtière, profil du terrain, sécurité et meilleure saison pour une sortie à vélo depuis la résidence."
 datePublished: "2026-09-08"
-dateModified: "2026-09-08"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -77,7 +77,7 @@ faq:
 
 <p>Contrairement à des destinations où la <strong>location de vélo</strong> est organisée autour de points de retrait multiples, la wilaya de Skikda ne dispose pas d'un réseau structuré de loueurs spécialisés. L'offre, quand elle existe, reste ponctuelle et informelle plutôt que garantie à l'avance. Pour un séjour où le vélo tient une place importante, la solution la plus fiable reste d'apporter son propre vélo, démonté et protégé pour le transport, plutôt que de compter sur une disponibilité locale incertaine.</p>
 
-<p>Les voyageurs qui pratiquent le cyclotourisme sur la côte algérienne recommandent généralement de se renseigner directement sur place, à l'arrivée, plutôt que de réserver une location à distance. La Résidence Oasis dispose d'un parking gratuit et sécurisé, un avantage pratique pour stocker un vélo personnel entre deux sorties sans souci de sécurité.</p>
+<p>Les voyageurs qui pratiquent le cyclotourisme sur la côte algérienne recommandent généralement de se renseigner directement sur place, à l'arrivée, plutôt que de réserver une location à distance. À la Résidence Oasis, le stationnement se fait dans la rue, sans gardien : si vous venez avec votre vélo, demandez par WhatsApp où le ranger à l'intérieur.</p>
 
 <h2>Sécurité et bonnes pratiques à vélo à Skikda</h2>
 
@@ -122,7 +122,7 @@ faq:
 
 <h2>Où loger pour profiter du vélo à Filfila</h2>
 
-<p>Séjourner dans le quartier Jeanne d'Arc à Filfila place le cycliste au point de départ idéal pour rejoindre à la fois la route côtière vers Stora et les pistes du massif boisé. La Résidence Oasis, à 700 m de la mer, propose <a href="/fr/apartments">studios et F2/F3 disponibles</a> adaptés à un séjour actif, avec parking gratuit et sécurisé pour ranger le matériel entre deux sorties. Pour visualiser les logements avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> présente chaque format en détail.</p>
+<p>Séjourner dans le quartier Jeanne d'Arc à Filfila place le cycliste au point de départ idéal pour rejoindre à la fois la route côtière vers Stora et les pistes du massif boisé. La Résidence Oasis, à 700 m de la mer, propose <a href="/fr/apartments">studios et F2/F3 disponibles</a> adaptés à un séjour actif, avec un stationnement gratuit en face de la résidence. Pour visualiser les logements avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> présente chaque format en détail.</p>
 
 <h3>Réservation et tarifs</h3>
 

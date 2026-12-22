@@ -1,6 +1,6 @@
 ---
 title: "What Traditional Music Can You Hear in Skikda?"
-description: "Chaâbi, Constantinois music and local celebrations: the traditional music to listen for in Skikda, where it's really played, and how to approach it while visiting."
+description: "Chaâbi, Constantinois music and local celebrations: the traditional music to hear in Skikda, where it's really played and how to approach it."
 heroAlt: "Neighbourhood atmosphere and local life in Filfila, where traditional music is sometimes heard during family celebrations, Skikda region"
 faq:
   - q: "What traditional music can you hear in Skikda?"

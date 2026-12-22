@@ -22,7 +22,7 @@ faq:
   - q: "How to book the F2 with jacuzzi and sauna?"
     a: "Three direct channels: WhatsApp, Telegram and phone confirm availability, negotiate long stays and issue a detailed quote. Direct booking avoids the 15 to 20 % commission applied by third-party platforms. The team replies within 24 business hours, usually much faster on instant messaging."
   - q: "How far are the beaches from the jacuzzi F2?"
-    a: "The apartment is 2 km from the Filfila beaches, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), reachable in 5 minutes by car or about 20 to 25 minutes on foot. The residence has a free secure car park, which simplifies beach round-trips during the June-to-November bathing season."
+    a: "The apartment is 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc), an 8 to 10-minute walk or 2 to 3 minutes by car. Parking is free in the street opposite the residence, which simplifies beach round-trips during the June-to-November bathing season."
 ---
 
 <p>Looking for an <strong>apartment with jacuzzi in Skikda</strong> seems straightforward from abroad, but local supply remains scarce and uneven. Most rentals on the Algerian coast offer standard equipment (Wi-Fi, air conditioning, fully fitted kitchen) without extending to a private jacuzzi, let alone an accompanying sauna. Filfila, a seaside resort in the Skikda wilaya, concentrates most of the high-end serviced residences, but finding a jacuzzi that is truly functional, well maintained and integrated into a private apartment requires knowing where to look.</p>
@@ -35,7 +35,7 @@ faq:
 
 <h3>Filfila concentrates the serious offerings</h3>
 
-<p>Filfila, 2 km from the beaches, is the area where the most recent <strong>professional serviced residences</strong> are found. A handful of private apartments there offer a real integrated jacuzzi, often paired with a sauna or a sensory shower. The rest of the wilaya's rental stock is dominated by standard F2 units and studios without premium equipment.</p>
+<p>Filfila, on the seafront, is the area where the most recent <strong>professional serviced residences</strong> are found. A handful of private apartments there offer a real integrated jacuzzi, often paired with a sauna or a sensory shower. The rest of the wilaya's rental stock is dominated by standard F2 units and studios without premium equipment.</p>
 
 <h3>Fake "jacuzzi" listings to rule out</h3>
 
@@ -96,7 +96,7 @@ faq:
     <tr><td>Reversible air conditioning</td><td>Yes</td><td>Bedroom and living room</td></tr>
     <tr><td>High-speed Wi-Fi</td><td>Yes</td><td>240 Mbps, included</td></tr>
     <tr><td>Fully fitted kitchen</td><td>Yes</td><td>Hob, oven, fridge, coffee maker</td></tr>
-    <tr><td>Parking</td><td>Yes</td><td>Free, secure residence</td></tr>
+    <tr><td>Parking</td><td>Yes</td><td>Free, opposite the residence</td></tr>
     <tr><td>Deposit</td><td>No</td><td>No deposit required</td></tr>
   </tbody>
 </table>
@@ -201,4 +201,4 @@ faq:
 <p class="p2">Three direct channels: the <a href="/en/contact">WhatsApp, Telegram and phone</a> confirm availability, negotiate long stays and issue a detailed quote. <strong>Direct booking avoids the 15 to 20 %</strong> commission applied by third-party platforms. The team replies within 24 business hours.</p>
 
 <h3 class="p1">How far are the beaches from the jacuzzi F2?</h3>
-<p class="p2">The apartment is <strong>2 km from the Filfila beaches</strong>, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), reachable in 5 minutes by car or about 20 to 25 minutes on foot. The residence has a free secure car park, which simplifies beach round-trips during the June-to-November bathing season.</p>
+<p class="p2">The apartment is <strong>700 m from Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), an 8 to 10-minute walk or 2 to 3 minutes by car. Parking is free in the street opposite the residence, which simplifies beach round-trips during the June-to-November bathing season.</p>

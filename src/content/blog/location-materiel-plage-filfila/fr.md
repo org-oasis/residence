@@ -24,7 +24,7 @@ faq:
   - q: "Vaut-il mieux apporter son propre matériel de plage ?"
     a: "Pour un court séjour, la location sur place reste la solution la plus simple et évite de voyager avec un parasol ou une glacière. Pour un séjour plus long ou hors haute saison, lorsque l'offre de location est plus réduite, apporter son propre matériel léger (parasol pliant, tapis, bouées pour enfants) garantit plus de flexibilité."
   - q: "Le matériel de plage est-il inclus dans la location d'un appartement de la Résidence Oasis ?"
-    a: "Non, le matériel de plage (parasol, transat, kayak) n'est pas fourni par la résidence et se loue séparément sur place, directement auprès des prestataires saisonniers installés sur les plages de Filfila. La résidence propose en revanche un parking gratuit et sécurisé, ce qui facilite les allers-retours quotidiens vers la plage avec ses propres affaires."
+    a: "Non, le matériel de plage (parasol, transat, kayak) n'est pas fourni par la résidence et se loue séparément sur place, directement auprès des prestataires saisonniers installés sur les plages de Filfila. La résidence propose en revanche un parking gratuit, ce qui facilite les allers-retours quotidiens vers la plage avec ses propres affaires."
   - q: "À quelle distance des plages se trouve la Résidence Oasis ?"
     a: "La résidence est à environ 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher ou déposer du matériel loué sur place, sans dépendre entièrement d'un transport motorisé pour chaque aller-retour."
 ---
@@ -111,7 +111,7 @@ faq:
 
 <h2>Organiser sa journée de plage depuis la Résidence Oasis</h2>
 
-<p>La Résidence Oasis, à environ 700 m de la mer dans le quartier Jeanne d'Arc, permet de rejoindre la plage à pied ou en quelques minutes en voiture. Le <a href="/fr/apartments">F3 avec terrasse privative</a> convient particulièrement bien à une famille qui multiplie les allers-retours plage, grâce à son espace extérieur pour faire sécher serviettes et maillots entre deux sessions. La résidence dispose d'un parking gratuit et sécurisé, ce qui facilite le transport d'un matériel personnel si vous choisissez cette option plutôt que la location sur place.</p>
+<p>La Résidence Oasis, à environ 700 m de la mer dans le quartier Jeanne d'Arc, permet de rejoindre la plage à pied ou en quelques minutes en voiture. Le <a href="/fr/apartments">F3 avec terrasse privative</a> convient particulièrement bien à une famille qui multiplie les allers-retours plage, grâce à son espace extérieur pour faire sécher serviettes et maillots entre deux sessions. La résidence dispose d'un parking gratuit, ce qui facilite le transport d'un matériel personnel si vous choisissez cette option plutôt que la location sur place.</p>
 
 <h3>Combiner plage et sécurité pour les familles</h3>
 
@@ -146,7 +146,7 @@ faq:
 <p class="p2">Pour un court séjour, la <strong>location sur place</strong> reste la solution la plus simple. Pour un séjour plus long ou hors haute saison, lorsque l'offre de location est plus réduite, apporter son propre matériel léger garantit plus de flexibilité.</p>
 
 <h3 class="p1">Le matériel de plage est-il inclus dans la location d'un appartement de la Résidence Oasis ?</h3>
-<p class="p2">Non, le matériel de plage n'est pas fourni par la résidence et se loue séparément sur place, auprès des prestataires saisonniers de Filfila. La résidence propose en revanche un <strong>parking gratuit et sécurisé</strong>, ce qui facilite les allers-retours avec ses propres affaires.</p>
+<p class="p2">Non, le matériel de plage n'est pas fourni par la résidence et se loue séparément sur place, auprès des prestataires saisonniers de Filfila. La résidence propose en revanche un <strong>parking gratuit</strong>, ce qui facilite les allers-retours avec ses propres affaires.</p>
 
 <h3 class="p1">À quelle distance des plages se trouve la Résidence Oasis ?</h3>
 <p class="p2">La résidence est à environ <strong>700 m de la mer</strong>, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher du matériel loué sur place.</p>

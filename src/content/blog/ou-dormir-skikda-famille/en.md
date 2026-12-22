@@ -73,7 +73,7 @@ faq:
   <li>Reversible air conditioning in the bedroom, essential in July-August</li>
   <li>On-site washing machine to handle swimwear and daily laundry</li>
   <li>Stable high-speed Wi-Fi to occupy children during naps or rainy transfers</li>
-  <li>Free, secure parking, important with car seats and beach gear to load daily</li>
+  <li>Free parking, important with car seats and beach gear to load daily</li>
   <li>Private terrace or outdoor space for quiet time without leaving the unit</li>
 </ul>
 
@@ -93,7 +93,7 @@ faq:
 
 <h3>Child-friendly beaches in the area</h3>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc), about 7 km away, is known for its fine sand and relatively calm waters in season, a reassuring profile for children's swimming. Grande Plage and Les Calatines round out the offer to vary outings over a week-long stay.</p>
+<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc), 700 m from Oasis Residence, is known for its fine sand and relatively calm waters in season, a reassuring profile for children's swimming. Grande Plage and Les Calatines round out the offer to vary outings over a week-long stay.</p>
 
 <h2>How to book family accommodation in Skikda</h2>
 
@@ -111,7 +111,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>For a family, Filfila remains the best neighborhood choice in Skikda thanks to its immediate proximity to the sea and residential calm, away from the bustle of downtown or Stora in the evening. The apartment format should follow group size: an F2 for a couple with one or two young children, an F3 with terrace for an extended family of 4 to 8. Key amenities to check remain the fitted kitchen, air conditioning and secure parking. For further trip planning, <a href="/en/blog">more tips on the blog</a> cover detailed budgets, children's activities and the best times to travel as a family.</p>
+<p>For a family, Filfila remains the best neighborhood choice in Skikda thanks to its immediate proximity to the sea and residential calm, away from the bustle of downtown or Stora in the evening. The apartment format should follow group size: an F2 for a couple with one or two young children, an F3 with terrace for an extended family of 4 to 8. Key amenities to check remain the fitted kitchen, air conditioning and free parking. For further trip planning, <a href="/en/blog">more tips on the blog</a> cover detailed budgets, children's activities and the best times to travel as a family.</p>
 
 <h2 class="p3">FAQ</h2>
 

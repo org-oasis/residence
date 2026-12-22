@@ -108,7 +108,7 @@ faq:
 
 <h2>Oasis Residence and everyday safety</h2>
 
-<p>Oasis Residence, 700 m from the sea in Filfila, offers a gated residential setting with free, secure parking — a real asset if quick guidance is needed for emergency services. The team stays reachable directly during the stay and can point without delay to the nearest healthcare facility or duty pharmacy. For any question before arrival, the <a href="/en/contact">contact page and directions</a> lets you reach out via WhatsApp, Telegram, or phone.</p>
+<p>Oasis Residence, 700 m from the sea in Filfila, is in a residential district that is easy to describe to emergency services, between Rusica Park and Royal Tulip. The team stays reachable directly during the stay and can point without delay to the nearest healthcare facility or duty pharmacy. For any question before arrival, the <a href="/en/contact">contact page and directions</a> lets you reach out via WhatsApp, Telegram, or phone.</p>
 
 <p>Booking directly with the residence, rather than through a third-party platform, also makes it easier to get practical, up-to-date information about nearby services — a point often overlooked on a first visit to the region. The <a href="/en/apartments">available studios and F2/F3 units</a> suit solo stays as well as family stays, with easy access to practical information from the moment of booking.</p>
 

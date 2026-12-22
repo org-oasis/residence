@@ -67,7 +67,7 @@ faq:
 
 <h3>Parking and Guest Arrival</h3>
 
-<p>The residence's free, secure parking makes it easier for guests arriving by their own means, without any parking constraint on surrounding streets. This is a useful point to share with guests who aren't staying on site but are only coming for the evening.</p>
+<p>The free parking opposite the residence makes it easier for guests arriving by their own means, without any parking constraint on surrounding streets. This is a useful point to share with guests who aren't staying on site but are only coming for the evening.</p>
 
 <h2>Booking a Stay Around a Party or Birthday</h2>
 

@@ -65,7 +65,7 @@ faq:
 
 <p>Unlike destinations with an organised <strong>bike rental</strong> network with multiple pick-up points, Skikda province doesn't have a structured network of specialised rental shops. Where it exists, the offer stays occasional and informal rather than guaranteed in advance. For a stay where cycling plays a significant role, the most reliable solution remains bringing your own bike, disassembled and protected for transport, rather than counting on uncertain local availability.</p>
 
-<p>Travellers who practise cycle touring on the Algerian coast generally recommend asking directly on site, on arrival, rather than booking a rental remotely. Résidence Oasis offers free, secure parking, a practical advantage for storing a personal bike between rides without security concerns.</p>
+<p>Travellers who practise cycle touring on the Algerian coast generally recommend asking directly on site, on arrival, rather than booking a rental remotely. At Résidence Oasis, parking is in the street, with no guard: if you bring your own bike, ask on WhatsApp where to keep it indoors.</p>
 
 <h2>Safety and good practice cycling in Skikda</h2>
 
@@ -110,7 +110,7 @@ faq:
 
 <h2>Where to stay to enjoy cycling in Filfila</h2>
 
-<p>Staying in the Jeanne d'Arc district in Filfila places cyclists at the ideal starting point to reach both the coastal road to Stora and the trails of the wooded massif. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> suited to an active stay, with free, secure parking to store gear between rides. To picture the accommodation before booking, the <a href="/en/gallery">residence photo gallery</a> presents each format in detail.</p>
+<p>Staying in the Jeanne d'Arc district in Filfila places cyclists at the ideal starting point to reach both the coastal road to Stora and the trails of the wooded massif. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> suited to an active stay, with free parking opposite the residence. To picture the accommodation before booking, the <a href="/en/gallery">residence photo gallery</a> presents each format in detail.</p>
 
 <h3>Booking and rates</h3>
 

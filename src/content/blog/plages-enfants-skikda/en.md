@@ -10,7 +10,7 @@ faq:
   - q: "Are Skikda's beaches supervised in summer?"
     a: "A watch presence is more likely on the busiest beaches in high season, such as Larbi Ben M'hidi or Grande Plage. On more isolated coves, supervision is weaker or absent, which calls for closer parental vigilance."
   - q: "How far is Oasis Residence from family-friendly beaches?"
-    a: "Oasis Residence sits 700 m from the sea, in the Jeanne d'Arc district of Filfila. Larbi Ben M'hidi beach, larger and more clearly marked, is about 7 km away, roughly a fifteen-minute drive."
+    a: "Oasis Residence sits 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children."
   - q: "What gear should you bring to the beach with young children?"
     a: "A hat, high-SPF sunscreen, armbands or an age-appropriate float, water shoes for rocky areas, a parasol or beach tent, and enough water. A waterproof bag for wet items makes the trip back to the apartment easier."
   - q: "What is the best time to take children to the beach in Skikda?"
@@ -126,7 +126,7 @@ faq:
 <p class="p2">A watch presence is more likely on the busiest beaches in high season, such as Larbi Ben M'hidi or Grande Plage. On more isolated coves, supervision is weaker, which calls for <strong>closer parental vigilance</strong>.</p>
 
 <h3 class="p1">How far is Oasis Residence from family-friendly beaches?</h3>
-<p class="p2">Oasis Residence sits <strong>700 m from the sea</strong>, in the Jeanne d'Arc district of Filfila. Larbi Ben M'hidi beach, larger, is about 7 km away, roughly a fifteen-minute drive. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
+<p class="p2">Oasis Residence sits <strong>700 m from Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
 
 <h3 class="p1">What gear should you bring to the beach with young children?</h3>
 <p class="p2">A hat, <strong>high-SPF sunscreen</strong>, armbands or an age-appropriate float, water shoes for rocky areas, a parasol or beach tent, and enough water. A waterproof bag for wet items makes the trip back easier.</p>

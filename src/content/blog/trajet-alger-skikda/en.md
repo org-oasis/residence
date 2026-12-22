@@ -89,7 +89,7 @@ faq:
 
 <h2>Where to stay once you arrive in Skikda</h2>
 
-<p>Oasis Residence, in Filfila, is located 700 m from the sea, a convenient location for a beach stay regardless of the length of the trip taken to get there. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a couple to an extended family, with free and secure parking for travellers arriving by personal car.</p>
+<p>Oasis Residence, in Filfila, is located 700 m from the sea, a convenient location for a beach stay regardless of the length of the trip taken to get there. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a couple to an extended family, with free parking for travellers arriving by personal car.</p>
 
 <p>Booking is done directly by WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount automatically applies from 7 nights.</p>
 

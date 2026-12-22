@@ -81,7 +81,7 @@ faq:
 
 <h3>Le parking, un détail qui compte</h3>
 
-<p>La Résidence Oasis dispose d'un parking gratuit et sécurisé sur place, ce qui facilite les allers-retours entre la plage, les excursions ponctuelles vers Stora et les autres sorties du séjour sans contrainte de stationnement au retour. Ce point est souvent sous-estimé lors de la comparaison entre deux secteurs, alors qu'il conditionne directement le confort des journées avec excursion.</p>
+<p>La Résidence Oasis dispose d'un parking gratuit en face de la résidence, ce qui facilite les allers-retours entre la plage, les excursions ponctuelles vers Stora et les autres sorties du séjour sans contrainte de stationnement au retour. Ce point est souvent sous-estimé lors de la comparaison entre deux secteurs, alors qu'il conditionne directement le confort des journées avec excursion.</p>
 
 <h2>Loger à Stora : une option réaliste ?</h2>
 

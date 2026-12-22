@@ -94,7 +94,7 @@ faq:
 
 <h2>Organising the day from Oasis Residence</h2>
 
-<p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early start toward the waterfalls benefits from the residence's free, secure car park, with no need to worry about parking on returning later in the day. For any practical question about the route, car rental or access conditions depending on the season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early start toward the waterfalls benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the route, car rental or access conditions depending on the season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the road toward the wilaya's wooded hinterland.</p>
 

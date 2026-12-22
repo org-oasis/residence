@@ -26,7 +26,7 @@ faq:
   - q: "Le solde du séjour se paie-t-il en euros ou en dinars ?"
     a: "Les deux sont acceptés. Le solde, c'est-à-dire le montant du séjour moins l'acompte déjà versé, se règle à l'arrivée en dinars algériens (DZD) ou en euros (EUR), selon ce qui arrange le voyageur. Cette flexibilité est utile pour les familles de la diaspora qui arrivent avec une partie de leur budget déjà en euros."
   - q: "Y a-t-il un parking disponible à l'arrivée ?"
-    a: "Oui, la résidence dispose d'un parking gratuit et sécurisé, accessible dès l'arrivée sans réservation ni supplément. C'est un point pratique pour les voyageurs qui louent une voiture à l'aéroport de Constantine ou d'Annaba et roulent directement jusqu'à Filfila, ou pour ceux qui explorent ensuite la wilaya de Skikda en voiture."
+    a: "Oui, la résidence dispose d'un parking gratuit, accessible dès l'arrivée sans réservation ni supplément. C'est un point pratique pour les voyageurs qui louent une voiture à l'aéroport de Constantine ou d'Annaba et roulent directement jusqu'à Filfila, ou pour ceux qui explorent ensuite la wilaya de Skikda en voiture."
 ---
 
 <p>L'arrivée dans un appartement de la <strong>Résidence Oasis</strong> se prépare avant le départ, par WhatsApp : un acompte d'une nuit confirme la réservation, le solde se règle sur place en dinars ou en euros, et l'accueil reste disponible 24h/24, à 700 m de la mer, sans aucune caution demandée à aucun moment du séjour.</p>
@@ -66,7 +66,7 @@ faq:
 
 <h3>Accès à la résidence et parking</h3>
 
-<p>La Résidence Oasis se situe dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer. Un <strong>parking gratuit et sécurisé</strong> est disponible dès l'arrivée, sans réservation ni supplément, ce qui simplifie beaucoup les choses pour les voyageurs arrivant en voiture de location depuis l'un des deux aéroports.</p>
+<p>La Résidence Oasis se situe dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer. Un <strong>parking gratuit</strong> est disponible dès l'arrivée, sans réservation ni supplément, ce qui simplifie beaucoup les choses pour les voyageurs arrivant en voiture de location depuis l'un des deux aéroports.</p>
 
 <h3>Accueil, remise des clés et état des lieux</h3>
 
@@ -169,4 +169,4 @@ faq:
 <p class="p2">Les deux sont acceptés. Le <strong>solde</strong> se règle à l'arrivée en dinars algériens (DZD) ou en euros (EUR), selon ce qui arrange le voyageur.</p>
 
 <h3 class="p1">Y a-t-il un parking disponible à l'arrivée ?</h3>
-<p class="p2">Oui, la résidence dispose d'un <strong>parking gratuit et sécurisé</strong>, accessible dès l'arrivée sans réservation ni supplément. Voir le détail du <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a>.</p>
+<p class="p2">Oui, la résidence dispose d'un <strong>parking gratuit</strong>, accessible dès l'arrivée sans réservation ni supplément. Voir le détail du <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a>.</p>

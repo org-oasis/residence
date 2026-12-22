@@ -75,14 +75,14 @@ faq:
 
 <h2>Équipements inclus, quel que soit le format choisi</h2>
 
-<p>Au-delà du jacuzzi et du sauna réservés au F2 Suite, tous les appartements de la résidence partagent un socle d'<a href="/fr/blog/equipements-appartements-skikda">équipements standards</a> qui simplifie l'organisation d'un séjour, romantique ou non : climatisation, cuisine équipée, Wi-Fi, lave-linge et parking gratuit et sécurisé.</p>
+<p>Au-delà du jacuzzi et du sauna réservés au F2 Suite, tous les appartements de la résidence partagent un socle d'<a href="/fr/blog/equipements-appartements-skikda">équipements standards</a> qui simplifie l'organisation d'un séjour, romantique ou non : climatisation, cuisine équipée, Wi-Fi, lave-linge et parking gratuit.</p>
 
 <ul>
   <li>Climatisation réversible dans la chambre et le séjour</li>
   <li>Cuisine équipée (plaque, four, réfrigérateur, cafetière)</li>
   <li>Wi-Fi haut débit inclus</li>
   <li>Lave-linge</li>
-  <li>Parking gratuit et sécurisé</li>
+  <li>Parking gratuit</li>
   <li>Aucune caution demandée à l'arrivée</li>
 </ul>
 

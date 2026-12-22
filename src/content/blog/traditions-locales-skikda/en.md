@@ -1,6 +1,6 @@
 ---
 title: "What Local Traditions and Festivities to Discover in Skikda?"
-description: "Traditions in Skikda: religious holidays, craftsmanship, cuisine and neighbourhood life to discover during a stay in Filfila, between Rusicade's heritage and Algerian customs."
+description: "Traditions in Skikda: religious holidays, craftsmanship, cuisine and neighbourhood life in Filfila, between Rusicade's heritage and Algerian customs."
 heroAlt: "Neighbourhood life and traditional shops near Filfila, wilaya of Skikda"
 faq:
   - q: "What are the main traditions to discover in Skikda?"

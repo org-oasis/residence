@@ -100,3 +100,51 @@ describe("long-stay discount stays at the advertised rate", () => {
     expect(offenders).toEqual([]);
   });
 });
+
+/** Runs one pattern per language over the corpus and returns what it caught. */
+function claims(patterns, exempt = []) {
+  return ARTICLES.filter(({ id }) => !exempt.includes(id.split("/")[0])).flatMap(({ id, text }) => {
+    const lang = id.split("/")[1].replace(".md", "");
+    return [...text.matchAll(patterns[lang])].map((match) => `${id}: "${match[0]}"`);
+  });
+}
+
+describe("parking is free street parking, with no guard and no fence", () => {
+  // The site's own FAQ says so. An article that promises a closed or guarded
+  // car park, or a gated residence, sells a guest something that is not there.
+  const PATTERNS = {
+    fr: /parking[^.!?<>"|]{0,25}(?:sécuris|clos|fermé|privé)|résidentiel fermé|résidence sécurisée/giu,
+    en: /\b(?:secured?|gated|private|guarded|closed)\b[ ,\w-]{0,12}(?:parking|car park)|secure residence|gated residential/giu,
+    ar: /(?:موقف|مواقف)[^.!؟<>"|]{0,25}(?:آمن|مؤم(?:\u0651|\u064e)*ن|مغلق)|إطار(?:\u0627|\u064b)* سكني(?:\u0627|\u064b)* مغلق/gu,
+  };
+
+  test("the patterns catch the claims they are for", () => {
+    expect("un parking gratuit et sécurisé").toMatch(PATTERNS.fr);
+    expect("free, secure parking").toMatch(PATTERNS.en);
+    expect("موقف سيارات مجاني ومؤمَّن").toMatch(PATTERNS.ar);
+  });
+
+  test("no article promises more", () => {
+    // This one explains that the car park is not closed, in those words.
+    expect(claims(PATTERNS, ["parking-residence-filfila"])).toEqual([]);
+  });
+});
+
+describe("Larbi Ben M'hidi, the former Jeanne d'Arc beach, is 700 m away on foot", () => {
+  // 7 km is how long the beach is, never how far it is.
+  const PATTERNS = {
+    fr: /à (?:environ )?7 km|\(~7 km\)|2 km des (?:premières )?plages/giu,
+    en: /7 km away|\(~7 km\)|2 km from the (?:first |Filfila )?beach/giu,
+    ar: /(?:بُ?عد|يبعد) (?:حوالي )?7 كل?م|\(~7 كل?م\)|2 كل?م (?:من|عن) (?:شواطئ|أولى)/gu,
+  };
+
+  test("the patterns catch the distances they are for", () => {
+    expect("se trouve à environ 7 km").toMatch(PATTERNS.fr);
+    expect("is about 7 km away").toMatch(PATTERNS.en);
+    expect("على بعد حوالي 7 كم").toMatch(PATTERNS.ar);
+  });
+
+  test("no article puts it further", () => {
+    expect(claims(PATTERNS)).toEqual([]);
+  });
+});

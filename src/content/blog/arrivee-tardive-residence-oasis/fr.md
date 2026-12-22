@@ -104,7 +104,7 @@ faq:
 
 <h2>Bon à savoir pour une première soirée qui commence tard</h2>
 
-<p>Filfila reste un quartier résidentiel calme, où les commerces ferment plus tôt qu'en centre-ville de Skikda. Prévoir de quoi grignoter avant d'arriver, ou s'arrêter en cours de route, évite de chercher un commerce ouvert une fois installé. Le parking de la résidence, gratuit et sécurisé, reste accessible à toute heure, ce qui simplifie le déchargement des bagages après un trajet long depuis Constantine ou Annaba.</p>
+<p>Filfila reste un quartier résidentiel calme, où les commerces ferment plus tôt qu'en centre-ville de Skikda. Prévoir de quoi grignoter avant d'arriver, ou s'arrêter en cours de route, évite de chercher un commerce ouvert une fois installé. Le stationnement en face de la résidence, gratuit, reste accessible à toute heure, ce qui simplifie le déchargement des bagages après un trajet long depuis Constantine ou Annaba.</p>
 
 <h2>Erreurs fréquentes à éviter pour une arrivée tardive</h2>
 

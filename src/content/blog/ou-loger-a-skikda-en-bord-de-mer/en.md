@@ -12,7 +12,7 @@ faq:
   - q: "Which features should I check before booking in Skikda?"
     a: "High-speed Wi-Fi (at least 50 Mbps), modern air conditioning, fully equipped kitchen (refrigerator, oven, hob, washing machine), free parking and ideally 24/7 reception. These features transform the experience of a summer stay under the Mediterranean climate, particularly between June and September."
   - q: "How far from the beaches are the Filfila rentals?"
-    a: "Accommodations on Route Bouzaaroura in Filfila sit roughly 2 km from the first beaches, a 10-minute walk or 2 to 3 minutes by car. This distance avoids beachfront noise while keeping swimming spots within immediate reach."
+    a: "Accommodations on Route Bouzaaroura in Filfila sit roughly 700 m from the first beaches, an 8 to 10-minute walk or 2 to 3 minutes by car. This distance avoids beachfront noise while keeping swimming spots within immediate reach."
   - q: "How can I safely book an apartment in Skikda from abroad?"
     a: "Prefer direct contact via WhatsApp, Telegram or phone with the owner to clarify conditions, request recent photos and confirm availability. Platforms like Airbnb add a guarantee layer. Always verify the exact address and GPS coordinates before any payment."
   - q: "What budget should I plan for a night in a Skikda apartment?"
@@ -35,7 +35,7 @@ faq:
 
 <h3>Filfila, the most accessible residential beach zone</h3>
 
-<p>Filfila has become the dominant option for a <strong>beachfront stay in Skikda</strong>. The area combines beaches within 2 km, a quiet residential environment, and proximity to the Rusica Park and Marina d'Or complexes. The <a href="/en/apartments">available studios and F2/F3 units</a> in the area offer an excellent compromise between calm and quick beach access.</p>
+<p>Filfila has become the dominant option for a <strong>beachfront stay in Skikda</strong>. The area combines beaches less than a kilometre away, a quiet residential environment, and proximity to the Rusica Park and Marina d'Or complexes. The <a href="/en/apartments">available studios and F2/F3 units</a> in the area offer an excellent compromise between calm and quick beach access.</p>
 
 <h3>Stora and its traditional fishing harbour</h3>
 
@@ -101,7 +101,7 @@ faq:
   <li>Modern, quiet air conditioning in every room</li>
   <li>High-speed Wi-Fi (at least 50 Mbps, ideally 100+)</li>
   <li>Equipped kitchen: refrigerator/freezer, oven, gas hob, range hood, washing machine</li>
-  <li>Free secure parking on site</li>
+  <li>Free parking opposite the residence</li>
   <li>24/7 reception for late arrivals</li>
   <li>Linen provided in sufficient quantity</li>
 </ul>
@@ -159,7 +159,7 @@ faq:
 <p class="p2"><strong>High-speed Wi-Fi</strong> (at least 50 Mbps), modern air conditioning, fully equipped kitchen, free parking, and ideally 24/7 reception. These features transform the experience of a summer stay under the Mediterranean climate, particularly between June and September.</p>
 
 <h3 class="p1">How far from the beaches are the Filfila rentals?</h3>
-<p class="p2">Accommodations on <strong>Route Bouzaaroura in Filfila</strong> sit roughly 2 km from the first beaches, a 10-minute walk or 2 to 3 minutes by car. This distance avoids beachfront noise while keeping swimming spots within immediate reach.</p>
+<p class="p2">Accommodations on <strong>Route Bouzaaroura in Filfila</strong> sit roughly 700 m from the first beaches, an 8 to 10-minute walk or 2 to 3 minutes by car. This distance avoids beachfront noise while keeping swimming spots within immediate reach.</p>
 
 <h3 class="p1">How can I safely book an apartment in Skikda from abroad?</h3>
 <p class="p2">Prefer <strong>direct contact</strong> via WhatsApp, Telegram or phone with the owner to clarify conditions, request recent photos and confirm availability. See <a href="/en/contact">WhatsApp, Telegram and phone</a>. Always verify the exact address and GPS coordinates before any payment.</p>

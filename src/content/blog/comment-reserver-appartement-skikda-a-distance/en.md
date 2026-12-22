@@ -110,7 +110,7 @@ faq:
   <li>What are the cancellation conditions in writing?</li>
   <li>Wi-Fi: actual guaranteed speed and seasonal stability?</li>
   <li>Air conditioning: present in every room and recently checked?</li>
-  <li>Free secure parking on site?</li>
+  <li>Free parking opposite the residence?</li>
   <li>What recent reviews (less than 6 months) can the owner share?</li>
 </ul>
 

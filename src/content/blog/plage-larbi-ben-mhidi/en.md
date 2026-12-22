@@ -4,20 +4,20 @@ description: "Larbi Ben M'hidi beach in Filfila: route, distances, access on foo
 heroAlt: "Stretch of fine sand at Larbi Ben M'hidi beach, formerly Jeanne d'Arc, in Filfila, Skikda wilaya"
 faq:
   - q: "How do you get to Larbi Ben M'hidi beach from Filfila?"
-    a: "From the Jeanne d'Arc district in Filfila, Larbi Ben M'hidi beach is reached by car in about fifteen minutes, over roughly 7 km of coastal road. A taxi or rental car makes the trip easy; on foot, allow about 1 h 15 to 1 h 30 depending on pace, an option best suited to keen walkers rather than a daily family outing."
+    a: "From Oasis Residence, in the Jeanne d'Arc district of Filfila, Larbi Ben M'hidi beach is a walk away: 700 m, or 8 to 10 minutes on foot. By car or taxi the trip takes two to three minutes, mostly useful with bulky gear or young children. From Skikda town centre, allow about 20 km by road."
   - q: "Why is the beach also called Jeanne d'Arc beach?"
     a: "Jeanne d'Arc is the former name, inherited from the colonial period, still widely used in everyday speech and on some maps or rental listings. The current official name is Larbi Ben M'hidi, honouring a historical Algerian figure. Both names refer to the same beach and are understood interchangeably on site."
   - q: "How long is Larbi Ben M'hidi beach?"
     a: "The beach stretches for about 7 km of fine sand, making it one of the longest and most spacious in the Skikda wilaya. This length makes it easy to find a quieter spot even at the height of high season, simply by moving a little away from the main access points."
   - q: "Is there parking near the beach?"
-    a: "Informal parking areas exist near the main beach access points, particularly busy in high season. Staying at a residence with its own private, secure parking, as is the case in Filfila, simplifies daily organization by avoiding the daily search for a spot near the sand."
+    a: "Informal parking areas exist near the main beach access points, particularly busy in high season. Staying within walking distance, as at Oasis Residence (700 m), saves the daily search for a spot near the sand: the car stays parked for free in the street opposite the residence."
   - q: "Is Larbi Ben M'hidi beach suitable for families with children?"
     a: "Yes, it's one of the most recommended beaches for families thanks to its gentle slope into the water, fine sand and high summer footfall, which increases the number of potential witnesses if needed. It remains, however, a beach without guaranteed permanent supervision, so constant parental vigilance is still necessary."
   - q: "What is the best time to enjoy this beach?"
     a: "The swimming season runs from June to November, with the water reaching around 26 °C in August. July-August offer the most stable weather but also the highest footfall. June and September remain excellent alternatives, with an already or still pleasant sea and considerably fewer people along the 7 km of sand."
 ---
 
-<p><strong>Larbi Ben M'hidi beach</strong>, still widely known by its former name, Jeanne d'Arc beach, is one of the landmark spots on the Skikda coastline. To reach it from the Jeanne d'Arc district in Filfila, allow about 7 km of coastal road, roughly a fifteen-minute drive or taxi ride. On foot, the trip remains possible but takes considerably more time and organization, especially with young children or beach gear.</p>
+<p><strong>Larbi Ben M'hidi beach</strong>, still widely known by its former name, Jeanne d'Arc beach, is one of the landmark spots on the Skikda coastline. From Oasis Residence, in the Jeanne d'Arc district of Filfila, it is a walk away: 700 m, or 8 to 10 minutes on foot. A car only helps with bulky gear or to reach a point further along the beach.</p>
 
 <p>This article details the different ways to reach this landmark beach, what sets it apart along its 7 km of sand, nearby amenities, the best times to enjoy it, and how to plan a stay in Filfila built around this access to the sea.</p>
 
@@ -33,13 +33,13 @@ faq:
 
 <p>Several options exist for reaching Larbi Ben M'hidi beach depending on available transport and group size.</p>
 
-<h3>By car or taxi</h3>
-
-<p>The drive from the Jeanne d'Arc district in Filfila takes about 15 minutes over the 7 km of coastal road separating the residential area from this main beach access. A taxi offers a simple alternative for travellers without a vehicle, particularly for a one-way trip with bulky beach gear (parasol, cooler, children's toys).</p>
-
 <h3>On foot</h3>
 
-<p>On foot, allow about 1 h 15 to 1 h 30 depending on walking pace and the heat of the day. This option remains feasible for keen walkers outside the hottest hours, but it isn't suited to a daily family outing with young children or cumbersome gear. For regular use, a car or taxi remains far more practical.</p>
+<p>From Oasis Residence, the beach is 700 m away, an 8 to 10-minute walk. It is the simplest way to go every day: no parking spot to look for, and an easy return to the apartment around midday, when the heat builds up. With young children, allow a few minutes more and set off early in the morning or late in the afternoon.</p>
+
+<h3>By car or taxi</h3>
+
+<p>By car, the trip from the Jeanne d'Arc district takes two to three minutes. It mainly makes sense with bulky gear (parasol, cooler, children's toys) or to reach a point further along, as the beach stretches for about 7 km. From Skikda town centre, about 20 km away, a taxi or a rental car remains the most practical option.</p>
 
 <h3>Renting a car for the day</h3>
 
@@ -57,7 +57,7 @@ faq:
     <tr><td>Length</td><td>About 7 km of fine sand</td></tr>
     <tr><td>Slope into the water</td><td>Gentle, suited to children</td></tr>
     <tr><td>Footfall</td><td>High in July-August</td></tr>
-    <tr><td>Distance from Filfila</td><td>~7 km, about 15 min by car</td></tr>
+    <tr><td>Distance from Oasis Residence</td><td>700 m, 8 to 10 min on foot</td></tr>
     <tr><td>Swimming season</td><td>June to November</td></tr>
     <tr><td>Water temperature in August</td><td>~26 °C</td></tr>
   </tbody>
@@ -77,7 +77,7 @@ faq:
 
 <h3>Parking and arriving by car</h3>
 
-<p>In high season, arriving early in the morning or in the late afternoon greatly eases the search for a parking spot near the busiest access points. Staying at a residence with its own private, secure parking, as is the case in Filfila, avoids this daily hassle.</p>
+<p>In high season, arriving early in the morning or in the late afternoon greatly eases the search for a parking spot near the busiest access points. Staying within walking distance, as at Oasis Residence (700 m), avoids this daily hassle.</p>
 
 <h2>Best time to enjoy the beach</h2>
 
@@ -93,7 +93,7 @@ faq:
 
 <h2>Where to stay for easy access to Larbi Ben M'hidi beach</h2>
 
-<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical solution for combining quick daily access to the sea with regular trips to this landmark beach. Résidence Oasis sits 700 m from the sea, with Larbi Ben M'hidi beach reachable in about fifteen minutes by car from the apartment. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits a family well when planning several beach days in a row with outdoor meals.</p>
+<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical way to enjoy this beach every day without taking the car. Résidence Oasis sits 700 m from the sea, and that sea is Larbi Ben M'hidi beach: an 8 to 10-minute walk from the apartment. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits a family well when planning several beach days in a row with outdoor meals.</p>
 
 <h3>Booking and practical terms</h3>
 
@@ -101,12 +101,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Larbi Ben M'hidi beach</strong>, still called Jeanne d'Arc beach by many residents and travellers, remains one of the most popular access points to the sea in the Skikda wilaya thanks to its 7 km of fine sand and gentle slope. From Filfila, allow about 15 minutes by car or taxi to reach it, a distance easily manageable day to day for a stay built around the beach. To compare this beach with other sites along the coastline, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover each option in more depth.</p>
+<p><strong>Larbi Ben M'hidi beach</strong>, still called Jeanne d'Arc beach by many residents and travellers, remains one of the most popular access points to the sea in the Skikda wilaya thanks to its 7 km of fine sand and gentle slope. From Oasis Residence, allow 8 to 10 minutes on foot to reach it, close enough to go morning and evening. To compare this beach with other sites along the coastline, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover each option in more depth.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How do you get to Larbi Ben M'hidi beach from Filfila?</h3>
-<p class="p2">From the Jeanne d'Arc district in Filfila, the beach is reached by car in <strong>about fifteen minutes</strong>, over roughly 7 km of coastal road. On foot, allow 1 h 15 to 1 h 30 depending on pace.</p>
+<p class="p2">From Oasis Residence, in the Jeanne d'Arc district of Filfila, the beach is an <strong>8 to 10-minute walk</strong> (700 m). By car, the trip takes two to three minutes.</p>
 
 <h3 class="p1">Why is the beach also called Jeanne d'Arc beach?</h3>
 <p class="p2">Jeanne d'Arc is the former name, inherited from the colonial period, still widely used in everyday speech. The current official name is <strong>Larbi Ben M'hidi</strong>, honouring a historical Algerian figure. Both names refer to the same beach.</p>
@@ -115,7 +115,7 @@ faq:
 <p class="p2">The beach stretches for about <strong>7 km of fine sand</strong>, one of the longest in the Skikda wilaya, making it easy to find a quieter spot even in high season.</p>
 
 <h3 class="p1">Is there parking near the beach?</h3>
-<p class="p2">Informal parking areas exist near the main access points, particularly busy in high season. Staying at a residence with <strong>private, secure parking</strong> simplifies daily organization.</p>
+<p class="p2">Informal parking areas exist near the main access points, particularly busy in high season. Staying <strong>within walking distance</strong>, as at Oasis Residence, saves looking for a spot every day.</p>
 
 <h3 class="p1">Is Larbi Ben M'hidi beach suitable for families with children?</h3>
 <p class="p2">Yes, thanks to its <strong>gentle slope</strong> and fine sand. It remains, however, without guaranteed permanent supervision; constant parental vigilance is still necessary. See <a href="/en/contact">contact page and directions</a> to organize the stay.</p>

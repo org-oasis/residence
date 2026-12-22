@@ -8,9 +8,9 @@ faq:
   - q: "Is a single F2 really enough for four people for a week?"
     a: "Yes, provided the family configuration allows it. A standard F2 at Oasis Residence offers one double bedroom and a sofa bed in the living room, totalling 4 actual sleeping spots. Beyond a week, privacy becomes a limiting factor. For 10 nights or more with children over 8, an F3 significantly reduces fatigue accumulated through the stay."
   - q: "What is the distance from the apartments to the beach in Filfila?"
-    a: "Oasis Residence is located 2 km from the Filfila beaches, including the Larbi Ben M'hidi beach (formerly Jeanne d'Arc). By car, the trip takes 5 minutes. On foot with children, count 20 to 30 minutes depending on pace and heat. The residence's free secure car park enables several daily round trips without constraint."
+    a: "Oasis Residence is 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc). On foot, allow 8 to 10 minutes, 15 with young children. By car, the trip takes 2 to 3 minutes. That is close enough for several round trips a day."
   - q: "Are the apartments safe for young children?"
-    a: "Yes. The residence is access-controlled with a closed parking lot. Balconies feature compliant railings. Kitchens are fitted with cooktops including child safety locks. No open pool equipment sits in the common area, which removes a classic risk. Interior stairs of duplex units still require supervision for children under 4."
+    a: "Yes. Balconies feature compliant railings. Kitchens are fitted with cooktops including child safety locks. No open pool equipment sits in the common area, which removes a classic risk. Interior stairs of duplex units still require supervision for children under 4."
   - q: "What weekly budget should a family of 4 plan?"
     a: "Plan for €700 to €1,100 in peak season for accommodation (F2 or F3) over seven nights. Add €250-400 for groceries and restaurants, €80-150 for fuel and local tolls, and €100-200 for activities (water park, boat trip). The realistic total ranges from €1,200 to €1,800 for a full week."
   - q: "Is it better to cook at the apartment or eat out in Skikda?"
@@ -87,7 +87,7 @@ faq:
   <li>Stable high-speed Wi-Fi handling 4 to 5 simultaneous devices</li>
   <li>Washing machine and drying rack for the mid-stay laundry</li>
   <li>Full dishware for 6 (the margin avoids constant washing)</li>
-  <li>Secure included parking spot, essential with a family car</li>
+  <li>Free parking opposite the residence, essential with a family car</li>
   <li>Bathroom with shower and tub, or wide shower suited to children</li>
 </ul>
 
@@ -118,10 +118,10 @@ faq:
 <p>Not all <strong>Skikda beaches</strong> suit families with very young children. The Larbi Ben M'hidi beach (formerly Jeanne d'Arc) offers 7 km of fine sand and a gentle slope into the water, ideal for under-6s. Stora beach is rockier and deeper, better suited to confident swimmers. Filfila beach combines accessibility and relative calm in the first half of August, busier later on.</p>
 
 <h3 class="p1">Beach distance and daily trips</h3>
-<p>The <strong>residence-to-beach distance</strong> in Filfila is measured in actual effort minutes, not absolute kilometres. 2 km in an air-conditioned car represent 5 easy minutes. 2 km on foot with a 3-year-old, a cool box and towels in the midday sun become 35 minutes of effort. The residence's free parking, open at any hour, removes that daily friction and allows 2 to 3 beach round trips per day.</p>
+<p>The <strong>residence-to-beach distance</strong> in Filfila is measured in actual effort minutes, not absolute kilometres. The 700 m between Oasis Residence and Larbi Ben M'hidi beach take adults 8 to 10 minutes, more like 15 with a 3-year-old, a cool box and towels. In the midday sun, two to three minutes by car settle the matter. Being this close allows 2 to 3 beach round trips per day, nap included.</p>
 
-<h3 class="p1">Secure parking and car movements</h3>
-<p>A <strong>closed free parking</strong> integrated into the residence changes the daily-trip equation for a family of 4. No paid downtown parking for shopping trips, no hunt for a spot near crowded beaches, no overnight worry about the car. For families arriving by car from Algiers (5 h drive) or for diaspora travellers coming via Marseille-Skikda, it is a structural criterion.</p>
+<h3 class="p1">Free parking and car trips</h3>
+<p><strong>Free street parking</strong> right opposite the residence changes the daily-trip equation for a family of 4. No paid downtown parking for shopping trips, no hunt for a spot near crowded beaches. It is street parking, with no guard or fence: leave nothing visible in the car overnight. For families arriving by car from Algiers (5 h drive) or for diaspora travellers coming via Marseille-Skikda, it is a structural criterion.</p>
 
 <h2 class="p3">Realistic budget for a family of 4</h2>
 
@@ -176,11 +176,11 @@ faq:
 <p>The <strong>most common mistake</strong> is taking a "4 people" listing literally without checking the exact sleeping breakdown. Four people in an F2 often means 2 beds + 1 sofa bed. Over three nights, fine. Over ten nights with two age-opposed children, it is a daily friction point. Explicitly asking for the list of separate sleeping spots before confirming avoids this trap.</p>
 
 <h3 class="p1">Underestimating the on-foot beach trip</h3>
-<p>A <strong>2 km walk</strong> with a 3-year-old, a stroller, towels, a cool box and sunscreen takes 35 to 45 minutes in full sun, not 20. The beach return with tired children is even more taxing. A personal car, a local rental or a residence with free parking turns this trip into 5 effortless minutes, releasing the stay from that daily constraint.</p>
+<p>A rental advertised as "close to the beach" sometimes sits 2 km from the sand. That <strong>walk</strong> with a 3-year-old, a stroller, towels, a cool box and sunscreen takes 35 to 45 minutes in full sun, not 20. The beach return with tired children is even more taxing. Ask for the exact distance and the name of the beach before booking: at 700 m, as at Oasis Residence, the way back stays short.</p>
 
 <h2 class="p3">Practical synthesis</h2>
 
-<p>For a <strong>family of 4 in Skikda</strong>, the choice boils down to three simple questions: children's age, length of stay, ability to cook on site. For two young children over a week, an F2 with equipped kitchen and bedroom air conditioning is enough. For two teenagers or a 10-plus-night stay, an F3 with separate bedrooms and a terrace becomes notably more comfortable. Free parking, high-speed Wi-Fi and the 2 km beach distance are structural criteria to verify explicitly. On the budget side, plan €1,200 to €1,800 for the full week, accommodation included, opting for home cooking on half the meals. Oasis Residence offers a range of family formats (classic F2, deluxe F2, F3 with terrace) visible on the <a href="/en/gallery">residence photo gallery</a> and the list of <a href="/en/apartments">all residence accommodations</a>. For booking details, the <a href="/en/contact">contact page and directions</a> consolidates the three direct channels, and <a href="/en/blog">more tips on the blog</a> detail budget and summer planning aspects.</p>
+<p>For a <strong>family of 4 in Skikda</strong>, the choice boils down to three simple questions: children's age, length of stay, ability to cook on site. For two young children over a week, an F2 with equipped kitchen and bedroom air conditioning is enough. For two teenagers or a 10-plus-night stay, an F3 with separate bedrooms and a terrace becomes notably more comfortable. Free parking, high-speed Wi-Fi and the real distance to the beach are structural criteria to verify explicitly. On the budget side, plan €1,200 to €1,800 for the full week, accommodation included, opting for home cooking on half the meals. Oasis Residence offers a range of family formats (classic F2, deluxe F2, F3 with terrace) visible on the <a href="/en/gallery">residence photo gallery</a> and the list of <a href="/en/apartments">all residence accommodations</a>. For booking details, the <a href="/en/contact">contact page and directions</a> consolidates the three direct channels, and <a href="/en/blog">more tips on the blog</a> detail budget and summer planning aspects.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -191,10 +191,10 @@ faq:
 <p class="p2">Yes, provided the configuration allows it. A <strong>standard F2</strong> at Oasis Residence offers a double bedroom and a sofa bed, totalling 4 actual sleeping spots. Beyond a week with older children, privacy becomes limiting. Available variants are visible on the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
 
 <h3 class="p1">What is the distance from the apartments to the beach in Filfila?</h3>
-<p class="p2">The residence is <strong>2 km from the Filfila beaches</strong>, including Larbi Ben M'hidi beach. By car, 5 minutes. On foot with children, 20 to 30 minutes depending on heat. The free secure parking allows several daily round trips with no constraint.</p>
+<p class="p2">The residence is <strong>700 m from Larbi Ben M'hidi beach</strong>. On foot, 8 to 10 minutes, 15 with young children. By car, 2 to 3 minutes. That is close enough for several round trips a day.</p>
 
 <h3 class="p1">Are the apartments safe for young children?</h3>
-<p class="p2">Yes. The residence is <strong>access-controlled</strong> with a closed parking lot. Balconies feature compliant railings. Kitchens have cooktops with child safety. No open pool equipment sits in the common area, which removes a classic risk.</p>
+<p class="p2">Yes. Balconies feature compliant railings. Kitchens have cooktops with child safety. No open pool equipment sits in the common area, which removes a classic risk.</p>
 
 <h3 class="p1">What weekly budget should a family of 4 plan?</h3>
 <p class="p2">Plan <strong>€1,200 to €1,800</strong> for a full peak-season week, all included. Accommodation is 60 %, meals 20 %, trips and activities 20 %. A home-cooked equipped kitchen divides the meal budget by 3 to 4 versus daily restaurant outings.</p>

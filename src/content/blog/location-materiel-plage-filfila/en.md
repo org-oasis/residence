@@ -18,7 +18,7 @@ faq:
   - q: "Is it better to bring your own beach gear?"
     a: "For a short stay, renting on site remains the simplest solution and saves you from traveling with a parasol or a cooler. For a longer stay or outside high season, when rental supply is more limited, bringing your own lightweight equipment (a folding parasol, a mat, floats for children) guarantees more flexibility."
   - q: "Is beach equipment included with an apartment rental at Residence Oasis?"
-    a: "No, beach equipment (parasol, sunlounger, kayak) is not provided by the residence and is rented separately on site, directly from seasonal vendors set up on Filfila's beaches. The residence does offer free, secure parking, which makes daily trips to the beach with your own gear easier."
+    a: "No, beach equipment (parasol, sunlounger, kayak) is not provided by the residence and is rented separately on site, directly from seasonal vendors set up on Filfila's beaches. The residence does offer free parking, which makes daily trips to the beach with your own gear easier."
   - q: "How far is Residence Oasis from the beaches?"
     a: "The residence is about 700 m from the sea, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up or drop off equipment rented on site, without depending entirely on a car for each trip."
 ---
@@ -105,7 +105,7 @@ faq:
 
 <h2>Planning a beach day from Residence Oasis</h2>
 
-<p>Residence Oasis, about 700 m from the sea in the Jeanne d'Arc district, lets you reach the beach on foot or within a few minutes by car. The <a href="/en/apartments">F3 with private terrace</a> is particularly well suited to a family making frequent beach trips, thanks to its outdoor space for drying towels and swimwear between sessions. The residence has free, secure parking, which makes it easier to transport your own gear if you choose that option over renting on site.</p>
+<p>Residence Oasis, about 700 m from the sea in the Jeanne d'Arc district, lets you reach the beach on foot or within a few minutes by car. The <a href="/en/apartments">F3 with private terrace</a> is particularly well suited to a family making frequent beach trips, thanks to its outdoor space for drying towels and swimwear between sessions. The residence has free parking, which makes it easier to transport your own gear if you choose that option over renting on site.</p>
 
 <h3>Combining beach time and safety for families</h3>
 
@@ -140,7 +140,7 @@ faq:
 <p class="p2">For a short stay, <strong>renting on site</strong> remains the simplest solution. For a longer stay or outside high season, when rental supply is more limited, bringing your own lightweight equipment guarantees more flexibility.</p>
 
 <h3 class="p1">Is beach equipment included with an apartment rental at Residence Oasis?</h3>
-<p class="p2">No, beach equipment is not provided by the residence and is rented separately on site, from seasonal vendors in Filfila. The residence does offer <strong>free, secure parking</strong>, which makes trips with your own gear easier.</p>
+<p class="p2">No, beach equipment is not provided by the residence and is rented separately on site, from seasonal vendors in Filfila. The residence does offer <strong>free parking</strong>, which makes trips with your own gear easier.</p>
 
 <h3 class="p1">How far is Residence Oasis from the beaches?</h3>
 <p class="p2">The residence is about <strong>700 m from the sea</strong>, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up equipment rented on site.</p>
