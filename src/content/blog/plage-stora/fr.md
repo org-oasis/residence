@@ -13,7 +13,6 @@ keywords:
   - que faire à stora
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "La plage de Stora vaut-elle le détour depuis Filfila ?"
     a: "Oui, pour une ambiance différente des plages de sable classiques. Stora combine un port de pêche actif, une plage plus modeste et surtout le point de départ des excursions en bateau vers les criques rocheuses. Comptez environ 30 minutes en voiture depuis Filfila, ce qui en fait une sortie facile à intégrer sur une demi-journée."
@@ -116,6 +115,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>La <strong>plage de Stora</strong> vaut le détour non pas comme substitut aux plages de sable de Filfila, mais comme complément : ambiance de port de pêche, excursions en bateau vers des criques inaccessibles autrement, et restaurants de poisson frais réputés dans toute la wilaya. Une demi-journée suffit généralement pour en profiter pleinement, en complément d'un séjour balnéaire principal basé à Filfila. Pour comparer l'ensemble des plages de la région, <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque site en profondeur.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

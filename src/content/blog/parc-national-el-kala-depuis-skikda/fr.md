@@ -13,7 +13,6 @@ keywords:
   - excursion nature skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Le Parc National d'El Kala vaut-il le détour depuis Skikda ?"
     a: "Oui, mais réservé à ceux qui disposent d'une journée complète. El Kala se trouve bien au-delà des 100 km qui séparent déjà Skikda d'Annaba, vers la frontière tunisienne. Classé réserve de biosphère, le parc abrite des lacs d'eau douce rares sur le littoral algérien et de vastes forêts de chênes-lièges, un dépaysement total par rapport aux plages de Filfila."

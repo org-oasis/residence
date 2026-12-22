@@ -13,9 +13,8 @@ keywords:
   - skikda winter temperature
 heroImage: "/assets/2-F2/02.avif"
 heroAlt: "Living room of F2 no. 2 with reversible air conditioning, at Résidence Oasis in Filfila"
-ogImage: "/og/og-home.png"
 faq:
-  - q: "Are the apartments at Oasis Residence heated in winter?"
+  - q: "Are the apartments at Résidence Oasis heated in winter?"
     a: "Yes. All seven apartments have reversible air conditioning that blows warm air. There is no central heating. To find out which rooms have a unit, ask before booking."
   - q: "How does a reversible air conditioner heat an apartment?"
     a: "It captures heat from the outside air and releases it indoors, like a heat pump. Choose heating mode between 20 and 22 °C and give the unit a few minutes to start."
@@ -29,7 +28,7 @@ faq:
     a: "The 23 m² studio or an F2 for one to four people, because a small space warms up fast. The F2 no. 3 adds a jacuzzi and a sauna. The F3 suits families, with a volume that takes longer to heat."
 ---
 
-<p>Yes: the <strong>seven apartments</strong> of Oasis Residence in Filfila have reversible air conditioning, which heats in winter as well as it cools in summer. Electricity is included in the nightly rate. On the Skikda coast, January and February average between 9 and 17 °C, so warm air from the unit is enough in most cases.</p>
+<p>Yes: the <strong>seven apartments</strong> of Résidence Oasis in Filfila have reversible air conditioning, which heats in winter as well as it cools in summer. Electricity is included in the nightly rate. On the Skikda coast, January and February average between 9 and 17 °C, so warm air from the unit is enough in most cases.</p>
 
 <p>Many seaside rentals are designed for summer. Before booking between November and March, three questions matter: how the apartment is heated, how cold it gets and what to pack. Here are the answers, along with what to ask before you confirm.</p>
 
@@ -132,7 +131,7 @@ faq:
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Are the apartments at Oasis Residence heated in winter?</h3>
+<h3 class="p1">Are the apartments at Résidence Oasis heated in winter?</h3>
 <p class="p2">Yes. All <strong>seven apartments</strong> have reversible air conditioning that blows warm air. There is no central heating. To find out which rooms have a unit, ask before booking.</p>
 
 <h3 class="p1">How does a reversible air conditioner heat an apartment?</h3>

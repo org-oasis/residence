@@ -118,7 +118,9 @@ faq:
 
 <h2>Where to stay to see both beaches</h2>
 
-<p>A base in Filfila avoids driving the mountain road every day. Oasis Residence is 700 m from the sea, with free street parking opposite. The <a href="/en/apartments">studio, F2 and F3 apartments</a> sleep 3 to 8 people, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night for the studio in low season. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>, with one night paid in advance by CCP transfer and the rest on arrival, with no security deposit.</p>
+<p>A base in Filfila avoids driving the mountain road every day. Résidence Oasis is 700 m from the sea, with free street parking opposite. The <a href="/en/apartments">studio, F2 and F3 apartments</a> sleep 3 to 8 people, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night for the studio in low season. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>, with one night paid in advance by CCP transfer and the rest on arrival, with no security deposit.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 

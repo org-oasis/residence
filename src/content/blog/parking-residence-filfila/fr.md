@@ -13,7 +13,6 @@ keywords:
   - se garer à filfila
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable et mer sous un ciel bleu, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il un parking à la Résidence Oasis à Filfila ?"
     a: "Oui. Un parking de rue gratuit est disponible juste en face de la résidence. Il s'agit d'un stationnement simple en bordure de voie, sans gardien ni clôture. Aucun incident n'a été signalé ces dernières années dans ce quartier résidentiel calme du secteur Jeanne d'Arc."

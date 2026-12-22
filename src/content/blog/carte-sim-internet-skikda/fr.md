@@ -13,7 +13,6 @@ keywords:
   - esim algérie
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle carte SIM choisir pour un séjour à Skikda ?"
     a: "Trois options coexistent : une carte SIM prépayée locale (Mobilis, Djezzy ou Ooredoo), achetée sur place, une eSIM internationale installée avant le départ, ou le Wi-Fi de l'hébergement en complément. Pour un séjour de plus de quelques jours avec des déplacements fréquents hors de l'appartement, une carte SIM locale reste la solution la plus économique et la plus stable sur la durée."

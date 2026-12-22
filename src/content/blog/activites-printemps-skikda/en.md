@@ -53,7 +53,7 @@ faq:
 
 <h3>The beach without the crowds</h3>
 
-<p>Larbi Ben M'hidi beach is 7 km long and lies 700 m from Oasis Residence. In March or April, it is possible to walk for a long time and meet very few people. Children play in the sand and photographers enjoy softer light than in summer.</p>
+<p>Larbi Ben M'hidi beach is 7 km long and lies 700 m from Résidence Oasis. In March or April, it is possible to walk for a long time and meet very few people. Children play in the sand and photographers enjoy softer light than in summer.</p>
 
 <h2>Exploring the city of Skikda</h2>
 
@@ -111,7 +111,7 @@ faq:
 
 <h2>Prices in spring</h2>
 
-<p>From March to May, Oasis Residence applies its <strong>base price</strong>, the lowest of the year. Rates go up from 1 June.</p>
+<p>From March to May, Résidence Oasis applies its <strong>base price</strong>, the lowest of the year. Rates go up from 1 June.</p>
 
 {{PRICING_TABLE}}
 

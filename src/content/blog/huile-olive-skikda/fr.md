@@ -13,7 +13,6 @@ keywords:
   - où acheter huile olive skikda
 heroImage: "/assets/7-F3/04.avif"
 heroAlt: "Coin repas et cuisine équipée du F3 de la Résidence Oasis à Filfila, près de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où trouver de l'huile d'olive locale à Skikda ?"
     a: "D'abord au marché couvert et dans les épiceries du centre-ville, à environ 20 km de Filfila, soit 25 minutes de route. Les commerces de Filfila dépannent, mais l'origine des bouteilles n'est pas toujours locale. Il faut la demander au vendeur."

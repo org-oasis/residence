@@ -13,7 +13,6 @@ keywords:
   - cuisine de rue algérienne
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage au coucher du soleil avec ses rangées de parasols, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les plats de rue les plus courants en Algérie ?"
     a: "La karantika (flan de pois chiche), le mhadjeb (crêpe de semoule farcie), le sandwich frites-omelette, les brochettes et le bourek. Sur la côte, comme à Skikda, s'ajoutent les sardines frites ou grillées."

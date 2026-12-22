@@ -13,7 +13,6 @@ keywords:
   - activités mer petit budget filfila
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Combien coûte une session de kayak ou de paddle à Filfila ?"
     a: "Il n'existe pas de grille tarifaire officielle unique : la location se fait généralement à l'heure, directement auprès des prestataires présents sur la plage en saison, avec un tarif qui varie selon la durée, le matériel et la période de l'année. Juillet et août concentrent la demande et donc des tarifs plus élevés qu'en juin ou en septembre."

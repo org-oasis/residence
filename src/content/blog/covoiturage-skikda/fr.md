@@ -13,7 +13,6 @@ keywords:
   - transport filfila skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Le covoiturage est-il une option fiable pour rejoindre Skikda ?"
     a: "Oui, c'est une pratique courante en Algérie pour relier Skikda aux grandes villes voisines. Il n'existe pas de plateforme unique dédiée comme dans d'autres pays : la mise en relation passe surtout par des groupes communautaires en ligne, le bouche-à-oreille et les gares routières. Depuis Constantine, à environ 90 km de Filfila, ou depuis Annaba, à environ 85 km, un trajet partagé reste une alternative simple au bus ou au taxi collectif."

@@ -13,7 +13,6 @@ keywords:
   - skikda depuis annaba
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable et mer sous un ciel bleu, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Combien de temps faut-il pour rejoindre Skikda depuis Annaba ?"
     a: "Compter généralement 1 heure 30 à 2 heures de route jusqu'au centre de Skikda, et environ 1 heure 25 jusqu'à Filfila hors embouteillages, selon l'itinéraire emprunté. C'est l'un des trajets interwilayas les plus courts de la région, ce qui permet un déplacement rapide entre les deux villes côtières."

@@ -13,7 +13,6 @@ keywords:
   - gardien parking skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne de la route côtière et des hôtels du front de mer, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se garer facilement en centre-ville de Skikda ?"
     a: "Dans une rue un peu à l'écart des axes commerçants, en arrivant tôt le matin, puis en finissant à pied. Les cartes en ligne signalent aussi quelques aires en surface près des gares ferroviaire et routière, à vérifier sur place."

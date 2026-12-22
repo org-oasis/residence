@@ -12,10 +12,9 @@ keywords:
   - f2 jacuzzi couple
   - wedding anniversary idea algeria
 heroImage: "/assets/3-F2/03.avif"
-heroAlt: "Jacuzzi lit in blue in the F2 no. 3 at Oasis Residence in Filfila"
-ogImage: "/og/og-apartments.png"
+heroAlt: "Jacuzzi lit in blue in the F2 no. 3 at Résidence Oasis in Filfila"
 faq:
-  - q: "Can you celebrate a wedding anniversary at Oasis Residence?"
+  - q: "Can you celebrate a wedding anniversary at Résidence Oasis?"
     a: "A reception with guests is possible only with the owner's prior agreement, requested before booking. For two, it is an ordinary couple's stay, with no special agreement. If the answer is no, the reception is held in a function room or a restaurant."
   - q: "Which apartment should a couple choose for a wedding anniversary?"
     a: "The F2 no. 3, the only one with a jacuzzi and sauna, over 44 m². To dine outdoors at home, the F3 is the only one with a terrace. On a small budget, the studio is enough."
@@ -31,7 +30,7 @@ faq:
 
 <p>A <strong>wedding anniversary for two</strong> in Filfila is booked like any couple's stay; a reception with guests, however, is possible only with the owner's prior agreement. For a couple, the best-suited unit is the F2 no. 3: 44 m², a private jacuzzi and sauna, and the beach 700 m away on foot for the sunset.</p>
 
-<p>It is better to know this before booking: without that agreement, parties, evening events and gatherings are not allowed at Oasis Residence. This article suggests a simple programme for two, explains how to ask for the agreement, compares the apartments and lists the documents to bring.</p>
+<p>It is better to know this before booking: without that agreement, parties, evening events and gatherings are not allowed at Résidence Oasis. This article suggests a simple programme for two, explains how to ask for the agreement, compares the apartments and lists the documents to bring.</p>
 
 <h2>What is possible and what is not</h2>
 
@@ -140,7 +139,7 @@ faq:
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Can you celebrate a wedding anniversary at Oasis Residence?</h3>
+<h3 class="p1">Can you celebrate a wedding anniversary at Résidence Oasis?</h3>
 <p class="p2">A reception with guests is possible only with the <strong>owner's prior agreement</strong>, requested before booking, as stated in the <a href="/en/reglement">house rules</a>. For two, it is an ordinary couple's stay, with no special agreement. If the answer is no, the reception is held in a function room or a restaurant.</p>
 
 <h3 class="p1">Which apartment should a couple choose for a wedding anniversary?</h3>

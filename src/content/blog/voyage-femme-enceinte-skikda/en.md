@@ -13,7 +13,6 @@ keywords:
   - pregnancy trip skikda
 heroImage: "/assets/2-F2/01.avif"
 heroAlt: "Living room with fitted kitchen in an F2 at Résidence Oasis in Filfila"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you travel while pregnant to Skikda?"
     a: "Yes, for most uncomplicated pregnancies, a stay in Skikda remains quite feasible, especially during the second trimester, generally considered the most comfortable time to travel. The destination offers quiet, air-conditioned accommodation, an equipped kitchen in every apartment for preparing suitable meals, and pharmacies in Filfila and downtown. A medical check-up before departure is recommended, whatever the destination."

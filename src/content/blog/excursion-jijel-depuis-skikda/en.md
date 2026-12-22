@@ -94,7 +94,7 @@ faq:
 
 <h2>Planning the Departure from Résidence Oasis</h2>
 
-<p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early departure toward Jijel benefits from the free parking opposite the residence, with no parking constraint on return, even late in the evening or the next day in case of an overnight stay. For any practical question about the road, car rental, or recommended timing depending on the season, the team remains reachable via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p>From <a href="/en/apartments">our apartments</a> in Filfila, an early departure toward Jijel benefits from the free parking opposite the residence, with no parking constraint on return, even late in the evening or the next day in case of an overnight stay. For any practical question about the road, car rental, or recommended timing depending on the season, the team remains reachable via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <p>To picture the trip before leaving, the <a href="/en/gallery">residence photo gallery</a> gives a glimpse of the starting point in Filfila, between beaches and the road heading west.</p>
 

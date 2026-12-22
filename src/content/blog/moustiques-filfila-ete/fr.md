@@ -13,7 +13,6 @@ keywords:
   - nuisibles été filfila
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il beaucoup de moustiques à Filfila en été ?"
     a: "Il y en a chaque été, en nombre variable selon la pluie, le vent et la végétation proche. Le moustique commun pique au crépuscule et la nuit. Le moustique tigre, signalé à Skikda par une étude publiée en 2021, pique en plein jour. Une protection utile couvre donc toute la journée."

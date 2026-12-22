@@ -27,7 +27,7 @@ faq:
 
 <h3>Morning: settling in and first beach</h3>
 
-<p>After arrival and check-in, head to the nearest beach for a first swim. Larbi Ben M'hidi beach (formerly Jeanne d'Arc), 700 m from Oasis Residence, an 8 to 10-minute walk, remains the most accessible option for a relaxed, unhurried morning.</p>
+<p>After arrival and check-in, head to the nearest beach for a first swim. Larbi Ben M'hidi beach (formerly Jeanne d'Arc), 700 m from Résidence Oasis, an 8 to 10-minute walk, remains the most accessible option for a relaxed, unhurried morning.</p>
 
 <h3>Afternoon: Marina d'Or Water Park or extended beach time</h3>
 

@@ -13,7 +13,6 @@ keywords:
   - location appartement cérémonie skikda
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser une fête de fiançailles (khotba) à la Résidence Oasis ?"
     a: "Seulement avec l'accord préalable du propriétaire, demandé par téléphone, WhatsApp ou Telegram. Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés, comme l'indique le règlement intérieur."

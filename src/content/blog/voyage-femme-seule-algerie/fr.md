@@ -1,6 +1,6 @@
 ---
 title: "Skikda est-elle accessible aux femmes voyageant seules ? Guide 2026"
-description: "Voyager seule à Skikda : ambiance générale, précautions pratiques, hébergement sécurisé, codes vestimentaires et conseils pour un séjour serein en solo."
+description: "Voyager seule à Skikda : conseils officiels, tenue, taxis, plage et questions à poser sur le logement avant de réserver à Filfila."
 datePublished: "2026-08-07"
 dateModified: "2026-12-22"
 cluster: "sécurité"
@@ -13,147 +13,143 @@ keywords:
   - tourisme solo skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle accessible aux femmes voyageant seules ?"
-    a: "Oui, de nombreuses femmes visitent Skikda seules sans difficulté particulière, en gardant les précautions usuelles pour tout voyage dans une ville qui n'est pas la sienne. L'ambiance reste globalement paisible et familiale, notamment dans les zones balnéaires comme Filfila, où la présence constante d'autres vacanciers et familles renforce le sentiment de sécurité."
+    a: "Oui, avec des précautions. Le gouvernement du Canada signale un risque de harcèlement pour les femmes seules en Algérie. Il conseille une tenue sobre, des déplacements de jour et d'éviter de marcher seule."
   - q: "Quelle tenue vestimentaire adopter en tant que femme seule à Skikda ?"
-    a: "Une tenue simple et couvrante en dehors de la plage reste le choix le plus confortable : pantalon ou jupe longue, haut aux épaules couvertes. Sur la plage et dans les résidences balnéaires, une tenue de bain classique est tout à fait courante. S'adapter à l'ambiance générale du lieu visité limite les regards insistants sans nécessiter de contrainte excessive."
-  - q: "Comment se déplacer seule à Skikda en toute tranquillité ?"
-    a: "La marche en journée dans les zones fréquentées reste sans souci particulier. Pour les trajets en soirée ou plus longs, privilégier un taxi réservé via son hébergeur ou une application plutôt qu'un taxi hélé au hasard, et éviter les déplacements isolés tard le soir dans des zones peu fréquentées, comme dans toute ville inconnue."
+    a: "En ville, un pantalon ou une jupe longue et un haut qui couvre les épaules. Le voile n'est pas attendu d'une visiteuse étrangère. À la plage, choisissez une tenue de bain qui vous met à l'aise et couvrez-vous en partant."
+  - q: "Comment se déplacer seule à Skikda ?"
+    a: "De jour, avec un taxi recommandé plutôt qu'un taxi arrêté dans la rue. Asseyez-vous à l'arrière, convenez du prix avant de partir et envoyez votre trajet à un proche."
   - q: "Quel type d'hébergement choisir pour un séjour en solo ?"
-    a: "Un logement dans un quartier habité, avec une porte qui ferme à clé et un interlocuteur joignable, plutôt qu'un hébergement isolé, apporte une tranquillité d'esprit appréciable pour une voyageuse seule. La possibilité d'échanger directement avec l'équipe de la résidence avant et pendant le séjour, par WhatsApp par exemple, ajoute un niveau de réassurance supplémentaire."
-  - q: "Les Algériens sont-ils accueillants envers les voyageuses étrangères ou de la diaspora ?"
-    a: "Les retours de voyageuses évoquent le plus souvent un accueil chaleureux et une curiosité bienveillante, en particulier envers les visiteuses de la diaspora qui reviennent découvrir ou redécouvrir la région. Comme partout, la politesse et l'ouverture facilitent des échanges agréables avec les commerçants, voisins et hébergeurs locaux."
+    a: "Un logement dont le propriétaire répond clairement à vos questions : fermeture de l'entrée, clés, étage, stationnement. À la résidence, le studio de 23 m² convient à une personne."
+  - q: "Y a-t-il une réception à la Résidence Oasis ?"
+    a: "Non. Le propriétaire répond par téléphone, WhatsApp ou Telegram. En cas d'urgence, appelez la police au 17 ou la protection civile au 14."
   - q: "Existe-t-il des lieux à éviter en tant que femme seule à Skikda ?"
-    a: "Comme dans toute ville, certains quartiers moins touristiques ou mal éclairés méritent davantage de prudence après la tombée de la nuit. Se renseigner localement auprès de son hébergeur sur les zones à privilégier ou à éviter, en particulier pour un premier séjour, reste le réflexe le plus utile plutôt que de se fier uniquement à des impressions générales."
+    a: "Nous n'avons pas de liste vérifiée. Évitez les endroits isolés ou mal éclairés après la tombée de la nuit, et demandez au propriétaire, par la page contact, un conseil sur les environs de la résidence."
 ---
 
-<p><strong>Oui, Skikda est globalement accessible aux femmes voyageant seules</strong>, qu'il s'agisse d'une touriste étrangère ou d'une visiteuse de la diaspora revenant découvrir la région. L'ambiance reste paisible et familiale, en particulier dans les zones balnéaires comme Filfila, et de nombreuses voyageuses en témoignent sans avoir rencontré de difficulté particulière. Les précautions à prendre restent celles d'usage pour tout séjour en solo dans une ville qui n'est pas la sienne : hébergement sécurisé, prudence après la tombée de la nuit et attention à son environnement.</p>
+<p><strong>Une femme peut voyager seule à Skikda</strong>, avec des précautions à prévoir avant le départ. Le gouvernement du Canada signale que les femmes seules peuvent subir du harcèlement en Algérie, et conseille une tenue sobre et des déplacements de jour. Voici ces conseils, puis ce qu'il faut demander sur le logement avant de réserver à Filfila.</p>
 
-<p>Pour une voyageuse qui envisage un premier séjour seule en Algérie, la question revient naturellement avant de réserver, entre curiosité pour la région et prudence légitime face à une destination parfois mal connue. Cet article détaille l'ambiance générale à Skikda pour une femme seule, les codes vestimentaires et culturels à connaître, les questions de déplacement et d'hébergement, ainsi que les précautions pratiques pour un séjour serein du premier au dernier jour.</p>
+<p>Cet article ne donne ni statistique ni témoignage : nous n'en avons pas de vérifiés pour Skikda. Lisez aussi les conseils aux voyageurs de votre propre pays, mis à jour toute l'année.</p>
 
-<h2>L'ambiance générale pour une voyageuse seule à Skikda</h2>
+<h2>Ce que disent les conseils officiels</h2>
 
-<p>Skikda est une wilaya côtière à dominante résidentielle et touristique, où la vie de quartier reste tranquille et la présence familiale forte, particulièrement sur le littoral. Filfila, avec ses résidences meublées professionnelles et sa proximité immédiate avec la mer, concentre une part importante des visiteurs en haute saison : familles, couples, mais aussi de plus en plus de voyageuses seules venues profiter du littoral hors des foules des grandes stations balnéaires.</p>
+<p>La page du gouvernement du Canada sur l'Algérie indique que les femmes seules peuvent être la cible de harcèlement et de propos déplacés, et que des agressions ont eu lieu. Elle recommande de s'habiller sobrement, d'éviter de marcher seule, de se déplacer de jour et de s'asseoir à l'arrière des taxis.</p>
 
-<h3>Ce que rapportent les voyageuses</h3>
+<h3>Ces conseils valent pour tout le pays</h3>
 
-<p>Les témoignages de femmes ayant voyagé seules à Skikda évoquent le plus souvent un accueil chaleureux, une curiosité bienveillante et peu de situations réellement inconfortables, à condition de garder les précautions habituelles de tout voyage en solo. La présence constante d'autres vacanciers et de familles sur les plages et le front de mer, en particulier en été, contribue à un sentiment de sécurité renforcé par rapport à un déplacement isolé.</p>
+<p>Ils ne décrivent pas Skikda ni Filfila en particulier. L'article sur la <a href="/fr/blog/securite-skikda-vacances">sécurité à Skikda en vacances</a> réunit les autres points à vérifier, comme les plages et la route.</p>
 
-<h3>Une société encore marquée par des codes traditionnels</h3>
+<h3>Les numéros à enregistrer</h3>
 
-<p>L'Algérie reste une société où certains codes traditionnels influencent le regard porté sur une femme seule dans l'espace public, davantage que dans une grande capitale européenne. Cela se traduit surtout par une attention plus soutenue, parfois des questions curieuses de la part de commerçants ou voisins, rarement par une situation réellement problématique dans les zones touristiques et résidentielles comme Filfila.</p>
+<p>La police répond au 17, la gendarmerie au 1055, la protection civile au 14 ou au 1021. Enregistrez-les avant le départ, avec le numéro de votre ambassade ou de votre consulat.</p>
 
-<h2>Tenue vestimentaire et codes culturels à connaître</h2>
+<h2>Quelle tenue prévoir</h2>
 
-<p>Adapter sa tenue au contexte reste le moyen le plus simple de limiter les regards insistants sans renoncer à son confort. En dehors des zones de plage, une tenue simple et couvrante (pantalon ou jupe longue, épaules couvertes) se fond naturellement dans l'ambiance locale, notamment au centre-ville de Skikda ou dans les marchés.</p>
+<p>Selon la même source, une visiteuse étrangère n'est pas tenue de porter un voile, mais une tenue trop découverte est jugée déplacée. En ville, un pantalon ou une jupe longue et un haut qui couvre les épaules conviennent.</p>
 
-<h3>Sur la plage et dans les résidences balnéaires</h3>
+<h3>À la plage</h3>
 
-<p>Sur les plages fréquentées comme Stora, Filfila ou Larbi Ben M'hidi (ex-Jeanne d'Arc), une tenue de bain classique est tout à fait courante, en particulier dans les zones proches des résidences touristiques. L'ambiance y reste largement similaire à d'autres destinations balnéaires méditerranéennes, avec une diversité de tenues observée sans difficulté.</p>
+<p>Regardez ce que portent les autres baigneuses et choisissez ce qui vous met à l'aise. Près de la résidence, la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est publique et gratuite. Rusica Park et le Royal Tulip ont une plage privée avec entrée payante. La page <a href="/fr/attractions">plages autour de la résidence</a> compare les distances.</p>
 
-<h3>Quelques repères pratiques</h3>
-
-<ul>
-  <li>Prévoir une tenue couvrante légère à enfiler facilement en sortant de la plage ou de la résidence</li>
-  <li>Observer l'ambiance générale du lieu visité (marché, centre-ville, front de mer) pour ajuster sa tenue</li>
-  <li>Un foulard léger dans le sac peut s'avérer utile pour visiter certains lieux de culte, sans être une obligation générale</li>
-  <li>Rester naturelle plutôt que de sur-adapter sa tenue par excès de prudence : l'essentiel est le confort et le bon sens</li>
-</ul>
-
-<h2>Se déplacer seule à Skikda : transports et prudence</h2>
-
-<p>La marche en journée dans les zones fréquentées (front de mer, centre-ville, quartiers résidentiels de Filfila) ne pose généralement aucune difficulté particulière. La prudence s'impose davantage pour les trajets en soirée ou sur de plus longues distances.</p>
-
-<h3>Bonnes pratiques de déplacement</h3>
+<h3>Dans la valise</h3>
 
 <ul>
-  <li>Privilégier un taxi réservé via son hébergeur ou une application plutôt qu'un taxi hélé au hasard, surtout en soirée</li>
-  <li>Éviter les déplacements isolés tard le soir dans des zones peu fréquentées ou mal éclairées</li>
-  <li>Se renseigner auprès de son hébergeur sur les zones à privilégier pour la marche et celles à éviter</li>
-  <li>Garder son téléphone chargé et partager son itinéraire avec un proche pour les trajets plus longs, notamment vers Collo ou le cap Bougaroun</li>
-  <li>Louer un véhicule uniquement si l'on se sent à l'aise avec la conduite locale, ou privilégier un chauffeur recommandé pour les excursions</li>
+  <li>Un vêtement léger et couvrant à enfiler en quittant la plage</li>
+  <li>Un foulard, utile si vous visitez une mosquée</li>
+  <li>Des serviettes de plage : la résidence fournit seulement les draps et les serviettes de bain</li>
 </ul>
 
-<h2>Choisir un hébergement adapté à un séjour en solo</h2>
+<h2>Se déplacer seule</h2>
 
-<p>Le choix de l'hébergement pèse fortement sur le confort d'un séjour en solo. Un logement dans un quartier habité, avec une porte qui ferme à clé et un interlocuteur joignable, plutôt qu'un hébergement isolé ou difficile d'accès, apporte une tranquillité d'esprit particulièrement appréciable pour une voyageuse seule, surtout lors d'un premier séjour dans la région.</p>
+<p>Préparez vos trajets pour les faire de jour. La plage publique est à 700 m de la résidence, soit environ 10 minutes à pied. Le centre de Skikda est à 20 km, soit environ 25 minutes en voiture.</p>
+
+<h3>En taxi ou en voiture</h3>
+
+<ul>
+  <li>Prendre un taxi recommandé plutôt qu'un taxi arrêté dans la rue, et noter son numéro</li>
+  <li>S'asseoir à l'arrière et ne pas partager la course avec des inconnus</li>
+  <li>Convenir du prix avant le départ, et du retour si la course est longue</li>
+  <li>Envoyer son trajet à un proche et partir avec un téléphone chargé</li>
+  <li>Avant une longue route, comme Collo (85 km, 1 h 35), prévoir de rentrer avant la nuit</li>
+</ul>
+
+<h2>Choisir son logement</h2>
+
+<p>Posez vos questions avant de verser une avance, quel que soit le logement. Des réponses précises et écrites valent mieux qu'une promesse de sécurité dans une annonce.</p>
 
 <table>
   <thead>
-    <tr><th>Critère</th><th>Pourquoi c'est important pour une femme seule</th></tr>
+    <tr><th>À demander</th><th>À la Résidence Oasis</th></tr>
   </thead>
   <tbody>
-    <tr><td>Accès à l'immeuble</td><td>Demandez comment ferme l'entrée et qui a les clés avant de réserver</td></tr>
-    <tr><td>Stationnement devant le logement</td><td>Évite un trajet à pied exposé le soir depuis un parking éloigné</td></tr>
-    <tr><td>Contact direct avec l'hébergeur (WhatsApp)</td><td>Permet de poser des questions et signaler un besoin à tout moment</td></tr>
-    <tr><td>Emplacement dans une zone fréquentée</td><td>Renforce le sentiment de sécurité par la présence d'autres visiteurs</td></tr>
-    <tr><td>Cuisine équipée dans le logement</td><td>Réduit les sorties tardives pour se restaurer</td></tr>
+    <tr><td>Comment ferme l'entrée et qui a les clés</td><td>Demandez-le au propriétaire avant de réserver</td></tr>
+    <tr><td>À quel étage est le logement</td><td>Étages 1 à 3, sans ascenseur et sans rez-de-chaussée</td></tr>
+    <tr><td>Où garer la voiture</td><td>Gratuitement dans la rue en face, sans gardien</td></tr>
+    <tr><td>Qui répond pendant le séjour</td><td>Le propriétaire, par téléphone, WhatsApp ou Telegram ; pas de réception</td></tr>
+    <tr><td>Peut-on cuisiner sur place</td><td>Oui, chaque logement a une cuisine équipée</td></tr>
   </tbody>
 </table>
 
-<h2>Activités et lieux adaptés à une découverte en solo</h2>
+<h2>Idées de sorties de jour</h2>
 
-<p>Skikda et Filfila offrent plusieurs façons de profiter du séjour sans dépendre d'un groupe. Une promenade en journée sur le front de mer, une session farniente sur la plage, ou une visite du <a href="/fr/gallery">galerie photos de la résidence</a> pour préparer son séjour donnent un bon aperçu de ce qui rend la région accueillante pour une découverte tranquille.</p>
+<p>Commencez par des sorties courtes, près de la résidence, puis élargissez quand vous connaissez mieux les lieux.</p>
 
-<h3>Suggestions pour une journée en solo</h3>
+<h3>Trois distances utiles</h3>
 
 <ul>
-  <li>Une matinée plage suivie d'un déjeuner léger en terrasse dans une zone fréquentée</li>
-  <li>Une balade sur le front de mer de Stora en fin d'après-midi, moment où l'ambiance reste très animée et familiale</li>
-  <li>Une session farniente ou lecture sur la terrasse ou le balcon de son hébergement, sans obligation de sortir constamment</li>
-  <li>Une excursion organisée ou accompagnée pour les sites plus éloignés, plutôt qu'un trajet isolé en autonomie complète</li>
+  <li>La plage Larbi Ben M'hidi, à 700 m, à pied</li>
+  <li>Rusica Park, à 600 m à pied, avec une entrée payante</li>
+  <li>Le port de <a href="/fr/blog/plage-stora">Stora</a>, à 22 km, un peu moins de 30 minutes en voiture</li>
 </ul>
 
-<h2>Précautions pratiques au quotidien</h2>
+<h2>Précautions de chaque jour</h2>
 
-<p>Au-delà de la tenue et du déplacement, quelques réflexes simples renforcent le confort et la sécurité d'un séjour en solo, sans pour autant transformer le voyage en parcours anxiogène.</p>
+<p>Quelques habitudes aident à éviter les ennuis :</p>
 
 <ul>
-  <li>Garder une copie numérique de son passeport et de ses documents de voyage</li>
-  <li>Prévenir un proche de son itinéraire général et de la durée prévue du séjour</li>
-  <li>Éviter d'afficher des objets de valeur visibles dans les lieux publics</li>
-  <li>Rester attentive à son environnement dans les zones peu fréquentées, en particulier après la tombée de la nuit</li>
-  <li>Ne pas hésiter à demander de l'aide à un commerçant ou à son hébergeur en cas de doute ou d'inconfort</li>
+  <li>Garder une copie numérique du passeport et des documents de voyage</li>
+  <li>Dire à un proche où vous dormez et jusqu'à quelle date</li>
+  <li>Ne pas laisser d'objet de valeur en vue, ni sur la plage ni dans la voiture</li>
+  <li>Se baigner entre les postes de secours, pendant leurs heures d'ouverture</li>
+  <li>Entrer dans un commerce et demander de l'aide si quelqu'un vous suit ou insiste</li>
 </ul>
 
-<h2>La Résidence Oasis pour un séjour seule en toute tranquillité</h2>
+<h2>Séjourner seule à la Résidence Oasis</h2>
 
-<p>La Résidence Oasis, à 700 m de la mer à Filfila, se trouve dans un quartier résidentiel calme, avec un stationnement gratuit dans la rue, juste en face du bâtiment. L'équipe reste joignable directement avant et pendant le séjour via WhatsApp, ce qui facilite les questions pratiques et les demandes d'assistance à tout moment. Aucune caution n'est demandée à la réservation, et le règlement reste simple : acompte d'une nuit par virement, solde à l'arrivée en dinars ou en euros.</p>
+<p>La résidence compte sept appartements dans le quartier Jeanne d'Arc, à Filfila, à 700 m de la mer. Pour une personne, le <a href="/fr/apartments/studio-deluxe-1">studio</a> de 23 m² suffit : il est au premier étage et accueille jusqu'à 3 personnes. Tous les logements ont le Wi-Fi, une cuisine équipée et un lave-linge.</p>
 
-<p>Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent parfaitement à un séjour en solo, avec cuisine équipée pour limiter les sorties tardives et Wi-Fi haut débit pour rester connectée avec ses proches. Pour visualiser le cadre avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret de l'ambiance calme et résidentielle du lieu.</p>
+<p>La réservation se fait par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>. Une nuit versée d'avance par virement CCP confirme les dates. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution. L'arrivée se fait à partir de 14h. Si vous arrivez le soir, convenez de l'heure avec le propriétaire avant de prendre la route.</p>
 
-<h2>Erreurs fréquentes à éviter</h2>
+<h2>Erreurs à éviter</h2>
 
 <ul>
-  <li>Réserver un hébergement isolé, difficile d'accès ou sans contact direct possible avec l'hébergeur</li>
-  <li>Se déplacer seule tard le soir dans des zones peu fréquentées sans s'être renseignée au préalable</li>
-  <li>Négliger de prévenir un proche de son itinéraire, en particulier pour les excursions plus longues</li>
-  <li>Sur-adapter sa tenue par excès de prudence, au point de perdre en confort sans réel bénéfice de sécurité</li>
-  <li>Hésiter à demander de l'aide localement par crainte de déranger, alors que l'accueil reste généralement chaleureux</li>
+  <li>Verser une avance sans avoir parlé à la personne qui loue</li>
+  <li>Arriver de nuit sans avoir convenu de l'heure et du trajet</li>
+  <li>Partir en excursion sans prévenir personne</li>
+  <li>Se fier à un article ou à un avis isolé, y compris celui-ci, sans lire les conseils officiels à jour</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda reste une destination accessible pour une femme voyageant seule</strong>, à condition d'appliquer les précautions de bon sens valables pour tout séjour en solo : hébergement sécurisé, prudence dans les déplacements en soirée, tenue adaptée au contexte et attention habituelle à son environnement. Filfila, avec son ambiance familiale et son quartier résidentiel à 700 m de la mer, offre un cadre particulièrement rassurant pour une première expérience de voyage en solo dans la région. Pour préparer sereinement son séjour, la <a href="/fr/contact">page contact et plan d'accès</a> permet d'échanger directement avec l'équipe avant la réservation, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des questions pratiques du séjour.</p>
+<p><strong>Voyager seule à Skikda</strong> se prépare : tenue sobre en ville, trajets de jour, taxi recommandé, proche prévenu et logement choisi après des réponses précises. La <a href="/fr/gallery">galerie photos</a> montre les appartements, et le propriétaire répond à vos questions avant la réservation.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Skikda est-elle accessible aux femmes voyageant seules ?</h3>
-<p class="p2">Oui, de nombreuses femmes visitent Skikda seules sans difficulté particulière, en gardant les <strong>précautions usuelles</strong> pour tout voyage dans une ville qui n'est pas la sienne. L'ambiance reste globalement paisible et familiale, notamment à Filfila, où la présence constante d'autres vacanciers renforce le sentiment de sécurité.</p>
+<p class="p2">Oui, avec des précautions. Le gouvernement du Canada signale un <strong>risque de harcèlement</strong> pour les femmes seules en Algérie. Il conseille une tenue sobre, des déplacements de jour et d'éviter de marcher seule.</p>
 
 <h3 class="p1">Quelle tenue vestimentaire adopter en tant que femme seule à Skikda ?</h3>
-<p class="p2">Une tenue simple et couvrante en dehors de la plage reste le choix le plus confortable : pantalon ou jupe longue, haut aux épaules couvertes. Sur la plage et dans les résidences balnéaires, une <strong>tenue de bain classique</strong> est tout à fait courante.</p>
+<p class="p2">En ville, un pantalon ou une jupe longue et un haut qui couvre les épaules. Le voile n'est pas attendu d'une visiteuse étrangère. À la plage, choisissez une <strong>tenue de bain</strong> qui vous met à l'aise et couvrez-vous en partant.</p>
 
-<h3 class="p1">Comment se déplacer seule à Skikda en toute tranquillité ?</h3>
-<p class="p2">La marche en journée dans les zones fréquentées reste sans souci particulier. Pour les trajets en soirée, privilégier un <strong>taxi réservé</strong> via son hébergeur plutôt qu'un taxi hélé au hasard, et éviter les déplacements isolés tard le soir.</p>
+<h3 class="p1">Comment se déplacer seule à Skikda ?</h3>
+<p class="p2">De jour, avec un <strong>taxi recommandé</strong> plutôt qu'un taxi arrêté dans la rue. Asseyez-vous à l'arrière, convenez du prix avant de partir et envoyez votre trajet à un proche.</p>
 
 <h3 class="p1">Quel type d'hébergement choisir pour un séjour en solo ?</h3>
-<p class="p2">Un <strong>logement dans un quartier habité</strong>, avec un interlocuteur joignable, plutôt qu'un hébergement isolé, apporte une tranquillité d'esprit appréciable. Voir les <a href="/fr/apartments">studios et F2/F3 disponibles</a> pour un exemple de cadre adapté.</p>
+<p class="p2">Un logement dont le propriétaire répond clairement à vos questions : fermeture de l'entrée, clés, étage, stationnement. À la résidence, le <a href="/fr/apartments/studio-deluxe-1">studio</a> de 23 m² convient à une personne.</p>
 
-<h3 class="p1">Les Algériens sont-ils accueillants envers les voyageuses étrangères ou de la diaspora ?</h3>
-<p class="p2">Les retours de voyageuses évoquent le plus souvent un <strong>accueil chaleureux</strong> et une curiosité bienveillante, en particulier envers les visiteuses de la diaspora. La politesse et l'ouverture facilitent des échanges agréables avec les commerçants et hébergeurs locaux.</p>
+<h3 class="p1">Y a-t-il une réception à la Résidence Oasis ?</h3>
+<p class="p2">Non. Le propriétaire répond par <strong>téléphone, WhatsApp ou Telegram</strong>. En cas d'urgence, appelez la police au 17 ou la protection civile au 14.</p>
 
 <h3 class="p1">Existe-t-il des lieux à éviter en tant que femme seule à Skikda ?</h3>
-<p class="p2">Comme dans toute ville, certains quartiers moins touristiques ou mal éclairés méritent davantage de prudence après la tombée de la nuit. Se renseigner localement auprès de son hébergeur via la <a href="/fr/contact">page contact et plan d'accès</a> reste le réflexe le plus utile.</p>
+<p class="p2">Nous n'avons pas de liste vérifiée. Évitez les endroits isolés ou mal éclairés après la tombée de la nuit, et demandez au propriétaire, par la <a href="/fr/contact">page contact</a>, un conseil sur les environs de la résidence.</p>

@@ -13,7 +13,6 @@ keywords:
   - numéro urgence algérie
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les numéros d'urgence à connaître à Skikda ?"
     a: "Trois services nationaux couvrent l'essentiel des situations d'urgence sur tout le territoire algérien, y compris à Skikda et Filfila : la police au 17, la protection civile (incendie, secours médicaux, accidents) au 14 ou au 1021, et la gendarmerie nationale au 1055. Ces numéros sont gratuits et accessibles depuis un mobile ou une ligne fixe, jour et nuit. En mer, les garde-côtes répondent au 1054."

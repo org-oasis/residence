@@ -1,10 +1,10 @@
 ---
 title: "What to Pack for a Stay in Skikda?"
-description: "Packing for Skikda: seasonal clothing, electrical adapter, beach gear, documents, and what's already provided at Oasis Residence in Filfila."
+description: "Packing for Skikda: seasonal clothing, electrical adapter, beach gear, documents, and what's already provided at Résidence Oasis in Filfila."
 heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What should you pack for a stay in Skikda?"
-    a: "The essentials fall into four groups: light clothing and swimwear for the bathing season that runs from June to November, a beach kit, travel documents, and an electrical adapter if coming from a country outside the European zone. Oasis Residence apartments, 700 m from the sea, already provide air conditioning, an equipped kitchen and bed and bath linen, which noticeably lightens the suitcase."
+    a: "The essentials fall into four groups: light clothing and swimwear for the bathing season that runs from June to November, a beach kit, travel documents, and an electrical adapter if coming from a country outside the European zone. Résidence Oasis apartments, 700 m from the sea, already provide air conditioning, an equipped kitchen and bed and bath linen, which noticeably lightens the suitcase."
   - q: "Do you need an electrical adapter for Skikda?"
     a: "It depends on your country of departure. Algeria uses type C/E sockets identical to those in France, Belgium or most of continental Europe, with 230-volt power. A traveller coming from the United Kingdom, the United States or Canada should bring a suitable adapter, and possibly a voltage converter for certain small appliances."
   - q: "What clothes should you bring for summer in Skikda?"
@@ -13,11 +13,11 @@ faq:
     a: "A personal beach towel, a foldable parasol and water shoes remain useful to pack, since this gear is not systematically provided in the apartment. Sun loungers or pedal boats can still be rented on the spot from independent operators for travellers who prefer not to carry extra equipment."
   - q: "What documents should you pack for Skikda?"
     a: "Standard identity and travel documents (ID card or passport depending on nationality, tickets, proof of booking) should stay in carry-on luggage. Our article on the documents needed for a stay in Skikda details the full checklist to review before departure."
-  - q: "What equipment is already provided in Oasis Residence apartments?"
+  - q: "What equipment is already provided in Résidence Oasis apartments?"
     a: "Reversible air conditioning, an equipped kitchen, high-speed Wi-Fi, a refrigerator, a washing machine and household linen are all included in every apartment, from the studio to the F3 with terrace. There is no need to pack bath towels, sheets or small kitchen appliances for a stay in Filfila."
 ---
 
-<p>Packing a <strong>suitcase for Skikda</strong> comes down to four priorities: clothing suited to the bathing season that runs from June to November, a beach kit, travel documents, and an electrical adapter depending on the country of departure. Oasis Residence, 700 m from the sea in the Jeanne d'Arc district of Filfila, already provides air conditioning, an equipped kitchen and household linen, which greatly simplifies what needs to go in the bag.</p>
+<p>Packing a <strong>suitcase for Skikda</strong> comes down to four priorities: clothing suited to the bathing season that runs from June to November, a beach kit, travel documents, and an electrical adapter depending on the country of departure. Résidence Oasis, 700 m from the sea in the Jeanne d'Arc district of Filfila, already provides air conditioning, an equipped kitchen and household linen, which greatly simplifies what needs to go in the bag.</p>
 
 <p>Between the heat of summer, the more frequent rain of the mild Mediterranean winter, and the different habits of a European traveller, a diaspora member, or a visitor from outside the eurozone, the packing question comes up constantly when preparing a stay in Skikda. This article details what actually needs to be packed by season, what is already provided in the residence's apartments, and the common mistakes that needlessly weigh down a bag.</p>
 
@@ -55,7 +55,7 @@ faq:
 
 <h2>What's already provided in the apartments, so no need to pack it</h2>
 
-<p>One of the main advantages of a stay at Oasis Residence is the level of equipment already present in every apartment, from the studio to the F3 with terrace. This avoids loading the suitcase with bulky or heavy gear.</p>
+<p>One of the main advantages of a stay at Résidence Oasis is the level of equipment already present in every apartment, from the studio to the F3 with terrace. This avoids loading the suitcase with bulky or heavy gear.</p>
 
 <ul>
   <li>Reversible air conditioning in every apartment, detailed in <a href="/en/blog/climatisation-location-skikda">our article on air conditioning in Skikda rentals</a></li>
@@ -69,7 +69,7 @@ faq:
 
 <h2>The beach and sea kit</h2>
 
-<p>Oasis Residence sits just <strong>700 m from the sea</strong>, which makes daily trips to the beach common for most stays. A few simple accessories are worth a spot in the suitcase, even if they aren't strictly necessary:</p>
+<p>Résidence Oasis sits just <strong>700 m from the sea</strong>, which makes daily trips to the beach common for most stays. A few simple accessories are worth a spot in the suitcase, even if they aren't strictly necessary:</p>
 
 <ul>
   <li>A personal beach towel for each traveller</li>
@@ -116,11 +116,11 @@ faq:
 
 <h2>Where to stay once the suitcase is packed</h2>
 
-<p>Once the bag is ready, all that remains is confirming accommodation for the stay. <a href="/en/apartments">Our beachfront apartments</a> cover every group size, from the studio to the F3 with private terrace, all located 700 m from the sea in the Jeanne d'Arc district of Filfila. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance payable on arrival in dinars or euros, no deposit required. A 10% discount applies automatically from 7 nights onward, allowing for an extended stay without stretching the overall budget.</p>
+<p>Once the bag is ready, all that remains is confirming accommodation for the stay. <a href="/en/apartments">Our apartments in Filfila</a> cover every group size, from the studio to the F3 with private terrace, all located 700 m from the sea in the Jeanne d'Arc district of Filfila. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance payable on arrival in dinars or euros, no deposit required. A 10% discount applies automatically from 7 nights onward, allowing for an extended stay without stretching the overall budget.</p>
 
 <h2>Conclusion</h2>
 
-<p>Packing a <strong>suitcase for Skikda</strong> mostly means anticipating the season of the stay: light clothing and swimwear from June to November, warmer layers the rest of the year, an electrical adapter depending on the country of departure, and the usual travel documents. Oasis Residence apartments already provide air conditioning, an equipped kitchen, Wi-Fi and household linen, which noticeably lightens what needs to be packed. To round out the preparation, <a href="/en/gallery">the residence photo gallery</a> gives a preview of the apartments, and <a href="/en/blog">more tips on the blog</a> cover budget, documents and local activities.</p>
+<p>Packing a <strong>suitcase for Skikda</strong> mostly means anticipating the season of the stay: light clothing and swimwear from June to November, warmer layers the rest of the year, an electrical adapter depending on the country of departure, and the usual travel documents. Résidence Oasis apartments already provide air conditioning, an equipped kitchen, Wi-Fi and household linen, which noticeably lightens what needs to be packed. To round out the preparation, <a href="/en/gallery">the residence photo gallery</a> gives a preview of the apartments, and <a href="/en/blog">more tips on the blog</a> cover budget, documents and local activities.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -139,5 +139,5 @@ faq:
 <h3 class="p1">What documents should you pack for Skikda?</h3>
 <p class="p2">Standard identity and travel documents should stay in <strong>carry-on luggage</strong>. See <a href="/en/blog/documents-necessaires-sejour-skikda">our article on the documents needed</a> for the full checklist.</p>
 
-<h3 class="p1">What equipment is already provided in Oasis Residence apartments?</h3>
-<p class="p2">Air conditioning, an equipped kitchen, <strong>high-speed Wi-Fi</strong>, a refrigerator, a washing machine and household linen are included in every apartment. See <a href="/en/apartments">our beachfront apartments</a> to compare formats.</p>
+<h3 class="p1">What equipment is already provided in Résidence Oasis apartments?</h3>
+<p class="p2">Air conditioning, an equipped kitchen, <strong>high-speed Wi-Fi</strong>, a refrigerator, a washing machine and household linen are included in every apartment. See <a href="/en/apartments">our apartments in Filfila</a> to compare formats.</p>

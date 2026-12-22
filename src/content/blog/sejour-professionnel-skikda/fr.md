@@ -13,7 +13,6 @@ keywords:
   - télétravail skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda convient-elle à un séjour professionnel ou une mission de travail ?"
     a: "Oui. Skikda est une wilaya portuaire et industrielle de l'est algérien qui génère un flux régulier de déplacements professionnels. La Résidence Oasis à Filfila, à 20 km du centre-ville, propose 7 appartements meublés avec Wi-Fi haut débit et cuisine équipée, avec une remise de 10 % à partir de 7 nuits pour les missions prolongées."

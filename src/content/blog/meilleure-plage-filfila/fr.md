@@ -13,7 +13,6 @@ keywords:
   - baignade filfila
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la meilleure plage à Filfila ?"
     a: "La plage Larbi Ben M'hidi, anciennement Jeanne d'Arc, reste la référence pour la plupart des visiteurs de Filfila : sable fin, eau généralement claire, accès facile et proximité immédiate des résidences meublées. C'est aussi la plage la mieux desservie et la plus fréquentée en haute saison, ce qui garantit une ambiance animée mais aussi plus de monde en juillet-août."
@@ -117,6 +116,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Il n'existe pas une seule <strong>meilleure plage à Filfila</strong> mais plusieurs bonnes options selon les priorités de chacun. Larbi Ben M'hidi reste le choix le plus pratique et le plus populaire pour sa proximité avec les hébergements, tandis que la Grande Plage et Stora offrent des alternatives pour varier l'ambiance. Depuis la Résidence Oasis, la première se rejoint à pied, les deux autres en voiture. Pour visualiser l'environnement et la distance réelle jusqu'au sable, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du voyage.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

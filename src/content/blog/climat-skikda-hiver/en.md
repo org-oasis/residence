@@ -10,7 +10,7 @@ faq:
   - q: "Is Skikda worth visiting outside the bathing season?"
     a: "Yes, for a different kind of traveller. Winter appeals to visitors seeking calm, year-round base rates and a wilaya without crowds: museums, souks, archaeological sites and Filfila forest can be visited without the heat or the July-August crowds. It simply is not the season for a beach-centred stay."
   - q: "What are the rates in Skikda in winter?"
-    a: "Winter applies the base rate, the most affordable of the year, since the seasonal grid only raises prices from June to the end of September. At Oasis Residence, this base rate starts from €{{TIER_STUDIO_EUR}} a night for a studio, €{{TIER_F2_EUR}} for an F2, up to €{{TIER_F3_EUR}} for an F3 with terrace. A 10% discount applies from 7 nights."
+    a: "Winter applies the base rate, the most affordable of the year, since the seasonal grid only raises prices from June to the end of September. At Résidence Oasis, this base rate starts from €{{TIER_STUDIO_EUR}} a night for a studio, €{{TIER_F2_EUR}} for an F2, up to €{{TIER_F3_EUR}} for an F3 with terrace. A 10% discount applies from 7 nights."
   - q: "What to do in Skikda in winter without swimming?"
     a: "The wilaya stays active off-season: hiking in Filfila forest, visiting the museum and archaeological sites in Skikda, exploring the souks and traditional markets, tasting local specialities and desserts, or a day trip to Constantine, about 90 km from Filfila. Winter suits a slower pace of discovery than summer."
   - q: "Is it better to visit Skikda in winter, autumn or spring?"
@@ -68,7 +68,7 @@ faq:
 
 <h2>Where to stay in Skikda in winter</h2>
 
-<p>Filfila remains a practical base year-round, off-season included. Oasis Residence is located <strong>700 m from the sea</strong>, in the Jeanne d'Arc district, with easy access to the area's amenities even when the beach is not the main purpose of the stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different needs, from a solo stay to an extended family, and the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> makes particular sense in winter, when cool evenings suit this kind of wellness equipment especially well.</p>
+<p>Filfila remains a practical base year-round, off-season included. Résidence Oasis is located <strong>700 m from the sea</strong>, in the Jeanne d'Arc district, with easy access to the area's amenities even when the beach is not the main purpose of the stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different needs, from a solo stay to an extended family, and the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> makes particular sense in winter, when cool evenings suit this kind of wellness equipment especially well.</p>
 
 <h3>Booking and terms</h3>
 
@@ -121,7 +121,7 @@ faq:
 <p class="p2">Yes, for a different kind of traveller: calm, <strong>base rates all year round</strong> and no crowds. Museums, souks, archaeological sites and Filfila forest can be visited without the heat or the July-August crowds.</p>
 
 <h3 class="p1">What are the rates in Skikda in winter?</h3>
-<p class="p2">Winter applies the <strong>base rate</strong>, the most affordable of the year. At Oasis Residence, it starts from €{{TIER_STUDIO_EUR}} a night for a studio, up to €{{TIER_F3_EUR}} for an F3 with terrace. A 10% discount applies from 7 nights. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
+<p class="p2">Winter applies the <strong>base rate</strong>, the most affordable of the year. At Résidence Oasis, it starts from €{{TIER_STUDIO_EUR}} a night for a studio, up to €{{TIER_F3_EUR}} for an F3 with terrace. A 10% discount applies from 7 nights. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
 
 <h3 class="p1">What to do in Skikda in winter without swimming?</h3>
 <p class="p2">Hiking in Filfila forest, visiting the museum and archaeological sites, exploring the souks, tasting local specialities, or a day trip to <strong>Constantine, about 90 km from Filfila</strong>. Winter suits a slower pace of discovery than summer.</p>

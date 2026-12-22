@@ -12,7 +12,7 @@ faq:
   - q: "Is there a charge to access the beach?"
     a: "Not for public beaches such as Larbi Ben M'hidi in Filfila: access is free. Renting a parasol or a parking space may be charged; ask for the price and the permit before settling in. Private hotel beaches charge for entry."
   - q: "How do I check a holiday rental before paying?"
-    a: "Ask for the exact address, phone, obtain a video of the property and compare the number with the one on the official website. Never pay for the whole stay in advance. At Oasis Residence, only one night is requested by CCP transfer, and the right numbers are on the contact page."
+    a: "Ask for the exact address, phone, obtain a video of the property and compare the number with the one on the official website. Never pay for the whole stay in advance. At Résidence Oasis, only one night is requested by CCP transfer, and the right numbers are on the contact page."
   - q: "What should I do in case of theft or fraud during the stay?"
     a: "Call the police on 17 in town or the gendarmerie on 1055 outside built-up areas, then file a complaint and ask for a copy of the document for the insurer. Keep messages, numbers and receipts. For a simple disagreement over a price, staying calm is generally enough."
 ---
@@ -83,7 +83,7 @@ faq:
   <li>Keep the advert, the messages and the transfer receipt</li>
 </ul>
 
-<h3>How Oasis Residence works</h3>
+<h3>How Résidence Oasis works</h3>
 
 <p>Bookings are made by WhatsApp, Telegram or phone. Only one night is requested in advance, by CCP transfer, and the rest is paid on arrival, with no security deposit. The numbers to use are those on the <a href="/en/contact">contact page</a>: if a message comes from another number, check before paying. Details are in the article on the <a href="/en/blog/acompte-reservation-virement-ccp">advance payment and CCP transfer</a>.</p>
 
@@ -110,7 +110,7 @@ faq:
 <p class="p2">Not for public beaches such as <strong>Larbi Ben M'hidi</strong> in Filfila: access is free. Renting a parasol or a parking space may be charged; ask for the price and the permit before settling in. Private hotel beaches charge for entry.</p>
 
 <h3 class="p1">How do I check a holiday rental before paying?</h3>
-<p class="p2">Ask for the exact address, phone, obtain a video of the property and compare the number with the one on the <strong>official website</strong>. Never pay for the whole stay in advance. At Oasis Residence, only one night is requested by CCP transfer, and the right numbers are on the contact page.</p>
+<p class="p2">Ask for the exact address, phone, obtain a video of the property and compare the number with the one on the <strong>official website</strong>. Never pay for the whole stay in advance. At Résidence Oasis, only one night is requested by CCP transfer, and the right numbers are on the contact page.</p>
 
 <h3 class="p1">What should I do in case of theft or fraud during the stay?</h3>
 <p class="p2">Call the police on <strong>17</strong> in town or the gendarmerie on <strong>1055</strong> outside built-up areas, then file a complaint and ask for a copy of the document for the insurer. Keep messages, numbers and receipts. For a simple disagreement over a price, staying calm is generally enough.</p>

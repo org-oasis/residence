@@ -13,7 +13,6 @@ keywords:
   - eid holiday skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you spend Eid in Skikda away from your immediate family?"
     a: "Yes, many diaspora families or people from other provinces choose Eid to reunite in Skikda, often in a rented apartment large enough for everyone. The festive atmosphere, with family visits and shared meals, works just as well in a vacation rental as at the family home, provided the accommodation is booked well ahead of time."

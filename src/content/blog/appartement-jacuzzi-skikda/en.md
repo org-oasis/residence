@@ -1,204 +1,120 @@
 ---
 title: "Is There an Apartment with Jacuzzi in Skikda? 2026 Guide"
-description: "Apartment with private jacuzzi in Skikda: actual supply in Filfila, equipment to check, indicative rates and common pre-booking mistakes."
+description: "A 44 m² F2 with a private jacuzzi and sauna in Filfila, for 4 guests: what it has, what it costs by period and what to ask before you book."
 heroAlt: "Private jacuzzi of F2 no. 3 at Résidence Oasis in Filfila, Skikda province"
 faq:
-  - q: "Does a true apartment with private jacuzzi exist in Skikda?"
-    a: "Yes, but supply remains scarce. The F2 Suite with jacuzzi and Norwegian sauna in Filfila is one of the few reliable options in the Skikda wilaya. It combines a two-person acrylic jacuzzi and a wooden sauna cabin, both in private use inside the apartment. Most other local listings point to whirlpool tubs or shared hotel spas."
-  - q: "What is the difference between a private jacuzzi and a whirlpool tub?"
-    a: "A private jacuzzi is a dedicated vessel with continuous filtration, heating and hydromassage jets configured by zone (back, lower back, feet). A whirlpool tub is a standard bathtub fitted with a few jets. The jacuzzi holds a stable temperature between 32 and 38 °C; the whirlpool tub empties after each use and does not heat water continuously."
-  - q: "How much does a night in an F2 with jacuzzi in Skikda cost?"
-    a: "From October to May, the base rate starts at €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA per night. It rises in steps in June and September and peaks in July and August. The F2 with jacuzzi page gives the price for each period."
-  - q: "Is the sauna really included in the rental?"
-    a: "Yes. The Norwegian sauna in the F2 Suite is in free use and included in the nightly rate. The wooden cabin seats two and heats up to about 75 °C. No surcharge applies to sauna or jacuzzi electricity consumption: energy, water and maintenance are all part of the advertised rate."
-  - q: "Is the jacuzzi F2 suitable for a family with children?"
-    a: "It suits a couple with one or two young children but is not optimal for a family of five or more. For a larger family trip, an F3 with private terrace is better sized. The jacuzzi basin requires constant parental supervision when children use it, and temperature should be lowered to 32 °C for them."
-  - q: "Do towels for the jacuzzi and sauna need to be brought?"
-    a: "No. Bath towels are provided on arrival, and extra towels for the jacuzzi and sauna can be provided on request. Linen is not changed during the stay: a washing machine is available. Only personal swimwear and, if needed, a non-slip mat for children should be brought."
-  - q: "Can the jacuzzi and sauna be used in winter?"
-    a: "Yes, and that is the season when they make the most sense. Skikda's mild, rainy Mediterranean climate in winter makes the jacuzzi-sauna combination particularly pleasant after a coastal walk. The jacuzzi reaches its set temperature in 45 to 60 minutes. The sauna rises to 75 °C in about 30 minutes."
-  - q: "Is a deposit required for an F2 with jacuzzi?"
-    a: "No. Oasis Residence requires no deposit, which is an exception on the premium segment in Skikda. Wellness equipment (jacuzzi, sauna) is covered by regular maintenance between stays. Deliberate damage would be billed at checkout, but no advance card hold is required at booking."
-  - q: "How to book the F2 with jacuzzi and sauna?"
-    a: "Three direct channels: WhatsApp, Telegram and phone confirm availability, negotiate long stays and issue a detailed quote. Direct booking avoids the 15 to 20 % commission applied by third-party platforms. The team replies within 24 business hours, usually much faster on instant messaging."
-  - q: "How far are the beaches from the jacuzzi F2?"
-    a: "The apartment is 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc), an 8 to 10-minute walk or 2 to 3 minutes by car. Parking is free in the street opposite the residence, which simplifies beach round-trips during the June-to-November bathing season."
+  - q: "Is there an apartment with a private jacuzzi in Skikda?"
+    a: "Yes. F2 No. 3 at Résidence Oasis, in Filfila, has a jacuzzi and a sauna inside the apartment. It measures 44 m², is on the first floor and sleeps 4 guests."
+  - q: "How much is a night in the F2 with jacuzzi in Skikda?"
+    a: "Outside high season, from October to May, a night is €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DZD. In July and August it is €{{SUMMER_F2JACUZZI_EUR}} / {{SUMMER_F2JACUZZI_DZD}} DZD. June and September are in between. The discount is 10% from 7 nights."
+  - q: "Are the jacuzzi and the sauna shared with other guests?"
+    a: "No. They are inside apartment No. 3 and only its occupants use them. The six other apartments at the residence do not have one."
+  - q: "Does the F2 with jacuzzi suit a family with children?"
+    a: "Yes, up to 4 guests at the base rate. A child must never be alone near the jacuzzi or the sauna. For a larger group, the F3 with terrace sleeps 8 guests."
+  - q: "Should I bring towels for the jacuzzi and the sauna?"
+    a: "Bath towels are provided on arrival and are not changed during the stay. Extra towels for the jacuzzi and the sauna are possible on request. There is a washing machine in the apartment."
+  - q: "Is a security deposit requested?"
+    a: "No, there is no security deposit. One night is paid in advance by CCP transfer to book, and the balance is paid on arrival, in dinars or euros."
 ---
 
-<p>Looking for an <strong>apartment with jacuzzi in Skikda</strong> seems straightforward from abroad, but local supply remains scarce and uneven. Most rentals on the Algerian coast offer standard equipment (Wi-Fi, air conditioning, fully fitted kitchen) without extending to a private jacuzzi, let alone an accompanying sauna. Filfila, a seaside resort in the Skikda wilaya, concentrates most of the high-end serviced residences, but finding a jacuzzi that is truly functional, well maintained and integrated into a private apartment requires knowing where to look.</p>
+<p>Yes, there is an <strong>apartment with a jacuzzi in Skikda</strong>: F2 No. 3 at Résidence Oasis in Filfila, 700 m from the beach. It measures 44 m², is on the first floor (one level up) and sleeps 4 guests. The jacuzzi and the sauna are inside the apartment, so only the people staying there use them.</p>
 
-<p>The term "jacuzzi" is sometimes used loosely to refer to a simple whirlpool bath or a shared hydromassage tub. For an English-speaking traveller, an expat or a Maghrebi diaspora visitor planning a couple's trip, the distinction matters: a real private jacuzzi transforms the stay, especially off-season when the weather limits long beach days. This article clarifies what is actually available in Skikda, which criteria to check before any booking, the rates to anticipate and the classic mistakes that separate marketing photos from on-site reality.</p>
+<p>This article says what the apartment contains, what it costs by period and what to ask before booking, here or elsewhere, when a listing mentions a jacuzzi.</p>
 
-<h2>The apartment-with-jacuzzi supply on the Skikda coast</h2>
+<h2>What the F2 with jacuzzi and sauna contains</h2>
 
-<p>Unlike the French Alps, the Var coast or Dubai, the <strong>apartment with jacuzzi in Algeria</strong> remains a niche category. Along the tourist axis running from central Skikda to Cap Bougaroun via Stora and Filfila, owners who invest in a properly maintained private jacuzzi can be counted on the fingers of one hand. Most listings mentioning the word "jacuzzi" actually point to an ageing whirlpool bath, a shared hot tub in a hotel complex or a simple multi-jet shower.</p>
-
-<h3>Filfila concentrates the serious offerings</h3>
-
-<p>Filfila, on the seafront, is the area where the most recent <strong>professional serviced residences</strong> are found. A handful of private apartments there offer a real integrated jacuzzi, often paired with a sauna or a sensory shower. The rest of the wilaya's rental stock is dominated by standard F2 units and studios without premium equipment.</p>
-
-<h3>Fake "jacuzzi" listings to rule out</h3>
-
-<p>Several signals help eliminate misleading listings at reading. A real jacuzzi requires dedicated plumbing, a filtration system and regular maintenance, therefore a visible presence in photos from different angles and a precise description of capacity, jets and heating.</p>
-
-<ul>
-  <li>Blurry photos or shots taken from a single angle of the "jacuzzi"</li>
-  <li>Vague "hydromassage bath" or "jacuzzi-style" wording</li>
-  <li>Equipment shared between several apartments or with communal access</li>
-  <li>No information on heating, jets or filtration</li>
-  <li>Unusually low rate compared with the Filfila premium F2 average</li>
-</ul>
-
-<h2>What defines a real F2 with private jacuzzi</h2>
-
-<p>An <strong>F2 with private jacuzzi</strong> worthy of the name combines several technical and practical requirements. The equipment is not limited to the basin: it includes dedicated space in the unit, volume ventilation, fixtures and fast heating.</p>
-
-<h3>Size, materials and jets</h3>
-
-<p>A two-person jacuzzi typically measures 150 to 180 cm long, sits on an acrylic or quartz shell and delivers between 20 and 40 hydromassage jets spread across the back, lower back and feet. The set temperature adjusts between 32 and 38 °C. Below that, the feel is disappointing; above that, the basin becomes uncomfortable for a prolonged session.</p>
-
-<h3>The Norwegian sauna as a complement</h3>
-
-<p>The <strong>Norwegian sauna</strong> as a complement to the jacuzzi remains extremely rare in Skikda. When offered, it is a light-wood cabin (spruce, aspen) heated between 70 and 90 °C, with an electric or stone-based stove. Properly sized, it seats two. The value at the seaside lies mainly in the hot-cold ritual: sauna then cool shower, efficient for relaxing muscles after a long coastal walk.</p>
-
-<h3>Essential ancillary equipment</h3>
-
-<p>A premium F2 with jacuzzi only makes sense if the rest of the unit matches the same level. Quiet air conditioning, new bedding, a separate bathroom, fully fitted kitchen and stable high-speed Wi-Fi form the minimum baseline.</p>
-
-<ul>
-  <li>Reversible air conditioning in the bedroom and living room</li>
-  <li>Fully fitted kitchen (hob, oven, fridge, coffee maker)</li>
-  <li>High-speed Wi-Fi at least 100 Mbps real</li>
-  <li>Washing machine and heated towel rail</li>
-  <li>Sheets and bath towels provided on arrival</li>
-  <li>TV and USB sockets near the bed</li>
-</ul>
-
-<h2>The F2 Suite Jacuzzi and Sauna at Oasis Residence in Filfila</h2>
-
-<p>Among the <strong>apartments with jacuzzi available in Skikda</strong>, the F2 Suite at Oasis Residence in Filfila stands out for its dual wellness setup. The unit combines a two-person acrylic jacuzzi and a Norwegian wooden-cabin sauna, both integrated into the suite's private area. For a full visual overview, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> is documented on its dedicated page.</p>
-
-<h3>Capacity and typical use</h3>
-
-<p>The format is calibrated for a couple or a small family (2 adults + up to 2 children). The main bedroom takes a double bed, the living room can serve as a spare bedroom with a convertible sofa. It is not the format suited to a large family; for 6 people or more, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is more appropriate.</p>
-
-<h3>Inclusions and reference rate</h3>
-
-<p>The base rate starts at <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night from October to May; it goes up from June to September. All standard utilities are included: water, electricity, high-speed Wi-Fi, air conditioning, fully fitted kitchen, free parking and maintenance. No deposit is required, lowering the financial barrier on arrival.</p>
+<p>It is the only one of the seven apartments at the residence with a jacuzzi and a sauna. The rest of the equipment is the same as in the other F2 units.</p>
 
 <table>
   <thead>
-    <tr><th>Equipment</th><th>Included</th><th>Remark</th></tr>
+    <tr><th>Item</th><th>F2 No. 3</th></tr>
   </thead>
   <tbody>
-    <tr><td>Private 2-person jacuzzi</td><td>Yes</td><td>Heating ~35 °C, hydromassage jets</td></tr>
-    <tr><td>Norwegian sauna</td><td>Yes</td><td>Wooden cabin, 2 people</td></tr>
-    <tr><td>Reversible air conditioning</td><td>Yes</td><td>Bedroom and living room</td></tr>
-    <tr><td>High-speed Wi-Fi</td><td>Yes</td><td>240 Mbps, included</td></tr>
-    <tr><td>Fully fitted kitchen</td><td>Yes</td><td>Hob, oven, fridge, coffee maker</td></tr>
-    <tr><td>Parking</td><td>Yes</td><td>Free, opposite the residence</td></tr>
-    <tr><td>Deposit</td><td>No</td><td>No deposit required</td></tr>
+    <tr><td>Size</td><td>44 m²</td></tr>
+    <tr><td>Floor</td><td>First floor, by the stairs, no lift</td></tr>
+    <tr><td>Base capacity</td><td>4 guests</td></tr>
+    <tr><td>Wellness</td><td>Jacuzzi and sauna, for the occupants only</td></tr>
+    <tr><td>Kitchen</td><td>Oven, stove, refrigerator, freezer</td></tr>
+    <tr><td>Comfort</td><td>Reversible air conditioning, Wi-Fi, television, washing machine</td></tr>
+    <tr><td>Linen</td><td>Bed sheets and bath towels provided on arrival</td></tr>
+    <tr><td>Parking</td><td>Free on the street, opposite, with no guard</td></tr>
   </tbody>
 </table>
 
-<h2>Seasonality and rate evolution</h2>
+<p>The <a href="/en/apartments/f2-jacuzzi-3">page of the F2 with private jacuzzi</a> shows the photos of the apartment and its calendar.</p>
 
-<p>As with any Skikda rental, the <strong>F2 with jacuzzi price</strong> varies by season. July and August concentrate demand, June and September have intermediate rates, October to May deliver the most affordable rates, with strictly identical equipment.</p>
+<h3>Towels</h3>
 
-<h3>Indicative F2 jacuzzi grid by period</h3>
+<p>Bed sheets and bath towels are provided once, on arrival, and are not changed during the stay. Extra towels for the jacuzzi and the sauna are possible on request. No bathrobe is promised: bring your own if you want one.</p>
 
-<table>
-  <thead>
-    <tr><th>Period</th><th>Indicative rate / night</th><th>Observation</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>July - August (high season)</td><td>Highest rate</td><td>Strong demand, book 6 weeks ahead</td></tr>
-    <tr><td>15 - 30 June and 1 - 15 September</td><td>Upper intermediate rate</td><td>Wider availability than in high summer</td></tr>
-    <tr><td>1 - 15 June and 15 - 30 September</td><td>Lower intermediate rate</td><td>Best quality-price-weather balance</td></tr>
-    <tr><td>October - May</td><td>From €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</td><td>Ideal for jacuzzi-sauna stay, off-crowd</td></tr>
-  </tbody>
-</table>
+<h2>What the F2 with jacuzzi costs</h2>
 
-<h3>What the rate actually covers</h3>
+<p>The price follows six periods. From October to May, outside high season, a night is €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DZD. In July and August it is €{{SUMMER_F2JACUZZI_EUR}} / {{SUMMER_F2JACUZZI_DZD}} DZD. Seven nights in July or August come to €{{SUMMER_WEEK_F2JACUZZI_EUR}} / {{SUMMER_WEEK_F2JACUZZI_DZD}} DZD, with the 10% discount that applies from 7 nights.</p>
 
-<p>The advertised rate is net of all utilities. No platform service fee applies if the booking goes through the residence's direct <a href="/en/contact">contact page and directions</a>, unlike third-party platforms that add 15 to 20 % commission on the final price.</p>
+<p>The table gives every rate of the year, so you can compare with the other formats.</p>
 
-<h2>Best practices before booking an apartment with jacuzzi</h2>
+{{SEASON_TABLE}}
 
-<p>A <strong>private jacuzzi in a rental</strong> is a sensitive cost line: at the base rate, a night starts at €{{TIER_F2JACUZZI_EUR}}, against €{{TIER_F2_EUR}} for a classic F2. Listings must therefore be verified before confirming a booking.</p>
+<p>This is the price of the apartment for 4 guests, not a price per person. Up to 2 extra people are possible, with a supplement agreed when you book. No security deposit is requested.</p>
+
+<h2>Who this format suits</h2>
 
 <ul>
-  <li>Ask for recent photos of the jacuzzi taken in operation (heated water, jets running)</li>
-  <li>Request the date of the last drain and last full cleaning</li>
-  <li>Check that the jacuzzi is truly private and inside the apartment, not on a landing or in a shared space</li>
-  <li>Confirm the reachable temperature and heating time in winter</li>
-  <li>Make sure the jacuzzi's electricity consumption is included in the rate</li>
-  <li>Ask whether towels and bathrobes are provided for jacuzzi-sauna use</li>
-  <li>Read reviews that specifically address the wellness equipment, not only general cleanliness</li>
+  <li><strong>A couple</strong>: the whole apartment is yours. The family booklet or the marriage certificate is requested on arrival.</li>
+  <li><strong>A small family</strong>: 4 guests at the base rate. A child must never be alone near the jacuzzi or the sauna.</li>
+  <li><strong>An autumn or winter stay</strong>: this is the period with the lowest rate, and the jacuzzi does not depend on the weather.</li>
+  <li><strong>A group of more than 6</strong>: this F2 is too small. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> sleeps 8 guests.</li>
 </ul>
 
-<h2>Common mistakes travellers make in Skikda</h2>
+<p>If the jacuzzi does not matter to you, a classic F2 has the same capacity and the same kitchen for a lower price. The article <a href="/en/blog/f2-classique-ou-jacuzzi-skikda">classic F2 or F2 with jacuzzi</a> compares the two.</p>
 
-<p>Several recurring mistakes weigh on stay quality in the jacuzzi segment. Identifying them early avoids disappointment on arrival and last-minute cancellation requests that are rarely accepted.</p>
+<h2>What to ask before booking a place with a jacuzzi</h2>
+
+<p>The word "jacuzzi" can mean a shared pool in a hotel, a bathtub with jets or a real jacuzzi in the apartment. These questions apply to every listing:</p>
 
 <ul>
-  <li>Relying only on the first photo of a listing without requesting additional shots</li>
-  <li>Confusing a hotel's shared spa with a private apartment jacuzzi</li>
-  <li>Ignoring reviews reporting a breakdown or lukewarm water</li>
-  <li>Not anticipating electricity consumption and its inclusion in the rate</li>
-  <li>Booking a jacuzzi F2 for 5 people expecting to house an entire family</li>
+  <li>Is the jacuzzi inside the apartment, or shared with other guests?</li>
+  <li>Can you see a recent photo or video of the jacuzzi running?</li>
+  <li>How long does the water take to heat, and to what temperature?</li>
+  <li>How many people can use it at the same time?</li>
+  <li>Is its use included in the price of the night?</li>
 </ul>
 
-<h2>Comparison: apartment with jacuzzi vs hotel with jacuzzi in Skikda</h2>
+<p>For F2 No. 3, ask the owner directly <a href="/en/contact">by phone, WhatsApp or Telegram</a>. The size of the jacuzzi and the heating time are not published on this site.</p>
 
-<p>In Skikda, a few hotels offer a jacuzzi but almost exclusively in a common area (shared spa space). The experience differs markedly from a <strong>private apartment jacuzzi</strong>, particularly regarding intimacy and access hours.</p>
+<h2>Using the jacuzzi and the sauna safely</h2>
 
-<table>
-  <thead>
-    <tr><th>Criterion</th><th>Hotel with shared spa</th><th>Apartment with private jacuzzi</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Privacy</td><td>Low, shared space</td><td>Full, private 24/7 use</td></tr>
-    <tr><td>Access hours</td><td>Imposed slots</td><td>Unrestricted</td></tr>
-    <tr><td>Off-session price</td><td>Included or surcharge</td><td>Included in nightly rate</td></tr>
-    <tr><td>Fully fitted kitchen</td><td>No</td><td>Yes</td></tr>
-    <tr><td>Suited to couples</td><td>Variable</td><td>Very well suited</td></tr>
-    <tr><td>Young family</td><td>Impractical</td><td>Full flexibility</td></tr>
-  </tbody>
-</table>
+<ul>
+  <li>Ask a doctor before the stay in case of pregnancy, heart disease or blood pressure problems</li>
+  <li>Stay with the children, without exception</li>
+  <li>Get out as soon as the heat bothers you, and drink water</li>
+  <li>Smoking is not allowed in the apartment, and quiet is requested from 22:00 to 7:00</li>
+</ul>
+
+<h2>Booking the F2 with jacuzzi</h2>
+
+<p>There is only one apartment of this kind: write as soon as you know your dates. You speak directly with the owner. One night is paid in advance by CCP transfer, and the balance is paid on arrival, in dinars or euros. Arrival is from 14:00 and departure before 12:00.</p>
 
 <h2>Conclusion</h2>
 
-<p>A real <strong>apartment with jacuzzi in Skikda</strong> exists but remains rare, concentrated mostly in Filfila within professional serviced residences. Criteria to verify before booking are the private nature of the equipment, the quality of any sauna, included utilities and the absence of a deposit. The F2 Suite with jacuzzi and Norwegian sauna at Oasis Residence illustrates a coherent format for a couple seeking a premium stay, complemented by immediate proximity to the beaches. To view other formats or compare with a classic F2, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/apartments">all residence accommodations</a> provide a full view of the offer, and <a href="/en/blog">more tips on the blog</a> cover budget, booking and local activities.</p>
+<p>F2 No. 3 at Résidence Oasis offers a private jacuzzi and sauna in an equipped apartment, ten minutes on foot from <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>. Its price depends mostly on the month you choose. To see the other formats, look at <a href="/en/apartments">the seven apartments</a> or the <a href="/en/gallery">photo gallery</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Does a true apartment with private jacuzzi exist in Skikda?</h3>
-<p class="p2">Yes, but supply remains scarce. The <strong>F2 Suite with jacuzzi and Norwegian sauna</strong> in Filfila is one of the few reliable options in the Skikda wilaya. It combines a two-person acrylic jacuzzi and a wooden sauna cabin, both in private use. See the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> for details.</p>
+<h3 class="p1">Is there an apartment with a private jacuzzi in Skikda?</h3>
+<p class="p2">Yes. <a href="/en/apartments/f2-jacuzzi-3">F2 No. 3 at Résidence Oasis</a>, in Filfila, has a <strong>jacuzzi and a sauna</strong> inside the apartment. It measures 44 m², is on the first floor and sleeps 4 guests.</p>
 
-<h3 class="p1">What is the difference between a private jacuzzi and a whirlpool tub?</h3>
-<p class="p2">A <strong>private jacuzzi</strong> is a dedicated vessel with continuous filtration, heating and hydromassage jets configured by zone (back, lower back, feet). A whirlpool tub is a standard bathtub fitted with a few jets. The jacuzzi holds a stable temperature between 32 and 38 °C; the whirlpool tub empties after each use and does not heat water continuously.</p>
+<h3 class="p1">How much is a night in the F2 with jacuzzi in Skikda?</h3>
+<p class="p2">Outside high season, from October to May, a night is <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DZD</strong>. In July and August it is <strong>€{{SUMMER_F2JACUZZI_EUR}} / {{SUMMER_F2JACUZZI_DZD}} DZD</strong>. June and September are in between. The discount is 10% from 7 nights.</p>
 
-<h3 class="p1">How much does a night in an F2 with jacuzzi in Skikda cost?</h3>
-<p class="p2">From October to May, the base rate starts at <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night. It rises in steps in June and September and peaks in July and August. The <a href="/en/apartments/f2-jacuzzi-3">F2 with jacuzzi page</a> gives the price for each period.</p>
+<h3 class="p1">Are the jacuzzi and the sauna shared with other guests?</h3>
+<p class="p2">No. They are <strong>inside apartment No. 3</strong> and only its occupants use them. The six other apartments at the residence do not have one.</p>
 
-<h3 class="p1">Is the sauna really included in the rental?</h3>
-<p class="p2">Yes. The <strong>Norwegian sauna</strong> in the F2 Suite is in free use and included in the nightly rate. The wooden cabin seats two. No surcharge applies to sauna or jacuzzi electricity consumption: everything is part of the advertised booking rate.</p>
+<h3 class="p1">Does the F2 with jacuzzi suit a family with children?</h3>
+<p class="p2">Yes, up to 4 guests at the base rate. <strong>A child must never be alone</strong> near the jacuzzi or the sauna. For a larger group, the F3 with terrace sleeps 8 guests.</p>
 
-<h3 class="p1">Is the jacuzzi F2 suitable for a family with children?</h3>
-<p class="p2">It suits a couple with one or two young children but is not optimal for a family of five or more. For a larger family trip, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is better sized. The <strong>jacuzzi basin requires constant parental supervision</strong> when children use it.</p>
+<h3 class="p1">Should I bring towels for the jacuzzi and the sauna?</h3>
+<p class="p2">Bath towels are provided on arrival and are not changed during the stay. Extra towels for the jacuzzi and the sauna are possible <strong>on request</strong>. There is a washing machine in the apartment.</p>
 
-<h3 class="p1">Do towels for the jacuzzi and sauna need to be brought?</h3>
-<p class="p2">No. Bath towels are provided on arrival, and extra towels for the jacuzzi and sauna can be provided on request. Linen is not changed during the stay: a washing machine is available. Only personal swimwear needs to be brought.</p>
-
-<h3 class="p1">Can the jacuzzi and sauna be used in winter?</h3>
-<p class="p2">Yes, and that is the season when they make the most sense. Skikda's <strong>mild, rainy Mediterranean climate</strong> in winter makes the jacuzzi-sauna combination particularly pleasant after a coastal walk. The jacuzzi reaches its set temperature in 45 to 60 minutes.</p>
-
-<h3 class="p1">Is a deposit required for an F2 with jacuzzi?</h3>
-<p class="p2">No. Oasis Residence requires <strong>no deposit</strong>, which is an exception on the premium segment in Skikda. Wellness equipment (jacuzzi, sauna) is covered by regular maintenance between stays. No advance card hold is required at booking.</p>
-
-<h3 class="p1">How to book the F2 with jacuzzi and sauna?</h3>
-<p class="p2">Three direct channels: the <a href="/en/contact">WhatsApp, Telegram and phone</a> confirm availability, negotiate long stays and issue a detailed quote. <strong>Direct booking avoids the 15 to 20 %</strong> commission applied by third-party platforms. The team replies within 24 business hours.</p>
-
-<h3 class="p1">How far are the beaches from the jacuzzi F2?</h3>
-<p class="p2">The apartment is <strong>700 m from Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), an 8 to 10-minute walk or 2 to 3 minutes by car. Parking is free in the street opposite the residence, which simplifies beach round-trips during the June-to-November bathing season.</p>
+<h3 class="p1">Is a security deposit requested?</h3>
+<p class="p2">No, there is <strong>no security deposit</strong>. One night is paid in advance by CCP transfer to book, and the balance is paid on arrival, in dinars or euros.</p>

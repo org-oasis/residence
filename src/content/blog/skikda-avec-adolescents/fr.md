@@ -13,7 +13,6 @@ keywords:
   - vie nocturne skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle une destination intéressante avec des adolescents ?"
     a: "Oui, à condition de sortir du seul programme plage. Skikda offre des activités nautiques encadrées (plongée, excursion en bateau), un parc aquatique à sensations à Filfila, un front de mer animé à Stora et plusieurs excursions à la journée (cap Bougaroun, Constantine, Collo) qui donnent du rythme à un séjour avec des 13-18 ans."

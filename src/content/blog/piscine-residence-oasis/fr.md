@@ -13,7 +13,6 @@ keywords:
   - alternative piscine skikda
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Résidence Oasis dispose-t-elle d'une piscine ?"
     a: "Non. Les 7 appartements de la Résidence Oasis n'incluent pas de piscine sur site. La résidence mise sur sa position à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila plutôt que sur un bassin commun, et un seul logement, le F2 avec jacuzzi et sauna privatifs, propose un équipement bien-être en intérieur."

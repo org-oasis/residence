@@ -13,7 +13,6 @@ keywords:
   - poisson grillé maison skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel, avec ses bassins et ses toboggans, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on vraiment cuisiner des plats algériens traditionnels dans un appartement de vacances à Skikda ?"
     a: "Oui. Les 7 appartements de la Résidence Oasis à Filfila disposent tous d'une cuisine équipée (plaque, four, réfrigérateur, ustensiles), suffisante pour préparer une chorba, un mhadjeb ou un poisson grillé. Seuls les plats nécessitant un matériel très spécifique, comme un couscoussier traditionnel en terre cuite, demandent parfois une adaptation avec les ustensiles fournis."

@@ -13,7 +13,6 @@ keywords:
   - plage pique-nique skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où pique-niquer en famille autour de Skikda ?"
     a: "Trois types de lieux se prêtent bien au pique-nique en famille : les plages de Filfila comme Larbi Ben M'hidi pour un pique-nique les pieds dans le sable, la forêt de Filfila pour l'ombre des arbres, uniquement hors saison des incendies, et les abords des sentiers de Stora - Carrière pour une pause après une petite marche. Le choix dépend surtout de la chaleur du jour et de l'âge des enfants."

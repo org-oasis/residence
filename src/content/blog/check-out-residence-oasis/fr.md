@@ -13,7 +13,6 @@ keywords:
   - quitter appartement filfila
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Comment se passe le départ d'un appartement de la Résidence Oasis ?"
     a: "Le check-out se limite à prévenir l'équipe de l'heure de départ, restituer les clés et faire un point rapide sur l'appartement. Aucun état des lieux formel n'est réalisé pièce par pièce, et aucune caution n'a été versée à l'arrivée, donc rien à récupérer ni à contester au moment de partir. La démarche prend quelques minutes pour les 7 appartements de la résidence, du studio au F3 avec terrasse."

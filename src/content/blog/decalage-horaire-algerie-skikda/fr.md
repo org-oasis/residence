@@ -13,7 +13,6 @@ keywords:
   - planifier séjour skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le décalage horaire entre l'Algérie et la France ?"
     a: "Il varie selon la saison. L'Algérie reste toute l'année à l'heure UTC+1, sans changement d'heure. La France applique l'heure d'été (UTC+2) de fin mars à fin octobre, ce qui crée 1 heure de décalage : la France est en avance sur l'Algérie durant cette période. En hiver, quand la France repasse à UTC+1, les deux pays sont à la même heure."

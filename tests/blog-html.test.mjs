@@ -1,6 +1,11 @@
 import { expect, test } from "bun:test";
-import { joinThousands, readingMinutes, renderBlogBody } from "../scripts/blog-html.mjs";
+import { applyPriceTokens, joinThousands, readingMinutes, renderBlogBody } from "../scripts/blog-html.mjs";
 import { parseBlogSource } from "../scripts/blog-frontmatter.mjs";
+import { eurFrom, peakRateDzd, rateDzd, SEASON_DISPLAY_ORDER } from "../src/data/pricing.ts";
+
+const TIER_KEYS = ["studio", "f2", "f2jacuzzi", "f3"];
+const plain = (html) => html.replaceAll("\u00a0", " ");
+const amount = (n) => plain(joinThousands(String(n).replace(/\B(?=(\d{3})+$)/g, " ")));
 
 test("only accepts a YAML frontmatter mapping and preserves the article body", () => {
   const valid = '\uFEFF---\r\ntitle: A guide\r\ndescription: "A trip to Filfila"\r\n---\r\n\r\n## Article\r\n';
@@ -21,6 +26,31 @@ test.each(["{{PRICING_TABLE}}", "<p>{{PRICING_TABLE}}</p>"])(
     expect(html).toMatch(/<\/table><\/div>\s*<p>After<\/p>/);
   },
 );
+
+test("the price table gives the lowest rate and the July and August rate of every format", () => {
+  const rows = plain(renderBlogBody("{{PRICING_TABLE}}", "fr")).match(/<tr><td>.*?<\/tr>/g);
+  expect(rows).toHaveLength(TIER_KEYS.length);
+  TIER_KEYS.forEach((tier, i) => {
+    const [low, high] = [rateDzd(tier, "base"), peakRateDzd(tier)];
+    expect(rows[i]).toContain(`<td>${amount(low)} DA (${eurFrom(low)} €)</td><td>${amount(high)} DA (${eurFrom(high)} €)</td>`);
+  });
+});
+
+test("the season table gives every rate of the year, in the three languages", () => {
+  for (const lang of ["fr", "en", "ar"]) {
+    const rows = plain(renderBlogBody("{{SEASON_TABLE}}", lang)).match(/<tr><td>.*?<\/tr>/g);
+    expect(rows).toHaveLength(SEASON_DISPLAY_ORDER.length);
+    SEASON_DISPLAY_ORDER.forEach((season, i) => {
+      for (const tier of TIER_KEYS) expect(rows[i]).toContain(`${amount(rateDzd(tier, season))} DA`);
+    });
+  }
+});
+
+test("summer tokens give the July and August rate, and seven nights with the discount", () => {
+  expect(plain(applyPriceTokens("{{SUMMER_F3_DZD}} DA, {{SUMMER_F3_EUR}} €"))).toBe("30 000 DA, 120 €");
+  expect(plain(applyPriceTokens("{{SUMMER_F2JACUZZI_DZD}} {{SUMMER_STUDIO_EUR}}"))).toBe("20 000 40");
+  expect(plain(applyPriceTokens("{{SUMMER_WEEK_F2_DZD}} DA, {{SUMMER_WEEK_F2_EUR}} €"))).toBe("75 600 DA, 302 €");
+});
 
 test("uses crawlable page URLs while preserving assets and link fragments", () => {
   const html = renderBlogBody(
@@ -75,4 +105,10 @@ test.each([
   ["a price held together by a no-break space", "13\u00a0000 ".repeat(200), 1],
 ])("rounds the reading time up at 200 words a minute: %s", (_case, text, minutes) => {
   expect(readingMinutes(text)).toBe(minutes);
+});
+
+test("the Arabic note on extra guests uses the dual, not a figure before a plural", () => {
+  const html = renderBlogBody("{{EXTRA_PERSON_NOTE}}", "ar");
+  expect(html).toContain("شخصين إضافيين");
+  expect(html).not.toContain("2 أشخاص");
 });

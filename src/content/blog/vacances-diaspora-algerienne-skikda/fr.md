@@ -13,7 +13,6 @@ keywords:
   - résidence oasis diaspora
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Faut-il absolument loger chez la famille pour des vacances au bled à Skikda ?"
     a: "Non, et de plus en plus de familles de la diaspora choisissent une formule mixte : quelques nuits chez les proches pour le lien familial, puis une partie du séjour dans un appartement indépendant à Filfila. Cela évite de surcharger une maison familiale déjà pleine en été et laisse à chacun un espace pour se reposer, sans renoncer aux retrouvailles."

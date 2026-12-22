@@ -1,5 +1,5 @@
 ---
-title: "Is Oasis Residence Good for a Romantic Getaway?"
+title: "Is Résidence Oasis Good for a Romantic Getaway?"
 description: "Romantic getaway in Skikda: the F2 with jacuzzi and sauna, other formats for couples, indicative rates and seaside activities in Filfila."
 datePublished: "2026-08-25"
 dateModified: "2026-08-25"
@@ -12,12 +12,11 @@ keywords:
   - couple trip algeria
   - oasis residence filfila couple
 heroImage: "/assets/3-F2/01.avif"
-heroAlt: "Private jacuzzi in the F2 Suite at Oasis Residence, ideal for a romantic getaway in Filfila"
-ogImage: "/og/og-apartments.png"
+heroAlt: "Private jacuzzi in the F2 Suite at Résidence Oasis, ideal for a romantic getaway in Filfila"
 faq:
-  - q: "Is Oasis Residence good for a romantic getaway?"
+  - q: "Is Résidence Oasis good for a romantic getaway?"
     a: "Yes. The residence is 700 m from the sea in Filfila and offers an F2 with private jacuzzi and Norwegian sauna, sized for 4 people but especially suited to a couple wanting an intimate space with wellness equipment included in the nightly rate."
-  - q: "Which apartment should a couple choose at Oasis Residence?"
+  - q: "Which apartment should a couple choose at Résidence Oasis?"
     a: "The F2 with jacuzzi and sauna is the most romantic-oriented choice thanks to its private wellness equipment. A studio or a classic F2 also suit a couple who prioritise proximity to the sea and a more accessible rate, without a jacuzzi or sauna."
   - q: "Is the jacuzzi really private or shared with other apartments?"
     a: "The jacuzzi and sauna in the F2 Suite are entirely private, built into the apartment's own space and reserved for its occupants for the whole stay, with no fixed time slot and no sharing with other guests of the residence."
@@ -29,9 +28,9 @@ faq:
     a: "Yes, since the F2 jacuzzi is a unique apartment in the residence, it books up earlier than the other formats in July-August. Reaching out by WhatsApp a few weeks ahead is recommended to secure the desired dates, especially for a specific weekend."
 ---
 
-<p><strong>Oasis Residence</strong> suits a romantic getaway well: the F2 with private jacuzzi and Norwegian sauna, sized for 4 people, offers an intimate space 700 m from the sea in Filfila, with wellness equipment included in the nightly rate and no deposit required on arrival. The other formats, studio or classic F2, also suit a couple who prioritise proximity to the beach at a more accessible rate.</p>
+<p><strong>Résidence Oasis</strong> suits a romantic getaway well: the F2 with private jacuzzi and Norwegian sauna, sized for 4 people, offers an intimate space 700 m from the sea in Filfila, with wellness equipment included in the nightly rate and no deposit required on arrival. The other formats, studio or classic F2, also suit a couple who prioritise proximity to the beach at a more accessible rate.</p>
 
-<p>For a couple planning a weekend or a week away in Skikda, the question goes beyond the jacuzzi: it also covers apartment size, seasonal rates, nearby activities, and the mistakes to avoid so a stay meant to be restful doesn't turn into a race against the clock. This article covers the options available at Oasis Residence for a couple's stay, how to choose between formats, and a romantic activity programme mostly doable without a car.</p>
+<p>For a couple planning a weekend or a week away in Skikda, the question goes beyond the jacuzzi: it also covers apartment size, seasonal rates, nearby activities, and the mistakes to avoid so a stay meant to be restful doesn't turn into a race against the clock. This article covers the options available at Résidence Oasis for a couple's stay, how to choose between formats, and a romantic activity programme mostly doable without a car.</p>
 
 <h2>Why Filfila for a romantic getaway</h2>
 
@@ -132,14 +131,14 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Oasis Residence suits a romantic getaway</strong> in Skikda well, mainly thanks to the F2 with private jacuzzi and Norwegian sauna, but also thanks to the general proximity of the sea and the calm of the Filfila district, whatever format is chosen. Between a beach 700 m away, a fresh fish dinner in Stora and a seaside sunset, the programme for a couple's stay comes together easily, mostly without a car. To view the available apartments, the <a href="/en/gallery">residence photo gallery</a> and the <a href="/en/apartments">available studios and F2/F3 units</a> give a full view of what's on offer, and the <a href="/en/contact">contact page and directions</a> allow the booking to be organised directly.</p>
+<p><strong>Résidence Oasis suits a romantic getaway</strong> in Skikda well, mainly thanks to the F2 with private jacuzzi and Norwegian sauna, but also thanks to the general proximity of the sea and the calm of the Filfila district, whatever format is chosen. Between a beach 700 m away, a fresh fish dinner in Stora and a seaside sunset, the programme for a couple's stay comes together easily, mostly without a car. To view the available apartments, the <a href="/en/gallery">residence photo gallery</a> and the <a href="/en/apartments">available studios and F2/F3 units</a> give a full view of what's on offer, and the <a href="/en/contact">contact page and directions</a> allow the booking to be organised directly.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Is Oasis Residence good for a romantic getaway?</h3>
+<h3 class="p1">Is Résidence Oasis good for a romantic getaway?</h3>
 <p class="p2">Yes. The residence is <strong>700 m from the sea</strong> in Filfila and offers an <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> and Norwegian sauna, sized for 4 people, especially suited to a couple.</p>
 
-<h3 class="p1">Which apartment should a couple choose at Oasis Residence?</h3>
+<h3 class="p1">Which apartment should a couple choose at Résidence Oasis?</h3>
 <p class="p2">The <strong>F2 with jacuzzi and sauna</strong> is the most romantic-oriented choice. A studio or a classic F2 also suit a couple who prioritise proximity to the sea at a more accessible rate.</p>
 
 <h3 class="p1">Is the jacuzzi really private or shared with other apartments?</h3>

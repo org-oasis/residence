@@ -1,12 +1,12 @@
 ---
-title: "How Does Check-Out Work at Oasis Residence?"
-description: "Leaving an apartment in Filfila: keys returned before noon, no deposit to reclaim. The full check-out process at Oasis Residence explained."
+title: "How Does Check-Out Work at Résidence Oasis?"
+description: "Leaving an apartment in Filfila: keys returned before noon, no deposit to reclaim. The full check-out process at Résidence Oasis explained."
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
-  - q: "How does check-out work at an apartment of Oasis Residence?"
+  - q: "How does check-out work at an apartment of Résidence Oasis?"
     a: "Check-out comes down to letting the team know the departure time, handing over the keys and doing a quick walk-through of the apartment. There is no room-by-room formal inspection, and no deposit was paid on arrival, so there is nothing to reclaim or dispute at departure. The whole process takes a few minutes across the residence's 7 apartments, from the studio to the F3 with terrace."
   - q: "Should guests worry about a deposit being withheld at departure?"
-    a: "No, since no deposit is ever requested at any stage of a stay at Oasis Residence, neither at booking nor on arrival. There is therefore no blocked amount that could be withheld over a disagreement about the apartment's condition. Only deliberate, significant damage would be billed separately, but that case remains rare and distinct from normal check-out."
+    a: "No, since no deposit is ever requested at any stage of a stay at Résidence Oasis, neither at booking nor on arrival. There is therefore no blocked amount that could be withheld over a disagreement about the apartment's condition. Only deliberate, significant damage would be billed separately, but that case remains rare and distinct from normal check-out."
   - q: "Is there a fixed check-out time?"
     a: "Yes. Check-out is before 12:00 PM (noon) and check-in is from 2:00 PM. Within that limit, the exact time is agreed by WhatsApp with the team, taking into account the planned journey, for example to Constantine airport or Annaba airport, each located roughly 100 km from Filfila."
   - q: "Can departure time be pushed back slightly on the last day?"
@@ -17,11 +17,11 @@ faq:
     a: "A summary of the stay (dates, apartment format, amount paid) can be requested directly on the WhatsApp conversation used for the booking, before or after departure. It is the same channel that handled the deposit and balance, which avoids opening a new file or looking for a different contact once back home."
 ---
 
-<p>Check-out from an apartment at <strong>Oasis Residence</strong> in Filfila comes down to one simple step: letting the team know the departure time and handing over the keys, with no formal inspection and no deposit to reclaim, across the residence's 7 apartments located 700 m from the sea.</p>
+<p>Check-out from an apartment at <strong>Résidence Oasis</strong> in Filfila comes down to one simple step: letting the team know the departure time and handing over the keys, with no formal inspection and no deposit to reclaim, across the residence's 7 apartments located 700 m from the sea.</p>
 
 <p>After a stay in Skikda, departure logistics often get little attention during planning, even though they shape the end of the stay and sometimes the start of a journey to one of the region's two airports. This article details exactly how check-out works, what is and isn't required, the timing options, and the practical points worth anticipating before leaving Filfila.</p>
 
-<h2>How check-out works at Oasis Residence</h2>
+<h2>How check-out works at Résidence Oasis</h2>
 
 <p><strong>Leaving an apartment in Filfila</strong> doesn't follow a heavy protocol. There is no form to sign and no room-by-room inspection like some rentals that require a detailed exit report. The residence's team favours a direct, quick exchange, consistent with the simplicity already applied to <a href="/en/blog/check-in-arrivee-residence-oasis">checking in to an apartment in Filfila</a>.</p>
 
@@ -35,7 +35,7 @@ faq:
 
 <h2>No deposit to reclaim at departure</h2>
 
-<p>Unlike much of the seasonal rental market, Oasis Residence asks for <strong>no deposit</strong> at any stage, neither at booking nor on arrival. This absence of a deposit naturally simplifies check-out: there is no amount to return, no possible dispute over a withheld sum, no waiting for a refund after departure.</p>
+<p>Unlike much of the seasonal rental market, Résidence Oasis asks for <strong>no deposit</strong> at any stage, neither at booking nor on arrival. This absence of a deposit naturally simplifies check-out: there is no amount to return, no possible dispute over a withheld sum, no waiting for a refund after departure.</p>
 
 <table>
   <thead>
@@ -55,7 +55,7 @@ faq:
 
 <h2>What time should be planned for departure?</h2>
 
-<p>At Oasis Residence, check-out is <strong>before 12:00 PM (noon)</strong> and check-in is from 2:00 PM. The interval is used to clean and prepare the apartment for the next guest. Within that limit, the exact time is agreed by WhatsApp with the team.</p>
+<p>At Résidence Oasis, check-out is <strong>before 12:00 PM (noon)</strong> and check-in is from 2:00 PM. The interval is used to clean and prepare the apartment for the next guest. Within that limit, the exact time is agreed by WhatsApp with the team.</p>
 
 <h3>An early departure to catch a flight</h3>
 
@@ -83,15 +83,15 @@ faq:
 
 <h2>Extending the stay instead of leaving</h2>
 
-<p>Some travellers realise at the last minute that they'd like to stay a few more nights. This is a different process from simply pushing back the departure time and depends on the apartment's availability for the extra period; how it works is detailed in the article on <a href="/en/blog/prolonger-sejour-residence-oasis">extending a stay at Oasis Residence</a>, worth reading before the last day rather than on the morning of departure.</p>
+<p>Some travellers realise at the last minute that they'd like to stay a few more nights. This is a different process from simply pushing back the departure time and depends on the apartment's availability for the extra period; how it works is detailed in the article on <a href="/en/blog/prolonger-sejour-residence-oasis">extending a stay at Résidence Oasis</a>, worth reading before the last day rather than on the morning of departure.</p>
 
 <h2>Check-out in an apartment vs. check-out at a hotel</h2>
 
-<p>How departure works at Oasis Residence differs sharply from a classic hotel, particularly regarding deposits and the exit inspection.</p>
+<p>How departure works at Résidence Oasis differs sharply from a classic hotel, particularly regarding deposits and the exit inspection.</p>
 
 <table>
   <thead>
-    <tr><th>Criteria</th><th>Classic hotel</th><th>Oasis Residence (apartment)</th></tr>
+    <tr><th>Criteria</th><th>Classic hotel</th><th>Résidence Oasis (apartment)</th></tr>
   </thead>
   <tbody>
     <tr><td>Departure time</td><td>Often fixed, in the morning</td><td>Before 12:00 PM (noon)</td></tr>
@@ -132,11 +132,11 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Checking out of an apartment at <strong>Oasis Residence in Filfila</strong> stays deliberately simple: no deposit to reclaim, no formal exit inspection, a departure before noon at a time agreed by WhatsApp. That means ending a stay in Skikda without unnecessary paperwork, whether before a flight from Constantine or Annaba or before hitting the road to another wilaya. For any question before the last day, the <a href="/en/contact">contact page and directions</a> remains the fastest starting point, and <a href="/en/blog">more tips on the blog</a> cover booking, budget and local activities.</p>
+<p>Checking out of an apartment at <strong>Résidence Oasis in Filfila</strong> stays deliberately simple: no deposit to reclaim, no formal exit inspection, a departure before noon at a time agreed by WhatsApp. That means ending a stay in Skikda without unnecessary paperwork, whether before a flight from Constantine or Annaba or before hitting the road to another wilaya. For any question before the last day, the <a href="/en/contact">contact page and directions</a> remains the fastest starting point, and <a href="/en/blog">more tips on the blog</a> cover booking, budget and local activities.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">How does check-out work at an apartment of Oasis Residence?</h3>
+<h3 class="p1">How does check-out work at an apartment of Résidence Oasis?</h3>
 <p class="p2">Check-out comes down to letting the team know the departure time, handing over the keys and doing a quick walk-through of the apartment. There is no room-by-room <strong>formal inspection</strong>, and no deposit was paid on arrival. The process takes a few minutes across the residence's 7 apartments.</p>
 
 <h3 class="p1">Should guests worry about a deposit being withheld at departure?</h3>
@@ -146,7 +146,7 @@ faq:
 <p class="p2">Yes. Check-out is <strong>before 12:00 PM (noon)</strong> and check-in is from 2:00 PM. Within that limit, the exact time is agreed by WhatsApp with the team, taking into account the planned journey, for example to Constantine or Annaba airport.</p>
 
 <h3 class="p1">Can departure time be pushed back slightly on the last day?</h3>
-<p class="p2">Only on request, at least 24 hours in advance, and if the apartment is free. Without the team's agreement, departure remains before 12:00 PM (noon). For a longer <strong>extension of the stay</strong>, see the article on <a href="/en/blog/prolonger-sejour-residence-oasis">extending a stay at Oasis Residence</a>.</p>
+<p class="p2">Only on request, at least 24 hours in advance, and if the apartment is free. Without the team's agreement, departure remains before 12:00 PM (noon). For a longer <strong>extension of the stay</strong>, see the article on <a href="/en/blog/prolonger-sejour-residence-oasis">extending a stay at Résidence Oasis</a>.</p>
 
 <h3 class="p1">What should be done with the apartment before leaving?</h3>
 <p class="p2">A minimum of tidying is enough: dishes clean or in the sink, bins taken out, windows closed and air conditioning turned off. Guests are not asked to <strong>remake the beds</strong> or wash the sheets, as this is handled by the housekeeping team.</p>

@@ -1,135 +1,121 @@
 ---
 title: "How to Visit Chetaïbi from Skikda? 2026 Guide"
-description: "Visiting Chetaïbi from Skikda: route from Filfila, coves and fishing harbour to discover, best season and tips for planning the trip."
+description: "Visiting Chetaïbi from Skikda: 53 km and about 1 hour from Filfila, in the wilaya of Annaba. Fishing port, beaches and what to check before you go."
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "How do you visit Chetaïbi from Skikda?"
-    a: "By car, heading east. From Skikda town centre, allow about 70 km and 1 h 20 of driving. From Filfila, which already lies east of the town, the trip drops to about 55 km, a little over an hour, without going back through Skikda. No direct, regular public transport line serves Chetaïbi, making a personal or rented vehicle practically essential."
-  - q: "How long does it take to get to Chetaïbi from Filfila?"
-    a: "Allow about 55 km and a little over an hour of driving from the Jeanne d'Arc district in Filfila, more with traffic or stops: these are secondary roads, winding towards the end. The trip suits a full day better than a half-day, since the round trip alone takes up a good part of the schedule."
-  - q: "What makes Chetaïbi different from Filfila's beaches?"
-    a: "Chetaïbi remains a fishing village with little mass-tourism development, with rocky coves and small sheltered bays rather than one long sandy beach. The atmosphere is more authentic and quieter than Filfila's family beaches, but tourist infrastructure (restaurants, equipment rental) is considerably less developed."
+    a: "By car, heading east. From Résidence Oasis in Filfila, allow 53 km and about 1 hour. Chetaïbi is in the wilaya of Annaba."
+  - q: "Is half a day enough for Chetaïbi?"
+    a: "The return trip alone takes about 2 hours from Filfila. Plan on a full day instead, and leave in the morning."
+  - q: "Which beaches can I see in Chetaïbi?"
+    a: "They include Chetaïbi beach, Les Sables d'Or, Oued Leghnem, La Fontaine Romaine, La Baie Ouest and Sidi Akkacha. Ask on the spot which ones are authorised for swimming."
   - q: "Can you swim in Chetaïbi?"
-    a: "Yes, in the sheltered coves, when the sea is calm; the water is pleasant from June to November along this whole coastline. In a cove, do not count on any rescue post, even less so in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. The water there is generally clearer than in busier beach areas, which attracts snorkelling enthusiasts, but it's best to bring your own gear, as on-site rental options remain limited."
+    a: "Only where it is authorised this year. The wali of Annaba sets the list every summer. Away from a rescue post, do not swim alone or in a rough sea. Emergency: 14 or 1021."
   - q: "Is Chetaïbi suitable for a family outing with young children?"
-    a: "It suits families with children already used to long car journeys better. For a shorter and simpler outing with young children, Stora, about 30 minutes from Filfila, or Filfila's own beaches remain more practical day-to-day options."
-  - q: "Can you combine Chetaïbi with another visit on the same day?"
-    a: "Yes, Chetaïbi combines well with a stop in Annaba, further east, for travellers with two days available. For a shorter outing, the Guerbès-Senhadja reserve, on the way, allows a nature break before or after the coves."
+    a: "It is possible, with about 1 hour of driving each way. For a shorter outing, Stora is 22 km away and Larbi Ben M'hidi beach is 700 m from the residence."
 ---
 
-<p>Visiting <strong>Chetaïbi from Skikda</strong> requires a car and a bit of planning: about 70 km and 1 h 20 of driving from the town centre, or 55 km and a little over an hour from Filfila, to reach this fishing village in Annaba province that has largely stayed off the mass-tourism map. No regular public transport line serves Chetaïbi directly, making a personal or rented vehicle the obligatory starting point for the trip.</p>
+<p>To visit <strong>Chetaïbi from Skikda</strong>, start from Filfila, east of the town: Résidence Oasis is 53 km from Chetaïbi, about 1 hour by car. Chetaïbi is a fishing port in the wilaya of Annaba, with several beaches. Check on the spot whether swimming is authorised and supervised before you go into the water.</p>
 
-<p>For a traveller based in Filfila who has already explored the family beaches and Stora harbour, Chetaïbi offers a different kind of outing: rocky coves, small sheltered bays and the atmosphere of a maritime village that has changed little. This article details the route from the residence, what there is to see and do on site, the best time to go, and how to plan the day without surprises.</p>
+<p>This guide gives the route, the beaches that are known by name, the points to check and the other outings you can make east of Filfila.</p>
 
-<h2>Where Chetaïbi sits relative to Skikda and Filfila</h2>
+<h2>Where Chetaïbi is</h2>
 
-<p>Chetaïbi is a coastal village in Annaba province, just past the eastern boundary of Skikda province. Collo and Cap Bougaroun lie west of Skikda, so this outing goes in the opposite direction. Filfila is itself east of the town, which shortens the drive by about fifteen kilometres.</p>
+<p>Chetaïbi is a coastal municipality in the <strong>wilaya of Annaba</strong>, next to that of Skikda. Collo and Cap Bougaroun are on the other side, west of Skikda: they are separate outings.</p>
 
-<h3>A fishing village off the main tourist routes</h3>
+<h3>A fishing port</h3>
 
-<p>The village still largely lives off fishing, with a small harbour and traditional boats rather than developed seaside infrastructure. The coves lining the coast around Chetaïbi are cut into a more rugged terrain than Filfila's, which limits road access to some of them and preserves their wild character.</p>
+<p>The municipality has a fishing port. During the French period it was called Herbillon.</p>
 
-<h3>Route from Filfila</h3>
+<h3>The distance from the residence</h3>
 
-<p>From the Jeanne d'Arc district, the route heads straight east, without going back through Skikda town centre. It follows provincial roads inland, then reaches the sea on the approach to Chetaïbi.</p>
+<p>From the Jeanne d'Arc district, allow <strong>53 km and about 1 hour</strong>, heading east. The return trip therefore takes about 2 hours, without stops.</p>
 
-<h2>How to get to Chetaïbi</h2>
+<h2>How to get there</h2>
 
-<p>A car remains the only practical way to reach Chetaïbi comfortably. No direct, regular public transport line connects Filfila or Skikda to the village, and any connections would considerably lengthen the trip without any guarantee of reliable timing.</p>
+<p>Plan on a car. We found no confirmed direct line between Filfila and Chetaïbi. If you have no vehicle, read the article about <a href="/en/blog/location-voiture-skikda">car hire in Skikda</a> or ask a taxi for the price of the day before you leave.</p>
 
-<h3>Via the provincial roads heading east</h3>
+<h3>Preparing the drive</h3>
 
-<p>The drive is about 55 km from Filfila and takes a little over an hour in good conditions. These are secondary roads, slower than a national road. The last few kilometres before Chetaïbi are winding and call for attentive driving. Loading the route in a navigation app before leaving avoids hesitation at junctions.</p>
+<p>Load the route on your phone before you leave, fill the tank and take water. The drive can take longer depending on traffic and stops.</p>
 
-<h3>Road conditions and time of year</h3>
+<h3>Choosing the time</h3>
 
-<p>In summer, traffic around Filfila and on the approach to Chetaïbi can noticeably lengthen the trip, particularly in late morning and late afternoon. Leaving early avoids most of this congestion and leaves more of the day to enjoy on site, with the coves and village particularly pleasant in morning light.</p>
+<p>Leave in the morning and plan to be back before dark. A full day leaves time to see the port, stop at a beach and have lunch.</p>
 
-<h2>What to see and do in Chetaïbi</h2>
+<h2>What to see in Chetaïbi</h2>
 
-<p>Chetaïbi's main appeal lies in its jagged coastline, very different from Filfila's continuous sandy beaches, and in the atmosphere of a village that still lives off the sea day to day.</p>
+<p>The port and the beaches are the two reasons to go. We have no verified list of restaurants or equipment rental: bring food and your own gear.</p>
 
-<h3>Coves and small sheltered bays</h3>
+<h3>The beaches</h3>
 
-<p>The rocky coves dotting the coast around Chetaïbi generally offer calmer, clearer water than busier beach areas, well suited to swimming and snorkelling in summer, when the sea is calm. In a cove, do not count on any rescue post, even less so in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Some are reachable only on foot from the nearest stopping points, which naturally limits crowds even in the height of summer.</p>
+<p>The beaches named for the municipality are Chetaïbi beach, Les Sables d'Or, Oued Leghnem, La Fontaine Romaine, La Baie Ouest and Sidi Akkacha. The wali of Annaba, not the wali of Skikda, decides every summer where swimming is authorised. Ask the town hall or civil protection, on 14 or 1021.</p>
 
-<h3>The fishing harbour and village</h3>
+<h3>The port</h3>
 
-<p>Chetaïbi's small harbour stays animated by the comings and goings of traditional fishing boats. Strolling along the quay, watching the boats come back in, or simply enjoying the village's calm is part of the experience, in a register more authentic and less tourist-oriented than Stora.</p>
+<p>Walk along the quay without getting in the way of the fishermen, and ask people before you take their picture.</p>
 
-<h3>Informal water activities</h3>
+<h3>Swimming without needless risk</h3>
 
-<p>Beyond swimming, the clear waters of the coves suit snorkelling well for travellers who bring their own gear. Local rental options remain limited, unlike Filfila where beach equipment is more readily available, which is reason enough to bring a mask and fins before setting off.</p>
+<p>The sea is warm enough from June to November. Away from a rescue post, never swim alone, in a rough sea, or with children in deep water. In an emergency, call 14 or 1021, and the coast guard on 1054.</p>
 
-<h2>A coastline preserved by its isolation</h2>
-
-<p>Chetaïbi's relative distance from the region's main tourist routes largely explains the still-preserved state of its coastline. The least accessible coves by car keep particularly clear water and little-disturbed coastal vegetation, a sharp contrast with Filfila's busiest areas in high summer. This isolation has a flip side, though: shops, tourist signage and emergency services are less present than in a developed seaside area, which is reason enough to set off with water, a full tank of fuel and, ideally, not to go alone outside peak visiting hours.</p>
-
-<h3>A destination that changes with the seasons</h3>
-
-<p>Like the rest of the region's coastline, Chetaïbi experiences a sharp contrast between summer, part of the bathing season running from June to November, and the rest of the year. Outside that period, the village returns to its usual fishing rhythm, with far fewer visitors but also near-deserted coves for travellers looking above all for calm rather than swimming.</p>
-
-<h2>Chetaïbi compared to other excursions from Filfila</h2>
+<h2>Chetaïbi and the other outings from Filfila</h2>
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Chetaïbi</th><th>Collo / Cap Bougaroun</th><th>Stora</th></tr>
+    <tr><th>Destination</th><th>Direction</th><th>Distance from the residence</th><th>Driving time</th></tr>
   </thead>
   <tbody>
-    <tr><td>Direction from Filfila</td><td>East, toward Annaba</td><td>West</td><td>Nearby, west of Skikda</td></tr>
-    <tr><td>Driving time</td><td>~1 h to 1 h 15</td><td>~1 h 35 to 2 h</td><td>~30 minutes</td></tr>
-    <tr><td>Atmosphere</td><td>Fishing village, coves</td><td>Wild coastline, lighthouse</td><td>Active fishing harbour, lively</td></tr>
-    <tr><td>Tourist infrastructure</td><td>Limited</td><td>Limited</td><td>More developed</td></tr>
-    <tr><td>Best for</td><td>Full day, calm</td><td>Full day, scenery</td><td>Half-day</td></tr>
+    <tr><td>Chetaïbi</td><td>East, wilaya of Annaba</td><td>53 km</td><td>1 h</td></tr>
+    <tr><td>Guerbès</td><td>East</td><td>23 km</td><td>30 min</td></tr>
+    <tr><td>Annaba</td><td>East</td><td>85 km</td><td>1 h 25</td></tr>
+    <tr><td>Stora</td><td>West, past Skikda</td><td>22 km</td><td>Just under 30 min</td></tr>
+    <tr><td>Collo</td><td>West</td><td>85 km</td><td>1 h 35</td></tr>
   </tbody>
 </table>
 
-<h2>Combining Chetaïbi with other stops to the east</h2>
+<h2>Going further east</h2>
 
-<p>Chetaïbi sits on the same axis as other possible trips east, letting travellers with time to spare string together several stops. The <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja reserve</a>, on the way, offers a nature and birdwatching break that complements the village's coves. For a two-day programme, a stop in <a href="/en/blog/annaba-depuis-skikda">Annaba</a>, about 65 km from Chetaïbi, rounds out the trip nicely. Travellers looking for other day-trip ideas from the residence can also check the article on <a href="/en/blog/excursion-une-journee-skikda">day excursions from Skikda</a>.</p>
+<p>The <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja</a> wetland is also east of Filfila and can make a separate outing. <a href="/en/blog/annaba-depuis-skikda">Annaba</a> deserves a day of its own. The article about <a href="/en/blog/excursion-une-journee-skikda">day trips from Skikda</a> compares the other ideas.</p>
 
-<h2>Common mistakes to avoid in Chetaïbi</h2>
+<h2>Mistakes to avoid</h2>
 
 <ul>
-  <li>Leaving late thinking the round trip can be done in half a day: the drive alone already takes more than two hours</li>
-  <li>Expecting restaurants and equipment rental as developed as in Filfila or Stora</li>
-  <li>Not bringing your own snorkelling gear, as local rental options remain limited</li>
-  <li>Underestimating how winding the last few kilometres of coastal road are</li>
-  <li>Planning this outing with very young children unused to long car journeys</li>
+  <li>Thinking that Chetaïbi is in the wilaya of Skikda: its list of authorised beaches depends on Annaba</li>
+  <li>Trying to see Chetaïbi and Collo on the same day: they are in opposite directions</li>
+  <li>Leaving without water, fuel or food</li>
+  <li>Swimming in an isolated place with nobody to call for help</li>
 </ul>
 
-<h2>Where to stay to explore Chetaïbi and the coast east of Skikda</h2>
+<h2>Where to stay</h2>
 
-<p>To plan a trip to Chetaïbi without giving up a comfortable beach stay the rest of the time, staying in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc district, so you can reach the beach day to day and head straight east on the day of the trip. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to extended families.</p>
+<p>Résidence Oasis is in Filfila, 700 m from the sea. You head east on the day of the trip and walk to the beach on the other days. The <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people. The table gives the lowest rate of the year, from October to May, and the July and August rate. June and September are in between: see the <a href="/en/blog/difference-prix-saison-residence-oasis">prices by season</a>.</p>
 
 {{PRICING_TABLE}}
 
 <p>{{EXTRA_PERSON_NOTE}}</p>
 
-<h3>Booking and practical terms</h3>
+<h3>Booking</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, making it easy to fit a day trip to Chetaïbi into a longer stay without stretching the budget. For questions before booking, the <a href="/en/contact">contact page and directions</a> brings together all direct channels.</p>
+<p>Booking is by <a href="/en/contact">phone, WhatsApp or Telegram</a>. One night paid in advance by CCP transfer confirms the dates. The balance is paid on arrival, in dinars or euros, with no security deposit. A 10 % discount applies from 7 nights.</p>
 
 <h2>Conclusion</h2>
 
-<p>Visiting <strong>Chetaïbi from Skikda</strong> requires a vehicle and a little over an hour of driving from Filfila (55 km), but rewards the effort with rocky coves, a still-authentic fishing village and a calmer atmosphere than the region's family beaches. A full day, without combining too ambitiously with other sites, remains the most comfortable approach for a first visit. To compare this trip with other possible excursions from the residence, <a href="/en/blog">more tips on the blog</a> cover options by direction, budget and time of year, and the <a href="/en/gallery">residence photo gallery</a> gives a sense of the stay in Filfila.</p>
+<p><strong>Chetaïbi</strong> is 53 km from the residence, about 1 hour by car to the east, in the wilaya of Annaba. Allow a day, bring what you need and check the swimming conditions on the spot. To stay closer, look at the <a href="/en/attractions">beaches around the residence</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How do you visit Chetaïbi from Skikda?</h3>
-<p class="p2">By car, heading east: about <strong>70 km and 1 h 20</strong> from Skikda town centre, or 55 km and a little over an hour from Filfila, without going back through the town. No direct, regular public transport line serves Chetaïbi.</p>
+<p class="p2">By car, heading east. From Résidence Oasis in Filfila, allow <strong>53 km and about 1 hour</strong>. Chetaïbi is in the wilaya of Annaba.</p>
 
-<h3 class="p1">How long does it take to get to Chetaïbi from Filfila?</h3>
-<p class="p2">Allow about <strong>55 km and a little over an hour of driving</strong> from the Jeanne d'Arc district, more with traffic or stops. The trip suits a full day better than a half-day.</p>
+<h3 class="p1">Is half a day enough for Chetaïbi?</h3>
+<p class="p2">The return trip alone takes <strong>about 2 hours</strong> from Filfila. Plan on a full day instead, and leave in the morning.</p>
 
-<h3 class="p1">What makes Chetaïbi different from Filfila's beaches?</h3>
-<p class="p2">Chetaïbi remains a <strong>fishing village</strong> with little mass-tourism development, with rocky coves rather than one long sandy beach. Tourist infrastructure there is considerably less developed than in Filfila.</p>
+<h3 class="p1">Which beaches can I see in Chetaïbi?</h3>
+<p class="p2">They include Chetaïbi beach, <strong>Les Sables d'Or</strong>, Oued Leghnem, La Fontaine Romaine, La Baie Ouest and Sidi Akkacha. Ask on the spot which ones are authorised for swimming.</p>
 
 <h3 class="p1">Can you swim in Chetaïbi?</h3>
-<p class="p2">Yes, in the sheltered coves, when the sea is calm; <strong>the water is pleasant from June to November</strong>. In a cove, do not count on any rescue post, even less so in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. The water there is generally clearer than in busier beach areas, but it's best to bring your own snorkelling gear.</p>
+<p class="p2">Only where it is authorised this year. The <strong>wali of Annaba</strong> sets the list every summer. Away from a rescue post, do not swim alone or in a rough sea. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">Is Chetaïbi suitable for a family outing with young children?</h3>
-<p class="p2">It suits families used to long car journeys better. For a shorter outing, <strong>Stora, about 30 minutes from Filfila</strong>, or Filfila's own beaches remain more practical day-to-day.</p>
-
-<h3 class="p1">Can you combine Chetaïbi with another visit on the same day?</h3>
-<p class="p2">Yes, with the <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja reserve</a> on the way, or with a stop in <a href="/en/blog/annaba-depuis-skikda">Annaba</a> for a two-day programme.</p>
+<p class="p2">It is possible, with about 1 hour of driving each way. For a shorter outing, <a href="/en/blog/plage-stora">Stora</a> is 22 km away and Larbi Ben M'hidi beach is <strong>700 m</strong> from the residence.</p>

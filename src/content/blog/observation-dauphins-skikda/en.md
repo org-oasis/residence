@@ -103,7 +103,7 @@ faq:
 
 <h2>Where to stay to easily organise a sea trip</h2>
 
-<p>Staying in Filfila, 700 m from the sea, makes it easy to organise a morning excursion toward Stora, the most favourable time to hope for a sighting. The accommodation's proximity allows an early departure without depending on a long road trip before even boarding. Oasis Residence's <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a couple to an extended family.</p>
+<p>Staying in Filfila, 700 m from the sea, makes it easy to organise a morning excursion toward Stora, the most favourable time to hope for a sighting. The accommodation's proximity allows an early departure without depending on a long road trip before even boarding. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a couple to an extended family.</p>
 
 <p>For a family wanting to combine a morning sea trip with a relaxing afternoon, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to rest after an excursion, while a couple will appreciate the quiet of the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> on return. The <a href="/en/gallery">residence photo gallery</a> gives a sense of how close the accommodation is to the coast.</p>
 

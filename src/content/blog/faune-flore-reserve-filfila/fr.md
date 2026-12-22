@@ -13,7 +13,6 @@ keywords:
   - oiseaux guerbes senhadja
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Collines couvertes de maquis et de forêt derrière une plage"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il une réserve naturelle à Filfila ?"
     a: "Aucun texte officiel de classement n'a été retrouvé pour le massif de Filfila. Il relève du domaine forestier national. Le site protégé reconnu de la région est la zone humide de Guerbes-Senhadja, à environ 23 km."

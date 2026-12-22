@@ -13,7 +13,6 @@ keywords:
   - baignade skikda août
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle température de l'eau à Skikda en août ?"
     a: "L'eau atteint son pic annuel autour de 26 °C en août, sur l'ensemble du littoral de la wilaya, de Filfila à Stora. C'est la température la plus élevée de l'année, résultat de l'accumulation de chaleur depuis le printemps. Elle reste stable tout au long du mois, avec de légères variations selon les jours et les zones côtières."

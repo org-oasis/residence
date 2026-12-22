@@ -13,7 +13,6 @@ keywords:
   - furnished apartment one month skikda
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio at Résidence Oasis in Filfila, with a bed and a sofa, for a month-long stay in Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What budget should I plan for a month in Skikda?"
     a: "Accommodation first: from €{{TIER_STUDIO_EUR}} ({{TIER_STUDIO_DZD}} DA) a night for a studio at the base rate, minus 10%, so 27 nights paid for 30. Then come food shopping, meals out and transport, which depend on personal habits."

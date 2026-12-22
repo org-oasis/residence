@@ -1,9 +1,9 @@
 ---
 title: "Hosting an Engagement Party (Khotba) at Oasis?"
-description: "Engagement party or khotba at Residence Oasis in Filfila: possible only with the owner's prior agreement. The request, the rules, the apartment and the budget."
+description: "Engagement party or khotba at Résidence Oasis in Filfila: possible only with the owner's prior agreement. The request, the rules, the apartment and the budget."
 heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 faq:
-  - q: "Can you host an engagement party (khotba) at Residence Oasis?"
+  - q: "Can you host an engagement party (khotba) at Résidence Oasis?"
     a: "Only with the owner's prior agreement, requested by phone, WhatsApp or Telegram. Without it, parties, evening events and gatherings are not allowed, as stated in the house rules."
   - q: "Which apartment should you choose for an engagement party or khotba?"
     a: "If the owner accepts the ceremony, the F3 with private terrace, designed for 8 guests, on the 3rd floor with no lift. The other units, including the F2 with private jacuzzi, serve to house relatives."
@@ -17,7 +17,7 @@ faq:
     a: "First ask for the agreement by phone, WhatsApp or Telegram, with the date, the hours, the number of guests, the music and the caterer. After the written agreement, a one-night deposit by CCP transfer confirms the booking, with no security deposit."
 ---
 
-<p>An <strong>engagement party (khotba)</strong> at Residence Oasis is possible only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed, even for a few hours. The question must therefore be asked by phone, WhatsApp or Telegram before setting the day with both families, and before paying for anything.</p>
+<p>An <strong>engagement party (khotba)</strong> at Résidence Oasis is possible only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed, even for a few hours. The question must therefore be asked by phone, WhatsApp or Telegram before setting the day with both families, and before paying for anything.</p>
 
 <p>The khotba, when both families gather for the exchange of gifts and the couple's blessing, often fits into a single day. It is smaller than a wedding, but it is still a gathering: the rule is the same. This article covers the request to make, the conditions that still apply with the agreement, the apartment to choose, the budget, and how to house the family if the ceremony is held elsewhere.</p>
 
@@ -130,11 +130,11 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>An <strong>engagement party or khotba at Residence Oasis</strong> first needs the owner's prior agreement, obtained in writing. With it, the F3 and its terrace suit two small families during the day. If the answer is no, the ceremony is held in a hall or a restaurant, and relatives sleep in the residence's apartments, 700 m from the sea. <a href="/en/apartments">All residence accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> help with the choice, and the <a href="/en/contact">contact page and directions</a> are the place to send the request.</p>
+<p>An <strong>engagement party or khotba at Résidence Oasis</strong> first needs the owner's prior agreement, obtained in writing. With it, the F3 and its terrace suit two small families during the day. If the answer is no, the ceremony is held in a hall or a restaurant, and relatives sleep in the residence's apartments, 700 m from the sea. <a href="/en/apartments">All residence accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> help with the choice, and the <a href="/en/contact">contact page and directions</a> are the place to send the request.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Can you host an engagement party (khotba) at Residence Oasis?</h3>
+<h3 class="p1">Can you host an engagement party (khotba) at Résidence Oasis?</h3>
 <p class="p2">Only with the <strong>owner's prior agreement</strong>, requested by phone, WhatsApp or Telegram. Without it, parties, evening events and gatherings are not allowed, as stated in the <a href="/en/reglement">house rules</a>.</p>
 
 <h3 class="p1">Which apartment should you choose for an engagement party or khotba?</h3>

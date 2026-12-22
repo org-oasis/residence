@@ -13,7 +13,6 @@ keywords:
   - voyage confortable filfila
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, sur la côte de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Pourquoi le trajet vers Skikda peut-il donner le mal des transports ?"
     a: "Il dure environ 1 h 30 depuis les aéroports de Constantine et d'Annaba, avec des virages sur une partie du parcours. La fatigue du vol, la chaleur et les écrans augmentent la sensibilité."

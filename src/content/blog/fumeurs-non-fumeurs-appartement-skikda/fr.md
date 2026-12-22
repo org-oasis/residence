@@ -13,7 +13,6 @@ keywords:
   - règlement location skikda
 heroImage: "/assets/7-F3/07.avif"
 heroAlt: "Terrasse privative du F3 au 3e étage de la Résidence Oasis à Filfila, près de Skikda"
-ogImage: "/og/og-reglement.png"
 faq:
   - q: "Peut-on fumer à l'intérieur des appartements de la Résidence Oasis ?"
     a: "Non. Les sept appartements sont non-fumeurs à l'intérieur : cigarette, chicha et cigarette électronique sont interdites dans toutes les pièces, même fenêtre ouverte."

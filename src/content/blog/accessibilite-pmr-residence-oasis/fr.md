@@ -13,7 +13,6 @@ keywords:
   - voyage mobilité réduite Algérie
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio Deluxe au 1er étage de la Résidence Oasis, avec lit et coin salon, Filfila, wilaya de Skikda"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "La Résidence Oasis est-elle accessible aux personnes à mobilité réduite ?"
     a: "<strong>Non</strong>, pas en fauteuil roulant. Les 7 appartements vont du 1er au 3e étage, par l'escalier, et il n'y a pas d'ascenseur. Une personne qui ne peut pas monter d'escalier doit choisir un autre hébergement."
@@ -22,9 +21,9 @@ faq:
   - q: "Y a-t-il un parking proche de l'entrée ?"
     a: "Le stationnement est gratuit dans la rue, en face de la résidence, sans gardien. Aucune place réservée aux PMR n'est annoncée, et il reste un escalier entre la rue et les appartements."
   - q: "Comment se rendre à Filfila en avion avec une mobilité réduite ?"
-    a: "Il n'existe aucun aéroport à Skikda. Les plus proches sont <strong>Constantine</strong> (Mohamed Boudiaf), à environ 100 km de Filfila, et <strong>Annaba</strong> (Rabah Bitat), à environ 110 km. L'assistance se demande à l'avance auprès de la compagnie aérienne."
+    a: "Il n'existe aucun aéroport à Skikda. Les plus proches sont Constantine (Mohamed Boudiaf) et Annaba (Rabah Bitat), chacun à environ 100 km de Filfila. L'assistance se demande à l'avance auprès de la compagnie aérienne."
   - q: "Les tarifs changent-ils selon l'étage ?"
-    a: "Non. Le tarif dépend du format et de la saison, pas de l'étage. Le studio du 1er étage est à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit, avec une remise de 10 % à partir de 7 nuits."
+    a: "Non. Le tarif dépend du format et de la saison, pas de l'étage. Le studio du 1er étage est à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit hors saison (d'octobre à mai), avec une remise de 10 % à partir de 7 nuits."
   - q: "Que demander avant de verser l'acompte ?"
     a: "Demandez par téléphone, WhatsApp ou Telegram le nombre de marches, la largeur des portes et la configuration de la salle de bain, avec des photos. Si une réponse ne correspond pas à votre besoin, ne réservez pas."
 ---
@@ -83,11 +82,11 @@ faq:
 
 <h2>Se déplacer à Skikda et Filfila avec une mobilité réduite</h2>
 
-<p>Une voiture, avec un proche ou un chauffeur, reste la solution la plus simple pour les sorties. Vérifiez sur place l'état des trottoirs et l'accès à chaque plage : le sable et les marches compliquent le passage d'un fauteuil. Demandez aussi aux restaurants et aux sites s'il y a des marches à l'entrée avant de vous déplacer.</p>
+<p>Une voiture, avec un proche ou un chauffeur, reste la solution la plus simple pour les sorties. Vérifiez sur place l'état des trottoirs et l'accès à <a href="/fr/attractions">chaque plage</a> : le sable et les marches compliquent le passage d'un fauteuil. Demandez aussi aux restaurants et aux sites s'il y a des marches à l'entrée avant de vous déplacer.</p>
 
 <h2>Voyager vers Filfila depuis l'étranger</h2>
 
-<p>Il n'existe aucun aéroport à Skikda. Les deux plus proches sont Constantine (Mohamed Boudiaf), à environ 100 km de Filfila, et Annaba (Rabah Bitat), à environ 110 km. Demandez l'assistance aux passagers à mobilité réduite à votre compagnie aérienne dès la réservation du billet, puis organisez le trajet routier avec un chauffeur prévenu de vos besoins.</p>
+<p>Il n'existe aucun aéroport à Skikda. Les deux plus proches sont Constantine (Mohamed Boudiaf) et Annaba (Rabah Bitat), chacun à environ 100 km de Filfila. Demandez l'assistance aux passagers à mobilité réduite à votre compagnie aérienne dès la réservation du billet, puis organisez le trajet routier avec un chauffeur prévenu de vos besoins.</p>
 
 <h2>Trouver un hébergement adapté ailleurs</h2>
 
@@ -111,7 +110,7 @@ faq:
 
 <h2>Comparatif des formats disponibles à la résidence</h2>
 
-<p>Le tableau suivant résume la capacité et le tarif de base de chaque format.</p>
+<p>Le tableau donne, pour chaque format, le tarif le plus bas de l'année (d'octobre à mai) et celui de juillet et août. Juin et septembre se situent entre les deux : <a href="/fr/blog/difference-prix-saison-residence-oasis">les tarifs par période</a> donnent le détail.</p>
 
 {{PRICING_TABLE}}
 
@@ -123,7 +122,7 @@ faq:
 
 <h2>Réserver, si un étage est possible</h2>
 
-<p>La réservation se fait directement, sans intermédiaire ni commission. Décrivez d'abord votre besoin, attendez une réponse claire, puis versez l'acompte d'une nuit par virement CCP. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution.</p>
+<p>Vous parlez directement avec le propriétaire. Décrivez d'abord votre besoin, attendez une réponse claire, puis versez l'acompte d'une nuit par virement CCP. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution.</p>
 
 <h2>Conclusion</h2>
 
@@ -141,10 +140,10 @@ faq:
 <p class="p2">Le stationnement est gratuit dans la rue, en face de la résidence, sans gardien. Aucune place réservée aux PMR n'est annoncée, et il reste un escalier entre la rue et les appartements.</p>
 
 <h3 class="p1">Comment se rendre à Filfila en avion avec une mobilité réduite ?</h3>
-<p class="p2">Il n'existe aucun aéroport à Skikda. Les plus proches sont <strong>Constantine</strong> (Mohamed Boudiaf), à environ 100 km de Filfila, et <strong>Annaba</strong> (Rabah Bitat), à environ 110 km. L'assistance se demande à l'avance auprès de la compagnie aérienne.</p>
+<p class="p2">Il n'existe aucun aéroport à Skikda. Les plus proches sont <strong>Constantine</strong> (Mohamed Boudiaf) et <strong>Annaba</strong> (Rabah Bitat), chacun à environ 100 km de Filfila. L'assistance se demande à l'avance auprès de la compagnie aérienne.</p>
 
 <h3 class="p1">Les tarifs changent-ils selon l'étage ?</h3>
-<p class="p2">Non. Le tarif dépend du format et de la saison, pas de l'étage. Le studio du 1er étage est à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit, avec une remise de 10 % à partir de 7 nuits.</p>
+<p class="p2">Non. Le tarif dépend du format et de la saison, pas de l'étage. Le studio du 1er étage est à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit hors saison (d'octobre à mai), avec une remise de 10 % à partir de 7 nuits.</p>
 
 <h3 class="p1">Que demander avant de verser l'acompte ?</h3>
 <p class="p2">Demandez <a href="/fr/contact">par téléphone, WhatsApp ou Telegram</a> le nombre de marches, la largeur des portes et la configuration de la salle de bain, avec des photos. Si une réponse ne correspond pas à votre besoin, ne réservez pas.</p>

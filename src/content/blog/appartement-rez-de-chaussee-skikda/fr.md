@@ -13,7 +13,6 @@ keywords:
   - résidence oasis filfila
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio Deluxe au 1er étage de la Résidence Oasis, avec lit et coin salon, Filfila, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il un appartement au rez-de-chaussée à la Résidence Oasis ?"
     a: "Non. Les 7 appartements vont du <strong>1er au 3e étage</strong>, par l'escalier, et il n'y a pas d'ascenseur. Les plus bas sont le Studio Deluxe, le F2 classique et le F2 avec jacuzzi privatif, au 1er étage."
@@ -22,16 +21,16 @@ faq:
   - q: "Le Studio Deluxe convient-il à une personne à mobilité réduite ?"
     a: "Pas si elle ne peut pas monter d'escalier : le studio est au 1er étage. Dans ce cas, mieux vaut chercher un autre hébergement. Si un étage est possible, demandez le nombre de marches et la largeur des portes par téléphone ou WhatsApp avant de réserver."
   - q: "Quel est le tarif d'un logement au 1er étage ?"
-    a: "Le tarif de base est à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit pour le studio, et à partir de <strong>{{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA</strong> pour un F2 classique. Les tarifs varient selon la saison, avec une remise de 10 % à partir de 7 nuits."
+    a: "Hors saison, d'octobre à mai, la nuit est à {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA pour le studio et à {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA pour le F2 classique. En juillet et en août, elle est à {{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA et à {{SUMMER_F2_EUR}} € / {{SUMMER_F2_DZD}} DA. La remise est de 10 % à partir de 7 nuits."
   - q: "Où se garer pour décharger les bagages ?"
     a: "Le stationnement est gratuit dans la rue, en face de la résidence, sans gardien. Il faut ensuite monter les bagages par l'escalier."
   - q: "Comment réserver un appartement au 1er étage ?"
-    a: "Contactez l'équipe par téléphone, WhatsApp ou Telegram et demandez un logement du 1er étage. Un acompte d'une nuit par virement CCP confirme les dates, et le solde se règle à l'arrivée en dinars ou en euros, sans caution."
+    a: "Contactez le propriétaire par téléphone, WhatsApp ou Telegram et demandez un logement du 1er étage. Un acompte d'une nuit par virement CCP confirme les dates, et le solde se règle à l'arrivée en dinars ou en euros, sans caution."
 ---
 
 <p><strong>Non, la Résidence Oasis n'a pas d'appartement au rez-de-chaussée.</strong> Les 7 logements vont du 1er au 3e étage, on y accède par l'escalier, qui a une rampe, et il n'y a pas d'ascenseur. Les plus bas, au 1er étage, sont le Studio Deluxe, le F2 classique et le F2 avec jacuzzi privatif.</p>
 
-<p>Cette réponse compte avant de réserver. Pour une famille avec une poussette, un étage reste souvent gérable. Pour une personne qui ne peut pas monter d'escalier, il vaut mieux chercher un autre hébergement. Cet article donne l'étage de chaque appartement, les questions à poser et la façon de repérer un vrai rez-de-chaussée ailleurs à Skikda.</p>
+<p>Cette réponse compte avant de réserver. Pour une famille avec une poussette, un étage peut rester gérable. Pour une personne qui ne peut pas monter d'escalier, il vaut mieux chercher un autre hébergement. Cet article donne l'étage de chaque appartement, les questions à poser et la façon de repérer un vrai rez-de-chaussée ailleurs à Skikda.</p>
 
 <h2>À quel étage se trouve chaque appartement</h2>
 
@@ -105,7 +104,7 @@ faq:
 
 <h2>Capacité et tarif de chaque format</h2>
 
-<p>Le tableau suivant résume la capacité et le tarif de base de chaque format de la résidence. L'étage ne change pas le prix affiché.</p>
+<p>L'étage ne change pas le prix. Le tableau donne, pour chaque format, le tarif le plus bas de l'année (d'octobre à mai) et celui de juillet et août. Juin et septembre se situent entre les deux : <a href="/fr/blog/difference-prix-saison-residence-oasis">les tarifs par période</a> donnent le détail.</p>
 
 {{PRICING_TABLE}}
 
@@ -121,7 +120,7 @@ faq:
 
 <h2>Réserver un appartement au 1er étage</h2>
 
-<p>La réservation se fait directement, sans plateforme ni commission. Précisez <a href="/fr/contact">par téléphone, WhatsApp ou Telegram</a> que vous voulez un logement du 1er étage, puis confirmez avec un acompte d'une nuit par virement CCP. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution.</p>
+<p>Vous parlez directement avec le propriétaire. Précisez <a href="/fr/contact">par téléphone, WhatsApp ou Telegram</a> que vous voulez un logement du 1er étage, puis confirmez avec un acompte d'une nuit par virement CCP. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution.</p>
 
 <h2>Conclusion</h2>
 
@@ -139,10 +138,10 @@ faq:
 <p class="p2">Pas si elle ne peut pas monter d'escalier : le studio est au 1er étage. Dans ce cas, mieux vaut chercher un autre hébergement. Si un étage est possible, demandez le nombre de marches et la largeur des portes <a href="/fr/contact">par téléphone ou WhatsApp</a> avant de réserver.</p>
 
 <h3 class="p1">Quel est le tarif d'un logement au 1er étage ?</h3>
-<p class="p2">Le tarif de base est à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit pour le studio, et à partir de <strong>{{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA</strong> pour un F2 classique. Les tarifs varient selon la saison, avec une remise de 10 % à partir de 7 nuits.</p>
+<p class="p2">Hors saison, d'octobre à mai, la nuit est à <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> pour le studio et à <strong>{{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA</strong> pour le F2 classique. En juillet et en août, elle est à {{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA et à {{SUMMER_F2_EUR}} € / {{SUMMER_F2_DZD}} DA. La remise est de 10 % à partir de 7 nuits.</p>
 
 <h3 class="p1">Où se garer pour décharger les bagages ?</h3>
 <p class="p2">Le stationnement est gratuit dans la rue, en face de la résidence, sans gardien. Il faut ensuite monter les bagages par l'escalier.</p>
 
 <h3 class="p1">Comment réserver un appartement au 1er étage ?</h3>
-<p class="p2">Contactez l'équipe <a href="/fr/contact">par téléphone, WhatsApp ou Telegram</a> et demandez un logement du 1er étage. Un acompte d'une nuit par virement CCP confirme les dates, et le solde se règle à l'arrivée en dinars ou en euros, sans caution.</p>
+<p class="p2">Contactez le propriétaire <a href="/fr/contact">par téléphone, WhatsApp ou Telegram</a> et demandez un logement du 1er étage. Un acompte d'une nuit par virement CCP confirme les dates, et le solde se règle à l'arrivée en dinars ou en euros, sans caution.</p>

@@ -10,16 +10,16 @@ faq:
   - q: "Is the Studio Deluxe suitable for someone with reduced mobility?"
     a: "Not if they cannot climb stairs: the studio is on the first floor. In that case, it is better to look for another place to stay. If one floor is possible, ask for the number of steps and the door width by phone or WhatsApp before booking."
   - q: "What is the rate for a first-floor unit?"
-    a: "The base rate starts from <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> per night for the studio, and from <strong>{{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA</strong> for a classic F2. Rates vary by season, with a 10% discount from 7 nights."
+    a: "Outside high season, from October to May, a night is {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA for the studio and {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA for the classic F2. In July and August it is {{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA and {{SUMMER_F2_EUR}} € / {{SUMMER_F2_DZD}} DA. The discount is 10% from 7 nights."
   - q: "Where can I park to unload luggage?"
     a: "Parking is free on the street, opposite the residence, with no attendant. You then carry the luggage up the stairs."
   - q: "How do I book a first-floor apartment?"
-    a: "Contact the team by phone, WhatsApp or Telegram and ask for a first-floor unit. A one-night deposit by CCP bank transfer confirms the dates, and the balance is paid on arrival in dinars or euros, with no security deposit."
+    a: "Contact the owner by phone, WhatsApp or Telegram and ask for a first-floor unit. A one-night deposit by CCP transfer confirms the dates, and the balance is paid on arrival in dinars or euros, with no security deposit."
 ---
 
 <p><strong>No, Résidence Oasis has no ground-floor apartment.</strong> The 7 units are on the first, second and third floors, none at street level. You reach them by the stairs, which have a handrail, and there is no lift. The lowest ones, on the first floor, are the Studio Deluxe, the classic F2 and the F2 with private jacuzzi.</p>
 
-<p>This answer matters before you book. For a family with a stroller, one floor is often manageable. For someone who cannot climb stairs, it is better to look for another place to stay. This article gives the floor of each apartment, the questions to ask and how to spot a real ground-floor unit elsewhere in Skikda.</p>
+<p>This answer matters before you book. For a family with a stroller, one floor may be manageable. For someone who cannot climb stairs, it is better to look for another place to stay. This article gives the floor of each apartment, the questions to ask and how to spot a real ground-floor unit elsewhere in Skikda.</p>
 
 <h2>Which floor each apartment is on</h2>
 
@@ -93,7 +93,7 @@ faq:
 
 <h2>Capacity and rate of each format</h2>
 
-<p>The table below sums up the capacity and base rate of each format at the residence. The floor does not change the listed price.</p>
+<p>The floor does not change the price. For each format, the table gives the lowest rate of the year (October to May) and the July and August rate. June and September are in between: see <a href="/en/blog/difference-prix-saison-residence-oasis">the rates by period</a>.</p>
 
 {{PRICING_TABLE}}
 
@@ -109,7 +109,7 @@ faq:
 
 <h2>Booking a first-floor apartment</h2>
 
-<p>Booking is done directly, with no platform and no commission. Say <a href="/en/contact">by phone, WhatsApp or Telegram</a> that you want a first-floor unit, then confirm with a one-night deposit by CCP bank transfer. The balance is paid on arrival, in dinars or euros, with no security deposit.</p>
+<p>You speak directly with the owner. Say <a href="/en/contact">by phone, WhatsApp or Telegram</a> that you want a first-floor unit, then confirm with a one-night deposit by CCP transfer. The balance is paid on arrival, in dinars or euros, with no security deposit.</p>
 
 <h2>Conclusion</h2>
 
@@ -127,10 +127,10 @@ faq:
 <p class="p2">Not if they cannot climb stairs: the studio is on the first floor. In that case, it is better to look for another place to stay. If one floor is possible, ask for the number of steps and the door width <a href="/en/contact">by phone or WhatsApp</a> before booking.</p>
 
 <h3 class="p1">What is the rate for a first-floor unit?</h3>
-<p class="p2">The base rate starts from <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> per night for the studio, and from <strong>{{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA</strong> for a classic F2. Rates vary by season, with a 10% discount from 7 nights.</p>
+<p class="p2">Outside high season, from October to May, a night is <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> for the studio and <strong>{{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA</strong> for the classic F2. In July and August it is {{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA and {{SUMMER_F2_EUR}} € / {{SUMMER_F2_DZD}} DA. The discount is 10% from 7 nights.</p>
 
 <h3 class="p1">Where can I park to unload luggage?</h3>
 <p class="p2">Parking is free on the street, opposite the residence, with no attendant. You then carry the luggage up the stairs.</p>
 
 <h3 class="p1">How do I book a first-floor apartment?</h3>
-<p class="p2">Contact the team <a href="/en/contact">by phone, WhatsApp or Telegram</a> and ask for a first-floor unit. A one-night deposit by CCP bank transfer confirms the dates, and the balance is paid on arrival in dinars or euros, with no security deposit.</p>
+<p class="p2">Contact the owner <a href="/en/contact">by phone, WhatsApp or Telegram</a> and ask for a first-floor unit. A one-night deposit by CCP transfer confirms the dates, and the balance is paid on arrival in dinars or euros, with no security deposit.</p>

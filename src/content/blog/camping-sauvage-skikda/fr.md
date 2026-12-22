@@ -13,7 +13,6 @@ keywords:
   - camping forêt filfila
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté sur une plage de sable"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Le camping sauvage est-il autorisé sur le littoral de Skikda ?"
     a: "Aucune réglementation uniforme ne couvre tout le littoral de la wilaya : les règles varient selon qu'un terrain appartient au domaine public maritime, au domaine forestier comme les hauteurs de Filfila, ou à une propriété privée. Planter une tente sans se renseigner localement au préalable expose à un risque réel de devoir déplacer le campement, voire à une verbalisation selon le site."

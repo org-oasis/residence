@@ -1,152 +1,105 @@
 ---
 title: "What Free Activities Can You Do in Skikda and Filfila?"
-description: "Free activities in Skikda and Filfila: the beach 700 m away, forest trails, sunset views, heritage and markets, with no entry ticket needed."
+description: "Free outings around Filfila: the public beach 700 m away, wild beaches, Stora port and the centre of Skikda. The distances, and what you have to pay for."
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "What free activities can you do in Skikda and Filfila?"
-    a: "The area offers several outings at no cost: the beach 700 m from Résidence Oasis, Larbi Ben M'hidi beach stretching about 7 km, the trails through Filfila's forest, the sunset over the coastline, and a walk through Skikda's historic centre about 20 km away. None of these activities require an entry ticket; only transport and meals need budgeting."
-  - q: "Is Filfila's beach really free and open to everyone?"
-    a: "Yes. Filfila's beaches, including Larbi Ben M'hidi (formerly Jeanne d'Arc), remain publicly and freely accessible, with no entry fee or mandatory sunbed rental. Only the occasional rental of equipment (parasol, pedal boat) from independent operators costs anything, for those who want that extra comfort."
-  - q: "Can you visit Filfila's forest without paying?"
-    a: "Yes, there is no entry ticket, but the forest is not open all year round. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). Outside that period, bring water and closed shoes for a one- to two-hour walk."
-  - q: "Is Skikda's historic centre free to visit?"
-    a: "Walking through Skikda's town centre, strolling along the seafront, or admiring the colonial-era architecture remains entirely free. Only entering a specific paid site or museum, if any, would involve a cost; simply exploring the urban and heritage areas requires no ticket."
-  - q: "Are there free activities for children?"
-    a: "Yes, supervised swimming on Filfila's beaches, playing in the sand, and, outside the fire season, forest walks all suit children well at no extra cost. Paid theme parks such as Rusica Park or Marina d'Or Water Park remain complementary options if the budget allows, but they aren't essential for keeping a family entertained for a whole week."
-  - q: "Do you need a car to enjoy the free activities around Filfila?"
-    a: "Not for the essentials: the beach, Filfila's forest and the sunset are reachable on foot or within minutes from the Jeanne d'Arc district. A car or taxi becomes useful for reaching Skikda's town centre (about 20 km away) or venturing further toward Collo and Cap Bougaroun, two outings that remain free once the journey itself is covered."
+    a: "Larbi Ben M'hidi beach, a long walk on the sand, the wild beaches to the east, Stora port and a walk in the centre of Skikda."
+  - q: "Is the beach in Filfila free?"
+    a: "Larbi Ben M'hidi beach is public and free. The private beaches of the hotels charge an entry fee."
+  - q: "Can you walk in the forest of Filfila?"
+    a: "Not all year round. In 2026, the forests were closed to the public from 1 May to the end of October. Ask the municipality before you go."
+  - q: "What is free to do with children?"
+    a: "The beach, 700 m away on foot, with a bucket and a ball. Always stay next to them. Rusica Park is next door, but entry is paid."
+  - q: "Do I need a car for the free outings?"
+    a: "Not for Larbi Ben M'hidi beach. You need one for Stora, the centre of Skikda, Guerbès and the wild beaches."
 ---
 
-<p>Spending a holiday in Skikda without paying for every activity is entirely realistic: the beach lies just <strong>700 m</strong> from Résidence Oasis, Filfila's forest can be explored without a ticket outside the fire season, and Skikda's historic centre, about 20 km away, can be discovered on foot without a single entry ticket. Between sea, nature and heritage, the region offers enough free outings to fill a week-long stay without straining the budget.</p>
+<p>The <strong>free activities in Skikda</strong> start with the beach. Larbi Ben M'hidi is public, 7 km long and 700 m on foot from Résidence Oasis. By car, you can add wild beaches to the east, Stora port 22 km away and a walk in the centre of Skikda, 20 km away. None of these outings needs a ticket.</p>
 
-<p>For a traveller planning a holiday in Filfila, the budget question often weighs as much as the choice of accommodation. Many assume a successful stay requires costly theme parks or organized excursions. In reality, the natural and heritage richness of the Skikda region allows for a varied programme that is almost entirely free, complemented if needed by one or two targeted paid activities. This article details the no-cost outings available from Filfila, how to fit them into a week, and what remains paid if you want to take the experience further.</p>
+<p>This article sorts the outings by distance, says what is paid nearby, and recalls the safety rules for the sea and the forest.</p>
 
-<h2>Enjoying the sea without spending</h2>
+<h2>On foot from the residence</h2>
 
-<p>The beach remains the first free activity of a stay in Filfila, and by far the simplest to arrange since it requires neither booking nor ticket.</p>
+<h3>Larbi Ben M'hidi beach</h3>
 
-<h3>The beach 700 m from the residence</h3>
+<p>This is the former Jeanne d'Arc beach. Allow about ten minutes on foot. Entry is free. Bring your towels, your parasol and water: the residence does not lend beach equipment. The <a href="/en/blog/plage-larbi-ben-mhidi">guide to Larbi Ben M'hidi beach</a> gives more details.</p>
 
-<p>From the Jeanne d'Arc district, the sea lies just 700 m from Résidence Oasis, a walk of a few minutes. Swimming there is free, with no access fee, and the water stays pleasant from June to November, reaching around 26°C at the height of August. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
+<h3>A long walk along the water</h3>
 
-<h3>Larbi Ben M'hidi beach and its 7 km of sand</h3>
+<p>With 7 km of sand, you can walk for a long time without taking the car, in any season. Start early in summer, with a hat. The way back takes as long as the way out: turn around when you have drunk half of your water.</p>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc), stretching about 7 km, offers enough space to avoid crowds even in peak season. Setting up with your own towel and parasol costs nothing; only occasionally renting equipment (sunbed, pedal boat) from independent operators remains a paid option for those seeking that extra comfort.</p>
+<h3>Beach games for the children</h3>
 
-<h3>Watching the sunset over the coastline</h3>
+<p>A bucket, a ball and rackets are enough for a morning. Stay close to the children, even when a lifeguard is there.</p>
 
-<p>The sunset over the Filfila coast is a free activity in its own right, particularly enjoyed at the end of the day after a beach session. A simple spot by the sea or an apartment terrace is enough to enjoy it, with nothing to book; it's also one of the <a href="/en/blog/meilleurs-spots-photo-skikda">best photo spots in the region</a> to close out a day of holiday.</p>
-
-<h2>Free hiking and nature around Filfila</h2>
-
-<p>Beyond the beach, Filfila's forested massif forms the second major source of free activities in the region, for travellers wanting to vary between sea and nature.</p>
-
-<h3>Filfila forest trails</h3>
-
-<p>The forest covering the hills of Filfila can be explored with no entry ticket outside the fire season. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). Outside that period, it's a complete outing in itself: welcome shade, cooler air than by the coast, and a chance to spot local wildlife depending on the season. Allow one to two hours for a simple loop; for a more precise route, the <a href="/en/blog/randonnee-stora-carriere">Stora–Carrière hike</a> offers a roughly 30-minute format accessible to most walkers.</p>
-
-<h3>The Guerbès-Senhadja wetland, best observed from its edges</h3>
-
-<p>About 23 km east of Filfila, half an hour by car, the <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja wetland</a> is best discovered from its edges so as not to disturb the wildlife, particularly the migratory birds present at certain times of year. This observation is also entirely free and suits a quiet outing early in the morning or at the end of the day.</p>
-
-<h3>What to bring for a successful nature outing</h3>
-
-<ul>
-  <li>Enough water, especially in summer</li>
-  <li>A hat or cap and sunscreen</li>
-  <li>Closed shoes, even in warm weather</li>
-  <li>An early start to avoid the heat and catch more wildlife activity</li>
-</ul>
-
-<h2>Free culture and heritage in Skikda (about 20 km away)</h2>
-
-<p>Skikda's town centre, about 20 km from Filfila, rounds out a programme of free outings, with a different atmosphere from Filfila's coastline.</p>
-
-<h3>Strolling through the historic centre</h3>
-
-<p>Walking through the streets of the town centre, following the urban seafront, or admiring architecture from different eras costs nothing. It's a simple way to break from the beach-and-forest rhythm and discover another side of the region; the <a href="/en/blog/sites-touristiques-wilaya-skikda">must-see sites of the Skikda region</a> help plan this outing point by point.</p>
-
-<h3>Markets and souks, a visit with no obligation to buy</h3>
-
-<p>Wandering through Skikda's traditional markets and souks is a free activity in itself: the atmosphere, the stalls, the smells and the exchanges with vendors are all part of the experience, with no obligation to buy. It's also a chance to observe local life away from touristy spots.</p>
-
-<h3>Mosques, admired from the outside</h3>
-
-<p>Some of the city's mosques offer architectural interest that can be appreciated from the public street, at no cost. For an interior visit, it's best to check locally about times suited to visitors, outside prayer times.</p>
-
-<h2>Free family activities</h2>
-
-<p>For a family stay, several of the outings already mentioned suit children particularly well, at no extra cost compared to a standard stay.</p>
+<h2>By car, with no entry ticket</h2>
 
 <table>
   <thead>
-    <tr><th>Activity</th><th>Cost</th><th>Suitable for children</th></tr>
+    <tr><th>Outing</th><th>Distance</th><th>Good to know</th></tr>
   </thead>
   <tbody>
-    <tr><td>Swimming at Filfila beach</td><td>Free</td><td>Yes</td></tr>
-    <tr><td>Walking in Filfila's forest (outside the fire season)</td><td>Free</td><td>Yes, children used to walking</td></tr>
-    <tr><td>Sunset by the sea</td><td>Free</td><td>Yes</td></tr>
-    <tr><td>Walk through Skikda town centre</td><td>Free</td><td>Yes</td></tr>
-    <tr><td>Traditional souks and markets</td><td>Free</td><td>Yes, with supervision</td></tr>
-    <tr><td>Rusica Park (theme park)</td><td>Paid</td><td>Yes</td></tr>
-    <tr><td>Marina d'Or Water Park</td><td>Paid</td><td>Yes</td></tr>
+    <tr><td>Centre of Skikda</td><td>20 km, about 25 min</td><td>A walk in the city</td></tr>
+    <tr><td>Stora port</td><td>22 km, just under 30 min</td><td>Fishing port, west of Skikda</td></tr>
+    <tr><td>Sophia beach</td><td>19 km</td><td>Wild beach, very winding road</td></tr>
+    <tr><td>Guerbaz beach no. 1</td><td>21 km</td><td>Wild beach, paved road</td></tr>
+    <tr><td>Guerbès</td><td>23 km, about 30 min</td><td>Wetland, to be watched from its edges</td></tr>
   </tbody>
 </table>
 
-<p>Playing in the sand, building sandcastles, or supervised swimming often suffices to fill a whole day at no cost. Paid theme parks like Rusica Park or <a href="/en/blog/marina-dor-water-park-filfila">Marina d'Or Water Park</a> remain popular additions, but they aren't essential to fill a family week.</p>
+<p>A wild beach has no entry fee and no service. Bring water, food and a bag for your rubbish. The page on the <a href="/en/attractions">beaches around the residence</a> describes the road to each one.</p>
 
-<h2>Free excursions by car from Filfila</h2>
+<h3>The centre of Skikda and Stora on the same day</h3>
 
-<p>For travellers with a vehicle, a few longer excursions remain free once the drive is covered, with fuel being the only real expense.</p>
+<p>Stora is west of the city and Filfila is east of it. So you can go to Stora first, then stop in the centre on the way back. To choose your stops, see <a href="/en/blog/patrimoine-skikda">the heritage of Skikda</a>. If a site or a museum interests you, ask on the spot whether it is open and whether entry is paid.</p>
 
-<h3>Toward Collo and Cap Bougaroun</h3>
+<h3>The birds of Guerbès</h3>
 
-<p>The road to Collo runs inland, then the one to Cap Bougaroun offers views over rocky coastline landscapes with no entry fee whatsoever. It's a full-day outing, about 2 hours of driving each way from Filfila, with free photo stops.</p>
+<p>The road goes east, without crossing Skikda. Take binoculars and keep your distance from the animals. The guide to <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja</a> helps you prepare the outing.</p>
 
-<h3>The coastline between Stora and Filfila</h3>
+<h2>The forest: first check that it is open</h2>
 
-<p>Following the road between Stora and Filfila lets you observe the fishing harbour, rocky coves and various sea views, again at no cost. This outing pairs easily with a morning at the beach and a lunch along the way.</p>
+<p>In 2026, the forests were closed to the public from 1 May to the end of October, because of fires. During that period, plan no walk, no picnic and no fire in the forest. The rest of the year, ask the municipality whether access is allowed before you go.</p>
 
-<h2>Good practices for an affordable, well-organized stay</h2>
-
-<p>A few simple habits let you make the most of the region's free activities without unpleasant surprises.</p>
+<h2>Swimming safely</h2>
 
 <ul>
-  <li>Always bring your own towel and parasol to avoid renting on site</li>
-  <li>Favour nature outings early in the morning, before the heat and crowds build up</li>
-  <li>Check suitable visiting hours before entering a place of worship</li>
-  <li>Pair a free outing (forest, town centre) with one targeted paid activity rather than spending each day</li>
-  <li>Check weather conditions before a car excursion toward Collo or Cap Bougaroun</li>
+  <li>An order of the wali fixes each summer the beaches where swimming is allowed. See <a href="/en/blog/restrictions-baignade-skikda">the swimming restrictions</a></li>
+  <li>In 2023, lifeguards were on duty from 17 June to 30 September, from 9:00 to 19:00. Outside these times, nobody is watching</li>
+  <li>The water stays warm enough from June to November, about 26 °C in August. Warm water is not supervised water</li>
+  <li>Never swim alone or in a rough sea. In an emergency, call 14 or 1021, or 1054 for the coast guard</li>
 </ul>
 
-<h2>Where to stay to enjoy these free activities</h2>
+<h2>What is paid nearby</h2>
 
-<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical choice for easily combining beach, forest and sunset every day, while staying within reasonable reach of Skikda's town centre for the occasional outing. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> from {{TIER_STUDIO_DZD}} DA a night in the off-season, with a 10% discount from 7 nights, letting you spread out a stay rich in free outings without straining the accommodation budget.</p>
+<ul>
+  <li><strong>Rusica Park</strong> and its water park, 600 m away on foot</li>
+  <li><strong>The private beaches</strong> of Rusica Park, the Royal Tulip and the Belle Vue hotel</li>
+  <li><strong>Rentals on the beaches</strong>: jet ski, boat, paddle board, kayak. Ask for the price on site</li>
+</ul>
 
-<h3>Direct booking, no surprises</h3>
+<h2>Keeping the budget small</h2>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance payable on arrival in dinars or euros, with no deposit required. This simplicity lets you devote the stay's budget to meals and a few chosen paid activities, rather than to platform fees.</p>
+<p>The kitchen of the apartment lets you prepare a picnic for the beach. Parking is free on the street, opposite the residence. Outside high season, from October to May, the studio is €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD per night. In July and August it is €{{SUMMER_STUDIO_EUR}} / {{SUMMER_STUDIO_DZD}} DZD. The discount is 10% from 7 nights.</p>
 
 <h2>Conclusion</h2>
 
-<p>A stay in Skikda and Filfila can largely be built around free activities: the beach 700 m from the residence, Filfila's forest, the sunset and the heritage of the town centre, about 20 km away, are enough to fill a week without multiplying expenses. Paid activities like Rusica Park or a boat excursion remain occasional additions rather than a necessity. To plan this type of stay, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the accommodation, and <a href="/en/blog">more tips on the blog</a> cover budget, excursions and family activities in the region.</p>
+<p>The public beach is enough for several days, and three or four outings by car complete the week. To stay ten minutes from the sand on foot, look at <a href="/en/apartments">the seven apartments</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What free activities can you do in Skikda and Filfila?</h3>
-<p class="p2">The area offers several outings at no cost: the <strong>beach 700 m</strong> from Résidence Oasis, Larbi Ben M'hidi beach stretching about 7 km, the trails through <a href="/en/blog/randonnee-stora-carriere">Filfila's forest</a>, the sunset over the coastline, and a walk through Skikda's historic centre about 20 km away.</p>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong>, a long walk on the sand, the wild beaches to the east, Stora port and a walk in the centre of Skikda.</p>
 
-<h3 class="p1">Is Filfila's beach really free and open to everyone?</h3>
-<p class="p2">Yes. <strong>Filfila's beaches</strong>, including Larbi Ben M'hidi (formerly Jeanne d'Arc), remain publicly and freely accessible, with no entry fee or mandatory sunbed rental.</p>
+<h3 class="p1">Is the beach in Filfila free?</h3>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> beach is public and free. The private beaches of the hotels charge an entry fee.</p>
 
-<h3 class="p1">Can you visit Filfila's forest without paying?</h3>
-<p class="p2">Yes, there is no entry ticket, but the forest is <strong>closed to the public during the fire season</strong>: in 2026, from 1 May to the end of October. Check the year's dates with the municipality or the forestry service.</p>
+<h3 class="p1">Can you walk in the forest of Filfila?</h3>
+<p class="p2">Not all year round. In 2026, the forests were <strong>closed to the public from 1 May to the end of October</strong>. Ask the municipality before you go.</p>
 
-<h3 class="p1">Is Skikda's historic centre free to visit?</h3>
-<p class="p2">Walking through the town centre, following the seafront, or wandering through <strong>souks and markets</strong> remains entirely free. Only entering a specific paid site would involve a cost.</p>
+<h3 class="p1">What is free to do with children?</h3>
+<p class="p2">The beach, <strong>700 m away on foot</strong>, with a bucket and a ball. Always stay next to them. Rusica Park is next door, but entry is paid.</p>
 
-<h3 class="p1">Are there free activities for children?</h3>
-<p class="p2">Yes, supervised swimming, playing in the sand, and, outside the fire season, forest walks all suit children well at no extra cost. <strong>Paid theme parks</strong> remain complementary options if the budget allows.</p>
-
-<h3 class="p1">Do you need a car to enjoy the free activities around Filfila?</h3>
-<p class="p2">Not for the essentials: the beach, forest and sunset are reachable on foot from the Jeanne d'Arc district. A car becomes useful for reaching Skikda's town centre or venturing toward Collo and Cap Bougaroun; the <a href="/en/contact">contact page and directions</a> explain how to arrange arrival without a vehicle.</p>
+<h3 class="p1">Do I need a car for the free outings?</h3>
+<p class="p2">Not for <strong>Larbi Ben M'hidi beach</strong>. You need one for Stora, the centre of Skikda, Guerbès and the wild beaches.</p>

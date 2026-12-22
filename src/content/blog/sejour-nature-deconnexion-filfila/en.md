@@ -13,7 +13,6 @@ keywords:
   - quiet holiday skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Late afternoon on Larbi Ben M'hidi beach (formerly Jeanne d'Arc) in Filfila, near Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What is a nature and digital-detox stay in Filfila?"
     a: "It is a stay built around the 7 km beach, the Guerbes-Senhadja wetland and the starry sky rather than outings in town. Days stay simple: walking, swimming, cooking, reading, with the phone left in the apartment."

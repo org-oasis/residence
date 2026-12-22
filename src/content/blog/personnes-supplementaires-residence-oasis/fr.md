@@ -13,7 +13,6 @@ keywords:
   - louer appartement grand groupe skikda
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Combien de personnes supplémentaires peut-on ajouter à un appartement ?"
     a: "Jusqu'à 2 personnes supplémentaires peuvent être ajoutées à n'importe lequel des 7 appartements de la Résidence Oasis, au-delà de la capacité de base du format choisi. Ce plafond de 2 personnes en plus s'applique de la même façon au Studio, au F2, au F2 avec jacuzzi et au F3."

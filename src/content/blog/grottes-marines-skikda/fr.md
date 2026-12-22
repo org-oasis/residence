@@ -13,7 +13,6 @@ keywords:
   - île srigina stora
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable déserte au pied d'une falaise rocheuse"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où voir des grottes marines près de Skikda ?"
     a: "Surtout à Collo, à 85 km de Filfila. Des grottes s'ouvrent au pied des falaises à l'ouest de la baie des Jeunes Filles. D'anciens guides en citent aussi près de Stora, dont la grotte du Veau marin."

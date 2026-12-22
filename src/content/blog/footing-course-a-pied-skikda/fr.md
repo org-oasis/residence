@@ -13,7 +13,6 @@ keywords:
   - courir en vacances algérie
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila avec la route côtière et la plage de sable"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où courir à Filfila ?"
     a: "Sur la plage Larbi Ben M'hidi, plate et longue de 7 km. Le sable humide au bord de l'eau est le plus confortable. La route du bord de mer convient aussi, très tôt le matin."

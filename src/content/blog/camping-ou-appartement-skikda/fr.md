@@ -13,7 +13,6 @@ keywords:
   - appartement meublé filfila
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il mieux camper ou louer un appartement à Skikda ?"
     a: "Pour un séjour de plusieurs nuits, l'appartement meublé offre un meilleur équilibre confort-sécurité-budget : salle de bain privée, cuisine équipée, climatisation et fermeture à clé. Le camping garde un intérêt pour un budget très serré ou une envie de bivouac ponctuel, mais reste plus dépendant de la météo et des équipements disponibles sur le site."

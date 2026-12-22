@@ -13,7 +13,6 @@ keywords:
   - hébergement premium skikda
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il mieux réserver le Royal Tulip ou un appartement à Filfila ?"
     a: "Cela dépend du séjour. Le Royal Tulip, hôtel 5 étoiles en front de mer, convient pour être servi et rester sur place. Un appartement meublé, à 1 km de l'hôtel et à 700 m de la plage publique, convient mieux pour cuisiner, rester une semaine ou loger jusqu'à 8 personnes ensemble."

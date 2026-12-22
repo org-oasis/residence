@@ -13,7 +13,6 @@ keywords:
   - skikda off season winter
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What to do in Skikda in winter?"
     a: "Winter (December to February) mainly revolves around heritage, the traditional hammam, Skikda's museum, the covered souks, and excursions to Constantine or Annaba. Swimming isn't the priority in winter: the water is cool and no rescue post is open (in 2023 they were staffed from 17 June to 30 September). The coastline remains beautiful to walk."

@@ -13,7 +13,6 @@ keywords:
   - salle de réunion appartement skikda
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser un séminaire d'entreprise à la Résidence Oasis ?"
     a: "Un événement de groupe (plénière, atelier, repas commun, soirée) n'est possible qu'avec l'accord préalable du propriétaire. Loger l'équipe ne demande pas d'accord : la résidence compte 7 appartements, un studio, cinq F2 dont un avec jacuzzi, et un F3 de 132 m² avec terrasse privative."

@@ -13,7 +13,6 @@ keywords:
   - vacances skikda canicule
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda pendant une canicule ?"
     a: "Décaler les sorties aux heures fraîches (avant 10 h et après 18 h), privilégier la baignade et les activités nautiques en milieu de journée, et réserver le musée, les souks couverts ou un restaurant climatisé pour les heures les plus chaudes. L'eau de mer à Filfila reste une solution de confort directe, avec une température qui atteint environ 26 °C en août, nettement sous la température de l'air lors d'un pic de chaleur."

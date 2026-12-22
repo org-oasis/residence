@@ -13,7 +13,6 @@ keywords:
   - précautions canicule skikda
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il vraiment un risque de feux de forêt à Skikda en été ?"
     a: "Oui, chaque été. En 2026, des feux ont été signalés dans la wilaya en juillet, en août et en septembre. Filfila figurait parmi les communes touchées entre le 26 et le 28 août, selon la protection civile. La vigilance s'impose les jours de forte chaleur et de vent."

@@ -5,7 +5,7 @@ heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Can you play sports during a vacation in Filfila?"
     a: "Yes, with no dedicated gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most needs for an active stay, summer or off-season."
-  - q: "Is there a gym at Oasis Residence?"
+  - q: "Is there a gym at Résidence Oasis?"
     a: "No, the residence does not have an indoor gym. In return, the outdoor environment of Filfila offers plenty of options to stay active: the beach for running, the coastline for cycling, the sea for swimming and the nearby forest for hiking, with no need for indoor equipment."
   - q: "What is the best time to run in Filfila in summer?"
     a: "Early morning, before 9 am, or late in the day after 6 pm, when temperatures drop and the sand stays comfortable underfoot. At midday in summer, the heat makes running uncomfortable; spring and autumn allow running at broader hours."
@@ -13,7 +13,7 @@ faq:
     a: "The water is pleasant from June to November and reaches about 26 °C in August. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Outside this window, the sea stays accessible but colder, limiting swimming to an occasional practice rather than regular training."
   - q: "What water sports can be done without a club or license?"
     a: "Paddleboarding and kayaking are available as free rentals in Filfila, with no sports license required. Sea swimming and active coastal walking round out the options for a traveller who wants to stay active without joining an organised structure."
-  - q: "How to recover after a workout at Oasis Residence?"
+  - q: "How to recover after a workout at Résidence Oasis?"
     a: "The F2 with private jacuzzi and Norwegian sauna helps relax muscles after a run, ride or hike. The other formats all have a full bathroom with hot water, enough for a standard post-workout recovery."
 ---
 
@@ -53,9 +53,9 @@ faq:
 
 <p>For less sunny days or to vary the effort away from the beach, the Filfila forest offers hiking trails accessible from the Jeanne d'Arc district. Active walking through the woods usefully complements seaside outings, with a tougher effort on the uphill sections. The guide on <a href="/en/blog/randonnee-foret-filfila">hiking in the Filfila forest</a> gives more details. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts).</p>
 
-<h2>Is there a gym at Oasis Residence?</h2>
+<h2>Is there a gym at Résidence Oasis?</h2>
 
-<p>No, Oasis Residence does not offer an equipped indoor gym. This choice reflects the residence's positioning, centred on comfortable furnished apartments rather than indoor sports equipment that would see little use given the outdoor environment available year-round. Direct access to the coastline, 700 m from the sea, largely offsets the lack of an indoor gym for an active stay built around running, cycling, swimming and hiking.</p>
+<p>No, Résidence Oasis does not offer an equipped indoor gym. This choice reflects the residence's positioning, centred on comfortable furnished apartments rather than indoor sports equipment that would see little use given the outdoor environment available year-round. Direct access to the coastline, 700 m from the sea, largely offsets the lack of an indoor gym for an active stay built around running, cycling, swimming and hiking.</p>
 
 <h2>Summary table of sports activities in Filfila</h2>
 
@@ -86,7 +86,7 @@ faq:
 
 <h2>Where to stay to enjoy sports activities in Filfila</h2>
 
-<p>To combine running, cycling, swimming and hiking without depending on a vehicle day to day, staying 700 m from the sea in the Jeanne d'Arc district remains the most practical option. Oasis Residence allows reaching the beach on foot for a morning outing, and trained cyclists can aim for Stora, about 22 km away by road. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to family stays.</p>
+<p>To combine running, cycling, swimming and hiking without depending on a vehicle day to day, staying 700 m from the sea in the Jeanne d'Arc district remains the most practical option. Résidence Oasis allows reaching the beach on foot for a morning outing, and trained cyclists can aim for Stora, about 22 km away by road. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to family stays.</p>
 
 <h3>Recovering after exercise</h3>
 
@@ -101,7 +101,7 @@ faq:
 <h3 class="p1">Can you play sports during a vacation in Filfila?</h3>
 <p class="p2">Yes, with no dedicated gym on site. <strong>Jogging</strong> along the 7 km of Larbi Ben M'hidi beach, cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most needs for an active stay.</p>
 
-<h3 class="p1">Is there a gym at Oasis Residence?</h3>
+<h3 class="p1">Is there a gym at Résidence Oasis?</h3>
 <p class="p2">No, the residence does not have an <strong>equipped gym</strong> on site. The outdoor environment of Filfila offers plenty of options to stay active: beach, coastline, sea and nearby forest.</p>
 
 <h3 class="p1">What is the best time to run in Filfila in summer?</h3>
@@ -113,5 +113,5 @@ faq:
 <h3 class="p1">What water sports can be done without a club or license?</h3>
 <p class="p2"><strong>Paddleboarding and kayaking</strong> are available as free rentals in Filfila, with no sports license required. See the guide on <a href="/en/blog/paddle-kayak-filfila">paddleboarding and kayaking in Filfila</a> for rental points.</p>
 
-<h3 class="p1">How to recover after a workout at Oasis Residence?</h3>
+<h3 class="p1">How to recover after a workout at Résidence Oasis?</h3>
 <p class="p2">The <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> and Norwegian sauna helps relax muscles after a sports outing. The other formats have a full bathroom with hot water, enough for a standard recovery.</p>

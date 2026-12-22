@@ -107,7 +107,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Health precautions for Skikda in summer</strong> remain common-sense measures applicable to any warm Mediterranean destination: hydration, sun protection, caution with water and food, swimming at authorised beaches near a rescue post, and a small basic first-aid kit. No heavy health procedure is required for a standard tourist stay, which makes Skikda accessible to most traveller profiles, families with children included. To plan the rest of the stay, <a href="/en/apartments">our beachfront apartments</a> and <a href="/en/blog">more tips on the blog</a> cover general safety, budget and local activities.</p>
+<p><strong>Health precautions for Skikda in summer</strong> remain common-sense measures applicable to any warm Mediterranean destination: hydration, sun protection, caution with water and food, swimming at authorised beaches near a rescue post, and a small basic first-aid kit. No heavy health procedure is required for a standard tourist stay, which makes Skikda accessible to most traveller profiles, families with children included. To plan the rest of the stay, <a href="/en/apartments">our apartments in Filfila</a> and <a href="/en/blog">more tips on the blog</a> cover general safety, budget and local activities.</p>
 
 <h2 class="p3">FAQ</h2>
 

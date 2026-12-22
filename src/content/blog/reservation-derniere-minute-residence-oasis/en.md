@@ -1,6 +1,6 @@
 ---
 title: "Can you book Résidence Oasis at the last minute?"
-description: "Last-minute booking in Filfila: availability across 7 apartments, direct WhatsApp contact, deposit by CCP transfer, balance on arrival, no deposit."
+description: "Booking at the last minute at Résidence Oasis in Filfila: what to write, how to pay the deposit in time, when to arrive and what it costs."
 datePublished: "2026-09-25"
 dateModified: "2026-09-25"
 cluster: "réservation"
@@ -13,137 +13,110 @@ keywords:
   - whatsapp booking skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
-ogImage: "/og/og-contact.png"
 faq:
-  - q: "Can you book Résidence Oasis at the last minute?"
-    a: "Yes, depending on availability at the time among the residence's 7 apartments. Direct WhatsApp contact lets you check within minutes whether a format fits your requested date, without going through a third-party platform or a long validation delay."
-  - q: "How do you quickly confirm a last-minute booking?"
-    a: "Contact is made directly via WhatsApp, Telegram or phone. Once availability is confirmed, a one-night deposit paid by CCP bank transfer is enough to secure the dates, with no extra paperwork required."
-  - q: "Does the rate change for a late booking?"
-    a: "No, no surcharge applies for a last-minute booking. The price depends only on the season and the format chosen, not on the gap between booking and arrival. The 10% discount from 7 nights applies under the same conditions as an advance booking."
-  - q: "Which periods make a last-minute booking harder?"
-    a: "July and August, the heart of the swimming season, bring the strongest demand in Skikda province, which reduces last-minute availability across all formats. Outside that period, the odds of finding a unit available at the last minute stay much higher."
-  - q: "What if no unit is available on the requested date?"
-    a: "The team can suggest an alternative format available on the same dates, or nearby dates for the format originally requested. It helps to mention several date options in the first message if the stay has some flexibility."
-  - q: "How does payment work for a last-minute booking?"
-    a: "A one-night deposit paid by CCP bank transfer confirms the booking, then the balance is paid directly on arrival, in dinars or euros, with no security deposit required — exactly as for an advance booking."
+  - q: "Can I book Résidence Oasis at the last minute?"
+    a: "Yes, if one of the seven apartments is free on your dates. Ask the owner by phone, WhatsApp or Telegram."
+  - q: "How do I confirm a booking made the day before?"
+    a: "You need the owner's agreement and the one-night deposit by CCP transfer. If time is short, say so in the first call and ask what to do."
+  - q: "Is the price different at the last minute?"
+    a: "No. It depends on the apartment and on the period. The only discount is 10% from 7 nights."
+  - q: "Can I arrive the same evening?"
+    a: "Yes, if the apartment is ready and the time is agreed with the owner. Arrival is from 14:00, and there is no reception desk."
+  - q: "Is the deposit refunded if I cancel?"
+    a: "Not for a booking made less than 7 days before arrival: free cancellation ends at that limit."
+  - q: "What if the apartment I want is taken?"
+    a: "Ask for another format or move by one day. For 5 to 8 people, two F2 units can replace the F3."
 ---
 
-<p>Yes, a last-minute booking at Résidence Oasis is possible depending on availability among the <strong>7 apartments</strong> at the residence in Filfila. Contact is made directly via WhatsApp, a one-night deposit paid by CCP bank transfer confirms the dates, and the balance is paid on arrival in dinars or euros, with no security deposit required.</p>
+<p>Yes, a <strong>last-minute booking</strong> at Résidence Oasis is possible, if an apartment is still free on your dates. Call or write to the owner, then pay one night by CCP transfer. The booking is firm when the deposit has been received. Then agree on your arrival time, because there is no reception desk.</p>
 
-<p>An unexpected change of plans or simply the urge for a spontaneous trip to the sea: the question of a late booking comes up regularly before a stay in Skikda. This article details how a last-minute booking works at the residence, which periods make finding an available unit harder, which format has the best odds of staying free, and how to maximize your chances of confirming quickly.</p>
+<p>The residence has seven apartments, so the answer may be no. This article shows how to get that answer quickly, and which details block a booking made the day before.</p>
 
-<h2>Why booking direct helps at the last minute</h2>
+<h2>The steps, in order</h2>
 
-<p>Booking directly, without a third-party platform, cuts out intermediaries and therefore the response time. A message sent via WhatsApp usually gets a quick answer about real availability, unlike a request sent through a booking platform, which adds an extra validation step.</p>
+<ol>
+  <li><strong>Look at the calendar</strong> on the page of each apartment: the dates already taken are in red</li>
+  <li><strong>Call</strong> if you leave the same day or the next day. Otherwise, a WhatsApp or Telegram message is enough</li>
+  <li><strong>Give everything at once</strong>: dates, number of adults and children, arrival time, the apartment you want and a second choice</li>
+  <li><strong>Wait for the owner's confirmation</strong> before you pay</li>
+  <li><strong>Make the CCP transfer</strong> for one night and send a photo of the receipt</li>
+  <li><strong>Set off</strong> when the owner confirms that everything is in order</li>
+</ol>
 
-<h3>A single point of contact to check availability</h3>
+<h3>A message ready to copy</h3>
 
-<p>Contacting the residence's team directly avoids searching across several potentially outdated listings. A single WhatsApp exchange tells you the actual availability among the 7 apartments, from studio to F3 with terrace, for the date you need.</p>
+<p>"Hello, I am looking for an apartment for 4 people, including 2 children, from Thursday to Saturday. An F2 if possible, the F3 if not. Arrival around 19:00. Is it free?"</p>
 
-<h2>How a late booking works at Résidence Oasis</h2>
+<p>The three contacts are on the <a href="/en/contact">contact page</a>.</p>
 
-<p>The booking process stays the same whether the request is made months in advance or the day before arrival. Only the actual availability of the units varies by period.</p>
+<h2>The deposit when there is little time</h2>
 
-<h3>Direct contact via WhatsApp</h3>
+<p>The dates are held for 24 hours, the time to make the CCP transfer. After that, they are reopened. If you arrive before these 24 hours are over, say so straight away and ask what to do. Do not assume that you can pay everything on site.</p>
 
-<p>The first message states the arrival date, length of stay and number of people. The team then indicates whether a format fits, or suggests an alternative available on the same dates. This first exchange happens through the residence's <a href="/en/contact">contact page and directions</a>, which centralizes WhatsApp, Telegram and phone.</p>
+<p>The balance is paid on arrival, in dinars or euros. No security deposit is requested. The article on <a href="/en/blog/acompte-reservation-virement-ccp">the deposit by CCP transfer</a> describes the steps.</p>
 
-<h3>One-night deposit by CCP transfer</h3>
+<h3>Cancelling a last-minute booking</h3>
 
-<p>Once availability is confirmed, a deposit equal to one night is paid by CCP bank transfer to officially secure the dates. This step stays identical to a standard booking and requires no extra documentation because of the late timing.</p>
+<p>Free cancellation ends 7 days before arrival. A booking made later than that therefore has no right to it. Between 7 days and 48 hours, the deposit is kept. Less than 48 hours before, the first night is due. See the <a href="/en/blog/politique-annulation-residence-oasis">cancellation policy</a>.</p>
 
-<h3>Balance on arrival, no deposit</h3>
+<h2>The price: no supplement, no reduction</h2>
 
-<p>The balance of the stay is paid directly on arrival, in dinars or euros, whichever the traveler prefers. No security deposit is required, which simplifies a last-minute arrangement with limited preparation time. The exact arrival process is detailed in <a href="/en/blog/check-in-arrivee-residence-oasis">a dedicated article on check-in</a>, and a late-night arrival specifically in <a href="/en/blog/arrivee-tardive-residence-oasis">an article on late arrivals</a>.</p>
-
-<h2>Which periods make a last-minute booking harder</h2>
-
-<p>The swimming season runs from June to November, with water reaching around 26°C in August. July and August naturally bring the strongest demand in Skikda province, which reduces last-minute availability across all formats, especially for groups looking for several apartments at once.</p>
-
-<table>
-  <thead>
-    <tr><th>Period</th><th>Odds of last-minute availability</th><th>Note</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>July - August</td><td>Low to moderate</td><td>Heart of the swimming season, strong demand</td></tr>
-    <tr><td>June and September</td><td>Good</td><td>Sea still pleasant, more moderate traffic</td></tr>
-    <tr><td>October - May</td><td>High</td><td>Outside the swimming season, lower demand</td></tr>
-  </tbody>
-</table>
-
-<p>Outside July-August, the odds of confirming a stay a few days out, or even the day before, stay much higher. For a stay planned in the height of summer, <a href="/en/blog/reserver-appartement-skikda-aout-avance">an article details why booking August in advance</a> is generally preferable to a last-minute approach.</p>
-
-<h2>Which format tends to stay available at the last minute</h2>
-
-<p>With 7 apartments spread across a studio, several F2 units, an F2 with jacuzzi and an F3 with terrace, availability odds vary by format. A smaller group (1 to 4 people) generally has more options than an extended family that specifically needs the 8-person F3.</p>
-
-<h3>Staying flexible on format improves your odds</h3>
-
-<p>Mentioning some flexibility on format (studio or F2, for instance) in the first message rather than a single strict choice meaningfully improves the odds of finding a solution available on the requested date, especially during peak season.</p>
-
-<h2>Rates for a last-minute booking</h2>
-
-<p>No surcharge applies for a late booking: the price depends only on the season and the format chosen. The table below summarizes the capacity and base rate for each format at the residence.</p>
+<p>The price depends on the apartment and on the period, not on the day you book. The only discount is 10%, from 7 nights. The table gives the lowest rate of the year (October to May) and the July and August rate. June and September are in between: see <a href="/en/blog/difference-prix-saison-residence-oasis">the rates by period</a>.</p>
 
 {{PRICING_TABLE}}
 
 <p>{{EXTRA_PERSON_NOTE}}</p>
 
-<p>The <strong>10% discount from 7 nights</strong> applies under the same conditions as an advance booking, including for a stay confirmed at the last minute.</p>
+<h2>Improving your chances</h2>
 
-<h2>Alternatives if your exact date is fully booked</h2>
+<table>
+  <thead>
+    <tr><th>If it is full</th><th>Try</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>The F2 you asked for is taken</td><td>One of the other F2 units, or the studio for up to 3 people</td></tr>
+    <tr><td>The F3 is taken and you are 5 to 8</td><td>Two F2 units, if they are free together</td></tr>
+    <tr><td>One night blocks your stay</td><td>Arrive a day later or leave a day earlier</td></tr>
+    <tr><td>Everything is taken</td><td>Another place: compare <a href="/en/blog/appartement-ou-hotel-skikda">hotel and apartment in Skikda</a></td></tr>
+  </tbody>
+</table>
 
-<p>When the requested date is no longer available, several options remain worth considering before giving up on a stay in Filfila. Shifting the arrival or departure by a few days, accepting a different format than originally planned, or spreading a group across several apartments instead of a single unit often make it possible to find a solution despite a late request. <a href="/en/blog/comment-reserver-appartement-skikda-a-distance">A guide on booking remotely</a> also details how to organize a stay without being physically in Algeria at the time of booking, while <a href="/en/blog/reserver-appartement-skikda-hors-saison">an article on off-season booking</a> explains why that period widens availability significantly.</p>
+<p>There is only one studio, one F2 with jacuzzi and one F3. If you really want one of these three, book as soon as you know your dates.</p>
 
-<h2>Mistakes to avoid for a last-minute booking</h2>
+<h2>Arriving the same day or in the evening</h2>
+
+<p>Arrival is from 14:00. For an evening or night arrival, agree the time with the owner before you leave. Call if you are running late. See <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival</a>.</p>
+
+<p>When you leave in a hurry, you forget things. Check at least these:</p>
 
 <ul>
-  <li>Contacting several channels in parallel for the same request, which slows down handling rather than speeding it up</li>
-  <li>Not stating the exact number of people in the first message, which delays a suitable format proposal</li>
-  <li>Waiting until the very last moment in the height of August without considering an alternative format</li>
-  <li>Forgetting to confirm the deposit quickly once availability is announced, which can leave the date open to another traveler</li>
-  <li>Not mentioning a possible late-evening arrival, useful information to share as soon as the booking is confirmed</li>
+  <li>An identity document for each adult</li>
+  <li>The family booklet or the marriage certificate for a couple</li>
+  <li>The money for the balance, in dinars or euros</li>
+  <li>Beach towels and a parasol, which are not provided</li>
+  <li>Something for dinner on the first evening, because the residence has no restaurant</li>
 </ul>
-
-<h2>Who typically books at the last minute</h2>
-
-<p>Several traveler profiles regularly end up contacting the residence just a few days before arrival. Understanding them helps explain why last-minute availability remains a realistic option in many cases.</p>
-
-<ul>
-  <li><strong>Diaspora travelers</strong> who decide on a quick trip to Skikda province to visit family</li>
-  <li><strong>Couples or groups of friends</strong> taking advantage of a long weekend that freed up at the last moment</li>
-  <li><strong>Families in transit</strong> to Constantine or Annaba who decide to add a beach stop to their route</li>
-  <li><strong>Travelers already in Algeria</strong> who discover the destination during their trip and want to work it into their plans</li>
-  <li><strong>Backup stays</strong> after another planned accommodation elsewhere on the coast falls through</li>
-</ul>
-
-<p>In all these cases, the simplicity of the direct booking process, with no paperwork to assemble and no third-party platform validation delay, plays a decisive role in turning a last-minute urge into a confirmed stay.</p>
-
-<h2>How to book quickly at Résidence Oasis</h2>
-
-<p>Booking is done directly, with no third-party platform or extra commission. Contact via <a href="/en/contact">WhatsApp, Telegram and phone</a> lets you check availability within minutes among <a href="/en/apartments">the available studios and F2/F3 units</a>, then confirm with a one-night deposit paid by CCP bank transfer. The balance is paid on arrival, in dinars or euros, with no security deposit required.</p>
 
 <h2>Conclusion</h2>
 
-<p>Booking Résidence Oasis at the last minute is possible, depending on real availability among the 7 apartments at the residence in Filfila. The process stays simple: a WhatsApp message to check availability, a one-night deposit by CCP bank transfer, a balance paid on arrival with no deposit. Staying flexible on format and dates meaningfully improves the odds of confirming a spontaneous stay, especially outside July and August. The <a href="/en/gallery">residence photo gallery</a> lets you picture each format before contacting the team, and <a href="/en/blog">more tips on the blog</a> cover budget and booking details.</p>
+<p>For a last-minute trip, call, give two choices of apartment, pay the deposit and agree the time. Look at <a href="/en/apartments">the seven apartments</a> before the call: you will answer the owner's questions faster.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Can you book Résidence Oasis at the last minute?</h3>
-<p class="p2">Yes, depending on availability at the time among the <strong>7 apartments</strong> at the residence. Direct contact via <a href="/en/contact">WhatsApp, Telegram and phone</a> lets you check within minutes whether a format fits your requested date.</p>
+<h3 class="p1">Can I book Résidence Oasis at the last minute?</h3>
+<p class="p2">Yes, if one of the <strong>seven apartments</strong> is free on your dates. Ask the owner <a href="/en/contact">by phone, WhatsApp or Telegram</a>.</p>
 
-<h3 class="p1">How do you quickly confirm a last-minute booking?</h3>
-<p class="p2">Contact is made directly via WhatsApp, Telegram or phone. Once availability is confirmed, a <strong>one-night deposit by CCP bank transfer</strong> is enough to secure the dates, with no extra paperwork.</p>
+<h3 class="p1">How do I confirm a booking made the day before?</h3>
+<p class="p2">You need the owner's agreement and the <strong>one-night deposit by CCP transfer</strong>. If time is short, say so in the first call and ask what to do.</p>
 
-<h3 class="p1">Does the rate change for a late booking?</h3>
-<p class="p2">No, no surcharge applies. The price depends only on the season and the format chosen. The <strong>10% discount from 7 nights</strong> applies under the same conditions as an advance booking.</p>
+<h3 class="p1">Is the price different at the last minute?</h3>
+<p class="p2">No. It depends on the apartment and on the period. The only discount is <strong>10% from 7 nights</strong>.</p>
 
-<h3 class="p1">Which periods make a last-minute booking harder?</h3>
-<p class="p2"><strong>July and August</strong>, the heart of the swimming season, bring the strongest demand. Outside that period, the odds of finding a unit available at the last minute stay much higher.</p>
+<h3 class="p1">Can I arrive the same evening?</h3>
+<p class="p2">Yes, if the apartment is ready and the time is <strong>agreed with the owner</strong>. Arrival is from 14:00, and there is no reception desk.</p>
 
-<h3 class="p1">What if no unit is available on the requested date?</h3>
-<p class="p2">The team can suggest an <strong>alternative format</strong> available on the same dates, or nearby dates for the format originally requested. Mentioning several options in the first message helps find a solution.</p>
+<h3 class="p1">Is the deposit refunded if I cancel?</h3>
+<p class="p2">Not for a booking made <strong>less than 7 days</strong> before arrival: free cancellation ends at that limit.</p>
 
-<h3 class="p1">How does payment work for a last-minute booking?</h3>
-<p class="p2">A one-night deposit by CCP bank transfer confirms the booking, then the <strong>balance is paid on arrival</strong>, in dinars or euros, with no security deposit required — exactly as for an advance booking.</p>
+<h3 class="p1">What if the apartment I want is taken?</h3>
+<p class="p2">Ask for <strong>another format</strong> or move by one day. For 5 to 8 people, two F2 units can replace the F3.</p>

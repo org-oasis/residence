@@ -86,7 +86,7 @@ faq:
 
 <h2>Where to stay to make family outings easier</h2>
 
-<p>Oasis Residence, in Filfila, sits 700 m from the sea and a few minutes from the Filfila massif trails, a practical location for combining a short hike with a quick return to the beach or the apartment if needed. For a larger family, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, sized for 8 people, offers the space needed after an active outdoor morning.</p>
+<p>Résidence Oasis, in Filfila, sits 700 m from the sea and a few minutes from the Filfila massif trails, a practical location for combining a short hike with a quick return to the beach or the apartment if needed. For a larger family, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, sized for 8 people, offers the space needed after an active outdoor morning.</p>
 
 <p>Other articles on the blog cover the practical sides of a family stay: <a href="/en/blog/skikda-famille-enfants">is Skikda suited to families with children</a>, <a href="/en/blog/aires-de-jeux-skikda">the playgrounds available</a>, and <a href="/en/blog/plages-securisees-enfants-skikda">beach safety for children</a> usefully round out the choice of a family hike.</p>
 

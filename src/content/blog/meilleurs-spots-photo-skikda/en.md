@@ -13,7 +13,6 @@ keywords:
   - stora harbour photo
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What are the best photo spots in Skikda?"
     a: "Six places stand out: Larbi Ben M'hidi beach and its 7 km of sand, the Filfila coastal trail, Stora fishing harbour, Skikda's historic town centre with the Rusicade ruins, Cap Bougaroun, and the Collo coastline. Each offers a different mood, from beach life to heritage streets to traditional fishing."

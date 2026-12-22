@@ -13,7 +13,6 @@ keywords:
   - centre-ville skikda mosquées
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles mosquées visiter en priorité à Skikda ?"
     a: "Le centre-ville concentre l'essentiel de l'offre, avec la mosquée principale du quartier historique comme repère le plus visible grâce à son minaret. Au-delà de ce point central, plusieurs mosquées plus récentes ponctuent les quartiers environnants. Il ne s'agit pas d'un inventaire figé : mieux vaut se renseigner sur place, en ville, pour connaître les édifices ouverts à la visite le jour même."

@@ -13,7 +13,6 @@ keywords:
   - restaurant filfila skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les meilleurs restaurants de Skikda ?"
     a: "Trois zones concentrent les meilleures adresses : le port de Stora pour le poisson frais servi à quelques mètres des bateaux de pêche, le centre-ville de Skikda pour la cuisine traditionnelle algérienne et les grandes tables, et les environs de Filfila pour les options de proximité pratiques en séjour balnéaire. Le choix dépend surtout de l'envie du jour : fruits de mer, plat mijoté ou repas rapide en bord de plage."

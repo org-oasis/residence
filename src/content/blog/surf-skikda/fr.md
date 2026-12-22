@@ -13,7 +13,6 @@ keywords:
   - activités nautiques skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Mer calme et lumière basse sur la plage de Filfila, des conditions peu propices au surf"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on surfer à Skikda et à Filfila ?"
     a: "Oui, de temps en temps, surtout d'octobre à mars après un coup de vent de nord ou de nord-ouest. Il faut une planche personnelle et un bon niveau."

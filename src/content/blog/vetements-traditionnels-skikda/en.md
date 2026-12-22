@@ -13,7 +13,6 @@ keywords:
   - where to buy traditional dress
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you find traditional Algerian dress in Skikda?"
     a: "The market and shopping streets of central Skikda, about 20 km from Filfila, hold most of the fabric shops, embroiderers, and tailors offering karakou, gandoura, or haik. Filfila itself only has everyday local shops, with no real offer of traditional dress."
@@ -31,7 +30,7 @@ faq:
 
 <p><strong>Traditional Algerian dress</strong> is found mainly in central Skikda, about 20 km from Filfila, where fabric shops, embroiderers, and tailors cluster around the market and shopping streets. Embroidered karakou, gandoura, haik, or burnous are offered either ready-made or custom-tailored, depending on the time available and the occasion in mind.</p>
 
-<p>For a traveller or a diaspora member staying at Residence Oasis, finding or gifting a traditional piece is often part of the trip plan, whether for a wedding, a religious celebration, or simply out of attachment to Algerian dress heritage. This article details the most representative garments, where to look for them around Skikda, and how to plan this outing without losing time on the rest of the holiday schedule.</p>
+<p>For a traveller or a diaspora member staying at Résidence Oasis, finding or gifting a traditional piece is often part of the trip plan, whether for a wedding, a religious celebration, or simply out of attachment to Algerian dress heritage. This article details the most representative garments, where to look for them around Skikda, and how to plan this outing without losing time on the rest of the holiday schedule.</p>
 
 <h2>The most representative traditional pieces</h2>
 
@@ -84,7 +83,7 @@ faq:
 
 <h3>For a longer stay</h3>
 
-<p>A stay of a week or more leaves more room to consider a custom piece, especially if the first contact with the tailor or embroiderer happens in the early days of the trip. The 10% discount granted from 7 nights booked at Residence Oasis makes this kind of longer, more deliberate stay easier to plan.</p>
+<p>A stay of a week or more leaves more room to consider a custom piece, especially if the first contact with the tailor or embroiderer happens in the early days of the trip. The 10% discount granted from 7 nights booked at Résidence Oasis makes this kind of longer, more deliberate stay easier to plan.</p>
 
 <h2>Budget to plan for</h2>
 
@@ -127,7 +126,7 @@ faq:
 
 <h2>Where to stay to organise this outing from the coast</h2>
 
-<p>Residence Oasis, in Filfila, 700 m from the sea and about 20 km from central Skikda, offers a practical base for alternating a seaside stay with cultural or shopping trips downtown. Seven apartments are available, from studio to F3 with terrace, with base rates starting from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD a night for a studio outside peak season. Booking is done directly via WhatsApp, with a one-night deposit by CCP transfer and the balance paid on arrival, with no deposit required. <a href="/en/apartments">Available studios and F2/F3 units</a> let you choose the format suited to the length of your stay.</p>
+<p>Résidence Oasis, in Filfila, 700 m from the sea and about 20 km from central Skikda, offers a practical base for alternating a seaside stay with cultural or shopping trips downtown. Seven apartments are available, from studio to F3 with terrace, with base rates starting from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD a night for a studio outside peak season. Booking is done directly via WhatsApp, with a one-night deposit by CCP transfer and the balance paid on arrival, with no deposit required. <a href="/en/apartments">Available studios and F2/F3 units</a> let you choose the format suited to the length of your stay.</p>
 
 <h2>Conclusion</h2>
 

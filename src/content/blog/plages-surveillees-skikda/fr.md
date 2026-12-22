@@ -13,7 +13,6 @@ keywords:
   - littoral skikda sécurité
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des plages surveillées à Skikda ?"
     a: "Oui. La Protection civile surveille en été les plages où la baignade est autorisée. La presse en a annoncé 36 dans la wilaya en juin 2025."
@@ -112,6 +111,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Skikda a de vraies plages surveillées en été, avec des postes de la Protection civile sur les plages autorisées. Choisissez-en une, baignez-vous près du poste et pendant ses heures. Le reste du temps, la prudence repose sur vous. Avant un séjour, gardez <a href="/fr/blog/numeros-urgence-skikda">les numéros d'urgence à Skikda</a> dans votre téléphone.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

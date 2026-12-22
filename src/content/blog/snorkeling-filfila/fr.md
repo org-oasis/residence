@@ -13,7 +13,6 @@ keywords:
   - faune marine filfila
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où faire du snorkeling à Filfila ?"
     a: "Les meilleures zones se trouvent sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi, à moins de 1 km de la Résidence Oasis, ainsi que vers les criques plus sauvages en direction de Stora. L'eau y est généralement plus claire qu'au centre des zones de sable, avec des fonds rocheux visibles dès 1 à 2 m de profondeur."

@@ -90,9 +90,9 @@ faq:
 
 <p>As everywhere in Algeria, national emergency services operate across the whole territory, including Skikda and surrounding towns like Filfila. It's useful, early in the stay, to note the exact address of your accommodation, keep a copy of your ID documents separate from the original, and ask your host about the nearest healthcare facility.</p>
 
-<h2>Oasis Residence: accommodation designed with safety in mind</h2>
+<h2>Résidence Oasis: accommodation designed with safety in mind</h2>
 
-<p>Oasis Residence, 700 m from the sea in Filfila, is in a quiet residential district, with free parking in the street opposite the building. The team stays reachable on WhatsApp throughout the stay. No deposit is required at booking, and payment is simple: a one-night deposit by transfer to confirm the dates, the balance on arrival in dinars or euros.</p>
+<p>Résidence Oasis, 700 m from the sea in Filfila, is in a quiet residential district, with free parking in the street opposite the building. The team stays reachable on WhatsApp throughout the stay. No deposit is required at booking, and payment is simple: a one-night deposit by transfer to confirm the dates, the balance on arrival in dinars or euros.</p>
 
 <p>To picture the setting before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete view of the <a href="/en/apartments">available studios and F2/F3 units</a>, suited to couples and families alike looking for a peaceful stay.</p>
 

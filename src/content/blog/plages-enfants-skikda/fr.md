@@ -13,7 +13,6 @@ keywords:
   - plages calmes skikda enfants
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la meilleure plage pour enfants à Skikda ?"
     a: "La plage Larbi Ben M'hidi (ex-Jeanne d'Arc) reste la référence pour une famille avec enfants : sable fin, pente douce à l'entrée de l'eau et accès facile depuis les résidences de Filfila. La Grande Plage offre davantage d'espace, mais elle se trouve à Aïn Zouit, à environ 33 km de Filfila, soit 40 à 45 minutes de route."
@@ -124,6 +123,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Pour une famille à Skikda, la plage Larbi Ben M'hidi reste le choix le plus sûr pour de jeunes enfants, grâce à sa pente douce et à son fond sableux, en restant entre les postes de la Protection civile. La Grande Plage offre plus d'espace, mais elle est à environ 33 km de Filfila. Les zones plus proches de Filfila offrent un accès pratique au quotidien. Pour toute plage moins connue, il faut d'abord vérifier que la baignade y est autorisée cette année. Une surveillance constante, un équipement adapté et le choix d'un hébergement proche de la mer restent les meilleurs leviers pour un séjour balnéaire familial réussi. Pour visualiser l'environnement et la distance réelle jusqu'au sable, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour, avant de finaliser la réservation via la <a href="/fr/contact">page contact et plan d'accès</a>.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

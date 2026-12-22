@@ -13,7 +13,6 @@ keywords:
   - visiter les environs de skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle excursion d'une journée faire depuis Skikda ?"
     a: "Cinq options couvrent la plupart des envies : Stora et son port pour une excursion en bateau, Collo pour un littoral plus sauvage, le cap Bougaroun pour un panorama extrême, les cascades de l'arrière-pays pour la fraîcheur, ou Constantine et Annaba pour le patrimoine urbain. Le choix dépend surtout du temps de trajet accepté dans la journée."
@@ -99,7 +98,7 @@ faq:
 
 <h2>Organiser son excursion depuis la Résidence Oasis</h2>
 
-<p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, la logistique d'une excursion se résume à peu de choses : un véhicule (personnel ou loué sur place), un départ matinal pour les destinations les plus lointaines, et un point de contact pour les questions pratiques. La réception, joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, oriente sur les prestataires locaux et les horaires recommandés selon la saison.</p>
+<p>Depuis <a href="/fr/apartments">nos appartements</a> à Filfila, la logistique d'une excursion se résume à peu de choses : un véhicule (personnel ou loué sur place), un départ matinal pour les destinations les plus lointaines, et un point de contact pour les questions pratiques. La réception, joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, oriente sur les prestataires locaux et les horaires recommandés selon la saison.</p>
 
 <p>Le stationnement gratuit en face de la résidence simplifie un départ tôt le matin sans contrainte de stationnement en ville. Pour visualiser le cadre du séjour entre deux excursions, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu des logements et des environs immédiats.</p>
 

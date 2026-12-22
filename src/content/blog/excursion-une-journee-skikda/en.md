@@ -13,7 +13,7 @@ faq:
     a: "Allow about 1 hour 10 minutes from central Skikda (80 km) and 1 hour 20 minutes from Filfila (90 km). It's a feasible day trip but leaves little time to stroll once you subtract the round-trip drive; staying overnight is preferable for a more relaxed visit to the city."
   - q: "Which excursion is best with young children?"
     a: "Stora remains the simplest with young children: a short trip, an easy-to-watch harbour atmosphere, and the option to cut the outing short if needed. Longer excursions to Collo, Constantine or Annaba suit children better from around age 6-7, once several hours of driving become manageable."
-  - q: "How do you organise an excursion from Oasis Residence?"
+  - q: "How do you organise an excursion from Résidence Oasis?"
     a: "The front desk, reachable by WhatsApp, points guests toward local providers (car rental, boat excursions) and gives recommended departure times. The free parking opposite the residence makes an early morning start easy, with no need to worry about parking in town before returning."
 ---
 
@@ -85,9 +85,9 @@ faq:
   </tbody>
 </table>
 
-<h2>Organising your excursion from Oasis Residence</h2>
+<h2>Organising your excursion from Résidence Oasis</h2>
 
-<p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, the logistics of an excursion come down to a few essentials: a vehicle (own or rented locally), an early start for the more distant destinations, and a point of contact for practical questions. The front desk, reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>, can point you toward local providers and recommended times depending on the season.</p>
+<p>From <a href="/en/apartments">our apartments</a> in Filfila, the logistics of an excursion come down to a few essentials: a vehicle (own or rented locally), an early start for the more distant destinations, and a point of contact for practical questions. The front desk, reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>, can point you toward local providers and recommended times depending on the season.</p>
 
 <p>The free parking opposite the residence makes an early morning departure easy, with no need to worry about parking in town. To picture the setting between excursions, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the apartments and the immediate surroundings.</p>
 
@@ -122,5 +122,5 @@ faq:
 <h3 class="p1">Which excursion is best with young children?</h3>
 <p class="p2"><strong>Stora</strong> remains the simplest with young children: a short trip, an easy-to-watch harbour atmosphere, and the option to cut the outing short if needed. Longer excursions suit children better from around age 6-7.</p>
 
-<h3 class="p1">How do you organise an excursion from Oasis Residence?</h3>
+<h3 class="p1">How do you organise an excursion from Résidence Oasis?</h3>
 <p class="p2">The front desk, reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>, points guests toward local providers and gives recommended departure times. The residence's <strong>free parking</strong> makes an early morning start easy.</p>

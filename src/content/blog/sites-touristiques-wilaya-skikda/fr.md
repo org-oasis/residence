@@ -13,7 +13,6 @@ keywords:
   - visiter skikda algérie
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les sites touristiques incontournables de la wilaya de Skikda ?"
     a: "Les incontournables se répartissent en quatre familles : les plages (Filfila, Stora, Grande Plage), les sites naturels (cap Bougaroun, cascades de l'arrière-pays, randonnée Stora-Carrière), le patrimoine (vestiges historiques, mosquées, musée, souks) et les activités familiales (Marina d'Or Water Park, excursions en bateau depuis Stora). Une semaine sur place permet de combiner plusieurs de ces catégories sans se presser."
@@ -113,7 +112,7 @@ faq:
 
 <h2>Où loger pour rayonner sur toute la wilaya</h2>
 
-<p>Filfila, à 700 m de la mer, constitue une base pratique pour rayonner vers l'ensemble des sites de la wilaya : les plages du quartier se rejoignent à pied, tandis que Stora, le centre-ville, Collo et le cap Bougaroun restent accessibles en voiture dans la même journée. Consulter la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret du cadre de séjour, et <a href="/fr/apartments">nos appartements en bord de mer</a> permettent de comparer les formats disponibles selon la taille du groupe.</p>
+<p>Filfila, à 700 m de la mer, constitue une base pratique pour rayonner vers l'ensemble des sites de la wilaya : les plages du quartier se rejoignent à pied, tandis que Stora, le centre-ville, Collo et le cap Bougaroun restent accessibles en voiture dans la même journée. Consulter la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret du cadre de séjour, et <a href="/fr/apartments">nos appartements à Filfila</a> permettent de comparer les formats disponibles selon la taille du groupe.</p>
 
 <h3>Itinéraire suggéré sur trois jours</h3>
 
@@ -160,4 +159,4 @@ faq:
 <p class="p2">Une voiture facilite les déplacements vers Collo, le <strong>cap Bougaroun</strong> ou les cascades de l'arrière-pays. Pour les plages de Filfila, Stora et le centre-ville, les taxis et les distances courtes suffisent largement. Louer un véhicule pour deux ou trois jours reste la solution la plus pratique.</p>
 
 <h3 class="p1">Où loger pour visiter facilement toute la wilaya de Skikda ?</h3>
-<p class="p2">Filfila, à <strong>700 m de la mer</strong>, constitue une base centrale pratique : les plages sont accessibles à pied, tandis que Stora, le centre-ville, Collo et le cap Bougaroun restent à une distance raisonnable en voiture. Voir <a href="/fr/apartments">nos appartements en bord de mer</a>.</p>
+<p class="p2">Filfila, à <strong>700 m de la mer</strong>, constitue une base centrale pratique : les plages sont accessibles à pied, tandis que Stora, le centre-ville, Collo et le cap Bougaroun restent à une distance raisonnable en voiture. Voir <a href="/fr/apartments">nos appartements à Filfila</a>.</p>

@@ -13,7 +13,6 @@ keywords:
   - vacances ramadan algérie
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on visiter Skikda et se baigner pendant le Ramadan ?"
     a: "Oui, rien n'empêche la baignade pendant le Ramadan, y compris pour les personnes qui jeûnent : l'eau de mer ne rompt pas le jeûne tant qu'elle n'est pas avalée. À Skikda, l'eau est agréable de juin à novembre ; si le Ramadan tombe dans cette période une année donnée, les plages de Filfila restent accessibles. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Beaucoup de familles adaptent simplement l'horaire de la baignade au matin ou en fin d'après-midi, hors des heures les plus chaudes."

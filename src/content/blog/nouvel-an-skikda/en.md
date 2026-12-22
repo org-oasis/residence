@@ -13,7 +13,6 @@ keywords:
   - jacuzzi winter skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you swim in Skikda for New Year's?"
     a: "No, the swimming season in Skikda runs from June to November. In late December, the sea is still there to look at and the coastal walk remains pleasant in mild weather, but swimming is no longer the reason to visit. The F2 with a private jacuzzi offers a wellness alternative to enjoy warm water regardless of the weather or season."

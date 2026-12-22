@@ -13,7 +13,6 @@ keywords:
   - location appartement fête skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser un anniversaire à la Résidence Oasis ?"
     a: "Avec des invités, seulement avec l'accord préalable du propriétaire. Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés. La demande se fait par téléphone, WhatsApp ou Telegram, avant de réserver. La règle générale figure dans le règlement intérieur."

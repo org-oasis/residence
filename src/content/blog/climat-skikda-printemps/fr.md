@@ -13,7 +13,6 @@ keywords:
   - météo skikda printemps
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle température fait-il à Skikda au printemps ?"
     a: "Le printemps à Skikda se caractérise par un réchauffement progressif : mars reste frais avec des températures encore proches de l'hiver, avril marque une nette amélioration, et mai s'approche des premières journées vraiment chaudes. L'air se réchauffe plus vite que la mer, qui reste fraîche jusqu'en juin."

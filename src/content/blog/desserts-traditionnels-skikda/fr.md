@@ -13,7 +13,6 @@ keywords:
   - où manger un dessert à skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer, de la route côtière et d'un parc aquatique, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les desserts traditionnels à goûter à Skikda ?"
     a: "Quatre familles reviennent le plus souvent : le baklawa (pâte filo, miel, fruits secs), le makroud (semoule fourrée aux dattes), le kalb el louz ou « cœur d'amande » (semoule imbibée de sirop) et le griouech (pâte frite en rosace enrobée de miel). Ce sont des pâtisseries algériennes classiques, présentes à Skikda comme dans le reste du pays, préparées à base de semoule, de miel et de fruits secs."

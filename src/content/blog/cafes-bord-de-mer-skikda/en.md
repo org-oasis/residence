@@ -13,7 +13,6 @@ keywords:
   - where to get coffee in skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Are there seafront cafés in Skikda?"
     a: "Yes, several areas of the coastline have café terraces facing the sea, particularly around Filfila and the Stora port. The offering stays concentrated around these two beach areas rather than spread across the whole province coastline, about 20 km from central Skikda."

@@ -13,7 +13,6 @@ keywords:
   - circuit skikda filfila
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel itinéraire de 3 jours à Skikda et alentours ?"
     a: "Un programme équilibré consacre le premier jour aux plages de Filfila et à la détente autour de la résidence, le deuxième jour à Stora (port, excursion en bateau, Grande Plage) et le troisième jour à une excursion plus large vers Collo ou les sites touristiques de la wilaya. Ce découpage évite les longs trajets quotidiens et laisse du temps pour la plage chaque jour."

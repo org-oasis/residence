@@ -13,7 +13,6 @@ keywords:
   - safe swimming filfila
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Are there jellyfish at Filfila?"
     a: "Jellyfish can occasionally be reported along the Skikda coast, especially in late summer when the water reaches its warmest, around 26°C in August. Their presence stays occasional and isn't guaranteed year to year, unlike some other Mediterranean areas where shoals return more regularly."

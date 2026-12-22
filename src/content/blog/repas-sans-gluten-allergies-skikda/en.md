@@ -8,7 +8,7 @@ faq:
   - q: "Which Algerian dishes contain gluten?"
     a: "Couscous, traditional bread (kesra, matlou3), pastries and most breaded dishes contain gluten, since they are made from wheat semolina or flour. Meat or vegetable tagines, grilled meats and grilled fish are generally gluten-free, unless a marinade or flour-thickened sauce is involved."
   - q: "How can I cook gluten-free myself during a stay in Filfila?"
-    a: "Every apartment at Residence Oasis has an equipped kitchen (stovetop, oven, fridge, freezer), making it possible to prepare your own meals from fresh, locally bought produce while controlling every ingredient precisely. It is the safest option for a severe allergy or a strict gluten intolerance."
+    a: "Every apartment at Résidence Oasis has an equipped kitchen (stovetop, oven, fridge, freezer), making it possible to prepare your own meals from fresh, locally bought produce while controlling every ingredient precisely. It is the safest option for a severe allergy or a strict gluten intolerance."
   - q: "Where can I buy fresh, suitable produce near Filfila?"
     a: "Local markets in Skikda province offer fresh fruit, vegetables, meat and fish, naturally gluten-free in their raw state. Checking labels on processed products (sauces, canned goods, spice blends) remains necessary, since allergen labeling is not always systematic on locally sold packaging."
   - q: "What are the most common food allergies to anticipate in Algeria?"
@@ -17,7 +17,7 @@ faq:
     a: "Yes, provided meals are planned ahead rather than improvised on site. Cooking in the apartment with produce you selected yourself, and keeping a written list of allergens to avoid in French and Arabic, makes both restaurant meals and home cooking noticeably easier during the stay."
 ---
 
-<p>Eating gluten-free or managing a food allergy in Skikda takes active vigilance: the number of restaurants offering a certified gluten-free menu remains limited across the province, while the equipped kitchens in the 7 apartments at Residence Oasis let you cook your own suitable meals from fresh produce bought less than 20 km from Filfila.</p>
+<p>Eating gluten-free or managing a food allergy in Skikda takes active vigilance: the number of restaurants offering a certified gluten-free menu remains limited across the province, while the equipped kitchens in the 7 apartments at Résidence Oasis let you cook your own suitable meals from fresh produce bought less than 20 km from Filfila.</p>
 
 <p>Traditional Algerian cuisine relies heavily on wheat, as semolina for couscous or flour for bread and pastries, which complicates life for gluten-intolerant travelers. On top of that come seafood allergies, common in a coastal region where fish holds a central place, or tree-nut allergies found in some local sweets. This article covers which dishes to favor or avoid, how to communicate an allergy at a restaurant, and why cooking for yourself in the apartment is often the safest solution during a stay in Filfila.</p>
 
@@ -67,7 +67,7 @@ faq:
 
 <h2>Cooking for yourself: the most reliable safeguard against allergies</h2>
 
-<p>For a severe allergy or a strict gluten intolerance, preparing your own meals remains the safest method, since it lets you control every ingredient from start to finish. All 7 apartments at Residence Oasis in Filfila have an equipped kitchen (stovetop, oven, fridge, freezer), which makes this option realistic even for a short stay.</p>
+<p>For a severe allergy or a strict gluten intolerance, preparing your own meals remains the safest method, since it lets you control every ingredient from start to finish. All 7 apartments at Résidence Oasis in Filfila have an equipped kitchen (stovetop, oven, fridge, freezer), which makes this option realistic even for a short stay.</p>
 
 <h3>Where to buy fresh, verified produce</h3>
 
@@ -125,7 +125,7 @@ faq:
 <p class="p2"><strong>Couscous</strong>, traditional bread (kesra, matlou3), pastries and most breaded dishes contain gluten. Meat or vegetable tagines, grilled meats and grilled fish are generally gluten-free, unless a flour-based marinade or sauce is involved.</p>
 
 <h3 class="p1">How can I cook gluten-free myself during a stay in Filfila?</h3>
-<p class="p2">Every apartment at Residence Oasis has an <strong>equipped kitchen</strong> (stovetop, oven, fridge, freezer), making it possible to prepare your own meals from fresh, locally bought produce. It is the safest option for a severe allergy.</p>
+<p class="p2">Every apartment at Résidence Oasis has an <strong>equipped kitchen</strong> (stovetop, oven, fridge, freezer), making it possible to prepare your own meals from fresh, locally bought produce. It is the safest option for a severe allergy.</p>
 
 <h3 class="p1">Where can I buy fresh, suitable produce near Filfila?</h3>
 <p class="p2"><strong>Local markets</strong> in Skikda province offer fresh fruit, vegetables, meat and fish, naturally gluten-free in their raw state. Checking labels on processed products remains necessary, since allergen labeling is not always systematic.</p>

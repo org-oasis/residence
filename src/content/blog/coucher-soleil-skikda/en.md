@@ -13,7 +13,6 @@ keywords:
   - filfila seafront sunset
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you see the best sunset in Skikda?"
     a: "Three areas stand out: the seafront of Larbi Ben M'hidi beach in Filfila, nearly 7 km long, the rocky hills around Filfila with an open view over the bay, and Cap Bougaroun further west for a wilder panorama. The choice mostly depends on time available: an evening stroll along the Filfila seafront is enough for a fine sunset without any special trip."
@@ -114,7 +113,7 @@ faq:
 
 <h2>Where to stay to easily enjoy the sunset</h2>
 
-<p>To make the sunset part of the daily routine without organising an outing every evening, staying in the Jeanne d'Arc district in Filfila remains the most practical option. Oasis Residence is 700 m from the sea, making it possible to reach <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> on foot in the late afternoon, both for a late swim and for a simple sunset walk. To compare the available formats, the <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/blog/meilleure-plage-filfila">best beach in Filfila</a> stays within a few minutes' walk of most apartments.</p>
+<p>To make the sunset part of the daily routine without organising an outing every evening, staying in the Jeanne d'Arc district in Filfila remains the most practical option. Résidence Oasis is 700 m from the sea, making it possible to reach <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> on foot in the late afternoon, both for a late swim and for a simple sunset walk. To compare the available formats, the <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/blog/meilleure-plage-filfila">best beach in Filfila</a> stays within a few minutes' walk of most apartments.</p>
 
 <h3>Booking and practical arrangements</h3>
 
@@ -123,6 +122,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>The <strong>sunset in Skikda</strong> doesn't require complex planning: Larbi Ben M'hidi beach, the Filfila hills, Stora harbour and, for a more ambitious outing, Cap Bougaroun each offer a different atmosphere at the end of the day. The bathing season, from June to November, remains the most favourable period, and a well-located apartment with a balcony or terrace allows the evening sky to be enjoyed without even going out. To plan the rest of the stay, the <a href="/en/gallery">residence photo gallery</a> gives a preview of the outdoor spaces, and <a href="/en/blog">more tips on the blog</a> cover the beaches, excursions and activities in the area.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 

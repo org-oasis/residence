@@ -12,7 +12,7 @@ faq:
   - q: "Do you need to learn Arabic before travelling to Skikda?"
     a: "It is not essential, but a few polite words in Algerian Arabic (hello, thank you, please) are always appreciated and ease contact with residents. For most practical matters, booking, dining or getting around, French is largely sufficient in the Skikda wilaya."
   - q: "How do you communicate with the host to book an apartment in Skikda?"
-    a: "Contact is usually made in French, by WhatsApp, which simplifies exchanges for the diaspora and European travellers. At Oasis Residence, the booking, practical questions and stay follow-up are all handled in French from the first message through to arrival."
+    a: "Contact is usually made in French, by WhatsApp, which simplifies exchanges for the diaspora and European travellers. At Résidence Oasis, the booking, practical questions and stay follow-up are all handled in French from the first message through to arrival."
   - q: "Does tourism staff in Skikda speak other languages?"
     a: "In tourism-oriented venues, particularly in Filfila and Stora, French is generally well mastered, with some basic English among staff most used to dealing with foreign travellers. Outside these areas, French remains the most reliable fallback for a non-Arabic-speaking visitor."
 ---
@@ -53,7 +53,7 @@ faq:
 
 <p>For booking an apartment in Filfila, the most common channel remains <strong>WhatsApp in French</strong>, a direct and fast mode of contact particularly suited to the Maghrebi diaspora and European travellers. Exchanges cover availability, rates, payment terms and practical questions before arrival.</p>
 
-<p>At Oasis Residence, the whole journey, from first contact through to the stay itself, unfolds in French: availability request, information on the deposit paid by CCP bank transfer, date confirmation, then welcome on arrival. See the <a href="/en/contact">contact page and directions</a> for available channels, or directly the <a href="/en/apartments">available studios and F2/F3 units</a> to compare formats.</p>
+<p>At Résidence Oasis, the whole journey, from first contact through to the stay itself, unfolds in French: availability request, information on the deposit paid by CCP bank transfer, date confirmation, then welcome on arrival. See the <a href="/en/contact">contact page and directions</a> for available channels, or directly the <a href="/en/apartments">available studios and F2/F3 units</a> to compare formats.</p>
 
 <h3>A few useful words in Algerian Arabic</h3>
 
@@ -111,7 +111,7 @@ faq:
 <p class="p2">It is not essential. A few polite words in Algerian Arabic are appreciated, but for most practical matters, <strong>French is largely sufficient</strong> in the Skikda wilaya.</p>
 
 <h3 class="p1">How do you communicate with the host to book an apartment in Skikda?</h3>
-<p class="p2">Contact is usually made in <strong>French, by WhatsApp</strong>. At Oasis Residence, the booking and stay follow-up are handled in French, from the first message through to arrival. See the <a href="/en/contact">contact page and directions</a>.</p>
+<p class="p2">Contact is usually made in <strong>French, by WhatsApp</strong>. At Résidence Oasis, the booking and stay follow-up are handled in French, from the first message through to arrival. See the <a href="/en/contact">contact page and directions</a>.</p>
 
 <h3 class="p1">Does tourism staff in Skikda speak other languages?</h3>
 <p class="p2">In tourism-oriented venues, particularly in Filfila and Stora, <strong>French is generally well mastered</strong>, with some basic English among staff most used to dealing with foreign travellers.</p>

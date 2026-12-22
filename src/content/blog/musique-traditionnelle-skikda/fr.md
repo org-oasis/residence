@@ -13,7 +13,6 @@ keywords:
   - culture musicale algérie
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle musique traditionnelle écouter à Skikda ?"
     a: "Le chaâbi et la musique dite constantinoise (proche du malouf de l'est algérien) dominent les fêtes familiales de la région, mariages en tête. Ce répertoire, joué au oud, au violon alto, à la derbouka et au tar, se transmet surtout lors des cérémonies privées plutôt que dans des salles de concert dédiées, ce qui en fait une culture musicale vivante mais discrète pour un visiteur de passage."

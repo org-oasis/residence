@@ -13,7 +13,6 @@ keywords:
   - beach picnic skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you have a family picnic around Skikda?"
     a: "Three types of spots work well for a family picnic: Filfila's beaches such as Larbi Ben M'hidi for a picnic right by the sand, Filfila forest for shade under the trees, only outside the fire season, and the edges of the Stora - Carrière trail for a break after a short walk. The choice mostly depends on how hot the day is and the age of the children."

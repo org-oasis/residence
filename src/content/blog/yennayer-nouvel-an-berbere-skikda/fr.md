@@ -13,7 +13,6 @@ keywords:
   - séjour hiver skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que Yennayer et quand est-il fêté ?"
     a: "Yennayer est le Nouvel An du calendrier agraire berbère, fêté chaque 12 janvier en Algérie et dans les autres pays d'Afrique du Nord. Il marque le début d'une nouvelle année agricole, indépendante du calendrier musulman lunaire. En Algérie, Yennayer est un jour férié national depuis 2018, célébré aussi bien dans les régions berbérophones que dans les wilayas arabophones comme Skikda."
@@ -107,7 +106,7 @@ faq:
 
 <h2>Séjourner à Filfila pendant la période de Yennayer</h2>
 
-<p>La mi-janvier correspond au cœur de l'hiver à Skikda : climat méditerranéen doux mais pluvieux, sans baignade possible puisque la saison de baignade s'étend de juin à novembre. C'est en revanche une période très calme, avec les tarifs de base valables toute l'année hors dates estivales, et une disponibilité large dans <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, à 700 m de la mer.</p>
+<p>La mi-janvier correspond au cœur de l'hiver à Skikda : climat méditerranéen doux mais pluvieux, sans baignade possible puisque la saison de baignade s'étend de juin à novembre. C'est en revanche une période très calme, avec les tarifs de base valables toute l'année hors dates estivales, et une disponibilité large dans <a href="/fr/apartments">nos appartements</a> à Filfila, à 700 m de la mer.</p>
 
 <h3>Un format adapté à un séjour hivernal cocooning</h3>
 
@@ -155,4 +154,4 @@ faq:
 <p class="p2">Un visiteur peut observer l'ambiance générale (commerces fermés, repas de famille) mais assiste rarement à la célébration elle-même, qui reste <strong>privée et familiale</strong>. C'est surtout une période propice à un séjour calme et hors saison à Filfila.</p>
 
 <h3 class="p1">Quel temps fait-il à Skikda à la mi-janvier, période de Yennayer ?</h3>
-<p class="p2">La mi-janvier correspond au cœur de l'<strong>hiver méditerranéen</strong> à Skikda : climat doux mais pluvieux, sans baignade possible. C'est une période calme, avec les tarifs de base et une bonne disponibilité dans <a href="/fr/apartments">nos appartements en bord de mer</a>.</p>
+<p class="p2">La mi-janvier correspond au cœur de l'<strong>hiver méditerranéen</strong> à Skikda : climat doux mais pluvieux, sans baignade possible. C'est une période calme, avec les tarifs de base et une bonne disponibilité dans <a href="/fr/apartments">nos appartements à Filfila</a>.</p>

@@ -1,6 +1,6 @@
 ---
 title: "How to Get the 10% Discount From 7 Nights?"
-description: "Oasis Residence applies a 10% discount from 7 nights of rental, with no other tier. How it's calculated, examples and conditions."
+description: "Résidence Oasis applies a 10% discount from 7 nights of rental, with no other tier. How it's calculated, examples and conditions."
 heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "From how many nights does the 10% discount apply?"
@@ -17,7 +17,7 @@ faq:
     a: "The deposit stays based on the rate of a single night, with no adjustment linked to the discount. It is the final balance, paid on arrival, that includes the 10% reduction on the whole stay. How the deposit works is detailed in the article on the booking deposit and CCP transfer."
 ---
 
-<p>At Oasis Residence, any rental of <strong>7 nights</strong> or more automatically benefits from a <strong>10% discount</strong> on the rate in force, whatever the format booked. There is no other tier: no discount at 14 nights, no variable percentage, just this single threshold applied from the first full week.</p>
+<p>At Résidence Oasis, any rental of <strong>7 nights</strong> or more automatically benefits from a <strong>10% discount</strong> on the rate in force, whatever the format booked. There is no other tier: no discount at 14 nights, no variable percentage, just this single threshold applied from the first full week.</p>
 
 <p>For a traveller planning a stay of a week or more in Filfila, this rule simplifies the total budget calculation even before contacting the residence. What remains to clarify is exactly what amount the discount is calculated on, whether it combines with seasonal rate changes, and when it appears in the quote. This article details the mechanism, with calculation examples by apartment format.</p>
 
@@ -27,7 +27,7 @@ faq:
 
 <h3>No intermediate tier, no higher tier</h3>
 
-<p>Unlike some establishments that offer a progressive discount scale, Oasis Residence works with a single threshold. Booking 7 nights or booking 21 nights gives the same 10% discount rate: there is no additional tier at 14 days, nor a higher percentage for a longer stay.</p>
+<p>Unlike some establishments that offer a progressive discount scale, Résidence Oasis works with a single threshold. Booking 7 nights or booking 21 nights gives the same 10% discount rate: there is no additional tier at 14 days, nor a higher percentage for a longer stay.</p>
 
 <h3>A discount valid across all four formats</h3>
 
@@ -49,11 +49,11 @@ faq:
 
 <h3>{{EXTRA_PERSON_NOTE}}</h3>
 
-<p>Extra guests beyond the base capacity are still billed separately, on top of the apartment's nightly rate. The 10% discount applies to the apartment rate; the surcharge per extra guest follows its own logic, detailed in the article on <a href="/en/blog/personnes-supplementaires-residence-oasis">extra guests at Oasis Residence</a>.</p>
+<p>Extra guests beyond the base capacity are still billed separately, on top of the apartment's nightly rate. The 10% discount applies to the apartment rate; the surcharge per extra guest follows its own logic, detailed in the article on <a href="/en/blog/personnes-supplementaires-residence-oasis">extra guests at Résidence Oasis</a>.</p>
 
 <h2>Does the discount combine with seasonal rates?</h2>
 
-<p>Nightly rates at Oasis Residence vary by time of year: higher in July-August, intermediate in early and mid-September or early and mid-June, more accessible the rest of the year. The 7-night discount applies to the rate matching the booked period, whichever it is.</p>
+<p>Nightly rates at Résidence Oasis vary by time of year: higher in July-August, intermediate in early and mid-September or early and mid-June, more accessible the rest of the year. The 7-night discount applies to the rate matching the booked period, whichever it is.</p>
 
 <ul>
   <li>A stay of 7 nights or more in July-August: 10% off the high-season rate</li>

@@ -96,15 +96,15 @@ faq:
   <li>Check any waiting periods on the cancellation guarantee if subscribing late</li>
 </ul>
 
-<h2>Travel insurance and booking with Oasis Residence</h2>
+<h2>Travel insurance and booking with Résidence Oasis</h2>
 
-<p>Booking accommodation directly, without going through a third-party platform, does not remove the need for travel insurance, but it does simplify some practical aspects of the stay. Oasis Residence in Filfila works on a simple principle: a one-night deposit by CCP transfer to confirm the booking, the balance settled on arrival in dinars or euros, and no deposit required. This setup already reduces part of the financial risk tied to a booking, but it does not replace medical coverage or a cancellation guarantee in case of a personal mishap.</p>
+<p>Booking accommodation directly, without going through a third-party platform, does not remove the need for travel insurance, but it does simplify some practical aspects of the stay. Résidence Oasis in Filfila works on a simple principle: a one-night deposit by CCP transfer to confirm the booking, the balance settled on arrival in dinars or euros, and no deposit required. This setup already reduces part of the financial risk tied to a booking, but it does not replace medical coverage or a cancellation guarantee in case of a personal mishap.</p>
 
 <p>For any practical question about booking terms or availability by date, the <a href="/en/contact">contact page and directions</a> centralizes exchanges via WhatsApp, Telegram or phone. Travellers planning a family stay can also check the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, a format well suited to several generations gathering for a holiday.</p>
 
 <h2>Conclusion</h2>
 
-<p><strong>Travel insurance for Skikda</strong> is generally part of the visa application, and it remains a reasonable precaution for any stay, particularly for medical expenses, medical repatriation and cancellation. The cost generally stays modest relative to the total trip budget and the level of protection it provides against a mishap. Comparing several offers, checking Algeria-specific coverage and subscribing before departure remain the three essential reflexes. To plan the rest of the stay, <a href="/en/apartments">our beachfront apartments</a> and <a href="/en/blog">more tips on the blog</a> cover budget, transport and activities in Skikda.</p>
+<p><strong>Travel insurance for Skikda</strong> is generally part of the visa application, and it remains a reasonable precaution for any stay, particularly for medical expenses, medical repatriation and cancellation. The cost generally stays modest relative to the total trip budget and the level of protection it provides against a mishap. Comparing several offers, checking Algeria-specific coverage and subscribing before departure remain the three essential reflexes. To plan the rest of the stay, <a href="/en/apartments">our apartments in Filfila</a> and <a href="/en/blog">more tips on the blog</a> cover budget, transport and activities in Skikda.</p>
 
 <h2 class="p3">FAQ</h2>
 

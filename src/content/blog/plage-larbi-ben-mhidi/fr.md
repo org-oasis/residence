@@ -13,7 +13,6 @@ keywords:
   - itinéraire plage skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment accéder à la plage Larbi Ben M'hidi depuis Filfila ?"
     a: "Depuis la Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, la plage Larbi Ben M'hidi se rejoint à pied : 700 m, soit 8 à 10 minutes de marche. En voiture ou en taxi, le trajet prend deux à trois minutes, utile surtout avec du matériel encombrant ou de jeunes enfants. Depuis le centre-ville de Skikda, comptez environ 20 km de route."
@@ -114,6 +113,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>La <strong>plage Larbi Ben M'hidi</strong>, toujours appelée plage Jeanne d'Arc par de nombreux habitants et voyageurs, reste l'un des accès à la mer les plus appréciés de la wilaya de Skikda grâce à ses 7 km de sable fin et sa pente douce. Depuis la Résidence Oasis, comptez 8 à 10 minutes de marche pour l'atteindre, une distance qui permet d'y aller matin et soir. Pour comparer cette plage aux autres sites du littoral, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque option plus en profondeur.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

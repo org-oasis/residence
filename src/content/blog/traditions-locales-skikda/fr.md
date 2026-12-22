@@ -13,7 +13,6 @@ keywords:
   - vie locale wilaya de skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Parc aquatique avec ses toboggans devant des bâtiments blancs, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les principales traditions à découvrir à Skikda ?"
     a: "Trois axes concentrent l'essentiel de la vie traditionnelle locale : le calendrier religieux musulman qui rythme l'année (Ramadan, Aïd El-Fitr, Aïd El-Adha), les usages de sociabilité algériens (accueil, hospitalité, repas partagés) et l'artisanat régional visible sur les marchés. Une semaine de séjour permet d'en observer plusieurs, surtout si elle coïncide avec le mois de Ramadan ou une période de fête."

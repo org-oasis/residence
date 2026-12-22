@@ -17,7 +17,7 @@ faq:
     a: "The equipped kitchen already allows preparing bottles and homemade baby food, but specific baby gear (travel cot, bottle warmer, high chair) is not systematically provided as standard. It's advisable to flag this need in advance to check availability for the chosen apartment."
 ---
 
-<p>The <strong>equipment provided in Skikda apartments</strong>, particularly in the professional furnished residences of Filfila, covers the full range of needs for a stay without dependence on a hotel or on-site purchases. Equipped kitchen, air conditioning, high-speed Wi-Fi, full bedding and free parking form the common base of Oasis Residence's seven units, with variations depending on the chosen format.</p>
+<p>The <strong>equipment provided in Skikda apartments</strong>, particularly in the professional furnished residences of Filfila, covers the full range of needs for a stay without dependence on a hotel or on-site purchases. Equipped kitchen, air conditioning, high-speed Wi-Fi, full bedding and free parking form the common base of Résidence Oasis's seven units, with variations depending on the chosen format.</p>
 
 <p>For a traveller comparing several listings before booking, knowing the precise equipment list avoids unpleasant surprises on arrival and helps choose the format best suited to the group: a couple, a family with a baby, or an extended stay requiring more self-sufficiency. This article details the full inventory by category, the differences between the seven available formats, and points to check before confirming a booking.</p>
 
@@ -147,7 +147,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>equipment provided in Skikda apartments</strong> covers the essentials of a self-sufficient, comfortable stay: equipped kitchen, air conditioning, high-speed Wi-Fi, full bedding and free parking across Oasis Residence's seven units, complemented by the jacuzzi and sauna of the dedicated suite or the private terrace of the F3. Checking the few specific points (washing machine, baby gear) before booking avoids any disappointment on arrival. To compare equipment by format, browse <a href="/en/apartments">all residence accommodations</a> or view the <a href="/en/gallery">residence photo gallery</a> for each unit, and contact the team directly via the <a href="/en/contact">contact page and directions</a> for any specific equipment question.</p>
+<p>The <strong>equipment provided in Skikda apartments</strong> covers the essentials of a self-sufficient, comfortable stay: equipped kitchen, air conditioning, high-speed Wi-Fi, full bedding and free parking across Résidence Oasis's seven units, complemented by the jacuzzi and sauna of the dedicated suite or the private terrace of the F3. Checking the few specific points (washing machine, baby gear) before booking avoids any disappointment on arrival. To compare equipment by format, browse <a href="/en/apartments">all residence accommodations</a> or view the <a href="/en/gallery">residence photo gallery</a> for each unit, and contact the team directly via the <a href="/en/contact">contact page and directions</a> for any specific equipment question.</p>
 
 <h2 class="p3">FAQ</h2>
 

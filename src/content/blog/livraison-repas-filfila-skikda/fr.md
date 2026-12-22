@@ -13,7 +13,6 @@ keywords:
   - repas résidence oasis
 heroImage: "/assets/1-STUDIO/02.avif"
 heroAlt: "Cuisine équipée du studio de la Résidence Oasis à Filfila, avec plaque et four"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il une application de livraison de repas à Filfila ?"
     a: "Aucune n'a pu être confirmée fin 2026, ni à Filfila ni à Skikda. Le plus sûr est d'ouvrir l'application pendant le séjour et de saisir l'adresse exacte pour voir si des restaurants s'affichent."

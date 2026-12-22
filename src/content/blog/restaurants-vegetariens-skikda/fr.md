@@ -13,7 +13,6 @@ keywords:
   - où manger sans viande skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des restaurants végétariens à Skikda ?"
     a: "Les restaurants exclusivement végétariens restent rares à Skikda. La cuisine locale est traditionnellement centrée sur la viande et le poisson. En revanche, de nombreux plats traditionnels (légumes, légumineuses, salades, pâtisseries) sont végétariens par nature et disponibles presque partout, même sans carte dédiée."

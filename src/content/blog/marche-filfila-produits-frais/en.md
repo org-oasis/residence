@@ -13,7 +13,6 @@ keywords:
   - stora fresh fish shopping
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Water park seen from the air, with its pools and slides, Skikda province"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you buy fresh produce in Filfila?"
     a: "The Jeanne d'Arc neighborhood in Filfila has local shops (fruit, vegetables, groceries) that are convenient for everyday shopping. For a wider selection of fruit and vegetables or a traditional market atmosphere, downtown Skikda, about 20 km away, remains the reference. For fresh fish, the port of Stora, about thirty minutes away, is the most reliable address in the province."
@@ -118,7 +117,7 @@ faq:
 
 <h2>Where to stay to make fresh-produce shopping easier</h2>
 
-<p>Staying in the Jeanne d'Arc neighborhood in Filfila makes it easy to combine everyday local shopping, a fresh-fish trip to Stora about thirty minutes away, and a shopping excursion downtown to Skikda for a longer stay. Résidence Oasis sits 700 m from the sea, with <a href="/en/apartments">our beachfront apartments</a> all equipped with a full kitchen for easily cooking locally bought produce.</p>
+<p>Staying in the Jeanne d'Arc neighborhood in Filfila makes it easy to combine everyday local shopping, a fresh-fish trip to Stora about thirty minutes away, and a shopping excursion downtown to Skikda for a longer stay. Résidence Oasis sits 700 m from the sea, with <a href="/en/apartments">our apartments in Filfila</a> all equipped with a full kitchen for easily cooking locally bought produce.</p>
 
 <h3>Booking and practical terms</h3>
 

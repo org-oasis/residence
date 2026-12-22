@@ -13,7 +13,6 @@ keywords:
   - ramadan holiday algeria
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you visit Skikda and swim during Ramadan?"
     a: "Yes, nothing prevents swimming during Ramadan, even for people who are fasting: seawater doesn't break the fast as long as it isn't swallowed. In Skikda the water is pleasant from June to November; if Ramadan falls within that window in a given year, Filfila's beaches remain accessible. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Many families simply shift their swim time to the morning or late afternoon, away from the hottest hours."

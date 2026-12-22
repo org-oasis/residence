@@ -13,7 +13,6 @@ keywords:
   - visiter marché skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels marchés traditionnels visiter à Skikda ?"
     a: "Le marché du centre-ville de Skikda reste la référence pour une expérience de souk traditionnel, à environ 20 km de Filfila. On y trouve fruits et légumes de saison, épices, produits d'épicerie et quelques étals d'artisanat, dans une ambiance populaire et animée, très différente des commerces de proximité du quartier Jeanne d'Arc."

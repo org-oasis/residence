@@ -13,7 +13,6 @@ keywords:
   - light pollution skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you stargaze at night in Filfila?"
     a: "Yes. Filfila sits about 20 km from downtown Skikda, far from the city's main light pollution, with a wooded massif that keeps artificial lighting confined to the immediate surroundings of housing. On clear nights, especially away from the full moon, the sky is noticeably easier to read than in an urban area, and no special equipment is needed to start enjoying it."

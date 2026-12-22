@@ -103,6 +103,8 @@ faq:
 
 <p><strong>Stora beach</strong> is worth the detour not as a substitute for Filfila's sandy beaches, but as a complement: a fishing-harbour atmosphere, boat excursions to otherwise unreachable coves, and fresh fish restaurants renowned throughout the region. Half a day is generally enough to fully enjoy it, alongside a main beach stay based in Filfila. To compare all the region's beaches, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover each site in depth.</p>
 
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
+
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is Stora beach worth the detour from Filfila?</h3>

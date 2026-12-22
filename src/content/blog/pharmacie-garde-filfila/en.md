@@ -4,70 +4,66 @@ description: "On-duty pharmacy in Filfila and Skikda: how the rota system works,
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "Is there an on-duty pharmacy in Filfila?"
-    a: "Yes. As everywhere in Algeria, a rotating duty system guarantees at least one open pharmacy in the evening, on weekends and on public holidays across Filfila and the wider Skikda province. The on-duty pharmacy changes on a rota, so the exact address varies from week to week."
+    a: "Not necessarily every night. The order of 20 August 2014 provides for duty in the daytime only, on Fridays and public holidays, in municipalities with three pharmacies or fewer. Check the list of the month at the municipality or in a pharmacy window."
   - q: "How does the pharmacy duty rota work in Algeria?"
-    a: "Pharmacies within the same area take turns covering off-hours, including nights, so continuous coverage is guaranteed. The schedule is usually posted on each pharmacy's window, published by local health authorities, or available through your accommodation. Outside its duty slot, an outlet stays closed but shows where to go instead."
+    a: "The health directorate of the wilaya draws up a list for each municipality every month. Duty runs from 7 pm to 8 am at night, and from 8 am to 7 pm on Fridays and public holidays. The list is posted at the municipality, in pharmacies and in health centres."
   - q: "Where can I find a pharmacy open at night or on weekends near Filfila?"
-    a: "The most reliable move is to ask your accommodation staff on arrival: they usually know the current on-duty pharmacy and can point you there quickly. Central Skikda, about 25 minutes from Filfila, has more outlets and improves the odds of finding one open outside the rota."
+    a: "Read the duty list posted on a pharmacy in the municipality and call before you travel. Central Skikda, 20 km and about 25 minutes away by car, has its own list."
   - q: "What if no pharmacy is open nearby?"
-    a: "For a non-urgent need, it is best to wait until normal opening the next morning. For something that cannot wait, national emergency services operate across the whole territory, including Filfila and the surrounding towns of Skikda province."
+    a: "If the situation is serious, call civil protection on 14 or 1021 without waiting. For a minor problem, use your kit and go to the pharmacy the next morning."
   - q: "Should I bring my own travel medicine kit to Skikda?"
-    a: "Strongly recommended. A basic kit (pain relievers, anti-diarrheal, plasters, antiseptic, sunscreen, mosquito repellent, regular personal medication) avoids an urgent pharmacy search for a minor issue, especially in the evening or on a distant duty day."
-  - q: "Do Skikda pharmacies stock European brand-name products?"
-    a: "Algerian pharmacies offer a wide range of generic medicines plus local and international brands, but not every European reference is systematically stocked. Travellers on a specific treatment should bring enough for the whole stay, together with the prescription."
+    a: "Yes. A simple kit is enough: medicine for pain and fever, plasters, antiseptic, sunscreen, mosquito repellent, and your personal treatments with the prescription."
+  - q: "Can I find my usual medicines in Skikda?"
+    a: "We cannot guarantee it. Bring your treatment for the whole stay, with a few extra days, and write down the name of the active ingredient: the brand can change from one country to another."
 ---
 
-<p>Yes, an <strong>on-duty pharmacy in Filfila</strong> is available thanks to the rota system used across Algeria: at any given time, including evenings, weekends and public holidays, at least one pharmacy in the area stays open to handle urgent needs. The challenge is not whether the service exists, but knowing which outlet is on duty at the exact moment you need it, since the rota rotates regularly between pharmacies.</p>
+<p>An <strong>on-duty pharmacy in Filfila</strong> is not guaranteed every night. An order of 2014 organises pharmacy duty by municipality, with a list published every month. In municipalities with three pharmacies or fewer, it provides only for daytime duty, on Fridays and public holidays. Check the posted list, and keep central Skikda in mind, 25 minutes away.</p>
 
-<p>For a French-speaking traveller or a diaspora member planning a stay at <strong>Oasis Residence</strong> in Filfila, this question comes up often, especially with young children or an ongoing treatment. This guide explains how Algeria's duty system actually works, where to check in Filfila and Skikda province, what to do for a genuine emergency, and how to prepare a medicine kit to limit surprises during the stay.</p>
+<p>We found no up-to-date list of on-duty pharmacies in Filfila online. This guide therefore explains the rule, the places where the list must be posted, the emergency numbers and the medicine kit to prepare before you leave.</p>
 
-<h2>How the on-duty pharmacy system works in Algeria</h2>
+<h2>How pharmacy duty works in Algeria</h2>
 
-<p>As in every major Algerian city, the pharmaceutical duty organisation in Skikda province relies on a local rota coordinated between outlets in the same geographic area. The goal is simple: guarantee that at least one pharmacy stays accessible outside normal opening hours, seven days a week, all year round, including public and religious holidays.</p>
+<p>The rule comes from the order of 20 August 2014, published in Official Journal no. 54. Pharmacies open from 8 am to 7 pm, sometimes until 10 pm with an approval. <strong>Duty hours</strong> run from 8 am to 7 pm on Fridays and public holidays, and from 7 pm to 8 am at night.</p>
 
-<h3>A weekly rotation between neighbouring outlets</h3>
+<h3>The case of small municipalities</h3>
 
-<p>The duty schedule generally rotates on a weekly basis, or in day blocks, between pharmacies in the same neighbourhood or municipality. In practice, this means no single outlet is "on duty" permanently: it takes turns with its neighbours according to a schedule set by local health authorities and professional bodies.</p>
+<p>Where there are three pharmacies or fewer, the order provides for duty <strong>in the daytime only</strong>, on Fridays and public holidays. We could not confirm the number of pharmacies in the municipality of Filfila. So do not count on a night pharmacy near the residence unless you have checked.</p>
 
-<h3>Where to check the duty schedule</h3>
+<h3>Where to read the duty list</h3>
 
-<p>The duty schedule is usually posted directly on each pharmacy's shopfront or window, so you can see at a glance where to go if the outlet you visited is closed. It may also be available through the province's health authorities. In practice, for a tourist stay, the fastest way remains checking locally on arrival rather than trying to find the information remotely before departure.</p>
+<p>The health directorate of the wilaya draws up the list every month, municipality by municipality, with names, addresses and phone numbers. It must be posted at the municipality or daïra offices, in health centres and in the pharmacies of the municipality.</p>
 
-<h2>Finding a pharmacy in Filfila and the surrounding area</h2>
+<h2>Finding a pharmacy from Résidence Oasis</h2>
 
-<p>Filfila is a seaside town in Skikda province, organised around several residential neighbourhoods and local shopping areas. Pharmacy coverage is present but proportional to the town's size, less dense than downtown Skikda.</p>
+<p>The residence is in the Jeanne d'Arc district of Filfila. Look for a pharmacy in the daytime, as soon as you arrive, rather than on the evening when you need one. Take a photo of the posted duty list: it gives the phone numbers.</p>
 
-<h3>Ask your accommodation for guidance</h3>
+<h3>Call before you travel</h3>
 
-<p>The most effective reflex for a traveller is to ask their accommodation staff on arrival. A professional furnished residence like Oasis Residence typically follows local updates and can quickly point a guest to the current on-duty pharmacy, or to the nearest health centre if needed. It is a simple courtesy, reachable through the residence's <a href="/en/contact">contact page and directions</a>, worth using whenever in doubt.</p>
+<p>Call the pharmacy named on the list before you set off, to know whether it is open and whether it has the product. You can also ask the owner for information by <a href="/en/contact">phone, WhatsApp or Telegram</a>. The residence has no reception desk: in an emergency, call the emergency services first.</p>
 
-<h3>Head toward central Skikda if needed</h3>
+<h3>Going to central Skikda</h3>
 
-<p>Downtown Skikda, about a 25-minute drive from Filfila depending on traffic, concentrates a higher number of pharmacies. If in doubt about local availability, especially late at night, heading toward the city centre statistically improves your chances of finding an open outlet, on duty or not.</p>
-
-<h3>Plan ahead before heading further afield</h3>
-
-<p>For excursions planned toward Stora, Collo or inland areas of the province, it is worth checking for a pharmacy along the route before setting off, particularly for late-afternoon or evening outings. Rural zones and smaller towns have a more limited supply than Skikda city.</p>
+<p>Central Skikda is 20 km away, about 25 minutes by car. The town has its own duty list. If you have no car, plan how to get there before you need to: the article about <a href="/en/blog/se-deplacer-skikda-sans-voiture">getting around Skikda without a car</a> can help.</p>
 
 <h2>What to do in a genuine medical emergency</h2>
 
-<p>Telling apart a routine pharmaceutical need from a real medical emergency changes the course of action. It is worth clarifying this before departure so as not to worry unnecessarily on site.</p>
+<p>A pharmacy does not replace the emergency services. If someone is seriously unwell, badly injured or has trouble breathing, do not wait to find an open pharmacy.</p>
 
-<h3>For a non-urgent need</h3>
+<h3>Numbers to keep</h3>
 
-<p>A headache, a minor cut, a light sunburn or mild digestive discomfort can generally wait for a pharmacy's normal opening the next morning, provided you have a basic kit to get through the night. This type of issue does not justify searching for an on-duty outlet in the middle of the night.</p>
+<p>Civil protection answers on 14 or 1021. The police answer on 17 and the gendarmerie on 1055. At sea, the coast guard answers on 1054. The article on <a href="/en/blog/numeros-urgence-skikda">emergency numbers in Skikda</a> lists them all.</p>
 
-<h3>For a real emergency</h3>
+<h3>Saying where you are</h3>
 
-<p>As everywhere in Algeria, <strong>national emergency services</strong> (civil protection, medical assistance, police) operate across the whole territory, including Filfila and the surrounding municipalities of Skikda province. When in doubt about the severity of a situation, it is better to call on these services or on your accommodation staff rather than lose time searching for an on-duty pharmacy yourself.</p>
+<p>Say that you are at Résidence Oasis, Jeanne d'Arc district, in Filfila, 600 m from Rusica Park. Give the floor as well: the apartments are on floors 1 to 3, with no lift.</p>
 
 <h3>Keep useful documents at hand</h3>
 
-<p>For any stay, it is recommended to keep a copy of your ID card or passport separate from the original, along with any current prescriptions if you are on a treatment. These documents make things easier at a pharmacy or health centre if needed.</p>
+<p>Keep your prescriptions and a photo of your identity documents with you. If you take a treatment, write down the name of the active ingredient and the dose: a brand can have a different name from one country to another.</p>
 
-<h2>Preparing your medicine kit before heading to Skikda</h2>
+<h2>Preparing your kit before you leave</h2>
 
-<p>The best way to avoid an urgent search for an on-duty pharmacy remains packing a travel kit suited to the summer climate and planned activities (beach, hiking, excursions).</p>
+<p>A simple kit saves you from looking for a pharmacy for a minor problem. Ask your doctor or pharmacist for advice, above all for a child or a pregnant woman.</p>
 
 <table>
   <thead>
@@ -78,68 +74,56 @@ faq:
     <tr><td>Digestion</td><td>Anti-diarrheal, stomach relief</td><td>Diet change, heat</td></tr>
     <tr><td>Wounds</td><td>Plasters, antiseptic, tape</td><td>Minor cuts, blisters from walking</td></tr>
     <tr><td>Sun</td><td>High-factor sunscreen, after-sun</td><td>Extended summer exposure</td></tr>
-    <tr><td>Insects</td><td>Mosquito repellent</td><td>Evenings outdoors, coastal areas</td></tr>
+    <tr><td>Insects</td><td>Mosquito repellent</td><td>Evenings outdoors</td></tr>
     <tr><td>Personal treatments</td><td>Usual medication + prescription</td><td>Continuity of ongoing treatment</td></tr>
   </tbody>
 </table>
 
-<h3>The special case of children and babies</h3>
+<h3>With children</h3>
 
-<p>For a family travelling with young children, it is also worth packing a thermometer, a paediatric antipyretic and the baby's usual hygiene products, since not every format is guaranteed to be available locally, especially outside duty hours. Accommodation with an equipped kitchen, such as an <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, also makes preparing bottles or specific meals easier and more autonomous.</p>
+<p>Add a thermometer, the fever medicine your child usually takes and their hygiene products. All apartments have a fitted kitchen and a fridge, useful for bottles or a product that must stay cold. The <a href="/en/apartments/f3-terrasse-7">F3</a> sleeps up to 8 people.</p>
 
-<h3>Chronic treatments: pack generously</h3>
+<h3>With a regular treatment</h3>
 
-<p>For an ongoing treatment (blood pressure, diabetes, allergies), it is better to bring enough for the entire stay, plus a safety margin in case of an unexpected extension, rather than counting on finding the exact same reference at a local pharmacy.</p>
+<p>Bring enough for the whole stay, plus a few extra days, with the prescription. Keep these medicines in your hand luggage if you fly. Do not count on finding the same brand or the same dose in a local pharmacy.</p>
 
-<h2>Medicine and brand availability in Algeria</h2>
+<h2>What to bring rather than look for on the spot</h2>
 
-<p>Algerian pharmacies, including in Skikda, offer a wide range of generic medicines as well as recognised local and international brands. Availability, however, varies by specific reference, and some particular European brands are not systematically imported.</p>
-
-<h3>What is generally easy to find</h3>
+<p>We do not know what the pharmacies of Skikda have in stock. So bring what you cannot easily replace:</p>
 
 <ul>
-  <li>Common pain relievers and antipyretics</li>
-  <li>First-aid products (plasters, antiseptics, gauze)</li>
-  <li>Sunscreens and after-sun from major brands</li>
-  <li>Anti-diarrheals and stomach relief</li>
-  <li>Mosquito repellents</li>
+  <li>Medicines for a regular treatment, with the prescription</li>
+  <li>Contact lenses, their solution and a pair of glasses</li>
+  <li>The milk or products that suit your baby</li>
+  <li>A personal device, such as a blood glucose meter, with its batteries</li>
 </ul>
 
-<h3>What is better to bring yourself</h3>
+<h2>During your stay</h2>
 
-<ul>
-  <li>Brand-specific medication tied to a chronic treatment</li>
-  <li>Certain specific medical devices (contact lenses, specialised equipment)</li>
-  <li>Paediatric products in a specific format or brand</li>
-  <li>Specific non-generic supplements or vitamins</li>
-</ul>
+<p>Sun and sea cause the minor problems that are easiest to avoid: protect yourself in the hot hours, drink water, and swim between the rescue posts. The article about <a href="/en/blog/climat-skikda-ete">the summer climate in Skikda</a> gives other precautions.</p>
 
-<h2>Common sense for a relaxed stay in Filfila</h2>
-
-<p>Most travellers staying in Filfila or Skikda province never need to search for an on-duty pharmacy in an emergency, provided they travel with a well-thought-out basic kit and keep the right reflexes in mind. Algeria's duty system operates reliably across the territory, including during the peak tourist season from June to November, which happens to match Skikda's <strong>swimming season</strong>.</p>
-
-<p>For any practical question before or during the stay, the Oasis Residence team remains directly reachable and can quickly point you to the right local resource. To prepare calmly for the trip, <a href="/en/blog">more tips on the blog</a> cover health precautions, general safety and practical steps to know before arriving in Skikda, and <a href="/en/apartments">all residence accommodations</a> help you choose a unit suited to your needs.</p>
+<p>If you need accommodation with a specific feature, compare the <a href="/en/apartments">seven apartments</a> before you book, and ask the owner your questions.</p>
 
 <h2>Conclusion</h2>
 
-<p>An <strong>on-duty pharmacy in Filfila</strong> is well accessible thanks to the national rota system between outlets, which guarantees continuous coverage even in the evening and on weekends. The key is knowing where to check at the right moment: a pharmacy's window, local health authorities, or simply your accommodation's staff. A basic medicine kit, prepared before departure, remains the best way to avoid any urgent search for a minor issue during a stay in Skikda.</p>
+<p>Check for an <strong>on-duty pharmacy in Filfila</strong> on the list of the month, posted at the municipality, in the pharmacies and in the health centres. At night, it may be in another municipality. Travel with a kit and your treatments, and keep 14 and 1021 in your phone.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is there an on-duty pharmacy in Filfila?</h3>
-<p class="p2">Yes. As everywhere in Algeria, a <strong>rotating duty system</strong> guarantees at least one open pharmacy in the evening, on weekends and on public holidays across Filfila and Skikda province. The on-duty pharmacy changes on a rota, so the exact address varies week to week.</p>
+<p class="p2">Not necessarily every night. The order of 20 August 2014 provides for duty <strong>in the daytime only, on Fridays and public holidays</strong>, in municipalities with three pharmacies or fewer. Check the list of the month at the municipality or in a pharmacy window.</p>
 
 <h3 class="p1">How does the pharmacy duty rota work in Algeria?</h3>
-<p class="p2">Pharmacies in the same area take turns covering off-hours through a <strong>rota</strong>, guaranteeing continuous coverage including at night. The schedule is usually posted on each pharmacy's window or shared by local health authorities.</p>
+<p class="p2">The health directorate of the wilaya draws up a <strong>list for each municipality</strong> every month. Duty runs from 7 pm to 8 am at night, and from 8 am to 7 pm on Fridays and public holidays. The list is posted at the municipality, in pharmacies and in health centres.</p>
 
 <h3 class="p1">Where can I find a pharmacy open at night or on weekends near Filfila?</h3>
-<p class="p2">The most reliable move is to <strong>ask your accommodation staff</strong> on arrival via the <a href="/en/contact">contact page and directions</a>: they usually know the current on-duty pharmacy. Central Skikda, about 25 minutes away, has more outlets.</p>
+<p class="p2">Read the <strong>duty list</strong> posted on a pharmacy in the municipality and call before you travel. Central Skikda, 20 km and about 25 minutes away by car, has its own list.</p>
 
 <h3 class="p1">What if no pharmacy is open nearby?</h3>
-<p class="p2">For a non-urgent need, it is best to wait until the next morning. For something that cannot wait, <strong>national emergency services</strong> operate across the whole territory, including Filfila and the surrounding towns.</p>
+<p class="p2">If the situation is serious, call <strong>civil protection on 14 or 1021</strong> without waiting. For a minor problem, use your kit and go to the pharmacy the next morning.</p>
 
 <h3 class="p1">Should I bring my own travel medicine kit to Skikda?</h3>
-<p class="p2">Strongly recommended. A <strong>basic kit</strong> (pain relievers, anti-diarrheal, plasters, antiseptic, sunscreen, mosquito repellent, personal medication) avoids an urgent pharmacy search for a minor issue.</p>
+<p class="p2">Yes. A <strong>simple kit</strong> is enough: medicine for pain and fever, plasters, antiseptic, sunscreen, mosquito repellent, and your personal treatments with the prescription.</p>
 
-<h3 class="p1">Do Skikda pharmacies stock European brand-name products?</h3>
-<p class="p2">Algerian pharmacies offer a wide range of <strong>generic medicines</strong> plus local and international brands, but not every European reference is systematically stocked. Bring a specific treatment in sufficient quantity, with the prescription.</p>
+<h3 class="p1">Can I find my usual medicines in Skikda?</h3>
+<p class="p2">We cannot guarantee it. Bring your treatment for the whole stay, with a few extra days, and write down the <strong>name of the active ingredient</strong>: the brand can change from one country to another.</p>

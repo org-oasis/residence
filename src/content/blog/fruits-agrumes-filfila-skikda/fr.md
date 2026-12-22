@@ -13,7 +13,6 @@ keywords:
   - produits frais skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel, avec ses bassins et ses toboggans, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels fruits locaux peut-on déguster à Filfila ?"
     a: "La région de Skikda propose des agrumes (oranges, clémentines, citrons) de novembre à février, puis des fruits d'été comme les figues, le raisin et la pastèque de juin à septembre. Les étals du quartier Jeanne d'Arc à Filfila et le centre-ville de Skikda, à 20 km, couvrent l'essentiel de ces produits de saison."

@@ -13,7 +13,6 @@ keywords:
   - inventaire location skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels équipements sont fournis dans les appartements à Skikda ?"
     a: "Le socle commun comprend cuisine équipée (plaque, four, réfrigérateur, cafetière), climatisation réversible, Wi-Fi haut débit, literie complète, salle de bain avec eau chaude, TV et parking gratuit. Les formats supérieurs comme le F2 avec jacuzzi ou le F3 avec terrasse ajoutent des équipements spécifiques : jacuzzi privatif, sauna norvégien ou espace extérieur privé."

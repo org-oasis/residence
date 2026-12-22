@@ -13,7 +13,6 @@ keywords:
   - appartement meublé un mois skikda
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit et canapé, pour un séjour d'un mois à Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel budget prévoir pour un mois à Skikda ?"
     a: "D'abord le logement : à partir de {{TIER_STUDIO_EUR}} € ({{TIER_STUDIO_DZD}} DA) la nuit pour un studio au tarif de base, moins 10 %, soit 27 nuits payées pour 30. S'ajoutent les courses, les repas dehors et les trajets, qui dépendent des habitudes de chacun."

@@ -7,7 +7,7 @@ faq:
     a: "There are some every summer, in numbers that vary with rain, wind and nearby vegetation. The common mosquito bites at dusk and at night. The tiger mosquito, reported in Skikda by a study published in 2021, bites in broad daylight. Useful protection therefore covers the whole day."
   - q: "What is the best mosquito protection for a stay in Skikda?"
     a: "Several measures together: a repellent with DEET, icaridin or IR3535 on exposed skin, long light-coloured clothes, a closed and air-conditioned bedroom, and a mosquito net. Emptying water from saucers and buckets also stops them from breeding on the spot."
-  - q: "Are Oasis Residence apartments protected against mosquitoes?"
+  - q: "Are Résidence Oasis apartments protected against mosquitoes?"
     a: "All of them are air-conditioned, so it is possible to sleep with the windows closed. No bed net or window screen is listed in the equipment: bring your own, with a repellent and, if needed, a diffuser. For any question before arrival, WhatsApp, Telegram and phone remain available."
   - q: "Should I bring a mosquito net for a stay in Filfila?"
     a: "Yes, it is advised, and strongly so with a baby or young child. A lightweight travel net protects at night and during naps, lets you open the window and keeps working during a power cut, when the air conditioning and the diffuser stop."
@@ -58,7 +58,7 @@ faq:
 
 <p>For an infant, a cot net comes before any product. Every repellent has a minimum age and a maximum number of applications per day, printed on the label: follow them, and ask a pharmacist or doctor for advice for a baby or during pregnancy. Scented wristbands do not replace a repellent.</p>
 
-<h2>In the Oasis Residence apartments</h2>
+<h2>In the Résidence Oasis apartments</h2>
 
 <p>All seven apartments are air-conditioned, so it is possible to sleep with the windows closed even in August. It is the simplest protection, and it is included. On the other hand, <strong>no bed net or window screen is listed</strong> in the equipment: pack one, especially with a baby. Repellent and a diffuser should also be brought. The article on <a href="/en/blog/climatisation-location-skikda">air conditioning in a Skikda rental</a> explains how the unit works.</p>
 
@@ -114,7 +114,7 @@ faq:
 <h3 class="p1">What is the best mosquito protection for a stay in Skikda?</h3>
 <p class="p2">Several measures together: a <strong>repellent with DEET, icaridin or IR3535</strong> on exposed skin, long light-coloured clothes, a closed and air-conditioned bedroom, and a mosquito net. Emptying water from saucers and buckets also stops them from breeding on the spot.</p>
 
-<h3 class="p1">Are Oasis Residence apartments protected against mosquitoes?</h3>
+<h3 class="p1">Are Résidence Oasis apartments protected against mosquitoes?</h3>
 <p class="p2">All of them are <strong>air-conditioned</strong>, so it is possible to sleep with the windows closed. No bed net or window screen is listed in the equipment: bring your own, with a repellent and, if needed, a diffuser. For any question before arrival, <a href="/en/contact">WhatsApp, Telegram and phone</a> remain available.</p>
 
 <h3 class="p1">Should I bring a mosquito net for a stay in Filfila?</h3>

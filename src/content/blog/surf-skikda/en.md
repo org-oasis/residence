@@ -17,7 +17,7 @@ faq:
     a: "Paddleboarding or kayaking early in the morning, snorkelling at an authorised beach or a long walk on the beach. Rentals must be checked on the spot, especially outside the season."
 ---
 
-<p><strong>Surfing in Skikda</strong> is possible but occasional: it takes a north or north-west wind, mostly from October to March, and a board of your own. No school or rental could be confirmed in the wilaya. In summer the sea is usually too calm. Filfila beach, 7 km long, is 700 m from Oasis Residence.</p>
+<p><strong>Surfing in Skikda</strong> is possible but occasional: it takes a north or north-west wind, mostly from October to March, and a board of your own. No school or rental could be confirmed in the wilaya. In summer the sea is usually too calm. Filfila beach, 7 km long, is 700 m from Résidence Oasis.</p>
 
 <p>For anyone used to Atlantic waves, an honest answer before leaving is better. Here is why the Mediterranean works differently, when to try your luck, which risks to take seriously and which activities to choose when the sea is flat.</p>
 
@@ -98,7 +98,7 @@ faq:
 
 <h2>Staying near the beach</h2>
 
-<p>A ten-minute walk is enough to check the state of the sea from Oasis Residence. The <a href="/en/apartments">apartments</a> sleep 3 to 8 people, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night for the studio in low season, which is also the season for waves. The washing machine helps with salty clothes. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+<p>A ten-minute walk is enough to check the state of the sea from Résidence Oasis. The <a href="/en/apartments">apartments</a> sleep 3 to 8 people, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night for the studio in low season, which is also the season for waves. The washing machine helps with salty clothes. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
 
 <h2>Common mistakes</h2>
 

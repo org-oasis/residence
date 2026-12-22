@@ -1,139 +1,130 @@
 ---
-title: "What Budget Should You Plan for a Week in Skikda? 2026 Guide"
-description: "Full weekly budget for Skikda: accommodation, meals, transport and activities. A breakdown by traveller profile and tips to spend less."
+title: "What Budget Should You Plan for a Week in Skikda?"
+description: "Budget for a week in Skikda: price of 7 nights by season, 10% discount, meals in the apartment, free public beach and a table to fill in."
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
-  - q: "What budget should you plan for a week in Skikda?"
-    a: "Count four main categories: accommodation, meals, local transport and activities. A couple or small family staying in an equipped apartment and cooking part of their meals can manage on a moderate budget for the week, well below an equivalent hotel-and-restaurant stay. Accommodation is the most predictable cost, from €{{TIER_STUDIO_EUR}} to €{{TIER_F3_EUR}} per night depending on the format and season."
-  - q: "What accommodation budget should you expect for a week in Skikda?"
-    a: "Based on the nightly rate (€{{TIER_STUDIO_EUR}} for a studio, €{{TIER_F2_EUR}} for an F2, €{{TIER_F2JACUZZI_EUR}} for an F2 with jacuzzi, €{{TIER_F3_EUR}} for an F3), a 7-night week benefits from a 10% discount applied to the total. Rates vary sharply between July-August and the rest of the year, so booking outside high season meaningfully lowers this cost."
-  - q: "What food budget should you plan for on site in Skikda?"
-    a: "The food budget mainly depends on the choice between cooking and eating out. An apartment with an equipped kitchen lets you prepare breakfasts and part of your meals from local produce, which significantly reduces this cost compared to eating out for every meal. Booking a few restaurant meals still remains affordable by European standards."
-  - q: "How can you reduce your holiday budget in Skikda?"
-    a: "The most effective levers: book direct to avoid platform commissions, favour June or September over July-August, choose an apartment with an equipped kitchen to limit the dining-out share of the budget, and make the most of the free beaches in Filfila and Stora."
-  - q: "What budget should a family of 4 expect in Skikda?"
-    a: "A family of 4 staying in an F2 or F3 with an equipped kitchen spends most of its budget on accommodation and part on food. By cooking most meals and enjoying the free beaches, the total budget for 7 nights stays well below an equivalent hotel-and-restaurant stay for the same number of people."
-  - q: "Is the budget different in low season in Skikda?"
-    a: "Yes, quite significantly. From October to May, accommodation rates drop sharply compared to July-August, while local dining prices stay stable year-round. Low season therefore lets you cut the heaviest line item in the budget without the other categories rising."
+  - q: "What budget should I plan for a week in Skikda?"
+    a: "Start with the accommodation: in July and August, 7 nights cost €{{SUMMER_WEEK_STUDIO_EUR}} in the studio and €{{SUMMER_WEEK_F2_EUR}} in an F2, discount deducted. Then add meals, travel and outings, according to your plans."
+  - q: "How much does a summer week cost for a family of 4?"
+    a: "An F2 takes 4 people with no surcharge: €{{SUMMER_WEEK_F2_EUR}} ({{SUMMER_WEEK_F2_DZD}} DA) for 7 nights in July or August. Above six people, the F3 takes 8."
+  - q: "Is the budget lower off-season?"
+    a: "The accommodation is. From October to May, a night costs from €{{TIER_STUDIO_EUR}} in the studio and €{{TIER_F2_EUR}} in an F2, and the 10% discount also applies to 7 nights."
+  - q: "What budget should I plan for meals?"
+    a: "No reliable amount can be given here. The kitchen of the apartment lets you prepare your meals. Fix the number of meals out in advance, then note the prices on the first day."
+  - q: "Do I need a car for a week?"
+    a: "Not for the beach: it is 700 m away on foot. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose."
+  - q: "What is free in Filfila?"
+    a: "The public beach of Larbi Ben M'hidi and parking in the street opposite the residence. The private beaches and the water park charge an entry fee."
 ---
 
-<p>The <strong>budget for a week in Skikda</strong> breaks down into four main categories: accommodation, meals, local transport and activities. For a couple or family staying in an equipped apartment rather than a hotel, accommodation remains the most predictable and manageable cost, with a nightly rate ranging from €{{TIER_STUDIO_EUR}} for a studio to €{{TIER_F3_EUR}} for an F3 depending on the format and season. The other categories (meals, transport, activities) depend mostly on the traveller's own choices: cooking versus eating out, walking versus using a vehicle, adding excursions versus sticking to the free beaches.</p>
+<p>For a <strong>week in Skikda</strong>, the accommodation is the cost you can work out in advance. In July and August, 7 nights in an F2 at Résidence Oasis cost €{{SUMMER_WEEK_F2_EUR}} ({{SUMMER_WEEK_F2_DZD}} DA), with the 10% discount deducted. From October to May, count 6.3 times the price of one night, from €{{TIER_F2_EUR}}. Meals, travel and outings are extra.</p>
 
-<p>This guide details each spending category for a week in Skikda, presents a breakdown by traveller profile (budget, comfortable, premium) and gives concrete levers to lower the bill without sacrificing the quality of the stay. The goal is to help French-speaking travellers and the diaspora plan a realistic budget before booking.</p>
+<p>This guide gives the accommodation prices and a method for estimating the rest. It gives no typical budget for meals or outings, because no amount could be checked.</p>
 
-<h2>The four spending categories for a week in Skikda</h2>
+<h2>Accommodation for 7 nights</h2>
 
-<p>Before putting a figure on a budget, it helps to understand the spending structure of a typical stay on the Skikda coast. Unlike a highly touristic destination where prices are uniformly high, Skikda province combines a moderate local cost of living with a professional accommodation offer whose rate mostly depends on the format and the season.</p>
-
-<h3>Accommodation: the heaviest but most predictable line item</h3>
-
-<p>Accommodation generally makes up the largest share of the total budget, but it is also the easiest category to plan for since rates are fixed and known in advance. A studio, an F2, an F2 with jacuzzi or an F3 with terrace do not carry the same rate nor the same guest capacity, which lets you adjust the per-person budget according to group size.</p>
-
-<h3>Meals: the most flexible category</h3>
-
-<p>This is where the traveller has the most room to manoeuvre. An apartment with an equipped kitchen lets you prepare a good share, or even most, of your meals yourself from fresh local produce, which sharply reduces spending compared to eating out for every meal.</p>
-
-<h3>Transport and activities: modest categories on site</h3>
-
-<p>Once on site, local travel stays limited if the accommodation is close to the sea: walking and short trips cover most daily outings. The beaches in Filfila, Stora and Larbi Ben M'hidi (formerly Jeanne d'Arc) are free, which naturally caps the activities budget for a family that focuses on the sea.</p>
-
-<h2>Accommodation budget for 7 nights in Skikda</h2>
-
-<p>The choice of apartment format directly shapes the accommodation budget, which forms the backbone of the total spend. Here is the reference rate grid by format at Oasis Residence, in Filfila, 700 m from the sea.</p>
-
-{{PRICING_TABLE}}
-
-<p><em>{{EXTRA_PERSON_NOTE}}</em></p>
-
-<h3>The effect of the long-stay discount</h3>
-
-<p>A week matches exactly the threshold at which a 10% discount applies to the total rate, a simple lever that mechanically lightens the accommodation budget from the very first week of stay. This discount stacks with the absence of a security deposit and with all charges (water, electricity, Wi-Fi, air conditioning, parking) being included in the listed rate, avoiding unpleasant surprises when settling the balance.</p>
-
-<h3>The effect of the season</h3>
-
-<p>The nightly rate varies sharply between July-August and the rest of the year. Booking in June, September or outside the main season significantly reduces the accommodation category, sometimes by half compared to high season, for an equivalent or even better stay (less crowding on the beaches and in shops).</p>
-
-<h2>Food budget: cooking or eating out</h2>
-
-<p>The food category depends almost entirely on the trade-off between home cooking and dining out. All of the residence's <a href="/en/apartments">available studios and F2/F3 units</a> come with an equipped kitchen (stovetop, oven, refrigerator, coffee maker), which makes preparing meals on site as simple as at home.</p>
-
-<h3>The cooking option: the main savings lever</h3>
-
-<p>Preparing breakfast and part of your lunches or dinners yourself sharply reduces the food budget compared to eating out for every meal, while giving families with young children or dietary needs more flexibility. Filfila's local shops cover everyday groceries, and the market in central Skikda, about 20 km away, offers more choice. Fresh fish is sold at Stora harbour.</p>
-
-<h3>The restaurant option: a budget that stays affordable</h3>
-
-<p>Eating out in Skikda remains generally affordable by European standards, especially for local cuisine and seafood. Alternating a few restaurant meals, particularly around Stora, known for its fresh fish, with home-cooked meals the rest of the time strikes a good balance between a controlled budget and culinary discovery.</p>
-
-<h2>Local transport budget</h2>
-
-<p>The transport category generally stays modest for a stay centred on Skikda and Filfila, provided the accommodation is close to the sea. Oasis Residence, 700 m from the beach in the Jeanne d'Arc district of Filfila, lets you reach the coast on foot for most daily outings, sharply limiting the need for motorised transport.</p>
-
-<ul>
-  <li>Short trips to the beach: on foot, at no cost</li>
-  <li>Trips within Skikda and to Stora: local transport or taxi, a moderate budget</li>
-  <li>Longer excursions (Collo, Constantine, Cap Bougaroun): car rental or long-distance taxi, an occasional item to budget separately</li>
-  <li>Airport or station transfer on arrival: plan ahead depending on how you reach Skikda</li>
-</ul>
-
-<p>For families without a vehicle, it's worth checking transfer and rental options before departure so this category is built into the overall budget rather than improvised on site.</p>
-
-<h2>Activities budget: relying on free beaches</h2>
-
-<p>Skikda province offers a notable budget advantage: most of the main activities, starting with the beach, are entirely free. Filfila, Stora and Larbi Ben M'hidi charge no entry fee, which lets you build a stay rich in activities without blowing the budget.</p>
-
-<p>Paid activities, such as a water park or a boat excursion, remain occasional additions that can be worked into the budget based on the family's wishes, without being essential to fully enjoy the coastline.</p>
-
-<h2>Three budget profiles for a week in Skikda</h2>
-
-<p>The total budget mostly varies with the accommodation format chosen and the cooking-versus-restaurant trade-off. Here are three indicative profiles to help place your own stay.</p>
+<h3>In July and August</h3>
 
 <table>
   <thead>
-    <tr><th>Profile</th><th>Accommodation</th><th>Meals</th><th>Activities</th></tr>
+    <tr><th>Apartment</th><th>Capacity</th><th>Seven nights, discount deducted</th></tr>
   </thead>
   <tbody>
-    <tr><td>Budget</td><td>Studio, cooking almost every meal</td><td>Market and home cooking</td><td>Free beaches only</td></tr>
-    <tr><td>Comfortable</td><td>F2, mix of cooking and dining out</td><td>A few restaurant meals</td><td>Beaches plus one excursion</td></tr>
-    <tr><td>Premium</td><td>F2 jacuzzi or F3 terrace</td><td>More frequent dining out</td><td>Beaches plus several outings</td></tr>
+    <tr><td>Studio</td><td>3 people</td><td>{{SUMMER_WEEK_STUDIO_DZD}} DA (€{{SUMMER_WEEK_STUDIO_EUR}})</td></tr>
+    <tr><td>F2</td><td>4 people</td><td>{{SUMMER_WEEK_F2_DZD}} DA (€{{SUMMER_WEEK_F2_EUR}})</td></tr>
+    <tr><td>F2 with jacuzzi</td><td>4 people</td><td>{{SUMMER_WEEK_F2JACUZZI_DZD}} DA (€{{SUMMER_WEEK_F2JACUZZI_EUR}})</td></tr>
+    <tr><td>F3 with terrace</td><td>8 people</td><td>{{SUMMER_WEEK_F3_DZD}} DA (€{{SUMMER_WEEK_F3_EUR}})</td></tr>
   </tbody>
 </table>
 
-<p>For an extended family or two couples, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> often lowers the cost per person compared to renting two separate apartments, while offering a private outdoor space that reduces the need for paid outings.</p>
+<h3>The rest of the year</h3>
 
-<h2>How to reduce your holiday budget in Skikda</h2>
+<p>Multiply the price of one night by 7 and take off 10%, which means paying 6.3 nights. The table gives the rate of one night for each period.</p>
 
-<p>Several concrete levers let you control a week's budget in Skikda without cutting into the quality of the stay.</p>
+{{SEASON_TABLE}}
+
+<p>{{EXTRA_PERSON_NOTE}}</p>
+
+<p>If the week covers two periods, each night keeps the rate of its date. Examples are in <a href="/en/blog/calculer-prix-sejour-residence-oasis">how to calculate the price of a stay</a>.</p>
+
+<h2>Meals</h2>
+
+<p>The residence has no restaurant and serves no breakfast. However, every apartment has a kitchen with hob, oven, fridge and freezer. A week means seven breakfasts and fourteen meals: decide before you leave how many you will have out, then note the prices on the first day. This is the item where your choices count most.</p>
+
+<h2>Travel</h2>
+
+<p>On foot, you have the public beach of Larbi Ben M'hidi 700 m away, Rusica Park 600 m away and the Royal Tulip 1 km away. A week at the beach can therefore go by without a car. For day trips, count the kilometres from Filfila:</p>
+
+<table>
+  <thead>
+    <tr><th>Trip</th><th>Distance, one way</th><th>Time without traffic</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Centre of Skikda</td><td>20 km</td><td>25 minutes</td></tr>
+    <tr><td>Stora</td><td>22 km</td><td>Just under 30 minutes</td></tr>
+    <tr><td>Annaba</td><td>85 km</td><td>1 h 25</td></tr>
+    <tr><td>Collo</td><td>85 km</td><td>1 h 35</td></tr>
+    <tr><td>Constantine</td><td>90 km</td><td>1 h 20</td></tr>
+  </tbody>
+</table>
+
+<p>Ask for the price of a taxi before you get in. For a rental car, ask for the price of the whole week, with the insurance and the deposit. Do not forget the trip from the airport: Constantine and Annaba are each about 100 km away.</p>
+
+<h2>Outings</h2>
 
 <ul>
-  <li>Book direct via the <a href="/en/contact">contact page and directions</a> to avoid third-party platform commissions</li>
-  <li>Favour June or September over July-August for a noticeably lower accommodation rate</li>
-  <li>Choose an apartment with an equipped kitchen to limit the dining-out share of the budget</li>
-  <li>Make the free beaches in Filfila, Stora and Larbi Ben M'hidi your main activity</li>
-  <li>Group the whole party into one larger apartment (F3) rather than several small units</li>
-  <li>Plan transport (car rental or transfer) in advance rather than improvising it on site</li>
+  <li><strong>Free</strong>: the public beach, 700 m away. The page on the <a href="/en/attractions">beaches around the residence</a> shows which ones are public or private</li>
+  <li><strong>Paid</strong>: entry to the private beaches and the water park of <a href="/en/blog/rusica-park-filfila">Rusica Park</a>. Ask for this year's rate</li>
+  <li><strong>To check on the spot</strong>: renting a jet ski, a boat, a paddle board or a kayak on the beaches of Filfila. Ask about the price, the duration and the life jacket before you pay</li>
 </ul>
 
-<h2>Conclusion</h2>
+<h2>A table to fill in</h2>
 
-<p>The <strong>budget for a week in Skikda</strong> stays manageable for most travellers, provided accommodation is planned carefully and the trade-off between home cooking and dining out is made wisely. The nightly rate, from €{{TIER_STUDIO_EUR}} to €{{TIER_F3_EUR}} depending on the format, combined with the 10% discount from 7 nights and the coastline's free beaches, allows a complete stay to be built without budget surprises. To compare formats and get an exact rate for your dates, check <a href="/en/apartments">all residence accommodations</a> or find <a href="/en/blog">more tips on the blog</a> to refine your planning.</p>
+<table>
+  <thead>
+    <tr><th>Expense</th><th>How to work it out</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Accommodation</td><td>Sum of the 7 nights, minus 10%</td></tr>
+    <tr><td>Extra people</td><td>€{{EXTRA_PERSON_EUR}} ({{EXTRA_PERSON_DZD}} DA) × people × 7 nights</td></tr>
+    <tr><td>Groceries</td><td>Number of meals in the apartment × number of people, with the prices noted on the first day</td></tr>
+    <tr><td>Meals out</td><td>Number of meals chosen in advance × price read on the menu</td></tr>
+    <tr><td>Travel</td><td>Airport, then each day trip, there and back</td></tr>
+    <tr><td>Paid outings</td><td>Price asked on the spot × number of people</td></tr>
+    <tr><td>Unexpected costs</td><td>An amount set aside, which you do not have to spend</td></tr>
+  </tbody>
+</table>
+
+<h2>Bringing the total down</h2>
+
+<ul>
+  <li>Choose a period that costs less than July and August: see <a href="/en/blog/skikda-juin-ou-septembre">June or September in Skikda</a></li>
+  <li>Use the discount: 7 nights cost the price of 6.3 nights at the same rate</li>
+  <li>Take an apartment that fits the group, so that there is no surcharge</li>
+  <li>Cook some of the meals</li>
+  <li>Visit Skikda and Stora on the same day</li>
+</ul>
+
+<h2>Paying for the stay</h2>
+
+<p>One night is paid in advance by CCP transfer. The balance is paid on arrival, in dinars or euros, with no security deposit. Choose one of the <a href="/en/apartments">apartments</a>, then ask for the total in writing, by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">What budget should you plan for a week in Skikda?</h3>
-<p class="p2">Count four main categories: accommodation, meals, local transport and activities. A couple or small family staying in an <a href="/en/apartments">equipped apartment</a> and cooking part of their meals can manage on a moderate budget, well below an equivalent hotel-and-restaurant stay. Accommodation is the most predictable cost, from <strong>€{{TIER_STUDIO_EUR}} to €{{TIER_F3_EUR}}</strong> per night depending on the format and season.</p>
+<h3 class="p1">What budget should I plan for a week in Skikda?</h3>
+<p class="p2">Start with the accommodation: in July and August, 7 nights cost <strong>€{{SUMMER_WEEK_STUDIO_EUR}} in the studio and €{{SUMMER_WEEK_F2_EUR}} in an F2</strong>, discount deducted. Then add meals, travel and outings, according to your plans.</p>
 
-<h3 class="p1">What accommodation budget should you expect for a week in Skikda?</h3>
-<p class="p2">Based on the nightly rate (<strong>€{{TIER_STUDIO_EUR}}</strong> for a studio, €{{TIER_F2_EUR}} for an F2, €{{TIER_F2JACUZZI_EUR}} for an F2 with jacuzzi, €{{TIER_F3_EUR}} for an F3), a 7-night week benefits from a <strong>10% discount</strong> on the total. Booking outside high season meaningfully lowers this cost.</p>
+<h3 class="p1">How much does a summer week cost for a family of 4?</h3>
+<p class="p2">An F2 takes 4 people with no surcharge: <strong>€{{SUMMER_WEEK_F2_EUR}} ({{SUMMER_WEEK_F2_DZD}} DA)</strong> for 7 nights in July or August. Above six people, the F3 takes 8.</p>
 
-<h3 class="p1">What food budget should you plan for on site in Skikda?</h3>
-<p class="p2">The food budget mainly depends on the choice between cooking and eating out. An <strong>apartment with an equipped kitchen</strong> lets you prepare part of your meals from local produce, which sharply reduces this cost. Booking a few restaurant meals still remains affordable by European standards.</p>
+<h3 class="p1">Is the budget lower off-season?</h3>
+<p class="p2">The accommodation is. From October to May, a night costs from <strong>€{{TIER_STUDIO_EUR}} in the studio and €{{TIER_F2_EUR}} in an F2</strong>, and the 10% discount also applies to 7 nights.</p>
 
-<h3 class="p1">How can you reduce your holiday budget in Skikda?</h3>
-<p class="p2">The most effective levers: <strong>book direct</strong> to avoid platform commissions via the <a href="/en/contact">contact page and directions</a>, favour June or September, choose an apartment with an equipped kitchen, and make the most of the free beaches in Filfila and Stora.</p>
+<h3 class="p1">What budget should I plan for meals?</h3>
+<p class="p2">No reliable amount can be given here. The kitchen of the apartment lets you prepare your meals. <strong>Fix the number of meals out in advance</strong>, then note the prices on the first day.</p>
 
-<h3 class="p1">What budget should a family of 4 expect in Skikda?</h3>
-<p class="p2">A family of 4 staying in an F2 or <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> spends most of its budget on accommodation and part on food. By cooking most meals and enjoying the free beaches, the total budget for 7 nights stays well below an equivalent hotel-and-restaurant stay.</p>
+<h3 class="p1">Do I need a car for a week?</h3>
+<p class="p2">Not for the beach: it is <strong>700 m away on foot</strong>. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose.</p>
 
-<h3 class="p1">Is the budget different in low season in Skikda?</h3>
-<p class="p2">Yes, quite significantly. From <strong>October to May</strong>, accommodation rates drop sharply compared to July-August, while local dining prices stay stable year-round. Low season therefore lets you cut the heaviest line item in the budget without the other categories rising.</p>
+<h3 class="p1">What is free in Filfila?</h3>
+<p class="p2"><strong>The public beach of Larbi Ben M'hidi</strong> and parking in the street opposite the residence. The private beaches and the water park charge an entry fee.</p>

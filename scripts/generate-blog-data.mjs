@@ -70,7 +70,6 @@ function loadOne(slug, lang, frFallback) {
     keywords: Array.isArray(data.keywords) ? data.keywords : [],
     heroImage: data.heroImage ?? "",
     heroAlt: parsed.data.heroAlt ?? "",
-    ogImage: data.ogImage ?? data.heroImage ?? "",
     bodyHtml,
     readingMinutes: readingMinutes(parsed.content),
   };
@@ -105,7 +104,6 @@ export interface BlogArticle {
   keywords: string[];
   heroImage: string;
   heroAlt: string;
-  ogImage: string;
   readingMinutes: number;
 }
 `;

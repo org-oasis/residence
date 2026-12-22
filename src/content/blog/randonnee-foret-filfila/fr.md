@@ -13,7 +13,6 @@ keywords:
   - marche nature filfila
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on randonner dans le massif de Filfila ?"
     a: "Oui, hors période d'interdiction. Le massif boisé qui borde le littoral de Filfila offre plusieurs possibilités de marche, entre sentiers côtiers et pistes plus forestières, à quelques minutes seulement de la résidence, à 700 m de la mer. En 2026, un décret a interdit toute présence en forêt du 1er mai à la fin octobre à cause du risque d'incendie : vérifier la règle en cours auprès de la commune ou de la gendarmerie avant de partir."

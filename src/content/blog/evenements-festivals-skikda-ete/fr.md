@@ -13,7 +13,6 @@ keywords:
   - vie estivale skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des événements ou festivals à Skikda en été ?"
     a: "Oui, Skikda connaît une animation estivale réelle, sans pour autant s'appuyer sur un unique grand festival international. L'été concentre des fêtes locales, des animations en plein air, des soirées organisées par certains hôtels et complexes, ainsi que les célébrations liées aux dates nationales qui tombent en juillet. La vie festive reste diffuse plutôt que concentrée sur un événement unique."

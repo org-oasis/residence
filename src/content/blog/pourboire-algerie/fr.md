@@ -13,7 +13,6 @@ keywords:
   - étiquette algérie vacances
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel pourboire donner en Algérie pendant son séjour ?"
     a: "Le pourboire n'est jamais obligatoire en Algérie, contrairement à d'autres destinations méditerranéennes. Au restaurant, arrondir l'addition ou laisser l'équivalent de quelques centaines de dinars est apprécié mais reste un geste libre. Pour un taxi ou un service ponctuel (portage de bagages, aide diverse), arrondir au montant supérieur suffit largement. Aucun barème strict n'existe : le pourboire reste une marque de satisfaction, jamais une obligation contractuelle."

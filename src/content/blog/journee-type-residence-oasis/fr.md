@@ -13,7 +13,6 @@ keywords:
   - vie au quotidien résidence skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment se passe une journée type à la Résidence Oasis ?"
     a: "Le rythme suit en général quatre temps : réveil et petit-déjeuner dans l'appartement, matinée plage à 700 m de la résidence, déjeuner sur place ou au restaurant, puis après-midi de détente, jacuzzi ou excursion selon le format loué, avant un coucher de soleil sur la corniche et un dîner calme. Ce déroulé s'adapte facilement à un couple, une famille ou un groupe."

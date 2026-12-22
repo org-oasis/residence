@@ -13,7 +13,6 @@ keywords:
   - phares d'algérie
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Falaise rocheuse qui avance dans la mer au bout d'une plage"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve le phare du cap Bougaroun ?"
     a: "À l'ouest de Collo, dans la commune de Cheraïa, sur la pointe la plus septentrionale de l'Algérie. Depuis Filfila, il faut parcourir environ 105 km, soit 2 h de route."

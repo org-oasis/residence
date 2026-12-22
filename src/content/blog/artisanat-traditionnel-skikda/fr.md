@@ -13,7 +13,6 @@ keywords:
   - vannerie skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage méditerranéenne"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est l'artisanat typique de Skikda ?"
     a: "Le travail du marbre de Filfila et les produits de la forêt, avec le liège de Collo et de Tamalous. La poterie est citée à Aïn Kechera et la vannerie à Kerkera."

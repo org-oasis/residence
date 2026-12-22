@@ -13,7 +13,6 @@ keywords:
   - location courte durée skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on réserver une seule nuit à Résidence Oasis ?"
     a: "Oui. La résidence n'impose aucune durée minimale de séjour : une seule nuit peut être réservée, au même titre qu'un séjour d'une semaine ou plus. L'acompte demandé pour confirmer la réservation correspond au tarif d'une nuit, réglé par virement CCP."

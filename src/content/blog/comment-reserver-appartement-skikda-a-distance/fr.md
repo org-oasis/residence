@@ -1,8 +1,8 @@
 ---
-title: "Comment réserver un appartement à Skikda à distance ? Guide pratique"
-description: "Réserver un appartement à Skikda depuis l'étranger : canaux disponibles, documents requis, paiement WhatsApp, pas de caution, signaux d'arnaque à éviter."
+title: "Comment réserver un appartement à Skikda à distance ?"
+description: "Réserver un appartement à Skikda depuis l'étranger : questions à poser, vérifications avant de payer, avance par CCP, documents des couples et arrivée."
 datePublished: "2026-04-19"
-dateModified: "2026-04-19"
+dateModified: "2026-12-22"
 cluster: "réservation"
 funnel: "BOFU"
 keywords:
@@ -13,166 +13,120 @@ keywords:
   - arnaque location skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment réserver un appartement à Skikda à distance en toute sécurité ?"
-    a: "Privilégier un canal direct (WhatsApp, Telegram, téléphone) avec un propriétaire identifiable, demander des photos récentes datées, vérifier l'adresse exacte sur Google Maps avant tout versement, et confirmer chaque condition par message écrit. Les plateformes comme Airbnb ajoutent une garantie de paiement intermédiaire utile pour un premier séjour."
-  - q: "Faut-il payer la totalité d'avance pour réserver à Skikda ?"
-    a: "Non. La pratique standard est un acompte de 30 à 50 % à la réservation pour bloquer les dates, le solde réglé à l'arrivée. Méfiez-vous d'une demande de paiement intégral à l'avance, surtout par virement non sécurisé : c'est un signal d'arnaque récurrent."
+    a: "Appeler le propriétaire, demander une vidéo du logement, vérifier l'adresse sur une carte et obtenir le total et les conditions par écrit avant tout paiement. Garder ensuite les messages et le reçu."
+  - q: "Faut-il payer la totalité d'avance ?"
+    a: "Pas à la Résidence Oasis. Une nuit est versée d'avance par virement CCP, et le solde se règle à l'arrivée en dinars ou en euros."
   - q: "Peut-on payer la réservation par WhatsApp ?"
-    a: "WhatsApp sert au contact et à l'envoi des justificatifs (facture, copie de pièce d'identité), pas au paiement direct. Les modes acceptés sont généralement le virement bancaire, le dépôt cash CCP, ou le paiement à l'arrivée. Demandez toujours un reçu écrit à chaque transaction."
-  - q: "Quels documents fournir pour louer un appartement à Skikda ?"
-    a: "Une pièce d'identité valide pour le réservataire suffit dans la plupart des cas. Pour les couples, la présentation du livret de famille ou d'un acte de mariage est obligatoire à l'arrivée, conformément à la réglementation en vigueur en Algérie. Cette exigence est non négociable."
-  - q: "Faut-il une caution pour louer à Skikda ?"
-    a: "Pas systématiquement. À la Résidence Oasis par exemple, aucune caution n'est demandée : la confiance et le soin apporté au logement remplacent la garantie financière. D'autres locations peuvent exiger 100 à 300 € en cash à l'arrivée. Demandez la politique en amont."
-  - q: "Quelles sont les heures de check-in et check-out ?"
-    a: "Le check-in se fait à partir de 14h00, le check-out avant 12h00 (midi). Une arrivée anticipée ou un départ tardif peuvent être organisés selon la disponibilité, sur demande au moins 24h à l'avance via WhatsApp ou téléphone."
-  - q: "Comment annuler une réservation à Skikda ?"
-    a: "Les conditions varient : annulation gratuite jusqu'à 7 ou 15 jours avant l'arrivée selon le propriétaire ; au-delà, l'acompte est perdu. Sur Airbnb, la politique d'annulation est affichée sur l'annonce. Toujours obtenir les conditions par écrit avant tout versement."
-  - q: "Vaut-il mieux réserver en direct ou via Airbnb à Skikda ?"
-    a: "Airbnb offre une couche de protection (paiement intermédiaire, médiation litige) utile pour un premier séjour ou un voyageur prudent. La réservation directe est souvent moins chère (pas de commission de 15-20 %), plus flexible sur les dates, et permet une relation suivie. Les deux canaux sont légitimes."
-  - q: "Quels signaux trahissent une annonce frauduleuse à Skikda ?"
-    a: "Photos floues ou volées (à vérifier en image inversée Google), prix anormalement bas, demande de virement Western Union ou crypto, refus de visioconférence, adresse vague (\"près des plages\" sans coordonnées GPS), pression à payer rapidement, propriétaire injoignable hors message texte. Tout signal doit déclencher une vérification approfondie."
+    a: "Non. WhatsApp sert à échanger avec le propriétaire et à garder une trace écrite. L'avance se paie par virement CCP et le solde à l'arrivée."
+  - q: "Quels documents les couples doivent-ils présenter ?"
+    a: "Le livret de famille ou l'acte de mariage, valide et lisible. La résidence le demande à tous les couples."
+  - q: "Faut-il une caution ?"
+    a: "Aucune caution n'est demandée à la Résidence Oasis. Pour un autre logement, demandez le montant et la forme de la caution avant de réserver."
+  - q: "Comment annuler une réservation ?"
+    a: "Prévenir le propriétaire dès que possible par WhatsApp, Telegram ou téléphone. Demandez-lui avant de verser l'avance ce qu'elle devient en cas d'annulation."
 ---
 
-<p>Réserver un <strong>appartement à Skikda à distance</strong> reste une étape stressante pour beaucoup de voyageurs : peur de l'arnaque, doute sur la qualité réelle du logement, méconnaissance des modes de paiement locaux, ou simple incompréhension des documents à fournir à l'arrivée. La diaspora maghrébine et les voyageurs francophones depuis l'Europe sont particulièrement exposés, faute de pouvoir visiter avant la signature.</p>
+<p>Pour <strong>réserver un appartement à Skikda à distance</strong>, parlez d'abord au propriétaire, vérifiez l'adresse, puis demandez le total et les conditions par écrit avant de payer. À la Résidence Oasis, à Filfila, une nuit est versée d'avance par virement CCP et le solde se règle à l'arrivée, sans caution.</p>
 
-<p>Le marché algérien de la location courte durée fonctionne autrement qu'en France ou en Belgique : peu de paiements en ligne sécurisés, contact direct par WhatsApp ou Telegram, exigences documentaires spécifiques (livret de famille pour les couples), pratique de l'acompte plutôt que du paiement intégral. Connaître ces codes évite la majorité des mauvaises surprises.</p>
+<p>Ce guide donne les étapes de la réservation à la résidence, les questions à poser pour n'importe quelle location et les vérifications utiles quand on ne peut pas visiter.</p>
 
-<p>Cet article détaille les canaux de <strong>réservation logement vacances Skikda</strong>, les documents à préparer, les modes de paiement acceptés, les questions à poser avant de payer, et les signaux qui doivent alerter sur une annonce frauduleuse. L'objectif : permettre une réservation à distance sereine et sans engagement aveugle.</p>
+<h2>Les étapes à la Résidence Oasis</h2>
 
-<h2>Comprendre les canaux de réservation disponibles à Skikda</h2>
+<ol>
+  <li>Choisir l'appartement et les dates. La fiche de chaque <a href="/fr/apartments">appartement</a> montre les photos, la capacité, le tarif de chaque période et le calendrier</li>
+  <li>Écrire ou appeler par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, avec les dates, le nombre de personnes et l'appartement souhaité</li>
+  <li>Demander le total par écrit : nuits, remise dès 7 nuits, supplément éventuel par personne</li>
+  <li>Verser une nuit d'avance par virement CCP et garder le reçu</li>
+  <li>Convenir de l'heure d'arrivée avec le propriétaire</li>
+  <li>Régler le solde à l'arrivée, en dinars ou en euros</li>
+</ol>
 
-<p>Trois canaux dominent pour une <strong>location appartement Skikda</strong> à distance, chacun avec ses garanties propres et son niveau de souplesse.</p>
+<h3>Payer l'avance depuis l'étranger</h3>
 
-<h3>Les plateformes internationales : Airbnb et Booking</h3>
+<p>L'avance passe par un compte CCP, en Algérie. Si vous n'avez pas de compte CCP, demandez au propriétaire la marche à suivre avant de fixer vos dates. Le détail du virement se trouve dans <a href="/fr/blog/acompte-reservation-virement-ccp">l'acompte de réservation par CCP</a>.</p>
 
-<p>Airbnb concentre l'offre de courte durée à Filfila, Stora et le centre de Skikda. La plateforme retient le paiement jusqu'au check-in, propose une médiation en cas de litige, et standardise les conditions d'annulation. Coût : commission de 15 à 20 % incluse dans le prix affiché. Idéal pour un premier séjour.</p>
+<h2>En direct ou par une plateforme</h2>
 
-<h3>La réservation directe avec le propriétaire</h3>
+<p>Les appartements de la résidence sont aussi publiés sur Airbnb. En direct, vous parlez avec le propriétaire par téléphone, WhatsApp ou Telegram, et vous lui posez vos questions avant de réserver. Sur une plateforme, le paiement et l'annulation suivent les conditions affichées sur l'annonce. L'article <a href="/fr/blog/reserver-airbnb-vs-direct-skikda">Airbnb ou réservation directe</a> compare les deux.</p>
 
-<p>Contact par WhatsApp, Telegram ou téléphone via la <a href="/fr/contact">page contact et plan d'accès</a>. Avantages : prix souvent inférieur de 10 à 20 %, flexibilité sur les dates, relation directe. Inconvénient : aucun intermédiaire en cas de désaccord. À privilégier après un premier séjour réussi ou auprès d'un acteur professionnel identifié.</p>
+<h2>Les questions à poser avant de payer</h2>
 
-<h3>Les classifieds locaux</h3>
+<p>Ces questions valent pour toute location, à Skikda ou ailleurs. Une réponse écrite évite un désaccord à l'arrivée.</p>
 
-<p>Ouedkniss et Fibladi listent des centaines d'annonces à Skikda. Qualité très variable, beaucoup d'annonces de particuliers sans structure professionnelle. À utiliser uniquement avec vérification rigoureuse de l'identité du propriétaire et visite virtuelle obligatoire.</p>
+<ul>
+  <li>Quelle est l'adresse exacte, et à quelle distance à pied se trouve la plage ?</li>
+  <li>À quel étage est l'appartement, et y a-t-il un ascenseur ?</li>
+  <li>Quel est le total, et que comprend-il ?</li>
+  <li>Une caution est-elle demandée, de quel montant et sous quelle forme ?</li>
+  <li>Combien faut-il verser d'avance, et comment ?</li>
+  <li>Que devient l'avance en cas d'annulation ?</li>
+  <li>Combien de personnes sont admises, et à quel prix au-delà ?</li>
+  <li>À quelle heure peut-on arriver ?</li>
+</ul>
 
-<h3>Comparatif des trois canaux</h3>
+<h3>Les réponses de la Résidence Oasis</h3>
 
 <table>
   <thead>
-    <tr><th>Critère</th><th>Airbnb / Booking</th><th>Direct</th><th>Classifieds</th></tr>
+    <tr><th>Question</th><th>Réponse</th></tr>
   </thead>
   <tbody>
-    <tr><td>Prix relatif</td><td>+15 à 20 %</td><td>Référence</td><td>-10 à -30 %</td></tr>
-    <tr><td>Garantie de paiement</td><td>Oui (intermédiaire)</td><td>Non</td><td>Non</td></tr>
-    <tr><td>Médiation litige</td><td>Oui</td><td>Aucune</td><td>Aucune</td></tr>
-    <tr><td>Flexibilité dates</td><td>Limitée</td><td>Totale</td><td>Totale</td></tr>
-    <tr><td>Conseillé pour</td><td>Premier séjour</td><td>Acteur connu</td><td>Voyageur expérimenté</td></tr>
+    <tr><td>Distance de la <a href="/fr/attractions">plage</a></td><td>700 m, environ 10 minutes à pied</td></tr>
+    <tr><td>Étage</td><td>Du 1er au 3e, sans ascenseur</td></tr>
+    <tr><td>Avance</td><td>Une nuit, par virement CCP</td></tr>
+    <tr><td>Solde</td><td>À l'arrivée, en dinars ou en euros</td></tr>
+    <tr><td>Caution</td><td>Aucune</td></tr>
+    <tr><td>Remise</td><td>10 % à partir de 7 nuits</td></tr>
+    <tr><td>Personnes en plus</td><td>Jusqu'à {{EXTRA_PERSON_MAX}} par appartement, {{EXTRA_PERSON_EUR}} € ({{EXTRA_PERSON_DZD}} DA) par personne et par nuit, à convenir à la réservation</td></tr>
+    <tr><td>Linge</td><td>Draps et serviettes de bain fournis à l'arrivée, non changés pendant le séjour</td></tr>
+    <tr><td>Stationnement</td><td>Gratuit, dans la rue en face, sans gardien ni clôture</td></tr>
+    <tr><td>Animaux</td><td>Non admis</td></tr>
   </tbody>
 </table>
 
-<h2>Les documents à préparer avant l'arrivée à Skikda</h2>
+<h2>Se protéger d'une fausse annonce</h2>
 
-<p>La <strong>réservation appartement Skikda</strong> implique quelques exigences documentaires propres à la réglementation algérienne. Anticiper évite les blocages le jour J.</p>
-
-<h3>Pour les voyageurs individuels et familles</h3>
-
-<p>Une pièce d'identité valide (passeport ou carte nationale) suffit pour le réservataire. Le propriétaire pourra en demander une copie pour archivage administratif. Aucun visa spécifique n'est requis pour louer à Skikda, le séjour relevant du tourisme classique.</p>
-
-<h3>Pour les couples : livret de famille obligatoire</h3>
-
-<p>Pour les couples mariés, la présentation du livret de famille ou d'un acte de mariage est obligatoire et non négociable conformément à la réglementation algérienne. Cette pièce doit être valide et lisible. Sans ce document, l'accueil peut être refusé sur place. Pour plus de détails, consulter le <a href="/fr/reglement">page contact et plan d'accès</a>.</p>
-
-<h3>Liste de contrôle avant le départ</h3>
+<p>Quand on ne peut pas visiter, quelques vérifications simples aident à écarter une annonce douteuse.</p>
 
 <ul>
-  <li>Pièce d'identité valide (passeport ou CNI), copie numérique sauvegardée</li>
-  <li>Livret de famille pour les couples, version papier ou photo claire</li>
-  <li>Confirmation de réservation avec adresse exacte et coordonnées du propriétaire</li>
-  <li>Reçu de paiement de l'acompte versé</li>
-  <li>Coordonnées WhatsApp directes du propriétaire</li>
-  <li>Itinéraire imprimé ou hors-ligne (le réseau peut faiblir à Filfila)</li>
+  <li>Appeler, et ne pas se contenter de messages</li>
+  <li>Demander une courte vidéo de l'appartement</li>
+  <li>Chercher l'adresse sur une carte et la comparer avec les photos</li>
+  <li>Lancer une recherche d'image inversée sur les photos de l'annonce</li>
+  <li>Ne pas envoyer la totalité du séjour à une personne que vous ne connaissez pas</li>
+  <li>Garder les messages et le reçu du virement</li>
 </ul>
 
-<h2>Les modalités de paiement pour une location à Skikda</h2>
+<p>Si une réponse reste vague ou si l'on vous presse de payer, cherchez un autre logement. D'autres conseils se trouvent dans <a href="/fr/blog/arnaques-touristiques-skikda">éviter les arnaques touristiques à Skikda</a>.</p>
 
-<p>Le marché algérien fonctionne très différemment des plateformes occidentales. Comprendre les pratiques locales évite les blocages bancaires et les malentendus.</p>
+<h2>Les documents et l'arrivée</h2>
 
-<h3>L'acompte : norme du marché</h3>
+<p>À la résidence, les couples présentent le livret de famille ou l'acte de mariage. Cette règle ne se négocie pas : mettez le document dans le bagage à main. Pour les autres papiers, voir <a href="/fr/blog/documents-necessaires-sejour-skikda">les documents à prévoir pour un séjour à Skikda</a>.</p>
 
-<p>La pratique standard est un acompte de 30 à 50 % à la réservation pour bloquer les dates, le solde réglé à l'arrivée. Demander un paiement intégral à l'avance par virement non sécurisé est un signal d'arnaque : aucun acteur sérieux n'exige cela d'un nouveau client. La fourchette d'acompte est négociable selon la durée du séjour et la saison.</p>
+<p>L'arrivée se fait à partir de 14 h et le départ avant midi. Il n'y a pas de bureau de réception. Pour une arrivée le soir ou la nuit, convenez de l'heure avec le propriétaire avant de prendre la route.</p>
 
-<h3>WhatsApp, Telegram et téléphone : les canaux pas le moyen</h3>
+<h2>Quand réserver</h2>
 
-<p>WhatsApp et Telegram servent au contact, à l'envoi de la facture, des photos et de la copie d'identité — pas au paiement direct. Les modes acceptés sont le virement bancaire, le dépôt CCP en cash, ou le règlement à l'arrivée. Toujours demander un reçu écrit (PDF ou photo) à chaque transaction.</p>
-
-<h3>Politique de caution : varie selon le propriétaire</h3>
-
-<p>Certaines locations exigent 100 à 300 € en cash à l'arrivée, restitués au départ. D'autres, comme la <a href="/fr/apartments">tous les hébergements de la résidence</a>, fonctionnent sans caution : la relation de confiance remplace la garantie financière. Demander la politique exacte en amont permet d'anticiper le budget arrivée.</p>
-
-<h2>Les questions à poser avant tout versement</h2>
-
-<p>Une checklist de vérification protège contre 90 % des mauvaises surprises liées à une <strong>réservation à distance</strong>.</p>
-
-<ul>
-  <li>Quelle est l'adresse exacte avec coordonnées GPS ?</li>
-  <li>Combien de mètres réels jusqu'à la première plage (pas en minutes) ?</li>
-  <li>Quelle est la politique exacte d'acompte, paiement et caution ?</li>
-  <li>Quelles sont les conditions d'annulation par écrit ?</li>
-  <li>Wi-Fi : débit réel garanti et stabilité en saison ?</li>
-  <li>Climatisation : présente dans toutes les pièces et vérifiée récemment ?</li>
-  <li>Parking gratuit en face de la résidence ?</li>
-  <li>Quels avis récents (moins de 6 mois) le propriétaire peut-il partager ?</li>
-</ul>
-
-<p>Toute hésitation ou réponse vague sur l'un de ces points doit déclencher une vérification supplémentaire.</p>
-
-<h2>Comment éviter les arnaques de location à Skikda</h2>
-
-<p>Les annonces frauduleuses se multiplient en haute saison. Quelques signaux récurrents permettent d'identifier les escroqueries avant de payer.</p>
-
-<ul>
-  <li>Photos volées : vérifier en recherche d'image inversée Google ou TinEye</li>
-  <li>Prix anormalement bas : 50 % en dessous du marché = signal rouge</li>
-  <li>Demande de virement Western Union, MoneyGram ou crypto : refuser systématiquement</li>
-  <li>Refus catégorique de visioconférence ou d'envoi de vidéo récente</li>
-  <li>Adresse vague ("près des plages", "à Filfila") sans coordonnées GPS</li>
-  <li>Pression à payer dans les 24h sous prétexte de "forte demande"</li>
-  <li>Propriétaire injoignable par téléphone, uniquement par message</li>
-</ul>
-
-<p>Pour confirmer la légitimité d'un acteur, croiser plusieurs sources : présence sur Airbnb, page Facebook officielle, profil Telegram avec ancienneté, avis Google. Une adresse physique vérifiable et un site web propre comme la <a href="/fr/gallery">galerie photos de la résidence</a> sont des marqueurs de sérieux.</p>
-
-<h2>Conclusion</h2>
-
-<p>Réserver un appartement à Skikda à distance est parfaitement faisable en suivant quelques règles simples : choisir un canal adapté à son niveau d'expérience, exiger les documents et reçus écrits, refuser les paiements intégraux d'avance, et appliquer une checklist de vérification stricte. La diaspora et les voyageurs européens trouveront ainsi un hébergement fiable sans déplacement préalable. Pour échanger directement sur les conditions et confirmer une réservation, contacter la résidence via la <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>Réservez dès que vos dates sont connues. La résidence n'a que sept appartements, dont un seul studio, un seul F2 avec jacuzzi et un seul F3 avec terrasse. Le prix de chaque période se trouve dans <a href="/fr/blog/combien-coute-nuit-appartement-skikda">combien coûte une nuit en appartement</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Comment réserver un appartement à Skikda à distance en toute sécurité ?</h3>
-<p class="p2">Privilégier un <strong>canal direct</strong> (WhatsApp, Telegram, téléphone) avec un propriétaire identifiable, demander des photos récentes datées, vérifier l'adresse exacte sur Google Maps avant tout versement, et confirmer chaque condition par message écrit. Les plateformes comme Airbnb ajoutent une garantie de paiement intermédiaire utile pour un premier séjour.</p>
+<p class="p2">Appeler le propriétaire, demander une vidéo du logement, vérifier l'adresse sur une carte et <strong>obtenir le total et les conditions par écrit</strong> avant tout paiement. Garder ensuite les messages et le reçu.</p>
 
-<h3 class="p1">Faut-il payer la totalité d'avance pour réserver à Skikda ?</h3>
-<p class="p2">Non. La pratique standard est un <strong>acompte de 30 à 50 %</strong> à la réservation pour bloquer les dates, le solde réglé à l'arrivée. Méfiez-vous d'une demande de paiement intégral à l'avance, surtout par virement non sécurisé : c'est un signal d'arnaque récurrent.</p>
+<h3 class="p1">Faut-il payer la totalité d'avance ?</h3>
+<p class="p2">Pas à la Résidence Oasis. <strong>Une nuit est versée d'avance</strong> par virement CCP, et le solde se règle à l'arrivée en dinars ou en euros.</p>
 
 <h3 class="p1">Peut-on payer la réservation par WhatsApp ?</h3>
-<p class="p2"><strong>WhatsApp sert au contact</strong> et à l'envoi des justificatifs (facture, copie de pièce d'identité), pas au paiement direct. Les modes acceptés sont généralement le virement bancaire, le dépôt cash CCP, ou le paiement à l'arrivée. Demandez toujours un reçu écrit à chaque transaction.</p>
+<p class="p2">Non. <strong>WhatsApp sert à échanger</strong> avec le propriétaire et à garder une trace écrite. L'avance se paie par virement CCP et le solde à l'arrivée.</p>
 
-<h3 class="p1">Quels documents fournir pour louer un appartement à Skikda ?</h3>
-<p class="p2">Une <strong>pièce d'identité valide</strong> pour le réservataire suffit dans la plupart des cas. Pour les couples, la présentation du livret de famille ou d'un acte de mariage est obligatoire à l'arrivée, conformément à la réglementation en vigueur en Algérie. Voir <a href="/fr/reglement">d'autres conseils sur le blog</a>.</p>
+<h3 class="p1">Quels documents les couples doivent-ils présenter ?</h3>
+<p class="p2"><strong>Le livret de famille ou l'acte de mariage</strong>, valide et lisible. La résidence le demande à tous les couples.</p>
 
-<h3 class="p1">Faut-il une caution pour louer à Skikda ?</h3>
-<p class="p2">Pas systématiquement. À la Résidence Oasis par exemple, <strong>aucune caution n'est demandée</strong> : la confiance et le soin apporté au logement remplacent la garantie financière. D'autres locations peuvent exiger 100 à 300 € en cash à l'arrivée. Demandez la politique en amont.</p>
+<h3 class="p1">Faut-il une caution ?</h3>
+<p class="p2"><strong>Aucune caution</strong> n'est demandée à la Résidence Oasis. Pour un autre logement, demandez le montant et la forme de la caution avant de réserver.</p>
 
-<h3 class="p1">Quelles sont les heures de check-in et check-out ?</h3>
-<p class="p2">Le <strong>check-in se fait à partir de 14h00</strong>, le check-out avant 12h00 (midi). Une arrivée anticipée ou un départ tardif peuvent être organisés selon la disponibilité, sur demande au moins 24h à l'avance via WhatsApp ou téléphone.</p>
-
-<h3 class="p1">Comment annuler une réservation à Skikda ?</h3>
-<p class="p2">Les conditions varient : <strong>annulation gratuite</strong> jusqu'à 7 ou 15 jours avant l'arrivée selon le propriétaire ; au-delà, l'acompte est perdu. Sur Airbnb, la politique d'annulation est affichée sur l'annonce. Toujours obtenir les conditions par écrit avant tout versement.</p>
-
-<h3 class="p1">Vaut-il mieux réserver en direct ou via Airbnb à Skikda ?</h3>
-<p class="p2"><strong>Airbnb offre une couche de protection</strong> utile pour un premier séjour. La réservation directe est souvent moins chère (pas de commission de 15-20 %), plus flexible sur les dates. Les deux canaux sont légitimes. Voir <a href="/fr/apartments">studios et F2/F3 disponibles</a>.</p>
-
-<h3 class="p1">Quels signaux trahissent une annonce frauduleuse à Skikda ?</h3>
-<p class="p2"><strong>Photos floues ou volées</strong> (vérifier en image inversée), prix anormalement bas, demande de virement Western Union ou crypto, refus de visioconférence, adresse vague sans coordonnées GPS, pression à payer rapidement. Tout signal doit déclencher une vérification approfondie.</p>
+<h3 class="p1">Comment annuler une réservation ?</h3>
+<p class="p2">Prévenir le propriétaire dès que possible par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>. Demandez-lui <strong>avant de verser l'avance</strong> ce qu'elle devient en cas d'annulation.</p>

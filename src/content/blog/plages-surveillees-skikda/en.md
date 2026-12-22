@@ -101,6 +101,8 @@ faq:
 
 <p>Skikda has properly supervised beaches in summer, with civil protection posts on the authorised ones. Choose one, and swim near the post during its hours. The rest of the time, caution is up to you. Before your stay, save <a href="/en/blog/numeros-urgence-skikda">the emergency numbers for Skikda</a> in your phone.</p>
 
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
+
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Are there lifeguarded beaches in Skikda?</h3>

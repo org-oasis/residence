@@ -13,7 +13,6 @@ keywords:
   - plages wilaya skikda
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila, point de départ de la route vers la Grande Plage de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve la Grande Plage de Skikda ?"
     a: "Elle se trouve à l'ouest de Skikda, dans la commune d'Aïn Zouit, après le port de Stora. Ce n'est pas une plage du centre-ville. Depuis Filfila, il faut parcourir environ 33 km."
@@ -131,6 +130,8 @@ faq:
 <h2>Où loger pour voir les deux plages</h2>
 
 <p>Une base à Filfila évite de faire la route de montagne tous les jours. La Résidence Oasis se trouve à 700 m de la mer, avec un stationnement gratuit dans la rue en face. Les <a href="/fr/apartments">studios, F2 et F3</a> accueillent de 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, avec une nuit d'avance par virement CCP et le reste à l'arrivée, sans caution.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

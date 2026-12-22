@@ -7,8 +7,8 @@ faq:
     a: "Larbi Ben M'hidi beach, formerly Jeanne d'Arc, remains the reference for most Filfila visitors: fine sand, generally clear water, easy access and immediate proximity to the neighbourhood's serviced residences. It is also the best-served and busiest beach in high season, which guarantees a lively atmosphere but also more crowds in July-August."
   - q: "Which beach should be preferred for quiet?"
     a: "The simplest option is to stay on Larbi Ben M'hidi and move away from the main access points: the beach stretches for about 7 km, and crowds drop clearly early in the morning and late in the day. For swimming, it is better to stay between the rescue posts. Grande Plage, in Aïn Zouit, also offers plenty of space, but it means a drive of about 33 km."
-  - q: "Which beach is closest to Oasis Residence?"
-    a: "Oasis Residence sits 700 m from the sea, in the Jeanne d'Arc neighbourhood, which makes Larbi Ben M'hidi beach the closest and fastest option to reach, on foot or within minutes by car."
+  - q: "Which beach is closest to Résidence Oasis?"
+    a: "Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc neighbourhood, which makes Larbi Ben M'hidi beach the closest and fastest option to reach, on foot or within minutes by car."
   - q: "Are Filfila's beaches suitable for children?"
     a: "Yes overall, most Filfila beaches have a gentle slope and shallow water near the shore, which suits families. It remains recommended to supervise children at all times and favour areas with less boat traffic."
   - q: "What is the bathing season in Filfila?"
@@ -23,7 +23,7 @@ faq:
 
 <h2>Larbi Ben M'hidi: Filfila's reference beach</h2>
 
-<p>The <strong>Larbi Ben M'hidi beach</strong>, historically known as Jeanne d'Arc beach, forms the seaside heart of the neighbourhood. It benefits from fine sand, a gentle slope into the water and direct access from the area's serviced residences, including Oasis Residence 700 m away.</p>
+<p>The <strong>Larbi Ben M'hidi beach</strong>, historically known as Jeanne d'Arc beach, forms the seaside heart of the neighbourhood. It benefits from fine sand, a gentle slope into the water and direct access from the area's serviced residences, including Résidence Oasis 700 m away.</p>
 
 <h3>Why it remains the default choice</h3>
 
@@ -94,17 +94,19 @@ faq:
 
 <h3>Crowding and parking</h3>
 
-<p>In July-August, parking near Larbi Ben M'hidi's main access points can fill up by midday. Having access on foot from the accommodation, as is the case from Oasis Residence, avoids this constraint and simplifies going back and forth between the beach and the flat, particularly for naps or meal breaks.</p>
+<p>In July-August, parking near Larbi Ben M'hidi's main access points can fill up by midday. Having access on foot from the accommodation, as is the case from Résidence Oasis, avoids this constraint and simplifies going back and forth between the beach and the flat, particularly for naps or meal breaks.</p>
 
 <h2>Staying near Filfila's beaches</h2>
 
-<p>Staying directly in Filfila considerably simplifies beach access, notably to Larbi Ben M'hidi. Oasis Residence, 700 m from the sea in the Jeanne d'Arc neighbourhood, allows reaching the sand on foot within minutes, morning or evening, without depending on a vehicle for most of the stay.</p>
+<p>Staying directly in Filfila considerably simplifies beach access, notably to Larbi Ben M'hidi. Résidence Oasis, 700 m from the sea in the Jeanne d'Arc neighbourhood, allows reaching the sand on foot within minutes, morning or evening, without depending on a vehicle for most of the stay.</p>
 
 <p>For a family wanting to enjoy the beaches while keeping room to rest, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers a terrace for drying beach gear and extending the evening outdoors. For a couple, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> allows combining a beach day with late-afternoon relaxation. All the residence's <a href="/en/apartments">available studios and F2/F3 units</a> sit at the same distance from the sea.</p>
 
 <h2>Conclusion</h2>
 
-<p>There isn't a single <strong>best beach in Filfila</strong> but several good options depending on each person's priorities. Larbi Ben M'hidi remains the most practical and popular choice for its proximity to accommodations, while Grande Plage and Stora offer alternatives for varying the atmosphere. From Oasis Residence, the first is reached on foot and the other two by car. To picture the surroundings and the actual distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip preparation.</p>
+<p>There isn't a single <strong>best beach in Filfila</strong> but several good options depending on each person's priorities. Larbi Ben M'hidi remains the most practical and popular choice for its proximity to accommodations, while Grande Plage and Stora offer alternatives for varying the atmosphere. From Résidence Oasis, the first is reached on foot and the other two by car. To picture the surroundings and the actual distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip preparation.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -114,8 +116,8 @@ faq:
 <h3 class="p1">Which beach should be preferred for quiet?</h3>
 <p class="p2">The simplest option is to stay on <strong>Larbi Ben M'hidi</strong> and move away from the main access points: the beach stretches for about 7 km, and crowds drop early in the morning and late in the day. For swimming, it is better to stay between the rescue posts. Grande Plage, in Aïn Zouit, is about 33 km away by car.</p>
 
-<h3 class="p1">Which beach is closest to Oasis Residence?</h3>
-<p class="p2">Oasis Residence sits <strong>700 m from the sea</strong>, in the Jeanne d'Arc neighbourhood, which makes Larbi Ben M'hidi beach the closest and fastest option to reach, on foot or within minutes by car.</p>
+<h3 class="p1">Which beach is closest to Résidence Oasis?</h3>
+<p class="p2">Résidence Oasis sits <strong>700 m from the sea</strong>, in the Jeanne d'Arc neighbourhood, which makes Larbi Ben M'hidi beach the closest and fastest option to reach, on foot or within minutes by car.</p>
 
 <h3 class="p1">Are Filfila's beaches suitable for children?</h3>
 <p class="p2">Yes overall, most Filfila beaches have a <strong>gentle slope and shallow water</strong> near the shore, which suits families. It remains recommended to supervise children at all times.</p>

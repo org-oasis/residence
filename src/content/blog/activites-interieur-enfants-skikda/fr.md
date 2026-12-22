@@ -13,7 +13,6 @@ keywords:
   - garde enfants skikda
 heroImage: "/assets/6-F2/01.avif"
 heroAlt: "Cuisine et séjour d'un F2 de la Résidence Oasis à Filfila"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quelles activités d'intérieur prévoir avec des enfants à la Résidence Oasis ?"
     a: "Les appartements disposent tous du Wi-Fi, d'une TV et d'une cuisine équipée, de quoi occuper une soirée ou une averse sans sortir. Prévoir dans sa valise quelques jeux de société compacts, des cartes ou un puzzle complète utilement ces équipements. Le F3 avec terrasse privative, qui accueille jusqu'à 8 personnes en capacité de base, laisse aussi de la place pour un jeu de société en famille élargie."

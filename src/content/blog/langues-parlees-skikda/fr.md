@@ -13,7 +13,6 @@ keywords:
   - arabe algérien skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Parle-t-on français à Skikda ?"
     a: "Oui, largement. Le français reste une langue seconde très répandue en Algérie depuis l'indépendance de 1962, enseignée dès l'école et couramment utilisée dans le commerce, le tourisme et l'administration. À Skikda comme à Filfila, un voyageur francophone communique sans difficulté avec la majorité des habitants, commerçants et loueurs."

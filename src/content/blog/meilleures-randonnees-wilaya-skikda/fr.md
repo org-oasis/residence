@@ -13,7 +13,6 @@ keywords:
   - randonnée filfila stora
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les meilleures randonnées à Skikda ?"
     a: "Trois sorties reviennent le plus souvent : les sentiers côtiers et forestiers du massif de Filfila, à quelques minutes de la plage, la randonnée Stora - Carrière (environ 30 minutes), et les cascades de l'arrière-pays pour une sortie plus longue. Chacune se combine facilement avec une journée de plage à Filfila, à 700 m de la mer."

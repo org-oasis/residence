@@ -13,7 +13,6 @@ keywords:
   - bateau plage filfila
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer un jet-ski à Filfila ?"
     a: "Oui, des prestataires locaux proposent la location de jet-ski sur certaines plages de Filfila et de Skikda, surtout en haute saison entre juillet et août. L'offre reste saisonnière et informelle, sans grille tarifaire officielle publiée : il faut négocier sur place et vérifier le matériel et les équipements de sécurité avant de s'engager."

@@ -67,7 +67,7 @@ faq:
 
 <h3>Stock up at the start of the stay</h3>
 
-<p>The simplest reflex is to plan for one or two large containers on arrival, especially in accommodation with a fridge, to have cold water on hand at all times without multiplying trips to the shop. Oasis Residence apartments, all fitted with an <a href="/en/apartments">equipped kitchen</a>, make it easy to store this kind of reserve.</p>
+<p>The simplest reflex is to plan for one or two large containers on arrival, especially in accommodation with a fridge, to have cold water on hand at all times without multiplying trips to the shop. Résidence Oasis apartments, all fitted with an <a href="/en/apartments">equipped kitchen</a>, make it easy to store this kind of reserve.</p>
 
 <h2>Safe uses of tap water</h2>
 
@@ -107,7 +107,7 @@ faq:
 
 <p>Tap water in Skikda meets national sanitary standards and serves most everyday domestic uses without difficulty. The widespread preference for bottled water, among residents and visitors alike, mostly reflects a cultural habit and a comfort choice, greatly eased by wide availability and low cost throughout the province. There is therefore no need to worry excessively: a few simple habits are enough for a worry-free stay.</p>
 
-<p>For any practical question before or during the stay, the Oasis Residence team remains reachable via the <a href="/en/contact">contact page and directions</a>. To learn more about useful precautions before arriving in Skikda, <a href="/en/blog">more tips on the blog</a> cover health, safety and practical steps, and <a href="/en/apartments">all residence accommodations</a> help you choose equipment suited to every type of traveller.</p>
+<p>For any practical question before or during the stay, the Résidence Oasis team remains reachable via the <a href="/en/contact">contact page and directions</a>. To learn more about useful precautions before arriving in Skikda, <a href="/en/blog">more tips on the blog</a> cover health, safety and practical steps, and <a href="/en/apartments">all residence accommodations</a> help you choose equipment suited to every type of traveller.</p>
 
 <h2>Conclusion</h2>
 
@@ -122,7 +122,7 @@ faq:
 <p class="p2">It is above all a <strong>cultural habit</strong> widespread across the country, tied to taste and a general preference for mineral water, rather than an established, widespread sanitary problem with the public network.</p>
 
 <h3 class="p1">Where can I buy bottled water in Filfila and Skikda?</h3>
-<p class="p2">Bottled water is <strong>very widely available</strong> in grocery stores, mini-markets and local shops in Filfila as well as central Skikda. <a href="/en/apartments">Oasis Residence</a> apartments, all fitted with a fridge, make storage easy.</p>
+<p class="p2">Bottled water is <strong>very widely available</strong> in grocery stores, mini-markets and local shops in Filfila as well as central Skikda. <a href="/en/apartments">Résidence Oasis</a> apartments, all fitted with a fridge, make storage easy.</p>
 
 <h3 class="p1">Can I cook with tap water in Skikda?</h3>
 <p class="p2">Yes, tap water is commonly used for <strong>cooking, washing fruit and vegetables</strong>, and brushing teeth without any particular concern. It is mainly direct drinking and baby bottles that, as a precaution, call for bottled water.</p>

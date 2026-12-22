@@ -13,7 +13,6 @@ keywords:
   - route cap bougaroun
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Vue aérienne d'un parc aquatique de la côte de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment accéder au cap Bougaroun depuis Filfila ?"
     a: "En voiture, par une route qui passe par l'intérieur des terres jusqu'à Collo, puis devient étroite et sinueuse jusqu'à la pointe du cap : environ 105 km et 2 heures dans chaque sens. Le trajet demande une journée complète aller-retour depuis Filfila, la route en corniche des derniers kilomètres étant plus lente qu'une route classique malgré la distance annoncée."
@@ -108,7 +107,7 @@ faq:
 
 <h2>Organiser la journée depuis la Résidence Oasis</h2>
 
-<p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, un départ matinal vers le cap Bougaroun profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les précautions à prendre selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>Depuis <a href="/fr/apartments">nos appartements</a> à Filfila, un départ matinal vers le cap Bougaroun profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les précautions à prendre selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
 <p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plages de Filfila et route vers le cap Bougaroun.</p>
 

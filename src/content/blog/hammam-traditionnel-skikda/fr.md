@@ -13,7 +13,6 @@ keywords:
   - hammam filfila
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se détendre dans un hammam traditionnel à Skikda ?"
     a: "Le centre-ville de Skikda, à environ 20 km de Filfila, concentre l'essentiel de l'offre de hammams traditionnels de la wilaya. Bain de vapeur, gommage au gant kessa et savon noir y font partie d'un rituel encore pratiqué au quotidien par les habitants, avec des créneaux généralement dédiés aux hommes et aux femmes."

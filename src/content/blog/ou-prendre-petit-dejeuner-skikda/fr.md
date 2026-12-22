@@ -13,7 +13,6 @@ keywords:
   - marché filfila petit-déjeuner
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Parc aquatique avec ses toboggans devant des bâtiments blancs, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où prendre un petit-déjeuner traditionnel à Skikda ?"
     a: "Deux options principales : les cafés et pâtissiers du centre-ville de Skikda, à environ 20 km de Filfila, ou les cafés plus proches en bord de mer autour de Filfila et Stora. Pour les séjours en appartement équipé, préparer son propre petit-déjeuner avec des produits achetés dans les commerces de proximité de Filfila reste la solution la plus pratique au quotidien, sans dépendre des horaires d'un établissement."

@@ -13,7 +13,6 @@ keywords:
   - plage larbi ben m'hidi famille
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage de sable avec parasols en paille et mer bleue vues du ciel, wilaya de Skikda"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser un anniversaire dans l'appartement ?"
     a: "Seulement avec l'accord préalable du propriétaire, à demander avant de réserver. Sans cet accord, les fêtes, soirées et réunions ne sont pas autorisées, terrasse du F3 comprise. Le goûter en famille sur la plage publique reste le plus simple."

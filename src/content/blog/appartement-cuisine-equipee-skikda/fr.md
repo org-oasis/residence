@@ -13,7 +13,6 @@ keywords:
   - appartement avec cuisine filfila
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on cuisiner soi-même dans les appartements à Skikda ?"
     a: "Oui. Tous les appartements de la Résidence Oasis à Filfila disposent d'une cuisine équipée : plaque de cuisson, four, réfrigérateur et cafetière au minimum. Cela permet de préparer l'ensemble des repas de la journée sur place, du petit-déjeuner au dîner, sans dépendre systématiquement des restaurants."

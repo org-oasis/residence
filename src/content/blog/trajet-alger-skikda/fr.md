@@ -13,7 +13,6 @@ keywords:
   - transport alger skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable et mer sous un ciel bleu, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment se rendre à Skikda depuis Alger ?"
     a: "Deux options principales existent : la route (voiture personnelle, taxi interwilaya ou bus), et l'avion jusqu'à Constantine ou Annaba pour les voyageurs pressés. La voiture reste la solution la plus flexible. L'avion est la plus rapide, mais Skikda n'a pas d'aéroport : il reste environ 1 heure 30 de route à l'arrivée."

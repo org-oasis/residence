@@ -13,7 +13,6 @@ keywords:
   - skikda coastline by car
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What is the Stora coastal road?"
     a: "The Stora coastal road is the route that runs along the rocky coastline between Skikda and the port of Stora, offering several viewpoints over the sea and cliffs. Expect around 30 minutes of driving from the Jeanne d'Arc neighborhood in Filfila, with several possible stops along the way to enjoy the scenery."

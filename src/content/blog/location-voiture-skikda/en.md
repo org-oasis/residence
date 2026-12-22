@@ -13,7 +13,6 @@ keywords:
   - getting around skikda by car
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you rent a car in Skikda?"
     a: "Yes. Rental agencies, both local and national, operate in Skikda, notably in town and near the airport. The offering remains less dense than in Algiers or Constantine, so booking ahead during high season (July-August) improves your chances of finding the vehicle you want at the expected rate."
@@ -26,7 +25,7 @@ faq:
   - q: "How much does renting a car cost in Skikda?"
     a: "The rate depends heavily on the vehicle category, the season and the rental duration. High season (July-August) pushes prices up due to strong tourist demand. Comparing several agencies and booking several weeks ahead for summer remains the best lever for a reasonable rate."
   - q: "Where can you park a rental car in Filfila?"
-    a: "At Oasis Residence, free street parking is available right in front of the building, with no extra step required for a rental vehicle compared with a personal one. This is a welcome advantage for travellers renting a car for their stay in Filfila."
+    a: "At Résidence Oasis, free street parking is available right in front of the building, with no extra step required for a rental vehicle compared with a personal one. This is a welcome advantage for travellers renting a car for their stay in Filfila."
 ---
 
 <p>Yes, <strong>renting a car in Skikda</strong> is entirely possible. Rental agencies, both local and national, operate in town and near the airport, with a vehicle offering that covers most needs for a tourist stay. The offering remains less dense than in major cities like Algiers or Constantine, though, which makes booking ahead particularly useful in high season.</p>
@@ -122,7 +121,7 @@ faq:
 
 <h2>Parking a rental car in Filfila</h2>
 
-<p>A practical advantage for travellers renting a car for their stay in Filfila: parking stays simple. At Oasis Residence, free street parking is available right in front of the building, with no extra step required for a rental vehicle compared with a personal one. This convenience adds to the direct access to <a href="/en/apartments">all residence accommodations</a>, all located in the same quiet residential neighbourhood.</p>
+<p>A practical advantage for travellers renting a car for their stay in Filfila: parking stays simple. At Résidence Oasis, free street parking is available right in front of the building, with no extra step required for a rental vehicle compared with a personal one. This convenience adds to the direct access to <a href="/en/apartments">all residence accommodations</a>, all located in the same quiet residential neighbourhood.</p>
 
 <h2>Practical tips before getting behind the wheel</h2>
 
@@ -163,4 +162,4 @@ faq:
 <p class="p2">The rate depends on the vehicle category, season and duration. <strong>High season (July-August)</strong> pushes prices up. Comparing several agencies and booking several weeks ahead for summer remains the best lever.</p>
 
 <h3 class="p1">Where can you park a rental car in Filfila?</h3>
-<p class="p2">At Oasis Residence, <strong>free street parking</strong> is available right in front of the building, with no extra step required for a rental vehicle compared with a personal one. See <a href="/en/apartments">all residence accommodations</a>.</p>
+<p class="p2">At Résidence Oasis, <strong>free street parking</strong> is available right in front of the building, with no extra step required for a rental vehicle compared with a personal one. See <a href="/en/apartments">all residence accommodations</a>.</p>

@@ -13,7 +13,6 @@ keywords:
   - culture skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il un vrai musée à Skikda ?"
     a: "L'offre muséale structurée reste limitée en ville, sans grand établissement comparable aux musées de Constantine ou d'Alger. Le patrimoine local se lit surtout à ciel ouvert, à travers les vestiges antiques de Rusicade près du port et l'architecture du centre historique. Se renseigner directement sur place reste la meilleure façon de connaître l'offre culturelle actuelle."

@@ -13,7 +13,6 @@ keywords:
   - écotourisme skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, collines à l'arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il une réserve naturelle à Filfila ?"
     a: "Aucune réserve officielle de ce nom n'a pu être confirmée : aucun texte de classement n'a été retrouvé. Filfila a des collines boisées et une forêt récréative, celle d'Oued Saboune, ce qui n'est pas le même statut."

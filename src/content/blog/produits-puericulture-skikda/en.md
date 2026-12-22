@@ -13,7 +13,6 @@ keywords:
   - baby shopping algeria
 heroImage: "/assets/2-F2/01.avif"
 heroAlt: "Living room with fitted kitchen in an F2 at Résidence Oasis in Filfila"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you find diapers and baby formula in Filfila?"
     a: "Filfila's local shops cover everyday needs, but the range of specialized baby products remains limited compared to downtown Skikda, about 20 km away. It's recommended to travel with enough stock for the first few days of the stay, then identify suitable shops on site."

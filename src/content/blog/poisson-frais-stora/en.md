@@ -13,7 +13,6 @@ keywords:
   - eat fish stora
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Sandy beach with parasols and blue sea seen from the air, Skikda province"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you eat fresh fish in Stora?"
     a: "Right on the quayside of Stora's fishing port, about 30 minutes' drive from Filfila. The restaurants there are clustered a few metres from the fishing boats, which helps you find fish of the day rather than fish stored for days."

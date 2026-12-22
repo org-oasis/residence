@@ -13,7 +13,6 @@ keywords:
   - réserver skikda vacances
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les principaux jours fériés à connaître avant de venir à Skikda ?"
     a: "L'Algérie compte des jours fériés civils à date fixe (1er janvier, Yennayer le 12 janvier, 1er mai, 5 juillet pour l'indépendance, 1er novembre) et des fêtes religieuses à date mobile calées sur le calendrier lunaire (Aïd El-Fitr, Aïd El-Adha, Mawlid, Nouvel An musulman). Ces dernières se décalent chaque année d'environ 10 à 11 jours par rapport au calendrier grégorien, donc leur date exacte se vérifie chaque année plutôt qu'elle ne se déduit du millésime précédent."

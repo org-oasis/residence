@@ -13,7 +13,6 @@ keywords:
   - port de pêche stora
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage de sable et mer bleue vues du ciel, littoral de la wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve le port de pêche de Skikda ?"
     a: "À Stora, à environ 3 km à l'ouest de la ville. Le port du centre-ville sert au commerce, aux hydrocarbures et aux ferries."

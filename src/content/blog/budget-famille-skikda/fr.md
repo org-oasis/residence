@@ -13,7 +13,6 @@ keywords:
   - combien coûte vacances skikda
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quel budget prévoir pour des vacances en famille à Skikda ?"
     a: "Le logement d'abord : à partir de {{TIER_F2_EUR}} € la nuit hors saison en F2 pour 4 personnes, à partir de {{TIER_F3_EUR}} € en F3 pour 8. S'ajoutent les repas, les trajets et, si la famille le souhaite, une entrée au parc aquatique. La plage est gratuite et se rejoint à pied."

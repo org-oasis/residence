@@ -13,7 +13,6 @@ keywords:
   - vacances filfila skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage de sable près de Filfila, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Faut-il loger à Filfila ou au centre-ville de Skikda ?"
     a: "À Filfila pour un séjour de plage, à 700 m de la mer. Au centre-ville pour un court passage, un travail ou plusieurs jours de démarches. Les deux secteurs sont à 25 minutes l'un de l'autre sans circulation."

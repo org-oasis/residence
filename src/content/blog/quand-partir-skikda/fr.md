@@ -13,7 +13,6 @@ keywords:
   - saison touristique skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quand partir à Skikda pour profiter de la mer ?"
     a: "La meilleure période s'étend de juin à septembre, avec un cœur de saison en juillet-août pour une eau au maximum de sa chaleur. Juin et septembre restent d'excellentes alternatives, avec une mer déjà ou encore agréable et une affluence nettement plus basse. Le choix dépend surtout de l'arbitrage entre chaleur maximale et tranquillité."

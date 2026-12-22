@@ -101,7 +101,7 @@ faq:
 
 <h2>Where to stay to explore the whole region</h2>
 
-<p>Filfila, 700 m from the sea, makes a practical base for exploring the whole region: the neighbourhood's beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within driving distance the same day. Checking the <a href="/en/gallery">residence photo gallery</a> gives a concrete look at the stay, and <a href="/en/apartments">our beachfront apartments</a> make it easy to compare available formats depending on group size.</p>
+<p>Filfila, 700 m from the sea, makes a practical base for exploring the whole region: the neighbourhood's beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within driving distance the same day. Checking the <a href="/en/gallery">residence photo gallery</a> gives a concrete look at the stay, and <a href="/en/apartments">our apartments in Filfila</a> make it easy to compare available formats depending on group size.</p>
 
 <h3>Suggested three-day itinerary</h3>
 
@@ -148,4 +148,4 @@ faq:
 <p class="p2">A car eases trips to Collo, <strong>Cap Bougaroun</strong> or the inland waterfalls. For the Filfila beaches, Stora and the town centre, taxis and short distances are largely enough. Renting a vehicle for two or three days remains the most practical solution.</p>
 
 <h3 class="p1">Where to stay to easily visit the whole Skikda region?</h3>
-<p class="p2">Filfila, <strong>700 m from the sea</strong>, makes a practical base: the beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within a reasonable driving distance. See <a href="/en/apartments">our beachfront apartments</a>.</p>
+<p class="p2">Filfila, <strong>700 m from the sea</strong>, makes a practical base: the beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within a reasonable driving distance. See <a href="/en/apartments">our apartments in Filfila</a>.</p>

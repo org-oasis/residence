@@ -13,7 +13,6 @@ keywords:
   - furnished apartment filfila
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Is it better to camp or rent an apartment in Skikda?"
     a: "For a stay of several nights, a furnished apartment offers a better balance of comfort, security and budget: private bathroom, equipped kitchen, air conditioning and a lockable door. Camping still makes sense on a very tight budget or for an occasional bivouac, but depends much more on the weather and the facilities available on site."

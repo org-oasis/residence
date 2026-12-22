@@ -45,7 +45,7 @@ faq:
 
 <h2>Price seasons do not follow the school year</h2>
 
-<p>Oasis Residence uses fixed periods that do not depend on the school calendar. This is good news for the shorter breaks: all three fall in the cheapest period.</p>
+<p>Résidence Oasis uses fixed periods that do not depend on the school calendar. This is good news for the shorter breaks: all three fall in the cheapest period.</p>
 
 <table>
   <thead>

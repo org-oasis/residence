@@ -102,7 +102,7 @@ faq:
 
 <h2>Where to stay to experience these traditions day to day</h2>
 
-<p>Staying in Filfila, in the Jeanne d'Arc neighbourhood, just 700 m from the sea, makes it possible to combine a classic beach stay with regular trips into downtown Skikda, about 20 km away, to observe these traditions more closely. Oasis Residence's <a href="/en/apartments">available studios and F2/F3 units</a> offer a practical base for organising these cultural outings at one's own pace, between two days at the beach.</p>
+<p>Staying in Filfila, in the Jeanne d'Arc neighbourhood, just 700 m from the sea, makes it possible to combine a classic beach stay with regular trips into downtown Skikda, about 20 km away, to observe these traditions more closely. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> offer a practical base for organising these cultural outings at one's own pace, between two days at the beach.</p>
 
 <h3>Booking and practical arrangements</h3>
 

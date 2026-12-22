@@ -13,7 +13,6 @@ keywords:
   - assurance rapatriement algérie
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Une assurance voyage est-elle obligatoire pour se rendre en Algérie ?"
     a: "Cela dépend du visa. Un voyageur soumis au visa doit en général joindre à son dossier une attestation d'assurance couvrant le rapatriement : la liste exacte des pièces se vérifie auprès du consulat d'Algérie. Avec un passeport algérien, il n'y a pas de visa à demander, mais l'assurance reste vivement recommandée pour les frais médicaux imprévus et le rapatriement, deux postes qui peuvent représenter un coût élevé."
@@ -116,7 +115,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Une <strong>assurance voyage pour Skikda</strong> fait en général partie du dossier de visa, et elle reste une précaution raisonnable pour tout séjour, en particulier sur les garanties frais médicaux, rapatriement sanitaire et annulation. Le coût reste généralement modeste au regard du budget total d'un séjour et du niveau de protection apporté face à un imprévu. Comparer plusieurs offres, vérifier la couverture spécifique de l'Algérie et souscrire avant le départ restent les trois réflexes essentiels. Pour préparer le reste du séjour, <a href="/fr/apartments">nos appartements en bord de mer</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le budget, les transports et les activités à Skikda.</p>
+<p>Une <strong>assurance voyage pour Skikda</strong> fait en général partie du dossier de visa, et elle reste une précaution raisonnable pour tout séjour, en particulier sur les garanties frais médicaux, rapatriement sanitaire et annulation. Le coût reste généralement modeste au regard du budget total d'un séjour et du niveau de protection apporté face à un imprévu. Comparer plusieurs offres, vérifier la couverture spécifique de l'Algérie et souscrire avant le départ restent les trois réflexes essentiels. Pour préparer le reste du séjour, <a href="/fr/apartments">nos appartements à Filfila</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le budget, les transports et les activités à Skikda.</p>
 
 <h2 class="p3">FAQ</h2>
 

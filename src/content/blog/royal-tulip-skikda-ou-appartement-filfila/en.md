@@ -5,7 +5,7 @@ heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven 
 faq:
   - q: "Is it better to book the Royal Tulip or an apartment in Filfila?"
     a: "It depends on the stay. The Royal Tulip, a 5-star seafront hotel, is right for being looked after and staying on site. A furnished apartment, 1 km from the hotel and 700 m from the public beach, is better for cooking, staying a week or housing up to 8 people together."
-  - q: "How far is the Royal Tulip from Oasis Residence?"
+  - q: "How far is the Royal Tulip from Résidence Oasis?"
     a: "1 km, on foot. The Marina d'Or water park is right next to the hotel. Rusica Park is 600 m from the residence, and the public Larbi Ben M'hidi beach is 700 m away, about ten minutes' walk."
   - q: "Can you use the Royal Tulip beach without staying at the hotel?"
     a: "The hotel has a private beach with paid access. Ask the establishment directly about the price, opening days and conditions. For the restaurant, spa and pools, access for visitors is not confirmed. The public Larbi Ben M'hidi beach, 7 km long, remains free."
@@ -13,7 +13,7 @@ faq:
     a: "The F3 with terrace, to live in a single home: 132 m², two bedrooms, up to 8 people, with a kitchen and washing machine. At the hotel, ask about room capacity and the price of two rooms for the same dates, then compare with meals included."
   - q: "Is the Royal Tulip more expensive than an apartment?"
     a: "The answer depends on the dates, the number of people and what is included. Ask the hotel for a price for the same dates, then add meals and extra rooms. Apartment prices are on the page of available studios and F2/F3 units, with a 10% discount from 7 nights."
-  - q: "Is there a pool or breakfast at Oasis Residence?"
+  - q: "Is there a pool or breakfast at Résidence Oasis?"
     a: "No. The residence has no pool, no restaurant and no breakfast. Each apartment has an equipped kitchen. For a pool day, the water parks at Rusica Park, 600 m away, and Marina d'Or, 1 km away, are open to visitors for a fee, depending on the season."
 ---
 
@@ -39,7 +39,7 @@ faq:
 
 <h2>The furnished apartment: independent living</h2>
 
-<p>Oasis Residence has seven apartments in the Jeanne d'Arc district: one studio, five F2 units and one F3. Each has an equipped kitchen with hob, oven, fridge and freezer, a bathroom, a washing machine, air conditioning that also heats, a television and 240 Mbps fibre Wi-Fi. Parking is free in the street opposite.</p>
+<p>Résidence Oasis has seven apartments in the Jeanne d'Arc district: one studio, five F2 units and one F3. Each has an equipped kitchen with hob, oven, fridge and freezer, a bathroom, a washing machine, air conditioning that also heats, a television and 240 Mbps fibre Wi-Fi. Parking is free in the street opposite.</p>
 
 <h3>What an apartment does not offer</h3>
 
@@ -53,7 +53,7 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Royal Tulip Skikda</th><th>Apartment at Oasis Residence</th></tr>
+    <tr><th>Criterion</th><th>Royal Tulip Skikda</th><th>Apartment at Résidence Oasis</th></tr>
   </thead>
   <tbody>
     <tr><td>Sea</td><td>On the seafront, private beach with paid access</td><td>700 m on foot, free public beach</td></tr>
@@ -134,7 +134,7 @@ faq:
 <h3 class="p1">Is it better to book the Royal Tulip or an apartment in Filfila?</h3>
 <p class="p2">It depends on the stay. The <strong>Royal Tulip</strong>, a 5-star seafront hotel, is right for being looked after and staying on site. A <strong>furnished apartment</strong>, 1 km from the hotel and 700 m from the public beach, is better for cooking, staying a week or housing up to 8 people together.</p>
 
-<h3 class="p1">How far is the Royal Tulip from Oasis Residence?</h3>
+<h3 class="p1">How far is the Royal Tulip from Résidence Oasis?</h3>
 <p class="p2"><strong>1 km, on foot</strong>. The Marina d'Or water park is right next to the hotel. Rusica Park is 600 m from the residence, and the public Larbi Ben M'hidi beach is 700 m away, about ten minutes' walk.</p>
 
 <h3 class="p1">Can you use the Royal Tulip beach without staying at the hotel?</h3>
@@ -146,5 +146,5 @@ faq:
 <h3 class="p1">Is the Royal Tulip more expensive than an apartment?</h3>
 <p class="p2">The answer depends on the dates, the number of people and what is included. Ask the hotel for a price for the <strong>same dates</strong>, then add meals and extra rooms. Apartment prices are on the page of <a href="/en/apartments">available studios and F2/F3 units</a>, with a 10% discount from 7 nights.</p>
 
-<h3 class="p1">Is there a pool or breakfast at Oasis Residence?</h3>
+<h3 class="p1">Is there a pool or breakfast at Résidence Oasis?</h3>
 <p class="p2">No. The residence has <strong>no pool, no restaurant and no breakfast</strong>. Each apartment has an equipped kitchen. For a pool day, the water parks at Rusica Park, 600 m away, and Marina d'Or, 1 km away, are open to visitors for a fee, depending on the season.</p>

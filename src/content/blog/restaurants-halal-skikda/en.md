@@ -13,7 +13,6 @@ keywords:
   - food for travelers skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Beach and parasols seen from above at sunset, Skikda province"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Are all restaurants halal in Skikda?"
     a: "Yes, in the vast majority of cases. Algeria is a country with a very large Muslim majority, so alcohol and pork are absent from menus by default, without needing a specific halal sign as in some countries where dining is mixed. This holds true in downtown Skikda, about 20 km from Filfila, as well as in the local eateries around the Jeanne d'Arc neighborhood."
@@ -112,7 +111,7 @@ faq:
 
 <h2>Where to stay to enjoy local dining with peace of mind</h2>
 
-<p>Staying in Filfila makes it easy to combine everyday local dining, a fresh-fish outing to Stora about thirty minutes away, and a downtown dinner for variety on a longer stay. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc neighborhood, with <a href="/en/apartments">our beachfront apartments</a> all equipped with a full kitchen for switching between dining out and home-cooked meals as you please.</p>
+<p>Staying in Filfila makes it easy to combine everyday local dining, a fresh-fish outing to Stora about thirty minutes away, and a downtown dinner for variety on a longer stay. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc neighborhood, with <a href="/en/apartments">our apartments in Filfila</a> all equipped with a full kitchen for switching between dining out and home-cooked meals as you please.</p>
 
 <h3>Booking and practical terms</h3>
 

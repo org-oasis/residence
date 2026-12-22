@@ -13,7 +13,6 @@ keywords:
   - studio 3 personnes skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle taille d'appartement choisir selon le nombre de voyageurs ?"
     a: "Pour 1 à 3 personnes, un studio suffit. Pour 3 à 4 personnes (couple avec enfants ou deux amis), un F2 classique ou un F2 avec jacuzzi convient. Au-delà de 4 personnes et jusqu'à 6 ou 8 avec suppléments, un F3 avec terrasse privative est le format le plus adapté. La règle simple : compter le nombre de voyageurs, comparer à la capacité de base de chaque format, puis vérifier si des personnes supplémentaires sont nécessaires."

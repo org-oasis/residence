@@ -13,7 +13,6 @@ keywords:
   - vacances printemps algérie mer
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de collines vertes, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda au printemps ?"
     a: "De la marche en forêt et sur la côte, une visite du patrimoine de Skikda, les marchés du matin et une excursion à Collo ou à Constantine. La baignade attend le mois de juin."

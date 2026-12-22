@@ -13,7 +13,6 @@ keywords:
   - stora le soir
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il un casino à Skikda ?"
     a: "Non, il n'existe aucun casino à Skikda ni ailleurs en Algérie. Les jeux d'argent sont interdits par la loi algérienne, une règle appliquée sur l'ensemble du territoire national et non spécifique à la wilaya de Skikda. Les voyageurs habitués aux casinos d'autres destinations méditerranéennes doivent donc s'orienter vers d'autres formes de sorties en soirée."

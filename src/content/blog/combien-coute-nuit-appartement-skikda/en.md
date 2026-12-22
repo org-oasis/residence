@@ -1,154 +1,104 @@
 ---
-title: "How Much Does a Night in a Skikda Apartment Cost? 2026 Pricing Guide"
-description: "Skikda apartment prices in 2026: rates by format (studio, F2, F3), seasonality, market comparison and how to get the best rate."
+title: "How Much Does a Night in a Skikda Apartment Cost?"
+description: "Price of a night at Résidence Oasis in Filfila: rate by apartment and by period, discount from 7 nights, surcharge per extra person and payment."
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
-  - q: "What is the average price for a night in a Skikda apartment?"
-    a: "Base rates start at €{{TIER_STUDIO_EUR}} per night ({{TIER_STUDIO_DZD}} DA) for a studio, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) for a classic F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) for an F2 with jacuzzi and sauna, €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) for an F3 with private terrace. These apply outside high season; July-August is the top step of the grid."
-  - q: "What are the high-season rates in Skikda?"
-    a: "July and August concentrate demand and form the highest step of the seasonal grid, clearly above the base rates. The exact rate applied to each apartment for that period is shown on its own page. It is best to book as soon as the dates are known for these two months."
-  - q: "Are long-stay discounts available in Skikda?"
-    a: "Yes. At Oasis Residence, stays of 7 nights or more get a 10 % discount. That is the only tier: the discount does not increase beyond it, whatever the length. It applies in every season, on the rate of the period booked."
-  - q: "When are the cheapest periods in Skikda?"
-    a: "From October to May, the grid falls back to its base rate, the lowest of the year. September marks the transition: the first half stays at an intermediate rate, the second half steps down again. This is the best quality-price-weather sweet spot."
-  - q: "What budget for a family of 4 in Skikda in summer?"
-    a: "Count seven F2 nights at the July-August rate, minus the 10 % discount earned from 7 nights — the rate for the period is shown on each apartment page. With an equipped kitchen for meals and free beaches, total stay budget stays well below an equivalent hotel."
-  - q: "How much does a night in an F3 with terrace in Skikda cost?"
-    a: "An F3 with private terrace in Filfila rents from €{{TIER_F3_EUR}} per night ({{TIER_F3_DZD}} DA), the base rate outside high season. In July-August it moves to the top step of the grid. Base capacity 8 people, making the per-person cost very competitive for an extended family or two couples."
-  - q: "Should I pay in dinars or euros in Skikda?"
-    a: "Both are accepted. Rates are usually displayed in both currencies. Travellers from Europe often settle the deposit in euros by transfer, the balance on site in dinars. Official exchange happens at a bank or licensed bureau; avoid the black market."
-  - q: "Are Filfila rentals more expensive than central Skikda?"
-    a: "Slightly, at equivalent equipment. Filfila benefits from its proximity to the beaches (700 m) and the tourist complexes, which justifies a 10 to 20 % premium over the city centre. In return, you save on daily trips to the sea."
-  - q: "Does the displayed price include all taxes and charges?"
-    a: "For professional rentals in Filfila, the displayed rate is usually net: water, electricity, Wi-Fi, parking and maintenance included. On Airbnb, platform service fees apply (15-20 %). Always check the detail before validation, particularly the tourist tax if applicable."
+  - q: "What is the price of a night in an apartment at Résidence Oasis?"
+    a: "From October to May, a night costs from €{{TIER_STUDIO_EUR}} ({{TIER_STUDIO_DZD}} DA) in the studio, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) in an F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) in the F2 with jacuzzi and €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) in the F3 with terrace."
+  - q: "What are the rates in July and August?"
+    a: "A night costs €{{SUMMER_STUDIO_EUR}} ({{SUMMER_STUDIO_DZD}} DA) in the studio, €{{SUMMER_F2_EUR}} ({{SUMMER_F2_DZD}} DA) in an F2, €{{SUMMER_F2JACUZZI_EUR}} ({{SUMMER_F2JACUZZI_DZD}} DA) in the F2 with jacuzzi and €{{SUMMER_F3_EUR}} ({{SUMMER_F3_DZD}} DA) in the F3 with terrace. This is the highest rate of the year."
+  - q: "How much does a summer week cost for a family of 4?"
+    a: "An F2 takes 4 people with no surcharge. Seven nights there in July or August cost €{{SUMMER_WEEK_F2_EUR}} ({{SUMMER_WEEK_F2_DZD}} DA), with the 10% discount deducted. Meals and travel are extra."
+  - q: "When are prices lowest?"
+    a: "From October to May. Early June and late September come next, with a rate above that of October to May and below that of July and August."
+  - q: "Is there a discount for a long stay?"
+    a: "Yes, 10% from 7 nights, all year. It is the only discount: the rate stays the same for 14 or 30 nights."
+  - q: "Should I pay in dinars or in euros?"
+    a: "One night is paid in advance by CCP transfer. The balance is paid on arrival, in dinars or in euros, with no security deposit."
 ---
 
-<p>The question of the <strong>price of a night in a Skikda apartment</strong> comes up before every booking. The answer varies sharply by format, period, location and booking channel. A studio in May has nothing to do with an F3 in mid-August, and an F2 in Filfila is positioned differently from an equivalent apartment in the city centre.</p>
+<p><strong>A night in an apartment at Résidence Oasis</strong>, in Filfila, costs from €{{TIER_STUDIO_EUR}} ({{TIER_STUDIO_DZD}} DA) in the studio, from October to May. In July and August, the same studio costs €{{SUMMER_STUDIO_EUR}} ({{SUMMER_STUDIO_DZD}} DA). The price depends on the apartment and on the date. A 10% discount applies from 7 nights.</p>
 
-<p>For French-speaking travellers and the Maghrebi diaspora, understanding the local pricing grid avoids two pitfalls: paying too much in high season for lack of advance booking, or missing off-season bargains by ignorance of the market. Gaps between July and October can exceed 50 % at identical equipment.</p>
+<p>This article gives the rates of Résidence Oasis only. For another rental in Skikda, ask the owner for the price and for the detail of what it covers.</p>
 
-<p>This article details the factors that influence <strong>Skikda rental rates</strong>, presents reference prices by format (studio, F2, F3), exposes the full seasonal grid, and gives concrete levers to get the best rate. Goal: a precise, realistic budget to plan your stay.</p>
+<h2>The price by apartment</h2>
 
-<h2>Factors that influence the price of a Skikda apartment</h2>
-
-<p>Four variables explain most of the gaps in <strong>Skikda rental rate</strong>. Understanding them enables smart trade-offs between season, size and location.</p>
-
-<h3>Seasonality: factor #1</h3>
-
-<p>July and August concentrate 60 % of annual demand, pushing rates to their peak. September and June offer an excellent weather / price compromise. October to May, the grid falls back to its base rate — the lowest of the year — and availability is wide.</p>
-
-<h3>Apartment format</h3>
-
-<p>Outside high season, a 23 m² studio starts at <strong>€{{TIER_STUDIO_EUR}}</strong> per night, a 33 m² F2 at <strong>€{{TIER_F2_EUR}}</strong>, an F2 with jacuzzi and sauna at <strong>€{{TIER_F2JACUZZI_EUR}}</strong>, an F3 with terrace at <strong>€{{TIER_F3_EUR}}</strong>. The difference is justified by surface area, capacity and premium equipment (jacuzzi, Norwegian sauna, private terrace).</p>
-
-<h3>Location</h3>
-
-<p>Filfila is positioned 10 to 20 % above the city centre at equivalent equipment, due to beach proximity. Stora is rarer and more expensive for the few available units. Ben M'Hidi remains accessible but distance complicates without a vehicle.</p>
-
-<h3>Booking channel</h3>
-
-<p>Airbnb adds 15 to 20 % commission on the owner's net rate. Direct booking via the <a href="/en/contact">contact page and directions</a> saves this commission, especially on long stays.</p>
-
-<h2>Oasis Residence rates by apartment format</h2>
-
-<p>For a concrete benchmark, here is the reference pricing grid for the <strong>available studios and F2/F3 units</strong> at Oasis Residence in Filfila.</p>
-
-<h3>Reference grid: "from" rates</h3>
+<p>The price is for the whole apartment, up to the capacity shown. The table gives the lowest rate of the year, from October to May, and the July and August rate. June and September are in between.</p>
 
 {{PRICING_TABLE}}
 
-<p><em>These are the base rates, applied from October to May. They are the floor of the grid: June, July, August and September all sit above them, July-August being the highest step.</em></p>
+<p>{{EXTRA_PERSON_NOTE}}</p>
 
-<p><em>{{EXTRA_PERSON_NOTE}}</em></p>
-
-<h3>What these rates cover</h3>
-
-<p>All Oasis Residence rates are net: water, electricity, high-speed Wi-Fi, air conditioning, equipped kitchen, free parking and maintenance included. No deposit is required. The <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> are the most-requested formats in July-August: booking early is essential.</p>
-
-<h2>Skikda seasonal rates: the full grid</h2>
-
-<p>The <strong>Skikda high season</strong> actually only lasts 6 to 8 weeks. The rest of the year offers significantly more accessible rates with often higher stay quality (less crowd, more peace).</p>
-
-<h3>The four steps of the grid</h3>
-
-<p>Every format follows the same calendar. Each step applies to all apartments; only the amount differs by format:</p>
-
-<table>
-  <thead>
-    <tr><th>Period</th><th>Rate level</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>July - August</td><td>Highest step of the year</td></tr>
-    <tr><td>June 15-30 and September 1-15</td><td>Upper intermediate step</td></tr>
-    <tr><td>June 1-15 and September 15-30</td><td>Intermediate step</td></tr>
-    <tr><td>October to May</td><td>Base rate — the lowest (grid above)</td></tr>
-  </tbody>
-</table>
-
-<h3>Practical reading of the grid</h3>
-
-<p>A stay booked between October and May is charged at the base rate shown above, well below the July-August rate for the same apartment. Over a week, the gap easily covers fuel or a quality meal each day. The exact amount for each period is shown on each apartment page. For an off-season stay at <a href="/en/gallery">residence photo gallery</a>, the value-for-money becomes unbeatable.</p>
-
-<h2>How to get the best price for a Skikda rental</h2>
-
-<p>Several concrete levers significantly reduce the <strong>Skikda holiday budget</strong> without sacrificing accommodation quality.</p>
+<h3>What each format offers</h3>
 
 <ul>
-  <li>Book 4 to 6 weeks ahead for July-August, 2 weeks for the rest of the year</li>
-  <li>Prefer September or June: reduced rates, sea still at 24-26 °C, fewer crowds</li>
-  <li>Spread the stay over at least 7 nights: the 10 % discount applies automatically from that threshold</li>
-  <li>Book directly via the contact page to avoid 15-20 % Airbnb commission</li>
-  <li>Travel outside Algerian or French school holidays for wide availability</li>
-  <li>Compare several formats: an F2 for 3 people can be cheaper total than a studio + another unit</li>
-  <li>Ask if a discount exists for full payment on arrival rather than advance deposit</li>
+  <li><strong>The studio</strong>: 23 m², on the 1st floor, for 3 people</li>
+  <li><strong>The four F2 apartments</strong>: 33 or 36 m², on the 1st or 2nd floor, for 4 people</li>
+  <li><strong>The <a href="/en/apartments/f2-jacuzzi-3">F2 with jacuzzi</a></strong>: 44 m², on the 1st floor, for 4 people, with a jacuzzi and a sauna</li>
+  <li><strong>The <a href="/en/apartments/f3-terrasse-7">F3 with terrace</a></strong>: 132 m² in all, on the 3rd floor, for 8 people, with a private terrace, a dishwasher and a microwave</li>
 </ul>
 
-<h2>Oasis Residence vs Skikda market comparison</h2>
+<p>Every apartment has Wi-Fi, reversible air conditioning, a television, a washing machine and a kitchen with hob, oven, fridge and freezer. The residence has no lift.</p>
 
-<p>At equivalent equipment (Wi-Fi, AC, equipped kitchen, parking, beach proximity), the Oasis Residence advantage lies mostly in what does not show up in the price displayed elsewhere: no deposit, no add-on charges, no platform commission when booking direct.</p>
+<h2>The price by date</h2>
+
+<p>The year has six periods. They start on the same dates for every apartment.</p>
+
+{{SEASON_TABLE}}
+
+<p>Each night keeps the rate of its date. The night of 15 June already follows the rate of the second half of June, and the night of 15 September the late September rate. The article on <a href="/en/blog/difference-prix-saison-residence-oasis">the price difference by season</a> explains how to read this table.</p>
+
+<h2>The price of a week in July or August</h2>
+
+<p>From 7 nights, 10% is taken off the price of the nights. The table gives the price of one night and of one week, with the discount already deducted.</p>
 
 <table>
   <thead>
-    <tr><th>Item</th><th>Typical Filfila market</th><th>Oasis Residence</th></tr>
+    <tr><th>Apartment</th><th>One night</th><th>Seven nights, discount deducted</th></tr>
   </thead>
   <tbody>
-    <tr><td>Deposit</td><td>Often required</td><td>None</td></tr>
-    <tr><td>Water, electricity, cleaning</td><td>Sometimes billed extra</td><td>Included in the rate</td></tr>
-    <tr><td>Wi-Fi</td><td>Variable</td><td>240 Mbps fibre included</td></tr>
-    <tr><td>Parking</td><td>Often paid</td><td>Free</td></tr>
-    <tr><td>Booking commission</td><td>15-20 % via platform</td><td>None when direct</td></tr>
+    <tr><td>Studio</td><td>{{SUMMER_STUDIO_DZD}} DA (€{{SUMMER_STUDIO_EUR}})</td><td>{{SUMMER_WEEK_STUDIO_DZD}} DA (€{{SUMMER_WEEK_STUDIO_EUR}})</td></tr>
+    <tr><td>F2</td><td>{{SUMMER_F2_DZD}} DA (€{{SUMMER_F2_EUR}})</td><td>{{SUMMER_WEEK_F2_DZD}} DA (€{{SUMMER_WEEK_F2_EUR}})</td></tr>
+    <tr><td>F2 with jacuzzi</td><td>{{SUMMER_F2JACUZZI_DZD}} DA (€{{SUMMER_F2JACUZZI_EUR}})</td><td>{{SUMMER_WEEK_F2JACUZZI_DZD}} DA (€{{SUMMER_WEEK_F2JACUZZI_EUR}})</td></tr>
+    <tr><td>F3 with terrace</td><td>{{SUMMER_F3_DZD}} DA (€{{SUMMER_F3_EUR}})</td><td>{{SUMMER_WEEK_F3_DZD}} DA (€{{SUMMER_WEEK_F3_EUR}})</td></tr>
   </tbody>
 </table>
 
-<h2>Conclusion</h2>
+<p>This is the only discount. It applies all year and does not grow for two weeks or a month.</p>
 
-<p>The <strong>price of a night in a Skikda apartment</strong> depends first on format and period. At Oasis Residence it starts at €{{TIER_STUDIO_EUR}} ({{TIER_STUDIO_DZD}} DA) for a studio outside high season and climbs, in July-August, to the top step of the seasonal grid. By applying the right levers (anticipation, period, duration, direct channel), a realistic budget remains accessible for most travellers. To compare current options and get a personalised rate, browse the <a href="/en/apartments">all residence accommodations</a> directly.</p>
+<h2>How to pay less</h2>
+
+<ul>
+  <li>Choose dates between October and May, when the rate is lowest</li>
+  <li>For a beach stay, look at early June and late September, which cost less than July and August</li>
+  <li>Stay 7 nights when you already plan 6: with the discount, a week costs the price of 6.3 nights at the same rate</li>
+  <li>Take an apartment that fits the group, so that there is no surcharge per person</li>
+</ul>
+
+<p>The sea is warm enough for swimming from June to November. In 2023, lifeguards were on duty from 17 June to 30 September, from 9:00 to 19:00. Outside these dates, nobody is on duty. The page on the <a href="/en/attractions">beaches around the residence</a> helps you choose.</p>
+
+<h2>Payment</h2>
+
+<p>One night is paid in advance by CCP transfer to confirm the dates. The balance is paid on arrival, in dinars or euros. No security deposit is asked for. Bed sheets and bath towels are provided on arrival and are not changed during the stay.</p>
+
+<p>To know the total before booking, <a href="/en/blog/calculer-prix-sejour-residence-oasis">the calculation method</a> gives each step. Then ask for the amount in writing, by <a href="/en/contact">WhatsApp, Telegram or phone</a>: you speak directly with the owner.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">What is the average price for a night in a Skikda apartment?</h3>
-<p class="p2">Base rates start at <strong>€{{TIER_STUDIO_EUR}} per night</strong> ({{TIER_STUDIO_DZD}} DA) for a studio, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) for a classic F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) for an F2 with jacuzzi and sauna, €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) for an F3 with terrace. These apply outside high season. See <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
+<h3 class="p1">What is the price of a night in an apartment at Résidence Oasis?</h3>
+<p class="p2">From October to May, a night costs from <strong>€{{TIER_STUDIO_EUR}} ({{TIER_STUDIO_DZD}} DA) in the studio</strong>, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) in an F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) in the F2 with jacuzzi and €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) in the F3 with terrace.</p>
 
-<h3 class="p1">What are the high-season rates in Skikda?</h3>
-<p class="p2"><strong>July and August</strong> concentrate demand and form the highest step of the seasonal grid, clearly above the base rates. The exact rate applied to each apartment for that period is shown on its own page. It is best to book as soon as the dates are known for these two months.</p>
+<h3 class="p1">What are the rates in July and August?</h3>
+<p class="p2">A night costs <strong>€{{SUMMER_STUDIO_EUR}} ({{SUMMER_STUDIO_DZD}} DA) in the studio</strong>, €{{SUMMER_F2_EUR}} ({{SUMMER_F2_DZD}} DA) in an F2, €{{SUMMER_F2JACUZZI_EUR}} ({{SUMMER_F2JACUZZI_DZD}} DA) in the F2 with jacuzzi and €{{SUMMER_F3_EUR}} ({{SUMMER_F3_DZD}} DA) in the F3 with terrace. This is the highest rate of the year.</p>
 
-<h3 class="p1">Are long-stay discounts available in Skikda?</h3>
-<p class="p2">Yes. At Oasis Residence, <strong>stays of 7 nights or more</strong> get a 10 % discount. That is the only tier: the discount does not increase beyond it, whatever the length. It applies in every season, on the rate of the period booked. Ask via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<h3 class="p1">How much does a summer week cost for a family of 4?</h3>
+<p class="p2">An F2 takes 4 people with no surcharge. Seven nights there in July or August cost <strong>€{{SUMMER_WEEK_F2_EUR}} ({{SUMMER_WEEK_F2_DZD}} DA)</strong>, with the 10% discount deducted. Meals and travel are extra.</p>
 
-<h3 class="p1">When are the cheapest periods in Skikda?</h3>
-<p class="p2">From <strong>October to May</strong>, the grid falls back to its base rate, the lowest of the year. September marks the transition: the first half stays at an intermediate rate, the second half steps down again. This is the best quality-price-weather sweet spot.</p>
+<h3 class="p1">When are prices lowest?</h3>
+<p class="p2"><strong>From October to May.</strong> Early June and late September come next, with a rate above that of October to May and below that of July and August.</p>
 
-<h3 class="p1">What budget for a family of 4 in Skikda in summer?</h3>
-<p class="p2">Count <strong>seven F2 nights at the July-August rate</strong>, minus the 10 % discount earned from 7 nights — the rate for the period is shown on each apartment page. With an equipped kitchen for meals and free beaches, total stay budget stays well below an equivalent hotel.</p>
+<h3 class="p1">Is there a discount for a long stay?</h3>
+<p class="p2">Yes, <strong>10% from 7 nights</strong>, all year. It is the only discount: the rate stays the same for 14 or 30 nights.</p>
 
-<h3 class="p1">How much does a night in an F3 with terrace in Skikda cost?</h3>
-<p class="p2">An <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> in Filfila rents <strong>from €{{TIER_F3_EUR}} per night</strong> ({{TIER_F3_DZD}} DA), the base rate outside high season. In July-August it moves to the top step of the grid. Base capacity 8 people; up to {{EXTRA_PERSON_MAX}} extra guests possible (+€{{EXTRA_PERSON_EUR}}/night/person).</p>
-
-<h3 class="p1">Should I pay in dinars or euros in Skikda?</h3>
-<p class="p2"><strong>Both are accepted</strong>. Rates are usually displayed in both currencies. Travellers from Europe often settle the deposit in euros by transfer, the balance on site in dinars. Official exchange happens at a bank or licensed bureau; avoid the black market.</p>
-
-<h3 class="p1">Are Filfila rentals more expensive than central Skikda?</h3>
-<p class="p2">Slightly, at equivalent equipment. <strong>Filfila benefits from its proximity to the beaches</strong> (700 m) and the tourist complexes, which justifies a 10 to 20 % premium over the city centre. In return, you save on daily trips to the sea.</p>
-
-<h3 class="p1">Does the displayed price include all taxes and charges?</h3>
-<p class="p2">For <strong>professional rentals in Filfila</strong>, the displayed rate is usually net: water, electricity, Wi-Fi, parking and maintenance included. On Airbnb, platform service fees apply (15-20 %). Always check the detail before validation.</p>
+<h3 class="p1">Should I pay in dinars or in euros?</h3>
+<p class="p2">One night is paid in advance by CCP transfer. The balance is paid on arrival, <strong>in dinars or in euros</strong>, with no security deposit.</p>

@@ -116,7 +116,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>boat excursion in Skikda</strong> remains an artisanal yet authentic experience: departure from the port of Stora, isolated coves and a view of the Filfila coastline. The best period runs from June to September, with a preference for morning trips and advance booking in high season. To organise a full stay around this activity, the <a href="/en/apartments">available studios and F2/F3 units</a> at Oasis Residence provide a practical base just under 30 minutes from Stora harbour, and <a href="/en/blog">more tips on the blog</a> detail other water activities and excursions in the region.</p>
+<p>A <strong>boat excursion in Skikda</strong> remains an artisanal yet authentic experience: departure from the port of Stora, isolated coves and a view of the Filfila coastline. The best period runs from June to September, with a preference for morning trips and advance booking in high season. To organise a full stay around this activity, the <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis provide a practical base just under 30 minutes from Stora harbour, and <a href="/en/blog">more tips on the blog</a> detail other water activities and excursions in the region.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -13,7 +13,6 @@ keywords:
   - port stora photo
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les meilleurs spots photo à Skikda ?"
     a: "Six lieux concentrent l'essentiel de l'intérêt : la plage Larbi Ben M'hidi et ses 7 km de sable, le sentier côtier de Filfila, le port de pêche de Stora, le centre-ville patrimonial de Skikda avec les vestiges de Rusicade, le cap Bougaroun et le littoral de Collo. Chacun offre une ambiance différente, du farniente balnéaire au décor patrimonial en passant par la pêche traditionnelle."

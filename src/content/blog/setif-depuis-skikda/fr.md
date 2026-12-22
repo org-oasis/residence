@@ -13,7 +13,6 @@ keywords:
   - musée de sétif
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable, au bord de la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il le coup de visiter Sétif depuis Skikda ?"
     a: "Oui avec une nuit sur place. Dans la journée, c'est faisable mais très long : environ 220 km et 2 h 45 de route à l'aller, autant au retour, pour quelques heures de visite."

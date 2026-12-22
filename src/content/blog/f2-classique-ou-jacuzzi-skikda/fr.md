@@ -13,7 +13,6 @@ keywords:
   - résidence oasis f2
 heroImage: "/assets/3-F2/01.avif"
 heroAlt: "F2 avec jacuzzi privatif comparé au F2 classique à la Résidence Oasis, Filfila, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "F2 classique ou F2 jacuzzi : quelle différence concrète ?"
     a: "Les deux logements partagent la même capacité de base, 4 personnes, et le même socle d'équipements (climatisation, cuisine équipée, Wi-Fi haut débit, parking gratuit). Le F2 jacuzzi est plus grand, 44 m² contre 33 m² pour le F2 classique, et il ajoute un jacuzzi privatif et un sauna norvégien. Le choix relève donc du budget et du type de séjour recherché, pas du nombre de voyageurs."

@@ -13,7 +13,6 @@ keywords:
   - skikda crafts
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you go shopping in Skikda?"
     a: "Most of the shopping options are concentrated in downtown Skikda, about 20 km from Filfila, along shopping streets inherited from the colonial period. You'll find textiles, shoes, light appliances, and a few craft boutiques. Filfila only offers local shops for everyday needs."

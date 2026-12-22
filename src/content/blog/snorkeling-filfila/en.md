@@ -13,7 +13,6 @@ keywords:
   - marine life filfila
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you go snorkeling in Filfila?"
     a: "The best areas are the rocky points framing Larbi Ben M'hidi beach, less than 1 km from Résidence Oasis, as well as the wilder coves heading toward Stora. The water there is usually clearer than in the sandy stretches, with a rocky seabed visible from as little as 1 to 2 m deep."

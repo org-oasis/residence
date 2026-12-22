@@ -13,7 +13,6 @@ keywords:
   - équipement climatisation skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les appartements ont-ils la climatisation à Skikda ?"
     a: "Oui, la climatisation réversible équipe l'ensemble des sept logements de la Résidence Oasis à Filfila, dans la chambre et le séjour. C'est un équipement quasi indispensable pendant les mois chauds de juillet-août, et il fonctionne également en mode chauffage l'hiver. La climatisation est incluse dans le tarif de la nuit, sans supplément lié à la consommation électrique."

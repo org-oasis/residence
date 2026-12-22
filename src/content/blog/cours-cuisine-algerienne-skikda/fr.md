@@ -13,7 +13,6 @@ keywords:
   - recettes algériennes vacances
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec plan de travail, four et réfrigérateur"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il des cours de cuisine algérienne à Skikda ?"
     a: "Aucun cours ouvert aux visiteurs n'a pu être confirmé en décembre 2026. Un atelier non annoncé peut exister : il faut se renseigner sur place, sans organiser le voyage autour."

@@ -13,7 +13,6 @@ keywords:
   - où acheter tenue traditionnelle
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où trouver une tenue traditionnelle algérienne à Skikda ?"
     a: "Le marché et les rues commerçantes du centre-ville de Skikda, à environ 20 km de Filfila, concentrent l'essentiel des boutiques de tissus, de broderie et de confection proposant karakou, gandoura ou haïk. Filfila ne dispose que de commerces de proximité pour le quotidien, sans véritable offre de tenues traditionnelles."

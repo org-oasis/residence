@@ -1,6 +1,6 @@
 ---
-title: "Nightly or Weekly: How to Book at Residence Oasis?"
-description: "Residence Oasis can be booked by the night, with no minimum stay. From 7 nights, a 10% discount applies automatically. How it works."
+title: "Nightly or Weekly: How to Book at Résidence Oasis?"
+description: "Résidence Oasis can be booked by the night, with no minimum stay. From 7 nights, a 10% discount applies automatically. How it works."
 datePublished: "2026-10-19"
 dateModified: "2026-10-19"
 cluster: "booking"
@@ -13,9 +13,8 @@ keywords:
   - short term rental skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
-  - q: "Can a single night be booked at Residence Oasis?"
+  - q: "Can a single night be booked at Résidence Oasis?"
     a: "Yes. The residence imposes no minimum length of stay: a single night can be booked, just like a week-long stay or more. The deposit requested to confirm the booking matches the rate of one night, paid by CCP bank transfer."
   - q: "From how many nights does the 10% discount apply?"
     a: "From 7 consecutive nights, whatever the apartment format booked. Below that threshold, the nightly rate applies with no reduction; at 7 nights or more, the 10% discount is built automatically into the quote."
@@ -29,13 +28,13 @@ faq:
     a: "No. No deposit is required, whether the booking covers one night or several weeks. Only the one-night deposit, paid by CCP bank transfer, is requested to confirm the dates before arrival."
 ---
 
-<p>Yes, <strong>Residence Oasis</strong> can be booked by the night just as easily as by the week, with no minimum length of stay imposed. A single night is enough to confirm a booking, with a deposit equal to one night's rate paid by CCP bank transfer. From <strong>7 consecutive nights</strong>, an automatic <strong>10%</strong> discount applies to the total stay.</p>
+<p>Yes, <strong>Résidence Oasis</strong> can be booked by the night just as easily as by the week, with no minimum length of stay imposed. A single night is enough to confirm a booking, with a deposit equal to one night's rate paid by CCP bank transfer. From <strong>7 consecutive nights</strong>, an automatic <strong>10%</strong> discount applies to the total stay.</p>
 
 <p>For a traveler passing through Skikda as much as for a family planning a full week in Filfila, the booking format directly affects both the budget and the organization of the stay. This article explains exactly how nightly booking works, how the long-stay discount is triggered, and how to choose between the two depending on the actual length of the planned stay.</p>
 
 <h2>Booking by the night: how it works</h2>
 
-<p>Unlike some properties that impose a minimum of 2 or 3 nights, <strong>Residence Oasis</strong> accepts bookings from a single night, across all 7 apartments. This flexibility suits a traveler in transit just as well as someone who wants to try a format before extending their stay.</p>
+<p>Unlike some properties that impose a minimum of 2 or 3 nights, <strong>Résidence Oasis</strong> accepts bookings from a single night, across all 7 apartments. This flexibility suits a traveler in transit just as well as someone who wants to try a format before extending their stay.</p>
 
 <h3>The deposit stays the same regardless of length</h3>
 
@@ -120,11 +119,11 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>At <strong>Residence Oasis</strong>, booking by the night or by the week is above all a practical choice based on the actual length of stay: neither option imposes a particular constraint, and only a length of 7 nights or more automatically triggers a 10% discount on the total. For a short stay as much as for a full vacation, the one-night deposit by CCP bank transfer and the absence of a security deposit remain the same simple rules. The <a href="/en/apartments">available studios and F2/F3 units</a> cover every format, from a one-night stopover to an extended family stay.</p>
+<p>At <strong>Résidence Oasis</strong>, booking by the night or by the week is above all a practical choice based on the actual length of stay: neither option imposes a particular constraint, and only a length of 7 nights or more automatically triggers a 10% discount on the total. For a short stay as much as for a full vacation, the one-night deposit by CCP bank transfer and the absence of a security deposit remain the same simple rules. The <a href="/en/apartments">available studios and F2/F3 units</a> cover every format, from a one-night stopover to an extended family stay.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Can a single night be booked at Residence Oasis?</h3>
+<h3 class="p1">Can a single night be booked at Résidence Oasis?</h3>
 <p class="p2">Yes. No <strong>minimum length of stay</strong> is imposed: a single night can be booked. The deposit requested matches one night's rate, paid by CCP bank transfer.</p>
 
 <h3 class="p1">From how many nights does the 10% discount apply?</h3>

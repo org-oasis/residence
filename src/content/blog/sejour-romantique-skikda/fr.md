@@ -13,7 +13,6 @@ keywords:
   - résidence oasis filfila couple
 heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Jacuzzi privatif de la F2 Suite à la Résidence Oasis, idéal pour un séjour romantique à Filfila"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "La Résidence Oasis convient-elle pour un séjour romantique ?"
     a: "Oui. La résidence se situe à 700 m de la mer à Filfila et propose un F2 avec jacuzzi privatif et sauna norvégien, calibré pour 4 personnes mais particulièrement adapté à un couple qui souhaite un espace intime avec équipements bien-être inclus dans le tarif de la nuit."

@@ -13,7 +13,6 @@ keywords:
   - visiter annaba
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable au pied de collines vertes, côte est-algérienne"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que voir à Annaba en venant de Skikda ?"
     a: "Le site archéologique d'Hippone, ancienne cité antique associée à Saint Augustin, et la basilique Saint-Augustin qui domine la ville depuis les hauteurs comptent parmi les incontournables. Le cours de la Révolution, artère centrale bordée d'arcades, complète la visite pour qui souhaite aussi découvrir le centre-ville animé."

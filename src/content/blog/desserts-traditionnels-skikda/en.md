@@ -13,7 +13,6 @@ keywords:
   - where to eat dessert in skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the seafront, the coast road and a water park, Skikda province"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What are the traditional desserts to try in Skikda?"
     a: "Four families come up most often: baklawa (filo pastry, honey, dried fruit), makroud (semolina filled with dates), kalb el louz or 'almond heart' (semolina soaked in syrup), and griouech (fried pastry shaped like a rosette, coated in honey). These are classic Algerian pastries, found in Skikda as elsewhere in the country, made from semolina, honey and dried fruit."

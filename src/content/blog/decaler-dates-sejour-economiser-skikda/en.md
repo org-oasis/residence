@@ -1,11 +1,11 @@
 ---
 title: "Does Shifting Your Dates Change the Rate in Skikda?"
-description: "Understanding Residence Oasis's pricing periods and the real effect of shifting a stay by a few days on the nightly rate in Filfila."
+description: "Understanding Résidence Oasis's pricing periods and the real effect of shifting a stay by a few days on the nightly rate in Filfila."
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
-  - q: "Does shifting your stay dates really change the rate at Residence Oasis?"
+  - q: "Does shifting your stay dates really change the rate at Résidence Oasis?"
     a: "Yes, in some cases. The rate grid is split into several periods across the year, with different rates for each. If a stay starts or ends within a few days of a boundary between two periods, shifting the dates slightly can move all or part of the stay into a cheaper period. The effect depends on the exact dates being considered and should be checked case by case."
-  - q: "What are the pricing periods of the year at Residence Oasis?"
+  - q: "What are the pricing periods of the year at Résidence Oasis?"
     a: "The grid has five date windows: June 1-15, June 15-30, July-August (the most expensive period), September 1-15, and September 15-30. The rest of the year, October to May, follows the base rate, the most affordable in the grid."
   - q: "What happens if my stay overlaps two pricing periods?"
     a: "The rate applied depends on the period in effect on each exact date of the stay. A stay that starts in late August and ends in early September, for example, combines two different rate levels within the same booking. The residence's team works out the exact breakdown via WhatsApp once the precise dates are shared."
@@ -17,13 +17,13 @@ faq:
     a: "The request is made directly via WhatsApp, Telegram or phone, stating the intended arrival and departure dates and the apartment format wanted. The team confirms the exact rate applicable to those dates, with no commitment, before any booking."
 ---
 
-<p>Shifting your dates by <strong>just a few days</strong> can change the rate of a stay at Residence Oasis when the planned stay sits near one of the five boundaries in the yearly pricing grid. The grid distinguishes the base rate, valid from October to May, from four pricier windows covering June, July-August and September. Moving an arrival or departure forward or back by two or three days is sometimes enough to shift all or part of the stay into a cheaper period.</p>
+<p>Shifting your dates by <strong>just a few days</strong> can change the rate of a stay at Résidence Oasis when the planned stay sits near one of the five boundaries in the yearly pricing grid. The grid distinguishes the base rate, valid from October to May, from four pricier windows covering June, July-August and September. Moving an arrival or departure forward or back by two or three days is sometimes enough to shift all or part of the stay into a cheaper period.</p>
 
 <p>For a traveler preparing a stay in Filfila with some flexibility on dates, for instance a week of flexible leave in late August or early September, the question is worth asking before booking: is it better to arrive two days earlier, or two days later? This article explains how the residence's pricing grid actually works, in which cases shifting dates has a real effect on price, and how to combine that logic with the discount granted for longer stays.</p>
 
-<h2>How Residence Oasis's seasonal pricing grid works</h2>
+<h2>How Résidence Oasis's seasonal pricing grid works</h2>
 
-<p>Unlike a single rate valid all year, Residence Oasis applies a grid that follows seasonal demand, stronger in summer and at the edges of the swimming season, calmer the rest of the year.</p>
+<p>Unlike a single rate valid all year, Résidence Oasis applies a grid that follows seasonal demand, stronger in summer and at the edges of the swimming season, calmer the rest of the year.</p>
 
 <h3>The five periods of the year</h3>
 
@@ -67,7 +67,7 @@ faq:
 
 <h2>Combining a date shift with the long-stay discount</h2>
 
-<p>Choosing precise dates isn't the only lever available to optimize the budget of a stay at Residence Oasis; it combines usefully with the discount granted for longer stays.</p>
+<p>Choosing precise dates isn't the only lever available to optimize the budget of a stay at Résidence Oasis; it combines usefully with the discount granted for longer stays.</p>
 
 <h3>The 10% discount from 7 nights</h3>
 
@@ -109,14 +109,14 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Shifting stay dates by a few days can genuinely lower the rate at Residence Oasis, but only when the planned stay sits near one of the five boundaries between the year's pricing periods. For a stay already well settled within a period, high or low season, the shift has no effect at all. Either way, the 10% discount from 7 nights remains available regardless of the dates chosen. To explore the available formats and their capacities, <a href="/en/apartments">all residence accommodations</a> present the full offer, and <a href="/en/contact">the contact page and directions</a> lets you get an exact quote for the dates you're considering.</p>
+<p>Shifting stay dates by a few days can genuinely lower the rate at Résidence Oasis, but only when the planned stay sits near one of the five boundaries between the year's pricing periods. For a stay already well settled within a period, high or low season, the shift has no effect at all. Either way, the 10% discount from 7 nights remains available regardless of the dates chosen. To explore the available formats and their capacities, <a href="/en/apartments">all residence accommodations</a> present the full offer, and <a href="/en/contact">the contact page and directions</a> lets you get an exact quote for the dates you're considering.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Does shifting your stay dates really change the rate at Residence Oasis?</h3>
+<h3 class="p1">Does shifting your stay dates really change the rate at Résidence Oasis?</h3>
 <p class="p2">Yes, in some cases. If a stay starts or ends within a few days of a <strong>boundary between two pricing periods</strong>, shifting the dates slightly can move all or part of the stay into a cheaper period.</p>
 
-<h3 class="p1">What are the pricing periods of the year at Residence Oasis?</h3>
+<h3 class="p1">What are the pricing periods of the year at Résidence Oasis?</h3>
 <p class="p2">The grid has <strong>five windows</strong>: June 1-15, June 15-30, July-August (the most expensive), September 1-15, and September 15-30. The rest of the year follows the <strong>base rate</strong>, the most affordable.</p>
 
 <h3 class="p1">What happens if my stay overlaps two pricing periods?</h3>

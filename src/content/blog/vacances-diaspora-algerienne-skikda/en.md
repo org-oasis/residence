@@ -13,7 +13,6 @@ keywords:
   - residence oasis diaspora
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Do we have to stay with family for a homeland holiday in Skikda?"
     a: "No, and more and more diaspora families now mix the two: a few nights with relatives to keep the family bond, then part of the stay in an independent apartment in Filfila. This avoids overcrowding a family home that is already full in summer and gives everyone a space to rest without giving up the reunion."

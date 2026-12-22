@@ -13,7 +13,6 @@ keywords:
   - budget semaine skikda
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "À partir de combien de nuits la remise de 10 % s'applique-t-elle ?"
     a: "À partir de 7 nuits consécutives, quel que soit le format d'appartement réservé. Il n'existe aucun autre palier : pas de remise supplémentaire à 14 nuits, pas de pourcentage variable selon la durée. Le seuil unique de 7 nuits déclenche les 10 % de réduction."

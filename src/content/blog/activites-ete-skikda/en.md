@@ -1,145 +1,124 @@
 ---
 title: "What Activities to Do in Skikda in Summer? 2026 Guide"
-description: "Summer activities in Skikda: beaches, water park, boat excursion, hiking and nightlife. The complete guide to enjoying the 2026 season."
+description: "What to do in Skikda in summer: beach 700 m away, jet ski and paddle, Rusica Park, Stora and outings by car. Lifeguards, closed forests, summer prices."
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
-  - q: "What activities are there to do in Skikda in summer?"
-    a: "Summer in Skikda is organised around the beaches (Filfila, Stora, Larbi Ben M'hidi, Grande Plage), the Marina d'Or Water Park for families, boat excursions from Stora to the coves and sea caves, a short coastal hike and a simple evening scene around seafront restaurants and cafés. The bathing season runs from June to November, with a peak in July-August."
-  - q: "What is the best time of summer to visit Skikda?"
-    a: "July and August offer the warmest sea, around 26 °C in August, but also the heaviest beach crowds and the best rates need booking well ahead. June and September remain excellent alternatives: already pleasant sea, fewer people, more accessible rates and activities still available."
-  - q: "Are there activities for children in summer in Skikda?"
-    a: "Yes. The Marina d'Or Water Park in Filfila is the flagship family activity of the summer, with pools and slides suited to different ages. The area's beaches also have shallow zones suited to children, particularly around Filfila, alongside occasional playgrounds depending on the neighbourhood."
-  - q: "Can you go on sea excursions in summer in Skikda?"
-    a: "Yes, and it's actually the best season for it. Boat excursions mainly leave from Stora harbour and run along the rocky coastline to coves and sea caves that are hard to reach on foot. Summer offers a calmer sea and more stable conditions than winter for this kind of outing."
-  - q: "Is there a lively nightlife in summer in Skikda?"
-    a: "Nightlife in Skikda stays moderate and family-oriented rather than festive in the Western sense. Summer evenings mostly happen at seafront restaurants and cafés, with the atmosphere picking up noticeably in July-August around the busiest areas like Stora and Filfila, with no casino- or nightclub-style offering."
-  - q: "Should accommodation be booked in advance for summer in Skikda?"
-    a: "Strongly recommended, particularly for July-August. Demand is concentrated over these two months, and the best formats (F2 with jacuzzi, F3 with terrace) get booked first. Booking 4 to 6 weeks ahead remains the best guarantee of availability and a controlled rate for a summer stay."
+  - q: "What activities can you do in Skikda in summer?"
+    a: "Larbi Ben M'hidi beach, jet ski, paddle board or kayak, Rusica Park with its water park, and an outing by car to Stora or the centre of Skikda."
+  - q: "Which summer month should I choose?"
+    a: "June or September for a lower price than in July and August. August for the warmest water, about 26 °C."
+  - q: "Do the beaches have lifeguards?"
+    a: "In 2023, they did from 17 June to 30 September, from 9:00 to 19:00, on the authorised beaches. Check this year's dates on site."
+  - q: "What can we do with children in summer?"
+    a: "The beach in the morning and at the end of the day, and Rusica Park, 600 m away on foot. Entry to the park is paid."
+  - q: "Can I rent a jet ski or a paddle board in Filfila?"
+    a: "Yes, on the beaches of Filfila. Ask on site for the price, the minimum age and the licence."
+  - q: "Can you walk in the forest in summer?"
+    a: "Not if access is closed. In 2026, the forests were closed to the public from 1 May to the end of October."
 ---
 
-<p><strong>Summer activities in Skikda</strong> revolve mainly around the sea: beaches, boat excursions, a family water park and a short coastal hike, rounded out by a simple evening scene of seafront restaurants and cafés. The bathing season runs from June to November, but it is really July and August that draw the bulk of visitors and most of the local buzz.</p>
+<p><strong>Summer activities in Skikda</strong> centre on the sea. In Filfila, Larbi Ben M'hidi beach is 700 m from Résidence Oasis. Jet skis, boats, paddle boards and kayaks are for rent on the beaches of Filfila. Rusica Park and its water park are 600 m away on foot. By car, Stora is 22 km away and the centre of Skikda 20 km.</p>
 
-<p>For a traveller planning a summer trip to Skikda, the question isn't whether there is enough to do, but how to split time well between lounging, family activities and exploring the coast. This article details the activities available season by season, the must-dos for each type of traveller (family, couple, group), a look at the budget, and the classic mistakes to avoid in high season.</p>
+<p>This article sorts these outings, says what is paid, and gives the summer rules to know: authorised beaches, lifeguard hours and closed forests.</p>
 
-<h2>The beaches, Skikda's number-one summer activity</h2>
-
-<p>Swimming remains, unsurprisingly, the central summer activity in Skikda. The water stays pleasant from June to November and reaches around 26 °C in August, one of the destination's strong points for long summer stays. The supervised period is shorter: in 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm.</p>
-
-<h3>The area's main beaches</h3>
-
-<p>Several beaches share the summer crowds, each with its own atmosphere.</p>
+<h2>Summer activities in one table</h2>
 
 <table>
   <thead>
-    <tr><th>Beach</th><th>Atmosphere</th><th>Summer highlight</th></tr>
+    <tr><th>Activity</th><th>Where</th><th>Price</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Lively, family-friendly</td><td>Fine sand, close to residences</td></tr>
-    <tr><td>Grande Plage</td><td>Large, popular</td><td>Plenty of space even at peak summer</td></tr>
-    <tr><td>Stora</td><td>Maritime, active harbour</td><td>Starting point for excursions</td></tr>
-    <tr><td>Filfila</td><td>Residential, quiet</td><td>Easy access from accommodation</td></tr>
+    <tr><td>Swimming, sand games</td><td>Larbi Ben M'hidi beach, 700 m on foot</td><td>Free</td></tr>
+    <tr><td>Water park</td><td>Rusica Park, 600 m on foot</td><td>Paid, ask for the price</td></tr>
+    <tr><td>Private beaches</td><td>Rusica Park at 600 m, Royal Tulip at 1 km</td><td>Paid, ask for the price</td></tr>
+    <tr><td>Jet ski, boat, paddle board, kayak</td><td>Beaches of Filfila</td><td>Paid, ask on site</td></tr>
+    <tr><td>Fishing port</td><td>Stora, 22 km</td><td>Free</td></tr>
+    <tr><td>Walk in the city</td><td>Centre of Skikda, 20 km</td><td>Free</td></tr>
   </tbody>
 </table>
 
-<h3>Swimming and safety in summer</h3>
+<h2>The beach on foot</h2>
 
-<p>High season naturally concentrates the largest crowds on supervised beaches, particularly around midday in July-August. Arriving early in the morning or late afternoon offers equally good water with fewer people.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is 7 km long. Allow about ten minutes on foot from the residence. Come early or late in the afternoon, with shade and water. Bring towels and a parasol, because the residence does not provide them.</p>
 
-<h2>Marina d'Or Water Park: the flagship family activity</h2>
+<p>The water is about 26 °C in August. It stays warm enough for a swim from June to November.</p>
 
-<p>The <strong>Marina d'Or Water Park</strong> in Filfila is the most sought-after family activity of the summer. The water park breaks up the classic beach routine and keeps young and old occupied for a good part of the day, making it a safe bet for families with children visiting during the summer school holidays.</p>
-
-<p>Nearby, the Filfila area also has hotel complexes known in the region, such as the 4-star Rusica Park and the 5-star Royal Tulip, which serve as handy landmarks for getting your bearings between the beaches, the water park and the neighbourhood's serviced apartments.</p>
-
-<h2>Summer events and entertainment</h2>
-
-<p>July and August also concentrate most of the area's occasional entertainment: open-air markets, small local celebrations, and a heavier presence of street vendors and beach activities (jet-ski, pedal boats) on the busiest beaches like Larbi Ben M'hidi or Grande Plage. This entertainment varies from year to year and mostly clusters around the two peak summer months, before quieting down again from mid-September.</p>
-
-<h2>Sea excursions and coastal hiking</h2>
-
-<p>Summer is also the best season for exploring the coast beyond just the sand.</p>
-
-<h3>Boat excursion from Stora</h3>
-
-<p>Stora harbour remains the most practical starting point for a <strong>boat excursion</strong> along the rocky coastline, to coves and sea caves that are hard to reach on foot. Summer generally offers a calmer sea, which makes the outing comfortable even for families with young children.</p>
-
-<h3>Short Stora-Carrière hike</h3>
-
-<p>For those who want to move a little without intense effort, the Stora-Carrière hike takes about 30 minutes and offers views over the coast. Best done early in the morning in summer to avoid the hottest hours of the day.</p>
-
-<h2>Evening activities: restaurants, cafés and summer atmosphere</h2>
-
-<p>Summer evenings in Skikda stay simple and family-oriented: fresh fish restaurants, seafront cafés and coastal strolls make up most evening outings. The atmosphere picks up noticeably in July-August in the busiest areas like Stora and Filfila, without offering a Western-style nightlife scene.</p>
-
-<h3>Calm daytime activities</h3>
-
-<p>Between two beach sessions, several calm activities help pace the day without effort: cooking on site thanks to a fitted kitchen rather than eating out every meal, enjoying an air-conditioned nap during the hottest hours, or simply strolling along the seafront in the late afternoon once the heat drops. This kind of mixed day, alternating activity and rest, remains the most sustainable formula over a multi-day stay in the height of summer.</p>
-
-<h2>Where to stay during summer in Skikda</h2>
-
-<p>To make the most of summer activities without piling on travel, accommodation close to the sea remains the best option. The residence is 700 m from the sea in Filfila, allowing the beach to be reached on foot before heading off to an excursion or the water park. For a couple looking for an extra bit of relaxation, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> adds a real bonus after a day at the beach. For an extended family or a group, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> provides the space needed to share evening meals outdoors.</p>
-
-<h2>Recommended activities by travel profile</h2>
-
-<table>
-  <thead>
-    <tr><th>Profile</th><th>Priority activities</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Family with young children</td><td>Shallow beaches, Marina d'Or Water Park</td></tr>
-    <tr><td>Family with teenagers</td><td>Boat excursion, short hike, water park</td></tr>
-    <tr><td>Couple</td><td>Quiet beaches, restaurants, F2 jacuzzi in the evening</td></tr>
-    <tr><td>Group of friends</td><td>Boat excursion, lively beaches, seafront evenings</td></tr>
-  </tbody>
-</table>
-
-<h2>Indicative budget for a summer stay</h2>
-
-<p>Accommodation remains the most sensitive variable in summer, with a sharp difference between July-August and the rest of the year. Plan on from €{{TIER_STUDIO_EUR}} a night for a studio and €{{TIER_F2_EUR}} for an F2 at base rate; high-season rates run higher and are best confirmed directly with the chosen accommodation. Booking via <a href="/en/contact">WhatsApp, Telegram and phone</a> secures a direct rate with no platform commission, a particularly useful advantage on a multi-day stay.</p>
-
-<h2>Checklist before leaving for summer</h2>
-
-<p>A few simple preparations avoid bad surprises during a summer stay packed with activities.</p>
+<h3>Where and when to swim</h3>
 
 <ul>
-  <li>Sunscreen, hat and sunglasses for long hours at the beach and the boat excursion</li>
-  <li>Enough swimwear to go from beach to water park to hiking without a hitch</li>
-  <li>A reusable water bottle, since July-August heat calls for regular hydration</li>
-  <li>Light closed shoes for the Stora-Carrière hike</li>
-  <li>Checking the marine forecast before any boat excursion booked in advance</li>
-  <li>Accommodation booking confirmed before departure, particularly in July-August</li>
+  <li>An order of the wali fixes the authorised and banned beaches each summer. Read <a href="/en/blog/restrictions-baignade-skikda">the swimming restrictions</a> before you go to a beach you do not know</li>
+  <li>In 2023, lifeguards were on duty from 17 June to 30 September, from 9:00 to 19:00. Check this year's dates on site</li>
+  <li>Outside these hours, nobody is watching. Never swim alone</li>
+  <li>Emergency at sea: 14 or 1021 for civil protection, 1054 for the coast guard</li>
 </ul>
 
-<h2>Common mistakes in summer in Skikda</h2>
+<h2>Sport on the water</h2>
 
-<ul>
-  <li>Booking at the last minute in July-August and ending up with limited choice</li>
-  <li>Underestimating beach crowds around midday during peak summer</li>
-  <li>Hiking during the hottest hours rather than at sunrise</li>
-  <li>Ignoring the weather before a boat excursion</li>
-  <li>Not planning any calm activity between two packed days</li>
-</ul>
+<p>The rental points are on the beaches of Filfila. This site has neither their prices nor their dates. Before you pay, ask about:</p>
+
+<ol>
+  <li>The price for the duration, and what happens if you come back late</li>
+  <li>The minimum age and, for a jet ski or a boat, the licence required</li>
+  <li>A life jacket of the right size for each person</li>
+  <li>The area where you are allowed to go</li>
+</ol>
+
+<p>The guide to <a href="/en/blog/paddle-kayak-filfila">paddle boards and kayaks in Filfila</a> helps you prepare. If there is wind or there are waves, postpone it.</p>
+
+<h2>With children</h2>
+
+<p>The beach in the morning, a nap in the air-conditioned apartment, then the beach or Rusica Park at the end of the day: this rhythm avoids the hottest hours. Ask Rusica Park for its opening days, its prices and the minimum height for the slides. See also <a href="/en/blog/rusica-park-filfila">Rusica Park in Filfila</a>.</p>
+
+<h2>By car</h2>
+
+<h3>Stora and the centre of Skikda</h3>
+
+<p>Stora is just under 30 minutes away, the centre about 25 minutes. Both can be done on the same day. Leave late in the afternoon, when it is less hot. For a trip at sea from Stora, ask at the port who goes out and at what time.</p>
+
+<h3>The wild beaches</h3>
+
+<p>To the east, Sophia beach is 19 km away and Guerbaz beach no. 1 is 21 km away. They have no services. Bring water and food. The page on the <a href="/en/attractions">beaches around the residence</a> describes the road and the distances.</p>
+
+<h3>Further away</h3>
+
+<p>Annaba is 85 km away, 1 hour 25 by road, and Collo 85 km, 1 hour 35. These are full-day outings.</p>
+
+<h2>What not to plan in summer</h2>
+
+<p>No walk and no picnic in the forest. In 2026, the forests were closed to the public from 1 May to the end of October, because of fires. Check this year's rule before any outing. For a walk, choose the sand, early in the morning.</p>
+
+<h2>In the evening</h2>
+
+<p>At the residence, quiet is required from 22:00 to 7:00, and parties are not accepted. A meal in the apartment, a walk along the water or a trip to the city is enough for an evening. The article on <a href="/en/blog/vie-nocturne-skikda">evenings in Skikda</a> gives other ideas.</p>
+
+<h2>What accommodation costs in summer</h2>
+
+<p>July and August have the highest rate. June and September are cheaper. A night in July or August is €{{SUMMER_STUDIO_EUR}} / {{SUMMER_STUDIO_DZD}} DZD for the studio and €{{SUMMER_F2_EUR}} / {{SUMMER_F2_DZD}} DZD for an F2. Here is the price by period:</p>
+
+{{SEASON_TABLE}}
+
+<p>The discount is 10% from 7 nights. There are only seven apartments: book as soon as you know your dates, <a href="/en/contact">by WhatsApp, Telegram or phone</a>.</p>
 
 <h2>Conclusion</h2>
 
-<p>Summer in Skikda offers a full range of activities: varied beaches, a family water park, boat excursions, a short coastal hike and simple seafront evenings. The July-August high season concentrates most of the buzz, but June and September remain excellent alternatives for enjoying the same activities with fewer people. To plan the stay, the <a href="/en/gallery">residence photo gallery</a> shows the available accommodation, and <a href="/en/blog">more tips on the blog</a> cover excursions, beaches and the budget to plan for.</p>
+<p>In summer, the beach on foot can fill several days. Add the water park, an outing on the water and an evening in Stora, and keep the forest for another season. Look at <a href="/en/apartments">the seven apartments</a> to choose your place.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">What activities are there to do in Skikda in summer?</h3>
-<p class="p2">Summer is organised around the <strong>beaches</strong> (Filfila, Stora, Larbi Ben M'hidi, Grande Plage), the Marina d'Or Water Park for families, boat excursions from Stora, and a simple evening scene of restaurants and cafés. The bathing season runs from June to November, with a peak in July-August.</p>
+<h3 class="p1">What activities can you do in Skikda in summer?</h3>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong>, jet ski, paddle board or kayak, Rusica Park with its water park, and an outing by car to Stora or the centre of Skikda.</p>
 
-<h3 class="p1">What is the best time of summer to visit Skikda?</h3>
-<p class="p2">July and August offer the warmest sea, around <strong>26 °C in August</strong>, but also the heaviest crowds. June and September remain excellent alternatives: already pleasant sea, fewer people and more accessible rates.</p>
+<h3 class="p1">Which summer month should I choose?</h3>
+<p class="p2"><strong>June or September</strong> for a lower price than in July and August. August for the warmest water, about 26 °C.</p>
 
-<h3 class="p1">Are there activities for children in summer in Skikda?</h3>
-<p class="p2">Yes. The <strong>Marina d'Or Water Park</strong> in Filfila is the flagship family activity of the summer. The area's beaches also have shallow zones suited to children, particularly around Filfila.</p>
+<h3 class="p1">Do the beaches have lifeguards?</h3>
+<p class="p2">In 2023, they did from <strong>17 June to 30 September, from 9:00 to 19:00</strong>, on the authorised beaches. Check this year's dates on site.</p>
 
-<h3 class="p1">Can you go on sea excursions in summer in Skikda?</h3>
-<p class="p2">Yes, and it's actually the best season for it. Boat excursions leave from <strong>Stora harbour</strong> and run along the rocky coastline to coves and sea caves. Summer offers a calmer sea than winter for this kind of outing.</p>
+<h3 class="p1">What can we do with children in summer?</h3>
+<p class="p2">The beach in the morning and at the end of the day, and <strong>Rusica Park</strong>, 600 m away on foot. Entry to the park is paid.</p>
 
-<h3 class="p1">Is there a lively nightlife in summer in Skikda?</h3>
-<p class="p2">Nightlife stays moderate and family-oriented. Evenings mostly happen at <strong>seafront restaurants and cafés</strong>, with the atmosphere picking up in July-August in Stora and Filfila, with no casino- or nightclub-style offering.</p>
+<h3 class="p1">Can I rent a jet ski or a paddle board in Filfila?</h3>
+<p class="p2">Yes, <strong>on the beaches of Filfila</strong>. Ask on site for the price, the minimum age and the licence.</p>
 
-<h3 class="p1">Should accommodation be booked in advance for summer in Skikda?</h3>
-<p class="p2">Strongly recommended, particularly for <strong>July-August</strong>. The best formats like the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> get booked first. Booking 4 to 6 weeks ahead remains the best guarantee of availability.</p>
+<h3 class="p1">Can you walk in the forest in summer?</h3>
+<p class="p2">Not if access is closed. In 2026, the forests were <strong>closed to the public from 1 May to the end of October</strong>.</p>

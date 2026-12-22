@@ -13,7 +13,6 @@ keywords:
   - préparer bagages skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Faut-il un adaptateur de prise électrique pour l'Algérie ?"
     a: "Cela dépend du pays de départ. L'Algérie utilise des prises de type C et E, au format identique à la France, la Belgique ou la majorité de l'Europe continentale, avec un courant à 230 volts et une fréquence de 50 Hz. Un voyageur venant de ces pays n'a besoin d'aucun adaptateur. Un voyageur venant du Royaume-Uni, des États-Unis ou du Canada, en revanche, doit prévoir un adaptateur adapté à la forme de ses prises et vérifier le voltage de ses appareils."
@@ -116,7 +115,7 @@ faq:
 
 <h2>Où loger à Filfila pour un séjour bien équipé</h2>
 
-<p>Au-delà de la question des prises, la Résidence Oasis propose <a href="/fr/apartments">nos appartements en bord de mer</a> avec climatisation, cuisine équipée et Wi-Fi haut débit dans chaque logement, du studio jusqu'au <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>. La résidence se situe à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila, wilaya de Skikda.</p>
+<p>Au-delà de la question des prises, la Résidence Oasis propose <a href="/fr/apartments">nos appartements à Filfila</a> avec climatisation, cuisine équipée et Wi-Fi haut débit dans chaque logement, du studio jusqu'au <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>. La résidence se situe à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila, wilaya de Skikda.</p>
 
 <h2>Conclusion</h2>
 

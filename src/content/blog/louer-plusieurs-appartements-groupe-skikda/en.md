@@ -13,7 +13,6 @@ keywords:
   - family reunion skikda lodging
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Can Résidence Oasis host a large group of more than 8 people?"
     a: "Yes, by booking several apartments at the same time. The residence has 7 independent apartments (one studio, five F2 units including one with a jacuzzi, and one F3 with a terrace), each bookable separately. A single apartment tops out at 8 people (the F3), but combining several units lets you house a much larger group while keeping everyone on the same site, 700 m from the sea."

@@ -13,7 +13,6 @@ keywords:
   - cuisine locale skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment organiser une journée gastronomique à Skikda ?"
     a: "Une journée gastronomique complète à Skikda s'organise en quatre étapes réparties sur environ 8 à 10 heures : un passage matinal au marché du centre-ville de Skikda pour les produits frais, un déjeuner de poisson au port de Stora, une dégustation de spécialités locales dans l'après-midi, puis un dessert traditionnel en soirée dans un café en bord de mer. Une voiture ou un taxi est nécessaire : depuis Filfila, comptez environ 25 minutes jusqu'à Skikda, puis environ 3 km jusqu'à Stora."

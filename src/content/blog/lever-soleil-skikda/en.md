@@ -73,7 +73,7 @@ faq:
 
 <h2>From an apartment</h2>
 
-<p>The sea is 700 m from Oasis Residence. Only the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has a terrace, on the 3rd floor. It is a good place to watch the sky brighten over a coffee, but a direct view of the sun leaving the horizon is not guaranteed. For that, the beach or Stora are the right choices.</p>
+<p>The sea is 700 m from Résidence Oasis. Only the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has a terrace, on the 3rd floor. It is a good place to watch the sky brighten over a coffee, but a direct view of the sun leaving the horizon is not guaranteed. For that, the beach or Stora are the right choices.</p>
 
 <h2>Getting the outing and the photo right</h2>
 
@@ -100,7 +100,9 @@ faq:
 
 <h2>Planning the stay</h2>
 
-<p>June remains the simplest period: sun over the sea, water warming up and short but mild nights. Oasis Residence offers <a href="/en/apartments">studio, F2 and F3 apartments</a>, with a 10% discount from 7 nights. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+<p>June remains the simplest period: sun over the sea, water warming up and short but mild nights. Résidence Oasis offers <a href="/en/apartments">studio, F2 and F3 apartments</a>, with a 10% discount from 7 nights. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 

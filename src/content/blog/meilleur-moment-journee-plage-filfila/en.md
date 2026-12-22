@@ -13,7 +13,6 @@ keywords:
   - avoid heat filfila beach
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What's the best time of day to enjoy the beach in Filfila?"
     a: "The 8am-11am window and the 4pm-7pm window remain the most comfortable: soft light, manageable heat, and fewer crowds. Between noon and 4pm, the sun is at its strongest and prolonged exposure becomes risky, especially for children, which is why many families reserve this time slot for a shaded break."
@@ -130,6 +129,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>The <strong>best time of day for the beach in Filfila</strong> falls between 8am and 11am in the morning and between 4pm and 7pm in late afternoon, two windows that combine reasonable heat, lower crowds, and often clearer water. The noon-to-4pm stretch, the hottest, is better suited to a shaded break or a return to the accommodation, especially in July and August. Beyond the hour, the day's sea conditions always remain the top criterion. To plan a full stay around these time slots, <a href="/en/gallery">the residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover all the beaches of the region.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 

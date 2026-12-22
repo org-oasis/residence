@@ -13,7 +13,6 @@ keywords:
   - boat beach filfila
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you rent a jet-ski in Filfila?"
     a: "Yes, local operators offer jet-ski rental on some beaches in Filfila and Skikda, mostly during peak season between July and August. The offer stays seasonal and informal, with no published official price list: you need to negotiate on site and check the equipment and safety gear before committing."

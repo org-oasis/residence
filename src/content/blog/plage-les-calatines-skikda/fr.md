@@ -13,7 +13,6 @@ keywords:
   - plage confidentielle skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve la plage Les Calatines ?"
     a: "Dans la commune d'Aïn Zouit, sur la côte rocheuse à l'ouest de Stora. Elle est à environ 31 km de Filfila par la route, de l'autre côté de la ville de Skikda."

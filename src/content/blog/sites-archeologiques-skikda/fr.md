@@ -13,7 +13,6 @@ keywords:
   - ruines romaines wilaya skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il vraiment des sites archéologiques à Skikda ?"
     a: "Oui. Skikda occupe l'emplacement de l'antique Rusicade, comptoir punique devenu port sous l'Empire romain. Des vestiges de cette période, dont des éléments d'un théâtre romain, subsistent à proximité du port actuel. Ce patrimoine antique reste moins mis en avant que les plages, mais il est bien réel et accessible en complément d'une sortie en ville."

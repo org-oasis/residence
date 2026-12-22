@@ -1,6 +1,6 @@
 ---
 title: "Can you smoke in a holiday apartment in Skikda?"
-description: "Oasis Residence in Filfila: no smoking indoors, shisha and e-cigarettes included. Only the F3 terrace lets you smoke without leaving the apartment."
+description: "Résidence Oasis in Filfila: no smoking indoors, shisha and e-cigarettes included. Only the F3 terrace lets you smoke without leaving the apartment."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "amenities"
@@ -12,10 +12,9 @@ keywords:
   - smoking terrace skikda
   - house rules skikda rental
 heroImage: "/assets/7-F3/07.avif"
-heroAlt: "Private terrace of the F3 on the third floor of Oasis Residence in Filfila, near Skikda"
-ogImage: "/og/og-reglement.png"
+heroAlt: "Private terrace of the F3 on the third floor of Résidence Oasis in Filfila, near Skikda"
 faq:
-  - q: "Can you smoke inside the apartments at Oasis Residence?"
+  - q: "Can you smoke inside the apartments at Résidence Oasis?"
     a: "No. All seven apartments are non-smoking indoors: cigarettes, shisha and e-cigarettes are forbidden in every room, even with the window open."
   - q: "Where can you smoke during a stay in Filfila?"
     a: "On the F3's private terrace, the only one in the residence, or outside the building for the studio and the F2 units. The landing and the staircase are common areas: no smoking there."
@@ -29,7 +28,7 @@ faq:
     a: "Yes, in exactly the same way. The house rules name e-cigarettes and shisha alongside cigarettes. Vaping is possible only on the F3 terrace or outside."
 ---
 
-<p>No: the <strong>seven apartments</strong> of Oasis Residence in Filfila are non-smoking indoors, with no exception. The ban covers cigarettes, shisha and e-cigarettes. Smoking is allowed only on terraces, and a single unit has one: the F3, on the third floor. From the studio and the F2 units, you need to step outside the building.</p>
+<p>No: the <strong>seven apartments</strong> of Résidence Oasis in Filfila are non-smoking indoors, with no exception. The ban covers cigarettes, shisha and e-cigarettes. Smoking is allowed only on terraces, and a single unit has one: the F3, on the third floor. From the studio and the F2 units, you need to step outside the building.</p>
 
 <p>The rule is part of the <a href="/en/reglement">house rules</a> and applies to every guest, from the first day to the last. This article explains what it covers, where to smoke depending on the apartment booked, and how to choose a unit when someone in the group smokes.</p>
 
@@ -120,7 +119,7 @@ faq:
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Can you smoke inside the apartments at Oasis Residence?</h3>
+<h3 class="p1">Can you smoke inside the apartments at Résidence Oasis?</h3>
 <p class="p2">No. All <strong>seven apartments</strong> are non-smoking indoors: cigarettes, shisha and e-cigarettes are forbidden in every room, even with the window open.</p>
 
 <h3 class="p1">Where can you smoke during a stay in Filfila?</h3>

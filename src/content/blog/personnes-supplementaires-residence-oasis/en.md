@@ -13,7 +13,6 @@ keywords:
   - rent apartment large group skikda
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
-ogImage: "/og/og-home.png"
 faq:
   - q: "How many extra guests can be added to an apartment?"
     a: "Up to 2 extra guests can be added to any of the 7 apartments at Résidence Oasis, beyond the base capacity of the chosen unit. This cap of 2 extra guests applies equally to the Studio, the F2, the F2 with jacuzzi and the F3."

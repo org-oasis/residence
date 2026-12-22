@@ -13,7 +13,6 @@ keywords:
   - activités groupe plage filfila
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où jouer au beach-volley à Filfila ?"
     a: "La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), longue d'environ 7 km, offre largement l'espace nécessaire pour improviser un terrain de beach-volley ou de jeux de ballon, en dehors des zones de baignade surveillées. Aucun terrain dédié avec filet fixe n'est garanti sur place : mieux vaut apporter son propre filet portable pour une partie organisée."

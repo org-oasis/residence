@@ -13,7 +13,6 @@ keywords:
   - accessibilité plage larbi ben mhidi
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage de sable Larbi Ben M'hidi à Filfila, avec la route qui longe le front de mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les plages de Filfila sont-elles accessibles en fauteuil roulant ?"
     a: "Pas de façon autonome. Aucun tapis ni fauteuil de baignade n'est confirmé sur ces plages. Il faut un accompagnant, un fauteuil adapté au sable et un repérage de l'accès."

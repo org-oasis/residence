@@ -13,7 +13,6 @@ keywords:
   - F3 terrasse aqiqa
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser une aqiqa à la Résidence Oasis ?"
     a: "Seulement avec l'accord préalable du propriétaire. Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés, même en famille. La demande se fait par téléphone, WhatsApp ou Telegram, avant de réserver. La règle générale figure dans le règlement intérieur."

@@ -13,7 +13,6 @@ keywords:
   - skikda printemps
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle agréable hors saison ?"
     a: "Oui. D'octobre à mai, Skikda garde un vrai intérêt : climat doux, randonnées côtières, patrimoine, marchés locaux et vie de quartier authentique. La baignade devient secondaire pour la majorité des visiteurs, mais le cadre naturel et le rythme plus calme séduisent un nombre croissant de voyageurs, notamment ceux qui cherchent à éviter la foule de l'été."

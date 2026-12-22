@@ -13,7 +13,6 @@ keywords:
   - se dépenser en vacances skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire du sport pendant ses vacances à Filfila ?"
     a: "Oui, sans salle de sport dédiée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif, été comme hors saison."

@@ -1,8 +1,8 @@
 ---
-title: "Can Oasis Residence Host a Corporate Seminar?"
+title: "Can Résidence Oasis Host a Corporate Seminar?"
 description: "Corporate seminar in Filfila: 7 units for 31 people, Wi-Fi and small-group work. A group event at the residence needs the owner's prior agreement."
 faq:
-  - q: "Can a corporate seminar be organized at Oasis Residence?"
+  - q: "Can a corporate seminar be organized at Résidence Oasis?"
     a: "A group event (plenary session, workshop, shared meal, evening) is possible only with the owner's prior agreement. Housing the team needs no agreement: the residence has 7 apartments, one studio, five F2 units including one with jacuzzi, and one F3 of 132 m² with a private terrace."
   - q: "How many people can the residence host in total?"
     a: "Adding up the base capacities of the 7 units (studio 3, five F2 at 4 each, F3 at 8), the residence can house 31 people in standard occupancy, and more with the extra-guest surcharge allowed per apartment. The number of occupants never exceeds the capacity declared in the booking."
@@ -16,9 +16,9 @@ faq:
     a: "The standard 10% discount applies from 7 nights per booked unit, as for any stay at the residence. For a shorter seminar (2 to 4 nights), this threshold is not reached, but the off-peak base rate already compares favourably with an equivalent hotel in central Skikda."
 ---
 
-<p>A <strong>corporate seminar in Filfila</strong> that brings the whole group together at Oasis Residence, for a plenary session, a shared meal or an evening, is possible only with the owner's prior agreement. Housing the team, on the other hand, follows the usual booking process: 7 apartments, 31 people at base capacity, 700 m from the sea. This article covers that request, the actual capacity, the logistics and the limits to know.</p>
+<p>A <strong>corporate seminar in Filfila</strong> that brings the whole group together at Résidence Oasis, for a plenary session, a shared meal or an evening, is possible only with the owner's prior agreement. Housing the team, on the other hand, follows the usual booking process: 7 apartments, 31 people at base capacity, 700 m from the sea. This article covers that request, the actual capacity, the logistics and the limits to know.</p>
 
-<p>Between the standardized conference rooms of business hotels and the fixed setting of a classic seminar centre, more and more companies are looking for a hybrid format: comfortable lodging, an outdoor space for breaks and informal workshops, and an atmosphere that breaks from routine without sacrificing actual work. The Filfila coast, in the Skikda wilaya, meets this need for teams willing to trade some logistics for a seaside setting. This article details what Oasis Residence concretely offers for this type of stay, its limits, and how to organize the booking for a group.</p>
+<p>Between the standardized conference rooms of business hotels and the fixed setting of a classic seminar centre, more and more companies are looking for a hybrid format: comfortable lodging, an outdoor space for breaks and informal workshops, and an atmosphere that breaks from routine without sacrificing actual work. The Filfila coast, in the Skikda wilaya, meets this need for teams willing to trade some logistics for a seaside setting. This article details what Résidence Oasis concretely offers for this type of stay, its limits, and how to organize the booking for a group.</p>
 
 <h2>What needs the owner's agreement</h2>
 
@@ -48,7 +48,7 @@ faq:
 
 <h3>A generally better-controlled budget</h3>
 
-<p>For a group of 15 to 25 people over several nights, the combined rates of several apartments at Oasis Residence are often lower than an equivalent block of rooms in a Skikda business hotel, especially off-peak. The table below gives the off-peak reference rate (rest of the year) by format, a useful starting point for estimating a group budget.</p>
+<p>For a group of 15 to 25 people over several nights, the combined rates of several apartments at Résidence Oasis are often lower than an equivalent block of rooms in a Skikda business hotel, especially off-peak. The table below gives the off-peak reference rate (rest of the year) by format, a useful starting point for estimating a group budget.</p>
 
 {{PRICING_TABLE}}
 
@@ -56,7 +56,7 @@ faq:
 
 <h2>Actual capacity of the residence for a business group</h2>
 
-<p>Oasis Residence has <strong>7 units</strong> in total: one studio (3 people), five F2 units including one with a private jacuzzi and sauna (4 people each), and one F3 with private terrace (8 people), or <strong>31 people</strong> at base capacity. By booking all 7 units, a team can be housed in standard occupancy without exceeding the base capacity of any apartment.</p>
+<p>Résidence Oasis has <strong>7 units</strong> in total: one studio (3 people), five F2 units including one with a private jacuzzi and sauna (4 people each), and one F3 with private terrace (8 people), or <strong>31 people</strong> at base capacity. By booking all 7 units, a team can be housed in standard occupancy without exceeding the base capacity of any apartment.</p>
 
 <h3>Suggested allocation by team profile</h3>
 
@@ -136,11 +136,11 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Oasis Residence</strong> is a realistic option for housing the team of a mid-sized seminar, thanks to its 7 units for 31 people and its immediate proximity to the sea. A plenary session, a shared meal or an evening on site needs the owner's prior agreement, obtained in writing before paying. For a formal conference or a large group, a rented room is a better fit. The <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully complement the logistical preparation.</p>
+<p><strong>Résidence Oasis</strong> is a realistic option for housing the team of a mid-sized seminar, thanks to its 7 units for 31 people and its immediate proximity to the sea. A plenary session, a shared meal or an evening on site needs the owner's prior agreement, obtained in writing before paying. For a formal conference or a large group, a rented room is a better fit. The <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully complement the logistical preparation.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Can a corporate seminar be organized at Oasis Residence?</h3>
+<h3 class="p1">Can a corporate seminar be organized at Résidence Oasis?</h3>
 <p class="p2">A group event (plenary session, workshop, shared meal, evening) is possible only with the <strong>owner's prior agreement</strong>. Housing the team needs no agreement: the residence has 7 apartments, one studio, five F2 units including one with jacuzzi, and one F3 of 132 m² with a private terrace.</p>
 
 <h3 class="p1">How many people can the residence host in total?</h3>

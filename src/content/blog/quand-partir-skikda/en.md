@@ -97,7 +97,7 @@ faq:
 
 <h2>Where to stay depending on the period chosen</h2>
 
-<p>Oasis Residence, in Filfila, sits 700 m from the sea, making it a practical base whatever period you choose. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with a rate grid that varies noticeably depending on the season chosen.</p>
+<p>Résidence Oasis, in Filfila, sits 700 m from the sea, making it a practical base whatever period you choose. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with a rate grid that varies noticeably depending on the season chosen.</p>
 
 <h3>Booking and practical terms</h3>
 

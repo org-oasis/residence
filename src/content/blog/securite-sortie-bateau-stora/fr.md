@@ -13,7 +13,6 @@ keywords:
   - garde-côtes 1054
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Mer calme et plage de parasols vues du ciel, littoral de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les sorties en bateau à Stora sont-elles sûres ?"
     a: "Aucune sortie en mer n'est sans risque. Le risque baisse nettement avec un gilet porté par chacun, un bateau non surchargé, une météo marine favorable et un pilote qui connaît la côte. S'il manque un seul de ces points, mieux vaut rester à quai."

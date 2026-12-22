@@ -1,12 +1,15 @@
 import { marked } from "marked";
 import sanitizeHtml from "sanitize-html";
-import { TIERS, EXTRA_PERSON_FEE } from "../src/data/pricing.ts";
+import {
+  EXTRA_PERSON_FEE, SEASON_DISPLAY_ORDER, TIERS, WEEKLY_DISCOUNT_MIN_NIGHTS, WEEKLY_DISCOUNT_PCT, eurFrom, rateDzd,
+} from "../src/data/pricing.ts";
 import { SITE_URL } from "../src/lib/site-url.ts";
 
 // ---------------------------------------------------------------
 // Token replacement: dynamic prices from src/data/pricing.ts.
-// Used by blog markdown via {{PRICING_TABLE}}, {{EXTRA_PERSON_NOTE}},
-// {{TIER_STUDIO_EUR}}, {{EXTRA_PERSON_EUR}}, etc.
+// Used by blog markdown via {{PRICING_TABLE}}, {{SEASON_TABLE}},
+// {{EXTRA_PERSON_NOTE}}, {{TIER_STUDIO_EUR}} (lowest rate of the year),
+// {{SUMMER_STUDIO_EUR}} (July and August), {{EXTRA_PERSON_EUR}}, etc.
 // ---------------------------------------------------------------
 
 const fmtDzd = (n) => joinThousands(n.toLocaleString("fr-FR").replace(/\u202f/g, " "));
@@ -23,7 +26,17 @@ const I18N = {
   fr: {
     tableReference: "le tableau ci-dessous",
     tableLabel: "Tableau, défile sur le côté",
-    headers: ["Format", "Capacité", "Tarif € / nuit", "Tarif DA / nuit"],
+    headers: ["Format", "Capacité", "La nuit d'octobre à mai", "La nuit en juillet et août"],
+    period: "La nuit",
+    seasons: {
+      base: "Octobre à mai",
+      juneEarly: "1er – 15 juin",
+      juneLate: "15 – 30 juin",
+      summer: "Juillet et août",
+      septEarly: "1er – 15 septembre",
+      septLate: "15 – 30 septembre",
+    },
+    short: { studio: "Studio", f2: "F2", f2jacuzzi: "F2 avec jacuzzi", f3: "F3 avec terrasse" },
     persons: "pers.",
     rows: [
       { tier: "studio", label: "Studio Deluxe" },
@@ -36,7 +49,17 @@ const I18N = {
   en: {
     tableReference: "the table below",
     tableLabel: "Table, scrolls sideways",
-    headers: ["Format", "Capacity", "Rate € / night", "Rate DA / night"],
+    headers: ["Format", "Capacity", "Per night, October to May", "Per night, July and August"],
+    period: "Per night",
+    seasons: {
+      base: "October to May",
+      juneEarly: "1 – 15 June",
+      juneLate: "15 – 30 June",
+      summer: "July and August",
+      septEarly: "1 – 15 September",
+      septLate: "15 – 30 September",
+    },
+    short: { studio: "Studio", f2: "F2", f2jacuzzi: "F2 with jacuzzi", f3: "F3 with terrace" },
     persons: "pax",
     rows: [
       { tier: "studio", label: "Studio Deluxe" },
@@ -49,7 +72,17 @@ const I18N = {
   ar: {
     tableReference: "الجدول أدناه",
     tableLabel: "جدول يُمرَّر أفقيًا",
-    headers: ["الصيغة", "السعة", "السعر € / ليلة", "السعر DA / ليلة"],
+    headers: ["الصيغة", "السعة", "الليلة من أكتوبر إلى ماي", "الليلة في جويلية وأوت"],
+    period: "الليلة",
+    seasons: {
+      base: "من أكتوبر إلى ماي",
+      juneEarly: "1 – 15 جوان",
+      juneLate: "15 – 30 جوان",
+      summer: "جويلية وأوت",
+      septEarly: "1 – 15 سبتمبر",
+      septLate: "15 – 30 سبتمبر",
+    },
+    short: { studio: "ستوديو", f2: "F2", f2jacuzzi: "F2 مع جاكوزي", f3: "F3 مع تراس" },
     persons: "أشخاص",
     rows: [
       { tier: "studio", label: "ستوديو ديلوكس" },
@@ -57,24 +90,51 @@ const I18N = {
       { tier: "f2jacuzzi", label: "F2 جاكوزي وساونا نرويجية" },
       { tier: "f3", label: "F3 تراس خاص" },
     ],
-    extraPersonNote: `الأسعار للسعة المعلنة. إمكانية إضافة حتى <strong>${EXTRA_PERSON_FEE.maxExtra} أشخاص إضافيين</strong> لكل شقة، برسم إضافي قدره <strong>${EXTRA_PERSON_FEE.eur} €/ليلة (${fmtDzd(EXTRA_PERSON_FEE.dzd)} DA)</strong> للشخص الواحد.`,
+    extraPersonNote: `الأسعار للسعة المعلنة. إمكانية إضافة حتى <strong>${EXTRA_PERSON_FEE.maxExtra === 2 ? "شخصين إضافيين" : `${EXTRA_PERSON_FEE.maxExtra} أشخاص إضافيين`}</strong> لكل شقة، برسم إضافي قدره <strong>${EXTRA_PERSON_FEE.eur} €/ليلة (${fmtDzd(EXTRA_PERSON_FEE.dzd)} DA)</strong> للشخص الواحد.`,
   },
+};
+
+const table = (headers, rows) => {
+  const line = (cells, tag) => `<tr>${cells.map((cell) => `<${tag}>${cell}</${tag}>`).join("")}</tr>`;
+  return `<table><thead>${line(headers, "th")}</thead><tbody>${rows.map((row) => line(row, "td")).join("")}</tbody></table>`;
+};
+
+const priceCell = (tier, season) => {
+  const dzd = rateDzd(tier, season);
+  return `${fmtDzd(dzd)} DA (${eurFrom(dzd)} €)`;
 };
 
 function buildPricingTable(lang) {
   const i = I18N[lang];
-  const head = i.headers.map((h) => `<th>${h}</th>`).join("");
-  const body = i.rows
-    .map((r) => {
-      const tier = TIERS[r.tier];
-      return `<tr><td>${r.label}</td><td>${tier.capacity} ${i.persons}</td><td>${tier.eur} €</td><td>${fmtDzd(tier.dzd)} DA</td></tr>`;
-    })
-    .join("");
-  return `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+  return table(i.headers, i.rows.map(({ tier, label }) => [
+    label, `${TIERS[tier].capacity} ${i.persons}`, priceCell(tier, "base"), priceCell(tier, "summer"),
+  ]));
 }
+
+function buildSeasonTable(lang) {
+  const i = I18N[lang];
+  const tiers = i.rows.map(({ tier }) => tier);
+  return table(
+    [i.period, ...tiers.map((tier) => i.short[tier])],
+    SEASON_DISPLAY_ORDER.map((season) => [i.seasons[season], ...tiers.map((tier) => priceCell(tier, season))]),
+  );
+}
+
+/** July and August: one night, and the shortest stay that gets the discount. */
+const SUMMER_TOKENS = Object.fromEntries(
+  Object.keys(TIERS).flatMap((tier) => {
+    const night = rateDzd(tier, "summer");
+    const week = (night * WEEKLY_DISCOUNT_MIN_NIGHTS * (100 - WEEKLY_DISCOUNT_PCT)) / 100;
+    return [["SUMMER", night], ["SUMMER_WEEK", week]].flatMap(([prefix, dzd]) => [
+      [`{{${prefix}_${tier.toUpperCase()}_DZD}}`, fmtDzd(dzd)],
+      [`{{${prefix}_${tier.toUpperCase()}_EUR}}`, String(eurFrom(dzd))],
+    ]);
+  }),
+);
 
 export function applyPriceTokens(text) {
   const subs = {
+    ...SUMMER_TOKENS,
     "{{EXTRA_PERSON_EUR}}": String(EXTRA_PERSON_FEE.eur),
     "{{EXTRA_PERSON_DZD}}": fmtDzd(EXTRA_PERSON_FEE.dzd),
     "{{EXTRA_PERSON_MAX}}": String(EXTRA_PERSON_FEE.maxExtra),
@@ -138,12 +198,13 @@ const editorialHtml = {
   },
 };
 
-function expandPricingTables(source, lang) {
+function expandPricingTables(markdown, lang) {
+  const source = markdown.replaceAll("{{SEASON_TABLE}}", buildSeasonTable(lang));
   if (!source.includes("{{PRICING_TABLE}}")) return source;
-  const table = buildPricingTable(lang);
+  const pricing = buildPricingTable(lang);
   const reference = I18N[lang].tableReference;
   return source
-    .replace(/^[\t ]*\{\{PRICING_TABLE\}\}[\t ]*$/gm, table)
+    .replace(/^[\t ]*\{\{PRICING_TABLE\}\}[\t ]*$/gm, pricing)
     .replace(/(<p(?: class="p[123]")?>)([^\n]*?)\{\{PRICING_TABLE\}\}([^\n]*?)(<\/p>)/g,
       (_match, open, before, after, close) => {
         // A block table would terminate this paragraph in the browser. Keep a
@@ -151,7 +212,7 @@ function expandPricingTables(source, lang) {
         const sentenceStart = !before.trim() || /[.!?]$/.test(before.trimEnd());
         const label = sentenceStart ? reference[0].toUpperCase() + reference.slice(1) : reference;
         const text = `${before}${after.trimStart().startsWith("{{EXTRA_PERSON_NOTE}}") || !after.trim() ? "" : label}${after}`.trim();
-        return `${text ? `${open}${text}${close}\n\n` : ""}${table}\n\n`;
+        return `${text ? `${open}${text}${close}\n\n` : ""}${pricing}\n\n`;
       },
     );
 }

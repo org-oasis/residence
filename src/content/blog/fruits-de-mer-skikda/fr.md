@@ -13,7 +13,6 @@ keywords:
   - restaurant fruits de mer skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où déguster des fruits de mer frais à Skikda ?"
     a: "Le port de Stora, à environ 30 minutes de Filfila, reste l'adresse la plus fiable pour les fruits de mer frais, avec des restaurants installés à quelques mètres des bateaux de pêche. Le port de Collo, plus loin sur la côte, et quelques restaurants du centre-ville de Skikda proposent aussi des assiettes de fruits de mer selon la pêche du jour."

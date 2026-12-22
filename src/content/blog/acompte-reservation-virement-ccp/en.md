@@ -1,158 +1,113 @@
 ---
 title: "How Does the Booking Deposit Work in Skikda?"
-description: "Booking at Oasis Residence: a one-night deposit by CCP transfer, balance paid on arrival in DZD or EUR, and no security deposit ever required."
+description: "The booking deposit at Résidence Oasis: one night by CCP transfer, dates held for 24 hours, proof to keep, balance in dinars or euros, no security deposit."
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
-  - q: "How much deposit is needed to book at Oasis Residence?"
-    a: "The deposit equals the rate of a single night in the chosen apartment, regardless of the total number of nights booked. It is paid by CCP transfer once availability is confirmed on WhatsApp. No other payment is requested before arrival."
-  - q: "How does the CCP transfer actually work?"
-    a: "Once the dates are confirmed on WhatsApp, the CCP account details are sent directly by message. The transfer is made from an Algérie Poste branch or by a money order, and a screenshot or receipt of the transfer is enough to confirm the booking."
+  - q: "How much is the deposit?"
+    a: "The price of one night, for the apartment and the period you choose. The number of nights booked does not change the deposit."
+  - q: "How long are the dates held?"
+    a: "24 hours, the time to make the CCP transfer. After that, they are reopened to other travellers."
+  - q: "Can I pay the deposit from abroad?"
+    a: "The deposit goes through a CCP account, in Algeria. If you do not have one, ask the owner what to do before you fix your dates."
   - q: "Is the balance paid in dinars or in euros?"
-    a: "Both are accepted on arrival. The remaining balance — the total rate minus the deposit already paid — is settled in DZD or EUR according to the traveller's preference, with no extra exchange fee applied by the residence."
-  - q: "Is a security deposit added on top of the deposit?"
-    a: "No. Oasis Residence requires no security deposit, whether in cash or as a card hold. The one-night deposit is the only payment required before arrival, with the full balance settled on site."
-  - q: "What happens if the stay lasts more than 7 nights?"
-    a: "The 10% discount that applies from 7 nights is deducted from the total rate before calculating the deposit and balance. The deposit stays equal to one night, but the final balance already includes the reduction."
-  - q: "Is the deposit refundable in case of cancellation?"
-    a: "The exact conditions depend on the cancellation date relative to the arrival date and are confirmed at the time of booking on WhatsApp. It is advisable to clarify this point before making the transfer, especially for a high-season booking."
+    a: "Both are accepted on arrival. Ask for the amount in the currency you choose and prepare the money before the journey."
+  - q: "Is there a security deposit on top?"
+    a: "No. The one-night booking deposit is deducted from the total price, and no security deposit is requested."
+  - q: "Is the deposit refunded if I cancel?"
+    a: "Yes, in full, up to 7 days before arrival. After that it is kept. Less than 48 hours before, the first night is due."
 ---
 
-<p>Booking an apartment at Oasis Residence in Filfila relies on a deposit equal to <strong>a single night</strong>, paid by CCP transfer after confirmation on WhatsApp. The balance is paid on arrival, in Algerian dinars or in euros, and no additional security deposit is ever required, whatever the length of stay.</p>
+<p>At Résidence Oasis, in Filfila, the <strong>booking deposit</strong> is one night only, by CCP transfer (a transfer to an Algerian postal account). The owner first confirms that the apartment is free, then holds the dates for 24 hours, the time to make the transfer. The balance is paid on arrival, in dinars or euros. No security deposit is requested.</p>
 
-<p>For a traveller preparing a stay on the Skikda coast, often from abroad or another wilaya, understanding how the deposit works before committing avoids unpleasant surprises. Unlike some booking platforms that require the full stay amount upfront or hold a security deposit on a credit card, the process here is deliberately simple: one transfer, one point of contact, and a balance settled only on arrival.</p>
+<p>This article explains how to know the amount, what to do step by step, what to keep as proof, and what happens to the deposit if you cancel.</p>
 
-<h2>The principle: a deposit capped at one night</h2>
+<h2>How much to pay in advance</h2>
 
-<p>Whatever the format booked — studio, F2, F2 with jacuzzi or F3 with terrace — the <strong>booking deposit</strong> always equals the rate of a single night in that apartment, not a percentage of the total stay nor the full amount. This principle stays the same whether the booking covers 3 nights or 3 weeks.</p>
+<p>The deposit equals the price of one night, for the apartment and the period you choose. It does not depend on the length of the stay: for 3 nights or for 3 weeks, you pay one night. The table gives the lowest rate of the year (October to May) and the July and August rate. June and September are in between: see <a href="/en/blog/difference-prix-saison-residence-oasis">the rates by period</a>.</p>
 
-<h3>Why this amount and not another</h3>
+{{PRICING_TABLE}}
 
-<p>Setting the deposit at one night's rate secures the booking without demanding a disproportionate financial commitment before arrival. The exact amount therefore depends on the format chosen and the period of the stay, since the nightly rate varies by season.</p>
-
-<table>
-  <thead>
-    <tr><th>Format</th><th>Capacity</th><th>Base rate / night (€)</th><th>Base rate / night (DA)</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Studio Deluxe</td><td>3 guests</td><td>€{{TIER_STUDIO_EUR}}</td><td>{{TIER_STUDIO_DZD}} DA</td></tr>
-    <tr><td>F2 Classic / Modern</td><td>4 guests</td><td>€{{TIER_F2_EUR}}</td><td>{{TIER_F2_DZD}} DA</td></tr>
-    <tr><td>F2 Jacuzzi & Norwegian Sauna</td><td>4 guests</td><td>€{{TIER_F2JACUZZI_EUR}}</td><td>{{TIER_F2JACUZZI_DZD}} DA</td></tr>
-    <tr><td>F3 Private Terrace</td><td>8 guests</td><td>€{{TIER_F3_EUR}}</td><td>{{TIER_F3_DZD}} DA</td></tr>
-  </tbody>
-</table>
-
-<p>These amounts correspond to the base rate applied for the rest of the year; in high season (July-August in particular), the nightly rate — and therefore the deposit — is higher, with the full grid varying by period according to the residence's seasonal calendar.</p>
+<p>Ask for the exact amount in dinars before you make the transfer. If your stay runs over two periods, ask which rate is used for the deposit.</p>
 
 <h2>The steps of the CCP transfer</h2>
 
-<p>The <strong>CCP transfer</strong> (Compte Chèque Postal) remains the most common and accessible way to pay a deposit in Algeria, including for diaspora members who have the deposit transferred by a relative on the ground.</p>
+<ol>
+  <li><strong>Ask whether it is free.</strong> Write or call <a href="/en/contact">by WhatsApp, Telegram or phone</a>, with the dates, the apartment and the number of people</li>
+  <li><strong>Receive the arrival sheet.</strong> The owner holds the apartment for 24 hours and sends you the details of the CCP account</li>
+  <li><strong>Check before you pay.</strong> The name, the account number, the key and the amount must match the sheet. If in doubt, call</li>
+  <li><strong>Make the transfer</strong> within 24 hours. After that, the dates are reopened</li>
+  <li><strong>Send a photo of the receipt</strong> and wait for the answer. The booking is firm when the deposit has been received</li>
+</ol>
 
-<h3>1. Confirm dates and format on WhatsApp</h3>
+<h3>You have no CCP account</h3>
 
-<p>The first contact happens through the residence's <a href="/en/contact">contact page and directions</a>, which lists the WhatsApp, Telegram and phone details. The availability of the desired apartment is checked for the requested dates before any payment step.</p>
+<p>This is a question for travellers who live abroad. Tell the owner before you fix your dates and ask what to do, for example whether a relative in Algeria can make the transfer. In that case, give the name of the booking, so that the payment is recognised. The guide to <a href="/en/blog/comment-reserver-appartement-skikda-a-distance">booking from a distance</a> gives the other checks.</p>
 
-<h3>2. Receive the CCP account details</h3>
-
-<p>Once the dates are confirmed, the CCP account details are sent directly by message. No payment is requested before this step, and no third-party platform is involved in the transaction.</p>
-
-<h3>3. Make the transfer at an Algérie Poste branch</h3>
-
-<p>The transfer is made at the counter of an Algérie Poste branch, or by a relative with a CCP account if the traveller is booking from abroad. A receipt or screenshot of the transfer is then enough to confirm the booking with the residence.</p>
-
-<h3>4. Keep the balance for arrival</h3>
-
-<p>The remaining balance — the total rate minus the one-night deposit already paid — only needs to be settled on arrival, in DZD or EUR according to the traveller's preference.</p>
-
-<h2>The balance on arrival: DZD or EUR, your choice</h2>
-
-<p>Unlike the deposit, which must go through the CCP transfer, the <strong>balance of the stay</strong> offers some flexibility. It is paid in cash on arrival, in whichever currency suits the traveller best.</p>
+<h2>What to keep</h2>
 
 <ul>
-  <li>Payment in Algerian dinars (DZD), convenient for residents and travellers already holding local cash</li>
-  <li>Payment in euros (EUR), convenient for travellers arriving from abroad who have not yet exchanged their money</li>
-  <li>No extra exchange fee applied by the residence on a balance paid in euros</li>
-  <li>No security deposit added when settling the balance</li>
+  <li>The transfer receipt, as a photo and on paper</li>
+  <li>The message where the dates, the apartment and the total price are written</li>
+  <li>The answer that confirms the deposit has been received</li>
 </ul>
 
-<h2>Why no security deposit is required</h2>
+<p>Have these three items on your phone on the day you arrive. They are enough to show what was agreed and what is left to pay.</p>
 
-<p>Many rental platforms impose a <strong>security deposit</strong>, in cash or through a bank pre-authorisation, which locks part of the traveller's funds for the whole stay. Oasis Residence works differently: the one-night deposit covers only the booking commitment, and no additional sum is held or requested as a guarantee.</p>
+<h2>The balance on arrival</h2>
 
-<p>This choice simplifies the total stay budget calculation right from the booking: a one-night deposit, then the full balance on arrival, with no security-deposit line to anticipate or recover after departure.</p>
+<p>The balance is the total price minus the night already paid. It is paid on arrival, in dinars or euros. Ask for the amount in the currency you want to use, and prepare the money before you set off.</p>
 
-<h2>Special case: a stay of 7 nights or more</h2>
+<h3>With the 10% discount</h3>
 
-<p>From 7 nights of rental, a 10% discount applies to the total rate of the stay. This reduction is factored in before the final balance is calculated, but the deposit stays based on the rate of a single night, with no adjustment linked to the discount. How this discount works is explained in the article on the <a href="/en/blog/remise-10-pourcent-7-nuits">10% discount from 7 nights</a>.</p>
+<p>From 7 nights, the 10% discount reduces the price of the stay. In July or August, a week in an F2 comes for example to {{SUMMER_WEEK_F2_EUR}} € / {{SUMMER_WEEK_F2_DZD}} DA, discount included. You then deduct the night already paid. The article on the <a href="/en/blog/remise-10-pourcent-7-nuits">10% discount from 7 nights</a> shows the calculation.</p>
 
-<h2>Reserving abroad: what actually changes</h2>
+<h3>With an extra person</h3>
 
-<p>A significant share of travellers who book at Oasis Residence do so from France, Belgium or another country where the Algerian diaspora lives, ahead of a trip back home for the holidays. The CCP transfer requires an active Algerian postal account, which is not always the case for a traveller settled abroad for several years.</p>
+<p>You can add up to {{EXTRA_PERSON_MAX}} people per apartment, at {{EXTRA_PERSON_EUR}} € ({{EXTRA_PERSON_DZD}} DA) per person per night. This is decided when you book, so that the total is right from the start.</p>
 
-<h3>Having a relative on the ground make the transfer</h3>
-
-<p>In that case, the most common solution is to ask a relative still in Algeria — a parent, a sibling, a trusted friend — to make the CCP transfer from their own account, on the traveller's behalf. The residence attaches the booking to the final traveller's name as soon as the dates and apartment are confirmed on WhatsApp, regardless of the name on the transfer itself.</p>
-
-<h3>Allowing for postal processing time</h3>
-
-<p>A CCP transfer made at an Algérie Poste counter is not instant like an online card payment. It is therefore best to start the booking process several days before the planned arrival date, particularly for a stay planned in July or August, the period of highest demand when availability closes up faster.</p>
-
-<h3>Keeping a written record of each step</h3>
-
-<p>For a traveller organising their stay remotely, keeping the WhatsApp exchange where the dates, format and rate were confirmed remains the best safeguard, alongside the CCP transfer receipt. These two elements are usually enough to resolve any ambiguity on arrival, with no further document needed.</p>
-
-<h2>Comparison with booking through a third-party platform</h2>
-
-<p>Booking directly with Oasis Residence differs noticeably from booking through a third-party platform such as Airbnb, particularly regarding the amount required upfront and whether a security deposit is involved. The detailed comparison is covered in the article on <a href="/en/blog/reserver-airbnb-vs-direct-skikda">booking on Airbnb versus direct in Skikda</a>.</p>
+<h2>Booking deposit and security deposit: the difference</h2>
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Direct booking (Oasis Residence)</th><th>Typical third-party platform</th></tr>
+    <tr><th></th><th>Booking deposit</th><th>Security deposit</th></tr>
   </thead>
   <tbody>
-    <tr><td>Amount required upfront</td><td>Rate of one night</td><td>Often the full stay</td></tr>
-    <tr><td>Security deposit</td><td>None</td><td>Common, in cash or pre-authorisation</td></tr>
-    <tr><td>Deposit payment method</td><td>CCP transfer</td><td>International credit card</td></tr>
-    <tr><td>Balance currency</td><td>DZD or EUR, your choice</td><td>Usually fixed by the platform</td></tr>
-    <tr><td>Platform commission</td><td>None</td><td>Passed on to the displayed rate</td></tr>
+    <tr><td>What it is for</td><td>Confirming the booking</td><td>Guaranteeing the state of the apartment</td></tr>
+    <tr><td>At Résidence Oasis</td><td>One night</td><td>None</td></tr>
+    <tr><td>Part of the price</td><td>Yes, it is deducted from the total</td><td>Not applicable</td></tr>
   </tbody>
 </table>
 
-<h2>Common mistakes to avoid</h2>
-
-<p>A few mistakes come up regularly among travellers booking for the first time through this process, whether local travellers or diaspora members organising a stay for family still in Algeria.</p>
+<h2>If you cancel</h2>
 
 <ul>
-  <li>Making the transfer before receiving written confirmation of the dates and apartment on WhatsApp</li>
-  <li>Forgetting to keep the receipt or screenshot of the CCP transfer as proof of payment</li>
-  <li>Assuming a larger deposit speeds up or further secures the booking</li>
-  <li>Planning the balance in a single currency when both are accepted on arrival</li>
-  <li>Not clarifying the cancellation conditions before making the transfer, especially in high season</li>
+  <li><strong>Up to 7 days before arrival</strong>: the deposit is refunded in full</li>
+  <li><strong>Between 7 days and 48 hours before</strong>: the deposit is kept</li>
+  <li><strong>Less than 48 hours before, or no-show without notice</strong>: the first night is due</li>
 </ul>
 
-<h2>Going further on booking</h2>
-
-<p>The full booking process, step by step, is detailed in the article on <a href="/en/blog/comment-reserver-appartement-skikda-a-distance">how to book an apartment in Skikda remotely</a>, useful for travellers organising their stay from abroad. The other payment methods accepted on site are listed in the article on <a href="/en/blog/moyens-paiement-reservation-skikda">payment methods for booking in Skikda</a>, and fees sometimes hidden elsewhere on the local market are detailed in the article on <a href="/en/blog/frais-caches-location-skikda">hidden fees of renting in Skikda</a>.</p>
+<p>The <a href="/en/blog/politique-annulation-residence-oasis">cancellation policy</a> gives an example with dates.</p>
 
 <h2>Conclusion</h2>
 
-<p>The booking deposit at Oasis Residence is deliberately limited to the rate of one night, paid by CCP transfer after confirmation on WhatsApp, with a balance payable in DZD or EUR on arrival and no security deposit required. This simple process suits local travellers and diaspora members organising a booking remotely alike. To check the availability of a specific format, the <a href="/en/apartments">apartments page with base rates</a> gives a first overview, and the <a href="/en/contact">contact page and directions</a> lets you start the request directly.</p>
+<p>One night in advance, a receipt to keep, the rest on arrival: that is the whole principle. Choose a place among <a href="/en/apartments">the seven apartments</a>, ask whether it is free, and make no transfer before you have the answer.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">How much deposit is needed to book at Oasis Residence?</h3>
-<p class="p2">The deposit equals the <strong>rate of a single night</strong> in the chosen apartment, regardless of the total number of nights booked. It is paid by CCP transfer once availability is confirmed on WhatsApp. No other payment is requested before arrival.</p>
+<h3 class="p1">How much is the deposit?</h3>
+<p class="p2">The <strong>price of one night</strong>, for the apartment and the period you choose. The number of nights booked does not change the deposit.</p>
 
-<h3 class="p1">How does the CCP transfer actually work?</h3>
-<p class="p2">Once the dates are confirmed on WhatsApp, the CCP account details are sent directly by message. The transfer is made from an <strong>Algérie Poste branch</strong> or by a money order, and a screenshot or receipt of the transfer is enough to confirm the booking.</p>
+<h3 class="p1">How long are the dates held?</h3>
+<p class="p2"><strong>24 hours</strong>, the time to make the CCP transfer. After that, they are reopened to other travellers.</p>
+
+<h3 class="p1">Can I pay the deposit from abroad?</h3>
+<p class="p2">The deposit goes through a <strong>CCP account, in Algeria</strong>. If you do not have one, ask the owner what to do before you fix your dates.</p>
 
 <h3 class="p1">Is the balance paid in dinars or in euros?</h3>
-<p class="p2">Both are accepted on arrival. The <strong>remaining balance</strong> — the total rate minus the deposit already paid — is settled in DZD or EUR according to the traveller's preference, with no extra exchange fee applied by the residence.</p>
+<p class="p2">Both are accepted <strong>on arrival</strong>. Ask for the amount in the currency you choose and prepare the money before the journey.</p>
 
-<h3 class="p1">Is a security deposit added on top of the deposit?</h3>
-<p class="p2">No. Oasis Residence requires <strong>no security deposit</strong>, whether in cash or as a card hold. The one-night deposit is the only payment required before arrival, with the full balance settled on site.</p>
+<h3 class="p1">Is there a security deposit on top?</h3>
+<p class="p2"><strong>No.</strong> The one-night booking deposit is deducted from the total price, and no security deposit is requested.</p>
 
-<h3 class="p1">What happens if the stay lasts more than 7 nights?</h3>
-<p class="p2">The <strong>10% discount</strong> that applies from 7 nights is deducted from the total rate before the final balance is calculated. The deposit stays equal to one night. See the article on the <a href="/en/blog/remise-10-pourcent-7-nuits">10% discount from 7 nights</a> for the full calculation.</p>
-
-<h3 class="p1">Is the deposit refundable in case of cancellation?</h3>
-<p class="p2">The exact conditions depend on the cancellation date relative to the arrival date and are confirmed at the time of booking on WhatsApp. It is advisable to clarify this point before making the transfer, especially for a <strong>high-season</strong> booking.</p>
+<h3 class="p1">Is the deposit refunded if I cancel?</h3>
+<p class="p2">Yes, in full, <strong>up to 7 days before arrival</strong>. After that it is kept. Less than 48 hours before, the first night is due.</p>

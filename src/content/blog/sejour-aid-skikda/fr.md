@@ -13,7 +13,6 @@ keywords:
   - vacances aïd skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on passer l'Aïd à Skikda en dehors de sa famille proche ?"
     a: "Oui, de nombreuses familles de la diaspora ou d'autres wilayas choisissent justement l'Aïd pour se retrouver à Skikda, souvent chez des proches ou dans un logement loué pour accueillir tout le monde. L'ambiance de fête, avec ses visites familiales et ses repas partagés, se vit aussi bien en résidence de vacances qu'au domicile familial, à condition de réserver le logement suffisamment à l'avance."

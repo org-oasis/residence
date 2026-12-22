@@ -13,7 +13,6 @@ keywords:
   - visiter skikda en hiver
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel temps fait-il à Skikda en hiver ?"
     a: "L'hiver à Skikda (décembre à février) est doux et pluvieux, typique du climat méditerranéen algérien : plus frais et plus humide que l'été, mais sans les grands froids de l'intérieur du pays. Les journées ensoleillées alternent avec des épisodes de pluie, parfois accompagnés de vent. C'est une saison hors baignade, la mer se prêtant à la nage de juin à novembre."

@@ -1,6 +1,6 @@
 ---
 title: "What is Résidence Oasis's cancellation policy?"
-description: "Cancelling or changing a booking at Résidence Oasis in Filfila: deposit by CCP transfer, balance on arrival, no security deposit."
+description: "Free cancellation up to 7 days before arrival, deposit kept after that, first night due under 48 hours: the rules of Résidence Oasis in Filfila."
 datePublished: "2026-10-04"
 dateModified: "2026-10-04"
 cluster: "réservation"
@@ -13,144 +13,114 @@ keywords:
   - résidence oasis booking terms
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
-ogImage: "/og/og-reglement.png"
 faq:
-  - q: "What is Résidence Oasis's cancellation policy?"
-    a: "A booking is confirmed with a one-night deposit paid by CCP bank transfer, with the balance paid on arrival in dinars or euros, and no security deposit at any point. The exact cancellation or refund terms depend on how far ahead of arrival the request is made, and should be confirmed directly with the team by WhatsApp when booking, to avoid any surprise."
-  - q: "Is the one-night deposit refundable if I cancel?"
-    a: "It depends on the time between the cancellation and the planned stay. The simplest approach is to ask explicitly by WhatsApp before paying the deposit, to know the terms that apply to your exact dates, especially during high season when demand is stronger."
-  - q: "Can I change the dates of a booking already made?"
-    a: "In most cases, a date change is handled more easily than a full cancellation, especially when requested with reasonable notice. Contacting the team by WhatsApp as soon as possible, with the new desired dates and the apartment concerned, remains the best way to get a quick answer."
-  - q: "Is there a security deposit that could be withheld in case of a dispute?"
-    a: "No. Résidence Oasis never asks for a security deposit, either at booking or on arrival. Only the one-night deposit, paid by CCP transfer, serves to confirm the booking; the balance is settled on-site on arrival, in dinars or euros."
-  - q: "What happens in case of a late arrival or a delayed flight?"
-    a: "A delay linked to a flight or to the drive from Constantine or Annaba airport does not put the booking at risk if the team is informed in advance. It's recommended to report any change in arrival time by WhatsApp as soon as it's known, so the front desk can plan accordingly."
-  - q: "How can I reduce the financial risk of a cancellation?"
-    a: "Booking outside the busiest periods (July-August) generally leaves more flexibility than a booking in the middle of summer, when availability is tighter. Asking every question about cancellation terms before paying the deposit, rather than after, remains the best habit to avoid any ambiguity."
+  - q: "What is the cancellation policy of Résidence Oasis?"
+    a: "Free cancellation up to 7 days before arrival. Between 7 days and 48 hours, the deposit is kept. Less than 48 hours before, or without notice, the first night is due."
+  - q: "Is the one-night deposit refundable?"
+    a: "Yes, in full, if you cancel at least 7 days before arrival. After that limit, it is kept."
+  - q: "Can I change the dates of a stay I have booked?"
+    a: "Ask the owner by WhatsApp, Telegram or phone. The answer depends on the free dates. Do it more than 7 days before arrival, so that you can still cancel for free."
+  - q: "Is there a security deposit that could be kept?"
+    a: "No. The residence asks for no security deposit. Only the one-night booking deposit is paid in advance."
+  - q: "What happens if my flight is delayed?"
+    a: "Tell the owner and give the new time. If you do not come and do not give notice, the first night is due."
+  - q: "Do the rules change in July and August?"
+    a: "No, they are the same all year round. Only the nightly price changes, and so does the amount of the deposit."
 ---
 
-<p>Résidence Oasis's <strong>cancellation policy</strong> rests on a simple setup: a one-night deposit by CCP bank transfer confirms the booking, the balance is paid on arrival in dinars or euros, and no security deposit is ever required. The exact terms for refunding the deposit, depending on how far ahead a cancellation is made, are confirmed directly with the team by WhatsApp at the time of booking.</p>
+<p>The <strong>cancellation policy of Résidence Oasis</strong> has three cases. Up to 7 days before arrival, cancellation is free and the deposit is refunded in full. Between 7 days and 48 hours before arrival, the deposit is kept. Less than 48 hours before, or if you do not come and do not say so, the first night is due.</p>
 
-<p>For a traveller preparing a stay in Filfila, the cancellation question often comes up even before booking: what happens in case of an unexpected event, a date change, or a delayed flight from Constantine or Annaba? This article details how booking works at Résidence Oasis, what is guaranteed (no security deposit, payment terms), what depends on a case-by-case basis (deposit refund depending on notice period), and the good habits to adopt before confirming a stay.</p>
+<p>The deposit is one night only, by CCP transfer. This article explains how to count the days, how to cancel, and what to do if you only want to change your dates.</p>
 
-<h2>How a booking at Résidence Oasis works</h2>
-
-<p>Booking happens directly, without going through a third-party platform. The process is the same for all 7 apartments at the residence, from the studio to the F3 with terrace.</p>
-
-<h3>Booking steps</h3>
-
-<ul>
-  <li>First contact by WhatsApp to check the availability of the desired apartment for the planned dates</li>
-  <li>Confirmation of the dates and the rate that applies for the season</li>
-  <li>Payment of a one-night deposit by CCP bank transfer to lock in the booking</li>
-  <li>Payment of the balance on arrival, in Algerian dinars or euros, with no additional security deposit</li>
-</ul>
-
-<p>This process stays the same regardless of the length of stay, with a 10% discount applied automatically from 7 nights.</p>
-
-{{PRICING_TABLE}}
-
-<p>{{EXTRA_PERSON_NOTE}}</p>
-
-<h2>What is guaranteed in every case</h2>
-
-<p>Some points of Résidence Oasis's policy do not depend on the season or on how far ahead of arrival a request is made: they apply systematically, whichever apartment is booked.</p>
+<h2>The three cancellation cases</h2>
 
 <table>
   <thead>
-    <tr><th>Point</th><th>How it works</th></tr>
+    <tr><th>When you cancel</th><th>What happens</th></tr>
   </thead>
   <tbody>
-    <tr><td>Security deposit</td><td>None required, either at booking or on arrival</td></tr>
-    <tr><td>Deposit</td><td>One night, paid by CCP bank transfer</td></tr>
-    <tr><td>Balance</td><td>Paid on arrival, in dinars or euros</td></tr>
-    <tr><td>Contact channel</td><td>Direct WhatsApp with the residence team</td></tr>
-    <tr><td>Long-stay discount</td><td>-10% from 7 nights</td></tr>
+    <tr><td>Up to 7 days before arrival</td><td>Free cancellation, deposit refunded in full</td></tr>
+    <tr><td>Between 7 days and 48 hours before arrival</td><td>The deposit is kept</td></tr>
+    <tr><td>Less than 48 hours before, or no-show without notice</td><td>The first night is due</td></tr>
   </tbody>
 </table>
 
-<p>The absence of a security deposit simplifies handling a cancellation or a change: there is never a bank hold to release, only the one-night deposit is ever part of the discussion.</p>
+<p>These rules are the same for the seven apartments and all year round. They are in the general conditions of the site.</p>
 
-<h2>Cancelling a booking: what to check before paying the deposit</h2>
+<h3>An example</h3>
 
-<p>The exact terms for refunding the deposit in case of cancellation depend on the time between the request and the planned stay, as well as the period concerned. Rather than guessing a general rule, the safest approach is to ask the team directly by WhatsApp before paying the deposit, specifying the planned dates.</p>
+<p>You arrive on 15 August. If you cancel on 7 August, there are more than 7 days left: the deposit is refunded. If you cancel on 11 August, you are between 7 days and 48 hours: the deposit is kept. If you cancel on 14 August, the first night is due.</p>
 
-<h3>Why the notice period matters</h3>
-
-<p>A cancellation made well ahead of the stay leaves more time to offer the apartment to another traveller, which favours a more flexible outcome. Conversely, a cancellation just a few days before arrival, especially in July-August when demand is highest, leaves less room to manoeuvre. This is why the residence handles these situations case by case rather than through a single publicly posted scale.</p>
-
-<h3>Good practices before booking</h3>
+<h2>Deposit, balance and security deposit</h2>
 
 <ul>
-  <li>Explicitly ask about the cancellation terms that apply to your dates before paying the deposit</li>
-  <li>Keep a written record of the WhatsApp exchange confirming the agreed terms</li>
-  <li>Report any change of plan as early as possible, rather than waiting until the last minute</li>
-  <li>Check whether <a href="/en/blog/assurance-voyage-algerie">travel insurance</a> covers unexpected cancellation costs, especially for an international trip</li>
+  <li><strong>The booking deposit</strong>: one night, by CCP transfer. The dates are held for 24 hours, the time to make the transfer. After that, they are reopened</li>
+  <li><strong>The balance</strong>: it is paid on arrival, in dinars or euros. So there is nothing else to refund if you cancel before you come</li>
+  <li><strong>The security deposit</strong>: there is none</li>
 </ul>
 
-<h2>Changing dates rather than cancelling</h2>
+<p>No booking is firm until the deposit has been received. The amount depends on the apartment and on the period. The table gives the lowest rate of the year (October to May) and the July and August rate. June and September are in between: see <a href="/en/blog/difference-prix-saison-residence-oasis">the rates by period</a>.</p>
 
-<p>When a date change is enough, it's generally handled more easily than a full cancellation, especially when requested with reasonable notice. Reporting the change by WhatsApp as soon as it's known, with the new desired dates and the apartment concerned, lets the team check availability and confirm quickly whether transferring the booking is possible.</p>
+{{PRICING_TABLE}}
 
-<h3>Common case: a delayed or rescheduled flight</h3>
+<p>The article on <a href="/en/blog/acompte-reservation-virement-ccp">the deposit by CCP transfer</a> explains how to make the transfer and what to keep as proof.</p>
 
-<p>No airport serves Skikda directly: arrivals go through Constantine (Mohamed Boudiaf), about 100 km away, or Annaba (Rabah Bitat), about 100 km away. A flight delay or a longer-than-expected drive from either airport does not put the booking at risk if the residence is informed in advance; see also the practical advice on <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival at Résidence Oasis</a> for handling this kind of situation without stress.</p>
+<h2>How to cancel</h2>
 
-<h2>Booking while limiting cancellation risk</h2>
+<ol>
+  <li>Write to the owner by WhatsApp or Telegram as soon as you know you will not come. A written message keeps the date and the time</li>
+  <li>Give the name of the booking, the apartment and the dates</li>
+  <li>Ask for an answer that confirms the cancellation</li>
+  <li>If the deposit is refunded, agree on how you will receive it</li>
+</ol>
 
-<p>Certain choices made at booking time mechanically reduce the financial risk tied to an unexpected event, without changing the policy itself.</p>
+<p>If you are close to the 7-day limit, call as well. The contact details are on the <a href="/en/contact">contact page</a>.</p>
 
-<h3>Choosing the right period</h3>
+<h2>Changing the dates instead of cancelling</h2>
 
-<p>July and August concentrate the strongest demand, which reduces flexibility in case of a late cancellation. Booking outside this period, or as soon as the stay's dates are firm, generally leaves more room to adjust a booking if needed. To compare seasons, see the articles on the <a href="/en/blog/quand-partir-skikda">best time to visit Skikda</a>.</p>
+<p>The conditions of the site set no rule for a change of dates. Ask the owner, with the new dates and the apartment you want. The answer depends on what is free. Ask more than 7 days before arrival: if it is not possible, you can still cancel at no cost.</p>
 
-<h3>Grouping several apartments</h3>
+<p>The price may change with the period. A stay moved from May to August does not have the same rate.</p>
 
-<p>For a group or extended family booking several apartments at once, the same principles apply to each unit: a one-night deposit per apartment, balance on arrival, no security deposit. Centralising cancellation questions in a single WhatsApp conversation, rather than handling each apartment separately, simplifies things if the group's dates need to change.</p>
+<h2>Delay and house rules</h2>
 
-<h2>Direct booking vs. a third-party platform: the impact on cancellation</h2>
+<h3>You arrive late</h3>
 
-<p>Booking directly with Résidence Oasis, rather than through a third-party platform, changes how a cancellation is handled. Direct, the conversation happens without an intermediary: a single WhatsApp exchange is enough to ask a question, request a date adjustment, or clarify a term before paying the deposit. On a platform, the same step often involves a form, a longer response time and standardised rules that don't always account for a traveller's specific situation.</p>
+<p>A delay is not a cancellation if you give notice. Without news from you, it counts as a no-show without notice, and the first night is due. Call as soon as you know your new time. See <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival at Résidence Oasis</a>.</p>
 
-<h3>What direct booking simplifies</h3>
+<h3>The house rules are not respected</h3>
+
+<p>A stay can be ended without a refund if the house rules are not respected. Smoking inside is not allowed, pets are not accepted, parties are not either, and quiet is required from 22:00 to 7:00. A family reception needs the owner's agreement before the stay.</p>
+
+<h2>Before you pay the deposit</h2>
 
 <ul>
-  <li>A personalised answer to a specific cancellation question, rather than a generic FAQ</li>
-  <li>The option to discuss a date adjustment before even paying the deposit</li>
-  <li>No extra platform commission added on top of the listed rate</li>
-  <li>A direct, traceable WhatsApp contact kept throughout the exchange</li>
-</ul>
-
-<h2>Common mistakes to avoid</h2>
-
-<ul>
-  <li>Paying the deposit without having first asked about the cancellation terms that apply to your dates</li>
-  <li>Waiting until the last moment to report a change of plan or a flight delay</li>
-  <li>Confusing the one-night deposit with a security deposit: the deposit confirms the booking, there is never a separate security deposit to pay</li>
-  <li>Booking in very high season without anticipating that a late cancellation is harder for the residence to absorb then</li>
-  <li>Not keeping the written exchange with the team in case it's needed later</li>
+  <li>Wait until your dates are certain: leave, tickets, visa if you need one</li>
+  <li>Write down the date that falls 7 days before arrival: it is the last day to cancel for free</li>
+  <li>Keep the transfer receipt and the messages</li>
+  <li>If you come from abroad, check whether <a href="/en/blog/assurance-voyage-algerie">travel insurance</a> covers cancellation</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>Résidence Oasis's <strong>cancellation policy</strong> rests on a clear principle: a one-night deposit by CCP transfer, balance on arrival, no security deposit, and refund terms discussed case by case depending on notice and season. The best habit is to ask the question directly before paying the deposit, via the <a href="/en/contact">contact page and directions</a>, to secure a stay in one of the residence's <a href="/en/apartments">available studios and F2/F3 units</a>. Other practical booking aspects, such as <a href="/en/blog/moyens-paiement-reservation-skikda">accepted payment methods</a>, are detailed in <a href="/en/blog">more tips on the blog</a>.</p>
+<p>Remember one date: 7 days before arrival. Before it, the deposit is refunded. After it, the deposit is kept, and under 48 hours the first night is due. Choose among <a href="/en/apartments">the seven apartments</a>, then ask the owner your questions before you make the transfer.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">What is Résidence Oasis's cancellation policy?</h3>
-<p class="p2">A booking is confirmed with a <strong>one-night deposit</strong> paid by CCP transfer, with the balance paid on arrival in dinars or euros, and no security deposit. The exact cancellation terms depend on how far ahead of arrival the request is made and are confirmed via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<h3 class="p1">What is the cancellation policy of Résidence Oasis?</h3>
+<p class="p2"><strong>Free cancellation up to 7 days</strong> before arrival. Between 7 days and 48 hours, the deposit is kept. Less than 48 hours before, or without notice, the first night is due.</p>
 
-<h3 class="p1">Is the one-night deposit refundable if I cancel?</h3>
-<p class="p2">It depends on the time between the cancellation and the planned stay. The simplest approach is to ask by WhatsApp before paying the <strong>deposit</strong>, to know the terms that apply to your exact dates.</p>
+<h3 class="p1">Is the one-night deposit refundable?</h3>
+<p class="p2">Yes, <strong>in full</strong>, if you cancel at least 7 days before arrival. After that limit, it is kept.</p>
 
-<h3 class="p1">Can I change the dates of a booking already made?</h3>
-<p class="p2">Yes, in most cases, especially if requested early. Contacting the team by <strong>WhatsApp</strong> with the new desired dates remains the best way to get a quick answer.</p>
+<h3 class="p1">Can I change the dates of a stay I have booked?</h3>
+<p class="p2">Ask the owner <a href="/en/contact">by WhatsApp, Telegram or phone</a>. The answer depends on the <strong>free dates</strong>. Do it more than 7 days before arrival, so that you can still cancel for free.</p>
 
-<h3 class="p1">Is there a security deposit that could be withheld in case of a dispute?</h3>
-<p class="p2">No. Résidence Oasis never asks for a <strong>security deposit</strong>, either at booking or on arrival. Only the one-night deposit by CCP transfer confirms the booking.</p>
+<h3 class="p1">Is there a security deposit that could be kept?</h3>
+<p class="p2">No. The residence asks for <strong>no security deposit</strong>. Only the one-night booking deposit is paid in advance.</p>
 
-<h3 class="p1">What happens in case of a late arrival or a delayed flight?</h3>
-<p class="p2">A delay does not put the booking at risk if the team is informed in advance. See the advice on <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival at Résidence Oasis</a> for handling this kind of situation.</p>
+<h3 class="p1">What happens if my flight is delayed?</h3>
+<p class="p2"><strong>Tell the owner</strong> and give the new time. If you do not come and do not give notice, the first night is due.</p>
 
-<h3 class="p1">How can I reduce the financial risk of a cancellation?</h3>
-<p class="p2">Booking outside the busiest periods (<strong>July-August</strong>) generally leaves more flexibility. Asking every question about cancellation terms before paying the deposit remains the best habit.</p>
+<h3 class="p1">Do the rules change in July and August?</h3>
+<p class="p2">No, they are <strong>the same all year round</strong>. Only the nightly price changes, and so does the amount of the deposit.</p>

@@ -13,7 +13,6 @@ keywords:
   - réserver moins cher skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Décaler ses dates de séjour change-t-il vraiment le tarif à la Résidence Oasis ?"
     a: "Oui, dans certains cas. La grille tarifaire se découpe en plusieurs périodes dans l'année, avec des tarifs différents. Si un séjour commence ou se termine à quelques jours d'une limite entre deux périodes, décaler légèrement les dates peut faire basculer tout ou partie du séjour vers une période moins chère. L'effet dépend toutefois des dates exactes envisagées et doit être vérifié au cas par cas."

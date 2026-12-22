@@ -13,7 +13,6 @@ keywords:
   - filfila stora hiking
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What are the best hikes near Skikda?"
     a: "Three outings come up most often: the coastal and forest trails of the Filfila massif, a few minutes from the beach, the Stora-Carrière hike (about 30 minutes), and the backcountry waterfalls for a longer outing. Each one combines easily with a beach day in Filfila, 700 m from the sea."

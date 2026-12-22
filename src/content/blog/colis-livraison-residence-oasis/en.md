@@ -13,7 +13,6 @@ keywords:
   - residence oasis address skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Sandy beach by the sea, illustrating a stay in Filfila"
-ogImage: "/og/og-contact.png"
 faq:
   - q: "Can I receive a parcel during a stay at Résidence Oasis?"
     a: "Only with the owner's agreement, asked for by WhatsApp or phone before ordering. The residence has no parcel service: the guest has to be there to take the package, at a time agreed in advance."

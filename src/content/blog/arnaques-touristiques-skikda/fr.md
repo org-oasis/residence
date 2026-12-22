@@ -13,7 +13,6 @@ keywords:
   - taxi prix skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, sur la côte méditerranéenne"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les arnaques les plus fréquentes à Skikda ?"
     a: "Aucune statistique publique ne permet de les classer. Les situations à anticiper sont le taxi sans prix fixé, le change de devises dans la rue, la sortie en bateau avec suppléments, le parasol ou le parking réclamé sans autorisation et la fausse location de vacances. Ce sont celles de toute région touristique."

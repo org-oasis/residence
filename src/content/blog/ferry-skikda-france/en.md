@@ -1,6 +1,6 @@
 ---
 title: "How to Reach Skikda by Ferry from France?"
-description: "Skikda's port offers seasonal sea crossings to France: how it works, seasonality, a comparison with flying, and the final leg to Filfila."
+description: "Ferry between France and Skikda: what Corsica Linea and Algérie Ferries publish as of 22 December 2026, documents, boarding and the road to Filfila."
 datePublished: "2026-10-16"
 dateModified: "2026-10-16"
 cluster: "transports"
@@ -13,123 +13,120 @@ keywords:
   - skikda port
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
-ogImage: "/og/og-home.png"
 faq:
-  - q: "Is there a ferry between France and Skikda?"
-    a: "Yes. Skikda's port hosts sea crossings to France, mainly to Marseille, run seasonally by the Algerian national shipping companies. It is a direct alternative to flying, especially useful for travellers bringing a vehicle or heavy luggage, such as diaspora families returning for the summer."
-  - q: "Which companies operate the crossing to Skikda?"
-    a: "The route is operated by the Algerian national maritime companies, which serve several ports in the country from France depending on the season. Schedules and frequencies vary significantly from year to year and by period, so you should check the line and availability directly with the operator before planning a stay around this crossing."
-  - q: "Is the ferry faster than flying to Skikda?"
-    a: "No, the sea crossing takes considerably longer than a flight to Constantine or Annaba airports. The ferry makes sense mainly for transporting a car, large volumes of luggage, or travelling as a large family group, not for speed. For a short stay, flying remains the most efficient solution."
-  - q: "How do you get to Filfila from Skikda's port?"
-    a: "Skikda's port is about 20 km from Filfila, on a straightforward coastal road. A taxi picked up right outside the port, or a rental car, make it easy to reach Résidence Oasis. Sending your estimated arrival time by WhatsApp beforehand helps organise the welcome, since reception operates 24/7."
-  - q: "Should the ferry be booked well in advance?"
-    a: "Yes, very far in advance for summer departures, a period when demand surges due to the seasonal return of many diaspora families. Spots for a vehicle are generally booked several months before the crossing. For foot-passenger-only tickets there is a bit more flexibility, but it is still risky in the middle of summer."
-  - q: "What is the alternative if no ferry is available on the desired dates?"
-    a: "Flying via Constantine or Annaba airports, both located about a hundred kilometres from Filfila, remains the most reliable option year-round. Driving from Algiers, about 470 km and 6 hours, is a third option for travellers already in Algeria or arriving through another entry point."
+  - q: "Which companies sail from France to Skikda?"
+    a: "Corsica Linea presents Marseille–Skikda and Sète–Skikda. Algérie Ferries counts Skikda among its ports and has published notices about the Marseille line. Websites read on 22 December 2026."
+  - q: "How long is the crossing?"
+    a: "Corsica Linea announces 21 hours from Marseille and 22 hours from Sète. For Algérie Ferries, ask the company."
+  - q: "Are there ferries all year round?"
+    a: "Corsica Linea speaks of one summer crossing a week from Marseille. Algérie Ferries writes that its lines run all year. Ask for the exact dates, which can be moved."
+  - q: "Can I bring my car?"
+    a: "Yes. Algérie Ferries asks for the original registration document, the insurance, and a notarised power of attorney if the owner of the vehicle is absent."
+  - q: "How do I get from Skikda port to Filfila?"
+    a: "The port is in the centre of Skikda, 20 km from Résidence Oasis, about 25 minutes by car. Without a car, book a taxi before the ship arrives."
+  - q: "Does the residence pick guests up at the port?"
+    a: "No, there is no shuttle. Give the owner your arrival time when you leave the port."
 ---
 
-<p>Yes: <strong>Skikda's port hosts sea crossings</strong> to France, mainly to Marseille, run seasonally by the Algerian national shipping companies. For travellers who prefer to avoid flying, or who are bringing a vehicle, this is a direct alternative, complemented the rest of the year by the airports of Constantine (about 100 km) and Annaba (about 100 km).</p>
+<p>To reach <strong>Skikda by ferry from France</strong>, two companies mention this port. Corsica Linea presents crossings Marseille–Skikda and Sète–Skikda. Algérie Ferries counts Skikda among its ports and has published notices about the Marseille line. The port is right in the centre of Skikda, 20 km from Filfila, about 25 minutes by car.</p>
 
-<p>This question comes up often among members of the Algerian diaspora living in France who are preparing a summer return home loaded with everything: children, bulky suitcases, gifts for family, sometimes a car packed for the whole stay. For this type of traveller, the ferry changes the logic of the trip compared to a simple flight to Constantine or Annaba. This guide explains how this sea link works, when it makes more sense than flying, and how to organise the rest of the journey to Filfila and Résidence Oasis.</p>
+<p>The information below comes from the websites of the two companies, read on 22 December 2026. Sailing dates and prices change: check them with the company before you book a place to stay.</p>
 
-<h2>The ferry, a maritime gateway to the Skikda region</h2>
-
-<p>Contrary to a common assumption, Skikda is not only a seaside town: it is also an active port, handling both commercial traffic and passenger crossings. This dual role makes it one of the maritime entry points on the eastern Algerian coast, alongside Algiers, Annaba, Oran or Béjaïa.</p>
-
-<h3>Who operates the link to France</h3>
-
-<p>The crossing to France, mainly oriented toward Marseille, is run by the <strong>Algerian national maritime companies</strong>, which operate several lines from different ports in the country. Exact schedules, rotation frequency and fares change from one season to the next and are only published close to the relevant period: you need to check directly with the operator to know the real calendar before fixing your dates around this crossing.</p>
-
-<h3>A mainly seasonal link</h3>
-
-<p>In practice, demand on this route rises sharply between June and September, driven by the summer return of part of the diaspora. Outside this window, rotations become rarer and are sometimes suspended depending on the year. A traveller planning a stay outside the season is therefore more likely to need to turn to flying, for lack of an available crossing on the desired date.</p>
-
-<h2>Ferry or plane: how to choose to reach Skikda</h2>
-
-<p>The choice between <strong>ferry and plane</strong> depends less on the raw price than on the shape of the trip: number of people, luggage volume, whether or not a vehicle is involved, and flexibility on dates. The two options do not answer the same needs.</p>
-
-<h3>The ferry's strengths</h3>
-
-<p>The main advantage of the ferry is being able to bring a car along, which then avoids renting a vehicle on site to explore the wilaya, reach Collo, Cap Bougaroun, or make daily trips to the beach. It also allows travelling with a much larger luggage volume than is allowed on a plane, a real benefit for a large family returning home for several weeks.</p>
-
-<h3>Limits to anticipate</h3>
-
-<p>On the other hand, the sea crossing takes considerably longer than a flight, and rotations are far less frequent than air links to Constantine or Annaba. Availability, especially for a vehicle, drops very quickly once summer bookings open. A traveller who books late, or who needs fixed and guaranteed dates, risks having to switch to flying.</p>
-
-<h3>Comparing the three ways to reach Skikda</h3>
+<h2>The two companies</h2>
 
 <table>
   <thead>
-    <tr><th>Mode of transport</th><th>Main strength</th><th>Main limit</th></tr>
+    <tr><th></th><th>Corsica Linea</th><th>Algérie Ferries</th></tr>
   </thead>
   <tbody>
-    <tr><td>Ferry (Skikda port)</td><td>Carries a vehicle and heavy luggage</td><td>Long crossing, limited summer spots</td></tr>
-    <tr><td>Flight via Constantine (~100 km)</td><td>Widest range of flights</td><td>Requires a drive or transfer afterward</td></tr>
-    <tr><td>Flight via Annaba (~100 km)</td><td>Good alternative with a more direct flight</td><td>Same driving distance</td></tr>
-    <tr><td>Road from Algiers (~470 km, 6h)</td><td>Flexible for those already in Algeria</td><td>Long drive in a single day</td></tr>
+    <tr><td>Marseille–Skikda</td><td>Yes, one summer crossing a week</td><td>Yes, according to its notices of 2025 and 2026</td></tr>
+    <tr><td>Sète–Skikda</td><td>Yes, one night at sea</td><td>Not found on its website</td></tr>
+    <tr><td>Announced duration</td><td>21 hours from Marseille, 22 hours from Sète</td><td>Ask the company</td></tr>
+    <tr><td>Timetable and price</td><td>Ask the company</td><td>Ask the company</td></tr>
   </tbody>
 </table>
 
-<p>For more on comparing Constantine and Annaba, the article <a href="/en/blog/quel-aeroport-pour-skikda">which airport for Skikda? Constantine or Annaba</a> details both options, and <a href="/en/blog/distance-skikda-constantine">the distance between Skikda and Constantine</a> as well as <a href="/en/blog/annaba-skikda-distance">the distance between Annaba and Skikda</a> cover each road route in detail.</p>
+<h3>Corsica Linea</h3>
 
-<h2>From Skikda's port to Filfila and Résidence Oasis</h2>
+<p>The company has a page for each crossing. It announces 800 km from Marseille and 760 km from Sète. The Marseille–Skikda page speaks of a summer crossing. On the day we read it, Skikda was not among the ports on its timetable page. So ask for the summer dates before you count on this line.</p>
 
-<p>Once you disembark at Skikda's port, there is still a road trip to reach Filfila, the Jeanne d'Arc neighbourhood and Larbi Ben M'hidi beach. The port is about <strong>20 km</strong> from Filfila, on a direct coastal road that is easy to follow, with no complex turns.</p>
+<h3>Algérie Ferries</h3>
 
-<h3>Organising the last leg of the journey</h3>
+<p>The public company writes that it links Algerian ports, including Skikda, with European ports, including Marseille, all year round. Its notices show that dates can move: in June 2026, two departures from Skikda to Marseille were brought forward by two days. Leave the company a phone number that you check while travelling, and look at the notices before you go to the port.</p>
 
-<p>Two practical solutions exist right outside the port: taking a taxi available on site, or picking up a rental car booked in advance if the personal vehicle was not brought on the ferry. Travellers arriving with their own car can simply drive the rest of the way independently.</p>
+<h2>The documents to prepare</h2>
 
-<h3>Letting us know your arrival time</h3>
-
-<p>As with an airport arrival, it remains useful to send your estimated disembarkation time via WhatsApp before the crossing. The residence's reception operates 24/7, which allows welcoming travellers even after a crossing that arrives late in the day or in the evening, a common case with ferry rotations.</p>
-
-<h2>Who benefits most from the ferry</h2>
-
-<p>The ferry is not the default solution for every type of traveller. It makes real sense in certain specific situations, and is less relevant in others.</p>
+<p>Algérie Ferries asks for original documents, not copies:</p>
 
 <ul>
-  <li>Large diaspora families returning for several weeks with a significant luggage volume</li>
-  <li>Travellers who want a personal vehicle on site to explore the wilaya independently</li>
-  <li>Groups who prefer to split the cost of the trip across several people and one vehicle rather than individual plane tickets</li>
-  <li>Travellers flexible on dates, who can adapt to available rotations rather than a fixed schedule</li>
+  <li>A valid passport for each traveller</li>
+  <li>A visa depending on nationality, also for a dual national who shows no proof of Algerian nationality</li>
+  <li>The ticket</li>
+  <li>The family booklet for children</li>
+  <li>For the car: the registration document, the insurance, and a notarised power of attorney if the owner is not travelling</li>
 </ul>
 
-<p>Conversely, a short stay, a late booking, or a need for guaranteed dates naturally point more toward flying via Constantine or Annaba. The article <a href="/en/blog/trajet-alger-skikda">how to get to Skikda from Algiers</a> details the third option for travellers already in Algeria.</p>
+<p>On arrival, customs issue a permit for the vehicle, called the TPD. Keep it until you go back. The article on <a href="/en/blog/documents-necessaires-sejour-skikda">the documents needed for a stay in Skikda</a> completes this list.</p>
 
-<h2>Preparing before the crossing</h2>
-
-<p>Whichever company is chosen, a few simple checks avoid unpleasant surprises at boarding time.</p>
+<h2>Boarding with Algérie Ferries</h2>
 
 <ul>
-  <li>Check the validity of travel documents and, for a vehicle, the car's papers and insurance</li>
-  <li>Confirm the final schedule a few weeks before departure, since rotations can be adjusted during the season</li>
-  <li>Allow extra time arriving at the departure port, as formalities can take longer in peak season</li>
-  <li>Plan meals and hydration for the crossing, especially with young children</li>
-  <li>Let the residence know your estimated disembarkation time so the welcome can be organised in Filfila</li>
+  <li>Check-in opens 4 hours before departure</li>
+  <li>It closes 1 hour before for foot passengers, and 1 hour 30 before for vehicles</li>
+  <li>The standard height of a vehicle is 1.70 m. Above that, ask about the supplement</li>
+  <li>A pregnant woman shows a medical certificate</li>
 </ul>
+
+<p>For Corsica Linea, read the conditions on your ticket: the time limits and the luggage rules may be different.</p>
+
+<h2>From Skikda port to Filfila</h2>
+
+<p>The port is in the city centre. With your own car, allow 20 km and about 25 minutes to Résidence Oasis. The road goes east. After a night at sea, rest before you drive.</p>
+
+<p>Without a car, book a taxi before the ship arrives and agree on the price. The residence has no shuttle. The guide to <a href="/en/blog/se-deplacer-skikda-sans-voiture">getting around without a car</a> helps you choose.</p>
+
+<h3>Planning your arrival time at the apartment</h3>
+
+<p>Leaving the port takes time: police, customs, papers for the vehicle. Do not give a fixed time. Call or write to the owner when you leave the port, <a href="/en/contact">by phone, WhatsApp or Telegram</a>. Arrival is from 14:00. For the evening or the night, agree it before the journey, because there is no reception desk.</p>
+
+<h2>Ferry or plane?</h2>
+
+<ul>
+  <li><strong>The ferry</strong> suits you if you want to come with your car and a lot of luggage, and if the date of the crossing works for you</li>
+  <li><strong>The plane</strong> takes less time, but Skikda has no airport. Constantine and Annaba are each about 100 km away. See <a href="/en/blog/quel-aeroport-pour-skikda">which airport to choose</a></li>
+</ul>
+
+<h2>Booking in the right order</h2>
+
+<ol>
+  <li>Ask the company for the outward and return dates</li>
+  <li>Ask the owner whether the apartment is free on these dates</li>
+  <li>Book the crossing, then pay the one-night deposit by CCP transfer</li>
+  <li>If the company moves the departure, tell the owner straight away</li>
+</ol>
+
+<p>Cancelling the apartment is free up to 7 days before arrival. See the <a href="/en/blog/politique-annulation-residence-oasis">cancellation policy</a>.</p>
 
 <h2>Conclusion</h2>
 
-<p>The <strong>ferry remains a real option for reaching Skikda from France</strong>, particularly suited to families travelling with a vehicle or a large luggage volume, often as part of a summer homecoming. The crossing ends with a roughly 20 km road trip to Filfila, simple to organise by taxi or car. For short stays or fixed dates, flying via Constantine or Annaba remains the most reliable solution. To organise your arrival, whichever mode of transport you choose, Résidence Oasis's <a href="/en/contact">contact page and directions</a> centralises WhatsApp, Telegram and phone.</p>
+<p>Ferries link France and Skikda, but the dates must be confirmed by the company. Travel with the original papers, be at the port several hours ahead, and allow 25 minutes by road to Filfila. You can choose your place among <a href="/en/apartments">the seven apartments</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Is there a ferry between France and Skikda?</h3>
-<p class="p2">Yes. <strong>Skikda's port</strong> hosts sea crossings to France, mainly to Marseille, run seasonally by the Algerian national shipping companies. It is a direct alternative to flying, especially useful for travellers bringing a vehicle or heavy luggage.</p>
+<h3 class="p1">Which companies sail from France to Skikda?</h3>
+<p class="p2"><strong>Corsica Linea</strong> presents Marseille–Skikda and Sète–Skikda. <strong>Algérie Ferries</strong> counts Skikda among its ports and has published notices about the Marseille line. Websites read on 22 December 2026.</p>
 
-<h3 class="p1">Which companies operate the crossing to Skikda?</h3>
-<p class="p2">The route is operated by the <strong>Algerian national maritime companies</strong>, serving several ports in the country from France depending on the season. Schedules and frequencies vary significantly from year to year, so check the line directly with the operator before planning.</p>
+<h3 class="p1">How long is the crossing?</h3>
+<p class="p2">Corsica Linea announces <strong>21 hours from Marseille</strong> and 22 hours from Sète. For Algérie Ferries, ask the company.</p>
 
-<h3 class="p1">Is the ferry faster than flying to Skikda?</h3>
-<p class="p2">No, the sea crossing takes considerably longer than a flight to <strong>Constantine or Annaba</strong>. The ferry makes sense mainly for transporting a car or large luggage volumes, not for speed. For a short stay, flying remains the most efficient solution.</p>
+<h3 class="p1">Are there ferries all year round?</h3>
+<p class="p2">Corsica Linea speaks of one <strong>summer</strong> crossing a week from Marseille. Algérie Ferries writes that its lines run all year. Ask for the exact dates, which can be moved.</p>
 
-<h3 class="p1">How do you get to Filfila from Skikda's port?</h3>
-<p class="p2">Skikda's port is about <strong>20 km from Filfila</strong>, on a straightforward coastal road. A taxi outside the port or a rental car make it easy to reach Résidence Oasis. Reception operates 24/7 for late arrivals.</p>
+<h3 class="p1">Can I bring my car?</h3>
+<p class="p2">Yes. Algérie Ferries asks for the <strong>original registration document</strong>, the insurance, and a notarised power of attorney if the owner of the vehicle is absent.</p>
 
-<h3 class="p1">Should the ferry be booked well in advance?</h3>
-<p class="p2">Yes, very far in advance for <strong>summer</strong> departures, when demand surges due to the seasonal return of many families. Spots for a vehicle are generally booked several months before the crossing.</p>
+<h3 class="p1">How do I get from Skikda port to Filfila?</h3>
+<p class="p2">The port is in the centre of Skikda, <strong>20 km</strong> from Résidence Oasis, about 25 minutes by car. Without a car, book a taxi before the ship arrives.</p>
 
-<h3 class="p1">What is the alternative if no ferry is available on the desired dates?</h3>
-<p class="p2">Flying via <strong>Constantine or Annaba</strong> airports, both about a hundred kilometres from Filfila, remains the most reliable option year-round. Driving from Algiers, about 470 km and 6 hours, is a third option.</p>
+<h3 class="p1">Does the residence pick guests up at the port?</h3>
+<p class="p2"><strong>No</strong>, there is no shuttle. Give the owner your arrival time when you leave the port.</p>

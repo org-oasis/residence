@@ -13,7 +13,6 @@ keywords:
   - group activities beach filfila
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you play beach volleyball in Filfila?"
     a: "Larbi Ben M'hidi beach (formerly Jeanne d'Arc), about 7 km long, offers plenty of room to set up an improvised beach volleyball or ball game court, away from supervised swimming zones. No fixed net court is guaranteed on-site, so it's best to bring your own portable net for an organized game."

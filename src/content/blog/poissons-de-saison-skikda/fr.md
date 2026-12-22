@@ -13,7 +13,6 @@ keywords:
   - que manger skikda poisson
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage de sable avec parasols et mer bleue vues du ciel, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels poissons sont de saison à Skikda en été ?"
     a: "L'été, de juin à septembre, correspond à la pleine saison de la sardine et des petits poissons bleus (anchois, bogue) sur la côte de Skikda, période généralement la plus abordable pour manger du poisson. Le mérou et le rouget restent présents mais en quantités plus irrégulières, selon les sorties des bateaux du port de Stora."

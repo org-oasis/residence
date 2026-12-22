@@ -13,7 +13,6 @@ keywords:
   - vacances calmes skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Fin de journée sur la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) à Filfila, près de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce qu'un séjour nature et déconnexion à Filfila ?"
     a: "C'est un séjour organisé autour de la plage de 7 km, de la zone humide de Guerbes-Senhadja et du ciel étoilé, plutôt que de sorties en ville. Les journées restent simples : marcher, se baigner, cuisiner, lire, avec le téléphone laissé à l'appartement."

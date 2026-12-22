@@ -13,7 +13,6 @@ keywords:
   - stationnement skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Est-il facile de conduire à Skikda pour un visiteur étranger ?"
     a: "Oui, dans l'ensemble, pour un conducteur habitué à la circulation en Europe ou ailleurs. La conduite se fait à droite, la signalisation reste globalement compréhensible, mais le style de conduite local est plus dense qu'en Europe, en particulier au centre-ville de Skikda et sur les axes très fréquentés en juillet-août. Sur le littoral entre Filfila et Stora, la circulation reste nettement plus calme."

@@ -13,7 +13,6 @@ keywords:
   - matériel baignade filfila
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer du matériel de plage directement à Filfila ?"
     a: "Oui. Sur les plages surveillées de Filfila, dont la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), des loueurs saisonniers installent des stands de parasols et transats pendant toute la saison de baignade, de juin à novembre. L'offre est plus dense en juillet-août et se réduit en dehors de la haute saison, où il vaut mieux apporter son propre équipement léger."
@@ -129,6 +128,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Louer du <strong>matériel de plage à Filfila</strong> reste simple pendant la saison de baignade, surtout sur la plage Larbi Ben M'hidi où l'offre de parasols, transats et parfois de kayaks est la plus dense de la wilaya. Pour un court séjour, la location sur place suffit largement ; pour un séjour plus long ou hors saison, apporter son propre équipement léger garantit plus de flexibilité. Pour découvrir d'autres plages à combiner avec votre séjour, <a href="/fr/blog/plage-stora">l'article consacré à la plage de Stora</a> et <a href="/fr/gallery">la galerie photos de la résidence</a> complètent utilement la préparation, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des activités disponibles autour de Filfila.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -13,7 +13,6 @@ keywords:
   - résidence oasis plusieurs générations
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quel logement choisir pour un séjour multigénérationnel à la Résidence Oasis ?"
     a: "Le F3 avec terrasse privative reste le format le plus adapté : il accueille 8 personnes en capacité de base, avec deux chambres distinctes qui permettent de séparer les générations la nuit tout en partageant la terrasse pour les repas communs. Pour un groupe plus large, le combiner avec le studio du 1er étage reste la solution la plus pratique."

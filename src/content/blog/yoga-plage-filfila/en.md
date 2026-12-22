@@ -13,7 +13,6 @@ keywords:
   - relaxing holiday skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Late-day light on Larbi Ben M'hidi beach in Filfila, near Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you do yoga outdoors in Filfila?"
     a: "Yes. Larbi Ben M'hidi beach is public, free and 7 km long. A quiet spot is easy to find early in the morning. The residence runs no classes: you practise freely, on your own."

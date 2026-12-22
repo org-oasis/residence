@@ -96,7 +96,7 @@ faq:
 
 <h2>Where to stay to adapt easily to marine weather</h2>
 
-<p>Staying in Filfila, just 700 m from the sea, lets you check sea conditions with a glance before deciding on the day's plan, without relying on a general forecast that's rarely precise at the local scale. Résidence Oasis apartments have an equipped kitchen, stable Wi-Fi and air conditioning, enough for a calm break before heading back out once the wind settles. <a href="/en/apartments">Our beachfront apartments</a> cover different group sizes, from the studio up to the F3 with terrace for an extended family.</p>
+<p>Staying in Filfila, just 700 m from the sea, lets you check sea conditions with a glance before deciding on the day's plan, without relying on a general forecast that's rarely precise at the local scale. Résidence Oasis apartments have an equipped kitchen, stable Wi-Fi and air conditioning, enough for a calm break before heading back out once the wind settles. <a href="/en/apartments">Our apartments in Filfila</a> cover different group sizes, from the studio up to the F3 with terrace for an extended family.</p>
 
 <h2>Conclusion</h2>
 

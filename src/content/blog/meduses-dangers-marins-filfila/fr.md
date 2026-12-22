@@ -13,7 +13,6 @@ keywords:
   - baignade sécurisée filfila
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des méduses à Filfila ?"
     a: "Des méduses peuvent occasionnellement être signalées sur la côte de Skikda, surtout en fin d'été lorsque l'eau atteint sa température la plus chaude, autour de 26 °C en août. Leur présence reste ponctuelle et non systématique d'une année sur l'autre, contrairement à d'autres zones de la Méditerranée où les bancs sont plus réguliers."

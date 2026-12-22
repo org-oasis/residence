@@ -13,7 +13,6 @@ keywords:
   - supermarché filfila
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il un supermarché à Filfila ?"
     a: "Aucun supermarché n'a pu être confirmé à Filfila. Le quartier Jeanne d'Arc a des épiceries pour le quotidien. Pour plus de choix, il faut aller au centre-ville de Skikda, à environ 20 km."

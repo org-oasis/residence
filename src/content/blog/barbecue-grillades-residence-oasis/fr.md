@@ -13,7 +13,6 @@ keywords:
   - repas extérieur résidence skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire un barbecue à charbon ou au gaz à la Résidence Oasis ?"
     a: "Non. Comme la majorité des résidences meublées collectives de Filfila, l'usage d'une flamme nue sur un balcon ou une terrasse n'est pas autorisé pour des raisons de sécurité incendie. Les 7 appartements de la résidence disposent en contrepartie d'une cuisine entièrement équipée pour préparer des grillades en intérieur, par exemple au four ou à la poêle."

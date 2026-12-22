@@ -13,7 +13,6 @@ keywords:
   - manger poisson stora
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage de sable avec parasols et mer bleue vues du ciel, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où manger du poisson frais à Stora ?"
     a: "Directement sur le front de quai du port de Stora, à environ 30 minutes de route de Filfila. Les restaurants y sont regroupés à quelques mètres des bateaux de pêche, ce qui aide à trouver un poisson du jour plutôt que stocké plusieurs jours."

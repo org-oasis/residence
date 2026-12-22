@@ -13,7 +13,6 @@ keywords:
   - esim algeria
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Which SIM card should you get for a stay in Skikda?"
     a: "Three options coexist: a local prepaid SIM card (Mobilis, Djezzy or Ooredoo) bought on arrival, an international eSIM installed before departure, or the accommodation's Wi-Fi as a backup. For a stay longer than a few days with frequent trips outside the apartment, a local SIM card remains the most affordable and most stable option over time."

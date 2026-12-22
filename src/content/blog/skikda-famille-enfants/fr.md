@@ -13,7 +13,6 @@ keywords:
   - skikda enfants
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle une bonne destination pour des vacances en famille ?"
     a: "Oui. Skikda combine des plages à pente douce, une saison de baignade longue (juin à novembre), un parc aquatique à Filfila et des hébergements meublés avec cuisine équipée, ce qui simplifie le rythme d'une famille avec enfants. Le quartier de Filfila, à 700 m de la mer, concentre l'essentiel des résidences pensées pour les séjours familiaux."

@@ -13,7 +13,6 @@ keywords:
   - loger près de la mer skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il mieux loger à Filfila ou à Stora pour des vacances à Skikda ?"
     a: "Pour un séjour balnéaire au quotidien, Filfila est nettement plus adapté : c'est un quartier résidentiel et touristique organisé autour de la plage, avec des hébergements situés à quelques centaines de mètres de la mer. Stora reste avant tout un port de pêche actif, intéressant pour une excursion d'une demi-journée, pas pour y baser tout un séjour."
@@ -67,7 +66,7 @@ faq:
 
 <h3>Les formats disponibles et leur capacité</h3>
 
-<p>À la Résidence Oasis, sept appartements répartis en quatre formats couvrent des besoins différents : le studio accueille jusqu'à 3 personnes, le F2 classique jusqu'à 4, le F2 avec jacuzzi privatif jusqu'à 4 également, et le F3 avec terrasse jusqu'à 8 personnes. Jusqu'à 2 personnes supplémentaires peuvent être ajoutées par logement, avec un supplément. Pour visualiser l'ensemble de l'offre, <a href="/fr/apartments">nos appartements en bord de mer</a> détaillent chaque format avec photos et équipements.</p>
+<p>À la Résidence Oasis, sept appartements répartis en quatre formats couvrent des besoins différents : le studio accueille jusqu'à 3 personnes, le F2 classique jusqu'à 4, le F2 avec jacuzzi privatif jusqu'à 4 également, et le F3 avec terrasse jusqu'à 8 personnes. Jusqu'à 2 personnes supplémentaires peuvent être ajoutées par logement, avec un supplément. Pour visualiser l'ensemble de l'offre, <a href="/fr/apartments">nos appartements à Filfila</a> détaillent chaque format avec photos et équipements.</p>
 
 <h3>Budget indicatif par format</h3>
 
@@ -130,6 +129,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Entre <strong>Stora et Filfila</strong>, il ne s'agit pas vraiment d'un choix exclusif mais d'une répartition des rôles : Filfila comme base de séjour à 700 m de la mer, Stora comme sortie ponctuelle pour son ambiance de port et ses restaurants de poisson. Les <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> conviennent bien aux groupes ou familles élargies qui veulent profiter de Filfila au quotidien tout en gardant la liberté d'organiser une journée à Stora. Pour toute question sur la disponibilité ou les modalités de réservation, la <a href="/fr/contact">page contact et plan d'accès</a> reste le point d'entrée le plus direct.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

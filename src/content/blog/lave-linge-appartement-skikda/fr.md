@@ -13,7 +13,6 @@ keywords:
   - séjour long lessive skikda
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les appartements de la Résidence Oasis disposent-ils tous d'un lave-linge ?"
     a: "Oui. Les 7 appartements de la résidence, du Studio Deluxe (3 personnes) au F3 avec terrasse (8 personnes), incluent un lave-linge dans l'équipement standard, au même titre que la cuisine équipée, la climatisation et le Wi-Fi. Aucun supplément n'est facturé pour son usage pendant le séjour."

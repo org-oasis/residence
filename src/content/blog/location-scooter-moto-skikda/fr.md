@@ -13,7 +13,6 @@ keywords:
   - alternative voiture skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, sur la côte de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer un scooter ou une moto à Skikda ?"
     a: "Aucun loueur n'a pu être confirmé fin 2026, ni sur les cartes en ligne ni dans les annuaires consultés. Des arrangements entre particuliers peuvent exister, mais sans contrat ni assurance claire ils sont à éviter."

@@ -1,9 +1,9 @@
 ---
-title: "Housekeeping and Linen During Your Stay at Oasis Residence"
+title: "Housekeeping and Linen During Your Stay at Résidence Oasis"
 description: "Sheets and towels provided on arrival, a washing machine in every apartment: what is included and what stays with the guest in Filfila, Skikda."
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
-  - q: "Is housekeeping provided during my stay at Oasis Residence?"
+  - q: "Is housekeeping provided during my stay at Résidence Oasis?"
     a: "A full clean is carried out before every arrival and after every departure. During the stay itself, day-to-day upkeep (dishes, trash, daily tidying) is the guest's responsibility, as with any independent furnished rental. Linen is not changed during the stay: every apartment has a washing machine."
   - q: "Are sheets and towels provided on arrival?"
     a: "Yes, a full set of bed linen and bath towels is provided in every apartment on arrival, at no extra charge. For the F2 with jacuzzi and sauna, extra towels can be provided on request."
@@ -17,7 +17,7 @@ faq:
     a: "Report it immediately on WhatsApp, with a photo if possible. A cleanliness issue found on arrival falls under the pre-arrival clean, so it is the residence's responsibility, and gets a quick response. That is different from normal wear on furniture or a stain from a previous stay that has already been dealt with."
 ---
 
-<p>Yes, <strong>housekeeping at Oasis Residence</strong> is handled before every arrival and after every departure. Sheets and towels are provided on arrival and are <strong>not changed during the stay</strong>. During the stay, day-to-day upkeep (dishes, trash) stays with the guest, as with any independent furnished rental, well equipped with a washing machine for free use in every apartment.</p>
+<p>Yes, <strong>housekeeping at Résidence Oasis</strong> is handled before every arrival and after every departure. Sheets and towels are provided on arrival and are <strong>not changed during the stay</strong>. During the stay, day-to-day upkeep (dishes, trash) stays with the guest, as with any independent furnished rental, well equipped with a washing machine for free use in every apartment.</p>
 
 <p>This question comes up often before booking a furnished apartment rather than a hotel room: who handles housekeeping, how often is linen changed, and what is left for the guest to manage during a week-long stay or longer in Filfila? The answer concretely shapes how a family or group of friends organises a stay, especially for a multi-week rental. This article details what is included on arrival, what happens with linen during the stay, the line between what the residence handles and what stays with the group, and best practices for enjoying a consistently comfortable apartment with no surprises.</p>
 
@@ -93,7 +93,7 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Hotel</th><th>Furnished rental (Oasis Residence)</th></tr>
+    <tr><th>Criterion</th><th>Hotel</th><th>Furnished rental (Résidence Oasis)</th></tr>
   </thead>
   <tbody>
     <tr><td>Housekeeping during the stay</td><td>Daily, by staff</td><td>Day-to-day upkeep by the guest</td></tr>
@@ -126,11 +126,11 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Housekeeping at Oasis Residence</strong> follows a simple principle: a full clean before arrival and after departure, sheets and towels provided on arrival and not changed during the stay, and day-to-day upkeep left to the guest during their occupancy, with a washing machine for free use in every apartment. This setup, standard for an independent furnished rental, guarantees real privacy throughout the stay. To compare units and their amenities before booking, <a href="/en/apartments">all residence accommodations</a> are detailed with their respective capacities, and <a href="/en/blog">more tips on the blog</a> cover the practical side of a stay, from arrival to departure.</p>
+<p><strong>Housekeeping at Résidence Oasis</strong> follows a simple principle: a full clean before arrival and after departure, sheets and towels provided on arrival and not changed during the stay, and day-to-day upkeep left to the guest during their occupancy, with a washing machine for free use in every apartment. This setup, standard for an independent furnished rental, guarantees real privacy throughout the stay. To compare units and their amenities before booking, <a href="/en/apartments">all residence accommodations</a> are detailed with their respective capacities, and <a href="/en/blog">more tips on the blog</a> cover the practical side of a stay, from arrival to departure.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Is housekeeping provided during my stay at Oasis Residence?</h3>
+<h3 class="p1">Is housekeeping provided during my stay at Résidence Oasis?</h3>
 <p class="p2">A full clean is carried out before every arrival and after every departure. During the stay, <strong>day-to-day upkeep</strong> (dishes, trash, tidying) stays with the guest. Linen is not changed during the stay: every apartment has a washing machine.</p>
 
 <h3 class="p1">Are sheets and towels provided on arrival?</h3>

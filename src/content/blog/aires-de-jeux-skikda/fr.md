@@ -13,7 +13,6 @@ keywords:
   - parc aquatique filfila
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il de vraies aires de jeux équipées à Skikda ?"
     a: "L'offre d'aires de jeux équipées (toboggans, structures fixes) reste limitée et inégalement répartie dans la wilaya de Skikda. La plage constitue de fait le principal espace de jeu pour les enfants, complétée par les bassins et toboggans du Marina d'Or Water Park de Filfila, qui joue un rôle proche d'une aire de jeux couverte et encadrée."

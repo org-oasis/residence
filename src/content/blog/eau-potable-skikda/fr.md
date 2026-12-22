@@ -13,7 +13,6 @@ keywords:
   - qualité eau algérie
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "L'eau du robinet est-elle potable à Skikda ?"
     a: "L'eau du réseau public à Skikda est traitée et distribuée selon les normes sanitaires algériennes en vigueur, comme partout dans le pays. Par prudence, notamment pour un séjour touristique court, la plupart des voyageurs et une large partie des habitants privilégient l'eau en bouteille pour la boisson directe, tout en utilisant l'eau du robinet sans problème pour se laver ou cuisiner."

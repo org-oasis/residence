@@ -13,7 +13,6 @@ keywords:
   - nature walk filfila
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you go hiking in the Filfila massif?"
     a: "Yes, outside the closure period. The wooded massif bordering the Filfila coastline offers several walking options, between coastal trails and more forested tracks, just minutes from the residence, 700 m from the sea. In 2026 a decree banned all presence in forests from 1 May to the end of October because of the fire risk: check the current rule with the town hall or the gendarmerie before setting out."
@@ -118,7 +117,7 @@ faq:
 
 <h2>Where to stay in Filfila to enjoy the massif and the beach</h2>
 
-<p>Résidence Oasis sits 700 m from the sea, in the heart of the Jeanne d'Arc neighborhood, minutes from the access points to the wooded Filfila massif. <a href="/en/apartments">Our beachfront apartments</a> cover different group sizes, practical both for a couple on a nature getaway and for a family alternating hiking with beach days.</p>
+<p>Résidence Oasis sits 700 m from the sea, in the heart of the Jeanne d'Arc neighborhood, minutes from the access points to the wooded Filfila massif. <a href="/en/apartments">Our apartments in Filfila</a> cover different group sizes, practical both for a couple on a nature getaway and for a family alternating hiking with beach days.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no security deposit required. The <a href="/en/contact">contact page and directions</a> lets you ask about access to the massif before booking.</p>
 

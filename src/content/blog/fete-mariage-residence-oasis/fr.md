@@ -13,7 +13,6 @@ keywords:
   - location appartement cérémonie skikda
 heroImage: "/assets/7-F3/02.avif"
 heroAlt: "Salon du F3 de la Résidence Oasis à Filfila, avec banquettes et porte-fenêtre"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser une fête de mariage à la Résidence Oasis ?"
     a: "Seulement avec l'accord préalable du propriétaire. Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés. La demande se fait par téléphone, WhatsApp ou Telegram, avant tout paiement. La règle générale figure dans le règlement intérieur."

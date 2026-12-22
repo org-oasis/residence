@@ -13,7 +13,6 @@ keywords:
   - pharmacie skikda vacances
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles précautions sanitaires prendre à Skikda en été ?"
     a: "Les précautions principales concernent la chaleur (hydratation, protection solaire, horaires d'activité), l'eau et l'alimentation (privilégier l'eau en bouteille par prudence, choisir des établissements fréquentés), et la baignade (choisir une plage autorisée, rester près d'un poste de secours et respecter les drapeaux). Une petite trousse à pharmacie de base complète ces réflexes simples."
@@ -119,7 +118,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Les <strong>précautions sanitaires à Skikda en été</strong> restent celles de bon sens applicables à toute destination méditerranéenne chaude : hydratation, protection solaire, prudence sur l'eau et l'alimentation, baignade sur les plages autorisées, près d'un poste de secours, et une petite trousse à pharmacie de base. Aucune démarche sanitaire lourde n'est requise pour un séjour touristique standard, ce qui rend Skikda accessible à la plupart des profils de voyageurs, familles avec enfants comprises. Pour préparer la suite du séjour, <a href="/fr/apartments">nos appartements en bord de mer</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent la sécurité générale, le budget et les activités locales.</p>
+<p>Les <strong>précautions sanitaires à Skikda en été</strong> restent celles de bon sens applicables à toute destination méditerranéenne chaude : hydratation, protection solaire, prudence sur l'eau et l'alimentation, baignade sur les plages autorisées, près d'un poste de secours, et une petite trousse à pharmacie de base. Aucune démarche sanitaire lourde n'est requise pour un séjour touristique standard, ce qui rend Skikda accessible à la plupart des profils de voyageurs, familles avec enfants comprises. Pour préparer la suite du séjour, <a href="/fr/apartments">nos appartements à Filfila</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent la sécurité générale, le budget et les activités locales.</p>
 
 <h2 class="p3">FAQ</h2>
 

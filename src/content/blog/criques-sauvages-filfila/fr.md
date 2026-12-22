@@ -13,7 +13,6 @@ keywords:
   - plage sauvage skikda
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable et mer agitée devant des montagnes boisées"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la plage sauvage la plus proche de Filfila ?"
     a: "Oued Saboune, à 15 km à l'est de la résidence. La route est très sinueuse. La baignade y figurait parmi les interdictions de 2023 : c'est d'abord un lieu de promenade et de point de vue."

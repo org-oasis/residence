@@ -13,7 +13,6 @@ keywords:
   - photo lever soleil mer algérie
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, une côte tournée vers le nord"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Le soleil se lève-t-il sur la mer à Filfila ?"
     a: "Oui, mais seulement de fin mai à fin juillet. La plage fait face au nord et le soleil se lève alors au nord-est. Le reste de l'année, il sort de derrière le massif de Filfila ou du côté des terres."
@@ -113,6 +112,8 @@ faq:
 <h2>Organiser le séjour</h2>
 
 <p>La période la plus simple reste juin : soleil au-dessus de la mer, eau qui se réchauffe et nuits courtes mais douces. La Résidence Oasis propose des <a href="/fr/apartments">studios, F2 et F3</a>, avec une remise de 10 % à partir de 7 nuits. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

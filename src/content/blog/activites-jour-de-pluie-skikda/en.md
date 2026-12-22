@@ -13,7 +13,6 @@ keywords:
   - indoor outing skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What to do in Skikda on a rainy day?"
     a: "Several options have nothing to do with the beach: the Skikda museum for regional heritage, the historic mosques downtown, the covered souks and markets for local atmosphere, and restaurants and cafés for a warm break. Skikda, 20 km from Filfila, stays accessible in 25 to 30 minutes by road even in wet weather, which leaves plenty to fill a full day."

@@ -1,9 +1,9 @@
 ---
 title: "How to Arrange Childcare While Staying in Filfila?"
-description: "No babysitting service at Oasis Residence: which apartment to pick, baby gear and practical solutions for a family stay in Filfila."
+description: "No babysitting service at Résidence Oasis: which apartment to pick, baby gear and practical solutions for a family stay in Filfila."
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
-  - q: "Is there a childcare service at Oasis Residence?"
+  - q: "Is there a childcare service at Résidence Oasis?"
     a: "No, the residence does not offer a formal babysitting service on site. However, several practical solutions make it possible to organise a stress-free family stay: choosing the right apartment, renting baby gear on request, and booking several units for the extended family."
   - q: "Which apartment is best for easily supervising young children?"
     a: "The F3 with private terrace offers the most space for keeping an eye on young children, with a spacious living area and a private outdoor space. No unit is step-free: with a stroller or a toddler learning to walk, the Studio Deluxe or the first-floor F2 units limit the climb to a single floor."
@@ -17,11 +17,11 @@ faq:
     a: "Nearby playgrounds, free outdoor activities and the beach itself generally keep children busy for several hours. These short outings let parents take turns resting without calling on formal outside childcare."
 ---
 
-<p><strong>Oasis Residence</strong> does not offer a formal childcare or babysitting service on site. For a family stay in Filfila, organisation therefore relies on three practical levers: choosing the right apartment among the 7 units available, renting baby gear on request, and, where useful, booking several units so the extended family can naturally take turns.</p>
+<p><strong>Résidence Oasis</strong> does not offer a formal childcare or babysitting service on site. For a family stay in Filfila, organisation therefore relies on three practical levers: choosing the right apartment among the 7 units available, renting baby gear on request, and, where useful, booking several units so the extended family can naturally take turns.</p>
 
 <p>For parents travelling with young children, the absence of an on-site childcare service can seem daunting at first glance. In practice, good preparation ahead of time is usually enough to organise a stress-free stay: a suitable apartment format, gear checked before arrival, nearby activities to occupy the children, and, where relevant, several units booked together so grandparents or other relatives can step in. This article covers these options one by one to prepare a family stay with no unwelcome surprises.</p>
 
-<h2>Is there a childcare service at Oasis Residence?</h2>
+<h2>Is there a childcare service at Résidence Oasis?</h2>
 
 <p>No. No <strong>babysitting</strong> or childcare service is offered directly by the residence. This is worth clarifying before booking for families counting on occasional evening childcare: there is no in-house offer equivalent to a hotel's kids club or nursery service.</p>
 
@@ -81,17 +81,17 @@ faq:
   <li>Underestimating the value of booking several units for the extended family rather than one large format</li>
 </ul>
 
-<h2>Booking a family stay at Oasis Residence</h2>
+<h2>Booking a family stay at Résidence Oasis</h2>
 
 <p>Booking is done directly via WhatsApp, specifying the dates, the number of children and any baby gear needs. A one-night deposit via CCP transfer confirms the booking, with the balance settled on arrival in dinars or euros, with no deposit required. The base rate for the F3 starts at €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DA per night off-season, with a 10% discount from 7 nights, which remains relevant for an extended family stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover the full range of group sizes.</p>
 
 <h2>Conclusion</h2>
 
-<p>With no on-site childcare service, a family stay at <strong>Oasis Residence</strong> is mostly prepared in advance: choosing the right apartment based on children's ages, checking available baby gear, and, where useful, booking several units so the extended family can naturally take turns. To view the different formats available, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> round out the preparation of a family stay in Filfila.</p>
+<p>With no on-site childcare service, a family stay at <strong>Résidence Oasis</strong> is mostly prepared in advance: choosing the right apartment based on children's ages, checking available baby gear, and, where useful, booking several units so the extended family can naturally take turns. To view the different formats available, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> round out the preparation of a family stay in Filfila.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Is there a childcare service at Oasis Residence?</h3>
+<h3 class="p1">Is there a childcare service at Résidence Oasis?</h3>
 <p class="p2">No, the residence does not offer a formal <strong>babysitting</strong> service on site. Several practical solutions still make it possible to organise a stress-free family stay: choosing the apartment, baby gear on request, and booking several units.</p>
 
 <h3 class="p1">Which apartment is best for easily supervising young children?</h3>

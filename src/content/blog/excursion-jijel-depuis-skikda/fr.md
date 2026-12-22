@@ -13,7 +13,6 @@ keywords:
   - jijel skikda route
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne d'un complexe touristique et de la route du front de mer, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment organiser une excursion à Jijel depuis Skikda ?"
     a: "En voiture, par la RN43, à l'intérieur des terres, par Tamalous et El Milia : environ 160 km et 2 heures 30 depuis Filfila. Aucune ligne de transport en commun directe et régulière ne relie Filfila à Jijel, ce qui rend un véhicule personnel ou loué indispensable pour organiser la sortie sans dépendre d'horaires de bus ou de correspondances."
@@ -106,7 +105,7 @@ faq:
 
 <h2>Organiser le départ depuis la Résidence Oasis</h2>
 
-<p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, un départ matinal vers Jijel profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour, même tard le soir ou le lendemain en cas de nuit sur place. Pour toute question pratique sur la route, la location de voiture ou les horaires recommandés selon la saison, l'équipe reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>Depuis <a href="/fr/apartments">nos appartements</a> à Filfila, un départ matinal vers Jijel profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour, même tard le soir ou le lendemain en cas de nuit sur place. Pour toute question pratique sur la route, la location de voiture ou les horaires recommandés selon la saison, l'équipe reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
 <p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ à Filfila, entre plages et route vers l'ouest de la wilaya.</p>
 

@@ -13,7 +13,6 @@ keywords:
   - météo skikda octobre
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel temps fait-il à Skikda en automne ?"
     a: "L'automne à Skikda reste doux, dans le prolongement de l'été : octobre garde des journées chaudes et ensoleillées, novembre installe une transition plus fraîche avec des pluies plus fréquentes. Le climat méditerranéen local évite les chutes brutales de température que connaissent des régions plus continentales à la même période."

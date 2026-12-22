@@ -13,7 +13,6 @@ keywords:
   - vacances d'été skikda
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage de Filfila avec ses parasols, vue du ciel pendant la saison d'été"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quand sont les vacances scolaires 2026-2027 en Algérie ?"
     a: "Du 27 octobre au 2 novembre 2026, du 17 décembre au soir au 3 janvier 2027 et du 18 mars au soir au 4 avril 2027. Le ministère peut modifier ces dates."

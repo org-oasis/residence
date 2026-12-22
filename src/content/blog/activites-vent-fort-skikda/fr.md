@@ -13,7 +13,6 @@ keywords:
   - alternative plage skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda quand le vent souffle fort ?"
     a: "Plusieurs options ne dépendent pas d'une mer calme : le musée de Skikda, les mosquées historiques et les souks du centre-ville pour une sortie culturelle, ou, hors saison des incendies, une randonnée dans la forêt de Filfila, mieux protégée du vent que le littoral. Skikda se trouve à 20 km de Filfila, soit environ 25 à 30 minutes de route, ce qui permet de basculer facilement vers ces alternatives dès que la mer se lève."
@@ -108,7 +107,7 @@ faq:
 
 <h2>Où loger pour s'adapter facilement à la météo marine</h2>
 
-<p>Loger à Filfila, à seulement 700 m de la mer, permet de vérifier l'état de la mer d'un simple coup d'œil avant de décider du programme du jour, sans dépendre d'une prévision météo générale peu précise à l'échelle locale. Les appartements de la Résidence Oasis disposent d'une cuisine équipée, d'un Wi-Fi stable et d'une climatisation, de quoi profiter d'une pause tranquille avant de repartir en excursion dès que le vent retombe. <a href="/fr/apartments">Nos appartements en bord de mer</a> couvrent différentes tailles de groupe, du studio jusqu'au F3 avec terrasse pour une famille élargie.</p>
+<p>Loger à Filfila, à seulement 700 m de la mer, permet de vérifier l'état de la mer d'un simple coup d'œil avant de décider du programme du jour, sans dépendre d'une prévision météo générale peu précise à l'échelle locale. Les appartements de la Résidence Oasis disposent d'une cuisine équipée, d'un Wi-Fi stable et d'une climatisation, de quoi profiter d'une pause tranquille avant de repartir en excursion dès que le vent retombe. <a href="/fr/apartments">Nos appartements à Filfila</a> couvrent différentes tailles de groupe, du studio jusqu'au F3 avec terrasse pour une famille élargie.</p>
 
 <h2>Conclusion</h2>
 

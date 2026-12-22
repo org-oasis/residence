@@ -13,7 +13,6 @@ keywords:
   - application traduction algérie
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage et parasols vus de haut au coucher du soleil, un lieu à enregistrer sur une carte hors ligne"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles applications installer avant un séjour à Skikda ?"
     a: "Quatre suffisent : une carte hors ligne, un traducteur avec l'arabe téléchargé, WhatsApp ou Telegram et un convertisseur de devises. Le téléchargement se fait avant le départ, en Wi-Fi."

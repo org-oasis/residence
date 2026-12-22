@@ -13,7 +13,6 @@ keywords:
   - artisanat skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où faire du shopping à Skikda ?"
     a: "L'essentiel de l'offre shopping se concentre dans le centre-ville de Skikda, à environ 20 km de Filfila, le long de rues commerçantes héritées de la période coloniale. On y trouve du textile, des chaussures, de l'électroménager léger et quelques boutiques d'artisanat. Filfila ne dispose que de commerces de proximité pour les besoins courants du quotidien."

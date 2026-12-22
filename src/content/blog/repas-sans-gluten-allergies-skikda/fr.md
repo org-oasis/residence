@@ -13,7 +13,6 @@ keywords:
   - manger sans gluten algérie
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage et parasols vus de haut au coucher du soleil, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Trouve-t-on des restaurants sans gluten à Skikda ?"
     a: "Les menus affichant une certification sans gluten officielle restent rares à Skikda. En revanche, de nombreux plats traditionnels (grillades, poisson, salades sans sauce) sont naturellement sans gluten s'ils sont demandés sans pain ni panure. Préciser l'allergie ou l'intolérance directement en salle, en évitant les plats à base de semoule ou de pâte, reste la méthode la plus fiable."

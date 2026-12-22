@@ -1,141 +1,118 @@
 ---
 title: "Power Cuts in Skikda: Should You Worry?"
-description: "Power cuts in Skikda and Filfila: how often they really happen, higher-risk periods, impact on an apartment stay and the right reflexes."
+description: "A power cut during a stay in Skikda: what stops working in the apartment, how long the fridge keeps food safe and what to prepare."
 heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Are power cuts frequent in Skikda?"
-    a: "No, they remain generally rare on Algeria's national grid. Brief, occasional cuts can happen, more often during the summer heat peaks of July and August when air conditioning puts heavy demand on the grid, or during a storm in autumn or winter. This is not a defining constraint for a stay in Filfila."
-  - q: "What is the impact of a power cut on an air-conditioned apartment?"
-    a: "Air conditioning and electrical appliances stop for the duration of the cut, usually from a few minutes to under an hour. The fridge and freezer keep their cold for several hours if kept closed, which limits any risk to food during a brief cut."
-  - q: "What should I actually do during a power cut?"
-    a: "Stay calm, limit opening the fridge and freezer, and wait: the vast majority of cuts resolve quickly with no action needed. If the cut lasts unusually long, a message to the team on WhatsApp helps check whether it's a localised issue or a wider outage in the neighbourhood."
-  - q: "Does the Wi-Fi still work during a power cut?"
-    a: "No, the router shuts down with the rest of the electrical installation and Wi-Fi comes back automatically once power is restored, with no action needed. Keeping a mobile data connection as backup is good practice for a remote-work stay or if urgent communication is needed."
-  - q: "Are power cuts more frequent in summer than in winter in Filfila?"
-    a: "Summer concentrates heavier electrical demand because of air conditioning, which can occasionally strain the grid during heatwave peaks. In winter, cuts tend to relate to weather (strong wind, storms) rather than demand. Either way, these are isolated incidents, not a recurring problem."
-  - q: "Should I bring any specific equipment before coming to Skikda?"
-    a: "For a standard stay, no special equipment is needed. A flashlight or a phone's torch function is enough for the rare evening power cut. For a stay involving a medical device sensitive to power supply, it is recommended to flag this need to the team on WhatsApp before booking so it can be anticipated."
+    a: "We have no reliable figures to answer that. Demand rises during heat waves, and a storm can affect the lines. Bring a torch and a power bank."
+  - q: "How long does the fridge keep food safe?"
+    a: "A closed fridge keeps food safe for up to 4 hours. A full freezer holds for about 48 hours, and 24 hours if it is half full."
+  - q: "What should I do during a power cut?"
+    a: "See whether the district is affected. If your apartment is the only one, switch the appliances off and contact the owner by phone, WhatsApp or Telegram. Keep the fridge closed."
+  - q: "Does the Wi-Fi work during a power cut?"
+    a: "No, the router stops with the power. A SIM card with data lets you stay reachable."
+  - q: "What if I depend on a medical device?"
+    a: "Talk to the owner before you book and ask your doctor for a backup solution. Do not count on a generator at the residence."
 ---
 
-<p>No, <strong>power cuts in Skikda</strong> are not a cause for concern for a stay in Filfila: they remain rare on Algeria's national grid, occasional, and usually resolved in under an hour. Summer heat peaks in July-August and strong wind or storm episodes in autumn-winter are the two periods where a brief cut is most likely, without this ever calling into question the comfort of a stay in the <strong>7 apartments</strong> of Oasis Residence.</p>
+<p>A <strong>power cut in Skikda</strong> is possible, as anywhere, and we have no reliable figures on how often they happen. Just be prepared: a torch, a charged power bank and a SIM card with data. Keep the fridge closed. If you depend on a medical device, talk to the owner before you book.</p>
 
-<p>The question naturally comes up for travellers planning a stay in an air-conditioned apartment, especially in peak summer, or for those planning remote work who depend on a stable connection. This article details what is actually known about the reliability of Skikda's electrical grid, what a power cut concretely means for a fully equipped apartment (air conditioning, fridge, Wi-Fi), the periods where a little extra vigilance is useful, and the right reflexes to adopt if it happens.</p>
+<p>This article explains what stops working in an apartment, what to do and when it is better to plan ahead of the stay.</p>
 
-<h2>The electrical grid in Skikda: what to know</h2>
+<h2>The electricity grid</h2>
 
-<p>As in most coastal Algerian wilayas, Skikda's electrical grid runs normally year-round, on standard 220V current, compatible with European appliances with a plug adapter if needed. Extended or recurring power cuts are not a characteristic feature of the region: as elsewhere, they are occasional incidents tied to weather or demand peaks.</p>
+<p>Electricity is distributed by Sonelgaz, the public operator. For sockets and voltage, read the article about <a href="/en/blog/adaptateur-prise-electrique-algerie">electrical sockets in Algeria</a>.</p>
 
-<h3>The two periods when a cut is slightly more likely</h3>
+<h3>When demand is high</h3>
 
-<p>Two moments of the year account for nearly all reported incidents, without either one representing a major constraint for planning a stay.</p>
+<p>Air conditioning pushes consumption up during heat waves. In July 2026 the Algiers branch of Sonelgaz-Distribution asked its customers to use less, above all between 2 pm and 6 pm. A storm or a strong wind can also affect the lines. Here is what stops working in an apartment:</p>
 
 <table>
   <thead>
-    <tr><th>Period</th><th>Likely cause</th><th>Typical duration</th></tr>
+    <tr><th>Equipment</th><th>Without power</th><th>What to do</th></tr>
   </thead>
   <tbody>
-    <tr><td>July - August</td><td>Demand peak (widespread air conditioning use)</td><td>A few minutes to under an hour</td></tr>
-    <tr><td>Autumn - winter</td><td>Strong wind, storm, heavy rain</td><td>Variable, usually brief</td></tr>
-    <tr><td>Rest of the year</td><td>Isolated incident, rare</td><td>Occasional</td></tr>
+    <tr><td>Air conditioning</td><td>Stops</td><td>Close the shutters on the sunny side, let air in during the evening</td></tr>
+    <tr><td>Fridge and freezer</td><td>Stay cold for a limited time</td><td>Do not open them</td></tr>
+    <tr><td>Wi-Fi</td><td>Stops with the router</td><td>Use your phone's data</td></tr>
+    <tr><td>Electric shutters of the F3</td><td>Stay where they are</td><td>Wait for the power to return</td></tr>
+    <tr><td>Jacuzzi and sauna of F2 no. 3</td><td>Stop</td><td>Get out and wait</td></tr>
   </tbody>
 </table>
 
-<h2>The real impact of a power cut on an apartment in Filfila</h2>
+<h2>In the apartment, point by point</h2>
 
-<p>In a fully equipped apartment like those at Oasis Residence, a power cut temporarily stops air conditioning, lighting, Wi-Fi and kitchen appliances. The real impact stays limited as long as the cut does not drag on for several hours, which is rarely the case.</p>
+<p>The seven apartments have air conditioning, Wi-Fi, a fridge, a freezer, an oven and a washing machine. The residence has no lift, so a power cut traps nobody between two floors, but you need a torch for the stairs.</p>
 
-<h3>Air conditioning and thermal comfort</h3>
+<h3>The heat</h3>
 
-<p>In peak summer, the temporary stop of air conditioning is felt most in the full heat of the afternoon. Opening the shutters to create a draft, favouring the shade of the balcony or terrace depending on the unit, or simply waiting on the <a href="/en/blog/f3-terrasse-privative-skikda">private terrace</a> where the air is cooler than indoors, make it easy to get through a brief cut without real discomfort.</p>
+<p>Close the shutters on the sunny side, drink water and open the windows when the evening air is cooler. The <a href="/en/apartments/f3-terrasse-7">F3</a> has a private terrace, useful at nightfall. Watch over young children and older people.</p>
 
-<h3>Fridge and freezer</h3>
+<h3>The fridge and the freezer</h3>
 
-<p>Every apartment has a fridge and a freezer included in the amenities. Kept closed, these appliances hold their cold for several hours, which protects food during a short cut. Limiting repeated opening during the incident is the only useful reflex.</p>
+<p>According to the official United States food safety guide, a closed fridge keeps food safe for up to <strong>4 hours</strong>. A full freezer holds for about 48 hours, and 24 hours if it is half full. After 4 hours, throw away the meat, fish, eggs and leftovers that were in the fridge.</p>
 
 <h3>Wi-Fi and remote work</h3>
 
-<p>The router shuts down with the rest of the installation and restarts automatically once power is back, with no action needed. For a remote-work stay or any communication considered urgent, a local SIM card with mobile data remains a good backup, independent of the apartment's power supply.</p>
+<p>The router stops with the power. For a call at a fixed time, keep your computer charged and a SIM card with data. The article about the <a href="/en/blog/wifi-haut-debit-location-skikda">residence's Wi-Fi</a> covers the other points to plan.</p>
 
-<h3>Cooking during a power cut</h3>
+<h3>Cooking</h3>
 
-<p>The hob and oven, included in each apartment's fitted kitchen, run on electricity. A power cut therefore temporarily stops cooking, which rarely matters given how brief incidents usually are. For a meal already underway, it is best to simply wait rather than look for a workaround, since the interruption rarely exceeds a few dozen minutes.</p>
+<p>Ask the owner whether the hob in your apartment works without power. An extractor hood stops with the electricity, so open a window if you cook. Never use the hob or the oven to heat the room.</p>
 
-<h2>Who manages electricity distribution in Skikda</h2>
+<h2>Finding out where the cut comes from</h2>
 
-<p>As in the rest of the country, electricity distribution in the Skikda wilaya falls under Sonelgaz, the national public operator in charge of producing and distributing electricity and gas. A cut affecting an entire neighbourhood in Filfila, rather than a single apartment, therefore falls under the general grid rather than a local fault in the unit's wiring. This distinction helps explain why an occasional cut generally reflects nothing abnormal on the accommodation side: it simply follows the ups and downs of the national grid, common to the whole region.</p>
+<p>See whether the neighbours and the street have light. If the whole district is dark, the fault comes from the grid. If your apartment is the only one affected, switch the appliances off and call the owner.</p>
 
-<h3>Filfila's coastal area: a grid comparable to the rest of the wilaya</h3>
+<h3>Whom to call</h3>
 
-<p>Filfila, about 20 km from downtown Skikda, is served by the same distribution network as the rest of the urban area. No local feature makes the area more exposed to cuts than central Skikda or neighbouring towns: any incidents follow the same seasonal pattern, tied to summer electrical demand or bad weather, rather than any coastal-specific weakness.</p>
+<p>The owner answers by <a href="/en/contact">phone, WhatsApp or Telegram</a>. The residence has no reception desk and no team on site day and night. In case of danger, call civil protection on 14 or 1021.</p>
 
-<h2>What to do in case of a power cut during the stay</h2>
+<h2>What to do during the cut</h2>
 
-<p>Most power cuts resolve on their own, with no action needed from the guest. A few simple reflexes make it easy to get through the incident without stress, especially if the cut happens in the evening.</p>
-
-<ul>
-  <li>Wait a few minutes: the vast majority of cuts are brief</li>
-  <li>Limit opening the fridge and freezer during the incident</li>
-  <li>Use the phone's torch function or a flashlight if the cut happens after dark</li>
-  <li>Avoid switching all appliances back on at once once power returns, to limit the surge on the wiring</li>
-  <li>Contact the team on WhatsApp if the cut lasts unusually long, to find out whether it's a localised or a wider neighbourhood outage</li>
-</ul>
-
-<h3>When to actually worry</h3>
-
-<p>A cut lasting several hours remains rare but possible, especially during a significant weather episode in autumn or winter. In that specific case, reporting it to the residence's team helps distinguish a neighbourhood incident, which depends on the national grid, from a problem localised to the apartment, which falls under day-to-day maintenance.</p>
-
-<h2>Comparison with other aspects of stay safety</h2>
-
-<p>Power cuts remain a minor topic compared to other points of vigilance already well covered for a stay in Skikda: <a href="/en/blog/securite-skikda-vacances">general safety during the holidays</a>, <a href="/en/blog/numeros-urgence-skikda">emergency numbers to know</a> or <a href="/en/blog/precautions-sanitaires-skikda-ete">health precautions in summer</a>. Electricity is not among the priority concerns of travellers who have already stayed in the wilaya.</p>
-
-<table>
-  <thead>
-    <tr><th>Topic of vigilance</th><th>Real frequency in Skikda</th><th>Recommended concern level</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Power cut</td><td>Rare, occasional</td><td>Low</td></tr>
-    <tr><td>Summer heat</td><td>Expected every summer</td><td>Moderate, simple precautions</td></tr>
-    <tr><td>Jellyfish at sea</td><td>Variable by season</td><td>Moderate, local awareness</td></tr>
-    <tr><td>General safety</td><td>Low</td><td>Standard, as with any destination</td></tr>
-  </tbody>
-</table>
-
-<h2>Special cases needing extra attention</h2>
-
-<p>For a standard stay, no special precaution is needed beyond the common-sense reflexes already covered. Some situations are worth anticipating directly with the residence's team before booking.</p>
+<p>Start with these five steps:</p>
 
 <ul>
-  <li>A medical device requiring continuous power (oxygen, refrigeration of sensitive medication)</li>
-  <li>A remote-work stay with a fixed-time obligation to stay connected (a scheduled video call)</li>
-  <li>A young child or an elderly person for whom the temporary stop of air conditioning in full heatwave calls for extra care</li>
+  <li>Use a torch rather than a candle</li>
+  <li>Leave the fridge and freezer closed, and note the time</li>
+  <li>Switch off the air conditioning, the oven and the hob</li>
+  <li>Keep your phone battery for the calls that matter</li>
+  <li>When the power returns, switch appliances on one by one</li>
 </ul>
 
-<p>In these cases, flagging the need on WhatsApp before booking lets the team take it into account and advise on the best way to organise the stay.</p>
+<h3>If the cut lasts</h3>
 
-<h2>Why this should not put off a booking</h2>
+<p>After a few hours, sort through the fridge and look for a cool place. Keep the <a href="/en/blog/numeros-urgence-skikda">emergency numbers in Skikda</a> on paper, in case your phone runs out of battery.</p>
 
-<p>Over the course of a multi-day or multi-week stay, the real risk of being affected by an extended power cut in Filfila stays very low. Most travellers experience no such incident during their stay, and those who do generally describe it as brief and with no real impact on their holiday.</p>
+<h2>What to plan before you book</h2>
+
+<p>Some situations need a real backup. Do not count on a generator: ask the owner before you pay anything in advance.</p>
+
+<ul>
+  <li>A medical device that must stay plugged in: also ask your doctor and the supplier about a backup battery</li>
+  <li>A medicine that must stay cold: bring an insulated pouch</li>
+  <li>Remote work with meetings at fixed times: have a mobile connection ready</li>
+</ul>
+
+<p>In summer, the <a href="/en/blog/precautions-sanitaires-skikda-ete">health precautions in Skikda</a> also apply without air conditioning.</p>
 
 <h2>Conclusion</h2>
 
-<p><strong>Power cuts in Skikda</strong> remain a non-issue for the vast majority of stays: rare, brief and with no real impact on the comfort of a fully equipped apartment like those at Oasis Residence. Summer heat peaks and significant autumn-winter weather episodes account for the few incidents observed, without ever being a defining constraint. For any practical question before booking, <a href="/en/contact">WhatsApp, Telegram and phone</a> give a direct answer, and <a href="/en/apartments">all residence accommodations</a> detail the amenities included in each unit.</p>
+<p>We cannot promise a stay without a <strong>power cut in Skikda</strong>. A torch, a power bank and a fridge kept closed cover the essentials for a short cut. The <a href="/en/apartments">equipment of each apartment</a> is described on its page.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Are power cuts frequent in Skikda?</h3>
-<p class="p2">No, they remain <strong>generally rare</strong> on Algeria's national grid. Brief cuts can happen during heat peaks or a storm, without being a constraint for a stay in Filfila.</p>
+<p class="p2">We have <strong>no reliable figures</strong> to answer that. Demand rises during heat waves, and a storm can affect the lines. Bring a torch and a power bank.</p>
 
-<h3 class="p1">What is the impact of a power cut on an air-conditioned apartment?</h3>
-<p class="p2">Air conditioning stops for the duration of the cut, <strong>usually a few minutes to under an hour</strong>. The fridge and freezer keep their cold for several hours if kept closed.</p>
+<h3 class="p1">How long does the fridge keep food safe?</h3>
+<p class="p2">A closed fridge keeps food safe for up to <strong>4 hours</strong>. A full freezer holds for about 48 hours, and 24 hours if it is half full.</p>
 
-<h3 class="p1">What should I actually do during a power cut?</h3>
-<p class="p2">Wait, limit opening the fridge, and contact the team on <a href="/en/contact">WhatsApp, Telegram and phone</a> if the cut lasts unusually long.</p>
+<h3 class="p1">What should I do during a power cut?</h3>
+<p class="p2">See whether the district is affected. If your apartment is the only one, switch the appliances off and contact the owner by <a href="/en/contact">phone, WhatsApp or Telegram</a>. Keep the fridge closed.</p>
 
-<h3 class="p1">Does the Wi-Fi still work during a power cut?</h3>
-<p class="p2">No, the router shuts down with the installation and <strong>restarts automatically</strong> once power returns. A mobile data connection is a good backup for a remote-work stay.</p>
+<h3 class="p1">Does the Wi-Fi work during a power cut?</h3>
+<p class="p2">No, the <strong>router stops</strong> with the power. A SIM card with data lets you stay reachable.</p>
 
-<h3 class="p1">Are power cuts more frequent in summer than in winter in Filfila?</h3>
-<p class="p2">Summer concentrates <strong>heavier electrical demand</strong> because of air conditioning; in winter, rare cuts tend to relate to weather. Either way, these are isolated incidents, see <a href="/en/blog/securite-skikda-vacances">general safety during the holidays</a>.</p>
-
-<h3 class="p1">Should I bring any specific equipment before coming to Skikda?</h3>
-<p class="p2">For a standard stay, no special equipment is needed. For a <strong>medical device sensitive</strong> to power supply, flag the need to the team on WhatsApp before booking.</p>
+<h3 class="p1">What if I depend on a medical device?</h3>
+<p class="p2">Talk to the owner <strong>before you book</strong> and ask your doctor for a backup solution. Do not count on a generator at the residence.</p>

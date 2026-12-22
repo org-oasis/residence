@@ -13,7 +13,6 @@ keywords:
   - algeria travel gifts
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Beach and parasols seen from above at sunset, Skikda province"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What are the best souvenirs to bring back from Skikda?"
     a: "Three categories stand out: food products (oriental pastries, olive oil, honey, spices), local crafts (pottery, weaving, basketry) and sea-related items (olive-oil soap, processed fishing products). Traditional pastries like makroud or baklawa remain the most popular souvenir because they keep for several days and directly evoke a stay in Algeria."

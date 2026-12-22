@@ -13,7 +13,6 @@ keywords:
   - what to eat in skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What are Skikda's culinary specialties?"
     a: "Seafood cuisine leads the way, with fresh fish and shellfish at the forefront, complemented by the great classics of Algerian cooking: chorba frik, couscous, chakhchoukha and mhadjeb. Oriental pastries such as baklawa or makroud traditionally close the meal."

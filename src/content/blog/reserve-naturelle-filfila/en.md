@@ -13,7 +13,6 @@ keywords:
   - ecotourism skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, with hills in the background"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Is there a nature reserve in Filfila?"
     a: "No official reserve of that name could be confirmed: no text granting that status was found. Filfila has wooded hills and a recreational forest at Oued Saboune, which is not the same status."
@@ -26,7 +25,7 @@ faq:
   - q: "When is the best time for a nature outing near Filfila?"
     a: "From November to April, outside the forest closure period. Autumn and winter suit the waterbirds of Guerbès-Senhadja, March and April suit walking in the hills."
   - q: "Which nature outing is best with children?"
-    a: "Larbi Ben M'hidi beach is the simplest, 700 m on foot from Oasis Residence. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet."
+    a: "Larbi Ben M'hidi beach is the simplest, 700 m on foot from Résidence Oasis. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet."
 ---
 
 <p><strong>No official nature reserve could be confirmed in Filfila</strong>: no text granting that status was found under this name. What does exist is a range of wooded hills, a 20-hectare recreational forest at Oued Saboune and, about 23 km away, a genuine protected wetland, Guerbès-Senhadja. That is the place to go to watch birds.</p>
@@ -78,9 +77,9 @@ faq:
 
 <p>For the forest, March and April bring pleasant temperatures. For waterbirds, autumn and winter are better. From June to November, the swimming season puts the beach first anyway.</p>
 
-<h2>Preparing the outing from Oasis Residence</h2>
+<h2>Preparing the outing from Résidence Oasis</h2>
 
-<p>Oasis Residence is in the Jeanne d'Arc district of Filfila, 700 m from the sea. A car is needed for Oued Saboune and Guerbès-Senhadja.</p>
+<p>Résidence Oasis is in the Jeanne d'Arc district of Filfila, 700 m from the sea. A car is needed for Oued Saboune and Guerbès-Senhadja.</p>
 
 <ul>
   <li>Ask the town hall or the forest service whether access is allowed that day</li>
@@ -102,7 +101,7 @@ faq:
 
 <h2>Where to stay to combine beach and nature</h2>
 
-<p>The <a href="/en/apartments">studios, F2 and F3 units of Oasis Residence</a> suit a couple as well as a family wanting to alternate beach days and outings. The <a href="/en/gallery">photo gallery</a> shows the apartments and their surroundings.</p>
+<p>The <a href="/en/apartments">studios, F2 and F3 units of Résidence Oasis</a> suit a couple as well as a family wanting to alternate beach days and outings. The <a href="/en/gallery">photo gallery</a> shows the apartments and their surroundings.</p>
 
 <h3>Booking and practical details</h3>
 
@@ -130,4 +129,4 @@ faq:
 <p class="p2">From <strong>November to April</strong>, outside the forest closure period. Autumn and winter suit the waterbirds of Guerbès-Senhadja, March and April suit walking in the hills.</p>
 
 <h3 class="p1">Which nature outing is best with children?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi beach</strong> is the simplest, 700 m on foot from Oasis Residence. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet.</p>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong> is the simplest, 700 m on foot from Résidence Oasis. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet.</p>

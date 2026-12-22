@@ -13,7 +13,6 @@ keywords:
   - sortie intérieure skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda un jour de pluie ?"
     a: "Plusieurs options n'ont rien à voir avec la plage : le musée de Skikda pour le patrimoine régional, les mosquées historiques du centre-ville, les souks et marchés couverts pour l'ambiance locale, et les restaurants et cafés pour une pause au chaud. Skikda à 20 km de Filfila reste accessible en 25 à 30 minutes de route même par temps humide, ce qui laisse largement de quoi occuper une journée complète."

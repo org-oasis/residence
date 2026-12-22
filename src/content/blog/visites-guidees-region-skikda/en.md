@@ -13,7 +13,6 @@ keywords:
   - organizing a trip filfila
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Are there organized guided tours in Skikda?"
     a: "There is no large international agency established in Skikda comparable to those found in classic tourist destinations. Organized tours mostly run through small local agencies based in Skikda or Constantine, or through an independent driver-guide recommended locally. Most visitors in practice combine a rental car with an itinerary prepared in advance."

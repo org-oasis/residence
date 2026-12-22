@@ -13,7 +13,6 @@ keywords:
   - surveillance plage filfila
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les plages de Skikda sont-elles sécurisées pour les enfants ?"
     a: "Globalement oui, à condition de choisir une plage autorisée comme Larbi Ben M'hidi (ex-Jeanne d'Arc), de se baigner entre les postes de secours pendant leurs heures et de respecter quelques règles simples. La sécurité n'est jamais automatique : elle dépend de la plage choisie, de l'heure, de l'état de la mer et surtout d'une surveillance parentale constante, aucune plage de la wilaya ne disposant d'un encadrement comparable à une piscine surveillée en continu."

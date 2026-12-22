@@ -13,7 +13,6 @@ keywords:
   - transport filfila skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, sur la côte de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la distance entre Filfila et le centre-ville de Skikda ?"
     a: "Environ 20 km par la voie rapide du bord de mer, puis la RN 44. Le trajet se fait en voiture ou en taxi ; il est trop long pour être fait à pied."

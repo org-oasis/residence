@@ -75,7 +75,7 @@ faq:
 
 <h2>Where to stay to enjoy the summer atmosphere</h2>
 
-<p>Oasis Residence, in the Filfila district, offers a practical base for combining beach days and lively coastal evenings. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both couples and families looking to enjoy summer entertainment without straying too far from the coast. For a group or extended family fully enjoying summer, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers a comfortable space to extend evenings beyond the apartment.</p>
+<p>Résidence Oasis, in the Filfila district, offers a practical base for combining beach days and lively coastal evenings. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both couples and families looking to enjoy summer entertainment without straying too far from the coast. For a group or extended family fully enjoying summer, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers a comfortable space to extend evenings beyond the apartment.</p>
 
 <p>The <a href="/en/gallery">residence photo gallery</a> gives a preview of the setting before booking, and the <a href="/en/contact">contact page and directions</a> lets you organise your stay directly, without an intermediary.</p>
 

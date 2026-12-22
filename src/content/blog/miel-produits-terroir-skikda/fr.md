@@ -13,7 +13,6 @@ keywords:
   - terroir algerien skikda
 heroImage: "/assets/2-F2/02.avif"
 heroAlt: "Séjour et cuisine équipée d'un F2 de la Résidence Oasis à Filfila, près de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où trouver du miel local près de Skikda ?"
     a: "D'abord au marché couvert et dans les épiceries du centre-ville, à environ 20 km de Filfila. Le miel de la région vient surtout des hauteurs boisées de l'ouest de la wilaya, en petites quantités. L'origine se demande au vendeur."

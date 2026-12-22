@@ -13,7 +13,6 @@ keywords:
   - excursions skikda automne
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda en automne ?"
     a: "L'automne combine randonnées côtières, excursions vers Collo ou Constantine, découverte du patrimoine urbain et marches sur la plage, avec une mer encore douce en octobre. C'est aussi la période où les tarifs reculent nettement par rapport à juillet-août, avec des sites nettement moins fréquentés."

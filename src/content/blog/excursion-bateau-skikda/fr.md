@@ -13,7 +13,6 @@ keywords:
   - criques skikda bateau
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où partent les excursions en bateau à Skikda ?"
     a: "La majorité des sorties en mer partent du port de Stora, à l'ouest de Skikda, où se concentrent les barques de pêcheurs reconverties et quelques petites embarcations de plaisance proposant des tours à la demande. C'est le point de départ le plus pratique et le plus fréquenté pour rejoindre les criques environnantes."

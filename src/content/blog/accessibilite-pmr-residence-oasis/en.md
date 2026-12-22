@@ -1,23 +1,23 @@
 ---
-title: "Is Residence Oasis Accessible for Disabled Guests?"
-description: "No: the 7 apartments at Residence Oasis are on floors 1 to 3, by the stairs. What to ask before booking in Filfila, and when to look for another place."
-heroAlt: "Deluxe Studio on the first floor of Residence Oasis, with bed and seating area, Filfila, Skikda province"
+title: "Is Résidence Oasis Accessible for Disabled Guests?"
+description: "No: the 7 apartments at Résidence Oasis are on floors 1 to 3, by the stairs. What to ask before booking in Filfila, and when to look for another place."
+heroAlt: "Deluxe Studio on the first floor of Résidence Oasis, with bed and seating area, Filfila, Skikda province"
 faq:
-  - q: "Is Residence Oasis accessible for guests with reduced mobility?"
+  - q: "Is Résidence Oasis accessible for guests with reduced mobility?"
     a: "<strong>No</strong>, not in a wheelchair. The 7 apartments are on floors 1 to 3, by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay."
   - q: "Which unit should I pick if I can climb one floor?"
     a: "A <strong>first-floor</strong> unit: the deluxe studio for 3 guests, or the classic F2 or the F2 with private jacuzzi for 4 guests. Ask for the number of steps first."
   - q: "Is there parking close to the entrance?"
     a: "Parking is free on the street, opposite the residence, with no attendant. No disabled bay is advertised, and there are still stairs between the street and the apartments."
   - q: "How do I reach Filfila by plane with reduced mobility?"
-    a: "There is no airport in Skikda. The closest are <strong>Constantine</strong> (Mohamed Boudiaf), about 100 km from Filfila, and <strong>Annaba</strong> (Rabah Bitat), about 110 km away. Assistance is requested in advance from the airline."
+    a: "There is no airport in Skikda. The closest are Constantine (Mohamed Boudiaf) and Annaba (Rabah Bitat), each about 100 km from Filfila. Assistance is requested in advance from the airline."
   - q: "Do rates change with the floor?"
-    a: "No. The rate depends on the format and the season, not on the floor. The first-floor studio starts at <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD</strong> per night, with a 10% discount from 7 nights."
+    a: "No. The rate depends on the format and the season, not on the floor. The first-floor studio starts at {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD per night outside high season (October to May), with a 10% discount from 7 nights."
   - q: "What should I ask before paying the deposit?"
     a: "Ask by phone, WhatsApp or Telegram for the number of steps, the door width and the bathroom layout, with photos. If an answer does not match your need, do not book."
 ---
 
-<p><strong>No, Residence Oasis is not wheelchair accessible.</strong> None of the 7 apartments is on the ground floor: the lowest ones are on the first floor, one level up. You reach them by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay.</p>
+<p><strong>No, Résidence Oasis is not wheelchair accessible.</strong> None of the 7 apartments is on the ground floor: the lowest ones are on the first floor, one level up. You reach them by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay.</p>
 
 <p>The answer is less clear-cut for a traveler who walks with a cane, tires quickly or is recovering from an injury. One floor may be possible, as long as you know the number of steps before you pay. This article sets out what is certain, what is not documented and the questions to ask for a stay in Filfila, Skikda province.</p>
 
@@ -27,7 +27,7 @@ faq:
 
 <h3>What the word "accessible" should guarantee</h3>
 
-<p>A unit is not suitable for a wheelchair unless it has a step-free entrance or a wide enough lift, wide enough doors and a bathroom with room to turn. Residence Oasis does not meet the first condition, which is enough to answer no.</p>
+<p>A unit is not suitable for a wheelchair unless it has a step-free entrance or a wide enough lift, wide enough doors and a bathroom with room to turn. Résidence Oasis does not meet the first condition, which is enough to answer no.</p>
 
 <h2>The floors of the 7 apartments</h2>
 
@@ -71,11 +71,11 @@ faq:
 
 <h2>Getting around Skikda and Filfila with reduced mobility</h2>
 
-<p>A car, with a relative or a driver, remains the simplest option for outings. Check the state of the pavements and the access to each beach on the spot: sand and steps make it hard for a wheelchair to pass. Also ask restaurants and sites whether there are steps at the entrance before you go.</p>
+<p>A car, with a relative or a driver, remains the simplest option for outings. Check the state of the pavements and the access to <a href="/en/attractions">each beach</a> on the spot: sand and steps make it hard for a wheelchair to pass. Also ask restaurants and sites whether there are steps at the entrance before you go.</p>
 
 <h2>Travelling to Filfila from abroad</h2>
 
-<p>There is no airport in Skikda. The two closest are Constantine (Mohamed Boudiaf), about 100 km from Filfila, and Annaba (Rabah Bitat), about 110 km away. Request reduced-mobility assistance from your airline as soon as you book the ticket, then arrange the road transfer with a driver who knows your needs.</p>
+<p>There is no airport in Skikda. The two closest are Constantine (Mohamed Boudiaf) and Annaba (Rabah Bitat), each about 100 km from Filfila. Request reduced-mobility assistance from your airline as soon as you book the ticket, then arrange the road transfer with a driver who knows your needs.</p>
 
 <h2>Finding a suitable place elsewhere</h2>
 
@@ -87,7 +87,7 @@ faq:
   <li>The bathroom lets you use the shower and the toilet with your mobility aid</li>
 </ul>
 
-<h2>Checklist before booking at Residence Oasis</h2>
+<h2>Checklist before booking at Résidence Oasis</h2>
 
 <ul>
   <li>Check that the person can climb at least one floor of stairs, several times a day</li>
@@ -99,7 +99,7 @@ faq:
 
 <h2>Comparing the formats available at the residence</h2>
 
-<p>The table below sums up the capacity and base rate of each format.</p>
+<p>For each format, the table gives the lowest rate of the year (October to May) and the July and August rate. June and September are in between: see <a href="/en/blog/difference-prix-saison-residence-oasis">the rates by period</a>.</p>
 
 {{PRICING_TABLE}}
 
@@ -111,15 +111,15 @@ faq:
 
 <h2>Booking, if one floor is possible</h2>
 
-<p>Booking is done directly, with no middleman and no commission. Describe your need first, wait for a clear answer, then pay the one-night deposit by CCP bank transfer. The balance is paid on arrival, in dinars or euros, with no security deposit.</p>
+<p>You speak directly with the owner. Describe your need first, wait for a clear answer, then pay the one-night deposit by CCP transfer. The balance is paid on arrival, in dinars or euros, with no security deposit.</p>
 
 <h2>Conclusion</h2>
 
-<p>Residence Oasis <strong>does not suit a wheelchair user or anyone who cannot climb stairs</strong>: its apartments start on the first floor. For a traveler who can climb one floor, the studio and two F2 units remain possible, once the number of steps and the bathroom have been checked. The <a href="/en/gallery">residence photo gallery</a> and <a href="/en/apartments">all the accommodations</a> show each format, and <a href="/en/blog">more tips on the blog</a> help you prepare the stay.</p>
+<p>Résidence Oasis <strong>does not suit a wheelchair user or anyone who cannot climb stairs</strong>: its apartments start on the first floor. For a traveler who can climb one floor, the studio and two F2 units remain possible, once the number of steps and the bathroom have been checked. The <a href="/en/gallery">residence photo gallery</a> and <a href="/en/apartments">all the accommodations</a> show each format, and <a href="/en/blog">more tips on the blog</a> help you prepare the stay.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Is Residence Oasis accessible for guests with reduced mobility?</h3>
+<h3 class="p1">Is Résidence Oasis accessible for guests with reduced mobility?</h3>
 <p class="p2"><strong>No</strong>, not in a wheelchair. The 7 apartments are on floors 1 to 3, by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay.</p>
 
 <h3 class="p1">Which unit should I pick if I can climb one floor?</h3>
@@ -129,10 +129,10 @@ faq:
 <p class="p2">Parking is free on the street, opposite the residence, with no attendant. No disabled bay is advertised, and there are still stairs between the street and the apartments.</p>
 
 <h3 class="p1">How do I reach Filfila by plane with reduced mobility?</h3>
-<p class="p2">There is no airport in Skikda. The closest are <strong>Constantine</strong> (Mohamed Boudiaf), about 100 km from Filfila, and <strong>Annaba</strong> (Rabah Bitat), about 110 km away. Assistance is requested in advance from the airline.</p>
+<p class="p2">There is no airport in Skikda. The closest are <strong>Constantine</strong> (Mohamed Boudiaf) and <strong>Annaba</strong> (Rabah Bitat), each about 100 km from Filfila. Assistance is requested in advance from the airline.</p>
 
 <h3 class="p1">Do rates change with the floor?</h3>
-<p class="p2">No. The rate depends on the format and the season, not on the floor. The first-floor studio starts at <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD</strong> per night, with a 10% discount from 7 nights.</p>
+<p class="p2">No. The rate depends on the format and the season, not on the floor. The first-floor studio starts at <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD</strong> per night outside high season (October to May), with a 10% discount from 7 nights.</p>
 
 <h3 class="p1">What should I ask before paying the deposit?</h3>
 <p class="p2">Ask <a href="/en/contact">by phone, WhatsApp or Telegram</a> for the number of steps, the door width and the bathroom layout, with photos. If an answer does not match your need, do not book.</p>

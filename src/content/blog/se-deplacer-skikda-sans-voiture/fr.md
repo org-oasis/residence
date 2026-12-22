@@ -13,7 +13,6 @@ keywords:
   - filfila sans voiture
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable et mer sous un ciel bleu, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on se déplacer à Skikda sans voiture ?"
     a: "Oui. Les taxis, le transport urbain, la marche pour les trajets courts et les transferts organisés à l'avance couvrent l'essentiel des besoins pour un séjour centré sur Filfila et ses plages proches. Une voiture reste utile pour explorer des sites plus éloignés de la wilaya, mais n'est pas indispensable pour profiter du séjour."

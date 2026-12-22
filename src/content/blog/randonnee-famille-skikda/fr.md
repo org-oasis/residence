@@ -13,7 +13,6 @@ keywords:
   - activité nature famille skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles randonnées conviennent aux familles avec enfants autour de Skikda ?"
     a: "Deux sorties courtes conviennent bien aux familles : le sentier Stora - Carrière, praticable en une trentaine de minutes, et les sentiers côtiers du massif de Filfila, à quelques minutes de la résidence. Aucun des deux ne demande d'expérience de randonneur, mais chacun impose sa propre vigilance selon l'âge des enfants."

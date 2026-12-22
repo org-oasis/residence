@@ -13,7 +13,6 @@ keywords:
   - saison plage skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la saison de baignade à Skikda ?"
     a: "La saison de baignade à Skikda s'étend de juin à novembre, une fenêtre large par rapport à d'autres régions méditerranéennes. Juillet et août restent les mois les plus chauds et les plus fréquentés, tandis que juin, septembre et octobre offrent une mer encore agréable avec beaucoup moins de monde sur le sable. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021."
@@ -124,6 +123,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>La <strong>saison de baignade à Skikda</strong> s'étend sur six mois, de juin à novembre, avec un pic de température autour de 26 °C en août et une affluence qui varie fortement selon la période choisie. Juillet-août conviennent à ceux qui recherchent la chaleur maximale, tandis que juin et septembre offrent un compromis remarquable entre mer agréable et tranquillité sur le sable. Loger à Filfila, à 700 m de la mer, permet de rejoindre la plage à pied, en gardant à l'esprit que les postes de secours ferment fin septembre. Pour visualiser le cadre du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque plage et chaque période plus en profondeur.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

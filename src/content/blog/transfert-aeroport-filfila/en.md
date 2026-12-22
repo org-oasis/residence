@@ -1,6 +1,6 @@
 ---
 title: "Airport transfer to Filfila: how to organise it"
-description: "From Constantine or Annaba, how to reach Filfila: taxi, private transfer or rental car. Timing, planning and arriving at Résidence Oasis."
+description: "From Constantine or Annaba to Filfila, about 100 km: taxi, car, bus or a relative. What to ask before you book and how to tell the owner."
 datePublished: "2026-07-31"
 dateModified: "2026-08-10"
 cluster: "transports"
@@ -13,109 +13,115 @@ keywords:
   - arriving résidence oasis
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
-  - q: "Which airport does the transfer to Filfila start from?"
-    a: "From Constantine (Mohamed Boudiaf) or Annaba (Rabah Bitat). Skikda has no commercial airport, so every transfer starts at one of these two points, each roughly 100 km from Filfila. The drive takes one to two hours depending on traffic and season."
-  - q: "Is there a regular shuttle between the airport and Filfila?"
-    a: "There is no dedicated scheduled shuttle linking the airports to Filfila. Travellers use a taxi, a private transfer booked in advance, or a rental car. For a night arrival or with a family, a transfer arranged beforehand remains the most reliable option."
-  - q: "Should the transfer be booked in advance?"
-    a: "Not strictly during the day, when taxis are plentiful outside the terminals. It is strongly recommended for a late arrival, for a group, or in July and August when demand is high. Booking avoids waiting and negotiating after hours of travel."
-  - q: "How much time between landing and arriving at the residence?"
-    a: "Count the road journey, one to two hours, plus baggage reclaim and formalities. Allowing two to three hours after landing gives a realistic estimate, and more at the height of summer."
-  - q: "Is the transfer suitable for families with children?"
-    a: "Yes, provided it is planned. A vehicle booked in advance lets you state the number of passengers and bags, which avoids ending up in two separate taxis. Mention as well if a child seat is needed, as it is not provided as standard."
-  - q: "How do I tell Résidence Oasis my arrival time?"
-    a: "A WhatsApp message with the date, the airport and the expected landing time is enough. Reception operates around the clock, so a late arrival causes no difficulty as long as it is announced. It also lets us point you to the best transfer option."
+  - q: "How far is the airport from Filfila?"
+    a: "About 100 km, from Constantine as well as from Annaba. Allow extra time to leave the airport."
+  - q: "Does Résidence Oasis offer a shuttle?"
+    a: "No. Book a taxi, a driver or a car before your flight."
+  - q: "Can I find a taxi when I land in Constantine?"
+    a: "Yes, the airport mentions official yellow taxis, 24 hours a day, at the arrivals exit. Ask for the price to Filfila before you get in."
+  - q: "How much is a taxi to Filfila?"
+    a: "We have no confirmed price. Ask for two prices, luggage included, and keep the answer in writing."
+  - q: "What if my flight lands at night?"
+    a: "Book a driver and agree the time with the owner before the journey. Tell both of them if there is a delay."
+  - q: "Should I rent a car for the stay?"
+    a: "Not for the beach, 700 m away on foot. A car is useful for the centre of Skikda, Stora and the other beaches."
 ---
 
-<p>There is no dedicated scheduled shuttle to Filfila, but arranging a transfer is straightforward: the journey starts at <strong>Constantine</strong> or <strong>Annaba</strong>, each roughly 100 km away, and takes one to two hours. Three options coexist — a taxi, a private transfer booked ahead, and a rental car — and the choice mostly depends on when your flight lands.</p>
+<p>The <strong>airport transfer to Filfila</strong> is by road, over about 100 km, from Constantine as well as from Annaba. Résidence Oasis has no shuttle. You have four options: a taxi, a driver booked in advance, a rental car or a relative. Choose before the flight, with an agreed price.</p>
 
-<p>The question comes up constantly among travellers planning a stay at <strong>Résidence Oasis</strong>: once the ticket is bought, how do you cover that last hundred kilometres without an unpleasant surprise? This guide sets out the options, realistic durations, and how to announce your arrival so everything is ready.</p>
+<p>This article compares these options, gives the questions to ask, and explains how to organise your arrival at the apartment, above all in the evening.</p>
 
-<h2>Where does the transfer to Filfila start?</h2>
-
-<p>One point to clear up first, because everything else follows from it: <strong>Skikda has no commercial airport</strong>. The province is served by two hubs, and any transfer necessarily begins at one of them.</p>
-
-<h3>From Constantine (Mohamed Boudiaf)</h3>
-
-<p>About a hundred kilometres from Filfila, this is the most common arrival point, particularly for flights from Europe. Taxis are plentiful and car rental desks are present in the terminal. The trip to the coast is by road, one to two hours depending on traffic.</p>
-
-<h3>From Annaba (Rabah Bitat)</h3>
-
-<p>At roughly 100 km, the distance is comparable and the driving time equivalent. The choice between the two is therefore made when booking the ticket, on the basis of the available flight rather than proximity. Our full comparison of the <a href="/en/blog/quel-aeroport-pour-skikda">airports serving Skikda</a> details what each one offers.</p>
-
-<h2>Three ways to reach Filfila</h2>
-
-<p>None is best in absolute terms: they answer different situations.</p>
-
-<h3>A taxi taken on arrival</h3>
-
-<p>The most direct solution. Taxis wait outside the terminals and the fare is agreed before departure. Two precautions are worth taking: settle on both price and exact destination before loading luggage, and specify Filfila rather than central Skikda, since the two are not in the same place. This works well during the day, when vehicles are abundant.</p>
-
-<h3>A private transfer booked in advance</h3>
-
-<p>Booking before you travel changes the nature of the arrival: a vehicle is waiting, the price is known, and a delayed flight changes nothing. It is the calmest option for a night arrival, for a group, or for a family with young children and plenty of luggage. It also spares you a negotiation after hours of travel.</p>
-
-<h3>A rental car</h3>
-
-<p>Collecting a vehicle at the terminal settles both the transfer and mobility in one go. It makes sense if the stay includes outings across the province. Parking at the residence is not an issue, the street outside the building being freely accessible. Our article on <a href="/en/blog/location-voiture-skikda">renting a car in Skikda</a> covers the conditions, and the one on <a href="/en/blog/parking-residence-filfila">parking at the residence</a> describes the situation on site.</p>
-
-<h3>The three options compared</h3>
+<h2>Comparing the options</h2>
 
 <table>
   <thead>
-    <tr><th>Option</th><th>Main strength</th><th>To anticipate</th><th>Suits</th></tr>
+    <tr><th>Option</th><th>For whom</th><th>To check</th></tr>
   </thead>
   <tbody>
-    <tr><td>Taxi on arrival</td><td>Immediate, no booking</td><td>Agree the fare before leaving</td><td>Daytime arrival, solo or couple</td></tr>
-    <tr><td>Private transfer</td><td>Known price, guaranteed vehicle</td><td>Book a few days ahead</td><td>Night arrival, families, groups</td></tr>
-    <tr><td>Rental car</td><td>Independence for the whole stay</td><td>Licence, deposit, condition check</td><td>Stays with day trips</td></tr>
+    <tr><td>Taxi at the airport</td><td>1 to 4 people, little luggage</td><td>The price to Filfila, before you get in</td></tr>
+    <tr><td>Driver booked in advance</td><td>Family, evening arrival</td><td>The price in writing, the driver's number, waiting time if there is a delay</td></tr>
+    <tr><td>Rental car</td><td>Stay with several outings</td><td>The agency's hours, the insurance, the security deposit</td></tr>
+    <tr><td>A relative</td><td>If someone lives in the region</td><td>The flight time and the terminal</td></tr>
+    <tr><td>Bus, then taxi</td><td>Small budget, morning arrival</td><td>The timetable of the day, space for luggage</td></tr>
   </tbody>
 </table>
 
-<h2>How much time to allow, realistically</h2>
+<p>This site gives no taxi price, because none is confirmed. Ask for two prices and compare them.</p>
 
-<p>The driving time is only part of the equation. On top of the hundred kilometres come baggage reclaim, formalities and, in summer, noticeably denser traffic on the coastal roads.</p>
+<h2>From Constantine airport</h2>
 
-<p>Allowing two to three hours between landing and arriving at the residence is a realistic estimate outside peak season. In July and August it is wiser to allow more: the coastal roads are busy, particularly in late afternoon.</p>
+<p>EGSA Constantine, which runs the airport, mentions official yellow taxis, 24 hours a day, at the arrivals exit. It also mentions a bus to the city, from 8:00 to 20:00. We read this page on 22 December 2026.</p>
 
-<h3>The case of late arrivals</h3>
+<p>The bus goes to Constantine, not to Filfila. There are then 90 km left to the residence. With children or heavy luggage, a direct trip is simpler.</p>
 
-<p>A flight landing after 10 pm changes things. Taxis thin out, rental desks close, and negotiating a hundred-kilometre trip in the middle of the night is no fun. In that specific case, a pre-booked transfer is not a comfort but a necessity. The residence's reception operates around the clock, so the arrival time itself is never a problem.</p>
+<h2>From Annaba airport</h2>
 
-<h2>Travelling as a family or a group</h2>
+<p>We found no official page about transport from this airport. So book before you leave. The road comes from the east and does not make you cross Skikda. The city of Annaba is 85 km from Filfila, about 1 hour 25 without traffic.</p>
 
-<p>The number of passengers and the volume of luggage determine the type of vehicle. A family of five with suitcases does not fit in an ordinary saloon: without a booking, they end up taking two taxis, which doubles the cost and complicates coordination.</p>
+<h2>Booking a taxi or a driver</h2>
 
-<p>Stating in advance the exact number of travellers, the luggage volume and any need for a child seat gets you a suitable vehicle first time. For family stays, our guide on <a href="/en/blog/ou-dormir-skikda-famille">where to stay with a family in Skikda</a> also covers organising things on site.</p>
+<p>Ask these questions by phone or by message, and keep the answer in writing:</p>
 
-<h2>Planning your arrival at Résidence Oasis</h2>
+<ol>
+  <li>What is the total price to Filfila, Jeanne d'Arc district, luggage included?</li>
+  <li>How many people and suitcases can the car take?</li>
+  <li>What happens if the flight is delayed?</li>
+  <li>Are there seat belts on every seat, and a way to fix a child seat?</li>
+  <li>What is the driver's name, and where will they wait?</li>
+</ol>
 
-<p>The residence sits in Filfila, 700 metres from the sea and about twenty kilometres from Skikda. Once the flight is booked, simply send a message with the date, arrival airport and expected landing time. That allows us to point you to the best transfer option and adjust the welcome, including late in the evening.</p>
+<p>You can also ask the owner whether they have a contact. It is not a service of the residence. The article on <a href="/en/blog/se-deplacer-skikda-sans-voiture">getting around without a car</a> also helps for the rest of the stay.</p>
 
-<p>As for accommodation, the <a href="/en/apartments">studios, one and two-bedroom apartments</a> start from {{TIER_STUDIO_DZD}} DA per night depending on the season, with a 10% discount from seven nights. Résidence Oasis is among the best-rated places to stay in the Filfila area, which matters to travellers booking from abroad. Booking is direct via <a href="/en/contact">WhatsApp, Telegram or phone</a>: a one-night deposit by CCP bank transfer, the balance on arrival in dinars or euros, no security deposit.</p>
+<h2>Renting a car</h2>
+
+<p>A car is useful if you want to see Stora, 22 km away, the centre of Skikda, 20 km away, or the <a href="/en/attractions">beaches around Filfila</a>. Book before the flight. Ask for the agency's closing time, the amount of its security deposit and the state of the tyres. The guide to <a href="/en/blog/location-voiture-skikda">renting a car in Skikda</a> gives the points to check.</p>
+
+<p>At the residence, parking is free on the street, opposite, with no guard.</p>
+
+<h2>Arriving at the apartment</h2>
+
+<h3>During the day</h3>
+
+<p>Arrival is from 14:00. If your flight lands early, ask for an earlier arrival at least 24 hours ahead. It depends on the apartment: it has to be free.</p>
+
+<h3>In the evening or at night</h3>
+
+<p>There is no reception desk. Agree the time with the owner before the journey, <a href="/en/contact">by phone, WhatsApp or Telegram</a>. Send a message when the plane lands, then another one halfway. See <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival at Résidence Oasis</a>.</p>
+
+<h3>What to keep at hand</h3>
+
+<ul>
+  <li>The address and position of the residence, saved on the phone for use without internet</li>
+  <li>The owner's number and the driver's number, also written on paper</li>
+  <li>Dinars for the taxi</li>
+  <li>Water and a simple meal for the children</li>
+</ul>
+
+<h2>Going back to the airport</h2>
+
+<p>Constantine airport asks you to arrive 3 hours before an international flight and 2 hours before a domestic one. Add about 100 km of road and a margin. Book the return trip at least the day before. Departure from the apartment is before 12:00. If you leave at night, tell the owner.</p>
 
 <h2>Conclusion</h2>
 
-<p>There is no scheduled shuttle to Filfila, but the transfer is easy to arrange once you start from the right premise: the journey begins at <strong>Constantine</strong> or <strong>Annaba</strong>, one to two hours by road. A taxi suits a daytime arrival, a booked transfer is the answer at night and for families, and a rental car makes sense if the stay includes day trips. In every case, announcing your arrival time via the <a href="/en/contact">contact and directions page</a> is the single most useful step, and <a href="/en/blog">the blog</a> covers the other ways of reaching the province.</p>
+<p>Book the transport at the same time as the flight, with a written price. Give the owner your arrival time, and keep two numbers with you. If you have not chosen the airport yet, read <a href="/en/blog/quel-aeroport-pour-skikda">Constantine or Annaba</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
-<h3 class="p1">Which airport does the transfer to Filfila start from?</h3>
-<p class="p2">From <strong>Constantine (Mohamed Boudiaf)</strong> or <strong>Annaba (Rabah Bitat)</strong>. Skikda has no commercial airport, so every transfer starts at one of these two points, each roughly 100 km from Filfila. The drive takes one to two hours depending on traffic and season.</p>
+<h3 class="p1">How far is the airport from Filfila?</h3>
+<p class="p2">About <strong>100 km</strong>, from Constantine as well as from Annaba. Allow extra time to leave the airport.</p>
 
-<h3 class="p1">Is there a regular shuttle between the airport and Filfila?</h3>
-<p class="p2">There is no <strong>dedicated scheduled shuttle</strong> linking the airports to Filfila. Travellers use a taxi, a private transfer booked in advance, or a rental car. For a night arrival or with a family, a transfer arranged beforehand remains the most reliable option.</p>
+<h3 class="p1">Does Résidence Oasis offer a shuttle?</h3>
+<p class="p2"><strong>No.</strong> Book a taxi, a driver or a car before your flight.</p>
 
-<h3 class="p1">Should the transfer be booked in advance?</h3>
-<p class="p2">Not strictly during the day, when taxis are plentiful outside the terminals. It is <strong>strongly recommended</strong> for a late arrival, for a group, or in July and August when demand is high. Booking avoids waiting and negotiating after hours of travel.</p>
+<h3 class="p1">Can I find a taxi when I land in Constantine?</h3>
+<p class="p2">Yes, the airport mentions <strong>official yellow taxis, 24 hours a day</strong>, at the arrivals exit. Ask for the price to Filfila before you get in.</p>
 
-<h3 class="p1">How much time between landing and arriving at the residence?</h3>
-<p class="p2">Count the road journey, <strong>one to two hours</strong>, plus baggage reclaim and formalities. Allowing two to three hours after landing gives a realistic estimate, and more at the height of summer.</p>
+<h3 class="p1">How much is a taxi to Filfila?</h3>
+<p class="p2">We have no confirmed price. <strong>Ask for two prices</strong>, luggage included, and keep the answer in writing.</p>
 
-<h3 class="p1">Is the transfer suitable for families with children?</h3>
-<p class="p2">Yes, provided it is planned. A vehicle booked in advance lets you state the <strong>number of passengers and bags</strong>, which avoids ending up in two separate taxis. Mention as well if a child seat is needed, as it is not provided as standard.</p>
+<h3 class="p1">What if my flight lands at night?</h3>
+<p class="p2">Book a driver and <strong>agree the time with the owner</strong> before the journey. Tell both of them if there is a delay.</p>
 
-<h3 class="p1">How do I tell Résidence Oasis my arrival time?</h3>
-<p class="p2">A message with the date, the airport and the expected landing time is enough. Reception operates <strong>around the clock</strong>, so a late arrival causes no difficulty as long as it is announced. Every channel is listed on the <a href="/en/contact">contact page</a>.</p>
+<h3 class="p1">Should I rent a car for the stay?</h3>
+<p class="p2">Not for the beach, <strong>700 m away on foot</strong>. A car is useful for the centre of Skikda, Stora and the other beaches.</p>

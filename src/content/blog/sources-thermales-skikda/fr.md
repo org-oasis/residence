@@ -13,7 +13,6 @@ keywords:
   - bien-être filfila
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des sources thermales directement à Skikda ou à Filfila ?"
     a: "Non. Le littoral de Skikda et de Filfila ne compte pas de station thermale ni de source chaude aménagée. La mer, à 700 m de la Résidence Oasis, reste l'attraction principale de la zone, complétée par les excursions vers Stora, Collo ou le cap Bougaroun plutôt que par un thermalisme local."

@@ -104,7 +104,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Skikda has no casino, a rule that applies across all of Algeria and is not specific to the region. The city more than makes up for it with an <strong>authentic Mediterranean evening atmosphere</strong>, driven by Stora's seaside cafés and restaurants, seafront strolls and, occasionally, local summer activities. To plan a stay combining rest in Filfila with lively evenings in Stora, the <a href="/en/apartments">available studios and F2/F3 units</a> at Oasis Residence offer a practical base about thirty minutes from the harbour atmosphere, and <a href="/en/blog">more tips on the blog</a> cover the wilaya's complementary activities and excursions.</p>
+<p>Skikda has no casino, a rule that applies across all of Algeria and is not specific to the region. The city more than makes up for it with an <strong>authentic Mediterranean evening atmosphere</strong>, driven by Stora's seaside cafés and restaurants, seafront strolls and, occasionally, local summer activities. To plan a stay combining rest in Filfila with lively evenings in Stora, the <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis offer a practical base about thirty minutes from the harbour atmosphere, and <a href="/en/blog">more tips on the blog</a> cover the wilaya's complementary activities and excursions.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -5,7 +5,7 @@ heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "Is there really a forest fire risk in Skikda in summer?"
     a: "Yes, every summer. In 2026, fires were reported in the province in July, August and September. Filfila was among the communes hit between 26 and 28 August, according to civil protection. Vigilance is essential on days of great heat and wind."
-  - q: "Is Oasis Residence in an exposed wooded area?"
+  - q: "Is Résidence Oasis in an exposed wooded area?"
     a: "It stands in the built-up Jeanne d'Arc district, 700 m from the beach, not in a forest. The commune of Filfila does have wooded hills, however, and was hit in late August 2026. Smoke or a closed road can affect the area: no address can be presented as risk-free."
   - q: "Which months are most concerned by this risk?"
     a: "In 2026, the reported fires run from July to the end of September, with a peak from 26 to 28 August. The ban on entering forests ran until the end of October. Heat, drought and wind matter more than the exact date."
@@ -60,7 +60,7 @@ faq:
 
 <h2>Where the residence stands</h2>
 
-<p>Oasis Residence is in the Jeanne d'Arc district, a built-up area, 700 m from Larbi Ben M'hidi beach. It is not an isolated property in the forest. That is not a guarantee, however: the commune of Filfila has wooded hills, it was hit in late August 2026, and smoke or a closed road can affect the whole area.</p>
+<p>Résidence Oasis is in the Jeanne d'Arc district, a built-up area, 700 m from Larbi Ben M'hidi beach. It is not an isolated property in the forest. That is not a guarantee, however: the commune of Filfila has wooded hills, it was hit in late August 2026, and smoke or a closed road can affect the whole area.</p>
 
 <h2>What to do in case of fire or smoke</h2>
 
@@ -96,7 +96,7 @@ faq:
   <li>Leave no glass or rubbish behind</li>
 </ul>
 
-<p>At the residence, any open flame is forbidden on the balconies and the terrace, including charcoal or gas barbecues. The article on <a href="/en/blog/barbecue-grillades-residence-oasis">grilling at Oasis Residence</a> presents the flame-free options. Smoking indoors is also forbidden.</p>
+<p>At the residence, any open flame is forbidden on the balconies and the terrace, including charcoal or gas barbecues. The article on <a href="/en/blog/barbecue-grillades-residence-oasis">grilling at Résidence Oasis</a> presents the flame-free options. Smoking indoors is also forbidden.</p>
 
 <h2>Should July and August be avoided?</h2>
 
@@ -113,7 +113,7 @@ faq:
 <h3 class="p1">Is there really a forest fire risk in Skikda in summer?</h3>
 <p class="p2">Yes, every summer. In 2026, fires were reported in the province in July, August and September. <strong>Filfila was among the communes hit</strong> between 26 and 28 August, according to civil protection. Vigilance is essential on days of great heat and wind.</p>
 
-<h3 class="p1">Is Oasis Residence in an exposed wooded area?</h3>
+<h3 class="p1">Is Résidence Oasis in an exposed wooded area?</h3>
 <p class="p2">It stands in the <strong>built-up Jeanne d'Arc district</strong>, 700 m from the beach, not in a forest. The commune of Filfila does have wooded hills, however, and was hit in late August 2026. Smoke or a closed road can affect the area: no address can be presented as risk-free.</p>
 
 <h3 class="p1">Which months are most concerned by this risk?</h3>

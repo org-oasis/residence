@@ -13,7 +13,6 @@ keywords:
   - checklist vacances filfila
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que mettre dans sa valise pour un séjour à Skikda ?"
     a: "L'essentiel tient en quatre familles : vêtements légers et maillots de bain pour la saison de baignade qui s'étend de juin à novembre, une trousse de plage, ses documents de voyage, et un adaptateur électrique si l'on vient d'un pays hors zone européenne. Les appartements de la Résidence Oasis, à 700 m de la mer, fournissent déjà la climatisation, la cuisine équipée et le linge de maison, ce qui allège nettement le contenu du bagage."
@@ -128,7 +127,7 @@ faq:
 
 <h2>Où loger une fois la valise bouclée</h2>
 
-<p>Une fois le bagage prêt, il reste à confirmer le logement pour le séjour. <a href="/fr/apartments">Nos appartements en bord de mer</a> couvrent toutes les tailles de groupe, du studio jusqu'au F3 avec terrasse privative, tous situés à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP et un solde payable à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui permet d'organiser un séjour prolongé sans alourdir le budget global.</p>
+<p>Une fois le bagage prêt, il reste à confirmer le logement pour le séjour. <a href="/fr/apartments">Nos appartements à Filfila</a> couvrent toutes les tailles de groupe, du studio jusqu'au F3 avec terrasse privative, tous situés à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP et un solde payable à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui permet d'organiser un séjour prolongé sans alourdir le budget global.</p>
 
 <h2>Conclusion</h2>
 
@@ -152,4 +151,4 @@ faq:
 <p class="p2">Les documents d'identité et de voyage habituels doivent voyager en <strong>bagage cabine</strong>. Voir <a href="/fr/blog/documents-necessaires-sejour-skikda">notre article sur les documents nécessaires</a> pour la liste complète.</p>
 
 <h3 class="p1">Quels équipements sont déjà fournis dans les appartements de la Résidence Oasis ?</h3>
-<p class="p2">Climatisation, cuisine équipée, <strong>Wi-Fi haut débit</strong>, réfrigérateur, lave-linge et linge de maison font partie du socle inclus dans chaque appartement. Voir <a href="/fr/apartments">nos appartements en bord de mer</a> pour comparer les formats.</p>
+<p class="p2">Climatisation, cuisine équipée, <strong>Wi-Fi haut débit</strong>, réfrigérateur, lave-linge et linge de maison font partie du socle inclus dans chaque appartement. Voir <a href="/fr/apartments">nos appartements à Filfila</a> pour comparer les formats.</p>

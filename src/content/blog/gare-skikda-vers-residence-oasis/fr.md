@@ -13,7 +13,6 @@ keywords:
   - transport sans voiture skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, sur la côte de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "À quelle distance se trouve la gare de Skikda de Filfila ?"
     a: "La gare ferroviaire de Skikda se trouve à environ 19 km de Filfila par la route. Sans circulation, le trajet dure environ 25 minutes en voiture ou en taxi, un peu plus en juillet et en août."

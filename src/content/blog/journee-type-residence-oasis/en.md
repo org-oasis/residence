@@ -13,7 +13,6 @@ keywords:
   - daily life residence skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What does a typical day at Résidence Oasis look like?"
     a: "The rhythm generally follows four phases: waking up and breakfast in the apartment, a beach morning 700 m from the residence, lunch in or at a restaurant, then an afternoon of rest, jacuzzi time or an excursion depending on the unit booked, followed by sunset on the seafront and a quiet dinner. This flow adapts easily to a couple, a family or a group."

@@ -13,7 +13,6 @@ keywords:
   - excursion collo gastronomie
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne d'un complexe touristique et de la route du front de mer, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où manger du poisson frais à Collo ?"
     a: "Dans les petits restaurants installés près du port du village, à environ 1 heure 35 de route de Filfila. L'offre y est plus restreinte qu'à Stora, mais le poisson est servi directement issu de la pêche locale, dans une ambiance de village encore peu tournée vers le tourisme de masse."

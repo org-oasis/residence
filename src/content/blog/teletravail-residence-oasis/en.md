@@ -13,7 +13,6 @@ keywords:
   - digital nomad algeria
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you work remotely from Résidence Oasis?"
     a: "Yes. All 7 apartments at the residence have Wi-Fi, air conditioning and a space to set up a laptop, 700 m from the sea in the Jeanne d'Arc neighborhood of Filfila. The studio suits a solo remote worker, the F2 a couple, and the F3 with terrace a family combining work and remote schooling over several weeks."

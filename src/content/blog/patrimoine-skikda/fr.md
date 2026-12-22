@@ -13,7 +13,6 @@ keywords:
   - philippeville patrimoine
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que voir en priorité côté patrimoine à Skikda ?"
     a: "Trois éléments concentrent l'essentiel de l'intérêt patrimonial : la trame urbaine coloniale du centre-ville héritée de l'époque Philippeville, le port historique toujours en activité, et les vestiges antiques de Rusicade disséminés autour du port. Une demi-journée suffit pour enchaîner ces trois temps depuis Filfila, à environ 20 km."

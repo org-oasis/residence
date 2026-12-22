@@ -13,7 +13,6 @@ keywords:
   - checklist voyage skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels documents faut-il pour un séjour à Skikda ?"
     a: "Une pièce d'identité valide (carte nationale ou passeport selon le statut du voyageur), la confirmation de réservation de l'hébergement, et idéalement une copie de l'assurance voyage si elle a été souscrite. Pour un vol international, le trajet passe par l'aéroport de Constantine ou celui d'Annaba, aucun aéroport n'existant à Skikda même, donc les documents habituels de transport aérien doivent aussi être prêts pour cette étape."
@@ -122,7 +121,7 @@ faq:
 
 <h2>Où loger une fois les documents en règle</h2>
 
-<p>Une fois ces documents prêts, reste à choisir l'hébergement. La Résidence Oasis, à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, propose <a href="/fr/apartments">nos appartements en bord de mer</a> du studio jusqu'au F3 avec terrasse. La réservation se fait directement par WhatsApp, sans intermédiaire ni caution, ce qui limite le nombre de documents à produire au moment de la confirmation. Pour toute question avant de partir, la <a href="/fr/contact">page contact et plan d'accès</a> centralise les échanges par WhatsApp, Telegram ou téléphone.</p>
+<p>Une fois ces documents prêts, reste à choisir l'hébergement. La Résidence Oasis, à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, propose <a href="/fr/apartments">nos appartements à Filfila</a> du studio jusqu'au F3 avec terrasse. La réservation se fait directement par WhatsApp, sans intermédiaire ni caution, ce qui limite le nombre de documents à produire au moment de la confirmation. Pour toute question avant de partir, la <a href="/fr/contact">page contact et plan d'accès</a> centralise les échanges par WhatsApp, Telegram ou téléphone.</p>
 
 <h2>Conclusion</h2>
 

@@ -13,7 +13,6 @@ keywords:
   - activités famille filfila
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que le Rusica Park à Filfila ?"
     a: "Le Rusica Park est un complexe hôtelier classé 4 étoiles situé dans le pôle touristique de Filfila, à quelques minutes des résidences meublées du secteur. Ouvert en juillet 2023, il réunit un hôtel, un parc aquatique, des piscines, une restauration sur place et une plage privée payante."

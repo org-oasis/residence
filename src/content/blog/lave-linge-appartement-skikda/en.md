@@ -13,7 +13,6 @@ keywords:
   - long stay laundry skikda
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Do all Résidence Oasis apartments have a washing machine?"
     a: "Yes. All 7 apartments at the residence, from the Studio Deluxe (3 guests) to the F3 with terrace (8 guests), include a washing machine as standard equipment, alongside the equipped kitchen, air conditioning and Wi-Fi. No extra fee is charged for its use during the stay."

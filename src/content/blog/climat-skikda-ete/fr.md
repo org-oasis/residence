@@ -13,7 +13,6 @@ keywords:
   - mer skikda août
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel temps fait-il à Skikda en été ?"
     a: "L'été à Skikda, de juillet à août, est chaud et sec avec un fort ensoleillement quotidien et une mer qui atteint environ 26 °C en plein mois d'août. C'est la période la plus fréquentée de l'année sur la côte. En 2023, les postes de secours étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h."

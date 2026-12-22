@@ -13,7 +13,6 @@ keywords:
   - boulangerie quartier jeanne d'arc
 heroImage: "/assets/2-F2/01.avif"
 heroAlt: "Pièce à vivre avec cuisine équipée d'un F2 de la Résidence Oasis à Filfila"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où trouver du pain frais à Filfila ?"
     a: "Dans les commerces de proximité du quartier Jeanne d'Arc, de préférence le matin. Pour une boulangerie et plus de choix, il faut aller au centre-ville de Skikda, à environ 20 km, soit 25 minutes de route."

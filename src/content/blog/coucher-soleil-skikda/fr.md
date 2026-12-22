@@ -13,7 +13,6 @@ keywords:
   - filfila bord de mer soleil couchant
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où voir le plus beau coucher de soleil à Skikda ?"
     a: "Trois zones se détachent : le front de mer de la plage Larbi Ben M'hidi à Filfila, longue de près de 7 km, les hauteurs rocheuses autour de Filfila avec vue dégagée sur la baie, et le cap Bougaroun plus à l'ouest pour un panorama plus sauvage. Le choix dépend surtout du temps disponible : une balade en fin de journée sur la corniche de Filfila suffit pour un coucher de soleil réussi sans déplacement particulier."
@@ -123,6 +122,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Le <strong>coucher de soleil à Skikda</strong> ne demande pas d'organisation complexe : la plage Larbi Ben M'hidi, les hauteurs de Filfila, le port de Stora et, pour une sortie plus ambitieuse, le cap Bougaroun offrent chacun une ambiance différente en fin de journée. La saison de baignade, de juin à novembre, reste la période la plus favorable, et un logement bien situé avec balcon ou terrasse permet de profiter du ciel du soir sans même sortir. Pour organiser le reste du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu des espaces extérieurs, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent les plages, excursions et activités de la région.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

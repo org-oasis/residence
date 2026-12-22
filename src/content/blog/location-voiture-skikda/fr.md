@@ -13,7 +13,6 @@ keywords:
   - se déplacer skikda voiture
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer une voiture à Skikda ?"
     a: "Oui. Des agences de location, locales et nationales, opèrent à Skikda, notamment en ville et à proximité de l'aéroport. L'offre reste moins dense qu'à Alger ou Constantine, donc réserver en avance pendant la haute saison (juillet-août) augmente les chances de trouver le véhicule souhaité au tarif attendu."

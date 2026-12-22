@@ -13,7 +13,6 @@ keywords:
   - skikda autumn excursions
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What to do in Skikda in autumn?"
     a: "Autumn combines coastal hiking, excursions to Collo or Constantine, discovering the city's heritage, and walks on the beach, with a sea that is still mild in October. It is also when rates drop noticeably compared to July-August."

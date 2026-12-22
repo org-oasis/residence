@@ -13,10 +13,9 @@ keywords:
   - homemade grilled fish skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Water park seen from the air, with its pools and slides, Skikda province"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you really cook traditional Algerian dishes in a holiday apartment in Skikda?"
-    a: "Yes. All 7 apartments at Residence Oasis in Filfila have an equipped kitchen (hob, oven, fridge, utensils), enough to prepare a chorba, a mhadjeb, or grilled fish. Only dishes requiring very specific equipment, such as a traditional clay couscoussier, sometimes need an adaptation with the provided utensils."
+    a: "Yes. All 7 apartments at Résidence Oasis in Filfila have an equipped kitchen (hob, oven, fridge, utensils), enough to prepare a chorba, a mhadjeb, or grilled fish. Only dishes requiring very specific equipment, such as a traditional clay couscoussier, sometimes need an adaptation with the provided utensils."
   - q: "Which Algerian dishes are easiest to prepare in a holiday apartment?"
     a: "Chorba frik, mhadjeb, and lemon-olive oil grilled fish remain the most accessible with standard equipment, taking thirty minutes to an hour. Couscous and chakhchoukha take more time and counter space, better suited to an F3 with terrace than a studio."
   - q: "Where can you buy ingredients for these recipes around Filfila?"
@@ -29,7 +28,7 @@ faq:
     a: "No, basic equipment (pots, pan, cutting board, knives, oven dishes) is provided in every apartment. Only very specific utensils, such as a two-tier couscoussier or a particular mould, may be missing: in that case, a wide pot with a colander allows a simple adaptation for steam cooking."
 ---
 
-<p>Yes, it is entirely possible to cook <strong>traditional Algerian recipes</strong> in a holiday apartment in Skikda: all 7 apartments at Residence Oasis in Filfila have an equipped kitchen (hob, oven, fridge, utensils). Chorba, mhadjeb, grilled fish, or couscous can all be prepared with this basic equipment, with no professional gear or utensils brought from outside.</p>
+<p>Yes, it is entirely possible to cook <strong>traditional Algerian recipes</strong> in a holiday apartment in Skikda: all 7 apartments at Résidence Oasis in Filfila have an equipped kitchen (hob, oven, fridge, utensils). Chorba, mhadjeb, grilled fish, or couscous can all be prepared with this basic equipment, with no professional gear or utensils brought from outside.</p>
 
 <p>For a family trip, a stay with friends, or a diaspora member rediscovering the flavours of home, cooking on site changes the nature of the stay: meals at flexible hours, fresh produce bought locally, and real savings on the food budget. This article details the recipes best suited to an apartment kitchen, where to find ingredients around Filfila, and which accommodation format is most practical depending on the dish planned.</p>
 
@@ -128,7 +127,7 @@ faq:
 
 <h2>Booking the right format to cook in Skikda</h2>
 
-<p>Residence Oasis, 700 m from the sea in Filfila, offers 7 equipped apartments, from the 3-person studio to the F3 with terrace for up to 8 people. {{PRICING_TABLE}} shows every format and its capacity. Listed rates are net, with no deposit or hidden fees, and a 10% discount from 7 nights. {{EXTRA_PERSON_NOTE}}</p>
+<p>Résidence Oasis, 700 m from the sea in Filfila, offers 7 equipped apartments, from the 3-person studio to the F3 with terrace for up to 8 people. {{PRICING_TABLE}} shows every format and its capacity. Listed rates are net, with no deposit or hidden fees, and a 10% discount from 7 nights. {{EXTRA_PERSON_NOTE}}</p>
 
 <p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance paid on arrival, in dinars or euros. To compare kitchens by format, <a href="/en/apartments">all residence accommodations</a> present each apartment in detail, and the <a href="/en/contact">contact page and directions</a> let you ask any question before booking.</p>
 
@@ -139,7 +138,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you really cook traditional Algerian dishes in a holiday apartment in Skikda?</h3>
-<p class="p2">Yes. All 7 apartments at <strong>Residence Oasis</strong> in Filfila have an equipped kitchen (hob, oven, fridge, utensils), enough to prepare a chorba, a mhadjeb, or grilled fish. Only dishes requiring very specific equipment sometimes need an adaptation.</p>
+<p class="p2">Yes. All 7 apartments at <strong>Résidence Oasis</strong> in Filfila have an equipped kitchen (hob, oven, fridge, utensils), enough to prepare a chorba, a mhadjeb, or grilled fish. Only dishes requiring very specific equipment sometimes need an adaptation.</p>
 
 <h3 class="p1">Which Algerian dishes are easiest to prepare in a holiday apartment?</h3>
 <p class="p2"><strong>Chorba frik, mhadjeb, and grilled fish</strong> remain the most accessible with standard equipment, taking thirty minutes to an hour. Couscous and chakhchoukha take more time, better suited to an <a href="/en/apartments/f3-terrasse-7">F3 with terrace</a> than a studio.</p>

@@ -13,7 +13,6 @@ keywords:
   - détente vacances skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Lumière de fin de journée sur la plage Larbi Ben M'hidi à Filfila, près de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on pratiquer le yoga en plein air à Filfila ?"
     a: "Oui. La plage Larbi Ben M'hidi est publique, gratuite et longue de 7 km. On y trouve facilement un coin tranquille tôt le matin. La résidence n'organise pas de cours : la pratique est libre et autonome."

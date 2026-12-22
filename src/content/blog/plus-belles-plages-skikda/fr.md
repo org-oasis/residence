@@ -1,6 +1,6 @@
 ---
 title: "Quelles sont les plus belles plages de Skikda ? Guide 2026"
-description: "Tour d'horizon des plus belles plages de Skikda : Filfila, Larbi Ben M'hidi, Grande Plage et Stora, avec conseils pratiques pour 2026."
+description: "Plages de Skikda à choisir selon l'envie : longue plage publique de Filfila, plages privées payantes, Grande Plage, Stora et plages sauvages, avec distances."
 datePublished: "2026-07-25"
 dateModified: "2026-12-22"
 cluster: "plages"
@@ -13,139 +13,131 @@ keywords:
   - où se baigner skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les plus belles plages de Skikda ?"
-    a: "Les plus citées sont Larbi Ben M'hidi (ex-Jeanne d'Arc) à Filfila pour son sable fin et sa proximité avec les résidences, la Grande Plage pour son étendue adaptée aux familles nombreuses, et la plage de Stora pour son ambiance de port animé. Le choix dépend surtout du profil recherché : farniente familial, grands espaces ou vie de port."
-  - q: "Quelle est la plage la plus proche de Filfila ?"
-    a: "La plage Larbi Ben M'hidi, ex-Jeanne d'Arc, est la plus proche du quartier Jeanne d'Arc à Filfila, à environ 700 m des résidences meublées de la zone. Elle se rejoint facilement à pied en 10 à 15 minutes ou en quelques minutes en voiture, ce qui en fait la référence pour un séjour sans déplacement quotidien contraignant."
+    a: "Cela dépend de votre envie : Larbi Ben M'hidi à Filfila pour une longue plage publique accessible à pied, les plages privées des hôtels, la Grande Plage à Aïn Zouit, ou Stora à côté de son port."
+  - q: "Quelle est la plage la plus proche de la Résidence Oasis ?"
+    a: "La plage privée de Rusica Park est à 600 m, avec une entrée payante. La plage publique Larbi Ben M'hidi, gratuite, est à 700 m, soit environ 10 minutes à pied."
   - q: "Les plages de Skikda sont-elles gratuites ?"
-    a: "Oui, l'accès aux plages publiques de la wilaya de Skikda est gratuit, comme sur l'ensemble du littoral algérien. Certaines zones proposent la location de parasols et transats à la journée pour ceux qui préfèrent ne rien transporter, mais aucune plage ne facture l'accès au sable ou à la mer."
+    a: "Les plages publiques sont gratuites, comme le prévoit la loi algérienne. Les plages privées des hôtels, comme celles de Rusica Park et du Royal Tulip, font payer l'entrée. Les prix se demandent sur place."
   - q: "Quelle est la meilleure période pour profiter des plages de Skikda ?"
-    a: "L'été, quand les postes de secours sont ouverts : du 17 juin au 30 septembre en 2023, avec un pic de fréquentation en juillet-août. L'eau atteint environ 26 °C en août. Juin et septembre offrent un excellent compromis entre température de l'eau agréable et affluence plus légère sur le sable."
+    a: "Pour une baignade surveillée, l'été : en 2023, les postes de secours étaient ouverts du 17 juin au 30 septembre. L'eau atteint environ 26 °C en août. Elle reste douce jusqu'en novembre, mais sans surveillance."
   - q: "Y a-t-il des plages surveillées à Skikda ?"
-    a: "Plusieurs plages principales de la wilaya, dont certaines zones de Filfila et de Stora, bénéficient d'une surveillance en haute saison durant les mois d'été. Il reste toutefois recommandé de vérifier la présence effective d'un poste de secours et de respecter les zones de baignade autorisées, notamment avec des enfants."
+    a: "Oui, en été, sur les plages autorisées. En 2023, la surveillance allait du 17 juin au 30 septembre, de 9h à 19h. Appelez la protection civile au 14 ou au 1021 pour connaître les plages surveillées cette année."
   - q: "Peut-on rejoindre plusieurs plages de Skikda sans voiture ?"
-    a: "Depuis Filfila, la plage Larbi Ben M'hidi se rejoint aisément à pied. Pour explorer la Grande Plage ou Stora, un taxi ou une location de voiture reste plus pratique : la Grande Plage, à Aïn Zouit, est à environ 33 km de Filfila."
+    a: "Depuis la résidence, Larbi Ben M'hidi et les plages privées de Rusica Park et du Royal Tulip se rejoignent à pied. Pour Stora (22 km) ou la Grande Plage (33 km), il faut une voiture ou un taxi."
 ---
 
-<p>Trouver <strong>les plus belles plages de Skikda</strong> demande de connaître un littoral qui s'étend de Filfila jusqu'à Collo, avec des ambiances très différentes d'une crique à l'autre. Entre le sable fin de Filfila, l'étendue de la Grande Plage et l'animation du port de Stora, la wilaya de Skikda offre un choix bien plus riche que ce que laissent supposer les cartes touristiques généralistes.</p>
+<p>Les <strong>plus belles plages de Skikda</strong> dépendent de ce que vous cherchez : la longue plage publique Larbi Ben M'hidi à Filfila, les plages privées payantes des hôtels, la Grande Plage à Aïn Zouit, Stora à côté de son port, ou les plages sauvages de l'est et de l'ouest. Voici leurs distances depuis la Résidence Oasis et les règles de baignade à vérifier.</p>
 
-<p>Pour un voyageur qui prépare son séjour, la question n'est pas seulement "où se baigner" mais surtout "quelle plage correspond à quel usage" : farniente en famille, tranquillité pour un couple, ou ambiance vivante avec restaurants de poisson à proximité. Cet article détaille les plages incontournables de la wilaya, leurs points forts respectifs, la saisonnalité de la baignade et les conseils pratiques pour organiser des journées plage sans mauvaise surprise.</p>
+<p>Une plage peut plaire et rester interdite à la baignade. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. Avant chaque sortie, vérifiez la liste de l'année auprès de la protection civile, au 14 ou au 1021, ou de la commune.</p>
 
 <h2>Panorama des plages de la wilaya de Skikda</h2>
 
-<p>Le littoral de la <strong>wilaya de Skikda</strong> alterne plages de sable, criques rocheuses et zones portuaires. La majorité des plages fréquentées par les visiteurs se répartissent entre Filfila, Stora et Aïn Zouit, avec Collo plus à l'ouest pour les amateurs de littoral préservé.</p>
+<p>Le littoral de la <strong>wilaya de Skikda</strong> s'étend des deux côtés de la ville. Filfila est à l'est. Stora, Aïn Zouit et Collo sont à l'ouest : pour y aller depuis Filfila, il faut passer Skikda.</p>
 
 <h3>Filfila et la plage Larbi Ben M'hidi</h3>
 
-<p>La plage <strong>Larbi Ben M'hidi</strong>, anciennement Jeanne d'Arc, reste la référence du quartier Jeanne d'Arc à Filfila. Son sable fin et sa faible profondeur près du bord en font une valeur sûre pour les familles avec jeunes enfants. Sa proximité immédiate avec les résidences meublées de la zone, à environ 700 m, en fait le choix le plus pratique pour un séjour sans contrainte de déplacement quotidien.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, anciennement Jeanne d'Arc, est une plage publique et gratuite de sable, longue de 7 km. Elle est à 700 m de la résidence, environ 10 minutes à pied. En 2023, la baignade y était autorisée entre les postes de la protection civile. Restez loin du rejet d'eaux usées signalé sur cette plage.</p>
 
-<h3>La Grande Plage, pour les groupes nombreux</h3>
+<h3>Les plages privées des hôtels</h3>
 
-<p>Plus étendue, la Grande Plage accueille sans difficulté les familles élargies et les groupes d'amis. Son sable large permet d'installer plusieurs parasols sans se sentir à l'étroit, même en pleine haute saison. C'est l'option la plus adaptée lorsqu'un séjour rassemble plusieurs générations ou plusieurs foyers. Elle se trouve à Aïn Zouit, à l'ouest de Stora, à environ 33 km de Filfila, soit 40 à 45 minutes en voiture.</p>
+<p>Quatre plages privées se trouvent à moins de 5 km de la résidence : Rusica Park (600 m), le Royal Tulip (1 km), l'hôtel Belle Vue (2,6 km) et La Piscine Beach (4,9 km). L'entrée est payante. Les prix, les jours et les horaires se demandent sur place.</p>
 
-<h3>Les Calatines, à vérifier avant de s'y rendre</h3>
+<h3>La Grande Plage et Les Calatines, à Aïn Zouit</h3>
 
-<p>La plage des Calatines se trouve dans la commune d'Aïn Zouit, à l'ouest de Stora, à environ 31 km de Filfila par la route, soit environ 45 minutes. En juillet 2023, elle figurait sur la liste des plages interdites à la baignade. Un arrêté du wali fixe cette liste chaque été, et elle peut changer d'une année à l'autre. Avant de prévoir une sortie, consultez les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a> et vérifiez auprès de la Protection civile (14 ou 1021) ou de la mairie.</p>
+<p>La <a href="/fr/blog/grande-plage-skikda">Grande Plage</a> se trouve à Aïn Zouit, à l'ouest de Skikda, et non au centre-ville. Comptez 33 km depuis la résidence, soit 40 à 45 minutes. Dans la même commune, la baignade aux Calatines était interdite en 2023. La liste peut changer chaque été : lisez les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a> avant de partir.</p>
 
-<h3>Stora, entre port et plage</h3>
+<h3>Stora et les plages plus lointaines</h3>
 
-<p>À l'ouest de Skikda, Stora combine un port de pêche actif et une plage à l'ambiance différente du reste du littoral. C'est également le point de départ privilégié pour une excursion en bateau vers les criques et grottes marines de la côte rocheuse, une activité qui change du farniente classique.</p>
+<p><a href="/fr/blog/plage-stora">Stora</a> est un port de pêche à l'ouest de Skikda, à 22 km de la résidence. À l'est de Filfila, les plages sauvages n'ont pas d'équipement : la plage Sophia est à 19 km par une route très sinueuse, et Guerbaz n° 1 à 21 km. La page <a href="/fr/attractions">plages autour de la résidence</a> donne les autres distances et l'état de la route.</p>
 
 <h2>Comparatif des principales plages de Skikda</h2>
 
 <table>
   <thead>
-    <tr><th>Plage</th><th>Ambiance</th><th>Idéal pour</th><th>Distance depuis Filfila</th></tr>
+    <tr><th>Plage</th><th>Type</th><th>Distance depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Familiale, sable fin</td><td>Familles, jeunes enfants</td><td>~700 m</td></tr>
-    <tr><td>Grande Plage</td><td>Étendue, animée</td><td>Groupes, familles nombreuses</td><td>Environ 33 km (Aïn Zouit)</td></tr>
-    <tr><td>Stora</td><td>Port de pêche, vivante</td><td>Excursion bateau, ambiance</td><td>Environ 30 minutes en voiture</td></tr>
-    <tr><td>Collo</td><td>Sauvage, préservée</td><td>Excursion d'une journée</td><td>Environ 1 h 35 en voiture</td></tr>
+    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Publique, gratuite</td><td>700 m, environ 10 min à pied</td></tr>
+    <tr><td>Rusica Park, Royal Tulip</td><td>Privées, entrée payante</td><td>600 m et 1 km</td></tr>
+    <tr><td>Belle Vue, La Piscine Beach</td><td>Privées, entrée payante</td><td>2,6 km et 4,9 km</td></tr>
+    <tr><td>Stora</td><td>À côté du port de pêche</td><td>22 km, un peu moins de 30 min</td></tr>
+    <tr><td>Grande Plage (Aïn Zouit)</td><td>À l'ouest de Skikda</td><td>33 km, 40 à 45 min</td></tr>
+    <tr><td>Collo</td><td>Sortie d'une journée</td><td>85 km, 1 h 35</td></tr>
   </tbody>
 </table>
 
-<h2>Saison de baignade et température de l'eau</h2>
+<h2>Quand se baigner</h2>
 
-<p>La <strong>saison de baignade à Skikda</strong> suit l'ouverture des postes de secours, tenus du 17 juin au 30 septembre en 2023. Juillet et août concentrent l'essentiel de l'affluence, avec une eau qui avoisine 26 °C en août. Juin et septembre restent des mois de choix : mer déjà ou encore chaude, avec un sable nettement moins fréquenté qu'en plein cœur de l'été.</p>
+<p>La mer est assez chaude de juin à novembre, avec environ 26 °C en août. La <strong>surveillance</strong> est plus courte : en 2023, les postes de secours étaient ouverts du 17 juin au 30 septembre, de 9h à 19h. En dehors de ces dates et de ces heures, personne n'est en poste.</p>
 
-<h3>Fréquentation par période</h3>
+<h3>Selon la période</h3>
 
 <ul>
-  <li>Juillet-août : forte affluence sur Larbi Ben M'hidi et la Grande Plage, réserver son hébergement à l'avance</li>
-  <li>Juin et septembre : excellent compromis météo/affluence, mer encore chaude</li>
-  <li>Octobre-novembre : postes de secours fermés, plages quasi désertes, à garder pour la promenade</li>
-  <li>Décembre-mai : hors saison de baignade, mais promenades côtières toujours agréables</li>
+  <li>De la mi-juin à fin septembre : vérifier les dates d'ouverture des postes de secours de l'année</li>
+  <li>Octobre et novembre : mer encore douce, mais postes de secours fermés</li>
+  <li>De décembre à mai : la plage se prête à la marche plus qu'à la baignade</li>
 </ul>
 
-<h2>Activités complémentaires à la plage</h2>
+<h2>Que faire en plus de la baignade</h2>
 
-<p>Au-delà de la baignade, plusieurs activités enrichissent un séjour plage à Skikda. Le <strong>Marina d'Or Water Park</strong> à Filfila propose toboggans et bassins pour les journées où les enfants réclament autre chose que le sable. Pour un hébergement de standing à proximité des sites, le Rusica Park 4 étoiles et le Royal Tulip 5 étoiles complètent l'offre hôtelière locale, en alternative aux appartements meublés.</p>
+<p>Des jet-skis, des bateaux, des paddles et des kayaks se louent sur les plages de Filfila. Les prix, les dates et les conditions d'âge ou de permis se vérifient sur place. Rusica Park a un parc aquatique à 600 m de la résidence. Pour l'autre parc du secteur, lisez l'article sur le <a href="/fr/blog/marina-dor-water-park-filfila">Marina d'Or Water Park</a>.</p>
 
-<h3>Excursion en bateau depuis Stora</h3>
+<h3>Une sortie en bateau</h3>
 
-<p>Depuis le port de Stora, des excursions en bateau permettent de longer la côte rocheuse et de découvrir des criques et grottes marines inaccessibles à pied. C'est l'une des façons les plus recommandées de voir le littoral de Skikda sous un autre angle, en complément des journées farniente.</p>
+<p>Pour une sortie en mer, demandez sur place les horaires, le prix et le nombre de gilets avant de payer. Aucun horaire fixe n'est confirmé. Le guide sur la <a href="/fr/blog/securite-sortie-bateau-stora">sécurité d'une sortie en bateau à Stora</a> donne les points à contrôler.</p>
 
 <h2>Où loger pour profiter des plages de Skikda</h2>
 
-<p>Le choix de l'hébergement conditionne fortement le confort des journées plage. La Résidence Oasis, à Filfila, se situe à 700 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied sans dépendre d'une voiture pour les allers-retours quotidiens. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>La Résidence Oasis est à Filfila, à 700 m de la mer. La plage publique et deux plages privées se rejoignent à pied. Pour les autres, il faut une voiture. Les <a href="/fr/apartments">sept appartements</a> accueillent de 3 à 8 personnes.</p>
 
-<h3>Formats adaptés selon le profil de voyage</h3>
+<h3>Choisir le format</h3>
 
-<p>Pour un couple en quête d'un supplément bien-être après une journée de plage, le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> permet de prolonger la détente une fois rentré. Pour une famille avec plusieurs enfants, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre plus d'espace commun pour les repas et les fins de journée.</p>
+<p>Le <a href="/fr/apartments/f2-jacuzzi-3">F2 n° 3</a>, pour 4 personnes, a un jacuzzi et un sauna. Le <a href="/fr/apartments/f3-terrasse-7">F3</a>, pour 8 personnes, a la seule terrasse privative de la résidence. Tous les logements ont une cuisine équipée et un lave-linge, utile après la plage. Les serviettes de plage ne sont pas fournies.</p>
 
-<h3>Réservation et modalités pratiques</h3>
+<h3>Réserver</h3>
 
-<p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates. Le solde se règle à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, un levier intéressant pour un séjour plage prolongé en pleine saison.</p>
+<p>La réservation se fait par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>, dès que les dates sont connues. Une nuit versée d'avance par virement CCP confirme le séjour. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution. Une remise de 10 % s'applique à partir de 7 nuits.</p>
 
-<h2>Erreurs fréquentes à éviter sur les plages de Skikda</h2>
-
-<p>Quelques erreurs reviennent régulièrement chez les visiteurs qui découvrent le littoral de Skikda pour la première fois. Les anticiper évite une journée gâchée par un embouteillage de parking ou une plage bondée alors qu'une alternative plus calme se trouvait à quelques minutes.</p>
+<h2>Erreurs à éviter</h2>
 
 <ul>
-  <li>Se limiter à une seule plage pendant tout le séjour alors que chacune offre une ambiance différente</li>
-  <li>Sous-estimer l'affluence du week-end en juillet-août, notamment sur la Grande Plage</li>
-  <li>Se rendre aux Calatines ou sur une crique isolée sans vérifier que la baignade y est autorisée cette année</li>
-  <li>Partir en excursion bateau depuis Stora sans vérifier les conditions de mer du jour</li>
-  <li>Négliger la crème solaire en début et fin de saison de baignade, quand le réflexe est moins automatique</li>
+  <li>Chercher la Grande Plage au centre de Skikda : elle est à Aïn Zouit</li>
+  <li>Aller aux Calatines ou sur une plage sauvage sans vérifier que la baignade y est autorisée cette année</li>
+  <li>Croire que toutes les plages sont gratuites : l'entrée des plages privées est payante</li>
+  <li>Se baigner après la fermeture des postes de secours en pensant être surveillé</li>
 </ul>
 
-<h2>Appartement ou hôtel pour un séjour plage à Skikda ?</h2>
-
-<p>Pour un séjour centré sur les plages, un appartement meublé présente plusieurs avantages par rapport à une chambre d'hôtel classique : cuisine équipée pour préparer des repas légers entre deux baignades, espace suffisant pour étendre les serviettes et sécher le matériel de plage, et souvent un tarif par personne plus avantageux pour une famille ou un groupe. Le Rusica Park 4 étoiles et le Royal Tulip 5 étoiles restent des options valables pour un séjour plus formel, mais un appartement à Filfila reste la solution la plus flexible pour enchaîner les journées plage sans contrainte d'horaires de restauration.</p>
-
-<h2>Conseils pratiques avant une journée plage à Skikda</h2>
+<h2>Avant une journée à la plage</h2>
 
 <ul>
-  <li>Prévoir de l'eau et un chapeau : peu d'ombre naturelle sur certaines plages en milieu de journée</li>
-  <li>Arriver tôt le matin en juillet-août pour trouver un bon emplacement sur les plages les plus fréquentées</li>
+  <li>Emporter de l'eau, un chapeau et de l'ombre : aucun équipement n'est garanti hors des plages privées</li>
   <li>Se baigner entre les postes de secours, pendant leurs heures, et loin du rejet d'eaux usées à Larbi Ben M'hidi</li>
-  <li>Privilégier la fin d'après-midi, ou s'éloigner des accès principaux de Larbi Ben M'hidi, pour éviter la foule</li>
-  <li>Combiner plage le matin et excursion en bateau ou visite du centre-ville l'après-midi pour varier le séjour</li>
+  <li>Garder les enfants à portée de main dans l'eau</li>
+  <li>Noter les numéros d'urgence : protection civile 14 ou 1021, garde-côtes 1054</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>Les <strong>plus belles plages de Skikda</strong> couvrent un éventail large : Larbi Ben M'hidi pour la proximité et le confort familial, la Grande Plage pour les groupes, et Stora pour l'ambiance et les excursions en mer. Loger à Filfila, à 700 m de la mer, permet de rejoindre la première à pied, les deux autres demandent un trajet en voiture. Pour visualiser le cadre du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque plage et chaque activité en profondeur.</p>
+<p>Pour une plage à pied, choisissez Larbi Ben M'hidi, à 700 m de la résidence. Pour des services payants, regardez les plages privées des hôtels. Pour une sortie en voiture, la Grande Plage et Stora sont à l'ouest de Skikda, et les plages sauvages à l'est de Filfila. Dans tous les cas, la liste des plages autorisées se vérifie chaque été. La <a href="/fr/gallery">galerie photos</a> montre les logements et la plage.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quelles sont les plus belles plages de Skikda ?</h3>
-<p class="p2">Les plus citées sont <strong>Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc) à Filfila pour son sable fin, la Grande Plage pour son étendue, et la plage de Stora pour son ambiance de port animé. Le choix dépend du profil recherché.</p>
+<p class="p2">Cela dépend de votre envie : <strong>Larbi Ben M'hidi</strong> à Filfila pour une longue plage publique accessible à pied, les plages privées des hôtels, la <a href="/fr/blog/grande-plage-skikda">Grande Plage</a> à Aïn Zouit, ou Stora à côté de son port.</p>
 
-<h3 class="p1">Quelle est la plage la plus proche de Filfila ?</h3>
-<p class="p2">La plage <strong>Larbi Ben M'hidi</strong>, ex-Jeanne d'Arc, est la plus proche du quartier Jeanne d'Arc à Filfila, à environ 700 m des résidences meublées de la zone. Voir <a href="/fr/apartments">studios et F2/F3 disponibles</a> à proximité.</p>
+<h3 class="p1">Quelle est la plage la plus proche de la Résidence Oasis ?</h3>
+<p class="p2">La plage privée de Rusica Park est à 600 m, avec une entrée payante. La plage publique <strong>Larbi Ben M'hidi</strong>, gratuite, est à 700 m, soit environ 10 minutes à pied.</p>
 
 <h3 class="p1">Les plages de Skikda sont-elles gratuites ?</h3>
-<p class="p2">Oui, l'accès aux <strong>plages publiques</strong> de la wilaya de Skikda est gratuit. Certaines zones proposent la location de parasols et transats à la journée pour ceux qui préfèrent ne rien transporter.</p>
+<p class="p2">Les <strong>plages publiques</strong> sont gratuites, comme le prévoit la loi algérienne. Les plages privées des hôtels, comme celles de Rusica Park et du Royal Tulip, font payer l'entrée. Les prix se demandent sur place.</p>
 
 <h3 class="p1">Quelle est la meilleure période pour profiter des plages de Skikda ?</h3>
-<p class="p2">La <strong>saison de baignade</strong> suit l'ouverture des postes de secours, du 17 juin au 30 septembre en 2023, avec un pic en juillet-août. L'eau atteint environ 26 °C en août. Juin et septembre offrent le meilleur compromis entre température agréable et affluence plus légère.</p>
+<p class="p2">Pour une baignade surveillée, l'été : en 2023, les postes de secours étaient ouverts du <strong>17 juin au 30 septembre</strong>. L'eau atteint environ 26 °C en août. Elle reste douce jusqu'en novembre, mais sans surveillance.</p>
 
 <h3 class="p1">Y a-t-il des plages surveillées à Skikda ?</h3>
-<p class="p2">Plusieurs plages principales, dont certaines zones de <strong>Filfila et de Stora</strong>, bénéficient d'une surveillance en haute saison. Il reste recommandé de vérifier la présence effective d'un poste de secours, notamment avec des enfants.</p>
+<p class="p2">Oui, en été, sur les plages autorisées. En 2023, la surveillance allait du 17 juin au 30 septembre, de 9h à 19h. Appelez la protection civile au <strong>14 ou au 1021</strong> pour connaître les plages surveillées cette année.</p>
 
 <h3 class="p1">Peut-on rejoindre plusieurs plages de Skikda sans voiture ?</h3>
-<p class="p2">Depuis Filfila, la plage <strong>Larbi Ben M'hidi</strong> se rejoint à pied. Pour la Grande Plage (environ 33 km) ou Stora, un taxi ou une location de voiture reste plus pratique. Réserver via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p class="p2">Depuis la résidence, <strong>Larbi Ben M'hidi</strong> et les plages privées de Rusica Park et du Royal Tulip se rejoignent à pied. Pour Stora (22 km) ou la Grande Plage (33 km), il faut une voiture ou un taxi.</p>

@@ -13,7 +13,6 @@ keywords:
   - renting a month in skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Can you rent an apartment in Skikda for an extended stay?"
     a: "Yes. The furnished studios, F2 and F3 apartments in Filfila are rented for a few nights just as easily as for several weeks. A 10% discount applies automatically from 7 nights of booking, whatever the format chosen. Beyond that, the length of stay is negotiated directly with the owner over WhatsApp, with no additional tier or long-term contract."

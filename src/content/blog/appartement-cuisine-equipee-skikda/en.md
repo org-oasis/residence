@@ -4,7 +4,7 @@ description: "Equipped kitchens in Skikda: what's included, the benefits of cook
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Can you cook your own meals in Skikda apartments?"
-    a: "Yes. Every apartment at Oasis Residence in Filfila comes with an equipped kitchen: at minimum a stovetop, oven, refrigerator and coffee maker. This lets you prepare every meal of the day on site, from breakfast to dinner, without systematically relying on restaurants."
+    a: "Yes. Every apartment at Résidence Oasis in Filfila comes with an equipped kitchen: at minimum a stovetop, oven, refrigerator and coffee maker. This lets you prepare every meal of the day on site, from breakfast to dinner, without systematically relying on restaurants."
   - q: "What kitchen equipment is included in the rental?"
     a: "The basics include a stovetop, oven, refrigerator, coffee maker, full crockery and common kitchen utensils. Depending on the format, some apartments add a dishwasher or a microwave. It's advisable to confirm the exact list before booking if you have a specific need (blender, steamer, etc.)."
   - q: "Is it cheaper to cook than to eat out in Skikda?"
@@ -21,9 +21,9 @@ faq:
 
 <p>For families, travellers with young children or anyone keeping an eye on their holiday budget, this option completely changes how a stay is organised. This guide details what an equipped kitchen in Skikda actually includes, the concrete benefits of cooking on site, where to source fresh produce, and what to check before booking depending on your travel profile.</p>
 
-<h2>What an equipped kitchen at Oasis Residence includes</h2>
+<h2>What an equipped kitchen at Résidence Oasis includes</h2>
 
-<p>A genuine <strong>equipped kitchen</strong> goes beyond a single hot plate sitting on a countertop. At Oasis Residence, in Filfila, every apartment has an identical baseline of equipment, with some variation by format.</p>
+<p>A genuine <strong>equipped kitchen</strong> goes beyond a single hot plate sitting on a countertop. At Résidence Oasis, in Filfila, every apartment has an identical baseline of equipment, with some variation by format.</p>
 
 <h3>Base equipment present in every apartment</h3>
 
@@ -134,12 +134,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Cooking your own meals in a Skikda apartment isn't just possible, it's actually one of the main advantages of staying in a furnished residence rather than a hotel. The equipped kitchen, present in every format at Oasis Residence in Filfila, lets you prepare every meal of the day, noticeably reduces the holiday budget, and adapts to the specific needs of a family with a baby or a particular diet. To compare kitchens across apartment formats, check <a href="/en/apartments">all residence accommodations</a> or contact the team directly via the <a href="/en/contact">contact page and directions</a> for any question about available equipment.</p>
+<p>Cooking your own meals in a Skikda apartment isn't just possible, it's actually one of the main advantages of staying in a furnished residence rather than a hotel. The equipped kitchen, present in every format at Résidence Oasis in Filfila, lets you prepare every meal of the day, noticeably reduces the holiday budget, and adapts to the specific needs of a family with a baby or a particular diet. To compare kitchens across apartment formats, check <a href="/en/apartments">all residence accommodations</a> or contact the team directly via the <a href="/en/contact">contact page and directions</a> for any question about available equipment.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you cook your own meals in Skikda apartments?</h3>
-<p class="p2">Yes. Every <a href="/en/apartments">apartment at Oasis Residence</a> in Filfila comes with an equipped kitchen: at minimum a stovetop, oven, refrigerator and coffee maker. This lets you prepare every meal of the day on site, from breakfast to dinner.</p>
+<p class="p2">Yes. Every <a href="/en/apartments">apartment at Résidence Oasis</a> in Filfila comes with an equipped kitchen: at minimum a stovetop, oven, refrigerator and coffee maker. This lets you prepare every meal of the day on site, from breakfast to dinner.</p>
 
 <h3 class="p1">What kitchen equipment is included in the rental?</h3>
 <p class="p2">The basics include a <strong>stovetop, oven, refrigerator, coffee maker</strong>, full crockery and common utensils. Depending on the format, some apartments add a dishwasher or microwave. It's advisable to confirm the exact list before booking for a specific need.</p>

@@ -13,7 +13,6 @@ keywords:
   - randonnée courte skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Combien de temps dure la randonnée Stora - Carrière ?"
     a: "Le trajet se parcourt en une trentaine de minutes sur un rythme tranquille, ce qui en fait l'une des sorties nature les plus courtes de la wilaya de Skikda. Comptez plutôt 45 minutes à 1 heure aller-retour avec des arrêts photo aux points de vue, et un peu plus si le groupe inclut de jeunes enfants ou des marcheurs peu habitués aux sentiers côtiers."

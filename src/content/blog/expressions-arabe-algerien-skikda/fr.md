@@ -13,7 +13,6 @@ keywords:
   - communiquer en darija skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage méditerranéenne"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment dit-on merci en arabe algérien ?"
     a: "Saha (صحة) dans la vie courante. Ya'tik essaha (يعطيك الصحة) est plus chaleureux et s'adresse à quelqu'un qui vient de rendre service."

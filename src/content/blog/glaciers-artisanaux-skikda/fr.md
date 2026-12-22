@@ -13,7 +13,6 @@ keywords:
   - glacier filfila
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage et parasols au coucher du soleil près de Filfila, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où trouver une glace artisanale à Skikda ?"
     a: "D'abord sur le front de mer de Stora, le soir en été, puis au centre-ville de Skikda. Les adresses changent selon les saisons : mieux vaut regarder les bacs et demander ce qui est fait sur place."

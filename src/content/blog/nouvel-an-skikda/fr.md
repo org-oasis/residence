@@ -13,7 +13,6 @@ keywords:
   - jacuzzi hiver skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on se baigner à Skikda pour le Nouvel An ?"
     a: "Non, la saison de baignade à Skikda s'étend de juin à novembre. Fin décembre, la mer reste visible et la promenade côtière agréable par temps clément, mais la baignade n'est plus la raison de venir. Le F2 avec jacuzzi privatif offre une alternative bien-être pour profiter de l'eau chaude sans dépendre de la météo ou de la saison."

@@ -13,7 +13,6 @@ keywords:
   - cadeaux algérie voyage
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage et parasols vus de haut au coucher du soleil, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les meilleurs souvenirs à rapporter de Skikda ?"
     a: "Trois catégories dominent : les produits alimentaires (pâtisseries orientales, huile d'olive, miel, épices), l'artisanat local (poterie, tissage, vannerie) et les objets liés à la mer (savon à l'huile d'olive, produits de la pêche transformés). Les pâtisseries traditionnelles comme le makroud ou le baklawa restent le souvenir le plus demandé car elles se conservent plusieurs jours et évoquent directement un séjour en Algérie."

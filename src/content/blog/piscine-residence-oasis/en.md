@@ -13,7 +13,6 @@ keywords:
   - pool alternative skikda
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Does Résidence Oasis have a swimming pool?"
     a: "No. The 7 apartments at Résidence Oasis do not include an on-site pool. The residence relies on its location 700 m from the sea in the Jeanne d'Arc district of Filfila rather than on a shared pool, and only one unit, the F2 with a private jacuzzi and sauna, offers an indoor wellness alternative."

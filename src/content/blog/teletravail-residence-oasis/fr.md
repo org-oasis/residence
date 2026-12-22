@@ -13,7 +13,6 @@ keywords:
   - digital nomad algérie
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on télétravailler depuis la Résidence Oasis ?"
     a: "Oui. Les 7 appartements de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour installer un ordinateur, à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila. Le studio convient à une personne seule, le F2 à un couple, le F3 avec terrasse à une famille qui combine travail et école à distance sur plusieurs semaines."

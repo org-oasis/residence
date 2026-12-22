@@ -13,7 +13,6 @@ keywords:
   - constantine depuis filfila
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable et mer sous un ciel bleu, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la distance entre Skikda et Constantine ?"
     a: "La distance routière est d'environ 80 km depuis le centre de Skikda et 90 km depuis Filfila, par la RN3 en direction du sud puis l'autoroute Est-Ouest. C'est l'un des trajets interwilayas les plus courts au départ de Skikda, ce qui en fait une excursion réalisable sur une journée."

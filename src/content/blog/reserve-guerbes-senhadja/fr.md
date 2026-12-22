@@ -13,7 +13,6 @@ keywords:
   - excursion nature skikda
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable et vagues devant des montagnes boisées"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve la zone humide de Guerbès-Senhadja ?"
     a: "À l'est de la wilaya de Skikda, sur le même axe routier que Chetaïbi. Depuis Filfila, déjà située à l'est de la ville, la route part directement vers l'est : environ 23 km et une demi-heure jusqu'aux abords de Guerbès, sans repasser par Skikda."

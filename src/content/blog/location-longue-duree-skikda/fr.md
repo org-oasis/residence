@@ -13,7 +13,6 @@ keywords:
   - louer un mois skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer un appartement à Skikda pour un long séjour ?"
     a: "Oui. Les studios, F2 et F3 meublés de Filfila se louent aussi bien pour quelques nuits que pour plusieurs semaines. Une remise de 10 % s'applique automatiquement à partir de 7 nuits de location, quel que soit le format choisi. Au-delà, la durée se négocie directement avec le propriétaire par WhatsApp, sans palier supplémentaire ni engagement contractuel long."

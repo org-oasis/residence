@@ -13,7 +13,6 @@ keywords:
   - organiser une excursion filfila
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il des visites guidées organisées à Skikda ?"
     a: "Il n'existe pas de grande agence internationale implantée à Skikda comparable à celles des destinations touristiques classiques. Les visites organisées passent surtout par de petites agences locales basées à Skikda ou Constantine, ou par un chauffeur-guide indépendant recommandé sur place. La majorité des visiteurs combinent en pratique une voiture de location avec un itinéraire préparé à l'avance."

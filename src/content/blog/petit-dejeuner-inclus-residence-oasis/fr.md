@@ -13,7 +13,6 @@ keywords:
   - préparer son petit-déjeuner skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Le petit-déjeuner est-il inclus dans le tarif de la nuitée à la Résidence Oasis ?"
     a: "Non. La Résidence Oasis fonctionne sur le modèle de la location meublée équipée, pas sur celui de l'hôtel avec demi-pension. Le tarif affiché couvre le logement, l'eau, l'électricité, le Wi-Fi, la climatisation et l'entretien, mais aucun repas n'est servi ni facturé en supplément. Les 7 appartements disposent tous d'une cuisine complète permettant de préparer son petit-déjeuner comme n'importe quel autre repas de la journée."

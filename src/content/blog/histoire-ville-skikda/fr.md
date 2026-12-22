@@ -13,7 +13,6 @@ keywords:
   - ville de skikda origine
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le nom antique de la ville de Skikda ?"
     a: "Skikda s'appelait Rusicade dans l'Antiquité, un comptoir d'origine punique devenu port important sous l'Empire romain. Ce nom antique reste la référence historique la plus citée quand on évoque les origines de la ville, bien avant l'arrivée de la colonisation française au XIXe siècle."

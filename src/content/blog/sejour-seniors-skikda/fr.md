@@ -13,7 +13,6 @@ keywords:
   - skikda personnes âgées
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda convient-elle à un séjour senior ?"
     a: "Oui, pour un voyageur qui recherche un rythme calme plutôt qu'une destination festive. La Résidence Oasis se trouve à 700 m de la mer à Filfila, propose 3 appartements au 1er étage sur ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse (octobre à mai) offre un climat doux avec beaucoup moins d'affluence sur les plages et dans les restaurants."

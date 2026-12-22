@@ -13,7 +13,6 @@ keywords:
   - vacances entre amis algérie
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quel logement choisir pour un séjour entre amis à Skikda ?"
     a: "Pour un groupe d'amis à Skikda, le F3 avec terrasse privative de la Résidence Oasis reste le choix le plus simple : il accueille jusqu'à 8 personnes en capacité de base, et jusqu'à 10 avec les deux personnes supplémentaires autorisées moyennant supplément. Un seul logement suffit donc pour la plupart des groupes d'amis, sans avoir à coordonner plusieurs appartements séparés."

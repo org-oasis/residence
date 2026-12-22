@@ -17,13 +17,13 @@ faq:
     a: "Ask the seafront hotels, Rusica Park or Royal Tulip, whether they have a step-free room and assisted access to their beach. A precise answer is needed before paying."
 ---
 
-<p>As far as we know, the beaches of Filfila are <strong>not equipped for wheelchairs</strong>: no matting and no confirmed beach wheelchair. The nearest, Larbi Ben M'hidi, is 700 m from Oasis Residence. A person who walks with some support can enjoy it. A wheelchair user needs a companion and their own equipment.</p>
+<p>As far as we know, the beaches of Filfila are <strong>not equipped for wheelchairs</strong>: no matting and no confirmed beach wheelchair. The nearest, Larbi Ben M'hidi, is 700 m from Résidence Oasis. A person who walks with some support can enjoy it. A wheelchair user needs a companion and their own equipment.</p>
 
 <p>This article states clearly what has been checked and what has not. When it comes to mobility, a vague promise can spoil a whole holiday. A frank answer before booking is better, even when it is not a favourable one.</p>
 
 <h2>First things first: the accommodation is upstairs</h2>
 
-<p>This is the deciding point. <strong>No apartment at Oasis Residence is on the ground floor</strong>, and there is no lift. There is at least one floor of stairs to climb on every trip. The staircase has a handrail.</p>
+<p>This is the deciding point. <strong>No apartment at Résidence Oasis is on the ground floor</strong>, and there is no lift. There is at least one floor of stairs to climb on every trip. The staircase has a handrail.</p>
 
 <table>
   <thead>

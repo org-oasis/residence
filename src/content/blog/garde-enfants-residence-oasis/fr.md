@@ -13,7 +13,6 @@ keywords:
   - vacances enfants skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Existe-t-il un service de garde d'enfants à la Résidence Oasis ?"
     a: "Non, la résidence ne propose pas de service formel de baby-sitting sur place. En revanche, plusieurs solutions pratiques permettent d'organiser un séjour en famille sans stress : choix de l'appartement, location de matériel bébé sur demande et réservation de plusieurs logements pour la famille élargie."

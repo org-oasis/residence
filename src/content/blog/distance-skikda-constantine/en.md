@@ -13,7 +13,6 @@ keywords:
   - constantine from filfila
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Sandy beach and sea under a blue sky, Skikda wilaya"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What is the distance between Skikda and Constantine?"
     a: "The road distance is about 80 km from central Skikda and 90 km from Filfila, via the RN3 heading south then the East-West highway. It's one of the shortest inter-wilaya trips from Skikda, making it a feasible day trip."
@@ -117,7 +116,7 @@ faq:
 
 <h2>Where to stay in Skikda to combine the beach and a Constantine excursion</h2>
 
-<p>Oasis Residence, in Filfila, is located 700 m from the sea, a convenient location for a beach stay that still leaves room for one or more excursions inland, including Constantine. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a couple to an extended family, with free parking for travellers with a personal vehicle for this type of excursion.</p>
+<p>Résidence Oasis, in Filfila, is located 700 m from the sea, a convenient location for a beach stay that still leaves room for one or more excursions inland, including Constantine. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a couple to an extended family, with free parking for travellers with a personal vehicle for this type of excursion.</p>
 
 <p>Booking is done directly by WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount automatically applies from 7 nights, leaving more budget available for one or more excursion days.</p>
 

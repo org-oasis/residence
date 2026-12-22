@@ -1,6 +1,6 @@
 ---
 title: "Which airport for Skikda? Constantine or Annaba"
-description: "Skikda has no airport. Constantine and Annaba serve the region: comparison, distances and the road to Filfila and Résidence Oasis."
+description: "Skikda has no airport. Constantine and Annaba are each about 100 km from Filfila: flights, taxi, bus, and how to choose for your journey."
 datePublished: "2026-07-31"
 dateModified: "2026-08-10"
 cluster: "transports"
@@ -13,120 +13,105 @@ keywords:
   - flights to skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Is there an airport in Skikda?"
-    a: "No. The city of Skikda has no commercial airport. The two airports serving the province are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 100 km away. Every flight to Skikda or Filfila therefore lands at one of the two, followed by one to two hours on the road."
-  - q: "Should I land in Constantine or Annaba?"
-    a: "Constantine is slightly closer and offers the widest range of connections, especially to Europe. Annaba sits at a comparable driving distance and makes a good alternative when the flight there is more direct or cheaper. Compare both before booking rather than picking one on principle."
-  - q: "How long is the drive from the airport to Filfila?"
-    a: "Expect roughly one to two hours from Constantine as well as from Annaba, for around a hundred kilometres in both cases. The real duration depends on traffic, the season and your landing time: in midsummer, coastal traffic lengthens the journey noticeably."
-  - q: "How do I get to Filfila from the airport?"
-    a: "Three options: a taxi taken on arrival, a private transfer arranged in advance, or a rental car collected at the terminal. A transfer booked beforehand is the most comfortable for a night arrival or with children, since it removes any negotiation outside the terminal."
-  - q: "Should I book my flight well in advance?"
-    a: "Yes, especially for July and August. Demand peaks then on routes to Constantine and Annaba, particularly from France. Booking several weeks ahead gives access to more convenient times and more reasonable fares."
-  - q: "Can I arrive at night at Résidence Oasis?"
-    a: "Yes. Reception operates around the clock and a late arrival is not a problem, provided you give your expected time. Sharing your flight number and arrival airport over WhatsApp lets us adjust the welcome and recommend the best transfer option."
+    a: "No. The nearest are Constantine and Annaba, each about 100 km from Filfila."
+  - q: "Which airport is closest to Filfila?"
+    a: "Both are about 100 km away. Choose by the direct flight and the arrival time, not by the distance."
+  - q: "Which flights reach Constantine from France?"
+    a: "The airport lists Paris, Marseille, Lyon, Nice, Lille, Strasbourg and Metz (page read on 22 December 2026). Check your dates with the airline."
+  - q: "Are there taxis at Constantine airport?"
+    a: "Yes, official yellow taxis, 24 hours a day, at the arrivals exit, according to the airport. Ask for the price to Filfila before you get in."
+  - q: "Does the residence arrange a transfer?"
+    a: "No, it has no shuttle. Book a taxi or a car before your flight."
+  - q: "What if my flight lands late?"
+    a: "Agree the time with the owner before the journey, because there is no reception desk. Tell them about any delay."
 ---
 
-<p>The city of <strong>Skikda has no commercial airport</strong>. Two airports serve the region: <strong>Constantine (Mohamed Boudiaf)</strong>, about 100 km away, and <strong>Annaba (Rabah Bitat)</strong>, about 100 km away. Either way, expect one to two hours on the road to reach Filfila. The choice therefore comes down to the flights available from your departure city, not to distance.</p>
+<p><strong>Which airport for Skikda?</strong> The city has none. The two nearest are Constantine (Mohamed Boudiaf) and Annaba (Rabah Bitat), each about 100 km from Filfila. So distance does not help you choose. Take the one with a direct flight from your city, at a time that lets you arrive in daylight.</p>
 
-<p>This is the first question travellers ask when planning a stay at <strong>Résidence Oasis</strong>, especially members of the diaspora booking from France months ahead. This guide compares both airports, details the final leg to Filfila, and explains how to organise the arrival so you don't lose half a holiday day in transit.</p>
+<p>This article gives what Constantine airport publishes, what to ask for Annaba, and the points to settle before you buy the ticket.</p>
 
-<h2>The two airports serving the Skikda region</h2>
-
-<p>Contrary to a persistent belief, no commercial flight lands in Skikda itself. The province is served by two hubs on either side, at very similar driving distances. Comparing them before booking avoids paying more for an identical road journey.</p>
-
-<h3>Constantine airport (Mohamed Boudiaf)</h3>
-
-<p>About a hundred kilometres from Filfila, <strong>Constantine airport</strong> is the larger of the two by traffic. It concentrates the widest range of connections, with domestic flights to major Algerian cities and regular international routes, notably to several French cities. It is the usual entry point for travellers arriving from Europe who want a direct flight.</p>
-
-<p>Its second advantage is frequency: more flights means more time slots, and better odds of landing during the day rather than in the middle of the night. For a family with young children, that flexibility often matters more than a few kilometres of road. Our article on the <a href="/en/blog/distance-skikda-constantine">distance between Skikda and Constantine</a> details the road route between the two cities.</p>
-
-<h3>Annaba airport (Rabah Bitat)</h3>
-
-<p>Around 100 km from Filfila, <strong>Annaba airport</strong> sits at a comparable driving distance. Its offer is narrower than Constantine's, but it also runs domestic flights and a few international routes. It becomes the better choice when the flight there is more direct, cheaper, or better placed in the day.</p>
-
-<p>For a traveller planning to explore the eastern coastline during the stay, arriving via Annaba also allows combining the arrival with a first sightseeing stop. Our guide on the <a href="/en/blog/annaba-skikda-distance">distance between Annaba and Skikda</a> describes that route in detail.</p>
-
-<h3>The two airports compared</h3>
+<h2>Constantine or Annaba: the table</h2>
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Constantine (Mohamed Boudiaf)</th><th>Annaba (Rabah Bitat)</th></tr>
+    <tr><th></th><th>Constantine</th><th>Annaba</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance from Filfila</td><td>About 100 km</td><td>About 100 km</td></tr>
-    <tr><td>Road journey</td><td>One to two hours</td><td>One to two hours</td></tr>
-    <tr><td>Flight offer</td><td>Widest, domestic and international</td><td>Narrower</td></tr>
-    <tr><td>Best suited to</td><td>Arrivals from Europe, families</td><td>A direct flight or a better fare</td></tr>
+    <tr><td>Airport to Filfila</td><td>About 100 km</td><td>About 100 km</td></tr>
+    <tr><td>City to Filfila</td><td>90 km, 1 h 20</td><td>85 km, 1 h 25</td></tr>
+    <tr><td>Flights</td><td>Published list, see below</td><td>Check with the airlines</td></tr>
   </tbody>
 </table>
 
-<h2>How to choose based on your departure point</h2>
+<p>Driving times are counted without traffic, from the city. From the airport, add the time to leave the terminal, the luggage and the police check.</p>
 
-<p>The right reflex is to compare both airports in the same flight search, rather than defaulting to one out of habit. At almost identical driving distances, the ticket should decide.</p>
+<h2>Constantine airport</h2>
 
-<h3>From France or Europe</h3>
+<p>EGSA Constantine, the public body that runs the airport, publishes this information. We read its page on 22 December 2026.</p>
 
-<p>Constantine generally offers the widest choice and the most direct flights. It is the natural entry point for most travellers arriving from Europe. Do check Annaba fares for the same dates, though: over certain periods the price gap far exceeds what the extra road distance is worth.</p>
+<ul>
+  <li><strong>From France</strong>: Paris, Marseille, Lyon, Nice, Lille, Strasbourg and Metz</li>
+  <li><strong>From other countries</strong>: Istanbul, Jeddah and Medina</li>
+  <li><strong>From Algeria</strong>: Algiers, Oran, Djanet and Ghardaïa, among others</li>
+  <li><strong>Airlines listed</strong>: Air Algérie, Domestic Airlines, Transavia, Turkish Airlines, Volotea and ASL Airlines</li>
+  <li><strong>Taxis</strong>: official yellow taxis, 24 hours a day, at the arrivals exit</li>
+  <li><strong>Bus</strong>: to the city of Constantine, from 8:00 to 20:00</li>
+  <li><strong>Assistance</strong> for a person with reduced mobility: to be requested 48 hours ahead</li>
+</ul>
 
-<h3>From another Algerian city</h3>
+<p>A list of destinations is not a timetable. Check with the airline that the flight exists on your dates.</p>
 
-<p>Domestic connections exist to both airports. The question then becomes timing: a flight landing late morning gets you to Filfila for lunch, whereas a night flight means arranging a late transfer. For a journey from the capital, our guide to the <a href="/en/blog/trajet-alger-skikda">route from Algiers to Skikda</a> also compares road and rail options, sometimes more practical than flying.</p>
+<h2>Annaba airport</h2>
 
-<h3>For a stay with day trips</h3>
+<p>Annaba is run by the same body. We found no official page with the details of its flights, so this article gives none. Look for your departure city on the airline's website, then compare with Constantine. Annaba is practical if you also want to see the east: the city is 85 km from Filfila. See <a href="/en/blog/annaba-depuis-skikda">visiting Annaba from Skikda</a>.</p>
 
-<p>If the plan includes outings across the province and beyond, a rental car picked up at the airport settles both the transfer and mobility in one go. Our article on <a href="/en/blog/location-voiture-skikda">renting a car in Skikda</a> covers the conditions and the precautions worth knowing. Conversely, a stay centred on the beach and the residence works fine without a car: see our guide to <a href="/en/blog/se-deplacer-skikda-sans-voiture">getting around without a car</a>.</p>
+<h2>How to choose</h2>
 
-<h2>Reaching Filfila from the airport</h2>
+<ol>
+  <li><strong>A direct flight</strong> from your city. It avoids a connection, and so a chain of delays</li>
+  <li><strong>The arrival time.</strong> A flight that lands in the morning or early afternoon lets you drive in daylight and arrive after 14:00</li>
+  <li><strong>The return.</strong> Constantine airport asks you to arrive 3 hours before an international flight and 2 hours before a domestic one. Add the road</li>
+  <li><strong>The transport.</strong> Ask for the taxi price from both airports before you compare tickets</li>
+</ol>
 
-<p>Once on the ground, about a hundred kilometres remain. Three options coexist, with different levels of comfort and predictability.</p>
+<h3>An example for the return flight</h3>
 
-<h3>Taxi</h3>
+<p>Your international flight leaves Constantine at 16:00. You need to be at the airport at 13:00. With about 100 km of road and a margin, leave Filfila in the morning. Departure from the apartment is before 12:00, so this works. For an early morning flight, plan to leave at night and tell the owner.</p>
 
-<p>The most immediate solution: taxis wait outside the terminals. The fare is agreed before departure, and it is wise to settle on both price and exact destination before loading luggage. This suits a daytime arrival, when vehicles are plentiful.</p>
+<h2>From the airport to Filfila</h2>
 
-<h3>A private transfer arranged in advance</h3>
+<p>The residence has no shuttle. You can take a taxi, ask a relative or rent a car. Settle this before the flight, with the price. The guide to <a href="/en/blog/transfert-aeroport-filfila">the airport transfer to Filfila</a> compares the options.</p>
 
-<p>Booking the transfer before you travel removes any negotiation on arrival and guarantees a vehicle is waiting, even if the flight is delayed. It is the calmest option for a night arrival, for a group, or for a family with young children and heavy luggage. Our dedicated article on the <a href="/en/blog/transfert-aeroport-filfila">airport transfer to Filfila</a> covers the practical side.</p>
+<h3>What about the ferry?</h3>
 
-<h3>Rental car</h3>
+<p>Skikda port is 20 km from Filfila. If you want to come from France with your car, read <a href="/en/blog/ferry-skikda-france">reaching Skikda by ferry</a>.</p>
 
-<p>Collecting a vehicle at the terminal lets you head straight out and stay independent throughout the stay. Parking is not an issue on site: the <a href="/en/apartments">residence and its apartments</a> have free street parking right outside the building.</p>
+<h2>Arriving at Résidence Oasis</h2>
 
-<h2>What to check before booking</h2>
-
-<p>A few points prevent unpleasant surprises. Check the actual landing time rather than the advertised flight duration: an arrival after midnight changes the whole transfer plan. Review baggage conditions, particularly for families travelling heavy. Finally, anticipate the period: in July and August demand is strong at both airports and fares climb sharply.</p>
-
-<p>Accommodation is best settled ahead of time. The <a href="/en/apartments">studios, one and two-bedroom apartments</a> start from {{TIER_STUDIO_DZD}} DA per night depending on the season, with a 10% discount from seven nights. Résidence Oasis is among the best-rated places to stay in the Filfila area, which reassures travellers booking remotely without having seen the property.</p>
-
-<h2>Planning your arrival at Résidence Oasis</h2>
-
-<p>The residence sits in Filfila, 700 metres from the sea and about twenty kilometres from Skikda. Once the flight is booked, sharing the arrival airport, date and expected time lets us adjust the welcome and point you to the best transfer option. Reception operates around the clock, so late arrivals are handled without difficulty.</p>
-
-<p>Booking itself is direct, with no intermediary: a conversation over <a href="/en/contact">WhatsApp, Telegram or phone</a>, a one-night deposit by CCP bank transfer, and the balance paid on arrival in dinars or euros. No security deposit is requested.</p>
+<p>Arrival is from 14:00. There is no reception desk: give the owner your flight number and expected time, <a href="/en/contact">by phone, WhatsApp or Telegram</a>. If the flight lands in the evening, agree the time before you leave. If there is a delay, send a message as soon as you know. See <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival</a>.</p>
 
 <h2>Conclusion</h2>
 
-<p>There is no airport in Skikda, and that is the starting point of any plan: flying in means landing at <strong>Constantine</strong> or <strong>Annaba</strong>, each about a hundred kilometres away. Constantine offers the widest flight choice, Annaba is a credible alternative when the ticket is better. Once that choice is made, everything hinges on the last leg: plan the transfer rather than improvising it outside the terminal. For any question about arriving, the <a href="/en/contact">contact and directions page</a> gathers every channel, and <a href="/en/blog">the blog</a> covers the other ways of reaching the province.</p>
+<p>Constantine and Annaba are the same distance from Filfila. The right airport is the one with the direct flight and a daytime arrival. Once you have chosen the ticket, book the transport, then your place among <a href="/en/apartments">the seven apartments</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is there an airport in Skikda?</h3>
-<p class="p2">No. The city of Skikda has no commercial airport. The two airports serving the province are <strong>Constantine (Mohamed Boudiaf)</strong>, about 100 km away, and <strong>Annaba (Rabah Bitat)</strong>, about 100 km away. Every flight to Skikda or Filfila therefore lands at one of the two, followed by one to two hours on the road.</p>
+<p class="p2"><strong>No.</strong> The nearest are Constantine and Annaba, each about 100 km from Filfila.</p>
 
-<h3 class="p1">Should I land in Constantine or Annaba?</h3>
-<p class="p2">Constantine is slightly closer and offers the widest range of connections, especially to Europe. Annaba sits at a <strong>comparable driving distance</strong> and makes a good alternative when the flight there is more direct or cheaper. Compare both before booking rather than picking one on principle.</p>
+<h3 class="p1">Which airport is closest to Filfila?</h3>
+<p class="p2">Both are <strong>about 100 km</strong> away. Choose by the direct flight and the arrival time, not by the distance.</p>
 
-<h3 class="p1">How long is the drive from the airport to Filfila?</h3>
-<p class="p2">Expect roughly <strong>one to two hours</strong> from Constantine as well as from Annaba, for around a hundred kilometres in both cases. The real duration depends on traffic, the season and your landing time: in midsummer, coastal traffic lengthens the journey noticeably.</p>
+<h3 class="p1">Which flights reach Constantine from France?</h3>
+<p class="p2">The airport lists <strong>Paris, Marseille, Lyon, Nice, Lille, Strasbourg and Metz</strong> (page read on 22 December 2026). Check your dates with the airline.</p>
 
-<h3 class="p1">How do I get to Filfila from the airport?</h3>
-<p class="p2">Three options: a <strong>taxi</strong> taken on arrival, a <strong>private transfer</strong> arranged in advance, or a <strong>rental car</strong> collected at the terminal. A transfer booked beforehand is the most comfortable for a night arrival or with children, since it removes any negotiation outside the terminal.</p>
+<h3 class="p1">Are there taxis at Constantine airport?</h3>
+<p class="p2">Yes, <strong>official yellow taxis, 24 hours a day</strong>, at the arrivals exit, according to the airport. Ask for the price to Filfila before you get in.</p>
 
-<h3 class="p1">Should I book my flight well in advance?</h3>
-<p class="p2">Yes, especially for <strong>July and August</strong>. Demand peaks then on routes to Constantine and Annaba, particularly from France. Booking several weeks ahead gives access to more convenient times and more reasonable fares.</p>
+<h3 class="p1">Does the residence arrange a transfer?</h3>
+<p class="p2"><strong>No</strong>, it has no shuttle. Book a taxi or a car before your flight.</p>
 
-<h3 class="p1">Can I arrive at night at Résidence Oasis?</h3>
-<p class="p2">Yes. Reception operates <strong>around the clock</strong> and a late arrival is not a problem, provided you give your expected time. Sharing your flight number and arrival airport via the <a href="/en/contact">contact page</a> lets us adjust the welcome and recommend the best transfer option.</p>
+<h3 class="p1">What if my flight lands late?</h3>
+<p class="p2">Agree the time with the owner <strong>before the journey</strong>, because there is no reception desk. Tell them about any delay.</p>

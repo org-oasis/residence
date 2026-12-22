@@ -13,7 +13,6 @@ keywords:
   - grossesse voyage skikda
 heroImage: "/assets/2-F2/01.avif"
 heroAlt: "Séjour avec cuisine équipée d'un F2 de la Résidence Oasis à Filfila"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on voyager enceinte pour un séjour à Skikda ?"
     a: "Oui, dans la majorité des grossesses sans complication, un séjour à Skikda reste tout à fait envisageable, en particulier au deuxième trimestre, généralement considéré comme le plus confortable pour voyager. La destination offre un logement calme et climatisé, une cuisine équipée pour préparer des repas adaptés, et des pharmacies à Filfila et au centre-ville. Une consultation médicale avant le départ reste recommandée, quelle que soit la destination choisie."

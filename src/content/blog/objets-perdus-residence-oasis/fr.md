@@ -13,7 +13,6 @@ keywords:
   - départ appartement filfila
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila : lit, canapé et table basse à vérifier avant le départ"
-ogImage: "/og/og-contact.png"
 faq:
   - q: "Que faire après avoir oublié un objet à la Résidence Oasis ?"
     a: "Appeler ou écrire tout de suite par WhatsApp, Telegram ou téléphone, avec le numéro de l'appartement, les dates du séjour, l'endroit probable et une photo. Le meilleur moment est avant 14 h le jour du départ."

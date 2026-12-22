@@ -13,7 +13,6 @@ keywords:
   - pêche côte skikda
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où pêcher à Skikda et Filfila ?"
     a: "Deux zones se distinguent. Le rivage rocheux de Filfila, à quelques minutes à pied de la résidence, convient à la pêche depuis les rochers en début et fin de journée. Le port de pêche de Stora, à environ 30 minutes de route, offre un accès plus organisé et sert aussi de point de départ pour des sorties en bateau le long de la côte rocheuse de la wilaya."

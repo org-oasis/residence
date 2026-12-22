@@ -13,7 +13,6 @@ keywords:
   - skikda vacation heatwave
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What should you do in Skikda during a heatwave?"
     a: "Shift outdoor activities to the cooler hours (before 10am and after 6pm), favor swimming and water activities around midday, and keep the museum, covered souks, or an air-conditioned restaurant in reserve for the hottest hours. Sea water at Filfila reaches about 26°C in August, well below air temperature during a heat spike, which makes it a direct comfort option."

@@ -2,7 +2,7 @@
 title: "What is the Jeanne d'Arc district in Skikda?"
 description: "Jeanne d'Arc district in Filfila, Skikda province: location, Larbi Ben M'hidi beach, distances and accommodation 700 m from the sea."
 datePublished: "2026-10-04"
-dateModified: "2026-10-04"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -13,65 +13,62 @@ keywords:
   - filfila seaside district
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
-ogImage: "/og/og-home.png"
 faq:
   - q: "What is the Jeanne d'Arc district in Skikda?"
-    a: "It's a residential and seaside area of the Filfila municipality, in Skikda province, about 20 km from the city centre. It takes its name from the nearby beach, officially renamed Larbi Ben M'hidi beach after independence, which stretches for about 7 km of sand. The old name is still widely used locally to identify the area and give directions, including to taxi drivers."
-  - q: "Did the Jeanne d'Arc district officially change its name?"
-    a: "The beach that gave the area its name is officially called Larbi Ben M'hidi beach since independence, like many Algerian sites that carried a colonial-era name. In everyday speech, however, \"Jeanne d'Arc district\" remains the expression most used by Filfila residents and by booking platforms, which can create slight confusion for a visitor searching for the place on a map."
+    a: "It is a district of the commune of Filfila, in the wilaya of Skikda, 20 km from the town centre. It shares its name with the nearby beach, now called Larbi Ben M'hidi and 7 km long."
+  - q: "Why do the district and the beach have different names?"
+    a: "The beach used to be called Jeanne d'Arc and is now named after Larbi Ben M'hidi. The former name is still used for the district. On a map, search for both names."
   - q: "How far is the Jeanne d'Arc district from the sea?"
-    a: "The distance varies depending on the exact spot in the district, but the most sought-after accommodations sit a few hundred metres from the shore. Résidence Oasis, for example, is 700 m from the sea, close enough to walk to the beach in a few minutes while staying in a quieter residential area than the immediate seafront."
+    a: "It depends on the exact address. Résidence Oasis is 700 m from the beach, about 10 minutes on foot. It does not stand on the shore. See the apartments."
   - q: "How do you reach the Jeanne d'Arc district from Skikda or the airports?"
-    a: "From downtown Skikda, allow about 20 km of road to reach Filfila. No airport serves Skikda directly: the two closest airports are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 100 km away. A private transfer or a rental car remains the simplest option from either one."
-  - q: "What is in the Jeanne d'Arc district today?"
-    a: "The area mixes small residential buildings, furnished rental residences and a few local shops useful for day-to-day life: grocery stores, a pharmacy and basic services. It stays more residential and family-oriented than the lively port of Stora or the large leisure complexes like Rusica Park, both a short distance away."
+    a: "Central Skikda is 20 km away, 25 minutes without traffic. Skikda has no airport: Constantine and Annaba airports are about 100 km away each."
+  - q: "What is near the Jeanne d'Arc district?"
+    a: "Larbi Ben M'hidi beach 700 m from the residence, Rusica Park at 600 m and the Royal Tulip at 1 km. For a shop or a pharmacy, ask the owner before you arrive."
   - q: "Does the Jeanne d'Arc district suit a first trip to Skikda?"
-    a: "Yes. Its position in Filfila, between Larbi Ben M'hidi beach and the nearby wooded hills, makes it a practical base for alternating swimming, short excursions and quiet residential downtime, without straying from essential amenities or the coastline."
+    a: "Yes, if the beach is the priority: it is about 10 minutes on foot from the residence. To visit the town and its archaeological sites, plan a 20 km drive."
 ---
 
-<p>The <strong>Jeanne d'Arc district</strong> is a residential and seaside area of the Filfila municipality, in Skikda province, about 20 km from the city centre. It takes its name from the nearby beach, now officially renamed Larbi Ben M'hidi beach and about 7 km long, though the old toponym is still widely used in everyday speech. Résidence Oasis is located there, 700 m from the sea.</p>
+<p>The <strong>Jeanne d'Arc district</strong> is in Filfila, in the wilaya of Skikda, 20 km east of the town centre. It shares its name with the nearby beach, now called Larbi Ben M'hidi beach, which is 7 km long. Résidence Oasis is in this district, 700 m from the sea.</p>
 
-<p>For a visitor preparing a stay in Skikda, this name keeps coming up in rental listings, WhatsApp exchanges with hosts, or directions given to a taxi driver, even though it no longer always appears on recent official maps. This article explains exactly where this area sits, what explains this dual naming, what you'll actually find there, and how to factor it into planning a stay in Filfila.</p>
+<p>The two names can surprise a visitor who is planning a stay. This article explains where the district is, where the names come from, how far the useful places are and how to get there.</p>
 
 <h2>Where exactly is the Jeanne d'Arc district</h2>
 
-<p>The <strong>Jeanne d'Arc district</strong> belongs to the Filfila municipality, on the coastal front of Skikda province, east of the provincial capital. It sits about 20 km from downtown Skikda by road, in the same coastal stretch as Larbi Ben M'hidi beach and close to the wooded hills of Filfila that border this section of coastline.</p>
+<p>The district is part of the commune of Filfila, on the coast, east of Skikda. A trip to the east, for example to Guerbès or Chetaïbi, therefore does not go through the town.</p>
 
-<h3>A landmark more than a strict administrative boundary</h3>
-
-<p>In practice, "Jeanne d'Arc district" refers less to a precise administrative boundary than to an area recognised locally around the beach of the same original name. It's this landmark that residents, drivers and hosts use to orient a visitor, far more than the more recent official designations, which remain less known to the general public.</p>
-
-<h3>Useful distance markers</h3>
+<h3>Distances from Résidence Oasis</h3>
 
 <table>
   <thead>
-    <tr><th>Route</th><th>Approximate distance</th></tr>
+    <tr><th>Place</th><th>Distance</th><th>Time</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jeanne d'Arc district → sea (Résidence Oasis)</td><td>700 m</td></tr>
-    <tr><td>Jeanne d'Arc district → downtown Skikda</td><td>20 km</td></tr>
-    <tr><td>Jeanne d'Arc district → Constantine airport</td><td>~100 km</td></tr>
-    <tr><td>Jeanne d'Arc district → Annaba airport</td><td>~100 km</td></tr>
+    <tr><td>Rusica Park</td><td>600 m</td><td>on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi beach</td><td>700 m</td><td>about 10 min on foot</td></tr>
+    <tr><td>Royal Tulip, Marina d'Or</td><td>1 km</td><td>on foot</td></tr>
+    <tr><td>Central Skikda</td><td>20 km</td><td>25 min</td></tr>
+    <tr><td>Stora</td><td>22 km</td><td>just under 30 min</td></tr>
+    <tr><td>Constantine and Annaba airports</td><td>about 100 km each</td><td>depends on the time of day</td></tr>
   </tbody>
 </table>
 
-<h2>Where does the name "Jeanne d'Arc" come from?</h2>
+<h2>Two names for the same place</h2>
 
-<p>Like many places on the Algerian coast, this part of Filfila carried a colonial-era name, that of the beach bordering it. Since independence, this beach has officially been named <strong>Larbi Ben M'hidi</strong>, in honour of a figure from the country's national history, as is the case for other renamed sites elsewhere in the country. The original name, however, lived on in everyday usage, to the point of remaining today the most common way to refer to the district among residents and visitors alike.</p>
+<p>The beach used to be called Jeanne d'Arc. Today it is named after <strong>Larbi Ben M'hidi</strong> (1923-1957), one of the founders of the National Liberation Front in 1954. His name has been given to several places in Algeria.</p>
 
-<p>This coexistence of two names is not unusual in Algeria, where many places keep an inherited everyday name despite an official renaming. For a traveller, the practical point to remember is simple: searching for "Jeanne d'Arc" or "Larbi Ben M'hidi" generally leads to the same area of Filfila, and both names can be used interchangeably with local hosts or a taxi driver.</p>
+<p>The name Jeanne d'Arc is still used for the district. For a visitor, the practical point is simple: search for both names on a map and check that the result is in Filfila.</p>
 
-<h2>Larbi Ben M'hidi beach, at the heart of the district</h2>
+<h2>Larbi Ben M'hidi beach</h2>
 
-<p>The <strong>Larbi Ben M'hidi beach</strong>, formerly Jeanne d'Arc, stretches for about 7 km of sand, making it one of the longest shorelines in Skikda province. This length partly explains why the area attracts so many residences and seasonal rentals: the beach rarely feels crowded even in high season, unlike smaller coves elsewhere along the coast.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is a public sandy beach, 7 km long and free of charge. From the residence it is about 10 minutes away on foot. The other <a href="/en/attractions">beaches around the residence</a> are shown on a separate page, with their distances.</p>
 
-<h3>A beach suited to daily use</h3>
+<h3>Swimming and lifeguards</h3>
 
-<p>The swimming season runs from June to November, with water reaching around 26°C in August. The beach's length makes it easy to find a quieter spot, even in high season, just a few hundred metres from the busiest access points.</p>
+<p>The sea is warm enough for a swim from June to November, at about 26 °C in August. Lifeguards are there for a shorter time: in 2023, the latest year confirmed, from 17 June to 30 September, 9 am to 7 pm. Outside these dates and hours nobody watches the beach. Check this year's dates with the municipality or the civil protection service.</p>
 
 <h2>Staying in the Jeanne d'Arc district</h2>
 
-<p>The district concentrates several accommodations facing Larbi Ben M'hidi beach, from a studio for a short stay up to a family-sized apartment. <strong>Résidence Oasis</strong> offers 7 independent apartments there, 700 m from the sea, across four formats.</p>
+<p><strong>Résidence Oasis</strong> has seven apartments 700 m from the sea, in four formats, on floors 1 to 3, with no lift. The table gives the lowest rate of the year, from October to May, and the July and August rate. June and September are in between: see the <a href="/en/blog/difference-prix-saison-residence-oasis">prices by season</a>.</p>
 
 {{PRICING_TABLE}}
 
@@ -79,56 +76,53 @@ faq:
 
 <h3>Booking an apartment in the district</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates. The balance is paid on arrival, in dinars or euros, with no deposit required. A 10% discount applies from 7 nights, making it easier to plan a longer stay in this residential part of Filfila.</p>
+<p>Booking is by <a href="/en/contact">phone, WhatsApp or Telegram</a>. One night paid in advance by CCP transfer confirms the dates. The balance is paid on arrival, in dinars or euros, with no security deposit. A 10 % discount applies from 7 nights.</p>
 
-<h2>What's in the district today</h2>
+<h2>What is nearby</h2>
 
-<p>The Jeanne d'Arc district mixes small residential buildings, furnished residences and a few local shops useful for everyday needs during a stay: grocery stores, a pharmacy and basic services. It remains overall more residential and family-oriented than the lively atmosphere of Stora's port or the large leisure complexes like Rusica Park, both a few kilometres away.</p>
+<p>Two resorts are within walking distance of the residence. Rusica Park, 600 m away, has a hotel, a water park and a private beach. Marina d'Or, 1 km away, has the Royal Tulip hotel and its private beach. The private beaches charge an entrance fee. Check prices and opening days on the spot.</p>
 
-<h3>A well-placed area relative to Filfila's attractions</h3>
+<h3>Shops and the forest</h3>
 
-<p>From the district, several sites in the area remain within easy reach: the Filfila forest (closed to the public during the fire season, check the year's dates with the municipality), the Marina d'Or water park, the Rusica Park complex, or Stora's fishing port for a boat trip. This central position makes it easy to alternate between the beach, short excursions and a quiet return home, without multiplying long drives.</p>
+<p>The list of shops in the district has not been checked for this article. If you need a particular shop or a pharmacy, ask the owner before you arrive. The nearby forest is closed to the public for part of the year because of fires: in 2026, from 1 May to the end of October.</p>
 
 <h2>How to get there</h2>
 
-<p>From downtown Skikda, allow about 20 km of road to reach the Jeanne d'Arc district in Filfila. No airport serves Skikda: the two closest airports are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 100 km away. From either one, a private transfer booked in advance or a rental car remain the most reliable options to reach the area directly, especially with luggage or a tight arrival schedule.</p>
+<p>From central Skikda, allow about 25 minutes for 20 km. Skikda has no airport: Constantine and Annaba airports are about 100 km away each. The guide <a href="/en/blog/transfert-aeroport-filfila">from the airport to Filfila</a> presents the options. For an evening or night arrival, agree the time with the owner before the journey.</p>
 
 <h3>Getting around once there</h3>
 
-<p>Once settled in the district, the nearby Filfila sites are easily reached by car or taxi over short distances. For occasional trips to Stora, downtown Skikda or Collo, renting a car for the day remains the most flexible option.</p>
+<p>The beach, Rusica Park and the Royal Tulip can be reached on foot. A car is useful for Stora, central Skikda or Collo, which is 85 km away. Parking is free, in the street opposite the residence, with no guard.</p>
 
-<h2>Common mistakes to avoid</h2>
-
-<p>A few points of confusion come up regularly among travellers preparing their arrival in this part of Filfila.</p>
+<h2>What to check before booking</h2>
 
 <ul>
-  <li>Searching only for "Larbi Ben M'hidi" on a GPS or map without also trying "Jeanne d'Arc", as the two names can return different results depending on the tool used</li>
-  <li>Confusing the district with downtown Skikda, about 20 km away, when it's actually a distinct area of the Filfila municipality</li>
-  <li>Underestimating the length of Larbi Ben M'hidi beach (about 7 km) by assuming a single access point serves the whole shoreline</li>
-  <li>Forgetting that no airport serves Skikda directly, and not planning for the trip from Constantine or Annaba</li>
-  <li>Booking accommodation far from the beach while assuming it's "in Jeanne d'Arc" without checking the actual distance to the shore</li>
+  <li>Search for "Jeanne d'Arc" and "Larbi Ben M'hidi" on the map, then check that the place is in Filfila</li>
+  <li>Do not confuse the district with central Skikda, 20 km away</li>
+  <li>Ask for the exact distance between the accommodation and the beach, which is 7 km long</li>
+  <li>Plan the drive from Constantine or Annaba airport</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>The <strong>Jeanne d'Arc district</strong> refers, in everyday speech, to the residential and seaside area of Filfila that borders the beach officially named Larbi Ben M'hidi since independence. Located about 20 km from downtown Skikda, it combines a 7 km beach, a quieter setting than the lively hubs nearby, and several accommodations a few hundred metres from the sea, including the <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis. To visualise the area and its surroundings, the <a href="/en/gallery">residence photo gallery</a> usefully complements this overview, and <a href="/en/blog">more tips on the blog</a> cover nearby sites such as <a href="/en/blog/patrimoine-skikda">Skikda's heritage</a> or <a href="/en/blog/histoire-ville-skikda">the city's history</a>. To arrange an arrival or ask a question, the <a href="/en/contact">contact page and directions</a> remain the most direct way.</p>
+<p>The <strong>Jeanne d'Arc district</strong> is in Filfila, 20 km from central Skikda and close to the long Larbi Ben M'hidi beach, whose former name it has kept. To plan a stay, look at the <a href="/en/apartments">apartments of the residence</a> and the <a href="/en/gallery">photo gallery</a>. For more about the town, read about <a href="/en/blog/patrimoine-skikda">Skikda's heritage</a> and <a href="/en/blog/histoire-ville-skikda">the history of Skikda</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is the Jeanne d'Arc district in Skikda?</h3>
-<p class="p2">It's a residential and seaside area of the <strong>Filfila</strong> municipality, in Skikda province, about 20 km from the city centre. It takes its name from the nearby beach, renamed <strong>Larbi Ben M'hidi</strong> after independence, about 7 km long. The old name remains widely used locally.</p>
+<p class="p2">It is a district of the commune of <strong>Filfila</strong>, in the wilaya of Skikda, 20 km from the town centre. It shares its name with the nearby beach, now called <strong>Larbi Ben M'hidi</strong> and 7 km long.</p>
 
-<h3 class="p1">Did the Jeanne d'Arc district officially change its name?</h3>
-<p class="p2">The beach that gave the area its name is officially called <strong>Larbi Ben M'hidi beach</strong> since independence. In everyday speech, "Jeanne d'Arc district" remains the expression most used by Filfila residents and booking platforms.</p>
+<h3 class="p1">Why do the district and the beach have different names?</h3>
+<p class="p2">The beach used to be called Jeanne d'Arc and is now named after <strong>Larbi Ben M'hidi</strong>. The former name is still used for the district. On a map, search for both names.</p>
 
 <h3 class="p1">How far is the Jeanne d'Arc district from the sea?</h3>
-<p class="p2">It varies depending on the exact spot in the district. <strong>Résidence Oasis</strong> is for example 700 m from the sea, close enough to walk to the beach in a few minutes. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
+<p class="p2">It depends on the exact address. <strong>Résidence Oasis</strong> is 700 m from the beach, about 10 minutes on foot. It does not stand on the shore. See the <a href="/en/apartments">apartments</a>.</p>
 
 <h3 class="p1">How do you reach the Jeanne d'Arc district from Skikda or the airports?</h3>
-<p class="p2">From downtown Skikda, allow about <strong>20 km</strong> of road. No airport serves Skikda directly: the closest are <strong>Constantine</strong> (~100 km) and <strong>Annaba</strong> (~100 km). A private transfer or rental car remains the simplest option.</p>
+<p class="p2">Central Skikda is <strong>20 km</strong> away, 25 minutes without traffic. Skikda has no airport: <strong>Constantine</strong> and <strong>Annaba</strong> airports are about 100 km away each.</p>
 
-<h3 class="p1">What is in the Jeanne d'Arc district today?</h3>
-<p class="p2">The area mixes residences, local shops and accommodations facing Larbi Ben M'hidi beach. It stays more residential than the lively port of <strong>Stora</strong> or the large complexes like <strong>Rusica Park</strong>, while remaining close to both.</p>
+<h3 class="p1">What is near the Jeanne d'Arc district?</h3>
+<p class="p2">Larbi Ben M'hidi beach 700 m from the residence, <strong>Rusica Park</strong> at 600 m and the <strong>Royal Tulip</strong> at 1 km. For a shop or a pharmacy, ask the owner before you arrive.</p>
 
 <h3 class="p1">Does the Jeanne d'Arc district suit a first trip to Skikda?</h3>
-<p class="p2">Yes. Its position between Larbi Ben M'hidi beach and the wooded hills of Filfila makes it a practical base for alternating swimming, short excursions and quiet residential downtime. See <a href="/en/blog/sites-archeologiques-skikda">Skikda's archaeological sites</a> to extend the cultural discovery of the province.</p>
+<p class="p2">Yes, if the beach is the priority: it is about 10 minutes on foot from the residence. To visit the town and its <a href="/en/blog/sites-archeologiques-skikda">archaeological sites</a>, plan a 20 km drive.</p>

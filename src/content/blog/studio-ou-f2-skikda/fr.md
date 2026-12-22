@@ -13,7 +13,6 @@ keywords:
   - comparatif studio f2
 heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila avec lit double et banquettes, près de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Studio ou F2, lequel choisir à Skikda ?"
     a: "Le studio pour une ou deux personnes sur un court séjour, le F2 à partir de trois personnes ou pour une semaine et plus. La différence principale est la chambre fermée du F2, séparée du séjour."

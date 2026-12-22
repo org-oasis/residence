@@ -13,7 +13,6 @@ keywords:
   - éviter chaleur plage filfila
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le meilleur moment de la journée pour profiter de la plage à Filfila ?"
     a: "Le créneau 8h-11h et celui de 16h-19h restent les plus confortables : lumière douce, chaleur supportable et moindre affluence. Entre 12h et 16h, le soleil est au plus fort et l'exposition prolongée devient risquée, surtout pour les enfants, ce qui pousse beaucoup de familles à réserver cette plage horaire pour une pause ombragée."
@@ -130,6 +129,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Le <strong>meilleur moment de la journée pour la plage à Filfila</strong> se situe entre 8h et 11h le matin et entre 16h et 19h en fin d'après-midi, deux créneaux qui combinent chaleur raisonnable, moindre affluence et souvent une eau plus claire. La tranche 12h-16h, la plus chaude, se prête davantage à une pause à l'ombre ou au logement, surtout en juillet-août. Au-delà de l'heure, l'état de la mer du jour reste toujours le critère prioritaire. Pour organiser un séjour complet autour de ces créneaux, <a href="/fr/gallery">la galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent l'ensemble des plages de la wilaya.</p>
+
+<p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

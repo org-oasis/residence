@@ -13,7 +13,6 @@ keywords:
   - adresse résidence oasis skikda
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable au bord de la mer, illustration d'un séjour à Filfila"
-ogImage: "/og/og-contact.png"
 faq:
   - q: "Peut-on recevoir un colis pendant un séjour à la Résidence Oasis ?"
     a: "Seulement après accord du propriétaire, demandé par WhatsApp ou par téléphone avant la commande. La résidence n'a pas de service de colis : le voyageur doit être présent pour prendre le paquet, à une heure convenue d'avance."

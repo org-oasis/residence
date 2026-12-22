@@ -13,7 +13,6 @@ keywords:
   - vacances enfants skikda
 heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles activités pour enfants existent à Skikda ?"
     a: "La plage reste l'activité principale, complétée par le Marina d'Or Water Park de Filfila (toboggans, bassins), des excursions en bateau, des balades sur le front de mer de Stora et des jeux de plein air organisés par les familles elles-mêmes le long du littoral."

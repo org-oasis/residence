@@ -94,9 +94,9 @@ faq:
 
 <p>Since the road to the cape passes through Collo, it's theoretically possible to combine the two sites in a single day, but this further lengthens an already long, winding drive. To fully enjoy each site without rushing, it's better to devote two separate days to them: the guide on <a href="/en/blog/visiter-collo-depuis-skikda">visiting Collo from Skikda</a> covers this neighbouring excursion in detail, while the <a href="/en/blog/itineraire-3-jours-skikda">3-day itinerary in Skikda</a> offers a plan that alternates beaches, heritage and excursions over a longer stay.</p>
 
-<h2>Organising the day from Oasis Residence</h2>
+<h2>Organising the day from Résidence Oasis</h2>
 
-<p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early start toward Cap Bougaroun benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or precautions to take depending on the season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p>From <a href="/en/apartments">our apartments</a> in Filfila, an early start toward Cap Bougaroun benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or precautions to take depending on the season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the road to Cap Bougaroun.</p>
 

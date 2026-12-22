@@ -13,7 +13,6 @@ keywords:
   - baignade autorisée filfila
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il des plages interdites à la baignade à Skikda ?"
     a: "Oui. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. La liste publiée en juillet 2023 comptait 30 plages autorisées et 43 interdites. Elle change d'une année à l'autre."

@@ -13,7 +13,6 @@ keywords:
   - location meublée skikda ménage
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Le ménage est-il assuré pendant mon séjour à la Résidence Oasis ?"
     a: "Un nettoyage complet est assuré avant chaque arrivée et après chaque départ. Pendant le séjour lui-même, l'entretien courant (vaisselle, poubelles, rangement quotidien) reste à la charge du voyageur, comme dans toute location meublée. Le linge n'est pas changé pendant le séjour : un lave-linge est à disposition dans chaque appartement."

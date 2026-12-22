@@ -13,7 +13,6 @@ keywords:
   - excursion moto collo
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire un road trip moto sur la côte de Skikda ?"
     a: "Oui, en étoile depuis Filfila. Compter trois à quatre jours pour Stora et la Grande Plage à l'ouest, Chetaïbi à l'est, puis Collo et le cap Bougaroun. La route principale vers Collo passe par l'intérieur des terres, via Tamalous."

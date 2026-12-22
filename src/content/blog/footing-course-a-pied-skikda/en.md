@@ -13,11 +13,11 @@ faq:
     a: "Yes, for runners used to rough paths, on a wide track and never alone. Ask for information in summer, because the fire risk may close access."
   - q: "Are shoes needed to run on the beach?"
     a: "They are recommended. They protect against shells, glass and wood and are easier on the ankles. Barefoot, it is better to keep to a few minutes on clean sand."
-  - q: "Is there a gym at Oasis Residence?"
+  - q: "Is there a gym at Résidence Oasis?"
     a: "No. The residence offers equipped apartments, with no gym and no swimming pool. The beach, 700 m away, serves as the training ground."
 ---
 
-<p>For <strong>running in Skikda</strong>, the simplest place is Larbi Ben M'hidi beach in Filfila. It is 7 km long, flat, public and free, and lies 700 m from Oasis Residence. In July and August it is better to run before 9 am or after 6 pm because of the heat.</p>
+<p>For <strong>running in Skikda</strong>, the simplest place is Larbi Ben M'hidi beach in Filfila. It is 7 km long, flat, public and free, and lies 700 m from Résidence Oasis. In July and August it is better to run before 9 am or after 6 pm because of the heat.</p>
 
 <p>No marked track or measured course could be confirmed in Filfila. Runners make do with what the area offers: a very long beach, a seafront road and forest paths that call for care. Here is how to use each of them without unpleasant surprises.</p>
 
@@ -109,7 +109,7 @@ faq:
 
 <h2>Where to stay for morning runs</h2>
 
-<p>With the beach ten minutes away on foot, the walk there is the warm-up. Oasis Residence offers air-conditioned <a href="/en/apartments">studio, F2 and F3 apartments</a>, with a 10% discount from 7 nights. Quiet is requested between 10 pm and 7 am, so early risers should leave discreetly. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+<p>With the beach ten minutes away on foot, the walk there is the warm-up. Résidence Oasis offers air-conditioned <a href="/en/apartments">studio, F2 and F3 apartments</a>, with a 10% discount from 7 nights. Quiet is requested between 10 pm and 7 am, so early risers should leave discreetly. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -128,5 +128,5 @@ faq:
 <h3 class="p1">Are shoes needed to run on the beach?</h3>
 <p class="p2">They are recommended. They protect against <strong>shells, glass and wood</strong> and are easier on the ankles. Barefoot, it is better to keep to a few minutes on clean sand.</p>
 
-<h3 class="p1">Is there a gym at Oasis Residence?</h3>
+<h3 class="p1">Is there a gym at Résidence Oasis?</h3>
 <p class="p2">No. The residence offers <strong>equipped apartments</strong>, with no gym and no swimming pool. The beach, 700 m away, serves as the training ground.</p>

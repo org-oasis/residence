@@ -13,7 +13,6 @@ keywords:
   - littoral skikda voiture
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que la corniche de Stora ?"
     a: "La corniche de Stora désigne la route côtière qui longe le littoral rocheux entre Skikda et le port de Stora, offrant plusieurs points de vue sur la mer et les falaises. Comptez environ 30 minutes de trajet depuis le quartier Jeanne d'Arc à Filfila, avec plusieurs arrêts possibles en chemin pour profiter du panorama."

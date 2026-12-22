@@ -13,7 +13,6 @@ keywords:
   - vélo bord de mer algérie
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire du vélo autour de Filfila et Stora ?"
     a: "Oui. La route côtière qui relie Filfila au port de Stora, parcourue en environ 30 minutes en voiture, se prête à une sortie à vélo pour un cycliste à l'aise sur route vallonnée. Le massif boisé de Filfila offre en complément des pistes plus techniques adaptées au VTT, à quelques minutes de la résidence."

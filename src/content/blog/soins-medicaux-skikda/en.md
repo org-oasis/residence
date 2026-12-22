@@ -103,7 +103,7 @@ faq:
 
 <h2>The role of the residence</h2>
 
-<p>Oasis Residence has no medical staff on site. The team can be reached by <a href="/en/contact">WhatsApp, Telegram and phone</a>: it can confirm the address, guide an emergency vehicle or give directions to a pharmacy. That call always comes after 14, never instead of it.</p>
+<p>Résidence Oasis has no medical staff on site. The team can be reached by <a href="/en/contact">WhatsApp, Telegram and phone</a>: it can confirm the address, guide an emergency vehicle or give directions to a pharmacy. That call always comes after 14, never instead of it.</p>
 
 <h2>Key points</h2>
 

@@ -13,7 +13,6 @@ keywords:
   - séjour 7 nuits skikda
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Combien de jours faut-il pour découvrir la wilaya de Skikda ?"
     a: "Sept nuits permettent d'alterner plage, sorties sur la côte et une journée à Constantine. Trois jours suffisent pour Filfila, Stora et le centre de Skikda."

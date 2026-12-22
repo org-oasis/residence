@@ -13,7 +13,6 @@ keywords:
   - pollution lumineuse skikda
 heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on observer les étoiles la nuit à Filfila ?"
     a: "Oui. Filfila se situe à environ 20 km du centre-ville de Skikda, loin des grandes sources de pollution lumineuse urbaine, avec un massif boisé qui limite l'éclairage artificiel aux abords immédiats des habitations. Les nuits claires, surtout en dehors de la pleine lune, offrent un ciel nettement plus lisible qu'en zone urbaine, sans qu'aucun matériel spécifique ne soit indispensable pour commencer à en profiter."

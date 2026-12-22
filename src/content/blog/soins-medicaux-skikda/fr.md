@@ -13,7 +13,6 @@ keywords:
   - assurance voyage skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec ses hôtels et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Où se soigner en cas de besoin médical à Skikda ?"
     a: "En urgence, appeler le 14 : la protection civile envoie une ambulance et choisit la destination. L'hôpital public de référence est l'EPH Abderrezak Bouhara, dans la ville de Skikda, à environ 20 km et 25 minutes de Filfila. Pour un besoin courant, une pharmacie ou un médecin de ville suffit généralement."

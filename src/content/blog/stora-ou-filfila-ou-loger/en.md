@@ -55,7 +55,7 @@ faq:
 
 <h3>Available formats and their capacity</h3>
 
-<p>At Résidence Oasis, seven apartments spread across four formats cover different needs: the studio sleeps up to 3 people, the classic F2 up to 4, the F2 with private jacuzzi also up to 4, and the F3 with terrace up to 8 people. Up to 2 extra guests can be added per apartment, with a surcharge. To see the full range, <a href="/en/apartments">our beachfront apartments</a> detail every format with photos and amenities.</p>
+<p>At Résidence Oasis, seven apartments spread across four formats cover different needs: the studio sleeps up to 3 people, the classic F2 up to 4, the F2 with private jacuzzi also up to 4, and the F3 with terrace up to 8 people. Up to 2 extra guests can be added per apartment, with a surcharge. To see the full range, <a href="/en/apartments">our apartments in Filfila</a> detail every format with photos and amenities.</p>
 
 <h3>Indicative budget by format</h3>
 
@@ -116,6 +116,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>Between <strong>Stora and Filfila</strong>, it isn't really an exclusive choice but a division of roles: Filfila as the base for the stay 700 m from the sea, Stora as an occasional outing for its harbour atmosphere and fish restaurants. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits groups or extended families well who want to enjoy Filfila daily while keeping the freedom to plan a day trip to Stora. For any question about availability or booking terms, the <a href="/en/contact">contact page and directions</a> remain the most direct entry point.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 

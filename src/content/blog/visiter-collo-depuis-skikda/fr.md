@@ -13,7 +13,6 @@ keywords:
   - excursion collo filfila
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne d'un complexe touristique et de la route du front de mer, wilaya de Skikda"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Comment visiter Collo depuis Skikda ?"
     a: "En voiture, par la RN43 vers Tamalous puis la RN85, à l'intérieur des terres : environ 85 km et 1 heure 35 depuis Filfila, ou 70 km et 1 heure 20 depuis le centre de Skikda. Aucune ligne de transport en commun directe n'est confirmée depuis Filfila, ce qui rend un véhicule personnel ou loué pratiquement indispensable pour organiser la journée sans contrainte d'horaires."
@@ -102,7 +101,7 @@ faq:
 
 <h2>Organiser la journée depuis la Résidence Oasis</h2>
 
-<p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, un départ matinal vers Collo profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les horaires recommandés selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>Depuis <a href="/fr/apartments">nos appartements</a> à Filfila, un départ matinal vers Collo profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les horaires recommandés selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
 <p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plages de Filfila et route vers Collo.</p>
 

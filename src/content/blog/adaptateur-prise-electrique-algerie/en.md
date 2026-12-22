@@ -104,7 +104,7 @@ faq:
 
 <h2>Where to stay in Filfila for a well-equipped trip</h2>
 
-<p>Beyond the outlet question, Résidence Oasis offers <a href="/en/apartments">our beachfront apartments</a> with air conditioning, an equipped kitchen and high-speed Wi-Fi in every unit, from the studio up to the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>. The residence sits 700 m from the sea, in the Jeanne d'Arc district of Filfila, in the Skikda region.</p>
+<p>Beyond the outlet question, Résidence Oasis offers <a href="/en/apartments">our apartments in Filfila</a> with air conditioning, an equipped kitchen and high-speed Wi-Fi in every unit, from the studio up to the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>. The residence sits 700 m from the sea, in the Jeanne d'Arc district of Filfila, in the Skikda region.</p>
 
 <h2>Conclusion</h2>
 

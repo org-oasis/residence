@@ -6,7 +6,7 @@ faq:
   - q: "What apartment size should you choose based on the number of travellers?"
     a: "For 1 to 3 people, a studio is enough. For 3 to 4 people (a couple with children, or two friends), a classic F2 or an F2 with jacuzzi works well. Beyond 4 people, up to 6 or 8 with surcharges, an F3 with private terrace is the best-suited format. The simple rule: count the travellers, compare against each format's base capacity, then check whether extra guests are needed."
   - q: "How many people can stay in a studio in Skikda?"
-    a: "The deluxe studio at Oasis Residence takes up to 3 travellers in its base capacity, typically a couple or a solo traveller with a child. Beyond that, the space quickly feels tight: a 23 m² studio is not designed for a comfortable multi-night stay for 4 people."
+    a: "The deluxe studio at Résidence Oasis takes up to 3 travellers in its base capacity, typically a couple or a solo traveller with a child. Beyond that, the space quickly feels tight: a 23 m² studio is not designed for a comfortable multi-night stay for 4 people."
   - q: "Is an F2 suitable for a family of 4?"
     a: "Yes, it is the go-to format for a family of 4: two adults and two children, or a couple with a teenager and a young child. The classic F2 has a closed bedroom and a separate living room that can host an extra bed. For a family of 5 or more, moving straight to an F3 is preferable."
   - q: "Can extra guests be added beyond the base capacity?"
@@ -19,7 +19,7 @@ faq:
 
 <p>The <strong>apartment size to choose based on the number of travellers</strong> comes down to a simple rule: a studio for 1 to 3 people, an F2 (classic or with jacuzzi) for 3 to 4 people, and an F3 with private terrace for 5 to 8 people once surcharges are included. Picking the wrong format is one of the most common mistakes when booking remotely: a studio booked for 4 people or an F3 rented for a couple alone create, on one hand real discomfort, on the other an unnecessary expense.</p>
 
-<p>For a stay in Skikda, the capacity listed on each ad corresponds to comfortable sleeping arrangements, not a theoretical maximum crammed together. This guide details the real capacity of each format offered at Oasis Residence in Filfila, the rules for extra guests, and concrete recommendations depending on group composition: couple, family, group of friends or extended family.</p>
+<p>For a stay in Skikda, the capacity listed on each ad corresponds to comfortable sleeping arrangements, not a theoretical maximum crammed together. This guide details the real capacity of each format offered at Résidence Oasis in Filfila, the rules for extra guests, and concrete recommendations depending on group composition: couple, family, group of friends or extended family.</p>
 
 <h2>Quick answer: capacity by apartment format</h2>
 

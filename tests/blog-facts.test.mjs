@@ -1,40 +1,10 @@
 import { describe, expect, test } from "bun:test";
-import { readdirSync, readFileSync, statSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 import { allApartments } from "../src/data/appData.ts";
 import { WEEKLY_DISCOUNT_PCT } from "../src/data/pricing.ts";
-import { parseBlogSource } from "../scripts/blog-frontmatter.mjs";
-
-const BLOG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "content", "blog");
-
-/**
- * Every localized markdown file, with the frontmatter `keywords` list removed.
- * Keywords are search queries, not claims: they may legitimately name things the
- * prose must not assert (e.g. an airport travellers wrongly search for).
- */
-function loadArticles() {
-  return readdirSync(BLOG_DIR)
-    .filter((slug) => statSync(join(BLOG_DIR, slug)).isDirectory())
-    .flatMap((slug) =>
-      readdirSync(join(BLOG_DIR, slug))
-        .filter((file) => file.endsWith(".md"))
-        .map((file) => {
-          const path = join(BLOG_DIR, slug, file);
-          const { data, content } = parseBlogSource(readFileSync(path, "utf8"), path);
-          const { keywords: _keywords, ...claims } = data;
-          return {
-            id: `${slug}/${file}`,
-            // Frontmatter still carries prose (title, description, FAQ answers),
-            // so it is audited too — only the keyword list is exempt.
-            text: `${JSON.stringify(claims)}\n${content}`,
-          };
-        }),
-    );
-}
-
-const ARTICLES = loadArticles();
+import { ARTICLES, BLOG_DIR } from "./helpers/blog-corpus.mjs";
 
 /** Fold accents so "aéroport" and "aeroport" are the same needle. */
 const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -322,9 +292,9 @@ describe("every apartment is upstairs", () => {
   };
   // A sentence that says there is none, or that asks or talks about elsewhere.
   const HONEST = {
-    fr: /\b(?:aucune?s?|pas|ni|jamais|autre|ailleurs|hôtel|chercher|demander|dire si)\b|n['’]est|n['’]a |n['’]y|\?/iu,
+    fr: /\b(?:aucune?s?|pas|ni|jamais|autre|ailleurs|hôtel|chercher|demander|dire si)\b|n['’]est|n['’]a |n['’]y|sans rez-de|\?/iu,
     en: /\b(?:no|not|none|never|neither|nor|isn['’]t|another|elsewhere|hotel|ask|look for|whether)\b(?! (?:any )?(?:stairs|steps))|\?/iu,
-    ar: /لا |ليس|ليست|لم |أي شقة|غير|فندق|آخر|أخرى|اسأل|السؤال|ما إذا|؟/u,
+    ar: /لا |ليس|ليست|لم |أي شقة|غير|(?:دون|بدون|بلا) (?:ال)?طابق|فندق|آخر|أخرى|اسأل|السؤال|ما إذا|؟/u,
   };
   const sentences = (text) => text.replace(/<[^>]+>/g, "").split(/(?<=[.!?؟])\s|\n|(?<=")[,\s]/u);
   const promises = (text, lang) => sentences(text).filter((s) => CLAIM[lang].test(s) && !HONEST[lang].test(s));
@@ -338,6 +308,8 @@ describe("every apartment is upstairs", () => {
     expect(promises("The ground-floor studio has no stairs.", "en")).toHaveLength(1);
     expect(promises("يقع الاستوديو في الطابق الأرضي.", "ar")).toHaveLength(1);
     expect(promises("Aucun appartement n'est au rez-de-chaussée.", "fr")).toEqual([]);
+    expect(promises("Étages 1 à 3, sans ascenseur et sans rez-de-chaussée", "fr")).toEqual([]);
+    expect(promises("الطوابق من 1 إلى 3، دون مصعد ودون طابق أرضي", "ar")).toEqual([]);
     expect(promises("There is no ground-floor apartment.", "en")).toEqual([]);
     expect(promises("لا توجد شقة في الطابق الأرضي.", "ar")).toEqual([]);
   });

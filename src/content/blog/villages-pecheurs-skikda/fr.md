@@ -13,7 +13,6 @@ keywords:
   - excursion village pêcheurs
 heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré au pied d'une falaise, sur la côte méditerranéenne"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le village de pêcheurs le plus proche de Filfila ?"
     a: "Stora, à environ 22 km, soit un peu moins de 30 minutes de route. C'est aussi le port de pêche de la ville de Skikda."

@@ -13,7 +13,6 @@ keywords:
   - que voir en mer à skikda
 heroImage: "/assets/COMMON/05.avif"
 heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on vraiment voir des dauphins à Skikda ?"
     a: "C'est possible mais jamais garanti. Le dauphin commun et le dauphin bleu et blanc fréquentent les eaux méditerranéennes au large de la wilaya de Skikda, et des pêcheurs ainsi que des pilotes d'excursion rapportent des observations occasionnelles, surtout au large, au-delà de la côte rocheuse. Aucun opérateur ne peut promettre une rencontre : c'est de la faune sauvage en mer ouverte, pas un spectacle programmé."

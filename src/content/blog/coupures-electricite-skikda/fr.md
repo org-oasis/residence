@@ -1,8 +1,8 @@
 ---
 title: "Coupures de courant à Skikda : faut-il s'inquiéter ?"
-description: "Les coupures de courant à Skikda et Filfila : fréquence réelle, périodes à risque, impact sur un séjour en appartement et bons réflexes à adopter."
+description: "Coupure de courant pendant un séjour à Skikda : ce qui s'arrête dans l'appartement, combien de temps le réfrigérateur tient et quoi préparer."
 datePublished: "2026-10-13"
-dateModified: "2026-10-13"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "MOFU"
 keywords:
@@ -13,141 +13,117 @@ keywords:
   - voyager skikda électricité
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les coupures de courant sont-elles fréquentes à Skikda ?"
-    a: "Non, elles restent globalement rares sur le réseau national algérien. Des coupures brèves et ponctuelles peuvent survenir, plus souvent lors des pics de forte chaleur de juillet et août lorsque la climatisation sollicite fortement le réseau, ou lors d'un orage en automne ou en hiver. Ce n'est en aucun cas une contrainte structurante pour un séjour à Filfila."
-  - q: "Quel est l'impact d'une coupure sur un appartement climatisé ?"
-    a: "La climatisation et les équipements électriques s'arrêtent le temps de la coupure, généralement de quelques minutes à moins d'une heure. Le réfrigérateur et le congélateur conservent le froid plusieurs heures s'ils restent fermés, ce qui limite tout risque pour les aliments en cas de coupure brève."
-  - q: "Que faire concrètement en cas de coupure de courant ?"
-    a: "Garder son calme, limiter l'ouverture du réfrigérateur et du congélateur, et patienter : la grande majorité des coupures se résolvent rapidement et sans intervention nécessaire. Si la coupure se prolonge anormalement, un message par WhatsApp à l'équipe permet de vérifier s'il s'agit d'un incident localisé ou d'une coupure généralisée du quartier."
-  - q: "Le Wi-Fi fonctionne-t-il encore pendant une coupure ?"
-    a: "Non, le routeur s'arrête avec le reste de l'installation électrique et le Wi-Fi revient automatiquement dès le rétablissement du courant, sans manipulation nécessaire. Prévoir une connexion de données mobile en secours reste une bonne pratique pour un séjour en télétravail ou si une communication urgente est nécessaire."
-  - q: "Les coupures sont-elles plus fréquentes en été qu'en hiver à Filfila ?"
-    a: "L'été concentre une demande électrique plus forte à cause de la climatisation, ce qui peut occasionnellement fragiliser le réseau lors des pics de canicule. L'hiver, les coupures sont plutôt liées aux intempéries (vent fort, orage) qu'à la demande. Dans les deux cas, il s'agit d'incidents ponctuels et non d'un problème récurrent."
-  - q: "Faut-il prévoir du matériel spécifique avant de venir à Skikda ?"
-    a: "Pour un séjour standard, aucun équipement particulier n'est nécessaire. Une lampe de poche ou la fonction torche du téléphone suffit pour les rares coupures en soirée. Pour un séjour nécessitant un appareil médical sensible à l'alimentation électrique, il est recommandé de signaler ce besoin à l'équipe par WhatsApp avant la réservation afin d'anticiper la situation."
+    a: "Nous n'avons pas de chiffres fiables pour le dire. La demande monte pendant les vagues de chaleur, et un orage peut toucher les lignes. Prévoyez une lampe et une batterie externe."
+  - q: "Combien de temps le réfrigérateur garde-t-il le froid ?"
+    a: "Un réfrigérateur fermé garde les aliments sûrs jusqu'à 4 heures. Un congélateur plein tient environ 48 heures, et 24 heures s'il est à moitié plein."
+  - q: "Que faire en cas de coupure de courant ?"
+    a: "Regardez si le quartier est touché. Si votre appartement est le seul, éteignez les appareils et contactez le propriétaire par téléphone, WhatsApp ou Telegram. Gardez le réfrigérateur fermé."
+  - q: "Le Wi-Fi fonctionne-t-il pendant une coupure ?"
+    a: "Non, le routeur s'arrête avec le courant. Une carte SIM avec des données permet de rester joignable."
+  - q: "Que faire si l'on dépend d'un appareil médical ?"
+    a: "Parlez-en au propriétaire avant de réserver et demandez à votre médecin une solution de secours. Ne comptez pas sur un groupe électrogène à la résidence."
 ---
 
-<p>Non, les <strong>coupures de courant à Skikda</strong> ne sont pas un sujet d'inquiétude pour un séjour à Filfila : elles restent rares sur le réseau national algérien, ponctuelles et généralement résolues en moins d'une heure. Les pics de forte chaleur de juillet-août et les épisodes de vent fort ou d'orage en automne-hiver restent les deux périodes où une coupure brève est la plus probable, sans que cela remette en cause le confort d'un séjour dans les <strong>7 appartements</strong> de la Résidence Oasis.</p>
+<p>Une <strong>coupure de courant à Skikda</strong> est possible, comme partout, et nous n'avons pas de chiffres fiables sur leur fréquence. Préparez-vous simplement : une lampe, une batterie externe chargée et une carte SIM avec des données. Gardez le réfrigérateur fermé. Si vous dépendez d'un appareil médical, parlez-en au propriétaire avant de réserver.</p>
 
-<p>La question revient naturellement chez les voyageurs qui préparent un séjour en appartement climatisé, en particulier en plein été, ou chez ceux qui prévoient du télétravail et dépendent d'une connexion stable. Cet article détaille ce que l'on sait réellement de la fiabilité du réseau électrique à Skikda, ce qu'implique concrètement une coupure pour un appartement équipé (climatisation, réfrigérateur, Wi-Fi), les périodes où la vigilance est légèrement plus utile, et les bons réflexes à adopter le cas échéant.</p>
+<p>Cet article explique ce qui s'arrête dans un appartement, ce qu'il faut faire et dans quels cas il vaut mieux s'organiser avant le séjour.</p>
 
-<h2>Le réseau électrique à Skikda : ce qu'il faut savoir</h2>
+<h2>Le réseau électrique</h2>
 
-<p>Comme dans la plupart des wilayas côtières algériennes, le réseau électrique de Skikda fonctionne normalement toute l'année, avec un courant en 220V standard, compatible avec les appareils européens moyennant un <a href="/fr/blog/wifi-haut-debit-location-skikda">adaptateur de prise si nécessaire</a>. Les coupures prolongées ou récurrentes ne sont pas un phénomène caractéristique de la région : il s'agit, comme ailleurs, d'incidents ponctuels liés à la météo ou à des pics de consommation.</p>
+<p>Le courant est distribué par Sonelgaz, l'opérateur public. Pour les prises et la tension, lisez l'article sur les <a href="/fr/blog/adaptateur-prise-electrique-algerie">prises électriques en Algérie</a>.</p>
 
-<h3>Les deux périodes où une coupure est légèrement plus probable</h3>
+<h3>Quand la demande est forte</h3>
 
-<p>Deux moments de l'année concentrent la quasi-totalité des incidents signalés, sans que l'un ou l'autre ne représente une contrainte majeure pour organiser un séjour.</p>
-
-<table>
-  <thead>
-    <tr><th>Période</th><th>Cause probable</th><th>Durée typique</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Juillet - août</td><td>Pic de demande (climatisation généralisée)</td><td>Quelques minutes à moins d'une heure</td></tr>
-    <tr><td>Automne - hiver</td><td>Vent fort, orage, pluie intense</td><td>Variable, généralement brève</td></tr>
-    <tr><td>Reste de l'année</td><td>Incident isolé, rare</td><td>Ponctuelle</td></tr>
-  </tbody>
-</table>
-
-<h2>L'impact concret d'une coupure sur un appartement à Filfila</h2>
-
-<p>Dans un appartement équipé comme ceux de la Résidence Oasis, une coupure de courant interrompt temporairement la climatisation, l'éclairage, le Wi-Fi et les appareils de cuisine. L'impact réel reste limité tant que la coupure ne se prolonge pas sur plusieurs heures, ce qui est rarement le cas.</p>
-
-<h3>Climatisation et confort thermique</h3>
-
-<p>En plein été, l'arrêt temporaire de la climatisation se ressent surtout en pleine chaleur de l'après-midi. Ouvrir les volets pour créer un courant d'air, privilégier l'ombre du balcon ou de la terrasse selon le format, ou simplement patienter sur la <a href="/fr/blog/f3-terrasse-privative-skikda">terrasse privative</a> à l'air plus frais que l'intérieur fermé, permettent de passer une coupure brève sans réel inconfort.</p>
-
-<h3>Réfrigérateur et congélateur</h3>
-
-<p>Tous les appartements disposent d'un réfrigérateur et d'un congélateur inclus dans les équipements. Fermés, ces appareils conservent le froid plusieurs heures, ce qui protège les aliments en cas de coupure de courte durée. Limiter les ouvertures répétées pendant l'incident reste le seul réflexe utile.</p>
-
-<h3>Wi-Fi et télétravail</h3>
-
-<p>Le routeur s'arrête avec le reste de l'installation et redémarre automatiquement au rétablissement du courant, sans manipulation nécessaire. Pour un séjour en <a href="/fr/blog/wifi-haut-debit-location-skikda">télétravail</a> ou pour toute communication jugée urgente, une carte SIM locale avec données mobiles reste une bonne solution de secours, indépendante du réseau électrique de l'appartement.</p>
-
-<h3>Cuisiner pendant une coupure</h3>
-
-<p>La plaque de cuisson et le four, inclus dans la cuisine équipée de chaque appartement, fonctionnent à l'électricité. Une coupure interrompt donc temporairement la possibilité de cuisiner, ce qui reste rarement un problème compte tenu de la brièveté habituelle des incidents. Pour un repas en cours de préparation, mieux vaut simplement patienter plutôt que de chercher une solution alternative, l'interruption dépassant rarement quelques dizaines de minutes.</p>
-
-<h2>Qui gère la distribution d'électricité à Skikda</h2>
-
-<p>Comme dans le reste du pays, la distribution d'électricité dans la wilaya de Skikda relève de Sonelgaz, l'opérateur public national chargé de la production et de la distribution d'électricité et de gaz. Une coupure touchant tout un quartier de Filfila, et non un seul appartement, relève donc du réseau général et non d'un défaut local de l'installation du logement. Cette distinction aide à comprendre pourquoi une coupure ponctuelle ne traduit généralement rien d'anormal côté hébergement : elle suit simplement les aléas du réseau national, communs à toute la région.</p>
-
-<h3>Zone côtière de Filfila : un réseau comparable au reste de la wilaya</h3>
-
-<p>Filfila, à environ 20 km du centre-ville de Skikda, est desservie par le même réseau de distribution que le reste de l'agglomération. Aucune spécificité locale ne rend la zone plus exposée aux coupures que le centre de Skikda ou les communes voisines : les incidents éventuels suivent la même logique saisonnière, liée à la demande électrique estivale ou aux intempéries, plutôt qu'à une fragilité propre au littoral.</p>
-
-<h2>Que faire en cas de coupure pendant le séjour</h2>
-
-<p>La plupart des coupures se résolvent d'elles-mêmes, sans aucune action nécessaire de la part du voyageur. Quelques réflexes simples permettent de passer l'incident sans stress, en particulier si la coupure survient en soirée.</p>
-
-<ul>
-  <li>Patienter quelques minutes : la grande majorité des coupures sont brèves</li>
-  <li>Limiter l'ouverture du réfrigérateur et du congélateur pendant l'incident</li>
-  <li>Utiliser la fonction torche du téléphone ou une lampe de poche si la coupure survient après la tombée de la nuit</li>
-  <li>Éviter de rallumer tous les appareils en même temps dès le retour du courant, pour limiter les à-coups sur l'installation</li>
-  <li>Contacter l'équipe par WhatsApp si la coupure se prolonge anormalement, pour savoir s'il s'agit d'un incident localisé ou généralisé au quartier</li>
-</ul>
-
-<h3>Quand s'inquiéter réellement</h3>
-
-<p>Une coupure qui dépasse plusieurs heures reste un cas rare mais possible, notamment lors d'un épisode météo marqué en automne ou en hiver. Dans ce cas précis, un signalement à l'équipe de la résidence permet de distinguer un incident du quartier, qui dépend du réseau national, d'un problème localisé à l'appartement, qui relève lui de l'entretien courant.</p>
-
-<h2>Comparaison avec d'autres aspects de la sécurité du séjour</h2>
-
-<p>Les coupures de courant restent un sujet mineur comparé aux autres points de vigilance utiles pour un séjour à Skikda, déjà largement couverts par ailleurs : <a href="/fr/blog/securite-skikda-vacances">sécurité générale pendant les vacances</a>, <a href="/fr/blog/numeros-urgence-skikda">numéros d'urgence à connaître</a> ou <a href="/fr/blog/precautions-sanitaires-skikda-ete">précautions sanitaires en été</a>. L'électricité ne figure pas parmi les préoccupations prioritaires des voyageurs qui ont déjà séjourné dans la wilaya.</p>
+<p>La climatisation fait monter la consommation pendant les vagues de chaleur. En juillet 2026, le pôle d'Alger de Sonelgaz-Distribution a demandé à ses clients de consommer moins, surtout entre 14h et 18h. Un orage ou un vent fort peut aussi toucher les lignes. Voici ce qui s'arrête dans un logement :</p>
 
 <table>
   <thead>
-    <tr><th>Sujet de vigilance</th><th>Fréquence réelle à Skikda</th><th>Niveau de préoccupation recommandé</th></tr>
+    <tr><th>Équipement</th><th>Sans courant</th><th>Quoi faire</th></tr>
   </thead>
   <tbody>
-    <tr><td>Coupure de courant</td><td>Rare, ponctuelle</td><td>Faible</td></tr>
-    <tr><td>Forte chaleur estivale</td><td>Attendue chaque été</td><td>Modéré, précautions simples</td></tr>
-    <tr><td>Méduses en mer</td><td>Variable selon la saison</td><td>Modéré, vigilance locale</td></tr>
-    <tr><td>Sécurité générale</td><td>Faible</td><td>Standard, comme toute destination</td></tr>
+    <tr><td>Climatisation</td><td>S'arrête</td><td>Fermer les volets côté soleil, aérer le soir</td></tr>
+    <tr><td>Réfrigérateur et congélateur</td><td>Gardent le froid un temps limité</td><td>Ne pas ouvrir</td></tr>
+    <tr><td>Wi-Fi</td><td>S'arrête avec le routeur</td><td>Utiliser les données du téléphone</td></tr>
+    <tr><td>Volets électriques du F3</td><td>Restent dans leur position</td><td>Attendre le retour du courant</td></tr>
+    <tr><td>Jacuzzi et sauna du F2 n° 3</td><td>S'arrêtent</td><td>Sortir et attendre</td></tr>
   </tbody>
 </table>
 
-<h2>Cas particuliers nécessitant une attention supplémentaire</h2>
+<h2>Dans l'appartement, point par point</h2>
 
-<p>Pour un séjour standard, aucune précaution particulière n'est nécessaire au-delà des réflexes de bon sens déjà détaillés. Certaines situations méritent toutefois d'être anticipées directement avec l'équipe de la résidence avant la réservation.</p>
+<p>Les sept appartements ont la climatisation, le Wi-Fi, un réfrigérateur, un congélateur, un four et un lave-linge. La résidence n'a pas d'ascenseur : une coupure ne bloque personne entre deux étages, mais il faut une lampe pour l'escalier.</p>
+
+<h3>La chaleur</h3>
+
+<p>Fermez les volets côté soleil, buvez et ouvrez les fenêtres quand l'air du soir est plus frais. Le <a href="/fr/apartments/f3-terrasse-7">F3</a> a une terrasse privative, utile à la tombée du jour. Surveillez les jeunes enfants et les personnes âgées.</p>
+
+<h3>Le réfrigérateur et le congélateur</h3>
+
+<p>Selon le guide officiel américain sur la sécurité des aliments, un réfrigérateur fermé garde les aliments sûrs jusqu'à <strong>4 heures</strong>. Un congélateur plein tient environ 48 heures, et 24 heures s'il est à moitié plein. Après 4 heures, jetez la viande, le poisson, les œufs et les restes du réfrigérateur.</p>
+
+<h3>Le Wi-Fi et le travail à distance</h3>
+
+<p>Le routeur s'arrête avec le courant. Pour un appel à heure fixe, gardez l'ordinateur chargé et une carte SIM avec des données. L'article sur le <a href="/fr/blog/wifi-haut-debit-location-skikda">Wi-Fi de la résidence</a> donne les autres points à prévoir.</p>
+
+<h3>La cuisine</h3>
+
+<p>Demandez au propriétaire si la plaque de cuisson de votre appartement fonctionne sans courant. Une hotte s'arrête avec l'électricité : ouvrez une fenêtre si vous cuisinez. N'utilisez jamais la plaque ou le four pour vous chauffer.</p>
+
+<h2>Savoir d'où vient la coupure</h2>
+
+<p>Regardez si les voisins et la rue ont de la lumière. Si tout le quartier est dans le noir, la panne vient du réseau. Si votre appartement est le seul touché, éteignez les appareils et appelez le propriétaire.</p>
+
+<h3>Qui appeler</h3>
+
+<p>Le propriétaire répond par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>. La résidence n'a pas de réception ni d'équipe sur place jour et nuit. En cas de danger, appelez la protection civile au 14 ou au 1021.</p>
+
+<h2>Que faire pendant la coupure</h2>
+
+<p>Commencez par ces cinq gestes :</p>
 
 <ul>
-  <li>Un appareil médical dépendant d'une alimentation électrique continue (oxygène, réfrigération de médicaments sensibles)</li>
-  <li>Un séjour en télétravail avec une obligation de connexion continue à heure fixe (visioconférence programmée)</li>
-  <li>Un jeune enfant ou une personne âgée pour qui l'arrêt temporaire de la climatisation en pleine canicule demande une vigilance accrue</li>
+  <li>Allumer une lampe plutôt qu'une bougie</li>
+  <li>Laisser le réfrigérateur et le congélateur fermés, et noter l'heure</li>
+  <li>Éteindre la climatisation, le four et la plaque</li>
+  <li>Garder la batterie du téléphone pour les appels utiles</li>
+  <li>Au retour du courant, rallumer les appareils un par un</li>
 </ul>
 
-<p>Dans ces cas, signaler le besoin par WhatsApp avant la réservation permet à l'équipe d'en tenir compte et de conseiller la meilleure organisation possible pour le séjour.</p>
+<h3>Si la coupure dure</h3>
 
-<h2>Pourquoi ce sujet ne doit pas freiner une réservation</h2>
+<p>Après quelques heures, faites le tri dans le réfrigérateur et cherchez un endroit frais. Gardez les <a href="/fr/blog/numeros-urgence-skikda">numéros d'urgence à Skikda</a> sur papier, au cas où votre téléphone se décharge.</p>
 
-<p>Rapporté à l'ensemble d'un séjour de plusieurs jours ou semaines, le risque réel d'être affecté par une coupure de courant prolongée à Filfila reste très faible. La plupart des voyageurs ne rencontrent aucun incident de ce type pendant leur séjour, et ceux qui en vivent un le décrivent généralement comme bref et sans conséquence réelle sur leurs vacances.</p>
+<h2>Les cas à préparer avant de réserver</h2>
+
+<p>Certaines situations demandent une vraie solution de secours. Ne comptez pas sur un groupe électrogène : posez la question au propriétaire avant de verser une avance.</p>
+
+<ul>
+  <li>Un appareil médical qui doit rester branché : demandez aussi l'avis de votre médecin et du fournisseur sur la batterie de secours</li>
+  <li>Un médicament à garder au froid : prévoyez une pochette isotherme</li>
+  <li>Un travail à distance avec des réunions à heure fixe : prévoyez une connexion mobile</li>
+</ul>
+
+<p>L'été, les <a href="/fr/blog/precautions-sanitaires-skikda-ete">précautions sanitaires à Skikda</a> valent aussi sans climatisation.</p>
 
 <h2>Conclusion</h2>
 
-<p>Les <strong>coupures de courant à Skikda</strong> restent un non-sujet pour l'immense majorité des séjours : rares, brèves et sans réel impact sur le confort d'un appartement équipé comme ceux de la Résidence Oasis. Les pics de chaleur estivale et les épisodes météo marqués de l'automne-hiver concentrent les rares incidents observés, sans jamais représenter une contrainte structurante. Pour toute question pratique avant de réserver, <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> permettent d'obtenir une réponse directe, et <a href="/fr/apartments">tous les hébergements de la résidence</a> précisent les équipements inclus dans chaque format.</p>
+<p>Nous ne pouvons pas promettre un séjour sans <strong>coupure de courant à Skikda</strong>. Une lampe, une batterie externe et un réfrigérateur gardé fermé règlent l'essentiel pour une coupure courte. Les <a href="/fr/apartments">équipements de chaque appartement</a> sont décrits sur sa page.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Les coupures de courant sont-elles fréquentes à Skikda ?</h3>
-<p class="p2">Non, elles restent <strong>globalement rares</strong> sur le réseau national algérien. Des coupures brèves peuvent survenir en période de forte chaleur ou lors d'un orage, sans représenter une contrainte pour un séjour à Filfila.</p>
+<p class="p2">Nous n'avons <strong>pas de chiffres fiables</strong> pour le dire. La demande monte pendant les vagues de chaleur, et un orage peut toucher les lignes. Prévoyez une lampe et une batterie externe.</p>
 
-<h3 class="p1">Quel est l'impact d'une coupure sur un appartement climatisé ?</h3>
-<p class="p2">La climatisation s'arrête le temps de la coupure, <strong>généralement quelques minutes à moins d'une heure</strong>. Le réfrigérateur et le congélateur conservent le froid plusieurs heures s'ils restent fermés.</p>
+<h3 class="p1">Combien de temps le réfrigérateur garde-t-il le froid ?</h3>
+<p class="p2">Un réfrigérateur fermé garde les aliments sûrs jusqu'à <strong>4 heures</strong>. Un congélateur plein tient environ 48 heures, et 24 heures s'il est à moitié plein.</p>
 
-<h3 class="p1">Que faire concrètement en cas de coupure de courant ?</h3>
-<p class="p2">Patienter, limiter l'ouverture du réfrigérateur, et contacter l'équipe par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> si la coupure se prolonge anormalement.</p>
+<h3 class="p1">Que faire en cas de coupure de courant ?</h3>
+<p class="p2">Regardez si le quartier est touché. Si votre appartement est le seul, éteignez les appareils et contactez le propriétaire par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>. Gardez le réfrigérateur fermé.</p>
 
-<h3 class="p1">Le Wi-Fi fonctionne-t-il encore pendant une coupure ?</h3>
-<p class="p2">Non, le routeur s'arrête avec l'installation et <strong>redémarre automatiquement</strong> au retour du courant. Une connexion de données mobile reste une bonne solution de secours pour un séjour en télétravail.</p>
+<h3 class="p1">Le Wi-Fi fonctionne-t-il pendant une coupure ?</h3>
+<p class="p2">Non, le <strong>routeur s'arrête</strong> avec le courant. Une carte SIM avec des données permet de rester joignable.</p>
 
-<h3 class="p1">Les coupures sont-elles plus fréquentes en été qu'en hiver à Filfila ?</h3>
-<p class="p2">L'été concentre une <strong>demande électrique plus forte</strong> à cause de la climatisation ; l'hiver, les rares coupures sont plutôt liées aux intempéries. Dans les deux cas, il s'agit d'incidents ponctuels, voir <a href="/fr/blog/securite-skikda-vacances">sécurité générale pendant les vacances</a>.</p>
-
-<h3 class="p1">Faut-il prévoir du matériel spécifique avant de venir à Skikda ?</h3>
-<p class="p2">Pour un séjour standard, aucun équipement particulier n'est nécessaire. Pour un <strong>appareil médical sensible</strong> à l'alimentation électrique, signaler le besoin à l'équipe par WhatsApp avant la réservation.</p>
+<h3 class="p1">Que faire si l'on dépend d'un appareil médical ?</h3>
+<p class="p2">Parlez-en au propriétaire <strong>avant de réserver</strong> et demandez à votre médecin une solution de secours. Ne comptez pas sur un groupe électrogène à la résidence.</p>

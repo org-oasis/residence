@@ -13,7 +13,6 @@ keywords:
   - courses bébé algérie
 heroImage: "/assets/2-F2/01.avif"
 heroAlt: "Séjour avec cuisine équipée d'un F2 de la Résidence Oasis à Filfila"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Trouve-t-on des couches et du lait infantile à Filfila ?"
     a: "Les commerces de proximité de Filfila couvrent les besoins courants, mais l'offre en produits de puériculture spécialisés reste limitée par rapport au centre-ville de Skikda, à environ 20 km. Il est recommandé de partir avec un stock suffisant pour les premiers jours du séjour, avant de repérer les commerces adaptés sur place."

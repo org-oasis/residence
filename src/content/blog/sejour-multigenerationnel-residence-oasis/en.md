@@ -13,7 +13,6 @@ keywords:
   - residence oasis several generations
 heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
-ogImage: "/og/og-apartments.png"
 faq:
   - q: "Which unit should we choose for a multi-generational stay at Résidence Oasis?"
     a: "The F3 with private terrace is the best suited format: it sleeps 8 as base capacity, with two separate bedrooms that let generations split up at night while sharing the terrace for meals together. For a larger group, pairing it with the first-floor studio is the most practical solution."

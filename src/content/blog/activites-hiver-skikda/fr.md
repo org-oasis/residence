@@ -13,7 +13,6 @@ keywords:
   - skikda hors saison hiver
 heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda en hiver ?"
     a: "L'hiver (décembre à février) tourne surtout autour du patrimoine, du hammam traditionnel, du musée de Skikda, des souks couverts et des excursions vers Constantine ou Annaba. La baignade n'est pas la priorité en hiver : l'eau est fraîche et aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre). Le littoral reste magnifique à parcourir à pied."

@@ -13,7 +13,6 @@ keywords:
   - conseils sécurité skikda
 heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle une destination sûre pour les vacances ?"
     a: "Oui, Skikda est globalement considérée comme une destination sûre pour les vacanciers, avec un climat social calme, notamment dans les zones résidentielles et balnéaires comme Filfila. Les précautions à prendre restent celles d'usage pour tout séjour : vigilance sur les affaires personnelles, prudence la nuit dans les zones peu fréquentées, et respect des consignes de baignade."

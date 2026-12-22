@@ -100,7 +100,7 @@ faq:
 
 <h2>Where to stay for an autumn trip to Skikda</h2>
 
-<p>Oasis Residence, in Filfila, sits 700 m from the sea, a practical location for enjoying the beach in October as well as a heritage outing in November. The <a href="/en/apartments">available studios and F2/F3 units</a> let you match the format to the trip, from a couple curious about heritage to a family enjoying a quieter beach.</p>
+<p>Résidence Oasis, in Filfila, sits 700 m from the sea, a practical location for enjoying the beach in October as well as a heritage outing in November. The <a href="/en/apartments">available studios and F2/F3 units</a> let you match the format to the trip, from a couple curious about heritage to a family enjoying a quieter beach.</p>
 
 <p>For the already cool evenings of November, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> comes into its own after a day of excursions, offering welcome relaxation as long evenings on the terrace become less practical.</p>
 

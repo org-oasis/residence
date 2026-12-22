@@ -13,7 +13,6 @@ keywords:
   - où boire un café à skikda
 heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des cafés en bord de mer à Skikda ?"
     a: "Oui, plusieurs zones du littoral proposent des cafés en terrasse face à la mer, en particulier autour de Filfila et du port de Stora. L'offre reste concentrée sur ces deux pôles balnéaires plutôt que dispersée sur toute la côte de la wilaya, à environ 20 km du centre-ville de Skikda."

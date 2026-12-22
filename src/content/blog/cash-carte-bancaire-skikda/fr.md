@@ -13,7 +13,6 @@ keywords:
   - paiement séjour skikda
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Les cartes bancaires internationales fonctionnent-elles à Skikda ?"
     a: "Très peu dans les commerces : la plupart n'acceptent pas les cartes Visa ou Mastercard émises hors d'Algérie. Pour un retrait dans un distributeur, demandez à votre banque avant le départ si la carte fonctionne en Algérie et avec quels frais. Le dinar algérien (DZD) reste une monnaie à convertibilité restreinte, et l'écosystème local fonctionne encore très majoritairement en espèces. Prévoir du liquide en DZD reste la règle, pas l'exception."

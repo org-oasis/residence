@@ -88,9 +88,9 @@ faq:
 
 <p>Since the drive to Collo already takes up a good part of the round-trip day, it's best not to combine it with another distant outing the same day. Over a week-long stay, it's better to spread Collo, Stora and a possible Cap Bougaroun excursion across separate days: the guide on <a href="/en/blog/excursion-une-journee-skikda">day trips from Skikda</a> details all the options and their respective travel times. For a longer stay that alternates beaches, heritage and excursions, the <a href="/en/blog/itineraire-3-jours-skikda">3-day itinerary in Skikda</a> includes a day devoted to Collo.</p>
 
-<h2>Organising the day from Oasis Residence</h2>
+<h2>Organising the day from Résidence Oasis</h2>
 
-<p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early start toward Collo benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or recommended times by season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p>From <a href="/en/apartments">our apartments</a> in Filfila, an early start toward Collo benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or recommended times by season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the road to Collo.</p>
 

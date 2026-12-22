@@ -93,7 +93,7 @@ faq:
 
 <h2>Where to stay to make the most of the bathing season</h2>
 
-<p>Oasis Residence, in Filfila, sits 700 m from the sea, allowing full enjoyment of the bathing season without relying on a long daily trip. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from a couple to an extended family, with proximity that especially simplifies long beach days in July-August.</p>
+<p>Résidence Oasis, in Filfila, sits 700 m from the sea, allowing full enjoyment of the bathing season without relying on a long daily trip. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from a couple to an extended family, with proximity that especially simplifies long beach days in July-August.</p>
 
 <h3>Booking and practical terms</h3>
 
@@ -112,6 +112,8 @@ faq:
 <h2>Conclusion</h2>
 
 <p>The <strong>bathing season in Skikda</strong> spans six months, from June to November, with a temperature peak around 26 °C in August and crowds that vary strongly by period. July-August suit those seeking maximum warmth, while June and September offer a remarkable balance between pleasant water and quiet on the sand. Staying in Filfila, 700 m from the sea, puts the beach within walking distance, bearing in mind that the rescue posts close at the end of September. For a preview of the setting, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each beach and each period in more depth.</p>
+
+<p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 

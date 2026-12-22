@@ -13,7 +13,6 @@ keywords:
   - excursion wilaya de skikda
 heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
-ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il le coup de visiter Béjaïa depuis Skikda ?"
     a: "Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel, et la route longe le littoral à partir de Jijel. Pour un séjour basé à Filfila, à 700 m de la mer, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place, plutôt qu'une sortie courte."

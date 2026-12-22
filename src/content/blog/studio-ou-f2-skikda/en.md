@@ -12,8 +12,7 @@ keywords:
   - classic f2 skikda
   - studio f2 comparison
 heroImage: "/assets/1-STUDIO/01.avif"
-heroAlt: "Studio at Oasis Residence in Filfila with a double bed and banquettes, near Skikda"
-ogImage: "/og/og-home.png"
+heroAlt: "Studio at Résidence Oasis in Filfila with a double bed and banquettes, near Skikda"
 faq:
   - q: "Studio or F2: which should you choose in Skikda?"
     a: "The studio for one or two people on a short stay, the F2 from three people or for a week and more. The main difference is the F2's separate bedroom, closed off from the living room."
@@ -29,7 +28,7 @@ faq:
     a: "Yes, if the other apartment is free on the same dates. Ask by WhatsApp, Telegram or phone before arrival. In July and August, the chances are slim."
 ---
 
-<p>Between a <strong>studio and an F2</strong> in Skikda, one question is often enough: do you need a separate bedroom? The studio at Oasis Residence fits everything into one 23 m² room for 3 people. The F2 separates the bedroom from the living room, over 33 to 44 m², for 4 people. For two, the studio is enough; for three or four, the F2 is more comfortable.</p>
+<p>Between a <strong>studio and an F2</strong> in Skikda, one question is often enough: do you need a separate bedroom? The studio at Résidence Oasis fits everything into one 23 m² room for 3 people. The F2 separates the bedroom from the living room, over 33 to 44 m², for 4 people. For two, the studio is enough; for three or four, the F2 is more comfortable.</p>
 
 <p>Price matters too, but not always the way you expect: depending on the season and the number of people, the studio is not necessarily the cheapest. This guide compares the two formats point by point, then case by case.</p>
 
