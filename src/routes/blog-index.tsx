@@ -13,7 +13,7 @@ import {
   useLocalizedHref,
   type Lang,
 } from "@/lib/i18n";
-import { buildMeta, SITE_URL } from "@/lib/seo";
+import { buildMeta, fitTitle, SITE_URL } from "@/lib/seo";
 import { buildBreadcrumbList, buildBlogSchema } from "@/lib/jsonld";
 import { loadBlogIndex } from "@/lib/blog.server";
 import { blogIndexPath } from "@/lib/blog-pagination";
@@ -42,7 +42,7 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
   const { articles, page } = loaderData;
   const pathname = blogIndexPath(page);
   const pageLabel = `${PAGE_LABELS[lang].page} ${formatNumber(lang, page)}`;
-  const title = page === 1 ? t.seo.blog.title : `${t.seo.blog.title} — ${pageLabel}`;
+  const title = page === 1 ? t.seo.blog.title : fitTitle(`${t.seo.blog.name}, ${pageLabel}`, [t.seo.brandSuffix]);
   const description = page === 1 ? t.seo.blog.description : `${t.seo.blog.description} — ${pageLabel}`;
   return buildMeta({
     lang,

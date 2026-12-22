@@ -11,6 +11,21 @@ export const SHARE_CARD_HEIGHT = 630;
 const menuShareCards = new Set(TOP_MENU_PAGES.map(({ slug }) => `/og/og-${slug}.png`));
 const apartmentShareCard = /^\/og\/apartment-[a-z\d-]+\.jpg$/;
 
+/** Longest title Google usually shows whole (about 580 px of Latin text). */
+export const TITLE_BUDGET = 65;
+
+/**
+ * The title with the first suffix that keeps it within the budget, or the
+ * bare title when none fits: a cut brand helps nobody, a whole topic does.
+ */
+export function fitTitle(title: string, suffixes: readonly string[]): string {
+  for (const suffix of suffixes) {
+    const candidate = `${title} ${suffix}`;
+    if (candidate.length <= TITLE_BUDGET) return candidate;
+  }
+  return title;
+}
+
 export function apartmentShareImage(slug: string): string {
   return `/og/apartment-${slug}.jpg`;
 }

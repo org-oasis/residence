@@ -36,7 +36,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, getApartmentBySlug, googleReviews } from "@/data/appData";
 import { currentSeasonKey, eurFrom, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
-import { apartmentShareImage, buildMeta } from "@/lib/seo";
+import { apartmentShareImage, buildMeta, fitTitle } from "@/lib/seo";
 import { buildApartmentSchema, buildBreadcrumbList } from "@/lib/jsonld";
 
 /** The beach as the gallery files it: "Plage - Jeanne d'Arc". */
@@ -63,12 +63,22 @@ export const meta: MetaFunction = ({ params }) => {
   const label =
     t.apartmentNumber[apt.id as keyof typeof t.apartmentNumber] ||
     `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apt.id}`;
-  const description = `${label} · ${summary}`;
+  // The snippet names what differs between apartments (number, size, floor,
+  // price) within ~155 characters; the long text stays on the page itself.
+  const floorLabel = t.floors[String(apt.floor) as keyof typeof t.floors] || String(apt.floor);
+  const description = fill(t.seo.apartmentMeta, {
+    label,
+    name,
+    guests: formatNumber(lang, apt.capacity),
+    size: formatNumber(lang, apt.size),
+    floor: floorLabel.replace(/\s*\(.*\)$/, ""),
+    price: `${formatNumber(lang, apt.pricedz)} ${DZD_UNIT[lang]}`,
+  });
   const pathname = `/apartments/${apt.slug}`;
   return buildMeta({
     lang,
     pathname,
-    title: `${name} · ${label} ${t.seo.apartmentDetailSuffix}`,
+    title: fitTitle(`${name} · ${label}`, [t.seo.apartmentDetailSuffix, t.seo.brandSuffix]),
     description,
     image: apartmentShareImage(apt.slug),
     jsonLd: [

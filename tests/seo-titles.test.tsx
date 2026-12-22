@@ -1,0 +1,62 @@
+import { describe, expect, test } from "bun:test";
+
+import { allApartments } from "../src/data/appData.ts";
+import { BLOG_ARTICLES } from "../src/lib/blog-data.generated.ts";
+import { LOCALES, dictFor } from "../src/lib/i18n.ts";
+import { fitTitle, TITLE_BUDGET } from "../src/lib/seo.ts";
+import { meta as apartmentMeta } from "../src/pages/ApartmentDetail.tsx";
+
+type Descriptor = { title?: string; name?: string; content?: string };
+
+function read(descriptors: unknown) {
+  const list = descriptors as Descriptor[];
+  return {
+    title: list.find((d) => d.title)?.title ?? "",
+    description: list.find((d) => d.name === "description")?.content ?? "",
+  };
+}
+
+describe("fitTitle", () => {
+  test("keeps the first suffix that fits the budget", () => {
+    expect(fitTitle("Plage", ["| Blog Résidence Oasis", "| Résidence Oasis"])).toBe("Plage | Blog Résidence Oasis");
+  });
+
+  test("falls back to a shorter suffix, then to the bare title", () => {
+    const mid = "x".repeat(TITLE_BUDGET - 18);
+    expect(fitTitle(mid, ["| Blog Résidence Oasis", "| Résidence Oasis"])).toBe(`${mid} | Résidence Oasis`);
+    const long = "y".repeat(TITLE_BUDGET + 5);
+    expect(fitTitle(long, ["| Résidence Oasis"])).toBe(long);
+  });
+
+  test("no blog title grows past the budget because of a suffix", () => {
+    for (const article of BLOG_ARTICLES) {
+      const t = dictFor(article.lang);
+      const title = fitTitle(article.title, [t.seo.blogArticleSuffix, t.seo.brandSuffix]);
+      expect(title.length).toBeLessThanOrEqual(Math.max(TITLE_BUDGET, article.title.length));
+    }
+  });
+});
+
+describe("apartment snippets", () => {
+  for (const lang of LOCALES) {
+    test(`${lang}: each apartment has its own short description and title`, () => {
+      const seen = new Set<string>();
+      for (const apartment of allApartments) {
+        const { title, description } = read(apartmentMeta({ params: { lang, slug: apartment.slug } } as never));
+        expect(description).not.toContain("{");
+        expect(description.length).toBeGreaterThanOrEqual(70);
+        expect(description.length).toBeLessThanOrEqual(160);
+        expect(title.length).toBeLessThanOrEqual(TITLE_BUDGET);
+        expect(seen.has(description)).toBe(false);
+        seen.add(description);
+      }
+    });
+  }
+
+  test("the description states the apartment's real capacity", () => {
+    const f3 = allApartments.find((apartment) => apartment.slug === "f3-terrasse-7");
+    expect(f3).toBeDefined();
+    const { description } = read(apartmentMeta({ params: { lang: "en", slug: "f3-terrasse-7" } } as never));
+    expect(description).toContain(`sleeps ${f3?.capacity}`);
+  });
+});

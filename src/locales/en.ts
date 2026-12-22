@@ -31,11 +31,14 @@ export const en = {
       description: "House rules at Oasis Residence: check-in times, smoking, pets, quiet hours, events, required documents and shared-space conduct."
     },
     blog: {
-      title: "Skikda Travel Blog - guides, tips and local insights | Oasis Residence",
+      name: "Skikda travel blog: guides, beaches and tips",
+      title: "Skikda travel blog: guides, beaches and tips | Oasis Residence",
       description: "Practical advice for planning your stay in Skikda: where to stay, what to do, beaches, transport, food and beachfront tips."
     },
     apartmentDetailSuffix: "| Oasis Residence Skikda",
     blogArticleSuffix: "| Oasis Residence Blog",
+    brandSuffix: "| Oasis Residence",
+    apartmentMeta: "{label} · {name} in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, 700 m from the beach. From {price} a night, book direct.",
     legal: {
       mentionsLegales: {
         title: "Legal Notice | Oasis Residence Skikda",
@@ -469,7 +472,7 @@ export const en = {
     apartment4_description: "Modern F2 on the 2nd floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
     apartment5_description: "Modern F2 on the 2nd floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
     apartment6_description: "Modern F2 on the 2nd floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
-    apartment7_description: "F3 with private terrace on the 3rd floor, in a recent, well-kept residence. 2 bedrooms, equipped kitchen, dishwasher, electric shutters, 240 Mbps fibre Wi-Fi. Capacity 6, reliable owner available on WhatsApp."
+    apartment7_description: "F3 with private terrace on the 3rd floor, in a recent, well-kept residence. 2 bedrooms, equipped kitchen, dishwasher, electric shutters, 240 Mbps fibre Wi-Fi. Capacity 8, reliable owner available on WhatsApp."
   },
   features: {
     "Wi-Fi": "Wi-Fi",

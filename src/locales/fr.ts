@@ -31,11 +31,14 @@ export const fr = {
       description: "Règlement intérieur de la Résidence Oasis : horaires, tabac, animaux, calme, événements, documents requis et règles de vie commune."
     },
     blog: {
-      title: "Blog vacances à Skikda - guides, conseils et bons plans | Résidence Oasis",
+      name: "Blog Skikda : guides, plages et bons plans",
+      title: "Blog Skikda : guides, plages et bons plans | Résidence Oasis",
       description: "Conseils pratiques pour préparer votre séjour à Skikda : où loger, que faire, plages, transports, gastronomie et bons plans en bord de mer."
     },
     apartmentDetailSuffix: "| Résidence Oasis Skikda",
     blogArticleSuffix: "| Blog Résidence Oasis",
+    brandSuffix: "| Résidence Oasis",
+    apartmentMeta: "{label} · {name} à Filfila, Skikda : {guests} pers., {size} m², {floor}, 700 m de la plage. Dès {price} la nuit, réservation directe.",
     legal: {
       mentionsLegales: {
         title: "Mentions légales | Résidence Oasis Skikda",
