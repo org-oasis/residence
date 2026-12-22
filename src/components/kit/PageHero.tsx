@@ -9,6 +9,8 @@ interface PageHeroProps {
   /** Short pills above the title: facts, never labels. */
   chips?: readonly string[];
   actions?: ReactNode;
+  /** Decoration laid over the hero's lower edge, such as a band of waves. */
+  decor?: ReactNode;
   id?: string;
 }
 
@@ -20,7 +22,7 @@ const step = (i: number) => ({ "--i": i }) as CSSProperties;
  * CSS, so it plays from the prerendered HTML. Pages using it pass
  * `<Navbar overlay />`, as the bar sits on a dark ground here.
  */
-export default function PageHero({ title, lead, image, chips, actions, id = "page-title" }: PageHeroProps) {
+export default function PageHero({ title, lead, image, chips, actions, decor, id = "page-title" }: PageHeroProps) {
   return (
     <section className={image ? "phero" : "phero phero--plain"} aria-labelledby={id}>
       {image && (
@@ -62,6 +64,7 @@ export default function PageHero({ title, lead, image, chips, actions, id = "pag
           )}
         </div>
       </div>
+      {decor}
     </section>
   );
 }

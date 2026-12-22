@@ -227,6 +227,34 @@ export function buildBreadcrumbList(items: BreadcrumbItem[]): JsonLd {
   };
 }
 
+export interface BeachListInput {
+  name: string;
+  /** The page's own path, with its language and trailing slash. */
+  pathname: string;
+  beaches: readonly { name: string; anchor: string }[];
+}
+
+/**
+ * The beach page as a list of beaches, nearest first. Each item points at its
+ * card on the page; no coordinates are published, by the owner's choice.
+ */
+export function buildBeachList({ name, pathname, beaches }: BeachListInput): JsonLd {
+  const url = `${SITE_URL}${pathname}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    url,
+    numberOfItems: beaches.length,
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    itemListElement: beaches.map((beach, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      item: { "@type": "Beach", name: beach.name, url: `${url}#${beach.anchor}` },
+    })),
+  };
+}
+
 export interface ApartmentSchemaInput {
   apartment: ApartmentProps;
   pathname: string;

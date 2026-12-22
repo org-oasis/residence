@@ -1,0 +1,74 @@
+import type { BeachExtra, BeachKind, BeachSide, RoadKind } from "../data/beaches";
+
+/** The beach guide's own copy, loaded with that page only. */
+export const beachesPageFr = {
+  title: "Les plages autour de Filfila",
+  lead: "Quatre plages privées à quelques minutes, huit plages sauvages à l’est et à l’ouest. Chaque distance est comptée par la route depuis la résidence.",
+  chips: {
+    private: "{n} plages privées",
+    wild: "{n} plages sauvages",
+    range: "De {min} à {max}",
+  },
+  toCoast: "Voir la côte",
+  pause: "Mettre les vagues en pause",
+  play: "Relancer les vagues",
+  via: { east: "par la route, côté est", west: "par la route, côté ouest" } satisfies Record<BeachSide, string>,
+  coast: {
+    title: "La côte, depuis la résidence",
+    lead: "À l’ouest jusqu’à Oued El Hdjar, à l’est jusqu’au cap de Fer. Choisissez une plage pour la retrouver plus bas.",
+    label: "Les plages classées par distance depuis la résidence, de l’ouest à l’est",
+    home: "Résidence Oasis",
+    west: "Ouest",
+    east: "Est",
+    legendPrivate: "Plage privée",
+    legendWild: "Plage sauvage",
+    note: "Distances par la route, pas à l’échelle.",
+  },
+  nextDoor: {
+    title: "D’abord, la plage d’à côté",
+    text: "Pas besoin de voiture pour le premier bain : la plage Jeanne d’Arc est à 700 m de la porte, dix minutes à pied.",
+    stat: "700\u00a0m",
+    statLabel: "à pied",
+    link: "Lire le guide de la plage Jeanne d’Arc",
+  },
+  private: {
+    title: "Plages privées, entrée payante",
+    lead: "Des plages en concession, à quelques minutes de la résidence. L’accès se fait moyennant un droit d’entrée.",
+  },
+  wild: {
+    title: "Plages sauvages et criques cachées",
+    lead: "Plus loin, plus sauvages : certaines se méritent. Pour chacune, l’état de la route depuis la résidence.",
+    east: "Côté est, vers le cap de Fer",
+    west: "Côté ouest, vers Oued Bibi",
+  },
+  kind: { private: "Privée", wild: "Sauvage" } satisfies Record<BeachKind, string>,
+  side: { east: "Côté est", west: "Côté ouest" } satisfies Record<BeachSide, string>,
+  road: {
+    fee: "Entrée payante",
+    paved: "Route propre et goudronnée",
+    pavedThenWinding: "Route goudronnée, puis 20 minutes de virages",
+    veryWinding: "Route très sinueuse",
+    pavedThenVeryWindingWalk: "Route goudronnée, puis 20 minutes très sinueuses et un peu de marche",
+    unknown: "État de la route non renseigné",
+  } satisfies Record<RoadKind, string>,
+  extras: {
+    aquapark: "Parc aquatique",
+    pool: "Piscine",
+    wreck: "Épave d’un cargo",
+    fourByFour: "4x4 conseillé",
+    descent: "Point de descente",
+  } satisfies Record<BeachExtra, string>,
+  readGuide: "Lire le guide",
+  tips: {
+    title: "Avant de prendre la route",
+    items: [
+      { title: "Des routes en lacets", text: "Vers Oued Saboune, Sophia et le cap de Fer, la route enchaîne les virages. Partez tôt et sans vous presser." },
+      { title: "Le cap de Fer en 4x4", text: "Après la route goudronnée, vingt minutes très sinueuses puis un peu de marche : un 4x4 est conseillé." },
+      { title: "L’essentiel dans le coffre", text: "Pour les plages sauvages, prévoyez de l’eau, de l’ombre et un sac pour repartir sans rien laisser." },
+    ],
+  },
+  guides: {
+    title: "À lire avant la plage",
+    lead: "Les plus belles plages, Rusica Park, la surveillance et les heures sans la foule.",
+  },
+};

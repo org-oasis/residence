@@ -1,10 +1,12 @@
 import { PRICE_DZD_MIN, PRICE_EUR_MIN } from "../data/appData";
 import { landingAr } from "./landing.ar";
 import { kitAr } from "./kit.ar";
+import { beachesAr } from "./beaches.ar";
 
 export const ar = {
   landing: landingAr,
   kit: kitAr,
+  beaches: beachesAr,
   seo: {
     home: {
       title: "كراء شقق في فلفلة، سكيكدة، على بعد 700 م من البحر | إقامة الواحة",
@@ -25,6 +27,10 @@ export const ar = {
     notFound: {
       title: "الصفحة غير موجودة | إقامة الواحة",
       description: "الصفحة المطلوبة غير موجودة. عد إلى الصفحة الرئيسية لاستكشاف إقاماتنا."
+    },
+    beaches: {
+      title: "شواطئ قرب فلفلة، سكيكدة: 12 شاطئًا | إقامة الواحة",
+      description: "روسيكا بارك، رويال توليب، شاطئ صوفيا، رأس الحديد: 12 شاطئًا خاصًا وبريًا حول فلفلة، مع مسافة كل منها بالطريق من الإقامة."
     },
     reglement: {
       title: "النظام الداخلي | إقامة الواحة سكيكدة",
@@ -62,6 +68,7 @@ export const ar = {
     apartments: "الشقق",
     gallery: "المعرض",
     contact: "اتصل بنا",
+    beaches: "الشواطئ",
     blog: "المدونة",
     reglement: "النظام"
   },

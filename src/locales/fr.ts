@@ -1,10 +1,12 @@
 import { PRICE_DZD_MIN, PRICE_EUR_MIN } from "../data/appData";
 import { landingFr } from "./landing.fr";
 import { kitFr } from "./kit.fr";
+import { beachesFr } from "./beaches.fr";
 
 export const fr = {
   landing: landingFr,
   kit: kitFr,
+  beaches: beachesFr,
   seo: {
     home: {
       title: "Location appartement Filfila Skikda, 700 m de la mer | Résidence Oasis",
@@ -25,6 +27,10 @@ export const fr = {
     notFound: {
       title: "Page introuvable | Résidence Oasis",
       description: "La page demandée n'existe pas. Retournez à l'accueil pour découvrir nos hébergements."
+    },
+    beaches: {
+      title: "Plages près de Filfila, Skikda : 12 plages | Résidence Oasis",
+      description: "Rusica Park, Royal Tulip, plage Sophia, cap de Fer : 12 plages privées et sauvages autour de Filfila, avec leur distance par la route depuis la résidence."
     },
     reglement: {
       title: "Règlement intérieur | Résidence Oasis Skikda",
@@ -62,6 +68,7 @@ export const fr = {
     apartments: "Appartements",
     gallery: "Galerie",
     contact: "Contact",
+    beaches: "Plages",
     blog: "Blog",
     reglement: "Règlement"
   },

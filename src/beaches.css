@@ -1,0 +1,420 @@
+/*
+ * The beach page. Its motion follows the site's motion layer (motion.css):
+ * transforms, clips and paint only, nothing that reflows; the scroll drives
+ * the story (the road, the pins, the meters); the sea's ambient loops run
+ * only on screen, stop under the hero's pause control, and never start under
+ * reduced motion. Text is never faded: it rises out of a clip.
+ */
+
+/* ---------- Hero: a low sun, waves rolling over the photograph ---------- */
+
+.beaches-page .phero { padding-bottom: clamp(8rem, 12vw, 10rem); }
+.phero__sun {
+  position: absolute;
+  z-index: 0;
+  top: 6%;
+  left: 10%;
+  width: clamp(10rem, 24vw, 22rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--color-sun) 60%, transparent) 0%, color-mix(in oklab, var(--color-sun) 18%, transparent) 38%, transparent 68%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.phero__waves { position: absolute; z-index: 1; inset-inline: 0; bottom: -1px; }
+.sea-toggle {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: clamp(1rem, 4vw, 2.5rem);
+  bottom: calc(clamp(2.5rem, 6vw, 4.5rem) + 0.75rem);
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: var(--color-shell);
+  background: color-mix(in oklab, var(--color-palm) 60%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-shell) 35%, transparent);
+  backdrop-filter: blur(8px);
+}
+.sea-toggle svg { width: 1.1rem; height: 1.1rem; }
+.sea-toggle:hover { background: color-mix(in oklab, var(--color-palm) 80%, transparent); }
+.sea-toggle:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 2px; }
+
+/* ---------- The coast ---------- */
+
+.coast { margin-top: clamp(2rem, 4vw, 3rem); }
+.coast__stage {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1200 / 520;
+  border-radius: clamp(1.25rem, 3vw, 2rem);
+  overflow: clip;
+  background: var(--color-palm);
+  box-shadow: 0 40px 70px -40px color-mix(in oklab, var(--color-palm) 55%, transparent);
+}
+.coast__stage > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.coast__sea { fill: var(--color-palm); }
+.coast__shallows { fill: none; stroke: color-mix(in oklab, var(--color-lagoon-light) 75%, var(--color-lagoon)); stroke-width: 56; }
+.coast__shallows--deep { stroke: var(--color-lagoon); stroke-width: 150; opacity: 0.6; }
+.coast__land { fill: var(--color-dune); }
+.coast__hill--0 { fill: color-mix(in oklab, var(--color-dune) 86%, var(--color-palm)); }
+.coast__hill--1 { fill: color-mix(in oklab, var(--color-dune) 72%, var(--color-palm)); }
+.coast__river { fill: none; stroke: var(--color-lagoon); stroke-width: 4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.coast__shore { fill: none; stroke: var(--color-shell); stroke-width: 3; vector-effect: non-scaling-stroke; }
+.coast__glints { opacity: 0.2; }
+.coast__glints path { fill: none; stroke: var(--color-shell); stroke-width: 2; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.coast__foam path { fill: none; stroke: var(--color-shell); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 22 14; vector-effect: non-scaling-stroke; opacity: 0.8; }
+.coast__foam path + path { stroke-dasharray: 10 26; opacity: 0.5; }
+.coast__road-bed { fill: none; stroke: color-mix(in oklab, var(--color-palm) 22%, transparent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.coast__road-line { fill: none; stroke: var(--color-palm); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 47.99rem) {
+  .coast__stage { aspect-ratio: 1200 / 700; }
+  .coast__road-line { stroke-width: 9; }
+}
+
+.coast__compass {
+  position: absolute;
+  z-index: 1;
+  top: clamp(0.6rem, 2vw, 1.25rem);
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-shell);
+}
+.coast__compass--west { left: clamp(0.75rem, 2vw, 1.5rem); }
+.coast__compass--west::before { content: "\2190"; }
+.coast__compass--east { right: clamp(0.75rem, 2vw, 1.5rem); }
+.coast__compass--east::after { content: "\2192"; }
+
+.coast__home,
+.coast__pin { position: absolute; left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); translate: -50% -50%; }
+
+.coast__home { z-index: 2; width: clamp(2rem, 4.2vw, 3.25rem); aspect-ratio: 1; }
+.coast__home-dot {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--color-palm);
+  color: var(--color-sun);
+  border: 3px solid var(--color-shell);
+  box-shadow: 0 10px 24px -10px color-mix(in oklab, var(--color-palm) 80%, transparent);
+}
+.coast__home-dot svg { width: 52%; height: 52%; }
+.coast__sonar { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--color-palm); }
+.coast__home-label {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 50%;
+  translate: -50% 0;
+  white-space: nowrap;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(0.75rem, 1.3vw, 1rem);
+  color: var(--color-palm);
+  background: var(--color-shell);
+}
+
+.coast__pin { --pin: clamp(1.1rem, 2.6vw, 2.25rem); z-index: 3; width: var(--pin); height: var(--pin); color: inherit; text-decoration: none; }
+.coast__pin[data-active] { z-index: 4; }
+.coast__dot {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--color-shell);
+  color: var(--color-palm);
+  border: 2px solid var(--color-palm);
+  box-shadow: 0 6px 14px -6px color-mix(in oklab, var(--color-palm) 70%, transparent);
+  transition: transform var(--dur-short) var(--ease-out-soft);
+}
+.coast__pin[data-kind="private"] .coast__dot { background: var(--color-sun); }
+.coast__pin[data-active] .coast__dot { transform: scale(1.25); }
+.coast__dot svg { width: 64%; height: 64%; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.coast__km {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  left: 50%;
+  translate: -50% 0;
+  white-space: nowrap;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-palm);
+  background: var(--color-shell);
+}
+.coast__name {
+  position: absolute;
+  bottom: calc(100% + 0.55rem);
+  left: 50%;
+  translate: -50% 0;
+  white-space: nowrap;
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.6rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-shell);
+  background: var(--color-palm);
+  pointer-events: none;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: transform var(--dur-short) var(--ease-out-soft), visibility 0s linear var(--dur-short);
+}
+.coast__pin[data-edge="start"] .coast__name { left: 0; translate: 0 0; }
+.coast__pin[data-edge="end"] .coast__name { left: auto; right: 0; translate: 0 0; }
+.coast__pin[data-active] .coast__name { visibility: visible; transform: none; transition-delay: 0s; }
+@media (max-width: 47.99rem) { .coast__km { display: none; } }
+
+/* The lists under the drawing: west on the left in both scripts, like the coast. */
+.coast__legend { display: grid; gap: 1.75rem 3rem; margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+@media (min-width: 48rem) {
+  .coast__legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .coast__group--west:dir(rtl) { order: 1; }
+}
+.coast__group h3 { margin-bottom: 0.6rem; font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; color: var(--color-palm); }
+.coast__group ol { display: grid; gap: 0.15rem; }
+.coast__group a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.85rem;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color var(--dur-short) var(--ease-out-soft);
+}
+.coast__group a:is(:hover, [data-active]) { background: color-mix(in oklab, var(--color-lagoon) 13%, transparent); }
+.coast__group a:focus-visible { outline: 2px solid var(--color-palm); outline-offset: 2px; }
+.coast__key { display: inline-block; flex: none; width: 0.9rem; height: 0.9rem; border-radius: 50%; border: 2px solid var(--color-palm); background: var(--color-shell); }
+.coast__key[data-kind="private"] { background: var(--color-sun); }
+.coast__key-km { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--color-palm); white-space: nowrap; }
+.coast__note { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1.25rem; font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
+.coast__note .coast__key:not(:first-child) { margin-inline-start: 0.75rem; }
+.coast__note-scale { flex-basis: 100%; }
+@media (min-width: 48rem) { .coast__note-scale { flex-basis: auto; margin-inline-start: auto; } }
+
+/* ---------- Next door ---------- */
+
+.next-door__link { margin-top: 1.5rem; }
+
+/* ---------- Beach cards ---------- */
+
+.beach-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(1rem, 2vw, 1.5rem); margin-top: clamp(2rem, 4vw, 3rem); }
+@media (min-width: 40rem) { .beach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .beach-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 80rem) { .beach-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.beach-grid > li { display: flex; }
+.beach-side + .beach-side { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.beach-side__title { margin-top: clamp(2.5rem, 5vw, 3.5rem); font-family: var(--font-display); font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem); font-weight: 600; color: var(--color-palm); }
+.beach-side__title + .beach-grid { margin-top: 1.25rem; }
+
+.beach {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 1.75rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  overflow: clip;
+  scroll-margin-block-start: 6rem;
+  transition: box-shadow var(--dur-short) var(--ease-out-soft);
+}
+.beach:target { box-shadow: 0 0 0 3px var(--color-sun), 0 24px 50px -30px color-mix(in oklab, var(--color-palm) 60%, transparent); }
+.beach__visual { position: relative; aspect-ratio: 16 / 9; overflow: clip; background: var(--color-shell); }
+.beach__visual > img { width: 100%; height: 100%; object-fit: cover; }
+.beach__kind {
+  position: absolute;
+  z-index: 1;
+  top: 0.85rem;
+  inset-inline-start: 0.85rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-shell);
+  background: var(--color-palm);
+}
+.beach[data-kind="private"] .beach__kind { color: var(--color-palm); background: var(--color-sun); }
+.beach__body { display: flex; flex: 1; flex-direction: column; gap: 0.9rem; padding: clamp(1.25rem, 2.4vw, 1.6rem); }
+.beach__name { font-family: var(--font-display); font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem); font-weight: 600; line-height: 1.2; color: hsl(var(--foreground)); }
+.beach__distance { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.6rem; }
+.beach__distance strong { font-family: var(--font-display); font-size: clamp(2rem, 1.6rem + 1.2vw, 2.6rem); line-height: 1; font-variant-numeric: tabular-nums; color: var(--color-palm); }
+:lang(ar) .beach__distance strong { line-height: 1.35; }
+.beach__distance span { font-size: 0.9375rem; color: hsl(var(--muted-foreground)); }
+.beach__meter { display: block; height: 0.4rem; border-radius: 999px; overflow: clip; background: color-mix(in oklab, var(--color-lagoon) 16%, transparent); }
+.beach__meter > span { display: block; width: calc(var(--reach) * 100%); height: 100%; border-radius: inherit; background: linear-gradient(to right, var(--color-lagoon), var(--color-palm)); transform-origin: left center; }
+.beach__meter > span:dir(rtl) { background: linear-gradient(to left, var(--color-lagoon), var(--color-palm)); transform-origin: right center; }
+.beach__road { display: grid; gap: 0.35rem; }
+.beach__road p { font-size: 0.9375rem; line-height: 1.5; }
+.beach__extras { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.beach__extras li { padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8125rem; font-weight: 600; color: var(--color-palm); background: color-mix(in oklab, var(--color-sun) 34%, hsl(var(--card))); }
+.beach__guide { margin-top: auto; padding-top: 0.25rem; }
+
+/* The trip, drawn small; the residence sits at the reading start. */
+.road { width: 100%; max-width: 15rem; height: auto; overflow: visible; }
+.road:dir(rtl) { scale: -1 1; }
+.road__line { fill: none; stroke: var(--color-palm); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.road__line--unknown { stroke-dasharray: 4 7; stroke: color-mix(in oklab, var(--color-palm) 55%, transparent); }
+.road__walk { fill: none; stroke: var(--color-palm); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 0.1 7; }
+.road__home { fill: var(--color-palm); }
+.road__beach { fill: var(--color-shell); stroke: var(--color-palm); stroke-width: 2; }
+.road__beach--private { fill: var(--color-sun); }
+
+/* ---------- A beach, drawn ---------- */
+
+.scene { position: absolute; inset: 0; }
+.scene > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene .sky { fill: var(--color-shell); }
+.scene .sun { fill: var(--color-sun); }
+.scene__halo { fill: var(--color-sun); opacity: 0.32; transform-box: fill-box; transform-origin: center; }
+.scene .far { fill: color-mix(in oklab, var(--color-lagoon) 38%, var(--color-shell)); }
+.scene .sea { fill: var(--color-lagoon); }
+.scene .solid { fill: var(--color-palm); }
+.scene .light { fill: color-mix(in oklab, var(--color-palm) 55%, var(--color-lagoon)); }
+.scene .warm { fill: var(--color-sun); }
+.scene .shell { fill: var(--color-shell); }
+.scene .ink { fill: none; stroke: var(--color-palm); stroke-width: 3; stroke-linecap: round; }
+.scene .shade { fill: color-mix(in oklab, var(--color-palm) 16%, transparent); }
+.scene .towel { fill: var(--color-lagoon); }
+.scene .pool { fill: var(--color-lagoon-light); stroke: var(--color-shell); stroke-width: 4; }
+.scene .stream { fill: none; stroke: var(--color-lagoon-light); stroke-width: 10; stroke-linecap: round; }
+.scene .sand { fill: var(--color-dune); }
+.scene__lap { fill: none; stroke: var(--color-shell); stroke-width: 3; stroke-linecap: round; }
+.scene__ripple { fill: none; stroke: var(--color-shell); stroke-width: 2; transform-box: fill-box; transform-origin: center; }
+.scene__flow { fill: none; stroke: var(--color-shell); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 11; }
+.scene__spray { fill: var(--color-shell); }
+.scene__spray circle { transform-box: fill-box; transform-origin: center; }
+.scene__parasol { transform-box: view-box; transform-origin: 98px 160px; }
+/* Variants: morning (the sun low on the left, the beach opening the other
+   way) and late afternoon (a warmer sky, the sun lower on the right). */
+.scene[data-variant="1"] .scene__front { scale: -1 1; }
+.scene[data-variant="1"] :is(.sun, .scene__halo) { translate: -170px 14px; }
+.scene[data-variant="2"] .sky { fill: color-mix(in oklab, var(--color-dune) 45%, var(--color-shell)); }
+.scene[data-variant="2"] :is(.sun, .scene__halo) { translate: -40px 26px; }
+.scene__swell { position: absolute; top: 47.8%; left: 0; right: 0; height: 31.2%; overflow: clip; }
+.swell {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 100%;
+  -webkit-mask: var(--swell) 0 0 / 50% 100% repeat-x;
+  mask: var(--swell) 0 0 / 50% 100% repeat-x;
+}
+.swell--back {
+  --swell: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 60' preserveAspectRatio='none'%3E%3Cpath d='M0 18C26.7 13 53.3 13 80 18S133.3 23 160 18C186.7 13 213.3 13 240 18S293.3 23 320 18V60H0Z'/%3E%3C/svg%3E");
+  background: color-mix(in oklab, var(--color-lagoon-light) 70%, var(--color-lagoon));
+}
+.swell--front {
+  --swell: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 60' preserveAspectRatio='none'%3E%3Cpath d='M0 32C17.8 28 35.6 28 53.3 32S88.9 36 106.7 32C124.4 28 142.2 28 160 32S195.6 36 213.3 32C231.1 28 248.9 28 266.7 32S302.2 36 320 32V60H0Z'/%3E%3C/svg%3E");
+  background: var(--color-lagoon-light);
+}
+
+/* ---------- Before the road ---------- */
+
+.tips-band { position: relative; }
+.tips-band > .container { padding-block: clamp(3rem, 6vw, 5rem); }
+.tips-band__top { --wave-front: color-mix(in oklab, var(--color-palm) 5%, hsl(var(--background))); }
+.tips-band__bottom { --wave-front: hsl(var(--background)); }
+.tips { display: grid; gap: 1.75rem; margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+@media (min-width: 56rem) { .tips { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; } }
+.tips li { display: flex; gap: 1rem; align-items: flex-start; }
+.tips h3 { font-size: 1.125rem; font-weight: 600; color: var(--color-shell); }
+.tips p { margin-top: 0.35rem; line-height: 1.6; color: color-mix(in oklab, var(--color-shell) 84%, transparent); }
+
+/* ---------- Motion ---------- */
+
+/* Ambient: the sea rolls, glints and laps; the residence sends out a pulse. */
+@media (prefers-reduced-motion: no-preference) {
+  .beaches-page .waves__layer.sea-anim { animation: wave-roll 26s linear infinite, wave-bob 7s ease-in-out infinite alternate; }
+  .beaches-page .waves__layer--back.sea-anim { animation-duration: 40s, 9s; animation-direction: reverse, alternate; }
+  .beaches-page .waves__layer--front.sea-anim { animation-duration: 19s, 6s; }
+  .phero__sun { animation: sun-breathe 8s ease-in-out infinite alternate; }
+
+  .coast__glints { animation: glint 5.4s ease-in-out infinite; animation-delay: calc(var(--i) * -1.8s); }
+  .coast__foam { animation: foam-lap 4.5s ease-in-out infinite alternate; }
+  .coast__sonar { animation: sonar 3.6s var(--ease-settle) infinite; }
+  .coast__sonar--late { animation-delay: -1.8s; }
+
+  .swell { animation: wave-roll 15s linear infinite; }
+  .swell--front { animation-duration: 10s; animation-direction: reverse; }
+  .scene__halo { animation: halo 6s ease-in-out infinite alternate; }
+  .scene__lap { animation: lap 4.5s ease-in-out infinite alternate; }
+  .scene__parasol { animation: sway 5.5s ease-in-out infinite alternate; }
+  .scene__ripple { animation: ripple 3.6s var(--ease-settle) infinite; }
+  .scene__ripple--late { animation-delay: -1.8s; }
+  .scene__flow { animation: flow 2.6s linear infinite; }
+  .scene__spray circle { animation: spray 3s ease-in-out infinite; }
+  .scene__spray circle:nth-child(2) { animation-delay: -1s; }
+  .scene__spray circle:nth-child(3) { animation-delay: -2s; }
+}
+@keyframes wave-roll { to { transform: translateX(-50%); } }
+@keyframes wave-bob { to { translate: 0 8%; } }
+@keyframes sun-breathe { from { scale: 0.9; opacity: 0.75; } to { scale: 1.1; opacity: 1; } }
+@keyframes glint { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.85; } }
+@keyframes foam-lap { to { translate: -0.4% -0.6%; } }
+@keyframes sonar { from { scale: 1; opacity: 0.7; } to { scale: 2.8; opacity: 0; } }
+@keyframes halo { from { scale: 0.85; } to { scale: 1.15; } }
+@keyframes lap { to { translate: 0 2px; } }
+@keyframes sway { from { rotate: -2deg; } to { rotate: 2deg; } }
+@keyframes ripple { from { scale: 0.3; opacity: 0.9; } to { scale: 1.6; opacity: 0; } }
+@keyframes flow { to { stroke-dashoffset: -32; } }
+@keyframes spray { 0%, 100% { scale: 0.6; opacity: 0.5; } 50% { scale: 1.15; opacity: 1; } }
+
+/* The story, told by the scroll: the road runs out of the residence and each
+   beach rises onto the sand as the road reaches it; on every card the meter
+   fills to the beach's distance and the road draws itself. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .coast__stage { view-timeline: --coast block; }
+    .coast__road-line {
+      stroke-dasharray: 1;
+      animation: draw linear both;
+      animation-timeline: --coast;
+      animation-range: cover 18% cover 50%;
+    }
+    .coast__home-dot {
+      animation: pop linear both;
+      animation-timeline: --coast;
+      animation-range: cover 8% cover 18%;
+    }
+    .coast__dot {
+      animation: pop linear both;
+      animation-timeline: --coast;
+      animation-range: cover calc(16% + var(--p) * 32%) cover calc(22% + var(--p) * 32%);
+    }
+    .coast__km {
+      animation: label-rise linear both;
+      animation-timeline: --coast;
+      animation-range: cover calc(19% + var(--p) * 32%) cover calc(25% + var(--p) * 32%);
+    }
+    .beach__meter > span {
+      animation: meter-fill linear both;
+      animation-timeline: view();
+      animation-range: entry 60% cover 50%;
+    }
+    .road__line--drawn {
+      stroke-dasharray: 1;
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 70% cover 50%;
+    }
+  }
+}
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes pop { from { scale: 0.2; opacity: 0; } }
+@keyframes label-rise { from { clip-path: inset(0 0 100% 0); translate: -50% -6px; } }
+@keyframes meter-fill { from { scale: 0 1; } }

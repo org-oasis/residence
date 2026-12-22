@@ -1,10 +1,10 @@
 import { describe, expect, test } from "bun:test";
 
-import { HOME_GUIDES, TIER_GUIDES } from "../src/data/guides.ts";
+import { BEACH_GUIDES, HOME_GUIDES, TIER_GUIDES } from "../src/data/guides.ts";
 import { loadGuides } from "../src/lib/blog.server.ts";
 import { LOCALES } from "../src/lib/locales.ts";
 
-const ALL_SLUGS = [...HOME_GUIDES, ...Object.values(TIER_GUIDES).flat()];
+const ALL_SLUGS = [...HOME_GUIDES, ...BEACH_GUIDES, ...Object.values(TIER_GUIDES).flat()];
 
 describe("guides surfaced outside the blog", () => {
   for (const lang of LOCALES) {

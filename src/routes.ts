@@ -9,6 +9,7 @@ export default [
       { index: true, file: "pages/Index.tsx" },
       { path: "apartments", file: "pages/Apartments.tsx" },
       { path: "apartments/:slug", file: "pages/ApartmentDetail.tsx" },
+      { path: "beaches", file: "pages/Beaches.tsx" },
       { path: "gallery", file: "pages/Gallery.tsx" },
       { path: "contact", file: "pages/Contact.tsx" },
       { path: "reglement", file: "pages/Reglement.tsx" },
