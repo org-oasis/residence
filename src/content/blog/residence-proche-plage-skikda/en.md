@@ -26,7 +26,7 @@ faq:
   - q: "Are residences close to Skikda's beaches more expensive?"
     a: "Sea proximity usually justifies a slightly higher rate than the city centre, but the gap stays moderate in Filfila compared with more touristic seaside destinations. The time and daily-comfort gain (no morning and evening car trip) largely offsets the price difference for a family or couple's stay."
   - q: "Do you need to book far in advance for a seaside residence in Skikda?"
-    a: "Yes, especially for July and August, when the best-located residences fill up 4 to 6 weeks ahead. The rest of the year, one to two weeks' notice is usually enough for well-placed residences like those in Filfila."
+    a: "Yes, as soon as the dates are known, especially for July and August, the busiest period. Check availability by phone, WhatsApp or Telegram before paying the deposit."
 ---
 
 <p>Finding a <strong>residence close to Skikda's beaches</strong> requires distinguishing the zones carefully: not every listing advertising "sea view" or "seaside" is equal in actual walking distance. Between central Skikda, the Stora resort and the Filfila area, coastal proximity gaps can range from a few hundred metres to several kilometres that systematically require a car.</p>
@@ -110,11 +110,11 @@ faq:
 <h2>Best practices for booking a beach-close residence in Skikda</h2>
 
 <ul>
-  <li>Book 4 to 6 weeks ahead for July-August in the best-located residences</li>
+  <li>Book as soon as the dates are known for July and August, the busiest period</li>
   <li>Favour direct contact with the host to confirm the exact distance and real route</li>
   <li>Check additional amenities (air conditioning, Wi-Fi, fully fitted kitchen), which matter as much as location for stay quality</li>
   <li>Compare several available formats at the same location rather than spreading across different zones</li>
-  <li>Plan trips to more distant developed beaches if the goal includes specific sites like Ben M'hidi or Stora</li>
+  <li>Plan trips to more distant developed beaches if the goal includes specific sites like Stora (22 km) or Grande Plage (33 km)</li>
 </ul>
 
 <h2>Conclusion</h2>
@@ -139,4 +139,4 @@ faq:
 <p class="p2">Sea proximity usually justifies a slightly higher rate than the city centre, but the gap stays moderate in Filfila. The <strong>time and daily-comfort gain</strong> largely offsets the price difference for a family or couple's stay.</p>
 
 <h3 class="p1">Do you need to book far in advance for a seaside residence in Skikda?</h3>
-<p class="p2">Yes, especially for <strong>July and August</strong>, when the best-located residences fill up 4 to 6 weeks ahead. The rest of the year, one to two weeks' notice is usually enough. Contact via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p class="p2">Yes, as soon as the dates are known, especially for <strong>July and August</strong>, the busiest period. Check availability by <a href="/en/contact">phone, WhatsApp or Telegram</a> before paying the deposit.</p>

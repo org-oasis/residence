@@ -53,7 +53,7 @@ faq:
 
 <h3>A specific appliance: jacuzzi, sauna, terrace</h3>
 
-<p>For premium formats like the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, a question about heating, jets or filtration is reported the same way, naming the equipment involved. For the F3 with terrace, a fault on the outdoor furniture or the electric shutters is also reported through the same direct channel.</p>
+<p>For premium formats like the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, a question about heating, jets or filtration is reported the same way, naming the equipment involved. For the F3 with terrace, a fault on the electric shutters is also reported through the same direct channel.</p>
 
 <h3>Washing machine and other everyday appliances</h3>
 

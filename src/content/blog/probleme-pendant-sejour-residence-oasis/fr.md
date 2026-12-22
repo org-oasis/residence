@@ -59,7 +59,7 @@ faq:
 
 <h3>Un équipement spécifique : jacuzzi, sauna, terrasse</h3>
 
-<p>Pour les formats premium comme le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a>, une question sur la chauffe, les jets ou la filtration se signale de la même façon, en précisant l'équipement concerné. Pour le F3 avec terrasse, un défaut sur le mobilier extérieur ou les volets électriques se signale également par le même canal direct.</p>
+<p>Pour les formats premium comme le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a>, une question sur la chauffe, les jets ou la filtration se signale de la même façon, en précisant l'équipement concerné. Pour le F3 avec terrasse, un défaut sur les volets électriques se signale également par le même canal direct.</p>
 
 <h3>Lave-linge et autres équipements du quotidien</h3>
 

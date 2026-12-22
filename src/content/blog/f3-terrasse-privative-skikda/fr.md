@@ -32,7 +32,7 @@ faq:
   - q: "Peut-on voir la mer depuis la terrasse du F3 ?"
     a: "Oui, la terrasse du F3 offre un dégagement sur la côte méditerranéenne de Filfila. La vue dépend de la saison (luminosité, végétation), mais reste dégagée toute l'année. Pour un aperçu photographique, la galerie de la résidence propose plusieurs clichés pris depuis la terrasse aux différents moments de la journée."
   - q: "Quels équipements sont inclus dans le F3 Terrasse ?"
-    a: "Le F3 inclut Wi-Fi haut débit, climatisation réversible dans les deux chambres et le séjour, cuisine équipée (plaque, four, micro-ondes, lave-vaisselle, réfrigérateur, congélateur), lave-linge, TV, salle de bain, mobilier extérieur sur la terrasse, parking gratuit et entretien. Aucun consommable standard n'est facturé en supplément, et aucune caution n'est exigée à l'arrivée."
+    a: "Le F3 inclut Wi-Fi haut débit, climatisation réversible dans les deux chambres et le séjour, cuisine équipée (plaque, four, micro-ondes, lave-vaisselle, réfrigérateur, congélateur), lave-linge, TV, salle de bain et parking gratuit dans la rue. Pour une table et des chaises sur la terrasse, demander avant de réserver. Aucun consommable standard n'est facturé en supplément, et aucune caution n'est exigée à l'arrivée."
   - q: "Comment réserver le F3 avec terrasse pour l'été ?"
     a: "Pour juillet-août, réserver 6 semaines à l'avance minimum. La disponibilité se raréfie très vite sur ce format à cause de sa capacité et de sa terrasse, particulièrement demandées par les familles. La réservation directe par WhatsApp, Telegram ou téléphone permet de confirmer rapidement et d'obtenir un devis détaillé sans commission plateforme ajoutée."
 ---
@@ -100,7 +100,7 @@ faq:
     <tr><th>Poste</th><th>Inclusion</th><th>Détail</th></tr>
   </thead>
   <tbody>
-    <tr><td>Terrasse privative</td><td>Oui</td><td>Accès direct depuis le séjour, mobilier extérieur fourni</td></tr>
+    <tr><td>Terrasse privative</td><td>Oui</td><td>Accès direct depuis le séjour, mobilier à demander avant de réserver</td></tr>
     <tr><td>Chambres</td><td>2 chambres séparées</td><td>Literie neuve, climatisation réversible</td></tr>
     <tr><td>Cuisine</td><td>Équipée</td><td>Plaque, four, micro-ondes, lave-vaisselle, frigo-congélateur</td></tr>
     <tr><td>Lave-linge</td><td>Oui</td><td>Inclus pour séjour long</td></tr>
@@ -160,7 +160,7 @@ faq:
   <li>Exiger une photo de la terrasse prise en plein jour, meublée</li>
   <li>Vérifier l'exposition (matin, après-midi, toute la journée) pour l'ombre et la chaleur</li>
   <li>Confirmer que la terrasse n'est accessible qu'à l'occupant de l'appartement</li>
-  <li>S'assurer du mobilier extérieur fourni (table, chaises, parasol)</li>
+  <li>Demander quel mobilier extérieur est disponible (table, chaises, parasol)</li>
   <li>Demander si un auvent ou un voilage d'ombrage est disponible en plein été</li>
   <li>Réserver 6 semaines avant pour juillet-août, 2 à 3 semaines sinon</li>
 </ul>
@@ -197,7 +197,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Un vrai <strong>F3 avec terrasse privative à Skikda</strong> reste l'exception plus que la règle, et les familles qui le trouvent à Filfila gagnent un confort quotidien impossible à reproduire avec un balcon ou une loggia. Les critères à vérifier sont clairs : nature strictement privée de la terrasse, dimensions utilisables, exposition, mobilier extérieur fourni. Le F3 Terrasse de la Résidence Oasis, pensé pour 6 à 8 personnes, avec deux chambres séparées et une cuisine équipée complète, répond à cette demande pour un budget qui reste compétitif en coût par personne. Pour poser des questions précises ou confirmer une disponibilité, la <a href="/fr/contact">page contact et plan d'accès</a> centralise tous les canaux (WhatsApp, Telegram, téléphone), et la <a href="/fr/apartments">tous les hébergements de la résidence</a> permet de comparer les autres formats disponibles avant de décider.</p>
+<p>Un vrai <strong>F3 avec terrasse privative à Skikda</strong> reste l'exception plus que la règle, et les familles qui le trouvent à Filfila gagnent un confort quotidien impossible à reproduire avec un balcon ou une loggia. Les critères à vérifier sont clairs : nature strictement privée de la terrasse, dimensions utilisables, exposition, mobilier extérieur disponible. Le F3 Terrasse de la Résidence Oasis, pensé pour 6 à 8 personnes, avec deux chambres séparées et une cuisine équipée complète, répond à cette demande pour un budget qui reste compétitif en coût par personne. Pour poser des questions précises ou confirmer une disponibilité, la <a href="/fr/contact">page contact et plan d'accès</a> centralise tous les canaux (WhatsApp, Telegram, téléphone), et la <a href="/fr/apartments">tous les hébergements de la résidence</a> permet de comparer les autres formats disponibles avant de décider.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -226,7 +226,7 @@ faq:
 <p class="p2">Oui. La terrasse du F3 offre un <strong>dégagement sur la côte méditerranéenne</strong> de Filfila. La vue dépend de la saison et de la luminosité, mais reste dégagée toute l'année. Pour un aperçu photographique, <a href="/fr/blog">d'autres conseils sur le blog</a> renvoient vers les galeries visuelles de la résidence.</p>
 
 <h3 class="p1">Quels équipements sont inclus dans le F3 Terrasse ?</h3>
-<p class="p2">Wi-Fi haut débit, <strong>climatisation réversible</strong>, cuisine équipée (plaque, four, micro-ondes, lave-vaisselle, frigo-congélateur), lave-linge, TV, salle de bain, mobilier extérieur, parking gratuit, entretien. Aucun consommable standard n'est facturé en supplément, aucune caution n'est exigée à l'arrivée.</p>
+<p class="p2">Wi-Fi haut débit, <strong>climatisation réversible</strong>, cuisine équipée (plaque, four, micro-ondes, lave-vaisselle, frigo-congélateur), lave-linge, TV, salle de bain, parking gratuit dans la rue. Pour une table et des chaises sur la terrasse, demander avant de réserver. Aucun consommable standard n'est facturé en supplément, aucune caution n'est exigée à l'arrivée.</p>
 
 <h3 class="p1">Comment réserver le F3 avec terrasse pour l'été ?</h3>
 <p class="p2">Pour juillet-août, réserver <strong>6 semaines à l'avance</strong> minimum. La disponibilité se raréfie vite sur ce format, particulièrement demandé par les familles. La réservation directe via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> permet de confirmer rapidement et d'obtenir un devis sans commission plateforme ajoutée.</p>

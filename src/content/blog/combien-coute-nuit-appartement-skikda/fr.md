@@ -18,7 +18,7 @@ faq:
   - q: "Quel est le prix moyen d'une nuit en appartement à Skikda ?"
     a: "Les tarifs de base démarrent à {{TIER_STUDIO_EUR}} € par nuit ({{TIER_STUDIO_DZD}} DA) pour un studio, {{TIER_F2_EUR}} € ({{TIER_F2_DZD}} DA) pour un F2 classique, {{TIER_F2JACUZZI_EUR}} € ({{TIER_F2JACUZZI_DZD}} DA) pour un F2 avec jacuzzi et sauna, {{TIER_F3_EUR}} € ({{TIER_F3_DZD}} DA) pour un F3 avec terrasse privative. Ces montants s'appliquent hors haute saison ; juillet-août est le palier le plus haut de la grille."
   - q: "Quels sont les tarifs en haute saison à Skikda ?"
-    a: "Juillet et août concentrent la demande et constituent le palier le plus élevé de la grille saisonnière, nettement au-dessus des tarifs de base. Le tarif exact appliqué à chaque appartement pour la période est affiché sur sa fiche. Réserver 4 à 6 semaines à l'avance reste la seule façon d'obtenir une disponibilité sur ces deux mois."
+    a: "Juillet et août concentrent la demande et constituent le palier le plus élevé de la grille saisonnière, nettement au-dessus des tarifs de base. Le tarif exact appliqué à chaque appartement pour la période est affiché sur sa fiche. Mieux vaut réserver dès que les dates sont connues pour ces deux mois."
   - q: "Existe-t-il des réductions pour longs séjours à Skikda ?"
     a: "Oui. À la Résidence Oasis, les séjours de 7 nuits et plus bénéficient d'une remise de 10 %. C'est le seul palier : la remise ne change pas au-delà, quelle que soit la durée. Elle s'applique à toutes les saisons, sur le tarif de la période réservée."
   - q: "Quand sont les périodes les moins chères à Skikda ?"
@@ -142,7 +142,7 @@ faq:
 <p class="p2">Les tarifs de base démarrent à <strong>{{TIER_STUDIO_EUR}} € par nuit</strong> ({{TIER_STUDIO_DZD}} DA) pour un studio, {{TIER_F2_EUR}} € ({{TIER_F2_DZD}} DA) pour un F2 classique, {{TIER_F2JACUZZI_EUR}} € ({{TIER_F2JACUZZI_DZD}} DA) pour un F2 avec jacuzzi et sauna, {{TIER_F3_EUR}} € ({{TIER_F3_DZD}} DA) pour un F3 avec terrasse. Ces montants s'appliquent hors haute saison. Voir <a href="/fr/apartments">studios et F2/F3 disponibles</a>.</p>
 
 <h3 class="p1">Quels sont les tarifs en haute saison à Skikda ?</h3>
-<p class="p2"><strong>Juillet et août</strong> concentrent la demande et constituent le palier le plus élevé de la grille saisonnière, nettement au-dessus des tarifs de base. Le tarif exact appliqué à chaque appartement pour la période est affiché sur sa fiche. Réserver 4 à 6 semaines à l'avance reste la seule façon d'obtenir une disponibilité sur ces deux mois.</p>
+<p class="p2"><strong>Juillet et août</strong> concentrent la demande et constituent le palier le plus élevé de la grille saisonnière, nettement au-dessus des tarifs de base. Le tarif exact appliqué à chaque appartement pour la période est affiché sur sa fiche. Mieux vaut réserver dès que les dates sont connues pour ces deux mois.</p>
 
 <h3 class="p1">Existe-t-il des réductions pour longs séjours à Skikda ?</h3>
 <p class="p2">Oui. À la Résidence Oasis, les <strong>séjours de 7 nuits et plus</strong> bénéficient d'une remise de 10 %. C'est le seul palier : la remise ne change pas au-delà, quelle que soit la durée. Elle s'applique à toutes les saisons, sur le tarif de la période réservée. Demander via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>

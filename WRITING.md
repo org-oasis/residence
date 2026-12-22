@@ -9,7 +9,7 @@ No article is a normal result. A short true article is better than a long one wi
 ## What counts as confirmed
 
 1. A fact listed in this file.
-2. A value in `src/data/pricing.ts`, `src/data/appData.ts` or `src/data/beaches.ts`, or a rule in `src/locales/fr.ts`.
+2. A value in `src/data/pricing.ts`, `src/data/appData.ts` or `src/data/beaches.ts`, or a house rule in `src/locales/fr.ts`. The other texts in `src/locales` are advertising, not proof.
 3. A public source that you opened and read, and that says exactly what you write: an official body, the operator of the place, a national newspaper or news agency, or an encyclopedia for history and nature.
 
 Rules for public sources:
@@ -47,6 +47,8 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 - Contact: phone, WhatsApp or Telegram. Never email.
 - Booking: one night in advance by CCP transfer, the balance on arrival in dinars or euros, no security deposit. 10 % off from 7 nights, no other discount.
 - Up to 2 extra people per apartment, paid, agreed when booking.
+- How early to book: "as soon as the dates are known". No figure is confirmed for how fast the apartments fill up.
+- No furniture on the terrace is confirmed: tell guests to ask.
 
 ### House rules (owner)
 
@@ -89,7 +91,7 @@ For a place that is not listed, give no distance and no time.
 
 - An order of the wali fixes the authorised and banned beaches each summer. The 2023 list, the latest one confirmed, bans swimming at Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz 3 to 8 and Cap Bougaroun, among others. An article that names one of them links to `/blog/restrictions-baignade-skikda`.
 - In 2023 lifeguards were on duty from 17 June to 30 September, 9:00 to 19:00. Outside these dates and hours nobody is on duty. Never call June to November the official or supervised season.
-- Water: about 26 °C in August.
+- The sea is warm enough for a swim from June to November (owner), about 26 °C in August.
 - In 2026 the forests were closed to the public from 1 May to the end of October because of fires. Never suggest a walk, a picnic or a barbecue in the forest without this warning.
 - Emergency: civil protection 14 or 1021, coast guard 1054, police 17, gendarmerie 1055.
 

@@ -57,7 +57,7 @@ faq:
 
 <h3>Oued Saboune, entre mer et forêt</h3>
 
-<p>À 15 km, c'est la sortie la plus courte. Les virages s'enchaînent, donc mieux vaut rouler lentement et de jour. Une forêt récréative de 20 hectares porte le même nom dans la commune de Filfila, créée par un arrêté de 2018. L'endroit se prête bien à une demi-journée de promenade.</p>
+<p>À 15 km, c'est la sortie la plus courte. Les virages s'enchaînent, donc mieux vaut rouler lentement et de jour. Une forêt récréative de 20 hectares porte le même nom dans la commune de Filfila, créée par un arrêté de 2018. En 2026, l'accès aux forêts était interdit au public du 1er mai à la fin octobre, à cause des incendies : les dates de l'année se vérifient auprès de la commune avant d'y marcher.</p>
 
 <h3>Sophia et son épave</h3>
 

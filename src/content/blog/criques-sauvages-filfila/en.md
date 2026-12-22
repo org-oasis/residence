@@ -45,7 +45,7 @@ faq:
 
 <h3>Oued Saboune, between sea and forest</h3>
 
-<p>At 15 km, this is the shortest outing. One bend follows another, so drive slowly and in daylight. A 20-hectare recreational forest of the same name was created in the municipality of Filfila by an order of 2018. The place suits a half-day walk.</p>
+<p>At 15 km, this is the shortest outing. One bend follows another, so drive slowly and in daylight. A 20-hectare recreational forest of the same name was created in the municipality of Filfila by an order of 2018. In 2026, forests were closed to the public from 1 May to the end of October because of fires: check this year's dates with the municipality before walking there.</p>
 
 <h3>Sophia and its shipwreck</h3>
 

@@ -26,7 +26,7 @@ faq:
   - q: "Les résidences proches des plages de Skikda sont-elles plus chères ?"
     a: "La proximité mer justifie généralement un tarif légèrement supérieur au centre-ville, mais l'écart reste modéré à Filfila comparé à des destinations balnéaires plus touristiques. Le gain en temps et en confort quotidien (pas de trajet en voiture matin et soir) compense largement le delta de prix pour un séjour familial ou en couple."
   - q: "Faut-il réserver longtemps à l'avance pour une résidence bord de mer à Skikda ?"
-    a: "Oui, en particulier pour juillet et août où les résidences les mieux placées se remplissent 4 à 6 semaines avant la période. Le reste de l'année, une à deux semaines de délai suffisent généralement pour les résidences bien situées comme celles de Filfila."
+    a: "Oui, dès que les dates sont connues, surtout pour juillet et août, la période la plus demandée. La disponibilité se vérifie par téléphone, WhatsApp ou Telegram avant de payer l'acompte."
 ---
 
 <p>Trouver une <strong>résidence proche des plages de Skikda</strong> demande de bien distinguer les zones : toutes les adresses affichant "vue mer" ou "bord de mer" ne se valent pas en distance réelle à pied. Entre le centre-ville de Skikda, la station de Stora et le secteur de Filfila, les écarts de proximité à la côte peuvent aller de quelques centaines de mètres à plusieurs kilomètres nécessitant systématiquement une voiture.</p>
@@ -110,11 +110,11 @@ faq:
 <h2>Bonnes pratiques pour réserver une résidence proche plage à Skikda</h2>
 
 <ul>
-  <li>Réserver 4 à 6 semaines à l'avance pour juillet-août dans les résidences les mieux placées</li>
+  <li>Réserver dès que les dates sont connues pour juillet et août, la période la plus demandée</li>
   <li>Privilégier un contact direct avec le loueur pour confirmer la distance exacte et le trajet réel</li>
   <li>Vérifier les équipements complémentaires (climatisation, Wi-Fi, cuisine équipée) qui comptent autant que la localisation pour la qualité du séjour</li>
   <li>Comparer plusieurs formats disponibles au même emplacement plutôt que de multiplier les zones différentes</li>
-  <li>Anticiper les trajets vers les plages aménagées plus éloignées si l'objectif inclut des sites précis comme Ben M'hidi ou Stora</li>
+  <li>Anticiper les trajets vers les plages aménagées plus éloignées si l'objectif inclut des sites précis comme Stora (22 km) ou la Grande Plage (33 km)</li>
 </ul>
 
 <h2>Conclusion</h2>
@@ -139,4 +139,4 @@ faq:
 <p class="p2">La proximité mer justifie généralement un tarif légèrement supérieur au centre-ville, mais l'écart reste modéré à Filfila. Le <strong>gain en temps et en confort quotidien</strong> compense largement le delta de prix pour un séjour familial ou en couple.</p>
 
 <h3 class="p1">Faut-il réserver longtemps à l'avance pour une résidence bord de mer à Skikda ?</h3>
-<p class="p2">Oui, en particulier pour <strong>juillet et août</strong> où les résidences les mieux placées se remplissent 4 à 6 semaines avant la période. Le reste de l'année, une à deux semaines de délai suffisent généralement. Contact via la <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p class="p2">Oui, dès que les dates sont connues, surtout pour <strong>juillet et août</strong>, la période la plus demandée. La disponibilité se vérifie par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a> avant de payer l'acompte.</p>

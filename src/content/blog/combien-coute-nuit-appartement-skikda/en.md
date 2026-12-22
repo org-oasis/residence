@@ -6,7 +6,7 @@ faq:
   - q: "What is the average price for a night in a Skikda apartment?"
     a: "Base rates start at €{{TIER_STUDIO_EUR}} per night ({{TIER_STUDIO_DZD}} DA) for a studio, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) for a classic F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) for an F2 with jacuzzi and sauna, €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) for an F3 with private terrace. These apply outside high season; July-August is the top step of the grid."
   - q: "What are the high-season rates in Skikda?"
-    a: "July and August concentrate demand and form the highest step of the seasonal grid, clearly above the base rates. The exact rate applied to each apartment for that period is shown on its own page. Booking 4 to 6 weeks ahead remains the only way to secure availability over these two months."
+    a: "July and August concentrate demand and form the highest step of the seasonal grid, clearly above the base rates. The exact rate applied to each apartment for that period is shown on its own page. It is best to book as soon as the dates are known for these two months."
   - q: "Are long-stay discounts available in Skikda?"
     a: "Yes. At Oasis Residence, stays of 7 nights or more get a 10 % discount. That is the only tier: the discount does not increase beyond it, whatever the length. It applies in every season, on the rate of the period booked."
   - q: "When are the cheapest periods in Skikda?"
@@ -130,7 +130,7 @@ faq:
 <p class="p2">Base rates start at <strong>€{{TIER_STUDIO_EUR}} per night</strong> ({{TIER_STUDIO_DZD}} DA) for a studio, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) for a classic F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) for an F2 with jacuzzi and sauna, €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) for an F3 with terrace. These apply outside high season. See <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
 
 <h3 class="p1">What are the high-season rates in Skikda?</h3>
-<p class="p2"><strong>July and August</strong> concentrate demand and form the highest step of the seasonal grid, clearly above the base rates. The exact rate applied to each apartment for that period is shown on its own page. Booking 4 to 6 weeks ahead remains the only way to secure availability over these two months.</p>
+<p class="p2"><strong>July and August</strong> concentrate demand and form the highest step of the seasonal grid, clearly above the base rates. The exact rate applied to each apartment for that period is shown on its own page. It is best to book as soon as the dates are known for these two months.</p>
 
 <h3 class="p1">Are long-stay discounts available in Skikda?</h3>
 <p class="p2">Yes. At Oasis Residence, <strong>stays of 7 nights or more</strong> get a 10 % discount. That is the only tier: the discount does not increase beyond it, whatever the length. It applies in every season, on the rate of the period booked. Ask via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
