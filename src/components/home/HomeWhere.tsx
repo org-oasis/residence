@@ -3,16 +3,16 @@ import { ArrowRight, Clock, MapPin } from "@/components/icons";
 import Waves from "@/components/beaches/Waves";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { contactInfo, googleMapsUrl } from "@/data/appData";
-import { BEACHES } from "@/data/beaches";
+import { beachesBy } from "@/data/beaches";
 import { useLocalizedHref } from "@/lib/i18n";
 import { formatNumber } from "./format";
 
-const PRIVATE_COUNT = BEACHES.filter((b) => b.kind === "private").length;
-const WILD_COUNT = BEACHES.length - PRIVATE_COUNT;
+const PRIVATE_COUNT = beachesBy("private").length;
+const WILD_COUNT = beachesBy("wild").length;
 
 /**
- * Filfila: the address and the arrival times, and beside them the twelve
- * beaches within driving distance, on a palm panel where the sun sinks into
+ * Filfila: the address and the arrival times, and beside them the long beach
+ * a walk away and the twelve others around, on a palm panel where the sun sinks into
  * the sea as the page scrolls past. Nothing moves unless the reader scrolls.
  */
 export default function HomeWhere() {

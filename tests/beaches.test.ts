@@ -2,29 +2,38 @@ import { describe, expect, test } from "bun:test";
 
 import { formatKm } from "../src/components/beaches/km.ts";
 import { beachCopy } from "../src/components/beaches/useBeachCopy.ts";
-import { PINS } from "../src/components/beaches/coast.ts";
+import { COAST_W, HOME_POINT, PINS, SIDE_PINS } from "../src/components/beaches/coast.ts";
 import { BEACHES, RESORTS, beachReach, beachesBy, nearestBeaches, resortAnchor } from "../src/data/beaches.ts";
 import { dictFor } from "../src/lib/i18n.ts";
 import { buildBeachList } from "../src/lib/jsonld.ts";
 import { LOCALES } from "../src/lib/locales.ts";
 
-/** What a beach may carry: a road distance and how it looks, never where it is. */
-const BEACH_FIELDS = new Set(["id", "kind", "side", "km", "road", "extras", "glyph", "photo", "guide"]);
+/** What a beach may carry: how far it is and how it looks, never where it is. */
+const BEACH_FIELDS = new Set(["id", "kind", "side", "km", "travel", "road", "extras", "glyph", "photo", "guide"]);
 
 describe("beach data", () => {
-  test("publishes the road distance from the residence and no position", () => {
+  test("publishes the distance from the residence and no position", () => {
     for (const beach of BEACHES) {
       for (const key of Object.keys(beach)) expect(BEACH_FIELDS.has(key)).toBe(true);
       expect(beach.km).toBeGreaterThan(0);
     }
   });
 
-  test("lists the twelve beaches: four private, eight wild", () => {
-    expect(BEACHES).toHaveLength(12);
-    expect(new Set(BEACHES.map((b) => b.id)).size).toBe(12);
+  test("lists thirteen beaches: Jeanne d'Arc, four private, eight wild", () => {
+    expect(BEACHES).toHaveLength(13);
+    expect(new Set(BEACHES.map((b) => b.id)).size).toBe(13);
+    expect(beachesBy("public").map((b) => b.id)).toEqual(["jeanne-darc"]);
     expect(beachesBy("private")).toHaveLength(4);
     expect(beachesBy("wild", "east")).toHaveLength(5);
     expect(beachesBy("wild", "west")).toHaveLength(3);
+  });
+
+  test("counts the beaches a walk away on foot, the owner's 600 m and 700 m first", () => {
+    const byId = Object.fromEntries(BEACHES.map((b) => [b.id, b]));
+    expect(byId["rusica-park"]).toMatchObject({ km: 0.6, travel: "foot" });
+    expect(byId["jeanne-darc"]).toMatchObject({ km: 0.7, travel: "foot" });
+    expect(byId["royal-tulip"]).toMatchObject({ km: 1, travel: "foot" });
+    for (const beach of BEACHES) expect(beach.travel === "foot").toBe(beach.km <= 1);
   });
 
   test("lists by distance, nearest first", () => {
@@ -39,6 +48,18 @@ describe("beach data", () => {
     const reaches = [...BEACHES].sort((a, b) => a.km - b.km).map((b) => beachReach(b.km));
     expect(reaches).toEqual([...reaches].sort((a, b) => a - b));
     expect(reaches[reaches.length - 1]).toBe(1);
+  });
+
+  test("the public beach stands in front of the residence, every list keeps its side's beaches", () => {
+    const front = PINS.find((p) => p.beach.id === "jeanne-darc");
+    expect(front?.x).toBeCloseTo(HOME_POINT[0] / COAST_W, 5);
+    expect(front?.along).toBe(0);
+    const listed = [...SIDE_PINS.west, ...SIDE_PINS.east].map((p) => p.beach.id).sort();
+    expect(listed).toEqual(BEACHES.map((b) => b.id).sort());
+    for (const side of ["west", "east"] as const) {
+      const kms = SIDE_PINS[side].map((p) => p.beach.km);
+      expect(kms).toEqual([...kms].sort((a, b) => a - b));
+    }
   });
 
   test("the coast reads west to east, every pin inside the drawing", () => {
@@ -69,10 +90,13 @@ describe("beach copy", () => {
     });
   }
 
-  test("distances read in each language, Arabic in Latin digits", () => {
-    expect(formatKm("fr", 1.4, dictFor("fr").beaches.km)).toBe("1,4\u00a0km");
-    expect(formatKm("en", 1.4, dictFor("en").beaches.km)).toBe("1.4\u00a0km");
-    expect(formatKm("ar", 60, dictFor("ar").beaches.km)).toBe("60\u00a0كم");
+  test("distances read in each language, Arabic in Latin digits, metres under a kilometre", () => {
+    expect(formatKm("fr", 1.4, dictFor("fr").beaches)).toBe("1,4\u00a0km");
+    expect(formatKm("en", 1.4, dictFor("en").beaches)).toBe("1.4\u00a0km");
+    expect(formatKm("ar", 59, dictFor("ar").beaches)).toBe("59\u00a0كم");
+    expect(formatKm("fr", 0.6, dictFor("fr").beaches)).toBe("600\u00a0m");
+    expect(formatKm("ar", 0.7, dictFor("ar").beaches)).toBe("700\u00a0م");
+    expect(formatKm("en", 1, dictFor("en").beaches)).toBe("1\u00a0km");
   });
 });
 
@@ -84,7 +108,7 @@ describe("beach list structured data", () => {
       beaches: BEACHES.map((beach) => ({ name: beach.id, anchor: `plage-${beach.id}` })),
     });
     const json = JSON.stringify(list);
-    expect(list.numberOfItems).toBe(12);
+    expect(list.numberOfItems).toBe(BEACHES.length);
     expect(json).not.toContain("geo");
     expect(json).not.toContain("latitude");
     expect(json).toContain("/fr/attractions/#plage-cap-de-fer");

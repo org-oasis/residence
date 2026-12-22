@@ -3,9 +3,9 @@ import { BEACHES, RESORTS, type Beach, type Resort, type RoadKind } from "@/data
 /**
  * The coast drawn on the beach page: a stylised strip of shore, west to east,
  * with the residence inland and every beach on the sand. Nothing here is a
- * position: beaches sit in distance order, the near ones close to the
- * residence and the far ones past a gap, so the drawing reads like the road
- * and never like a map. Everything is computed once, at module load, and
+ * position: the public beach sits straight up from the door, the others in
+ * distance order, the near ones close to the residence and the far ones past
+ * a gap, so the drawing reads like the way there and never like a map. Everything is computed once, at module load, and
  * lands in the prerendered HTML.
  */
 
@@ -32,8 +32,10 @@ function slots(count: number, nearCount: number): number[] {
 }
 
 const byKm = (a: Beach, b: Beach) => a.km - b.km;
-const west = BEACHES.filter((b) => b.side === "west").sort(byKm);
-const east = BEACHES.filter((b) => b.side === "east").sort(byKm);
+/** The public beach is the one in front of the door; the branches carry the rest. */
+const front = BEACHES.filter((b) => b.kind === "public").sort(byKm);
+const west = BEACHES.filter((b) => b.side === "west" && b.kind !== "public").sort(byKm);
+const east = BEACHES.filter((b) => b.side === "east" && b.kind !== "public").sort(byKm);
 const nearOf = (list: Beach[]) => list.filter((b) => b.kind === "private").length;
 const westSlots = slots(west.length, nearOf(west));
 const eastSlots = slots(east.length, nearOf(east));
@@ -63,8 +65,18 @@ function pinsFor(list: Beach[], slotList: number[], sign: 1 | -1, end: number): 
 
 export const WEST_PINS: readonly CoastPin[] = pinsFor(west, westSlots, -1, westEnd);
 export const EAST_PINS: readonly CoastPin[] = pinsFor(east, eastSlots, 1, eastEnd);
+/** On the shore right above the residence, first to rise. */
+export const FRONT_PINS: readonly CoastPin[] = front.map((beach, i) => {
+  const x = homeX + (i - (front.length - 1) / 2) * step * 0.5;
+  return { beach, x: x / COAST_W, y: (shoreY(x) + 16) / COAST_H, along: 0 };
+});
 /** West to east, as the drawing reads. */
-export const PINS: readonly CoastPin[] = [...WEST_PINS].reverse().concat(EAST_PINS);
+export const PINS: readonly CoastPin[] = [...WEST_PINS].reverse().concat(FRONT_PINS, EAST_PINS);
+/** Each side's list, nearest first, the beach in front filed with its own side. */
+export const SIDE_PINS: Readonly<Record<Beach["side"], readonly CoastPin[]>> = {
+  west: [...FRONT_PINS.filter((p) => p.beach.side === "west"), ...WEST_PINS].sort((a, b) => a.beach.km - b.beach.km),
+  east: [...FRONT_PINS.filter((p) => p.beach.side === "east"), ...EAST_PINS].sort((a, b) => a.beach.km - b.beach.km),
+};
 
 /** A resort stands inland behind its beach, a little further out along the coast. */
 const RESORT_INLAND = 96;
@@ -208,5 +220,13 @@ export const RESORT_PATHS: readonly string[] = RESORT_PINS.map(({ resort, x, y, 
   const to: Point = [beach[0], beach[1] + 12];
   const bow = resort.side === "west" ? -22 : 22;
   const mid: Point = [(from[0] + to[0]) / 2 + bow, (from[1] + to[1]) / 2];
+  return `M${pt(from)}Q${pt(mid)} ${pt(to)}`;
+});
+
+/** The walk from the door up to the beach in front, a dotted path like the resorts' own. */
+export const FRONT_PATHS: readonly string[] = FRONT_PINS.map(({ x, y }) => {
+  const from: Point = [HOME_POINT[0], HOME_POINT[1] - 22];
+  const to: Point = [x * COAST_W, y * COAST_H + 14];
+  const mid: Point = [(from[0] + to[0]) / 2 + 16, (from[1] + to[1]) / 2];
   return `M${pt(from)}Q${pt(mid)} ${pt(to)}`;
 });

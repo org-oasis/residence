@@ -19,7 +19,7 @@ const VARIANTS = [0, 2] as const;
 
 /**
  * One resort: its hotel or water park drawn in the logo's colours, its name
- * and what it offers, how far it is by road, and links to its own beach card
+ * and what it offers, how far it is, and links to its own beach card
  * and, where there is one, its guide.
  */
 export default function ResortCard({ resort, index }: ResortCardProps) {
@@ -41,8 +41,8 @@ export default function ResortCard({ resort, index }: ResortCardProps) {
             <p className="beach__detail">{item.detail}</p>
           </div>
           <p className="beach__distance">
-            <strong>{formatKm(language, resort.km, b.km)}</strong>
-            <span>{b.via[resort.side]}</span>
+            <strong>{formatKm(language, resort.km, b)}</strong>
+            <span>{b.via[resort.travel][resort.side]}</span>
           </p>
           <span className="beach__meter" style={{ "--reach": beachReach(resort.km) } as CSSProperties} aria-hidden="true">
             <span />

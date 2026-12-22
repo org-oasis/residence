@@ -1,27 +1,31 @@
-import type { BeachExtra, BeachKind, BeachSide, ResortFeature, ResortId, RoadKind } from "../data/beaches";
+import type { BeachExtra, BeachKind, BeachSide, ResortFeature, ResortId, RoadKind, Travel } from "../data/beaches";
 
 /** The beach guide's own copy, loaded with that page only. */
 export const beachesPageFr = {
   title: "Plages et attractions autour de Filfila",
-  lead: "Douze plages, des criques sauvages aux plages privées, et deux complexes avec hôtel, dont un parc aquatique. Chaque distance est comptée par la route depuis la résidence.",
+  lead: "Treize plages, de la grande plage Jeanne d’Arc aux criques sauvages, et deux complexes avec hôtel, dont un parc aquatique. Les plus proches se rejoignent à pied, les autres par la route.",
   chips: {
     private: "{n} plages privées",
     wild: "{n} plages sauvages",
     range: "De {min} à {max}",
   },
   toCoast: "Voir la côte",
-  via: { east: "par la route, côté est", west: "par la route, côté ouest" } satisfies Record<BeachSide, string>,
+  via: {
+    foot: { east: "à pied, côté est", west: "à pied, côté ouest" },
+    road: { east: "par la route, côté est", west: "par la route, côté ouest" },
+  } satisfies Record<Travel, Record<BeachSide, string>>,
   coast: {
     title: "La côte, depuis la résidence",
-    lead: "À l’ouest jusqu’à Oued El Hdjar, à l’est jusqu’au cap de Fer, avec Rusica Park et Marina d’Or tout près. Choisissez un lieu pour le retrouver plus bas.",
+    lead: "À l’ouest jusqu’à Oued El Hdjar, à l’est jusqu’au cap de Fer, avec la plage Jeanne d’Arc, Rusica Park et Marina d’Or tout près. Choisissez un lieu pour le retrouver plus bas.",
     label: "Les plages et les complexes classés par distance depuis la résidence, de l’ouest à l’est",
     home: "Résidence Oasis",
     west: "Ouest",
     east: "Est",
     legendPrivate: "Plage privée",
+    legendPublic: "Plage publique",
     legendWild: "Plage sauvage",
     legendResort: "Complexe hôtelier",
-    note: "Distances par la route, pas à l’échelle.",
+    note: "À pied pour les plus proches, par la route pour les autres. Pas à l’échelle.",
   },
   nextDoor: {
     title: "D’abord, la plage d’à côté",
@@ -40,7 +44,7 @@ export const beachesPageFr = {
     east: "Côté est, vers le cap de Fer",
     west: "Côté ouest, vers Oued Bibi",
   },
-  kind: { private: "Privée", wild: "Sauvage" } satisfies Record<BeachKind, string>,
+  kind: { private: "Privée", public: "Publique", wild: "Sauvage" } satisfies Record<BeachKind, string>,
   side: { east: "Côté est", west: "Côté ouest" } satisfies Record<BeachSide, string>,
   road: {
     fee: "Entrée payante",

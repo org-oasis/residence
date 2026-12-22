@@ -1,19 +1,21 @@
-import type { BeachId } from "../data/beaches";
+import type { BeachId, Travel } from "../data/beaches";
 
 /** What every page reads about the beaches: their names, the distance unit, the home panel. */
 export const beachesFr = {
   km: "{n}\u00a0km",
-  byRoad: "par la route",
+  m: "{n}\u00a0m",
+  by: { foot: "à pied", road: "par la route" } satisfies Record<Travel, string>,
   home: {
-    title: "Douze plages à portée de route",
+    title: "La grande plage à 700\u00a0m, et douze autres autour",
     privateStat: "à moins de 5\u00a0km",
-    wildStat: "de 15 à 60\u00a0km",
+    wildStat: "de 15 à 59\u00a0km",
     privateLabel: "plages privées",
     wildLabel: "plages sauvages",
-    link: "Voir les douze plages",
+    link: "Voir toutes les plages",
   },
-  nearest: "Voir les douze plages autour",
+  nearest: "Voir toutes les plages autour",
   items: {
+    "jeanne-darc": "Plage Jeanne d’Arc",
     "royal-tulip": "Plage privée du Royal Tulip",
     "rusica-park": "Plage privée Rusica Park",
     "belle-vue": "Plage privée de l’hôtel Belle Vue",

@@ -337,7 +337,7 @@ export default function ApartmentDetail() {
                     <div>
                       <h3>{t.beaches.items[beach.id]}</h3>
                       <p>
-                        {formatKm(language, beach.km, t.beaches.km)} {t.beaches.byRoad}
+                        {formatKm(language, beach.km, t.beaches)} {t.beaches.by[beach.travel]}
                       </p>
                     </div>
                   </li>

@@ -7,8 +7,8 @@ import { useBeachCopy } from "./useBeachCopy";
 import {
   COAST_H,
   COAST_W,
-  EAST_PINS,
   FOAM_PATHS,
+  FRONT_PATHS,
   GLINT_SETS,
   HILL_PATHS,
   HOME_POINT,
@@ -19,7 +19,7 @@ import {
   RIVER_PATHS,
   ROAD_PATHS,
   SHORE_PATH,
-  WEST_PINS,
+  SIDE_PINS,
   type CoastPin,
 } from "./coast";
 
@@ -27,15 +27,17 @@ const VIEW = `0 0 ${COAST_W} ${COAST_H}`;
 const RESORTS_WEST = RESORT_PINS.filter((pin) => pin.resort.side === "west").map((pin) => pin.resort);
 const RESORTS_EAST = RESORT_PINS.filter((pin) => pin.resort.side === "east").map((pin) => pin.resort);
 
-/** A parasol for a private beach, a wave for a wild one. */
+/** A parasol for a private beach, the lifeguards' flag for the public one, a wave for a wild one. */
+const PIN_GLYPHS: Record<BeachKind, string> = {
+  private: "M4 12a8 8 0 0 1 16 0zM12 12v8",
+  public: "M7 21V4M7 4h10l-2.5 4L17 12H7",
+  wild: "M3 10c3-3 6 3 9 0s6 3 9 0M3 16c3-3 6 3 9 0s6 3 9 0",
+};
+
 function PinGlyph({ kind }: { kind: BeachKind }) {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      {kind === "private" ? (
-        <path d="M4 12a8 8 0 0 1 16 0zM12 12v8" />
-      ) : (
-        <path d="M3 10c3-3 6 3 9 0s6 3 9 0M3 16c3-3 6 3 9 0s6 3 9 0" />
-      )}
+      <path d={PIN_GLYPHS[kind]} />
     </svg>
   );
 }
@@ -113,7 +115,7 @@ function Legend({ pins, resorts, title, side, active, onActive }: LegendProps) {
                 {row.name}
                 {row.detail && <span className="coast__key-detail"> {row.detail}</span>}
               </span>
-              <span className="coast__key-km">{formatKm(language, row.km, b.km)}</span>
+              <span className="coast__key-km">{formatKm(language, row.km, b)}</span>
             </a>
           </li>
         ))}
@@ -127,7 +129,8 @@ function Legend({ pins, resorts, title, side, active, onActive }: LegendProps) {
  * logo's colours. The sea glints and laps at the shore, the residence sends
  * out a slow pulse, and as the reader scrolls the road runs out from the
  * residence and each beach rises onto the sand when the road reaches it,
- * with the two resorts standing inland behind their own beaches.
+ * after the short walk up to the public beach in front of the door, with the
+ * two resorts standing inland behind their own beaches.
  * The drawing reads west to east in every language, as the coast does; the
  * lists under it carry the same beaches, names and distances as text.
  */
@@ -176,6 +179,9 @@ export default function CoastMap() {
           <path className="coast__road-bed" d={ROAD_PATHS.east} />
           <path className="coast__road-line" d={ROAD_PATHS.west} pathLength={1} />
           <path className="coast__road-line" d={ROAD_PATHS.east} pathLength={1} />
+          {FRONT_PATHS.map((d) => (
+            <path key={d} className="coast__trail coast__trail--walk" d={d} />
+          ))}
           {RESORT_PATHS.map((d) => (
             <path key={d} className="coast__trail" d={d} />
           ))}
@@ -216,7 +222,7 @@ export default function CoastMap() {
               <PinGlyph kind={beach.kind} />
             </span>
             <span className="coast__km" dir="auto">
-              {formatKm(language, beach.km, b.km)}
+              {formatKm(language, beach.km, b)}
             </span>
             <span className="coast__name" dir="auto">
               {b.items[beach.id]}
@@ -253,12 +259,14 @@ export default function CoastMap() {
       </div>
 
       <nav className="coast__legend" aria-label={c.label}>
-        <Legend pins={WEST_PINS} resorts={RESORTS_WEST} title={b.side.west} side="west" active={active} onActive={setActive} />
-        <Legend pins={EAST_PINS} resorts={RESORTS_EAST} title={b.side.east} side="east" active={active} onActive={setActive} />
+        <Legend pins={SIDE_PINS.west} resorts={RESORTS_WEST} title={b.side.west} side="west" active={active} onActive={setActive} />
+        <Legend pins={SIDE_PINS.east} resorts={RESORTS_EAST} title={b.side.east} side="east" active={active} onActive={setActive} />
       </nav>
       <p className="coast__note">
         <span className="coast__key" data-kind="private" aria-hidden="true" />
         {c.legendPrivate}
+        <span className="coast__key" data-kind="public" aria-hidden="true" />
+        {c.legendPublic}
         <span className="coast__key" data-kind="wild" aria-hidden="true" />
         {c.legendWild}
         <span className="coast__key" data-kind="resort" aria-hidden="true" />

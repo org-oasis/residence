@@ -30,7 +30,7 @@ export const fr = {
     },
     attractions: {
       title: "Plages et attractions autour de Filfila | Résidence Oasis",
-      description: "Rusica Park et son parc aquatique, Marina d’Or et l’hôtel Royal Tulip, 12 plages privées et sauvages : tout autour de Filfila, à distance de route."
+      description: "Plage Jeanne d’Arc à 700 m à pied, Rusica Park et son parc aquatique, Marina d’Or et l’hôtel Royal Tulip, 12 autres plages privées et sauvages près de Filfila."
     },
     reglement: {
       title: "Règlement intérieur | Résidence Oasis Skikda",

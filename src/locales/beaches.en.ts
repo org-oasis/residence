@@ -2,17 +2,19 @@ import type { beachesFr } from "./beaches.fr";
 
 export const beachesEn: typeof beachesFr = {
   km: "{n}\u00a0km",
-  byRoad: "by road",
+  m: "{n}\u00a0m",
+  by: { foot: "on foot", road: "by road" },
   home: {
-    title: "Twelve beaches within driving distance",
+    title: "The long beach 700\u00a0m away, and twelve more around",
     privateStat: "under 5\u00a0km",
-    wildStat: "15 to 60\u00a0km",
+    wildStat: "15 to 59\u00a0km",
     privateLabel: "private beaches",
     wildLabel: "wild beaches",
-    link: "See all twelve beaches",
+    link: "See every beach",
   },
-  nearest: "See the twelve beaches around",
+  nearest: "See every beach around",
   items: {
+    "jeanne-darc": "Jeanne d’Arc beach",
     "royal-tulip": "Royal Tulip private beach",
     "rusica-park": "Rusica Park private beach",
     "belle-vue": "Hôtel Belle Vue private beach",

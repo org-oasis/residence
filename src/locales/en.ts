@@ -30,7 +30,7 @@ export const en = {
     },
     attractions: {
       title: "Beaches and attractions near Filfila | Oasis Residence",
-      description: "Rusica Park and its water park, Marina d’Or and the Royal Tulip hotel, 12 private and wild beaches around Filfila, each with its road distance."
+      description: "Jeanne d’Arc beach a 700 m walk away, Rusica Park and its water park, Marina d’Or and the Royal Tulip hotel, and 12 more private and wild beaches near Filfila."
     },
     reglement: {
       title: "House Rules | Oasis Residence Skikda",

@@ -2,25 +2,29 @@ import type { beachesPageFr } from "./beaches-page.fr";
 
 export const beachesPageEn: typeof beachesPageFr = {
   title: "Beaches and attractions around Filfila",
-  lead: "Twelve beaches, from wild coves to private sands, and two resorts with a hotel, one with a water park. Every distance is by road from the residence.",
+  lead: "Thirteen beaches, from the long Jeanne d’Arc beach to wild coves, and two resorts with a hotel, one with a water park. The nearest are a walk away, the rest a drive.",
   chips: {
     private: "{n} private beaches",
     wild: "{n} wild beaches",
     range: "{min} to {max}",
   },
   toCoast: "See the coast",
-  via: { east: "by road, east side", west: "by road, west side" },
+  via: {
+    foot: { east: "on foot, east side", west: "on foot, west side" },
+    road: { east: "by road, east side", west: "by road, west side" },
+  },
   coast: {
     title: "The coast, from the residence",
-    lead: "West as far as Oued El Hdjar, east as far as Cap de Fer, with Rusica Park and Marina d’Or close by. Choose a place to find it further down.",
+    lead: "West as far as Oued El Hdjar, east as far as Cap de Fer, with Jeanne d’Arc beach, Rusica Park and Marina d’Or close by. Choose a place to find it further down.",
     label: "Beaches and resorts ordered by distance from the residence, west to east",
     home: "Oasis Residence",
     west: "West",
     east: "East",
     legendPrivate: "Private beach",
+    legendPublic: "Public beach",
     legendWild: "Wild beach",
     legendResort: "Resort",
-    note: "Distances by road, not to scale.",
+    note: "On foot for the nearest, by road for the rest. Not to scale.",
   },
   nextDoor: {
     title: "First, the beach next door",
@@ -39,7 +43,7 @@ export const beachesPageEn: typeof beachesPageFr = {
     east: "East, towards Cap de Fer",
     west: "West, towards Oued Bibi",
   },
-  kind: { private: "Private", wild: "Wild" },
+  kind: { private: "Private", public: "Public", wild: "Wild" },
   side: { east: "East side", west: "West side" },
   road: {
     fee: "Paid entry",

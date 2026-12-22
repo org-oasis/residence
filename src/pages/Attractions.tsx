@@ -66,12 +66,12 @@ export default function Attractions() {
   const loc = useLocalizedHref();
   const data = useLoaderData<typeof loader>() as Awaited<ReturnType<typeof loader>> | undefined;
   const b = useBeachCopy();
-  const km = (value: number) => formatKm(language, value, b.km);
+  const km = (value: number) => formatKm(language, value, b);
 
   const privateBeaches = beachesBy("private");
   const chips = [
     fill(b.chips.private, { n: formatNumber(language, privateBeaches.length) }),
-    fill(b.chips.wild, { n: formatNumber(language, BEACHES.length - privateBeaches.length) }),
+    fill(b.chips.wild, { n: formatNumber(language, beachesBy("wild").length) }),
     fill(b.chips.range, { min: km(MIN_BEACH_KM), max: km(MAX_BEACH_KM) }),
   ];
 
@@ -105,8 +105,12 @@ export default function Attractions() {
           </div>
         </section>
 
-        {/* ---------- The beach next door, on foot ---------- */}
-        <section className="kit-section band-tint" aria-labelledby="next-door-title">
+        {/* ---------- Jeanne d'Arc, the beach next door, on foot ---------- */}
+        <section
+          id={beachAnchor(NEXT_DOOR_BEACH.id)}
+          className="kit-section band-tint next-door"
+          aria-labelledby="next-door-title"
+        >
           <div className="container split">
             <div className="rv">
               <h2 id="next-door-title" className="h-section">

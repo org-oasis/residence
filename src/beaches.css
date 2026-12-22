@@ -103,6 +103,8 @@
   transition: transform var(--dur-short) var(--ease-out-soft);
 }
 .coast__pin[data-kind="private"] .coast__dot { background: var(--color-sun); }
+/* The public beach in front of the door: lagoon, the lifeguards' flag in shell. */
+.coast__pin[data-kind="public"] .coast__dot { color: var(--color-shell); background: var(--color-lagoon); }
 /* A resort: a palm tile instead of a disc, standing inland behind its beach. */
 .coast__pin--resort .coast__dot { border-radius: 30%; color: var(--color-sun); background: var(--color-palm); border-color: var(--color-shell); }
 .coast__pin--resort .coast__km { font-family: var(--font-display); font-weight: 600; }
@@ -169,6 +171,7 @@
 .coast__group a:focus-visible { outline: 2px solid var(--color-palm); outline-offset: 2px; }
 .coast__key { display: inline-block; flex: none; width: 0.9rem; height: 0.9rem; border-radius: 50%; border: 2px solid var(--color-palm); background: var(--color-shell); }
 .coast__key[data-kind="private"] { background: var(--color-sun); }
+.coast__key[data-kind="public"] { background: var(--color-lagoon); }
 .coast__key[data-kind="resort"] { border-radius: 30%; border-color: var(--color-shell); background: var(--color-palm); box-shadow: 0 0 0 1px var(--color-palm); }
 .coast__key-detail { font-size: 0.875em; color: hsl(var(--muted-foreground)); }
 .coast__key-km { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--color-palm); white-space: nowrap; }
@@ -179,6 +182,7 @@
 
 /* ---------- Next door ---------- */
 
+.next-door { scroll-margin-block-start: 4rem; }
 .next-door__link { margin-top: 1.5rem; }
 
 /* ---------- Beach cards ---------- */
@@ -370,6 +374,8 @@
       animation-timeline: --coast;
       animation-range: cover 30% cover 40%;
     }
+    /* The walk to the beach in front shows first, before its pin rises. */
+    .coast__trail--walk { animation-range: cover 8% cover 16%; }
     .coast__km {
       animation: label-rise linear both;
       animation-timeline: --coast;

@@ -10,7 +10,6 @@ import { useBeachCopy } from "./useBeachCopy";
 import BeachScene from "./BeachScene";
 import RoadLine from "./RoadLine";
 
-/** "1,4 km" in French, "1.4 km" in English, "1.4 كم" in Arabic. */
 interface BeachCardProps {
   beach: Beach;
   /** Position in its row, for the stagger of the reveal. */
@@ -22,14 +21,15 @@ interface BeachCardProps {
 
 /**
  * One beach: its picture (a photograph where the site has one, otherwise the
- * beach drawn in the logo's colours), its name, how far it is by road, a
+ * beach drawn in the logo's colours), its name, how far it is on foot or by
+ * road, a
  * meter of that distance, and the road as the owner describes it.
  */
 export default function BeachCard({ beach, index, heading: Heading, photoAlt }: BeachCardProps) {
   const { language } = useLanguage();
   const loc = useLocalizedHref();
   const b = useBeachCopy();
-  const km = formatKm(language, beach.km, b.km);
+  const km = formatKm(language, beach.km, b);
 
   return (
     <li style={{ "--i": index } as CSSProperties}>
@@ -51,7 +51,7 @@ export default function BeachCard({ beach, index, heading: Heading, photoAlt }: 
           <Heading className="beach__name">{b.items[beach.id]}</Heading>
           <p className="beach__distance">
             <strong>{km}</strong>
-            <span>{b.via[beach.side]}</span>
+            <span>{b.via[beach.travel][beach.side]}</span>
           </p>
           <span className="beach__meter" style={{ "--reach": beachReach(beach.km) } as CSSProperties} aria-hidden="true">
             <span />
