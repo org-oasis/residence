@@ -1,14 +1,22 @@
 
+import { useSyncExternalStore } from "react";
 import { Link } from "react-router";
 import { Facebook, MessageCircle, Send, Phone, MapPin } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { contactInfo, googleMapsUrl, siteConfig } from "@/data/appData";
 
+const BUILD_YEAR = Number(import.meta.env.VITE_BUILD_YEAR) || new Date().getFullYear();
+const noSubscription = () => () => {};
+const visitorYear = () => new Date().getFullYear();
+const builtYear = () => BUILD_YEAR;
+
 export default function Footer() {
   const { t } = useLanguage();
   const loc = useLocalizedHref();
-  const currentYear = new Date().getFullYear();
+  // Hydrate with the year the page was built in, then show the visitor's:
+  // a page built in December and read in January must not mismatch.
+  const currentYear = useSyncExternalStore(noSubscription, visitorYear, builtYear);
 
   return (
     <footer className="bg-card text-card-foreground pt-16 pb-8 border-t bbar-room">
@@ -150,6 +158,11 @@ export default function Footer() {
           </nav>
           <p>&copy; {currentYear} {siteConfig.name}. {t.footer.allRights}</p>
         </div>
+      </div>
+      {/* Decorative: the name is drawn by CSS from data-mark, so it is neither
+          read aloud twice nor measured as body text. */}
+      <div className="footer-mark" aria-hidden="true">
+        <span data-mark={siteConfig.name} />
       </div>
     </footer>
   );

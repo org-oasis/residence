@@ -1,6 +1,6 @@
 import { useSyncExternalStore, type CSSProperties } from "react";
-import { Link, useParams } from "react-router";
-import type { MetaFunction } from "react-router";
+import { Link, useLoaderData, useParams } from "react-router";
+import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import {
   ArrowLeft,
   Building,
@@ -26,6 +26,10 @@ import PhotoStage from "@/components/kit/PhotoStage";
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import CompareTable from "@/components/kit/CompareTable";
 import FaqList from "@/components/kit/FaqList";
+import GuideRail from "@/components/kit/GuideRail";
+import Ticker from "@/components/kit/Ticker";
+import { TIER_GUIDES } from "@/data/guides";
+import { loadGuides } from "@/lib/blog.server";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
 import { nameOf, thumbOf } from "@/components/kit/apartment";
 import { whatsappHref } from "@/components/kit/whatsapp";
@@ -50,6 +54,13 @@ const STRIP = [
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 const subscribeSeason = () => () => {};
 const getPrerenderedSeason = () => null;
+
+/** The three guides for this apartment's kind; nothing else is serialized. */
+export function loader({ params }: LoaderFunctionArgs) {
+  const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
+  const apartment = getApartmentBySlug(params.slug ?? "");
+  return { guides: apartment ? loadGuides(lang, TIER_GUIDES[tierForType(apartment.type)]) : [] };
+}
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -261,6 +272,8 @@ export default function ApartmentDetail() {
           </ul>
         </div>
 
+        <Ticker />
+
         {/* ---------- Everything in the apartment ---------- */}
         <section className="kit-section" aria-labelledby="apt-equipment">
           <div className="container split">
@@ -428,9 +441,28 @@ export default function ApartmentDetail() {
             />
           </div>
         </section>
+
+        <DetailGuides />
       </main>
 
       <Footer />
     </div>
+  );
+}
+
+/**
+ * Kept apart so the page still renders where no loader ran (a test router,
+ * a route without data): the guides are an addition, never a dependency.
+ */
+function DetailGuides() {
+  const { t } = useLanguage();
+  const data = useLoaderData<typeof loader>() as ReturnType<typeof loader> | undefined;
+  return (
+    <GuideRail
+      id="apt-guides"
+      title={t.kit.guides.detailTitle}
+      lead={t.kit.guides.detailLead}
+      guides={data?.guides ?? []}
+    />
   );
 }

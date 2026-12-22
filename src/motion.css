@@ -132,6 +132,141 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
   inset-block-start: var(--nt-previous-offset);
 }
 
+/* ---------- 7. Scroll scenes (native scroll and view timelines) ---------- */
+/* The page answers the scroll the way a product page does: the hero photo
+   sinks behind its words, headings wipe in, photographs open out of their
+   frames and drift inside them, the booking steps join up. Every scene is
+   transform or clip only, so nothing reflows, and every element is in its
+   finished state when the browser lacks timelines or motion is reduced. */
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* The hero photograph sinks and swells as the page leaves it; its
+       words rise a little faster, which reads as depth. Identity at the
+       top of the page, so the first paint is untouched. */
+    .hero__media {
+      animation: depth-sink linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 100svh;
+    }
+    .phero__img.enter-settle {
+      animation: enter-settle var(--dur-settle) var(--ease-settle) both, depth-sink linear both;
+      animation-timeline: auto, scroll(root block);
+      animation-range: normal, 0 100svh;
+    }
+    .hero__content,
+    .phero__body {
+      animation: depth-lift linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 90svh;
+    }
+  }
+}
+@keyframes depth-sink { to { translate: 0 16svh; scale: 1.08; } }
+@keyframes depth-lift { to { translate: 0 -10svh; opacity: 0.35; } }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* A section heading wipes down into view, line after line. Clip and
+       translate only: its colour, and so its contrast, never changes. */
+    .h-section,
+    .statement__title {
+      animation: head-wipe linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 85%;
+    }
+
+    /* A guide's photograph opens out of a smaller frame (split photographs
+       do the same through .rv-photo)... */
+    .guide__photo {
+      animation: frame-open linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+    /* ...and keeps drifting inside it for as long as it is on screen. */
+    .split__media > img,
+    .split__media > picture img {
+      animation: frame-drift linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+
+    /* The four booking steps are joined by a line drawn by the scroll. */
+    .steps::before {
+      animation: steps-join linear both;
+      animation-timeline: view();
+      animation-range: entry 30% cover 55%;
+    }
+
+    /* The footer's name rises into place as the page ends. */
+    .footer-mark > span {
+      animation: mark-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+
+    /* The feature strip's ornaments open as the strip arrives. */
+    .strip { view-timeline: --strip block; }
+    .strip .ib__ring,
+    .strip .ib__dot,
+    .strip .ib__ray {
+      animation: ornament-open linear both;
+      animation-timeline: --strip;
+      animation-range: entry 20% cover 40%;
+    }
+  }
+}
+@keyframes head-wipe {
+  from { clip-path: inset(-0.2em -0.3em 100% -0.3em); translate: 0 0.45em; }
+  to { clip-path: inset(-0.2em -0.3em -0.35em -0.3em); translate: 0 0; }
+}
+@keyframes frame-open {
+  from { clip-path: inset(9% 7% 9% 7% round 2.5rem); }
+  to { clip-path: inset(0 0 0 0 round 0); }
+}
+@keyframes frame-drift { from { scale: 1.14; translate: 0 -5%; } to { scale: 1.14; translate: 0 5%; } }
+@keyframes steps-join { from { scale: 0 1; } }
+@keyframes mark-rise { from { translate: 0 45%; } }
+@keyframes ornament-open { from { opacity: 0; scale: 0.4; } }
+
+/* The booking steps' connecting line, behind the cards, seen in the gaps. */
+.steps { position: relative; isolation: isolate; }
+.steps::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-inline: 2rem;
+  top: 2.6rem;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-sun);
+  transform-origin: 0 50%;
+}
+[dir="rtl"] .steps::before { transform-origin: 100% 50%; }
+@media (max-width: 56rem) { .steps::before { display: none; } }
+
+/* A light sweeps across the booking action twice after it arrives, and again
+   under the pointer: a product page's call to act, without a loop. */
+.btn-split { position: relative; isolation: isolate; overflow: clip; }
+.btn-split::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.55) 50%, transparent 65%);
+  translate: -110% 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn-split::after { animation: sheen 1300ms var(--ease-settle) 1600ms 2 both; }
+  .btn-split:hover::after { animation: sheen-again 900ms var(--ease-settle) both; }
+  /* The photograph on show drifts slowly closer while it is read. */
+  .stage__img[data-on] { animation: stage-drift 9s linear both; }
+}
+@keyframes sheen { to { translate: 110% 0; } }
+@keyframes sheen-again { from { translate: -110% 0; } to { translate: 110% 0; } }
+@keyframes stage-drift { from { scale: 1; } to { scale: 1.06; } }
+
 /* ---------- 6. Reduced motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {

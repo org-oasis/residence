@@ -15,6 +15,9 @@ export default defineConfig(({ mode }) => {
   validateClientEnv(loadEnv(mode, process.cwd(), "VITE_"));
   return {
     base: "/",
+    // The prerendered pages and the browser bundle agree on the copyright year
+    // they were built with; the footer then moves to the visitor's year.
+    define: { "import.meta.env.VITE_BUILD_YEAR": JSON.stringify(String(new Date().getFullYear())) },
     server: {
       host: "127.0.0.1",
       port: 5173,

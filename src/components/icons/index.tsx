@@ -107,6 +107,10 @@ export const Filter = strokeIcon(
 export const Star = strokeIcon(
   <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
 );
+export const Pause = strokeIcon(
+  <><rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" /></>
+);
+export const Play = strokeIcon(<path d="M6 4l14 8-14 8V4z" />);
 
 // ───────────── Meta / UI filled ─────────────
 

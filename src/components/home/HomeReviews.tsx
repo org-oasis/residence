@@ -41,7 +41,7 @@ export default function HomeReviews() {
             return (
               <li key={review.id} className="review">
                 <figure>
-                  <blockquote lang={translated ? "en" : "fr"}>
+                  <blockquote lang={translated ? "en" : "fr"} dir="ltr">
                     <p className="review__quote">
                       {translated ? review.translatedContent : review.originalContent}
                     </p>
@@ -49,7 +49,7 @@ export default function HomeReviews() {
                   {translated && <p className="review__translation">{r.translated}</p>}
                 </figure>
                 <p className="review__who">
-                  <span className="review__name">{review.name}</span>
+                  <span className="review__name" dir="auto">{review.name}</span>
                   <span className="review__where">{review.location}</span>
                 </p>
               </li>

@@ -1,4 +1,5 @@
 import { BLOG_ARTICLES } from "./blog-data.generated";
+import type { GuideCard } from "@/data/guides";
 import { getBlogPage } from "./blog-pagination";
 import type { Lang } from "./i18n";
 
@@ -16,4 +17,14 @@ export async function loadBlogArticle(slug: string, lang: Lang) {
 
   const { bodyHtml } = await load();
   return { article, bodyHtml };
+}
+
+/** The listed guides in the visitor's language, in the listed order. */
+export function loadGuides(lang: Lang, slugs: readonly string[]): GuideCard[] {
+  return slugs.flatMap((slug) => {
+    const article = BLOG_ARTICLES.find((entry) => entry.slug === slug && entry.lang === lang);
+    if (!article) return [];
+    const { title, description, heroImage, heroAlt, readingMinutes, cluster } = article;
+    return [{ slug, title, description, heroImage, heroAlt, readingMinutes, cluster }];
+  });
 }

@@ -1,0 +1,24 @@
+import type { BlogArticle } from "@/lib/blog-data.generated";
+import type { TierKey } from "./pricing";
+
+/** What a guide card needs: no body, no keywords, nothing else serialized. */
+export type GuideCard = Pick<BlogArticle, "slug" | "title" | "description" | "heroImage" | "heroAlt" | "readingMinutes" | "cluster">;
+
+/**
+ * Blog guides surfaced outside the blog. Every slug exists in fr, en and ar
+ * (tests/guides.test.ts). The home page answers the questions a first visit
+ * raises; each apartment type points at the guides its guests read most.
+ */
+export const HOME_GUIDES = [
+  "plage-larbi-ben-mhidi",
+  "meilleurs-restaurants-skikda",
+  "quel-aeroport-pour-skikda",
+  "activites-enfants-skikda",
+] as const;
+
+export const TIER_GUIDES: Record<TierKey, readonly string[]> = {
+  studio: ["appartement-solo-skikda", "budget-couple-skikda", "se-deplacer-skikda-sans-voiture"],
+  f2: ["appartement-skikda-famille-4-personnes", "f2-classique-ou-jacuzzi-skikda", "plages-enfants-skikda"],
+  f2jacuzzi: ["appartement-jacuzzi-skikda", "coucher-soleil-skikda", "f2-classique-ou-jacuzzi-skikda"],
+  f3: ["f3-terrasse-privative-skikda", "louer-plusieurs-appartements-groupe-skikda", "sejour-entre-amis-skikda"],
+};
