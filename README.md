@@ -50,7 +50,7 @@ The homepage photo itinerary uses native radio controls, with a finite `motion/m
 
 ## Availability and Airbnb sync
 
-Each apartment calendar displays the current month, future availability, and the previous three complete calendar months of saved reservations. Use **Manage calendar** to request a sign-in code for the authorized owner account. Supabase verifies the code, and its booking policies check owner access through `calendar_is_admin()`. The public calendar uses a separate read-only connection.
+Each apartment calendar displays the current month, future availability, and the previous three complete calendar months of saved reservations. The site only reads bookings: it has no sign-in and no way to edit them. To block or free dates, use the Airbnb calendar; the sync below copies the change.
 
 The [Airbnb sync workflow](.github/workflows/sync-airbnb.yml) uses server-side credentials and the configured feed for each apartment. It checks the feed before reconciling changes, preserves past and started reservations, and leaves manual blocks alone. If an empty feed would clear saved future reservations, the job fails and keeps those rows. Review that apartment's feed and the failed job before making any manual correction. For local investigation, the fixture tests exercise the reconciliation without accessing a real database.
 

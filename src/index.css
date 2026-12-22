@@ -242,7 +242,7 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
 }
 
 /* ========== Booking calendar (react-day-picker v9) ========== */
-/* Default library theme kept — only booking visualization & note label styled. */
+/* Default library theme kept — only the booked days are styled. */
 
 .rdp-shell {
   font-family: inherit;
@@ -272,18 +272,11 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   }
 }
 
-/* Booked days — public view */
+/* Booked days */
 .rdp-shell .rdp-booked-public {
   background-color: color-mix(in oklab, var(--color-dune) 62%, var(--color-shell));
   color: hsl(var(--foreground));
   text-decoration: line-through;
-  font-weight: 500;
-}
-
-/* Booked days — admin view */
-.rdp-shell .rdp-booked-admin {
-  background-color: var(--color-palm);
-  color: var(--color-shell);
   font-weight: 500;
 }
 
@@ -301,39 +294,4 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
 }
 .rdp-shell .rdp-booking-standalone {
   border-radius: 9999px;
-}
-
-/* Day button must anchor the absolutely-positioned note label */
-.rdp-shell .rdp-day_button {
-  position: relative;
-}
-
-/* Admin note label pinned to bottom-center of the booked range.
-   Width = --note-span × cell width (capped to end of the current week by the component)
-   so multi-day bookings get a single centered label spanning the whole run. */
-.rdp-shell .rdp-note-label {
-  position: absolute;
-  bottom: -1px;
-  /* Logical, not `left`: in Arabic the grid is RTL and a physical offset would
-     spread the label over the preceding days instead of the booking's own. */
-  inset-inline-start: 0;
-  width: calc(var(--note-span, 1) * 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-  font-size: 7px;
-  line-height: 1;
-  font-weight: 600;
-  text-transform: uppercase;
-  color: var(--color-shell);
-  padding: 0 4px;
-  z-index: 20;
-}
-
-.rdp-shell .rdp-note-label > span {
-  max-width: 100%;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }

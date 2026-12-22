@@ -9,46 +9,28 @@ import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { Button } from "@/components/ui/button";
 import { calendarConfigured } from "@/services/supabase";
 import { useBookings } from "./calendar/useBookings";
-import { useAdminGate } from "./calendar/useAdminGate";
-import { CalendarSignIn } from "./calendar/CalendarSignIn";
 import {
   expandBookingsToDates,
-  findBookingForDate,
-  formatDateRange,
   getCalendarStartMonth,
   groupBookingsIntoStays,
-  isManualBooking,
-  splitContiguousRuns,
   toIsoDate,
 } from "./calendar/utils";
-import type { Booking, BookingRange } from "./calendar/types";
-import { BookingDialog } from "./calendar/BookingDialog";
-import CustomDayButton, { BookingDayContext } from "./calendar/CustomDayButton";
-import AdminPanel from "./calendar/AdminPanel";
 
 const localeMap = { fr, en: enUS, ar } as const;
-const localeCodeMap = { fr: "fr-FR", en: "en-US", ar: "ar-EG" } as const;
-const ownerDayComponents = { DayButton: CustomDayButton };
 
 interface CalendarAvailabilityProps {
   apartmentId: string;
   apartmentName?: string;
 }
 
-type Dialog = { mode: "create"; runs: BookingRange[] } | { mode: "edit"; booking: Booking };
-
 export default function CalendarAvailability({ apartmentId, apartmentName }: CalendarAvailabilityProps) {
   const { language, t } = useLanguage();
   const loc = useLocalizedHref();
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const animate = useMediaQuery("(prefers-reduced-motion: no-preference)");
-  const access = useAdminGate();
-  const isAdmin = access.owner !== null;
 
   const [today, setToday] = useState(() => startOfDay(new Date()));
   const [month, setMonth] = useState(today);
-  const [selectedDates, setSelectedDates] = useState<Date[]>([]);
-  const [dialog, setDialog] = useState<Dialog | null>(null);
   const grid = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -64,35 +46,18 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
     };
   }, []);
 
-  useEffect(() => {
-    if (!isAdmin) {
-      setSelectedDates([]);
-      setDialog(null);
-    }
-  }, [isAdmin]);
-
   const startMonth = useMemo(() => getCalendarStartMonth(today), [today]);
   const maxDate = useMemo(() => new Date(today.getFullYear() + 2, 11, 31), [today]);
-  const todayIso = toIsoDate(today);
-  const { bookings, loading, error, refresh, createBookingsFromRuns, updateBookingNote, deleteBooking } = useBookings({
+  const { bookings, loading, error, refresh } = useBookings({
     apartmentId,
-    owner: access.owner,
     from: toIsoDate(startMonth),
     through: toIsoDate(maxDate),
-    today: todayIso,
+    today: toIsoDate(today),
   });
 
   const unavailableDates = useMemo(
     () => expandBookingsToDates(bookings, startMonth, maxDate),
     [bookings, startMonth, maxDate],
-  );
-  const editableBookings = useMemo(
-    () => bookings.filter((booking) => isManualBooking(booking) && booking.end_date >= todayIso),
-    [bookings, todayIso],
-  );
-  const unavailableForOwner = useMemo(
-    () => isAdmin ? expandBookingsToDates(bookings.filter((booking) => !isManualBooking(booking)), startMonth, maxDate) : [],
-    [bookings, isAdmin, startMonth, maxDate],
   );
 
   // A stay overlapping the visible floor retains its square leading edge.
@@ -112,7 +77,6 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
     return { booked: unavailableDates, bookingStart, bookingEnd, bookingStandalone };
   }, [bookings, maxDate, startMonth, unavailableDates]);
 
-  const localeCode = localeCodeMap[language];
   const locale = localeMap[language];
   const labelBookedDay = (label: string, booked?: boolean) => booked ? `${label}, ${t.apartments.unavailable}` : label;
   const labels: DayPickerProps["labels"] = {
@@ -125,18 +89,12 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
       return labelBookedDay((typeof localized === "function" ? localized : labelGridcell)(...args), args[1]?.booked);
     },
   };
-  const selectableDates = selectedDates.filter((day) => day >= today && !findBookingForDate(day, bookings));
-  const handleBookingClick = (day: Date) => {
-    if (day < today) return;
-    const booking = findBookingForDate(day, bookings);
-    if (booking && isManualBooking(booking)) setDialog({ mode: "edit", booking });
-  };
 
   const sharedProps = {
-    disabled: [{ before: today }, ...(isAdmin ? unavailableForOwner : unavailableDates)],
+    disabled: [{ before: today }, ...unavailableDates],
     modifiers,
     modifiersClassNames: {
-      booked: isAdmin ? "rdp-booked-admin" : "rdp-booked-public",
+      booked: "rdp-booked-public",
       bookingStart: "rdp-booking-start",
       bookingEnd: "rdp-booking-end",
       bookingStandalone: "rdp-booking-standalone",
@@ -180,48 +138,10 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
               refresh();
             }}>{t.apartments.calendar.retry}</Button>}
           </div>
-        ) : isAdmin ? (
-          <BookingDayContext.Provider value={{ bookings, onBookingClick: handleBookingClick }}>
-            <DayPicker mode="multiple" selected={selectableDates} onSelect={(dates) => setSelectedDates(dates ?? [])}
-              components={ownerDayComponents} {...sharedProps} />
-          </BookingDayContext.Provider>
         ) : (
           <DayPicker {...sharedProps} />
         )}
       </div>
-
-      {isAdmin && !loading && !error && (
-        <AdminPanel
-          bookings={editableBookings}
-          selectedDates={selectableDates}
-          localeCode={localeCode}
-          onClearSelection={() => setSelectedDates([])}
-          onCreateBooking={() => setDialog({ mode: "create", runs: splitContiguousRuns(selectableDates) })}
-          onEditBooking={(booking) => setDialog({ mode: "edit", booking })}
-        />
-      )}
-
-      {isAdmin && dialog && (
-        <BookingDialog
-          open
-          mode={dialog.mode}
-          booking={dialog.mode === "edit" ? dialog.booking : null}
-          rangeSummary={dialog.mode === "create" ? dialog.runs.map((run) => formatDateRange(run.start, run.end, localeCode)).join(" · ") : undefined}
-          onClose={() => setDialog(null)}
-          onSubmit={async (note) => {
-            if (dialog.mode === "edit") {
-              await updateBookingNote(dialog.booking.id, note);
-            } else {
-              await createBookingsFromRuns(dialog.runs, note);
-              setSelectedDates([]);
-            }
-          }}
-          onDelete={dialog.mode === "edit" && dialog.booking.start_date >= todayIso
-            ? () => deleteBooking(dialog.booking.id) : undefined}
-        />
-      )}
-
-      {calendarConfigured && <CalendarSignIn access={access} />}
     </div>
   );
 }

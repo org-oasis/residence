@@ -1,4 +1,3 @@
-import { Buffer } from "node:buffer";
 import type { Route } from "@playwright/test";
 import { expect, test } from "./fixtures";
 
@@ -97,135 +96,12 @@ test("listing availability opens from the keyboard and returns focus to the card
   expect(requests.filter((path) => path === "/rest/v1/bookings")).toHaveLength(1);
 });
 
-test("the sign-in form says so when codes cannot be sent", async ({ page, serveBookingRequests }) => {
-  serveBookingRequests(async (route, url) => {
-    if (url.pathname === "/auth/v1/otp") {
-      return bookingResponse(route, { code: 422, error_code: "email_provider_disabled", msg: "Email logins are disabled" }, 422);
-    }
-    return bookingResponse(route, []);
-  });
-  await page.goto(`${apartment}#apt-calendar`);
-  await page.locator("summary").filter({ hasText: /^Manage calendar$/ }).click();
-  await page.getByLabel("Email address", { exact: true }).fill("owner@example.test");
-  await page.getByRole("button", { name: "Send sign-in code" }).click();
-  await expect(page.locator("details").getByRole("alert")).toHaveText(/could not send a code/i);
-  await expect(page.getByLabel(/Sign-in code/)).toHaveCount(0);
+test("guests see availability only, with nothing to sign in to or edit", async ({ page }) => {
+  await page.clock.setFixedTime(clock);
+  for (const locale of ["fr", "en", "ar"]) {
+    await page.goto(`${apartment.replace("/en/", `/${locale}/`)}#apt-calendar`);
+    const calendar = page.locator('section[aria-labelledby="apt-calendar"]');
+    await expect(calendar.locator(".rdp-root")).toBeVisible();
+    await expect(calendar.locator("details, form, input, textarea")).toHaveCount(0);
+  }
 });
-
-for (const isOwner of [true, false]) {
-  test(isOwner ? "owners can recover from an unsuccessful booking update" : "calendar notes stay private for signed-in non-owners", async ({
-    page, serveBookingRequests,
-  }) => {
-    const user = {
-      id: "2d162ce1-bb99-473a-8aa9-b978f7d5395c",
-      email: "owner@example.test",
-      aud: "authenticated",
-      role: "authenticated",
-      app_metadata: {},
-      user_metadata: {},
-      created_at: clock.toISOString(),
-    };
-    const exp = Math.floor(clock.getTime() / 1000) + 3600;
-    const encode = (value: object) => Buffer.from(JSON.stringify(value)).toString("base64url");
-    // Synthetic session. No request is sent outside the local test page.
-    const token = `${encode({ alg: "HS256", typ: "JWT" })}.${encode({ sub: user.id, exp })}.fixture`;
-    const note = "Synthetic owner note";
-    const upcoming = {
-      ...historicalBooking,
-      source: "manual:fixture",
-      start_date: "2027-01-05",
-      end_date: "2027-01-07",
-    };
-    let checked = false;
-    let accessChecks = 0;
-    let privateReads = 0;
-    let edits = 0;
-    let storedNote = note;
-    const operations: string[] = [];
-    serveBookingRequests(async (route, url) => {
-      const request = route.request();
-      const operation = `${request.method()} ${url.pathname}`;
-      operations.push(operation);
-      if (operation === "POST /auth/v1/otp") {
-        expect(request.postDataJSON()).toMatchObject({ email: user.email, create_user: false });
-        return bookingResponse(route, {});
-      }
-      if (operation === "POST /auth/v1/verify") {
-        expect(request.postDataJSON()).toMatchObject({ email: user.email, token: "12345678", type: "email" });
-        return bookingResponse(route, { access_token: token, refresh_token: "fixture-refresh", expires_in: 3600, token_type: "bearer", user });
-      }
-      if (operation === "POST /rest/v1/rpc/calendar_is_admin") {
-        expect(request.headers().authorization).toBe(`Bearer ${token}`);
-        checked = true;
-        // The recheck after a token refresh fails: the owner's tools must stay open.
-        return ++accessChecks === 1 ? bookingResponse(route, isOwner) : bookingResponse(route, { message: "unavailable" }, 503);
-      }
-      if (operation === "POST /auth/v1/logout") return bookingResponse(route, {});
-      if (operation === "PATCH /rest/v1/bookings") {
-        expect(checked && isOwner).toBe(true);
-        expect(request.headers().authorization).toBe(`Bearer ${token}`);
-        expect(url.searchParams.get("id")).toBe(`eq.${upcoming.id}`);
-        expect(url.searchParams.get("apartment_id")).toBe("eq.3");
-        expect(url.searchParams.get("end_date")).toBe("gte.2026-12-19");
-        if (++edits === 1) return bookingResponse(route, []);
-        storedNote = request.postDataJSON().note;
-        return bookingResponse(route, [{ id: upcoming.id }]);
-      }
-      if (operation === "GET /rest/v1/bookings") {
-        if (/\bnote\b/.test(url.searchParams.get("select") ?? "")) {
-          expect(checked && isOwner).toBe(true);
-          expect(request.headers().authorization).toBe(`Bearer ${token}`);
-          privateReads++;
-          return bookingResponse(route, [{ ...upcoming, note: storedNote }]);
-        }
-        expect(request.headers().authorization).not.toBe(`Bearer ${token}`);
-        return bookingResponse(route, [upcoming]);
-      }
-      throw new Error(`Unexpected mock request: ${operation}`);
-    });
-    await page.clock.setFixedTime(clock);
-    await page.goto(`${apartment}#apt-calendar`);
-    await expect(page.locator(".rdp-root")).toBeVisible();
-    expect(privateReads).toBe(0);
-    await expect(page.getByText(note, { exact: true })).toHaveCount(0);
-    await page.locator("summary").filter({ hasText: /^Manage calendar$/ }).click();
-    await page.getByLabel("Email address", { exact: true }).fill(user.email);
-    await page.getByRole("button", { name: "Send sign-in code" }).click();
-    await page.getByLabel(/Sign-in code/).fill("12345678");
-    await page.getByRole("button", { name: "Sign in", exact: true }).click();
-    await expect.poll(() => checked).toBe(true);
-    const signOut = page.getByRole("button", { name: "Sign out", exact: true });
-    if (isOwner) {
-      await expect(signOut).toBeVisible();
-      await expect.poll(() => privateReads).toBeGreaterThan(0);
-      await page.getByRole("button", { name: new RegExp(note) }).click();
-      const dialog = page.getByRole("dialog", { name: "Edit booking" });
-      const updatedNote = "Updated synthetic owner note";
-      const noteField = dialog.getByRole("textbox", { name: "Note (admin-only)" });
-      await noteField.fill(updatedNote);
-      const recheck = page.waitForResponse((response) => response.url().endsWith("/rpc/calendar_is_admin") && response.status() === 503);
-      // The SDK refreshes the token every hour and tells every tab on this channel.
-      await page.evaluate(({ access_token, refreshedUser }) => {
-        const channel = new BroadcastChannel("residence-calendar-owner");
-        channel.postMessage({ event: "TOKEN_REFRESHED", session: { access_token, refresh_token: "next", expires_in: 3600, token_type: "bearer", user: refreshedUser } });
-        channel.close();
-      }, { access_token: `${token}-next`, refreshedUser: user });
-      await (await recheck).finished();
-      await expect(noteField).toHaveValue(updatedNote);
-      await dialog.getByRole("button", { name: "Save", exact: true }).click();
-      await expect(dialog.getByRole("alert")).toHaveText(/could not save this booking/i);
-      await dialog.getByRole("button", { name: "Save", exact: true }).click();
-      await expect(dialog).toHaveCount(0);
-      await expect(page.getByText(updatedNote, { exact: true }).first()).toBeVisible();
-      expect(edits).toBe(2);
-    } else {
-      await expect(page.getByRole("status").filter({ hasText: "This account cannot manage the calendar." })).toBeVisible();
-      expect(privateReads).toBe(0);
-    }
-    await signOut.click();
-    await expect(signOut).toHaveCount(0);
-    await expect.poll(() => operations.includes("POST /auth/v1/logout")).toBe(true);
-    await expect(page.locator(".rdp-root")).toBeVisible();
-    await expect(page.getByText(storedNote, { exact: true })).toHaveCount(0);
-  });
-}

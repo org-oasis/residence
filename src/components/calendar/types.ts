@@ -3,8 +3,6 @@ export interface Booking {
   apartment_id: string;
   start_date: string;
   end_date: string;
-  /** Admin only: holds guest names, so it is absent from the visitor payload. */
-  note?: string | null;
   /**
    * Where the row came from, and which reservation it belongs to. Rows sharing
    * a qualified value (one containing a colon) and touching dates form a single
@@ -17,9 +15,4 @@ export interface Booking {
    */
   source?: string | null;
   created_at?: string;
-}
-
-export interface BookingRange {
-  start: Date;
-  end: Date;
 }

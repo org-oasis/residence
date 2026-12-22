@@ -1,5 +1,5 @@
-import { addDays, differenceInCalendarDays, isSameDay, parseISO, startOfDay } from "date-fns";
-import type { Booking, BookingRange } from "./types";
+import { addDays, differenceInCalendarDays, parseISO, startOfDay } from "date-fns";
+import type { Booking } from "./types";
 
 export function toIsoDate(date: Date): string {
   const d = startOfDay(date);
@@ -46,15 +46,6 @@ export function expandBookingsToDates(bookings: Booking[], from?: Date, until?: 
     }
   }
   return out;
-}
-
-export function findBookingForDate(date: Date, bookings: Booking[]): Booking | null {
-  const day = toIsoDate(date);
-  return bookings.find((booking) => day >= booking.start_date && day <= booking.end_date) ?? null;
-}
-
-export function isManualBooking(booking: Booking): boolean {
-  return booking.source === "manual" || booking.source?.startsWith("manual:") === true;
 }
 
 export function isIsoDate(value: unknown): value is string {
@@ -110,61 +101,4 @@ export function groupBookingsIntoStays(bookings: Booking[]): BookingStay[] {
     }
   }
   return stays;
-}
-
-export function splitContiguousRuns(dates: Date[]): BookingRange[] {
-  if (dates.length === 0) return [];
-  const sorted = [...dates]
-    .map((d) => startOfDay(d))
-    .sort((a, b) => a.getTime() - b.getTime());
-  const runs: BookingRange[] = [];
-  let runStart = sorted[0];
-  let runEnd = sorted[0];
-  for (let i = 1; i < sorted.length; i += 1) {
-    const prev = sorted[i - 1];
-    const curr = sorted[i];
-    // <= 1 keeps duplicate days (overlapping bookings) inside the same run.
-    if (differenceInCalendarDays(curr, prev) <= 1) {
-      runEnd = curr;
-    } else {
-      runs.push({ start: runStart, end: runEnd });
-      runStart = curr;
-      runEnd = curr;
-    }
-  }
-  runs.push({ start: runStart, end: runEnd });
-  return runs;
-}
-
-export function isFirstDayOfBooking(date: Date, booking: Booking): boolean {
-  return isSameDay(date, parseIsoDate(booking.start_date));
-}
-
-export function bookingDayCount(booking: Booking): number {
-  const start = parseIsoDate(booking.start_date);
-  const end = parseIsoDate(booking.end_date);
-  return differenceInCalendarDays(end, start) + 1;
-}
-
-/**
- * Localised date range. `formatRange` is used rather than joining with an arrow
- * because a literal arrow flips against the dates under Arabic bidi reordering,
- * reading as if the stay ran backwards.
- */
-export function formatDateRange(start: Date, end: Date, localeCode: string): string {
-  const formatter = new Intl.DateTimeFormat(localeCode, {
-    day: "2-digit",
-    month: "short",
-    year: "numeric",
-  });
-  if (isSameDay(start, end)) return formatter.format(start);
-  return formatter.formatRange(start, end);
-}
-
-export function formatBookingRange(booking: Booking, localeCode: string): string {
-  return formatDateRange(
-    parseIsoDate(booking.start_date),
-    parseIsoDate(booking.end_date),
-    localeCode,
-  );
 }

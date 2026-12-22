@@ -11,14 +11,11 @@ import {
   unfoldIcsLines,
 } from "../scripts/sync-airbnb.mjs";
 import {
-  bookingDayCount,
   expandBookingsToDates,
-  findBookingForDate,
   getCalendarStartMonth,
   groupBookingsIntoStays,
   parseIsoDate,
   reservationKey,
-  splitContiguousRuns,
   toIsoDate,
 } from "../src/components/calendar/utils.ts";
 
@@ -30,7 +27,6 @@ const booking = (start, end, source = null, id = `${start}_${end}_${source}`) =>
   apartment_id: "x",
   start_date: start,
   end_date: end,
-  note: null,
   source,
 });
 
@@ -48,6 +44,15 @@ const stayPills = (rows, todayIso) => {
       return `${toIsoDate(start)}..${toIsoDate(stay.end)}${startsInPast ? "*" : ""}`;
     });
 };
+
+/** Occupied days joined into stretches; a free day separates two stretches. */
+const splitContiguousRuns = (dates) =>
+  [...dates].sort((a, b) => a - b).reduce((runs, day) => {
+    const last = runs.at(-1);
+    return last && shiftIsoDate(toIsoDate(last.end), 1) >= toIsoDate(day)
+      ? [...runs.slice(0, -1), { start: last.start, end: day }]
+      : [...runs, { start: day, end: day }];
+  }, []);
 
 const isoRuns = (dates) =>
   splitContiguousRuns(dates).map((r) => `${toIsoDate(r.start)}..${toIsoDate(r.end)}`);
@@ -274,17 +279,6 @@ describe("occupied-day expansion", () => {
     expect(
       expandBookingsToDates([booking("2026-08-01", "2026-08-05")], parseIsoDate(TODAY)),
     ).toEqual([]);
-  });
-
-  test("counts inclusive days", () => {
-    expect(bookingDayCount(booking("2026-08-13", "2026-08-16"))).toBe(4);
-    expect(bookingDayCount(booking("2026-08-13", "2026-08-13"))).toBe(1);
-  });
-
-  test("finds the booking covering a given day", () => {
-    const rows = [booking("2026-08-13", "2026-08-16")];
-    expect(findBookingForDate(parseIsoDate("2026-08-15"), rows)).not.toBeNull();
-    expect(findBookingForDate(parseIsoDate("2026-08-17"), rows)).toBeNull();
   });
 });
 
