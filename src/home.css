@@ -201,6 +201,7 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
   grid-template-areas: "thumb name" "thumb meta" "thumb price";
   column-gap: 1rem;
   row-gap: 0.3rem;
+  padding-inline-start: 0.85rem;
   align-items: center;
   padding-block: 1.1rem;
   border-bottom: 1px solid hsl(var(--border));
