@@ -6,6 +6,8 @@ These rules apply to every new article and to every change in `src/content/blog/
 
 No article is a normal result. A short true article is better than a long one with a guess in it.
 
+**The topic must be local.** Keep a topic only if at least one confirmed fact that answers its question is about the residence, Filfila or the wilaya of Skikda. The distance to the beach or the contact details do not count. A true article about the Mediterranean in general is not for this blog.
+
 ## What counts as confirmed
 
 1. A fact listed in this file.
@@ -94,6 +96,7 @@ For a place that is not listed, give no distance and no time.
 - In 2023 lifeguards were on duty from 17 June to 30 September, 9:00 to 19:00. Outside these dates and hours nobody is on duty. Never call June to November the official or supervised season.
 - The sea is warm enough for a swim from June to November (owner), about 26 °C in August.
 - In 2026 the forests were closed to the public from 1 May to the end of October because of fires. Never suggest a walk, a picnic or a barbecue in the forest without this warning.
+- Jet skis, boats, paddle boards and kayaks are rented on the beaches of Filfila (owner). Prices, opening dates, operators, licence and age rules are not confirmed: tell guests to check on the spot.
 - Emergency: civil protection 14 or 1021, coast guard 1054, police 17, gendarmerie 1055.
 
 ### Claims that were published by mistake
