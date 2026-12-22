@@ -113,7 +113,9 @@
     }
   }
 }
-@keyframes rv-rise { from { opacity: 0; transform: translateY(28px); } }
+/* Rises out of a horizon: the top shows first as the block moves up. Clip and
+   transform only, never opacity, so text caught mid-reveal keeps its contrast. */
+@keyframes rv-rise { from { transform: translateY(32px); clip-path: inset(0 0 100% 0); } }
 @keyframes rv-photo { from { clip-path: inset(10% 5% 0 5% round 1.5rem); transform: scale(1.06); } }
 
 /* ---------- Section grounds ---------- */
@@ -465,17 +467,25 @@
 .faq details[open] .faq__icon { transform: rotate(45deg); }
 .faq details > p { padding: 0 1.4rem 1.25rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
 
+/* ---------- Header over a photograph ---------- */
+/* The bar's own shade, so its shell-coloured links read on any photograph,
+   bright sky included. It also gives contrast checkers a ground to stop at:
+   they measure a fixed bar against the middle of the document otherwise. */
+header[data-on-photo] {
+  background-image: linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 55%, transparent), transparent);
+}
+
 /* ---------- Inner page hero ---------- */
 
 .phero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: min(78svh, 46rem); padding-top: 7rem; padding-bottom: clamp(4.5rem, 9vw, 7rem); color: var(--color-shell); overflow: clip; }
-.phero__img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.phero__img { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
 /* Two shades: the deep one under the words, a lighter one under the bar, so the
    shell-coloured navigation reads on a bright ceiling or sky. */
-.phero__scrim { position: absolute; inset: 0; z-index: -1; background:
+.phero__scrim { position: absolute; inset: 0; z-index: 0; background:
   linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 62%, transparent) 0%, transparent 9rem),
   linear-gradient(to top, color-mix(in oklab, var(--color-palm) 88%, black) 0%, color-mix(in oklab, var(--color-palm) 55%, transparent) 45%, rgb(0 0 0 / 0.15) 100%); }
 .phero--plain { min-height: auto; padding-top: 9rem; padding-bottom: clamp(3.5rem, 7vw, 5rem); background: var(--color-palm); }
-.phero__body { display: flex; flex-direction: column; gap: 1.1rem; max-width: 46rem; }
+.phero__body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.1rem; max-width: 46rem; }
 .phero__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--color-shell); overflow-wrap: break-word; }
 :lang(ar) .phero__title { line-height: 1.35; letter-spacing: 0; font-weight: 700; }
 .phero__lead { font-size: 1.1875rem; line-height: 1.6; color: color-mix(in oklab, var(--color-shell) 86%, transparent); max-width: 38rem; }
@@ -526,7 +536,9 @@
 .ticker__viewport {
   flex: 1;
   min-width: 0;
-  overflow: clip;
+  /* hidden, not clip: accessibility checkers treat items fully outside a
+     hidden box as off screen instead of measuring them on the page ground. */
+  overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
 .ticker__track { display: flex; width: max-content; }

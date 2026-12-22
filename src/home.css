@@ -83,7 +83,10 @@
   background: var(--color-palm);
   overflow: clip;
 }
-.hero__media { position: absolute; inset: 0; z-index: -2; }
+/* Layers at z-index 0 in source order (photo, then scrim) with the words on 1:
+   the same paint as negative layers inside the isolated hero, but an order
+   contrast checkers can follow, so the shell text is measured on the photo. */
+.hero__media { position: absolute; inset: 0; z-index: 0; }
 .hero__img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 @media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
   .hero__img { animation: hero-photo-arrive 650ms var(--ease-settle) both; }
@@ -92,7 +95,7 @@
 .hero__scrim {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   --hero-shade-direction: 90deg;
   --hero-shade-mid: 0.60;
   background:
@@ -103,7 +106,7 @@
 @media (40rem < width < 64rem) {
   .hero__scrim { --hero-shade-mid: 0.76; }
 }
-.hero__content { width: 100%; padding-block: 8rem clamp(1.75rem, 4vh, 2.75rem); }
+.hero__content { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(1.75rem, 4vh, 2.75rem); }
 .hero__title {
   font-family: var(--font-display);
   font-weight: 500;

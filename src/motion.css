@@ -163,7 +163,7 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
   }
 }
 @keyframes depth-sink { to { translate: 0 16svh; scale: 1.08; } }
-@keyframes depth-lift { to { translate: 0 -10svh; opacity: 0.35; } }
+@keyframes depth-lift { to { translate: 0 -12svh; } }
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {

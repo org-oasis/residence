@@ -100,6 +100,7 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
       onPhoto ? "text-shell" : "text-foreground",
       hidden && !mobileMenuOpen ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0",
     )}
+    data-on-photo={onPhoto ? "" : undefined}
     dir={language === "ar" ? "rtl" : "ltr"}>
       {/* No flex-row-reverse here: the header already carries dir="rtl", so the
           flex axis is flipped by the document direction. Reversing on top of it
