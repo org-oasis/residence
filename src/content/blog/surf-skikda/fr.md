@@ -68,7 +68,7 @@ faq:
 
 <h2>Les autres activités en mer à Filfila</h2>
 
-<p>La mer calme qui déçoit les surfeurs rend d'autres sports plus faciles. L'offre de location est saisonnière et informelle : il faut vérifier sur place le matériel, le gilet, le prix et les conditions avant de payer.</p>
+<p>La mer calme qui déçoit les surfeurs rend d'autres sports plus faciles. Pour toute location, il faut vérifier sur place le matériel, le gilet, le prix et les conditions avant de payer.</p>
 
 <table>
   <thead>

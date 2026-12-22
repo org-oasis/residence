@@ -56,7 +56,7 @@ faq:
 
 <h2>Other activities at sea in Filfila</h2>
 
-<p>The calm sea that disappoints surfers makes other sports easier. Rental is seasonal and informal: check the equipment, the life jacket, the price and the conditions on the spot before paying.</p>
+<p>The calm sea that disappoints surfers makes other sports easier. For any rental, check the equipment, the life jacket, the price and the conditions on the spot before paying.</p>
 
 <table>
   <thead>

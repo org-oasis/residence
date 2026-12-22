@@ -103,7 +103,7 @@ Never write them again: a "Filfila nature reserve", a market in Filfila, Stora 2
 ## Form
 
 - One folder per article with `fr.md`, `en.md` and `ar.md`. French first. The translations say the same thing: no fact is added or lost.
-- Copy the structure of `src/content/blog/surf-skikda/`. Dates are the day of writing.
+- Copy the structure of `src/content/blog/surf-skikda/` (frontmatter, headings, FAQ), never its sentences: they are not a source. Dates are the day of writing.
 - Title of 60 characters or fewer, description of 160 or fewer, 4 to 6 questions in the FAQ. Each FAQ answer appears twice, in the frontmatter and in the body: keep both the same.
 - The first paragraph answers the title in 40 to 60 words.
 - 600 to 1,400 words. Stop when the confirmed facts are used up. Never pad.
