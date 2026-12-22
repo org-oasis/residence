@@ -17,6 +17,7 @@ import { buildMeta, fitTitle, SITE_URL } from "@/lib/seo";
 import { buildBreadcrumbList, buildBlogSchema } from "@/lib/jsonld";
 import { loadBlogIndex } from "@/lib/blog.server";
 import { blogIndexPath } from "@/lib/blog-pagination";
+import { clusterLabel } from "@/lib/blog-clusters";
 import { formatNumber } from "@/components/home/format";
 
 /** Rusica Park from the air, beside the residence: the leisure the guides are about. */
@@ -119,7 +120,7 @@ export default function BlogIndex() {
                     )}
                     <div className="p-6 space-y-3">
                       <div className="text-sm font-medium text-primary">
-                        {a.cluster}
+                        {clusterLabel(a.cluster, language)}
                       </div>
                       <h2 className="text-xl font-bold line-clamp-2 group-hover:text-primary transition-colors">
                         {a.title}

@@ -18,6 +18,7 @@ import {
   buildBreadcrumbList,
 } from "@/lib/jsonld";
 import { loadBlogArticle } from "@/lib/blog.server";
+import { clusterLabel } from "@/lib/blog-clusters";
 
 /**
  * The loader serializes only the selected article, including its body, for
@@ -85,7 +86,7 @@ export default function BlogArticle() {
 
           <header className="mb-8">
             <div className="chip mb-4 enter-rise" style={{ "--i": 0 } as CSSProperties}>
-              {article.cluster}
+              {clusterLabel(article.cluster, language)}
             </div>
             <h1 className="phero__title article-title mb-5 enter-lift" style={{ "--i": 1 } as CSSProperties}>
               {article.title}
