@@ -47,8 +47,10 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 - The air conditioning also heats (reversible).
 - No pool and no restaurant. The residence offers accommodation only: do not promise breakfast, a shuttle, babysitting, baby or beach equipment, or daily cleaning.
 - Parking: free, in the street opposite. No guard and no fence.
-- Contact: phone, WhatsApp or Telegram. Never email.
-- Booking: one night in advance by CCP transfer, the balance on arrival in dinars or euros, no security deposit. 10 % off from 7 nights, no other discount.
+- Contact: phone, WhatsApp or Telegram. Never email. There is no reception desk.
+- Arrival in the evening or at night: guests agree the time with the owner by phone or WhatsApp before the journey. Do not promise that someone waits at any hour.
+- Booking: one night in advance by CCP transfer within 24 hours, the balance on arrival in dinars or euros, no security deposit. 10 % off from 7 nights, no other discount.
+- Cancellation: free until 7 days before arrival, and the advance is returned. Between 7 days and 48 hours, the advance is kept. Less than 48 hours or no show: the first night is due.
 - Up to 2 extra people per apartment, paid, agreed when booking.
 - How early to book: "as soon as the dates are known". No figure is confirmed for how fast the apartments fill up.
 - The F3 terrace has a table and chairs. No parasol, sunbed or other furniture is confirmed.
@@ -62,7 +64,20 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 
 ### Prices
 
-Never write an amount. Use only the tokens defined in `scripts/generate-blog-data.mjs`. They give the lowest rate of the year, so write "from", and never present them as summer prices. Never quote the prices of other businesses.
+Never write an amount. Use only these tokens. `scripts/blog-html.mjs` fills them from `src/data/pricing.ts`, and an unknown token stops the build. `<FORMAT>` is `STUDIO`, `F2`, `F2JACUZZI` or `F3`, and `<CURRENCY>` is `DZD` or `EUR`.
+
+| Token | Value |
+|---|---|
+| `{{TIER_<FORMAT>_<CURRENCY>}}` | One night at the **lowest** rate of the year, October to May. Write "from" and "outside high season". Never use it for summer. |
+| `{{SUMMER_<FORMAT>_<CURRENCY>}}` | One night in July or August, the highest rate. |
+| `{{SUMMER_WEEK_<FORMAT>_<CURRENCY>}}` | Seven nights in July or August, with the 10 % discount. |
+| `{{PRICING_TABLE}}` | Table: the four formats with both rates. Alone on its line. |
+| `{{SEASON_TABLE}}` | Table: the six periods of the year for the four formats. Alone on its line. |
+| `{{EXTRA_PERSON_NOTE}}` | Paragraph on the paid extra person. Alone on its line. |
+
+A guest who asks about a price in June, July, August or September must read the price of that period.
+
+Never quote the prices of other businesses. Never compare our price with a platform, and never write that booking direct is cheaper or saves a commission: nobody has compared the totals. Write only that guests speak directly with the owner.
 
 ### Distances from the residence (measured by road, without traffic)
 
@@ -101,7 +116,7 @@ For a place that is not listed, give no distance and no time.
 
 ### Claims that were published by mistake
 
-Never write them again: a "Filfila nature reserve", a market in Filfila, Stora 20 minutes away, Grande Plage in the town centre, a ground-floor apartment, a lift, guarded or closed parking, fixed times for the return of the boats at Stora, swimming allowed everywhere, a reception "without any formality", a bank transfer.
+Never write them again: a "Filfila nature reserve", a market in Filfila, Stora 20 minutes away, Grande Plage in the town centre, a ground-floor apartment, a lift, guarded or closed parking, fixed times for the return of the boats at Stora, swimming allowed everywhere, a reception "without any formality", a bank transfer, a commission of 15 to 20 % saved by booking direct, a direct price lower than Airbnb, a residence on the seafront (it is 700 m from the beach), a sea view, a 24-hour reception (guests reach the owner by phone or WhatsApp), pets accepted, a terrace of 132 m² (that is the whole F3), an occupancy rate, a number of weeks to book ahead, a loyalty discount, a sofa bed, new bedding.
 
 ## Form
 
