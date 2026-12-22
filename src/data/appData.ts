@@ -198,64 +198,77 @@ export const featuredApartments: ApartmentProps[] = [
   allApartments[6], // F3 Deluxe Suite Private Terrace
 ];
 
-// Gallery images data
-export const galleryImages = [
+/** What a gallery photograph shows; the page names it in its own language (`t.gallery.subjects`). */
+export type GallerySubject =
+  | "living" | "kitchen" | "bedroom" | "bathroom" | "toilet" | "jacuzzi" | "terrace"
+  | "rusicaPark" | "aquapark" | "jeanneDarc";
+
+export interface GalleryPhoto {
+  id: number;
+  src: string;
+  category: "apartments" | "proximity";
+  subject: GallerySubject;
+  /** The apartment's id, on apartment photographs. */
+  apartment?: string;
+}
+
+export const galleryImages: readonly GalleryPhoto[] = [
   // Studio images
-  { id: 1, src: '/assets/1-STUDIO/01.avif', alt: 'Studio Deluxe - Living Area', category: 'apartments', apartment: '1' },
-  { id: 2, src: '/assets/1-STUDIO/02.avif', alt: 'Studio Deluxe - Kitchen', category: 'apartments', apartment: '1' },
-  { id: 3, src: '/assets/1-STUDIO/03.avif', alt: 'Studio Deluxe - Bathroom', category: 'apartments', apartment: '1' },
-  { id: 4, src: '/assets/1-STUDIO/04.avif', alt: 'Studio Deluxe - Bedroom Area', category: 'apartments', apartment: '1' },
+  { id: 1, src: '/assets/1-STUDIO/01.avif', category: 'apartments', subject: 'living', apartment: '1' },
+  { id: 2, src: '/assets/1-STUDIO/02.avif', category: 'apartments', subject: 'kitchen', apartment: '1' },
+  { id: 3, src: '/assets/1-STUDIO/03.avif', category: 'apartments', subject: 'bathroom', apartment: '1' },
+  { id: 4, src: '/assets/1-STUDIO/04.avif', category: 'apartments', subject: 'bedroom', apartment: '1' },
 
   // F2 Double Classique images (Apartment 2)
-  { id: 21, src: '/assets/2-F2/01.avif', alt: 'F2 Double Classique - Living Room', category: 'apartments', apartment: '2' },
-  { id: 22, src: '/assets/2-F2/02.avif', alt: 'F2 Double Classique - Kitchen', category: 'apartments', apartment: '2' },
-  { id: 23, src: '/assets/2-F2/03.avif', alt: 'F2 Double Classique - Bedroom', category: 'apartments', apartment: '2' },
-  { id: 24, src: '/assets/2-F2/04.avif', alt: 'F2 Double Classique - Bathroom', category: 'apartments', apartment: '2' },
+  { id: 21, src: '/assets/2-F2/01.avif', category: 'apartments', subject: 'living', apartment: '2' },
+  { id: 22, src: '/assets/2-F2/02.avif', category: 'apartments', subject: 'living', apartment: '2' },
+  { id: 23, src: '/assets/2-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '2' },
+  { id: 24, src: '/assets/2-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '2' },
 
   // F2 Suite Jacuzzi images (Apartment 3)
-  { id: 31, src: '/assets/3-F2/01.avif', alt: 'F2 Suite Jacuzzi - Living Room', category: 'apartments', apartment: '3' },
-  { id: 32, src: '/assets/3-F2/02.avif', alt: 'F2 Suite Jacuzzi - Kitchen', category: 'apartments', apartment: '3' },
-  { id: 33, src: '/assets/3-F2/03.avif', alt: 'F2 Suite Jacuzzi - Bedroom', category: 'apartments', apartment: '3' },
-  { id: 34, src: '/assets/3-F2/04.avif', alt: 'F2 Suite Jacuzzi - Bathroom', category: 'apartments', apartment: '3' },
-  { id: 35, src: '/assets/3-F2/05.avif', alt: 'F2 Suite Jacuzzi - Jacuzzi', category: 'apartments', apartment: '3' },
-  { id: 36, src: '/assets/3-F2/06.avif', alt: 'F2 Suite Jacuzzi - Additional View', category: 'apartments', apartment: '3' },
+  { id: 31, src: '/assets/3-F2/01.avif', category: 'apartments', subject: 'jacuzzi', apartment: '3' },
+  { id: 32, src: '/assets/3-F2/02.avif', category: 'apartments', subject: 'bedroom', apartment: '3' },
+  { id: 33, src: '/assets/3-F2/03.avif', category: 'apartments', subject: 'jacuzzi', apartment: '3' },
+  { id: 34, src: '/assets/3-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '3' },
+  { id: 35, src: '/assets/3-F2/05.avif', category: 'apartments', subject: 'kitchen', apartment: '3' },
+  { id: 36, src: '/assets/3-F2/06.avif', category: 'apartments', subject: 'living', apartment: '3' },
 
   // F2 Double Classique images (Apartment 5)
-  { id: 41, src: '/assets/5-F2/01.avif', alt: 'F2 Double Classique - Living Room', category: 'apartments', apartment: '5' },
-  { id: 42, src: '/assets/5-F2/02.avif', alt: 'F2 Double Classique - Kitchen', category: 'apartments', apartment: '5' },
-  { id: 43, src: '/assets/5-F2/03.avif', alt: 'F2 Double Classique - Bedroom', category: 'apartments', apartment: '5' },
-  { id: 44, src: '/assets/5-F2/04.avif', alt: 'F2 Double Classique - Bathroom', category: 'apartments', apartment: '5' },
-  { id: 45, src: '/assets/5-F2/05.avif', alt: 'F2 Double Classique - Additional View 1', category: 'apartments', apartment: '5' },
-  { id: 46, src: '/assets/5-F2/06.avif', alt: 'F2 Double Classique - Additional View 2', category: 'apartments', apartment: '5' },
-  { id: 47, src: '/assets/5-F2/07.avif', alt: 'F2 Double Classique - Additional View 3', category: 'apartments', apartment: '5' },
+  { id: 41, src: '/assets/5-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
+  { id: 42, src: '/assets/5-F2/02.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
+  { id: 43, src: '/assets/5-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
+  { id: 44, src: '/assets/5-F2/04.avif', category: 'apartments', subject: 'living', apartment: '5' },
+  { id: 45, src: '/assets/5-F2/05.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
+  { id: 46, src: '/assets/5-F2/06.avif', category: 'apartments', subject: 'living', apartment: '5' },
+  { id: 47, src: '/assets/5-F2/07.avif', category: 'apartments', subject: 'bathroom', apartment: '5' },
 
   // F2 Double Classique images (Apartment 4)
-  { id: 51, src: '/assets/4-F2/01.avif', alt: 'F2 Double Classique - Chambre', category: 'apartments', apartment: '4' },
+  { id: 51, src: '/assets/4-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '4' },
 
   // F2 Deluxe Double images (Apartment 6)
-  { id: 61, src: '/assets/6-F2/01.avif', alt: 'F2 Deluxe Double - Living Room', category: 'apartments', apartment: '6' },
-  { id: 62, src: '/assets/6-F2/02.avif', alt: 'F2 Deluxe Double - Kitchen', category: 'apartments', apartment: '6' },
-  { id: 63, src: '/assets/6-F2/03.avif', alt: 'F2 Deluxe Double - Bedroom', category: 'apartments', apartment: '6' },
-  { id: 64, src: '/assets/6-F2/04.avif', alt: 'F2 Deluxe Double - Bathroom', category: 'apartments', apartment: '6' },
-  { id: 65, src: '/assets/6-F2/05.avif', alt: 'F2 Deluxe Double - Additional View 1', category: 'apartments', apartment: '6' },
-  { id: 66, src: '/assets/6-F2/06.avif', alt: 'F2 Deluxe Double - Additional View 2', category: 'apartments', apartment: '6' },
+  { id: 61, src: '/assets/6-F2/01.avif', category: 'apartments', subject: 'kitchen', apartment: '6' },
+  { id: 62, src: '/assets/6-F2/02.avif', category: 'apartments', subject: 'bedroom', apartment: '6' },
+  { id: 63, src: '/assets/6-F2/03.avif', category: 'apartments', subject: 'living', apartment: '6' },
+  { id: 64, src: '/assets/6-F2/04.avif', category: 'apartments', subject: 'bedroom', apartment: '6' },
+  { id: 65, src: '/assets/6-F2/05.avif', category: 'apartments', subject: 'living', apartment: '6' },
+  { id: 66, src: '/assets/6-F2/06.avif', category: 'apartments', subject: 'bathroom', apartment: '6' },
 
   // F3 Deluxe Suite Private Terrace (Apartment 7)
-  { id: 71, src: '/assets/7-F3/01.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 72, src: '/assets/7-F3/02.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 73, src: '/assets/7-F3/03.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 74, src: '/assets/7-F3/04.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 75, src: '/assets/7-F3/05.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 76, src: '/assets/7-F3/06.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 77, src: '/assets/7-F3/07.avif', alt: '', category: 'apartments', apartment: '7' },
-  { id: 78, src: '/assets/7-F3/08.avif', alt: '', category: 'apartments', apartment: '7' },
+  { id: 71, src: '/assets/7-F3/01.avif', category: 'apartments', subject: 'kitchen', apartment: '7' },
+  { id: 72, src: '/assets/7-F3/02.avif', category: 'apartments', subject: 'living', apartment: '7' },
+  { id: 73, src: '/assets/7-F3/03.avif', category: 'apartments', subject: 'bedroom', apartment: '7' },
+  { id: 74, src: '/assets/7-F3/04.avif', category: 'apartments', subject: 'living', apartment: '7' },
+  { id: 75, src: '/assets/7-F3/05.avif', category: 'apartments', subject: 'toilet', apartment: '7' },
+  { id: 76, src: '/assets/7-F3/06.avif', category: 'apartments', subject: 'living', apartment: '7' },
+  { id: 77, src: '/assets/7-F3/07.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
+  { id: 78, src: '/assets/7-F3/08.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
 
   // Common images
-  { id: 91, src: '/assets/COMMON/01.avif', alt: 'Rusica Park', category: 'proximity' },
-  { id: 92, src: '/assets/COMMON/02.avif', alt: 'Plage - Jeanne d\'Arc', category: 'proximity' },
-  { id: 93, src: '/assets/COMMON/03.avif', alt: 'Rusica Park - Aquaparc', category: 'proximity' },
-  { id: 94, src: '/assets/COMMON/04.avif', alt: 'Rusica Park', category: 'proximity' },
-  { id: 95, src: '/assets/COMMON/05.avif', alt: 'Plage - Jeanne d\'Arc', category: 'proximity' },
+  { id: 91, src: '/assets/COMMON/01.avif', category: 'proximity', subject: 'rusicaPark' },
+  { id: 92, src: '/assets/COMMON/02.avif', category: 'proximity', subject: 'jeanneDarc' },
+  { id: 93, src: '/assets/COMMON/03.avif', category: 'proximity', subject: 'aquapark' },
+  { id: 94, src: '/assets/COMMON/04.avif', category: 'proximity', subject: 'rusicaPark' },
+  { id: 95, src: '/assets/COMMON/05.avif', category: 'proximity', subject: 'jeanneDarc' },
 ];
 
 // Testimonials data
@@ -312,7 +325,6 @@ export const contactInfo = {
   phone: {
     primary: "+213 5 61 47 29 90",
   },
-  email: "...",
   social: {
     facebook: "https://www.facebook.com/profile.php?id=61578022628802",
     whatsapp: "https://wa.me/213561472990",
@@ -335,12 +347,11 @@ export function getApartmentBySlug(slug: string): ApartmentProps | undefined {
   return allApartments.find((a) => a.slug === slug);
 }
 
-// Derived price bounds — single source of truth used by Apartments.tsx slider
-// filter AND locale SEO descriptions. Editing pricing.ts propagates here automatically.
+// Derived price bounds — single source of truth for the catalogue,
+// the locale SEO descriptions and the structured data. Editing pricing.ts propagates here automatically.
 export const PRICE_EUR_MIN = Math.min(...allApartments.map((a) => a.priceeur));
 export const PRICE_EUR_MAX = Math.max(...allApartments.map((a) => a.priceeur));
 export const PRICE_DZD_MIN = Math.min(...allApartments.map((a) => a.pricedz));
-export const PRICE_DZD_MAX = Math.max(...allApartments.map((a) => a.pricedz));
 
 // Google Maps / GBP listing — single source of truth for the location URL
 export const googleMapsUrl = "https://maps.app.goo.gl/yzCbNecz2QeQAXCC6";
