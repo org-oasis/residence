@@ -1,7 +1,7 @@
 ---
 title: "Which Apartments in Skikda Suit a Family of 4? 2026 Guide"
 description: "Family of 4 in Skikda: choosing F2 or F3, real capacity, key equipment, beach distance, weekly budget and mistakes to avoid before booking."
-heroAlt: "Spacious living room of a family apartment at Oasis Residence, Filfila, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Which apartment format should a family of 4 choose in Skikda?"
     a: "The choice mainly depends on the children's age. For two young children (under 8), a 50-60 m² F2 with a comfortable sofa bed remains workable for a week. For two pre-teens or teenagers, an F3 with separate bedrooms becomes notably more comfortable. The deciding factor is each member's ability to share a room with the parents without friction."
@@ -10,11 +10,11 @@ faq:
   - q: "What is the distance from the apartments to the beach in Filfila?"
     a: "Oasis Residence is 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc). On foot, allow 8 to 10 minutes, 15 with young children. By car, the trip takes 2 to 3 minutes. That is close enough for several round trips a day."
   - q: "Are the apartments safe for young children?"
-    a: "Yes. Balconies feature compliant railings. Kitchens are fitted with cooktops including child safety locks. No open pool equipment sits in the common area, which removes a classic risk. Interior stairs of duplex units still require supervision for children under 4."
+    a: "With an adult watching. The apartments are on floors 1 to 3: the staircase has a handrail, but hold young children by the hand. The F3 terrace, on the 3rd floor, is surrounded by a wall of normal height: a young child is never left there alone. The residence has no swimming pool. Ask by phone or WhatsApp about the type of cooktop before booking."
   - q: "What weekly budget should a family of 4 plan?"
     a: "Plan for €700 to €1,100 in peak season for accommodation (F2 or F3) over seven nights. Add €250-400 for groceries and restaurants, €80-150 for fuel and local tolls, and €100-200 for activities (water park, boat trip). The realistic total ranges from €1,200 to €1,800 for a full week."
   - q: "Is it better to cook at the apartment or eat out in Skikda?"
-    a: "For a family of 4, the equipped kitchen at the apartments compresses the meal budget significantly. A family home breakfast costs €3 to €5 versus €20 to €35 at a café. The Filfila and Skikda markets offer fresh fish and local produce at fair prices. Keeping 2 or 3 restaurant outings per week for specialities (grilled fish in Stora) remains optimal."
+    a: "For a family of 4, the equipped kitchen at the apartments compresses the meal budget significantly. A family home breakfast costs €3 to €5 versus €20 to €35 at a café. Filfila's shops cover everyday groceries, the market in central Skikda (about 20 km) offers more choice, and fresh fish is sold at Stora harbour. Keeping 2 or 3 restaurant outings per week for specialities (grilled fish in Stora) remains optimal."
   - q: "Are there children-friendly activities in Skikda?"
     a: "Yes. The Marina d'Or Water Park in Filfila offers children's pools and slides. Rusica Park has play areas and seaside walks. Stora beach and the Grande Plage de Skikda are supervised in peak season. Boat trips depart from Stora for 30 to 45 minutes, a format suitable for children over 5."
   - q: "Is a car needed to travel as a family in Skikda?"
@@ -48,7 +48,7 @@ faq:
 <p>With <strong>children aged 10 and over</strong>, the privacy question changes radically. Teenagers no longer happily sleep in the living room, nor in the same room as a sibling of the opposite age. An F3 with two separate bedrooms and a lively living room becomes the comfortable setup. This format difference also shapes the rhythm: independent bedtime for children, quieter parent evenings.</p>
 
 <h3 class="p1">Exceptional multi-generational setup</h3>
-<p>A family of 4 including a <strong>senior parent</strong> (visiting grandparent, single parent travelling with kids and a relative) needs an easy-access format, ideally on the ground floor or with an elevator. The ground-floor deluxe studio can complement an F2 to split the group across two neighbouring units, a common solution when the F3 is taken or unavailable for the desired dates.</p>
+<p>A family of 4 including a <strong>senior parent</strong> (visiting grandparent, single parent travelling with kids and a relative) needs a format with as few floors as possible to climb. The residence has no ground-floor unit and no elevator: the lowest level is the first floor, by the stairs. The deluxe studio and two F2 units are there, which lets you split the group across two units on the same floor, a common solution when the F3 is taken or unavailable for the desired dates.</p>
 
 <h2 class="p3">F2 or F3: the structural choice</h2>
 
@@ -105,13 +105,13 @@ faq:
 <p>The <strong>child criteria</strong> go well beyond sleeping capacity. Several practical points, ignored during booking, become visible on arrival and shape the rhythm of the entire week.</p>
 
 <ul>
-  <li>Balcony railings at compliant height with no dangerous openings</li>
+  <li>Wall of normal height around the terrace, with chairs and tables away from the edge</li>
   <li>Power outlets with child safety or socket covers available</li>
   <li>Cooktops with integrated child safety</li>
   <li>Walking distance to the beach manageable with a tired or carried child</li>
   <li>Nearby beach with a supervised area during the swimming season</li>
   <li>On-duty pharmacy and reachable doctor within a 5 km radius</li>
-  <li>Outdoor space (terrace, deep balcony) where children can play safely</li>
+  <li>Outdoor space, such as the F3 terrace, where children play with an adult beside them</li>
 </ul>
 
 <h3 class="p1">Beaches suited to young children</h3>
@@ -121,7 +121,7 @@ faq:
 <p>The <strong>residence-to-beach distance</strong> in Filfila is measured in actual effort minutes, not absolute kilometres. The 700 m between Oasis Residence and Larbi Ben M'hidi beach take adults 8 to 10 minutes, more like 15 with a 3-year-old, a cool box and towels. In the midday sun, two to three minutes by car settle the matter. Being this close allows 2 to 3 beach round trips per day, nap included.</p>
 
 <h3 class="p1">Free parking and car trips</h3>
-<p><strong>Free street parking</strong> right opposite the residence changes the daily-trip equation for a family of 4. No paid downtown parking for shopping trips, no hunt for a spot near crowded beaches. It is street parking, with no guard or fence: leave nothing visible in the car overnight. For families arriving by car from Algiers (5 h drive) or for diaspora travellers coming via Marseille-Skikda, it is a structural criterion.</p>
+<p><strong>Free street parking</strong> right opposite the residence changes the daily-trip equation for a family of 4. No paid downtown parking for shopping trips, no hunt for a spot near crowded beaches. It is street parking, with no guard or fence: leave nothing visible in the car overnight. For families arriving by car from Algiers (5 to 6 h drive) or for diaspora travellers coming via Marseille-Skikda, it is a structural criterion.</p>
 
 <h2 class="p3">Realistic budget for a family of 4</h2>
 
@@ -194,7 +194,7 @@ faq:
 <p class="p2">The residence is <strong>700 m from Larbi Ben M'hidi beach</strong>. On foot, 8 to 10 minutes, 15 with young children. By car, 2 to 3 minutes. That is close enough for several round trips a day.</p>
 
 <h3 class="p1">Are the apartments safe for young children?</h3>
-<p class="p2">Yes. Balconies feature compliant railings. Kitchens have cooktops with child safety. No open pool equipment sits in the common area, which removes a classic risk.</p>
+<p class="p2">With an adult watching. The apartments are on floors 1 to 3: the staircase has a handrail, but hold young children by the hand. The F3 terrace, on the 3rd floor, is surrounded by a wall of normal height: a young child is never left there alone. The residence has no swimming pool. Ask by phone or WhatsApp about the type of cooktop before booking.</p>
 
 <h3 class="p1">What weekly budget should a family of 4 plan?</h3>
 <p class="p2">Plan <strong>€1,200 to €1,800</strong> for a full peak-season week, all included. Accommodation is 60 %, meals 20 %, trips and activities 20 %. A home-cooked equipped kitchen divides the meal budget by 3 to 4 versus daily restaurant outings.</p>

@@ -12,7 +12,7 @@ keywords:
   - communiquer à skikda
   - arabe algérien skikda
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Échange convivial en bord de mer à Filfila, wilaya de Skikda"
+heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Parle-t-on français à Skikda ?"

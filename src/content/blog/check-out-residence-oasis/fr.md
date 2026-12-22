@@ -1,8 +1,8 @@
 ---
 title: "Comment se passe le check-out à la Résidence Oasis ?"
-description: "Départ d'un appartement à Filfila : restitution des clés, aucune caution à récupérer, horaires flexibles. Le déroulé complet du check-out à la Résidence Oasis."
+description: "Départ d'un appartement à Filfila : clés rendues avant midi, aucune caution à récupérer. Le déroulé complet du check-out à la Résidence Oasis."
 datePublished: "2026-09-24"
-dateModified: "2026-09-24"
+dateModified: "2026-12-22"
 cluster: "réservation"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - horaire départ résidence oasis
   - quitter appartement filfila
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Départ et restitution des clés à la fin du séjour dans un appartement de la Résidence Oasis à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Comment se passe le départ d'un appartement de la Résidence Oasis ?"
@@ -20,9 +20,9 @@ faq:
   - q: "Faut-il craindre une retenue sur la caution au départ ?"
     a: "Non, puisqu'aucune caution n'est demandée à aucune étape du séjour à la Résidence Oasis, ni à la réservation ni à l'arrivée. Il n'y a donc pas de somme bloquée qui pourrait être retenue en cas de désaccord sur l'état du logement. Seule une dégradation volontaire et significative serait facturée séparément, mais ce cas reste rare et distinct du fonctionnement normal du check-out."
   - q: "Existe-t-il un horaire fixe pour le check-out ?"
-    a: "Il n'y a pas d'horaire unique imposé à toute la clientèle comme dans un hôtel classique. L'heure de départ se coordonne directement par WhatsApp avec l'équipe, en tenant compte de l'horaire du prochain client et du trajet prévu, par exemple vers l'aéroport de Constantine ou celui d'Annaba, situés respectivement à environ 100 km et 110 km de Filfila."
+    a: "Oui. Le départ se fait avant 12 h (midi) et l'arrivée à partir de 14 h. Dans cette limite, l'heure exacte se convient par WhatsApp avec l'équipe, en tenant compte du trajet prévu, par exemple vers l'aéroport de Constantine ou celui d'Annaba, situés chacun à environ 100 km de Filfila."
   - q: "Peut-on repousser légèrement l'heure de départ le dernier jour ?"
-    a: "Souvent oui, dans la limite de la disponibilité de l'appartement pour le client suivant. Il suffit de prévenir l'équipe la veille ou le matin même par WhatsApp pour vérifier si un départ un peu plus tardif est possible sans frais. Pour une prolongation plus importante du séjour, la question se traite en amont plutôt que le jour même."
+    a: "Seulement sur demande, au moins 24 heures à l'avance, et si l'appartement est libre. La demande se fait par WhatsApp ou par téléphone ; sans accord de l'équipe, le départ reste avant 12 h (midi). Pour une prolongation plus importante du séjour, la question se traite en amont plutôt que le jour même."
   - q: "Que faire de l'appartement avant de partir ?"
     a: "Un minimum de rangement suffit : vaisselle propre ou dans l'évier, poubelles sorties, fenêtres fermées et climatisation éteinte. Il n'est pas demandé de refaire les lits ni de laver les draps, ces tâches étant assurées par l'équipe d'entretien entre deux séjours. L'objectif est simplement de restituer un logement dans un état raisonnable, pas un ménage complet."
   - q: "Comment récupérer une facture ou un justificatif après le départ ?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Prévenir l'heure de départ</h3>
 
-<p>La veille ou le matin du départ, un message sur la conversation WhatsApp utilisée pour la réservation suffit à indiquer l'heure prévue. Cette information permet à l'équipe d'organiser le passage entre deux séjours, notamment le nettoyage et la préparation du logement pour le client suivant.</p>
+<p>La veille ou le matin du départ, un message sur la conversation WhatsApp utilisée pour la réservation suffit à indiquer l'heure prévue, avant 12 h (midi). Cette information permet à l'équipe d'organiser le passage entre deux séjours, notamment le nettoyage et la préparation du logement pour le client suivant.</p>
 
 <h3>Restitution des clés et point rapide</h3>
 
@@ -67,15 +67,15 @@ faq:
 
 <h2>Quel horaire prévoir pour le départ ?</h2>
 
-<p>La Résidence Oasis ne fixe pas d'horaire de check-out unique imposé à tous les clients, contrairement à de nombreux hôtels qui appliquent une heure limite stricte, souvent en milieu de matinée. L'horaire se coordonne au cas par cas par WhatsApp, en fonction de la disponibilité de l'appartement pour le client suivant.</p>
+<p>À la Résidence Oasis, le départ se fait <strong>avant 12 h (midi)</strong> et l'arrivée à partir de 14 h. L'intervalle sert au nettoyage et à la préparation de l'appartement pour le client suivant. Dans cette limite, l'heure exacte se convient par WhatsApp avec l'équipe.</p>
 
 <h3>Un départ tôt pour prendre un vol</h3>
 
-<p>Pour un vol au départ de l'aéroport de Constantine (Mohamed Boudiaf) ou de celui d'Annaba (Rabah Bitat), situés respectivement à environ 100 km et 110 km de Filfila, un départ matinal se prépare la veille avec l'équipe. Comptez un peu plus d'une heure de route jusqu'à l'un ou l'autre aéroport selon le trafic, à ajouter à la marge habituelle avant un vol.</p>
+<p>Pour un vol au départ de l'aéroport de Constantine (Mohamed Boudiaf) ou de celui d'Annaba (Rabah Bitat), situés chacun à environ 100 km de Filfila, un départ matinal se prépare la veille avec l'équipe. Comptez environ 1 heure 30 de route jusqu'à l'un ou l'autre aéroport selon le trafic, à ajouter à la marge habituelle avant un vol.</p>
 
 <h3>Un départ un peu plus tardif</h3>
 
-<p>Quand l'appartement n'est pas immédiatement repris par un autre client, un départ légèrement repoussé reste souvent possible sans frais, sur simple demande la veille ou le matin même. Ce n'est pas systématique en pleine saison de baignade, période où l'enchaînement des séjours est plus serré.</p>
+<p>Quand l'appartement n'est pas immédiatement repris par un autre client, un départ plus tardif peut être accordé, sur demande au moins 24 heures à l'avance. Ce n'est pas systématique en pleine saison de baignade, période où l'enchaînement des séjours est plus serré.</p>
 
 <h2>Que faire avant de quitter l'appartement</h2>
 
@@ -86,12 +86,12 @@ faq:
   <li>Sortir les poubelles si elles sont pleines</li>
   <li>Fermer les fenêtres et éteindre la climatisation</li>
   <li>Vérifier qu'aucun effet personnel n'est resté sur place (chargeurs, vêtements, documents)</li>
-  <li>Restituer les clés à l'heure convenue avec l'équipe</li>
+  <li>Restituer les clés à l'heure convenue avec l'équipe, avant midi</li>
 </ul>
 
 <h3>Objets oubliés après le départ</h3>
 
-<p>En cas d'oubli constaté après le départ, un message sur la même conversation WhatsApp permet de signaler l'objet et d'organiser sa récupération ou son envoi, selon la distance et la durée restante du séjour du voyageur suivant.</p>
+<p>En cas d'oubli constaté après le départ, un message sur la même conversation WhatsApp permet de signaler l'objet. La façon de le récupérer se décide ensuite au cas par cas avec l'équipe.</p>
 
 <h2>Prolonger le séjour plutôt que partir</h2>
 
@@ -115,18 +115,18 @@ faq:
 
 <h2>Check-out en appartement vs check-out à l'hôtel</h2>
 
-<p>Le fonctionnement du départ à la Résidence Oasis diffère nettement de celui d'un hôtel classique, notamment sur la question de la caution et de la rigidité des horaires.</p>
+<p>Le fonctionnement du départ à la Résidence Oasis diffère nettement de celui d'un hôtel classique, notamment sur la question de la caution et de l'état des lieux.</p>
 
 <table>
   <thead>
     <tr><th>Critère</th><th>Hôtel classique</th><th>Résidence Oasis (appartement)</th></tr>
   </thead>
   <tbody>
-    <tr><td>Horaire de départ</td><td>Souvent fixe, en matinée</td><td>Coordonné par WhatsApp</td></tr>
+    <tr><td>Horaire de départ</td><td>Souvent fixe, en matinée</td><td>Avant 12 h (midi)</td></tr>
     <tr><td>Caution</td><td>Souvent demandée à l'arrivée</td><td>Aucune, à aucune étape</td></tr>
     <tr><td>État des lieux</td><td>Parfois formel</td><td>Point rapide, non exhaustif</td></tr>
     <tr><td>Contact après départ</td><td>Standard ou accueil</td><td>Même conversation WhatsApp</td></tr>
-    <tr><td>Frais de retard</td><td>Fréquents</td><td>Rares, gérés au cas par cas</td></tr>
+    <tr><td>Départ tardif</td><td>Souvent facturé</td><td>Sur demande 24 h avant, si l'appartement est libre</td></tr>
   </tbody>
 </table>
 
@@ -136,7 +136,7 @@ faq:
 
 <ul>
   <li>Ne pas prévenir l'heure de départ, ce qui complique l'organisation du nettoyage entre deux séjours</li>
-  <li>Attendre le matin même pour demander un départ plus tardif en pleine saison estivale</li>
+  <li>Attendre le matin même pour demander un départ plus tardif, alors que la demande se fait au moins 24 heures à l'avance</li>
   <li>Sous-estimer le temps de route jusqu'à l'aéroport de Constantine ou d'Annaba avant un vol</li>
   <li>Oublier de vérifier les tiroirs et la salle de bain avant de restituer les clés</li>
   <li>Découvrir au dernier moment l'envie de prolonger sans avoir vérifié la disponibilité de l'appartement</li>
@@ -148,7 +148,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le check-out d'un appartement de la <strong>Résidence Oasis à Filfila</strong> reste volontairement simple : pas de caution à récupérer, pas d'état des lieux formel, un horaire coordonné par WhatsApp plutôt qu'imposé. De quoi terminer un séjour à Skikda sans démarche administrative superflue, que ce soit avant un vol depuis Constantine ou Annaba ou pour reprendre la route vers une autre wilaya. Pour toute question avant le dernier jour, la <a href="/fr/contact">page contact et plan d'accès</a> reste le point d'entrée le plus rapide, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent la réservation, le budget et les activités locales.</p>
+<p>Le check-out d'un appartement de la <strong>Résidence Oasis à Filfila</strong> reste volontairement simple : pas de caution à récupérer, pas d'état des lieux formel, un départ avant midi dont l'heure se convient par WhatsApp. De quoi terminer un séjour à Skikda sans démarche administrative superflue, que ce soit avant un vol depuis Constantine ou Annaba ou pour reprendre la route vers une autre wilaya. Pour toute question avant le dernier jour, la <a href="/fr/contact">page contact et plan d'accès</a> reste le point d'entrée le plus rapide, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent la réservation, le budget et les activités locales.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -159,10 +159,10 @@ faq:
 <p class="p2">Non, puisqu'<strong>aucune caution</strong> n'est demandée à aucune étape du séjour, ni à la réservation ni à l'arrivée. Il n'y a donc pas de somme bloquée qui pourrait être retenue en cas de désaccord sur l'état du logement.</p>
 
 <h3 class="p1">Existe-t-il un horaire fixe pour le check-out ?</h3>
-<p class="p2">Non, il n'y a pas d'horaire unique imposé comme dans un hôtel classique. L'heure de départ se coordonne directement par <strong>WhatsApp</strong> avec l'équipe, en tenant compte du trajet prévu, par exemple vers l'aéroport de Constantine ou d'Annaba.</p>
+<p class="p2">Oui. Le départ se fait <strong>avant 12 h (midi)</strong> et l'arrivée à partir de 14 h. Dans cette limite, l'heure exacte se convient par WhatsApp avec l'équipe, en tenant compte du trajet prévu, par exemple vers l'aéroport de Constantine ou d'Annaba.</p>
 
 <h3 class="p1">Peut-on repousser légèrement l'heure de départ le dernier jour ?</h3>
-<p class="p2">Souvent oui, dans la limite de la disponibilité de l'appartement pour le client suivant. Il suffit de prévenir l'équipe par WhatsApp. Pour une <strong>prolongation plus importante</strong>, voir l'article sur la <a href="/fr/blog/prolonger-sejour-residence-oasis">prolongation d'un séjour à la Résidence Oasis</a>.</p>
+<p class="p2">Seulement sur demande, au moins 24 heures à l'avance, et si l'appartement est libre. Sans accord de l'équipe, le départ reste avant 12 h (midi). Pour une <strong>prolongation plus importante</strong>, voir l'article sur la <a href="/fr/blog/prolonger-sejour-residence-oasis">prolongation d'un séjour à la Résidence Oasis</a>.</p>
 
 <h3 class="p1">Que faire de l'appartement avant de partir ?</h3>
 <p class="p2">Un minimum de rangement suffit : vaisselle propre ou dans l'évier, poubelles sorties, fenêtres fermées et climatisation éteinte. Il n'est pas demandé de <strong>refaire les lits</strong> ni de laver les draps, ces tâches étant assurées par l'équipe d'entretien.</p>

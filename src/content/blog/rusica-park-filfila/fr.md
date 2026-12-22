@@ -12,7 +12,7 @@ keywords:
   - complexe touristique filfila
   - activités famille filfila
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Le complexe Rusica Park à Filfila, wilaya de Skikda, à proximité de la Résidence Oasis"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que le Rusica Park à Filfila ?"

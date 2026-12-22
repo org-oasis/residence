@@ -12,7 +12,7 @@ keywords:
   - location longue durée filfila
   - budget semaine skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Appartement meublé de la Résidence Oasis à Filfila, idéal pour un séjour d'une semaine ou plus"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "À partir de combien de nuits la remise de 10 % s'applique-t-elle ?"

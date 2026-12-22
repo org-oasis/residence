@@ -12,7 +12,7 @@ keywords:
   - F3 terrasse familial
   - location vacances famille skikda
 heroImage: "/assets/7-F3/01.avif"
-heroAlt: "F3 avec terrasse privative adapté aux familles à la Résidence Oasis, Filfila, wilaya de Skikda"
+heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où dormir à Skikda quand on voyage en famille ?"
@@ -105,7 +105,7 @@ faq:
 
 <h3>Plages adaptées aux enfants dans le secteur</h3>
 
-<p>La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), à 700 m de la Résidence Oasis, est réputée pour son sable fin et ses eaux relativement calmes en saison, un profil rassurant pour la baignade des enfants. La Grande Plage et Les Calatines complètent l'offre pour varier les sorties sur un séjour d'une semaine.</p>
+<p>La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), à 700 m de la Résidence Oasis, est réputée pour son sable fin et ses eaux relativement calmes en saison, un profil rassurant pour la baignade des enfants. Pour varier les sorties sur un séjour d'une semaine, la Grande Plage se trouve à Aïn Zouit, à l'ouest de Stora, à environ 33 km en voiture (40 à 45 minutes).</p>
 
 <h2>Comment réserver un hébergement familial à Skikda</h2>
 

@@ -2,7 +2,7 @@
 title: "Où pêcher à Skikda et Filfila ? Spots et conseils"
 description: "Pêche à Skikda et Filfila : rivage rocheux, port de pêche de Stora, meilleure période et conseils pratiques pour une sortie pêche depuis votre séjour."
 datePublished: "2026-09-01"
-dateModified: "2026-09-01"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - spots pêche littoral skikda
   - pêche côte skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Bateaux de pêche colorés amarrés au port de Stora, littoral de la wilaya de Skikda"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où pêcher à Skikda et Filfila ?"
@@ -39,11 +39,11 @@ faq:
 
 <h3>Le rivage rocheux de Filfila</h3>
 
-<p>À quelques minutes à pied de la résidence, les zones rocheuses qui bordent la plage Larbi Ben M'hidi et le secteur des Calatines offrent un accès simple à la pêche depuis le bord. C'est l'option la plus pratique pour une sortie improvisée en début ou fin de journée, sans organisation particulière ni déplacement en voiture.</p>
+<p>À quelques minutes à pied de la résidence, les zones rocheuses qui bordent la plage Larbi Ben M'hidi offrent un accès simple à la pêche depuis le bord. C'est l'option la plus pratique pour une sortie improvisée en début ou fin de journée, sans organisation particulière ni déplacement en voiture.</p>
 
 <h3>Le port de pêche de Stora</h3>
 
-<p>Le port de pêche de Stora reste la référence de la wilaya pour tout ce qui touche à la pêche, professionnelle comme amateur. Les bateaux y rentrent en fin de matinée et en début d'après-midi avec leurs prises du jour, animant naturellement les quais. Les pêcheurs amateurs y pratiquent plutôt depuis les jetées et les zones rocheuses adjacentes, le port lui-même restant avant tout un espace de travail pour les professionnels.</p>
+<p>Le port de pêche de Stora reste la référence de la wilaya pour tout ce qui touche à la pêche, professionnelle comme amateur. Le retour des bateaux avec leurs prises anime les quais ; l'heure dépend de la mer et de la saison, demandez-la au port. Les pêcheurs amateurs y pratiquent plutôt depuis les jetées et les zones rocheuses adjacentes, le port lui-même restant avant tout un espace de travail pour les professionnels.</p>
 
 <h2>Pêcher depuis un bateau : les excursions le long de la côte</h2>
 
@@ -65,7 +65,7 @@ faq:
     <tr><td>Lever du jour</td><td>Créneau le plus actif</td><td>Mer généralement calme, moins de fréquentation</td></tr>
     <tr><td>Milieu de journée en été</td><td>Activité réduite</td><td>Chaleur forte, préférer la baignade</td></tr>
     <tr><td>Fin de journée</td><td>Second pic d'activité</td><td>Bon compromis avec une journée plage</td></tr>
-    <tr><td>Retour des bateaux à Stora</td><td>Observation, achat de poisson frais</td><td>Généralement fin de matinée / début d'après-midi</td></tr>
+    <tr><td>Retour des bateaux à Stora</td><td>Observation, achat de poisson frais</td><td>Selon la mer et la saison, heure à demander au port</td></tr>
   </tbody>
 </table>
 
@@ -112,7 +112,7 @@ faq:
     <tr><th>Critère</th><th>Rivage rocheux de Filfila</th><th>Port de Stora</th></tr>
   </thead>
   <tbody>
-    <tr><td>Accès</td><td>À pied depuis la résidence</td><td>~20 minutes en voiture</td></tr>
+    <tr><td>Accès</td><td>À pied depuis la résidence</td><td>~30 minutes en voiture</td></tr>
     <tr><td>Type de pêche</td><td>Depuis les rochers</td><td>Jetées, zones adjacentes, sorties en bateau</td></tr>
     <tr><td>Ambiance</td><td>Calme, improvisée</td><td>Port de pêche actif, animé</td></tr>
     <tr><td>Bonus</td><td>Aucun déplacement nécessaire</td><td>Poisson frais et restaurants sur place</td></tr>
@@ -133,7 +133,7 @@ faq:
 
 <h2>Pêche et vie locale : un aperçu de la culture maritime de Skikda</h2>
 
-<p>Au-delà de l'activité elle-même, observer le rythme du port de Stora offre un aperçu authentique de la culture maritime de la wilaya de Skikda. Les familles de pêcheurs qui vivent de cette activité depuis des générations rythment encore une partie de la vie économique locale, entre départs matinaux, retour des bateaux et vente directe du poisson sur les quais. C'est une dimension du séjour qui complète utilement les journées de plage, pour les voyageurs curieux de la vie locale au-delà du seul cadre balnéaire de Filfila.</p>
+<p>Au-delà de l'activité elle-même, observer le rythme du port de Stora offre un aperçu authentique de la culture maritime de la wilaya de Skikda. Les familles de pêcheurs qui vivent de cette activité depuis des générations rythment encore une partie de la vie économique locale, entre départs en mer, retour des bateaux et vente directe du poisson sur les quais. C'est une dimension du séjour qui complète utilement les journées de plage, pour les voyageurs curieux de la vie locale au-delà du seul cadre balnéaire de Filfila.</p>
 
 <h2>Où loger pour pêcher facilement depuis Filfila</h2>
 
@@ -146,7 +146,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où pêcher à Skikda et Filfila ?</h3>
-<p class="p2">Deux zones se distinguent : le <strong>rivage rocheux de Filfila</strong>, à quelques minutes à pied de la résidence, et le <strong>port de pêche de Stora</strong>, à environ 20 minutes de route, qui sert aussi de point de départ pour des sorties en bateau.</p>
+<p class="p2">Deux zones se distinguent : le <strong>rivage rocheux de Filfila</strong>, à quelques minutes à pied de la résidence, et le <strong>port de pêche de Stora</strong>, à environ 30 minutes de route, qui sert aussi de point de départ pour des sorties en bateau.</p>
 
 <h3 class="p1">Le port de Stora est-il accessible aux pêcheurs amateurs ?</h3>
 <p class="p2">Le port reste avant tout un <strong>port de pêche professionnel</strong>. Les pêcheurs amateurs pratiquent plutôt depuis les jetées et zones rocheuses adjacentes, ou embarquent pour une sortie organisée. C'est aussi l'endroit idéal pour acheter du poisson frais du jour.</p>

@@ -1,12 +1,12 @@
 ---
 title: "Is Wild Camping Allowed on the Skikda Coastline?"
-description: "Wild camping in Skikda: what to know about the Filfila reserve, the real risks along the coast, and the furnished-apartment alternative."
-heroAlt: "Wooded massif and rocky coastline of Filfila, an area sometimes considered for wild camping near Skikda"
+description: "Wild camping in Skikda: what to know about the Filfila forest, the real risks along the coast, and the furnished-apartment alternative."
+heroAlt: "Algerian flag planted on a sandy beach"
 faq:
   - q: "Is wild camping allowed on the Skikda coastline?"
-    a: "No single rule covers the whole coastline: regulations vary depending on whether a plot belongs to the public maritime domain, a protected forest area like the Filfila nature reserve, or private property. Pitching a tent without checking locally beforehand carries a real risk of being asked to move, or even being fined, depending on the site."
-  - q: "Can you camp in the Filfila nature reserve?"
-    a: "The Filfila nature reserve exists to protect local wildlife and vegetation, which in principle restricts unsupervised installations such as free camping. Before considering a campsite there, it remains essential to check with local authorities or the reserve's management body rather than assuming open access equals permission to camp."
+    a: "No single rule covers the whole coastline: regulations vary depending on whether a plot belongs to the public maritime domain, forest land like the hills of Filfila, or private property. Pitching a tent without checking locally beforehand carries a real risk of being asked to move, or even being fined, depending on the site."
+  - q: "Can you camp in the Filfila forest?"
+    a: "Not during the fire season. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). The rest of the year, ask the municipality or that service whether a tent is tolerated, rather than assuming open access equals permission to camp."
   - q: "What are the main risks of wild camping in Skikda?"
     a: "Three risks come up most often: no verified sanitation or drinking water nearby, exposure to weather swings (strong wind, sudden rain outside peak summer) without solid shelter, and uncertainty over the legality of the occupied plot. There is also a greater risk to unattended belongings than in a locked apartment."
   - q: "Are there official campsites near Filfila?"
@@ -17,7 +17,7 @@ faq:
     a: "It is an option to handle with caution for young children, given the lack of reliable sanitation, exposure to insects and nighttime temperature swings, and uncertainty over the legality of the chosen site. For a predictable family stay, a fixed accommodation with a private bathroom remains a safer everyday solution."
 ---
 
-<p><strong>Wild camping</strong> is not uniformly allowed along the Skikda coastline: the rules depend on the plot's status, whether it falls under the public maritime domain, a protected forest area like the Filfila nature reserve, or private land. At 700 m from the sea, the Filfila area concentrates exactly this kind of sensitive terrain, which means checking locally before pitching a tent rather than trusting the look of open access.</p>
+<p><strong>Wild camping</strong> is not uniformly allowed along the Skikda coastline: the rules depend on the plot's status, whether it falls under the public maritime domain, forest land like the hills of Filfila, or private land. At 700 m from the sea, the Filfila area concentrates exactly this kind of sensitive terrain, which means checking locally before pitching a tent rather than trusting the look of open access.</p>
 
 <p>For a French-speaking traveller, someone on a tight budget, or a camping enthusiast planning a stay on the Algerian coast, the question comes up regularly: can you freely pitch a tent near the beaches of the Skikda region, or is it better to avoid this option? This article details the real status of the coastline's different terrains, the concrete risks of unsupervised camping, the few managed alternatives, and why fixed accommodation often remains the more predictable solution for a stay planned in advance.</p>
 
@@ -29,9 +29,9 @@ faq:
 
 <p>The strip of coastline closest to the shoreline generally falls under the public maritime domain, a status that strictly regulates fixed or extended installations. A temporary beach stop is not comparable to setting up a camp that lasts several nights, and the tolerance observed for the former does not automatically extend to the latter.</p>
 
-<h3>Forest and protected areas</h3>
+<h3>Forest areas</h3>
 
-<p>The <strong>Filfila nature reserve</strong> occupies part of the wooded massif overlooking the coast between Skikda and Collo. An area classified for wildlife and vegetation protection restricts in principle unsupervised uses, including free camping. Physical access to a trail does not mean camping there is permitted: only a check with local authorities or the reserve's management body gives a reliable answer.</p>
+<p>The <strong>Filfila forest</strong> covers part of the hills overlooking the coast east of Skikda. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). Being in the forest during that period can lead to a fine or even a prison sentence. Outside the fire season, physical access to a trail does not mean camping there is permitted: only a check with the municipality or the forestry service gives a reliable answer.</p>
 
 <h3>Private land</h3>
 
@@ -43,7 +43,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Public maritime domain</td><td>Regulated use, temporary stop tolerated depending on the site</td><td>Length of stay, presence of prohibition signs</td></tr>
-    <tr><td>Filfila nature reserve</td><td>Protected area, free camping generally restricted</td><td>Authorization from the management body</td></tr>
+    <tr><td>Filfila forest</td><td>Closed to the public during the fire season</td><td>Dates for the year, forestry service rule on tents</td></tr>
     <tr><td>Private land</td><td>Owner's authorization required</td><td>Fences, signs, presence of residents</td></tr>
   </tbody>
 </table>
@@ -106,7 +106,7 @@ faq:
 
 <ul>
   <li>Check locally the exact status of the intended plot before pitching a tent there</li>
-  <li>Never camp in the Filfila nature reserve without authorization verified with its management body</li>
+  <li>Never enter the Filfila forest while it is closed, nor camp there the rest of the year without the forestry service's agreement</li>
   <li>Check the weather forecast over several days before an extended stay, as strong wind is not rare outside peak summer</li>
   <li>Compare the real cost of camping (gear, travel, unforeseen expenses) against fixed accommodation over the same period</li>
   <li>Plan a backup to a solid accommodation in case of worsening weather or a local refusal of the campsite</li>
@@ -114,23 +114,23 @@ faq:
 
 <h2>For a predictable stay in Filfila</h2>
 
-<p>For travellers who prefer to avoid the uncertainty of wild camping while keeping a controlled budget, fixed accommodation in Filfila, 700 m from the sea, lets you enjoy the same beaches and the same proximity to the nature reserve, without the hazards of an unverified plot. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveller to an extended family.</p>
+<p>For travellers who prefer to avoid the uncertainty of wild camping while keeping a controlled budget, fixed accommodation in Filfila, 700 m from the sea, lets you enjoy the same beaches and the same proximity to the wooded hills, without the hazards of an unverified plot. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveller to an extended family.</p>
 
 <h3>Booking and terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. For any question about access to the Filfila reserve or the immediate surroundings, the <a href="/en/contact">contact page and directions</a> centralizes the available channels. Other practical precautions for the stay are detailed in the article on <a href="/en/blog/securite-skikda-vacances">safety during a holiday in Skikda</a>, as well as in the guide to <a href="/en/blog/numeros-urgence-skikda">useful emergency numbers on site</a>.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. For any question about the immediate surroundings, the <a href="/en/contact">contact page and directions</a> centralizes the available channels. Other practical precautions for the stay are detailed in the article on <a href="/en/blog/securite-skikda-vacances">safety during a holiday in Skikda</a>, as well as in the guide to <a href="/en/blog/numeros-urgence-skikda">useful emergency numbers on site</a>.</p>
 
 <h2>Conclusion</h2>
 
-<p><strong>Wild camping in Skikda</strong> is neither uniformly allowed nor uniformly forbidden: it all depends on the terrain in question, and both the Filfila nature reserve and private properties call for particular caution. Between the lack of sanitation, exposure to weather hazards and regulatory uncertainty, free camping remains an option best reserved for experienced travellers and short stays. For a comparable budget over several nights, a furnished apartment from {{TIER_STUDIO_EUR}} € offers a considerably more predictable alternative. To go further, <a href="/en/blog/camping-ou-appartement-skikda">camping or apartment in Skikda</a> details the comparison, and <a href="/en/blog">more tips on the blog</a> cover safety and local activities.</p>
+<p><strong>Wild camping in Skikda</strong> is neither uniformly allowed nor uniformly forbidden: it all depends on the terrain in question, and both the Filfila forest, closed to the public during the fire season, and private properties call for particular caution. Between the lack of sanitation, exposure to weather hazards and regulatory uncertainty, free camping remains an option best reserved for experienced travellers and short stays. For a comparable budget over several nights, a furnished apartment from {{TIER_STUDIO_EUR}} € offers a considerably more predictable alternative. To go further, <a href="/en/blog/camping-ou-appartement-skikda">camping or apartment in Skikda</a> details the comparison, and <a href="/en/blog">more tips on the blog</a> cover safety and local activities.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is wild camping allowed on the Skikda coastline?</h3>
-<p class="p2">No single rule covers the whole coastline: regulations vary depending on whether a plot belongs to the <strong>public maritime domain</strong>, a protected forest area like the Filfila nature reserve, or private property. Checking locally remains essential before pitching a tent.</p>
+<p class="p2">No single rule covers the whole coastline: regulations vary depending on whether a plot belongs to the <strong>public maritime domain</strong>, forest land like the hills of Filfila, or private property. Checking locally remains essential before pitching a tent.</p>
 
-<h3 class="p1">Can you camp in the Filfila nature reserve?</h3>
-<p class="p2">The <strong>Filfila nature reserve</strong> exists to protect local wildlife and vegetation, which in principle restricts unsupervised installations such as free camping. A check with its management body remains necessary before any camping plan.</p>
+<h3 class="p1">Can you camp in the Filfila forest?</h3>
+<p class="p2">Not during the <strong>fire season</strong>: in 2026, forests were closed to the public from 1 May to the end of October. The rest of the year, ask the municipality or the forestry service whether a tent is tolerated.</p>
 
 <h3 class="p1">What are the main risks of wild camping in Skikda?</h3>
 <p class="p2">Three risks come up most often: <strong>no verified sanitation</strong> or drinking water, exposure to weather hazards without solid shelter, and uncertainty over the legality of the occupied plot, plus a risk to unattended belongings.</p>

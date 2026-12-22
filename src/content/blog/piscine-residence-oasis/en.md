@@ -12,13 +12,13 @@ keywords:
   - residence oasis amenities
   - pool alternative skikda
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "View of Filfila beach near Résidence Oasis, an alternative to a private pool"
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Does Résidence Oasis have a swimming pool?"
     a: "No. The 7 apartments at Résidence Oasis do not include an on-site pool. The residence relies on its location 700 m from the sea in the Jeanne d'Arc district of Filfila rather than on a shared pool, and only one unit, the F2 with a private jacuzzi and sauna, offers an indoor wellness alternative."
   - q: "Why didn't the residence build a pool?"
-    a: "A shared pool requires constant upkeep (water treatment, supervision, off-season closure) and takes up ground space the residence chose to devote instead to free parking and each unit's own outdoor space. Being 700 m on foot from Larbi Ben M'hidi beach, sea bathing remains the option most residents use from June to November."
+    a: "A shared pool requires constant upkeep (water treatment, supervision, off-season closure) and takes up ground space the residence chose to devote instead to free parking and each unit's own outdoor space. Being 700 m on foot from Larbi Ben M'hidi beach, sea bathing remains the option most residents use in summer, when the rescue posts are staffed."
   - q: "What alternative to a pool does the residence offer?"
     a: "Two concrete alternatives exist. The first is the sea itself, 700 m away, with water reaching about 26°C in August. The second is the two-person private jacuzzi in the F2 Suite, available indoors year-round, including outside the swimming season."
   - q: "Does the F2 with jacuzzi replace a pool?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Choosing the seafront over a basin</h3>
 
-<p>A shared pool makes sense in an area far from the coast, where it compensates for the lack of direct access to swimming. At 700 m from the beach, that logic reverses: the sea offers a volume of water, a freshness, and a setting no residence pool can replicate, and it stays free and accessible on foot throughout the swimming season, from June to November.</p>
+<p>A shared pool makes sense in an area far from the coast, where it compensates for the lack of direct access to swimming. At 700 m from the beach, that logic reverses: the sea offers a volume of water, a freshness, and a setting no residence pool can replicate, and it stays free and accessible on foot. The water is pleasant from June to November. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3>Upkeep that would weigh on the rate</h3>
 
@@ -65,7 +65,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Water access</td><td>Sea 700 m away, free</td><td>On-site pool, sometimes billed as an extra</td></tr>
-    <tr><td>Season of use</td><td>June to November (sea)</td><td>Often year-round if covered</td></tr>
+    <tr><td>Season of use</td><td>June to November (sea), supervised in summer only</td><td>Often year-round if covered</td></tr>
     <tr><td>Off-season wellness</td><td>Private jacuzzi (F2 Suite)</td><td>Shared spa, fixed hours</td></tr>
     <tr><td>Equipped kitchen</td><td>Yes, in all 7 units</td><td>Rarely</td></tr>
     <tr><td>Privacy</td><td>Private use of the apartment</td><td>Pool shared with other guests</td></tr>
@@ -126,7 +126,7 @@ faq:
 <h2>Good to know before booking without a pool</h2>
 
 <ul>
-  <li>Plan on sea swimming rather than a pool as the main water activity, especially between June and November</li>
+  <li>Plan on sea swimming rather than a pool as the main water activity, in summer, during rescue post hours</li>
   <li>Book the F2 with jacuzzi if an indoor wellness amenity is a priority, particularly off-season</li>
   <li>Check the sea conditions before heading out: a day with strong wind can be a good reason for a trip to Marina d'Or Water Park or Rusica Park</li>
   <li>Pack sandals or water shoes for the walk to Larbi Ben M'hidi beach</li>
@@ -143,7 +143,7 @@ faq:
 <p class="p2">No. The <strong>7 apartments</strong> at the residence do not include an on-site pool. The residence relies on its location <strong>700 m from the sea</strong> in Filfila rather than a shared pool, and only one unit, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, offers an indoor wellness amenity.</p>
 
 <h3 class="p1">Why didn't the residence build a pool?</h3>
-<p class="p2">A shared pool requires constant upkeep and takes up ground space devoted instead to free parking and each unit's outdoor space. At 700 m on foot from the beach, <strong>sea swimming</strong> remains the option most used from June to November.</p>
+<p class="p2">A shared pool requires constant upkeep and takes up ground space devoted instead to free parking and each unit's outdoor space. At 700 m on foot from the beach, <strong>sea swimming</strong> remains the option most used in summer, when the rescue posts are staffed.</p>
 
 <h3 class="p1">What alternative to a pool does the residence offer?</h3>
 <p class="p2">Two alternatives exist: the sea, <strong>700 m</strong> away, with water reaching about 26°C in August, and the <strong>two-person private jacuzzi</strong> in the F2 Suite, available indoors year-round.</p>

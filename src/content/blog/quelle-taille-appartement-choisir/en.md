@@ -1,7 +1,7 @@
 ---
 title: "What Apartment Size Should You Choose Based on Group Size? 2026 Guide"
 description: "Studio, F2, F2 jacuzzi or F3 in Skikda: real capacity per format, extra-guest rules and tips to size your stay correctly."
-heroAlt: "Comparison of Studio, F2 and F3 apartment formats at Oasis Residence, Filfila, Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "What apartment size should you choose based on the number of travellers?"
     a: "For 1 to 3 people, a studio is enough. For 3 to 4 people (a couple with children, or two friends), a classic F2 or an F2 with jacuzzi works well. Beyond 4 people, up to 6 or 8 with surcharges, an F3 with private terrace is the best-suited format. The simple rule: count the travellers, compare against each format's base capacity, then check whether extra guests are needed."
@@ -53,7 +53,7 @@ faq:
 
 <h2>Deluxe Studio: the format for 1 to 3 travellers</h2>
 
-<p>The <a href="/en/apartments/studio-deluxe-1">furnished studio for two</a> on the ground floor is the residence's most compact format. It suits a couple, a solo traveller or a couple with a young child perfectly. Its 23 m² includes a sleeping area, a living area and a fitted kitchen in a single open space.</p>
+<p>The <a href="/en/apartments/studio-deluxe-1">furnished studio for two</a> on the first floor is the residence's most compact format. It suits a couple, a solo traveller or a couple with a young child perfectly. Its 23 m² includes a sleeping area, a living area and a fitted kitchen in a single open space.</p>
 
 <h3>Why not to exceed 3 people in a studio</h3>
 

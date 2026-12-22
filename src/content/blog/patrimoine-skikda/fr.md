@@ -12,7 +12,7 @@ keywords:
   - centre-ville skikda
   - philippeville patrimoine
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Front de mer et architecture du centre-ville historique de Skikda"
+heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que voir en priorité côté patrimoine à Skikda ?"

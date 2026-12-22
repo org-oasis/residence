@@ -1,14 +1,14 @@
 ---
 title: "Can You Travel to Skikda With a Pet?"
 description: "Travelling with a dog or cat to Skikda: paperwork, transport from Constantine or Annaba, a local vet, and the pet policy to confirm before booking."
-heroAlt: "The Filfila seafront in Skikda province, the area where Résidence Oasis is located"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Can you bring a dog or cat on holiday to Skikda?"
     a: "Yes, it's possible, but it takes some preparation: up-to-date health paperwork, suitable transport from Constantine or Annaba airport, and checking the pet policy of your chosen accommodation in advance. Every rental handles this differently, so contacting the owner directly before booking is the first step."
   - q: "What paperwork is needed to travel with a pet to Algeria?"
     a: "An up-to-date vaccination record, including rabies, and an international health certificate are generally required for a pet to enter Algeria. Exact requirements depend on the airline and the regulations in force at the time of travel, so it's essential to check directly with the carrier and the relevant authorities before booking the flight."
   - q: "How do you transport a pet from the airport to Filfila?"
-    a: "There is no airport in Skikda itself: flights land at Constantine (Mohamed Boudiaf), about 100 km away, or Annaba (Rabah Bitat), about 110 km away. From either airport, the rest of the trip to Filfila is by car, personal or rented, with a suitable travel carrier for the animal's comfort and safety on the road."
+    a: "There is no airport in Skikda itself: flights land at Constantine (Mohamed Boudiaf), about 100 km away, or Annaba (Rabah Bitat), about 100 km away. From either airport, the rest of the trip to Filfila is by car, personal or rented, with a suitable travel carrier for the animal's comfort and safety on the road."
   - q: "Does Résidence Oasis accept pets?"
     a: "The pet policy can vary by period and by unit. The most reliable approach is to ask directly via WhatsApp before booking, specifying the type of animal, its size and the length of the stay, to get a clear answer suited to your situation."
   - q: "Is there a vet in Skikda if needed?"
@@ -35,7 +35,7 @@ faq:
 
 <h2>The actual trip from the airport to Filfila</h2>
 
-<p>There is no airport in Skikda itself. Flights to the region land either at <strong>Constantine airport</strong> (Mohamed Boudiaf), about 100 km from Filfila, or at <strong>Annaba airport</strong> (Rabah Bitat), about 110 km away. The choice between the two mostly depends on which flights are available when booking.</p>
+<p>There is no airport in Skikda itself. Flights to the region land either at <strong>Constantine airport</strong> (Mohamed Boudiaf), about 100 km from Filfila, or at <strong>Annaba airport</strong> (Rabah Bitat), about 100 km away. The choice between the two mostly depends on which flights are available when booking.</p>
 
 <h3>From the airport to the residence, by car</h3>
 
@@ -67,7 +67,7 @@ faq:
 
 <h2>Enjoying beaches and local activities with a pet</h2>
 
-<p>The province's supervised beaches, active during the June-to-November swimming season, apply rules designed primarily for human swimming in high season. Pet access is rarely organised or supervised there, which calls for caution rather than improvisation.</p>
+<p>The province's supervised beaches, whose rescue posts were staffed from 17 June to 30 September in 2023, apply rules designed primarily for human swimming in high season. Pet access is rarely organised or supervised there, which calls for caution rather than improvisation.</p>
 
 <h3>Adapting outing times</h3>
 
@@ -92,7 +92,7 @@ faq:
 <ul>
   <li>Booking accommodation before confirming the pet policy, risking having to reorganise everything at the last minute</li>
   <li>Underestimating the administrative timeline for health paperwork, particularly the rabies vaccination</li>
-  <li>Overlooking the actual length of the road trip from Constantine or Annaba airport, about 100 to 110 km</li>
+  <li>Overlooking the actual length of the road trip from Constantine or Annaba airport, about 100 km</li>
   <li>Not identifying a local vet before actually needing one</li>
   <li>Exposing the animal to the hottest hours of the day during the June-to-November swimming season</li>
 </ul>
@@ -110,7 +110,7 @@ faq:
 <p class="p2">An up-to-date vaccination record, including <strong>rabies</strong>, and an international health certificate are generally required. Exact requirements depend on the airline: check directly with the carrier before booking.</p>
 
 <h3 class="p1">How do you transport a pet from the airport to Filfila?</h3>
-<p class="p2">There is no airport in Skikda itself. Flights land at <strong>Constantine (~100 km)</strong> or <strong>Annaba (~110 km)</strong>. From either, the rest of the trip is by car with a suitable travel carrier.</p>
+<p class="p2">There is no airport in Skikda itself. Flights land at <strong>Constantine (~100 km)</strong> or <strong>Annaba (~100 km)</strong>. From either, the rest of the trip is by car with a suitable travel carrier.</p>
 
 <h3 class="p1">Does Résidence Oasis accept pets?</h3>
 <p class="p2">The policy can vary by period and unit. The most reliable approach is to ask directly via <strong>WhatsApp</strong> before booking, specifying the type of animal, its size and the length of stay.</p>

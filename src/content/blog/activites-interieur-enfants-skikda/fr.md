@@ -12,7 +12,7 @@ keywords:
   - équipements famille filfila
   - garde enfants skikda
 heroImage: "/assets/6-F2/01.avif"
-heroAlt: "Séjour d'un appartement F2 de la Résidence Oasis à Filfila, adapté à une soirée en famille avec des enfants"
+heroAlt: "Cuisine et séjour d'un F2 de la Résidence Oasis à Filfila"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quelles activités d'intérieur prévoir avec des enfants à la Résidence Oasis ?"

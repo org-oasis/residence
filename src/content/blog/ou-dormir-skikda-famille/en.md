@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay in Skikda with a Family? 2026 Guide"
 description: "Where to stay in Skikda with family: neighborhoods, apartment sizes, kid-friendly amenities and beach distance. Full 2026 guide."
-heroAlt: "F3 with private terrace suited to families at Oasis Residence, Filfila, Skikda wilaya"
+heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 faq:
   - q: "Where should families stay in Skikda?"
     a: "Filfila is the most relevant choice for a family: a quiet residential area 700 m from the sea, away from downtown traffic, with recent serviced residences offering 2- to 3-room apartments. Central Skikda and Stora suit a trip without children better, livelier but noisier in the evening."
@@ -93,7 +93,7 @@ faq:
 
 <h3>Child-friendly beaches in the area</h3>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc), 700 m from Oasis Residence, is known for its fine sand and relatively calm waters in season, a reassuring profile for children's swimming. Grande Plage and Les Calatines round out the offer to vary outings over a week-long stay.</p>
+<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc), 700 m from Oasis Residence, is known for its fine sand and relatively calm waters in season, a reassuring profile for children's swimming. To vary outings over a week-long stay, Grande Plage is in Aïn Zouit, west of Stora, about 33 km away by car (40 to 45 minutes).</p>
 
 <h2>How to book family accommodation in Skikda</h2>
 

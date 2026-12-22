@@ -12,7 +12,7 @@ keywords:
   - ramadan skikda
   - réserver skikda vacances
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Rue animée à Skikda un jour de fête nationale ou religieuse, ambiance festive près de Filfila"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les principaux jours fériés à connaître avant de venir à Skikda ?"

@@ -12,7 +12,7 @@ keywords:
   - appartement tout inclus filfila
   - inventaire location skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Salon meublé et équipé d'un appartement de la Résidence Oasis à Filfila, Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels équipements sont fournis dans les appartements à Skikda ?"

@@ -1,8 +1,8 @@
 ---
 title: "Quels fruits et agrumes locaux déguster à Filfila ?"
-description: "Agrumes d'hiver, fruits d'été et marchés de Filfila et Skikda : calendrier des fruits locaux, où les acheter et comment les intégrer au séjour."
+description: "Agrumes d'hiver, fruits d'été, commerces de Filfila et marché de Skikda : calendrier des fruits locaux, où les acheter et comment les intégrer au séjour."
 datePublished: "2026-10-21"
-dateModified: "2026-10-21"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - marché fruits filfila
   - produits frais skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Étal de fruits frais et agrumes typique d'un marché de la région de Skikda"
+heroAlt: "Parc aquatique vu du ciel, avec ses bassins et ses toboggans, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels fruits locaux peut-on déguster à Filfila ?"
@@ -70,7 +70,7 @@ faq:
   <tbody>
     <tr><td>Commerces de proximité, Jeanne d'Arc</td><td>À pied</td><td>Rapidité, petites quantités</td></tr>
     <tr><td>Marché traditionnel, centre-ville Skikda</td><td>~20 km</td><td>Choix large, meilleurs prix en gros</td></tr>
-    <tr><td>Port de Stora (pour le poisson)</td><td>~20 min en voiture</td><td>Produit de la mer du jour</td></tr>
+    <tr><td>Port de Stora (pour le poisson)</td><td>~30 min en voiture</td><td>Produit de la mer du jour</td></tr>
   </tbody>
 </table>
 

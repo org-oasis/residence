@@ -1,7 +1,7 @@
 ---
 title: "Are There Events or Festivals in Skikda in Summer? 2026 Guide"
 description: "Events and summer life in Skikda: local celebrations, concerts, shows and the best ways to stay informed while you're there."
-heroAlt: "Summer evening atmosphere along Skikda's seafront"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Are there events or festivals in Skikda in summer?"
     a: "Yes, Skikda has a genuine summer buzz, though it doesn't revolve around one single, internationally famous festival. Summer brings local celebrations, open-air entertainment, occasional evenings organised by some hotels and resorts, plus the celebrations tied to national dates that fall in July. Festive life is spread out rather than concentrated on a single event."

@@ -2,7 +2,7 @@
 title: "Le prix d'une nuit change-t-il selon la saison à Oasis ?"
 description: "À Résidence Oasis, le tarif nocturne varie selon la saison : juillet-août concentre la demande, le reste de l'année applique le tarif de base indiqué en ligne."
 datePublished: "2026-10-19"
-dateModified: "2026-10-19"
+dateModified: "2026-12-22"
 cluster: "tarifs"
 funnel: "BOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - variation prix location skikda
   - tarif nuit appartement skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Vue extérieure de la Résidence Oasis à Filfila, logements disponibles toute l'année à des tarifs variables selon la saison"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Le prix d'une nuit à Résidence Oasis change-t-il selon la saison ?"
@@ -79,7 +79,7 @@ faq:
 
 <h3>Choisir des dates hors juillet-août</h3>
 
-<p>Décaler son séjour vers la fin du printemps, vers septembre ou vers l'automne permet de profiter d'un tarif nettement plus accessible tout en gardant un climat agréable. La mer reste baignable jusqu'en novembre, ce qui laisse une large fenêtre pour sortir du pic estival sans renoncer à la plage.</p>
+<p>Décaler son séjour vers la fin du printemps, vers septembre ou vers l'automne permet de profiter d'un tarif nettement plus accessible tout en gardant un climat agréable. L'eau reste agréable jusqu'en novembre, ce qui laisse une large fenêtre pour sortir du pic estival sans renoncer à la plage. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h3>Réserver 7 nuits ou plus pour la remise automatique</h3>
 

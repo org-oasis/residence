@@ -12,19 +12,19 @@ keywords:
   - pregnant holiday algeria
   - pregnancy trip skikda
 heroImage: "/assets/2-F2/01.avif"
-heroAlt: "Quiet, air-conditioned apartment suited to a mother-to-be's stay at Résidence Oasis, Filfila, Skikda"
+heroAlt: "Living room with fitted kitchen in an F2 at Résidence Oasis in Filfila"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you travel while pregnant to Skikda?"
     a: "Yes, for most uncomplicated pregnancies, a stay in Skikda remains quite feasible, especially during the second trimester, generally considered the most comfortable time to travel. The destination offers quiet, air-conditioned accommodation, an equipped kitchen in every apartment for preparing suitable meals, and pharmacies in Filfila and downtown. A medical check-up before departure is recommended, whatever the destination."
   - q: "Which apartment format should you choose when pregnant in Skikda?"
-    a: "A classic F2, with a capacity of 4 people, suits a couple well, with enough space to rest without feeling cramped. For more comfort, especially in the third trimester, a F3 with private terrace, up to 8 people, provides an outdoor space to sit in the shade without leaving the apartment. A ground-floor unit also limits daily stairs."
+    a: "A classic F2, with a capacity of 4 people, suits a couple well, with enough space to rest without feeling cramped. For more comfort, especially in the third trimester, a F3 with private terrace, up to 8 people, provides an outdoor space to sit in the shade without leaving the apartment. Mind the stairs: no unit is on the ground floor, the classic F2 is on the first floor and the F3 on the third."
   - q: "Is there a pharmacy nearby in case of need?"
     a: "Filfila and downtown Skikda have pharmacies, though permanent access to a specific one cannot be guaranteed in advance. It is recommended to locate the nearest pharmacy to the apartment upon arrival and to travel with pregnancy follow-up documents and emergency contact details, in addition to a basic first-aid kit."
   - q: "Can you cook easily to follow a diet suited to pregnancy?"
     a: "Yes. Every apartment at Résidence Oasis has an equipped kitchen with a stove, oven and refrigerator, allowing home-cooked meals from fresh, locally bought produce, notably fish and seasonal vegetables. This is a clear advantage over a hotel room for precisely controlling one's diet during pregnancy."
   - q: "Should certain activities be avoided in Skikda while pregnant?"
-    a: "Calm activities such as walking along the seafront, gentle swimming in season (June to November) or exploring local heritage generally remain compatible with an uncomplicated pregnancy. Physically demanding activities, such as scuba diving, long hikes under full sun or thrill-seeking boat trips, should be discussed with your doctor beforehand rather than improvised on the spot."
+    a: "Calm activities such as walking along the seafront, gentle swimming in summer, near a rescue post, or exploring local heritage generally remain compatible with an uncomplicated pregnancy. Physically demanding activities, such as scuba diving, long hikes under full sun or thrill-seeking boat trips, should be discussed with your doctor beforehand rather than improvised on the spot."
   - q: "What documents or precautions should you prepare before travelling pregnant to Algeria?"
     a: "Beyond the usual stay documents, it is advisable to bring your pregnancy medical file, travel insurance covering pregnancy-related care, and a written medical clearance for travel if the trimester or health condition warrants it. Each airline applies its own rules depending on how far along the pregnancy is: check them before booking the trip to Constantine or Annaba, the airports closest to Skikda."
 ---
@@ -43,7 +43,7 @@ faq:
 
 <h3>What to check before booking your trip</h3>
 
-<p>The journey to Skikda usually goes through Constantine airport (Mohamed Boudiaf), about 100 km away, or Annaba airport (Rabah Bitat), about 110 km away, as no airport exists directly in Skikda. Each airline applies its own boarding rules depending on how far along the pregnancy is, sometimes requiring a medical certificate past a certain date. Checking these conditions before booking the ticket avoids any unpleasant surprise at check-in.</p>
+<p>The journey to Skikda usually goes through Constantine airport (Mohamed Boudiaf), about 100 km away, or Annaba airport (Rabah Bitat), about 100 km away, as no airport exists directly in Skikda. Each airline applies its own boarding rules depending on how far along the pregnancy is, sometimes requiring a medical certificate past a certain date. Checking these conditions before booking the ticket avoids any unpleasant surprise at check-in.</p>
 
 <h2>Which accommodation to choose for a pregnant stay in Filfila</h2>
 
@@ -61,9 +61,9 @@ faq:
   </tbody>
 </table>
 
-<h3>Ground floor or upper floor: which to favour</h3>
+<h3>Which floor to choose during pregnancy</h3>
 
-<p>Limiting daily stairs makes a noticeable difference, especially in the third trimester. A <a href="/en/blog/appartement-rez-de-chaussee-skikda">ground-floor apartment</a> avoids repeated climbs with grocery bags or after a beach outing, a detail that matters more during pregnancy than usual.</p>
+<p>Limiting daily stairs makes a noticeable difference, especially in the third trimester. The residence has no <a href="/en/blog/appartement-rez-de-chaussee-skikda">ground-floor apartment</a> and no lift, but the staircase has a handrail: the studio, the classic F2 and the F2 with jacuzzi are on the first floor, the F3 on the third. A first-floor unit means less climbing with grocery bags or after a beach outing. If your doctor advises against stairs, it is better to choose another place to stay.</p>
 
 <h3>F2 or F3 depending on the stay's setup</h3>
 
@@ -79,7 +79,7 @@ faq:
 
 <h3>Sourcing fresh produce</h3>
 
-<p>Filfila and its surroundings offer access to fresh produce, notably fish and seasonal vegetables, detailed in the article on the <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a>. Favouring well-cooked food and rigorous food hygiene remains a sensible precaution during pregnancy, as on any trip.</p>
+<p>Filfila's neighbourhood shops sell everyday fruit and vegetables, and the market in central Skikda, about 20 km away, offers more choice: see the article on <a href="/en/blog/marche-filfila-produits-frais">fresh produce in Filfila</a>. Favouring well-cooked food and rigorous food hygiene remains a sensible precaution during pregnancy, as on any trip.</p>
 
 <h2>Health and safety during the stay</h2>
 
@@ -101,7 +101,7 @@ faq:
 
 <ul>
   <li>Walking along Larbi Ben M'hidi beach, nearly 7 km long</li>
-  <li>Gentle swimming in season, from June to November, without pushing into sporty swimming</li>
+  <li>Gentle swimming in summer, near a rescue post and during its hours (in 2023, from 17 June to 30 September, 9 am to 7 pm), without pushing into sporty swimming</li>
   <li>Exploring local heritage and Skikda's traditional markets, at a relaxed pace</li>
   <li>Dining out or on the apartment's terrace, favouring well-cooked food</li>
 </ul>
@@ -150,7 +150,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Travelling while pregnant to Skikda remains feasible for most uncomplicated pregnancies, provided you consult your doctor before departure and choose suitable accommodation: quiet, air-conditioned, with an equipped kitchen and ideally on the ground floor. Filfila offers a restful setting, with pharmacies nearby and calm activities compatible with pregnancy. To plan the rest of the stay, the <a href="/en/blog/skikda-famille-enfants">page on Skikda with family</a>, the <a href="/en/blog/location-bebe-skikda">page on baby-friendly services</a> and <a href="/en/blog">more tips on the blog</a> usefully round out the preparation.</p>
+<p>Travelling while pregnant to Skikda remains feasible for most uncomplicated pregnancies, provided you consult your doctor before departure and choose suitable accommodation: quiet, air-conditioned, with an equipped kitchen and as few floors as possible to climb. Filfila offers a restful setting, with pharmacies nearby and calm activities compatible with pregnancy. To plan the rest of the stay, the <a href="/en/blog/skikda-famille-enfants">page on Skikda with family</a>, the <a href="/en/blog/location-bebe-skikda">page on baby-friendly services</a> and <a href="/en/blog">more tips on the blog</a> usefully round out the preparation.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -158,7 +158,7 @@ faq:
 <p class="p2">Yes, for most uncomplicated pregnancies, especially during the <strong>second trimester</strong>. The destination offers quiet, air-conditioned accommodation, an equipped kitchen and nearby pharmacies. A medical check-up before departure is recommended.</p>
 
 <h3 class="p1">Which apartment format should you choose when pregnant in Skikda?</h3>
-<p class="p2">A <strong>classic F2 (4 people)</strong> suits a couple. For more comfort, a <a href="/en/apartments/f3-terrasse-7">F3 with private terrace (up to 8 people)</a> offers a shaded outdoor space. A ground-floor unit limits daily stairs.</p>
+<p class="p2">A <strong>classic F2 (4 people)</strong> suits a couple. For more comfort, a <a href="/en/apartments/f3-terrasse-7">F3 with private terrace (up to 8 people)</a> offers a shaded outdoor space. No unit is on the ground floor: the classic F2 is on the first floor and the F3 on the third, by the stairs.</p>
 
 <h3 class="p1">Is there a pharmacy nearby in case of need?</h3>
 <p class="p2">Filfila and downtown Skikda have pharmacies. See the page on the <a href="/en/blog/pharmacie-garde-filfila">on-duty pharmacy in Filfila</a> for access outside usual hours.</p>
@@ -167,7 +167,7 @@ faq:
 <p class="p2">Yes. Every apartment has an <strong>equipped kitchen</strong> (stove, oven, refrigerator), allowing home-cooked meals from fresh local produce, notably fish and seasonal vegetables.</p>
 
 <h3 class="p1">Should certain activities be avoided in Skikda while pregnant?</h3>
-<p class="p2">Calm activities (walking, gentle swimming from June to November, exploring heritage) generally remain compatible. <strong>Scuba diving</strong>, long hikes under full sun and thrill-seeking boat trips should be discussed with your doctor first.</p>
+<p class="p2">Calm activities (walking, gentle swimming in summer near a rescue post, exploring heritage) generally remain compatible. <strong>Scuba diving</strong>, long hikes under full sun and thrill-seeking boat trips should be discussed with your doctor first.</p>
 
 <h3 class="p1">What documents or precautions should you prepare before travelling pregnant to Algeria?</h3>
 <p class="p2">Pregnancy medical file, <strong>travel insurance</strong> covering pregnancy-related care, and written medical clearance if the trimester requires it. Check the airline's rules before booking the trip to Constantine or Annaba, the airports closest to Skikda.</p>

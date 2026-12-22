@@ -12,7 +12,7 @@ keywords:
   - raquettes plage skikda
   - activités groupe plage filfila
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Étendue de sable de la plage Larbi Ben M'hidi à Filfila, propice aux jeux de plage en groupe"
+heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où jouer au beach-volley à Filfila ?"

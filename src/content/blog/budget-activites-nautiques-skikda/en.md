@@ -1,7 +1,7 @@
 ---
 title: "How much does a water activity cost in Skikda?"
 description: "Kayak, paddleboard, boat excursions, diving: how pricing works for water activities around Filfila and Skikda, and how to budget your stay."
-heroAlt: "Water activities and water sports along the Filfila coast, Skikda wilaya"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "How much does a kayak or paddleboard session cost in Filfila?"
     a: "There is no single official price list: rentals are generally by the hour, directly from operators present on the beach in season, with a rate that varies by duration, equipment and time of year. July and August see the highest demand and therefore higher rates than June or September."

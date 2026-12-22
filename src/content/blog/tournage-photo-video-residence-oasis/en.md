@@ -1,7 +1,7 @@
 ---
 title: "Renting Oasis Residence for a Photo or Video Shoot?"
 description: "Photo or video shoot in Filfila: settings available across the 7 units of Oasis Residence, a 132 m² terrace, light and practical conditions."
-heroAlt: "Private jacuzzi of the F2 Suite at Oasis Residence in Filfila, a possible setting for a photo or video shoot"
+heroAlt: "Fitted kitchen of F2 no. 3 at Résidence Oasis in Filfila, with washing machine and oven"
 faq:
   - q: "Can an apartment at Oasis Residence be rented for a photo shoot?"
     a: "Yes, the 7 units can be booked like any stay, including for a mainly photo- or video-focused use, subject to prior agreement with the residence on the date and the unit wanted. The F3 with its 132 m² private terrace and the F2 with jacuzzi and sauna are the two most requested settings for this type of shoot."

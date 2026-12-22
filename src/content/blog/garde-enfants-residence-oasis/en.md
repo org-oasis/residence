@@ -1,12 +1,12 @@
 ---
 title: "How to Arrange Childcare While Staying in Filfila?"
 description: "No babysitting service at Oasis Residence: which apartment to pick, baby gear and practical solutions for a family stay in Filfila."
-heroAlt: "Family apartment at Oasis Residence in Filfila, suited to a stay with young children"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Is there a childcare service at Oasis Residence?"
     a: "No, the residence does not offer a formal babysitting service on site. However, several practical solutions make it possible to organise a stress-free family stay: choosing the right apartment, renting baby gear on request, and booking several units for the extended family."
   - q: "Which apartment is best for easily supervising young children?"
-    a: "The F3 with private terrace offers the most space for keeping an eye on young children, with a spacious living area and a private outdoor space. To avoid stairs with a stroller or a toddler learning to walk, the Studio Deluxe or the ground/first-floor F2 units remain the most practical options."
+    a: "The F3 with private terrace offers the most space for keeping an eye on young children, with a spacious living area and a private outdoor space. No unit is step-free: with a stroller or a toddler learning to walk, the Studio Deluxe or the first-floor F2 units limit the climb to a single floor."
   - q: "Can baby gear be rented during the stay?"
     a: "The availability of baby gear (travel cot, high chair) must be flagged in advance and checked per apartment, as it is not provided as standard in every unit. The fully fitted kitchen, however, allows preparing bottles and meals with no extra equipment needed."
   - q: "Are the Filfila beaches safe for young children?"
@@ -33,11 +33,11 @@ faq:
 
 <h3>The F3 with terrace for families with several children</h3>
 
-<p>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> accommodates up to 8 people at base capacity, making it the format best suited to a large family or several young children. The private terrace offers a secure outdoor space, with no direct overlook from neighbours, where children can play under supervision without leaving the unit.</p>
+<p>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> accommodates up to 8 people at base capacity, making it the format best suited to a large family or several young children. The private terrace offers an outdoor space with no direct overlook from neighbours. It is on the 3rd floor, surrounded by a wall of normal height: children play there with an adult beside them, never alone.</p>
 
-<h3>Ground floor and first level to avoid stairs</h3>
+<h3>The first floor to limit the stairs</h3>
 
-<p>With a stroller or a toddler just learning to walk, climbing several floors on every outing quickly becomes a hassle. The Studio Deluxe and the first-level F2 units limit this inconvenience. The dedicated guide on the <a href="/en/blog/appartement-rez-de-chaussee-skikda">stair-free apartment in Skikda</a> details exactly which units in the residence sit on the ground floor or first level.</p>
+<p>With a stroller or a toddler just learning to walk, climbing several floors on every outing quickly becomes a hassle. The residence has no ground-floor unit. The Studio Deluxe and the first-floor F2 units limit the climb to a single floor. A guide shows <a href="/en/blog/appartement-rez-de-chaussee-skikda">which floor each apartment in the residence is on</a>.</p>
 
 <h3>The jacuzzi F2, best kept for slightly older children</h3>
 
@@ -83,7 +83,7 @@ faq:
 
 <h2>Booking a family stay at Oasis Residence</h2>
 
-<p>Booking is done directly via WhatsApp, specifying the dates, the number of children and any baby gear needs. A one-night deposit via bank transfer confirms the booking, with the balance settled on arrival in dinars or euros, with no deposit required. The base rate for the F3 starts at €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DA per night off-season, with a 10% discount from 7 nights, which remains relevant for an extended family stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover the full range of group sizes.</p>
+<p>Booking is done directly via WhatsApp, specifying the dates, the number of children and any baby gear needs. A one-night deposit via CCP transfer confirms the booking, with the balance settled on arrival in dinars or euros, with no deposit required. The base rate for the F3 starts at €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DA per night off-season, with a 10% discount from 7 nights, which remains relevant for an extended family stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover the full range of group sizes.</p>
 
 <h2>Conclusion</h2>
 
@@ -95,7 +95,7 @@ faq:
 <p class="p2">No, the residence does not offer a formal <strong>babysitting</strong> service on site. Several practical solutions still make it possible to organise a stress-free family stay: choosing the apartment, baby gear on request, and booking several units.</p>
 
 <h3 class="p1">Which apartment is best for easily supervising young children?</h3>
-<p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the most space for keeping an eye on young children. To avoid stairs, the <strong>Studio Deluxe or first-level F2 units</strong> remain the most practical options.</p>
+<p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the most space for keeping an eye on young children. No unit is step-free: the <strong>Studio Deluxe or first-floor F2 units</strong> limit the climb to a single floor.</p>
 
 <h3 class="p1">Can baby gear be rented during the stay?</h3>
 <p class="p2">The availability of <strong>baby gear</strong> (travel cot, high chair) must be flagged in advance. See the guide on <a href="/en/blog/location-bebe-skikda">renting baby gear in Skikda</a> for details.</p>

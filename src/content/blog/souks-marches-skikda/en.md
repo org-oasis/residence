@@ -12,7 +12,7 @@ keywords:
   - skikda crafts
   - visit skikda market
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Colorful stall at a traditional Algerian market, typical scene from downtown Skikda"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Which traditional markets to visit in Skikda?"
@@ -94,7 +94,7 @@ faq:
 
 <h2>Organizing a market outing from Filfila</h2>
 
-<p>From the Jeanne d'Arc neighborhood, downtown Skikda is about twenty minutes away by car or taxi, along a road that partly follows the coastline. Once parked at the edge of downtown, the market and surrounding commercial streets are easy to explore on foot, without needing the car between each stop.</p>
+<p>From the Jeanne d'Arc neighborhood, downtown Skikda is about 25 minutes away by car or taxi, along a road that partly follows the coastline. Once parked at the edge of downtown, the market and surrounding commercial streets are easy to explore on foot, without needing the car between each stop.</p>
 
 <h3>Combining market, heritage and port in a half-day</h3>
 
@@ -114,7 +114,7 @@ faq:
 
 <p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from downtown Skikda, a practical base for a half-day market outing without giving up the rest of a beach stay. <a href="/en/apartments">Our beachfront apartments</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> gives a preview of the setting, between beach and cultural outings.</p>
 
-<p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance paid on arrival in dinars or euros, with no security deposit required. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
+<p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no security deposit required. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 
 <h2>Conclusion</h2>
 

@@ -1,29 +1,29 @@
 ---
 title: "What happens with a late arrival at Résidence Oasis?"
 description: "Night flight via Constantine or Annaba: 24/7 reception, the drive to Filfila, key handover and practical tips for a late check-in."
-heroAlt: "Late-night welcome at Résidence Oasis in Filfila after a night flight to Constantine or Annaba"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Can you arrive late at night at Résidence Oasis after a night flight?"
     a: "Yes. Reception operates 24/7, which naturally covers late arrivals linked to a flight landing in the evening at Constantine or Annaba. Just send the estimated arrival time via WhatsApp so the key handover can be organised without unnecessary waiting on site."
   - q: "Should you tell the residence your exact arrival time?"
     a: "It's strongly recommended, especially for an arrival after 10pm or 11pm. A WhatsApp message with the expected landing time and estimated drive time from the airport is enough. It lets the team adjust the welcome and avoids any misunderstanding about the key handover slot."
   - q: "What route should be planned from Constantine or Annaba airport for a night arrival?"
-    a: "No airport serves Skikda directly: flights go through Mohamed-Boudiaf airport in Constantine, about 100 km away, or Rabah-Bitat airport in Annaba, about 110 km away. At night, the drive to Filfila generally takes a little longer than during the day due to more cautious driving on unfamiliar roads."
+    a: "No airport serves Skikda directly: flights go through Mohamed-Boudiaf airport in Constantine, about 100 km away, or Rabah-Bitat airport in Annaba, about 100 km away. At night, the drive to Filfila generally takes a little longer than during the day due to more cautious driving on unfamiliar roads."
   - q: "What if the flight is delayed or brought forward?"
     a: "Just send a new WhatsApp message as soon as the schedule change is known. Since reception is available 24/7, a flight delay doesn't jeopardise arrival the same day, as long as the team is informed so the key handover time can be adjusted."
   - q: "Can the balance of the stay be paid at night on arrival?"
-    a: "Yes. The balance is settled on arrival, in dinars or euros, whatever the time. Only the one-night deposit, paid in advance by bank transfer, must be settled before the stay to confirm the booking. No deposit is required, day or night."
+    a: "Yes. The balance is settled on arrival, in dinars or euros, whatever the time. Only the one-night deposit, paid in advance by CCP transfer, must be settled before the stay to confirm the booking. No deposit is required, day or night."
   - q: "Is there a surcharge for a late arrival at Résidence Oasis?"
     a: "No, no surcharge applies for an evening or night arrival. The rate stays the one for the chosen unit, {{TIER_STUDIO_DZD}} DA a night for a studio for example. A stay of 7 nights or more also benefits from a 10% discount from 7 nights onward, regardless of arrival time."
 ---
 
-<p>A <strong>late arrival at Résidence Oasis</strong> is handled as a matter of course: reception operates 24/7, covering flights that land in the evening at Constantine (about 100 km away) or Annaba (about 110 km away), the two airports closest to Skikda. Just send the estimated arrival time via WhatsApp so the key handover can be organised without waiting on site, day or night.</p>
+<p>A <strong>late arrival at Résidence Oasis</strong> is handled as a matter of course: reception operates 24/7, covering flights that land in the evening at Constantine (about 100 km away) or Annaba (about 100 km away), the two airports closest to Skikda. Just send the estimated arrival time via WhatsApp so the key handover can be organised without waiting on site, day or night.</p>
 
 <p>For a traveller planning a stay in Filfila from abroad or another wilaya, the question of a late arrival comes up often: international flights or domestic connections frequently land in the late afternoon or evening, far from Skikda itself. This article details how a night check-in actually works at the residence, the drive to plan from the two reference airports, and the right habits so that first evening goes smoothly.</p>
 
 <h2>Why late arrivals are so common for a stay in Skikda</h2>
 
-<p>There is no airport in Skikda itself. Any traveller reaching the wilaya by plane necessarily transits through one of the two neighbouring airports: Mohamed-Boudiaf in Constantine, about 100 km away, or Rabah-Bitat in Annaba, about 110 km away. Both airports receive flights from several French and European cities, but landing times often fall in the late afternoon or evening, which mechanically pushes the final arrival at Filfila to after nightfall once the drive is done.</p>
+<p>There is no airport in Skikda itself. Any traveller reaching the wilaya by plane necessarily transits through one of the two neighbouring airports: Mohamed-Boudiaf in Constantine, about 100 km away, or Rabah-Bitat in Annaba, about 100 km away. Both airports receive flights from several French and European cities, but landing times often fall in the late afternoon or evening, which mechanically pushes the final arrival at Filfila to after nightfall once the drive is done.</p>
 
 <h3>A logical gap between flight time and arrival on site</h3>
 
@@ -43,7 +43,7 @@ faq:
 
 <h2>The night drive from Constantine or Annaba to Filfila</h2>
 
-<p>The choice of arrival airport directly affects the length of the final drive. From Constantine, about 100 km separate the airport from Skikda; from Annaba, the distance is around 110 km. In both cases, the route ends by crossing Skikda town, about 20 km from Filfila, before reaching the Jeanne d'Arc district where the residence is located, 700 m from the sea.</p>
+<p>The choice of arrival airport directly affects the length of the final drive. From Constantine, about 100 km separate the airport from Filfila; from Annaba, the distance is also around 100 km. In both cases, allow about 1 h 30 on the road, without crossing Skikda town: it is about 20 km from Filfila and the route stays clear of it. The residence is in the Jeanne d'Arc district, 700 m from the sea.</p>
 
 <table>
   <thead>
@@ -51,13 +51,13 @@ faq:
   </thead>
   <tbody>
     <tr><td>Constantine (Mohamed-Boudiaf)</td><td>~100 km</td><td>Most common route to reach Skikda</td></tr>
-    <tr><td>Annaba (Rabah-Bitat)</td><td>~110 km</td><td>Alternative depending on available flights</td></tr>
+    <tr><td>Annaba (Rabah-Bitat)</td><td>~100 km</td><td>Alternative depending on available flights</td></tr>
   </tbody>
 </table>
 
 <h3>Rental car or night taxi</h3>
 
-<p>At night, driving a rental car requires more caution than during the day, particularly on the less-lit stretches between the airport and Skikda town. A taxi or a transfer arranged in advance remains a comfortable option for a traveller who would rather not drive after a flight, especially when arriving alone or with young children.</p>
+<p>At night, driving a rental car requires more caution than during the day, particularly on the less-lit stretches between the airport and Filfila. A taxi or a transfer arranged in advance remains a comfortable option for a traveller who would rather not drive after a flight, especially when arriving alone or with young children.</p>
 
 <h2>Late check-in: what to plan before leaving</h2>
 
@@ -119,13 +119,13 @@ faq:
 <p class="p2">Strongly recommended, especially after 10pm or 11pm. A <strong>WhatsApp</strong> message with the expected landing time lets the team adjust the welcome without any misunderstanding about the key handover slot.</p>
 
 <h3 class="p1">What route should be planned from Constantine or Annaba airport for a night arrival?</h3>
-<p class="p2">No airport serves Skikda directly: flights go through <strong>Constantine (~100 km)</strong> or <strong>Annaba (~110 km)</strong>. At night, the drive to Filfila requires more cautious driving on less-lit roads.</p>
+<p class="p2">No airport serves Skikda directly: flights go through <strong>Constantine (~100 km)</strong> or <strong>Annaba (~100 km)</strong>. At night, the drive to Filfila requires more cautious driving on less-lit roads.</p>
 
 <h3 class="p1">What if the flight is delayed or brought forward?</h3>
 <p class="p2">Just send a new WhatsApp message as soon as the change is known. <strong>24/7 reception</strong> allows the key handover time to be adjusted with no fee or penalty.</p>
 
 <h3 class="p1">Can the balance of the stay be paid at night on arrival?</h3>
-<p class="p2">Yes, at any hour, in dinars or euros. Only the <strong>one-night deposit</strong>, paid in advance by bank transfer, must be settled before the stay. No deposit is required.</p>
+<p class="p2">Yes, at any hour, in dinars or euros. Only the <strong>one-night deposit</strong>, paid in advance by CCP transfer, must be settled before the stay. No deposit is required.</p>
 
 <h3 class="p1">Is there a surcharge for a late arrival at Résidence Oasis?</h3>
 <p class="p2">No surcharge at all. The rate stays the one for the chosen unit, from <strong>{{TIER_STUDIO_DZD}} DA</strong> a night for a studio, with a 10% discount from 7 nights onward, whatever the arrival time.</p>

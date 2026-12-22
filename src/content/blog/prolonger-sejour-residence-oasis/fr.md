@@ -12,7 +12,7 @@ keywords:
   - rester plus longtemps filfila
   - disponibilité appartement skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Séjour prolongé dans un appartement de la Résidence Oasis à Filfila, wilaya de Skikda, à 700 m de la mer"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on prolonger son séjour à la Résidence Oasis une fois sur place ?"

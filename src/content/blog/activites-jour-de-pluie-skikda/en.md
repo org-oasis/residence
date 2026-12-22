@@ -12,7 +12,7 @@ keywords:
   - visit skikda winter
   - indoor outing skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "A street in downtown Skikda under an overcast sky"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What to do in Skikda on a rainy day?"

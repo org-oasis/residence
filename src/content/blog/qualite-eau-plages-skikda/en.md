@@ -12,7 +12,7 @@ keywords:
   - clean sea skikda
   - filfila beach clear water
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Clear water and rocky coastline typical of the Filfila swimming area near Skikda"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Is the water quality at Skikda's beaches good for swimming?"
@@ -20,7 +20,7 @@ faq:
   - q: "Is there an official water-quality bulletin in Skikda?"
     a: "There is no daily public bulletin easily accessible to visitors, unlike some European beach resorts that display a quality flag. Without signage visible everywhere, direct observation of the water before swimming remains the most reliable approach, alongside information shared locally."
   - q: "Which beaches around Skikda have the clearest water?"
-    a: "The fine-sand beaches of Filfila, including Larbi Ben M'hidi (formerly Jeanne d'Arc) and Grande Plage, generally have clearer water than the areas close to the Stora harbour or Skikda's city centre, where port and urban activity affect turbidity more."
+    a: "The fine-sand beaches of Filfila, including Larbi Ben M'hidi (formerly Jeanne d'Arc), generally have clearer water than the areas close to the Stora harbour or Skikda's city centre, where port and urban activity affect turbidity more. At Larbi Ben M'hidi, stay away from the waste-water outlet: in 2023 swimming was banned within 150 m of it."
   - q: "Does wind affect water clarity in Filfila?"
     a: "Yes, noticeably. A spell of strong wind stirs up sand and coastal sediment, clouding the water temporarily for several hours or even a day or two. A calm sea after several windless days almost always brings the season's best visibility."
   - q: "Should swimmers be cautious about the water after rain?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Distance from harbour and urban areas</h3>
 
-<p>Areas close to an active harbour, such as Stora, or to Skikda's urban centre, naturally see more activity, which can affect turbidity close to the quays. By contrast, Filfila's fine-sand beaches, further from this activity and more exposed to the open sea, generally enjoy clearer water day to day.</p>
+<p>Areas close to an active harbour, such as Stora, or to Skikda's urban centre, naturally see more activity, which can affect turbidity close to the quays. By contrast, Filfila's fine-sand beaches, further from this activity and more exposed to the open sea, generally enjoy clearer water day to day. There is one exception to know about: a waste-water outlet runs onto Larbi Ben M'hidi beach. In 2023 swimming was authorised there between the civil protection posts and banned within 150 m of the outlet, even when the water looks clear.</p>
 
 <h3>Wind and sea conditions</h3>
 
@@ -51,7 +51,7 @@ faq:
 
 <h3>Season and crowding</h3>
 
-<p>Outside peak season, when fewer people are swimming, the water tends to stay more stable, with less stirring from bathing activity itself. The swimming season runs from June to November; June and September often offer a good balance between pleasant water temperature and lower crowds.</p>
+<p>Outside peak season, when fewer people are swimming, the water tends to stay more stable, with less stirring from bathing activity itself. The rescue posts are staffed only in season, from 17 June to 30 September in 2023; late June and September often offer a good balance between pleasant water temperature and lower crowds.</p>
 
 <h2>Comparing the wilaya's swimming areas</h2>
 
@@ -60,8 +60,7 @@ faq:
     <tr><th>Area</th><th>Seabed type</th><th>Usual clarity</th><th>Main factor</th></tr>
   </thead>
   <tbody>
-    <tr><td>Filfila (Larbi Ben M'hidi, Grande Plage)</td><td>Fine sand</td><td>Good to very good</td><td>Away from harbour, open-sea exposure</td></tr>
-    <tr><td>Les Calatines</td><td>Sand and rocks</td><td>Variable</td><td>Rocky areas more sensitive to wind</td></tr>
+    <tr><td>Filfila (Larbi Ben M'hidi)</td><td>Fine sand</td><td>Good to very good, except near the waste-water outlet</td><td>Away from harbour, open-sea exposure</td></tr>
     <tr><td>Stora</td><td>Mixed, harbour area</td><td>More turbid near the quays</td><td>Fishing harbour activity</td></tr>
     <tr><td>Skikda city centre</td><td>Urban</td><td>Variable, lower</td><td>Urban proximity</td></tr>
   </tbody>
@@ -95,7 +94,7 @@ faq:
 
 <h2>Why supervised beaches remain a useful reference</h2>
 
-<p>Beyond water clarity alone, <a href="/en/blog/plages-surveillees-skikda">supervised beaches in Skikda</a> offer a setting where regular crowds and the presence of other swimmers make it easier to spot an unusual occurrence. A beach that is popular and well-liked locally also tends to benefit from more regular upkeep of the shore and its immediate surroundings.</p>
+<p>Beyond water clarity alone, <a href="/en/blog/plages-surveillees-skikda">supervised beaches in Skikda</a> offer the safest setting in summer: swim between the civil protection posts, during their hours, and look at the flag on the post to see whether swimming is possible. A crowd says nothing about water quality or supervision.</p>
 
 <h2>Common mistakes to avoid</h2>
 
@@ -132,7 +131,7 @@ faq:
 <p class="p2">There is no daily public bulletin easily accessible to visitors. Without signage visible everywhere, <strong>direct observation of the water</strong> before swimming remains the most reliable approach.</p>
 
 <h3 class="p1">Which beaches around Skikda have the clearest water?</h3>
-<p class="p2">The fine-sand beaches of <strong>Filfila</strong>, including Larbi Ben M'hidi (formerly Jeanne d'Arc) and Grande Plage, generally have clearer water than the areas close to the Stora harbour or Skikda's city centre.</p>
+<p class="p2">The fine-sand beaches of <strong>Filfila</strong>, including Larbi Ben M'hidi (formerly Jeanne d'Arc), generally have clearer water than the areas close to the Stora harbour or Skikda's city centre. At Larbi Ben M'hidi, stay away from the waste-water outlet: in 2023 swimming was banned within 150 m of it.</p>
 
 <h3 class="p1">Does wind affect water clarity in Filfila?</h3>
 <p class="p2">Yes, noticeably. A spell of <strong>strong wind</strong> stirs up sand and coastal sediment, clouding the water temporarily for several hours or even a day or two. A calm sea almost always brings the best visibility.</p>

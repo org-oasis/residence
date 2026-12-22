@@ -12,7 +12,7 @@ keywords:
   - chauffage appartement skikda hiver
   - équipement climatisation skikda
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Chambre climatisée dans un appartement de la Résidence Oasis à Filfila, Skikda"
+heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Les appartements ont-ils la climatisation à Skikda ?"

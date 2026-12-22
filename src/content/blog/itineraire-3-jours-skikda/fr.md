@@ -12,7 +12,7 @@ keywords:
   - que voir skikda 3 jours
   - circuit skikda filfila
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Côte rocheuse et plages de Filfila, point de départ d'un itinéraire de 3 jours à Skikda"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel itinéraire de 3 jours à Skikda et alentours ?"
@@ -57,13 +57,13 @@ faq:
 
 <p>Le port de Stora concentre l'essentiel de l'activité nautique de plaisance de la wilaya. Une excursion en bateau matinale, moment où la mer est généralement la plus calme, permet de longer la côte rocheuse, de découvrir des criques isolées et parfois des grottes marines accessibles uniquement par mer. Réserver ou négocier la sortie directement au port reste la norme locale.</p>
 
-<h3>Après-midi : Grande Plage et Les Calatines</h3>
+<h3>Après-midi : détente à la Grande Plage</h3>
 
-<p>L'après-midi peut se partager entre la Grande Plage de Stora, animée et bien équipée, et la plage Les Calatines, une option complémentaire pour qui cherche un cadre un peu différent. Les deux sites restent accessibles en voiture depuis le cœur de Stora en quelques minutes.</p>
+<p>L'après-midi peut se passer à la Grande Plage, vaste et animée, dans la commune d'Aïn Zouit, à l'ouest de Stora. Elle se rejoint en voiture depuis le port. Ceux qui cherchent plus de calme peuvent y venir en fin d'après-midi, quand l'affluence baisse.</p>
 
 <h3>Soirée : ambiance du port</h3>
 
-<p>Stora en soirée conserve une ambiance de station balnéaire animée, avec des options de restauration en bord de mer. C'est l'occasion de goûter du poisson frais avant de reprendre la route vers l'hébergement à Filfila, à une vingtaine de minutes en voiture.</p>
+<p>Stora en soirée conserve une ambiance de station balnéaire animée, avec des options de restauration en bord de mer. C'est l'occasion de goûter du poisson frais avant de reprendre la route vers l'hébergement à Filfila, à une trentaine de minutes en voiture.</p>
 
 <h2>Jour 3 : excursion vers Collo ou les sites de la wilaya</h2>
 
@@ -89,7 +89,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Jour 1</td><td>Filfila</td><td>Installation, plage, Marina d'Or Water Park</td><td>Tous profils, idéal familles</td></tr>
-    <tr><td>Jour 2</td><td>Stora</td><td>Port, excursion en bateau, Grande Plage, Les Calatines</td><td>Couples, familles avec ados</td></tr>
+    <tr><td>Jour 2</td><td>Stora</td><td>Port, excursion en bateau, Grande Plage</td><td>Couples, familles avec ados</td></tr>
     <tr><td>Jour 3</td><td>Collo ou centre Skikda</td><td>Excursion littoral ou patrimoine</td><td>Selon envie de route</td></tr>
   </tbody>
 </table>

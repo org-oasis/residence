@@ -12,7 +12,7 @@ keywords:
   - centre-ville skikda shopping
   - artisanat skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Rue commerçante animée du centre-ville de Skikda, façades coloniales et boutiques"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où faire du shopping à Skikda ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Quelle différence entre le shopping et les souks traditionnels de Skikda ?"
     a: "Le shopping au sens boutiques et magasins de vêtements se concentre sur des rues commerçantes précises du centre-ville, alors que les souks et marchés traditionnels sont plutôt tournés vers l'alimentaire (fruits, légumes, épices). Les deux se trouvent dans le même périmètre du centre-ville et se combinent facilement en une seule sortie d'une demi-journée."
   - q: "Peut-on faire du shopping directement à Filfila ?"
-    a: "Filfila propose des commerces de proximité suffisants pour les achats courants (épicerie, produits de première nécessité), mais pas de véritable offre de boutiques textile ou d'artisanat. Pour un shopping plus complet, il faut se rendre au centre-ville de Skikda, à une vingtaine de minutes de route."
+    a: "Filfila propose des commerces de proximité suffisants pour les achats courants (épicerie, produits de première nécessité), mais pas de véritable offre de boutiques textile ou d'artisanat. Pour un shopping plus complet, il faut se rendre au centre-ville de Skikda, à environ 25 minutes de route."
   - q: "Quel est le meilleur moment pour faire du shopping à Skikda ?"
     a: "La matinée et le début d'après-midi restent les créneaux les plus pratiques, avant la chaleur la plus forte en été. Prévoir une sortie tôt permet aussi de combiner shopping et visite patrimoniale du centre-ville avant de revenir à la plage à Filfila en fin de journée."
   - q: "Peut-on payer par carte bancaire dans les boutiques de Skikda ?"
@@ -77,7 +77,7 @@ faq:
 
 <h2>Comment se rendre au centre-ville depuis Filfila</h2>
 
-<p>Depuis le quartier Jeanne d'Arc à Filfila, le centre-ville de Skikda se rejoint en voiture ou en taxi en une vingtaine de minutes, sur une route qui longe en partie le littoral. Une fois garé en périphérie du centre, l'essentiel des rues commerçantes se parcourt facilement à pied, ce qui évite de reprendre le véhicule entre chaque boutique.</p>
+<p>Depuis le quartier Jeanne d'Arc à Filfila, le centre-ville de Skikda se rejoint en voiture ou en taxi en 25 minutes environ, sur une route qui longe en partie le littoral. Une fois garé en périphérie du centre, l'essentiel des rues commerçantes se parcourt facilement à pied, ce qui évite de reprendre le véhicule entre chaque boutique.</p>
 
 <h3>Combiner shopping et patrimoine en une demi-journée</h3>
 
@@ -127,7 +127,7 @@ faq:
 <p class="p2">Le shopping (boutiques, textile) se concentre sur des rues commerçantes précises, tandis que les <a href="/fr/blog/souks-marches-skikda">souks et marchés traditionnels</a> restent tournés vers l'alimentaire. Les deux se trouvent dans le même périmètre du centre-ville.</p>
 
 <h3 class="p1">Peut-on faire du shopping directement à Filfila ?</h3>
-<p class="p2">Filfila propose des <strong>commerces de proximité</strong> suffisants pour les achats courants, mais pas de véritable offre de boutiques textile. Pour un shopping complet, il faut rejoindre le centre-ville, à une vingtaine de minutes de route.</p>
+<p class="p2">Filfila propose des <strong>commerces de proximité</strong> suffisants pour les achats courants, mais pas de véritable offre de boutiques textile. Pour un shopping complet, il faut rejoindre le centre-ville, à environ 25 minutes de route.</p>
 
 <h3 class="p1">Quel est le meilleur moment pour faire du shopping à Skikda ?</h3>
 <p class="p2">La <strong>matinée et le début d'après-midi</strong> restent les créneaux les plus pratiques, avant la chaleur la plus forte en été. Cela permet aussi de combiner shopping et visite patrimoniale avant de revenir à la plage.</p>

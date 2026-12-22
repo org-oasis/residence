@@ -12,7 +12,7 @@ keywords:
   - book a week skikda
   - short term rental skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Furnished bedroom in an apartment at Residence Oasis in Filfila, bookable from a single night"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can a single night be booked at Residence Oasis?"

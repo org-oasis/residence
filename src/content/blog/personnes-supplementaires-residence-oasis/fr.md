@@ -2,7 +2,7 @@
 title: "Peut-on ajouter des personnes en plus à Résidence Oasis ?"
 description: "Jusqu'à 2 personnes supplémentaires par appartement à Résidence Oasis, avec supplément. Capacités par format, tarifs et cas pratiques avant de réserver."
 datePublished: "2026-09-26"
-dateModified: "2026-09-26"
+dateModified: "2026-12-22"
 cluster: "tarifs"
 funnel: "BOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - combien de personnes appartement filfila
   - louer appartement grand groupe skikda
 heroImage: "/assets/7-F3/01.avif"
-heroAlt: "F3 avec terrasse privative à la Résidence Oasis, le format le plus adapté pour accueillir des personnes supplémentaires"
+heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Combien de personnes supplémentaires peut-on ajouter à un appartement ?"
@@ -107,7 +107,7 @@ faq:
 
 <p>Le nombre de personnes supplémentaires à prévoir dépend souvent de la période choisie. En haute saison, de juillet à août, les familles élargies et les groupes d'amis profitent généralement des vacances scolaires pour se réunir sur plusieurs générations, ce qui rend l'option personnes supplémentaires particulièrement utile sur cette période. Hors saison, entre octobre et mai, les séjours restent le plus souvent limités à la capacité de base d'un format, les visites ponctuelles de proches étant moins fréquentes.</p>
 
-<p>Pour un séjour de 7 nuits ou plus avec des personnes supplémentaires, la remise de 10 % qui s'applique au tarif de nuit de base rend l'ensemble plus accessible, même si le supplément par personne reste calculé séparément pour chaque nuit du séjour. Il reste recommandé d'annoncer le nombre définitif de voyageurs dès la réservation plutôt qu'en cours de séjour, pour que l'hôte puisse organiser la literie et le linge en conséquence.</p>
+<p>Pour un séjour de 7 nuits ou plus avec des personnes supplémentaires, la remise de 10 % qui s'applique au tarif de nuit de base rend l'ensemble plus accessible, même si le supplément par personne reste calculé séparément pour chaque nuit du séjour. Il reste recommandé d'annoncer le nombre définitif de voyageurs dès la réservation plutôt qu'en cours de séjour, pour que l'hôte puisse préparer l'appartement en conséquence.</p>
 
 <h2>Réserver plusieurs appartements plutôt que dépasser le plafond</h2>
 

@@ -12,7 +12,7 @@ keywords:
   - faune marine skikda
   - que voir en mer à skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Mer ouverte au large de la côte rocheuse de Skikda, zone où naviguent occasionnellement des dauphins"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on vraiment voir des dauphins à Skikda ?"

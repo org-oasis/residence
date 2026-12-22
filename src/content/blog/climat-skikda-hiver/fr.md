@@ -2,7 +2,7 @@
 title: "Quel temps fait-il à Skikda en hiver ?"
 description: "Climat de Skikda en hiver : météo de décembre à février, mer hors saison de baignade, activités possibles à Filfila et tarifs de base pour un séjour au calme."
 datePublished: "2026-09-03"
-dateModified: "2026-09-03"
+dateModified: "2026-12-22"
 cluster: "quand partir"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - température skikda janvier février
   - visiter skikda en hiver
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Littoral de Filfila sous un ciel doux d'hiver, wilaya de Skikda"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel temps fait-il à Skikda en hiver ?"
@@ -24,9 +24,9 @@ faq:
   - q: "Quels sont les tarifs à Skikda en hiver ?"
     a: "L'hiver applique le tarif de base, le plus accessible de l'année, puisque la grille saisonnière ne relève les prix que de juin à fin septembre. À la Résidence Oasis, ce tarif de base démarre à partir de {{TIER_STUDIO_EUR}} € la nuit pour un studio, {{TIER_F2_EUR}} € pour un F2, jusqu'à {{TIER_F3_EUR}} € pour un F3 avec terrasse. Une remise de 10 % s'ajoute à partir de 7 nuits."
   - q: "Que faire à Skikda en hiver si on ne se baigne pas ?"
-    a: "La wilaya reste active hors saison : randonnée dans la forêt de Filfila, visite du musée et des sites archéologiques de Skikda, exploration des souks et marchés traditionnels, dégustation des spécialités et desserts locaux, ou excursion vers Constantine à environ 100 km. L'hiver convient bien à un rythme de découverte plus lent que l'été."
+    a: "La wilaya reste active hors saison : randonnée dans la forêt de Filfila, visite du musée et des sites archéologiques de Skikda, exploration des souks et marchés traditionnels, dégustation des spécialités et desserts locaux, ou excursion vers Constantine à environ 90 km de Filfila. L'hiver convient bien à un rythme de découverte plus lent que l'été."
   - q: "Vaut-il mieux visiter Skikda en hiver, en automne ou au printemps ?"
-    a: "Cela dépend de l'objectif du séjour. L'automne et le printemps offrent un compromis intéressant entre météo clémente et fin de saison de baignade côté automne. L'hiver, lui, cible un séjour sans baignade, centré sur le calme, la culture et le tarif le plus bas de l'année. Aucune de ces trois saisons ne convient à un voyageur venu uniquement pour la plage."
+    a: "Cela dépend de l'objectif du séjour. L'automne et le printemps offrent un compromis intéressant entre météo clémente et, côté automne, une mer encore douce mais sans surveillance. L'hiver, lui, cible un séjour sans baignade, centré sur le calme, la culture et le tarif le plus bas de l'année. Aucune de ces trois saisons ne convient à un voyageur venu uniquement pour la plage."
 ---
 
 <p>En hiver, de décembre à février, Skikda connaît un climat méditerranéen doux mais nettement plus humide qu'en été : la wilaya sort de sa <strong>saison de baignade, qui court de juin à novembre</strong>, pour entrer dans une période de calme, de pluies intermittentes et de tarifs au plus bas de l'année. Filfila, à seulement 700 m de la mer, garde son charme côtier même sans plage active.</p>
@@ -53,7 +53,7 @@ faq:
 
 <p>Oui. La <strong>saison de baignade à Skikda va de juin à novembre</strong>, l'eau atteignant son maximum de confort en plein été. Passé cette période, l'eau redevient trop fraîche pour un bain prolongé, même si quelques irréductibles s'y risquent brièvement lors des journées particulièrement ensoleillées. L'hiver n'est donc pas la saison à privilégier pour un séjour centré sur la plage, mais cela ne veut pas dire que la côte perd tout intérêt : elle change simplement de fonction, passant du lieu de baignade au décor d'une promenade ou d'un moment de pêche.</p>
 
-<p>Pour les voyageurs qui hésitent sur la meilleure fenêtre pour profiter à la fois du climat et de la mer, d'autres articles du blog détaillent précisément <a href="/fr/blog/climat-skikda-automne">le climat de Skikda en automne</a> et <a href="/fr/blog/climat-skikda-printemps">au printemps</a>, deux saisons intermédiaires où la baignade reste partiellement possible.</p>
+<p>Pour les voyageurs qui hésitent sur la meilleure fenêtre pour profiter à la fois du climat et de la mer, d'autres articles du blog détaillent précisément <a href="/fr/blog/climat-skikda-automne">le climat de Skikda en automne</a> et <a href="/fr/blog/climat-skikda-printemps">au printemps</a>, deux saisons intermédiaires où l'eau est parfois assez tiède pour se baigner. Aucun poste de secours n'est ouvert à cette période : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h2>Que faire à Skikda en hiver, sans la plage</h2>
 
@@ -64,7 +64,7 @@ faq:
   <li>Visite du musée et des sites archéologiques du centre-ville de Skikda</li>
   <li>Exploration des souks et marchés traditionnels, moins fréquentés qu'en été</li>
   <li>Dégustation des spécialités culinaires et desserts traditionnels de la région</li>
-  <li>Excursion à la journée vers Constantine, à environ 100 km, pour découvrir la ville des ponts suspendus</li>
+  <li>Excursion à la journée vers Constantine, à environ 90 km de Filfila, pour découvrir la ville des ponts suspendus</li>
   <li>Promenade côtière à Filfila et observation des bateaux de pêche depuis le rivage</li>
 </ul>
 
@@ -95,7 +95,7 @@ faq:
     <tr><th>Critère</th><th>Hiver (déc.-fév.)</th><th>Automne (oct.-nov.)</th><th>Printemps (mars-mai)</th></tr>
   </thead>
   <tbody>
-    <tr><td>Baignade</td><td>Non recommandée</td><td>Possible en octobre, marginale en novembre</td><td>Encore fraîche, peu pratiquée</td></tr>
+    <tr><td>Baignade</td><td>Non recommandée</td><td>Sans surveillance : eau tiède en octobre, fraîche en novembre</td><td>Encore fraîche, peu pratiquée</td></tr>
     <tr><td>Pluviométrie</td><td>Saison la plus arrosée</td><td>Modérée, en hausse</td><td>Modérée, en baisse</td></tr>
     <tr><td>Affluence</td><td>Très faible</td><td>Faible</td><td>Faible à modérée</td></tr>
     <tr><td>Tarifs</td><td>Tarif de base</td><td>Tarif de base la majeure partie de la période</td><td>Tarif de base</td></tr>
@@ -136,7 +136,7 @@ faq:
 <p class="p2">L'hiver applique le <strong>tarif de base</strong>, le plus accessible de l'année. À la Résidence Oasis, il démarre à partir de {{TIER_STUDIO_EUR}} € la nuit pour un studio, jusqu'à {{TIER_F3_EUR}} € pour un F3 avec terrasse. Une remise de 10 % s'ajoute à partir de 7 nuits. Voir les <a href="/fr/apartments">studios et F2/F3 disponibles</a>.</p>
 
 <h3 class="p1">Que faire à Skikda en hiver si on ne se baigne pas ?</h3>
-<p class="p2">Randonnée en forêt de Filfila, visite du musée et des sites archéologiques, exploration des souks, dégustation des spécialités locales, ou excursion vers <strong>Constantine, à environ 100 km</strong>. L'hiver convient à un rythme de découverte plus lent que l'été.</p>
+<p class="p2">Randonnée en forêt de Filfila, visite du musée et des sites archéologiques, exploration des souks, dégustation des spécialités locales, ou excursion vers <strong>Constantine, à environ 90 km de Filfila</strong>. L'hiver convient à un rythme de découverte plus lent que l'été.</p>
 
 <h3 class="p1">Vaut-il mieux visiter Skikda en hiver, en automne ou au printemps ?</h3>
-<p class="p2">Cela dépend de l'objectif du séjour. L'<strong>automne et le printemps</strong> offrent un compromis entre météo clémente et fin de saison de baignade côté automne. L'hiver cible un séjour sans baignade, centré sur le calme et le tarif le plus bas de l'année.</p>
+<p class="p2">Cela dépend de l'objectif du séjour. L'<strong>automne et le printemps</strong> offrent un compromis entre météo clémente et, côté automne, une mer encore douce mais sans surveillance. L'hiver cible un séjour sans baignade, centré sur le calme et le tarif le plus bas de l'année.</p>

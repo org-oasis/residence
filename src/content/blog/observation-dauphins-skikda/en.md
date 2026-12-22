@@ -1,7 +1,7 @@
 ---
 title: "Can You Spot Dolphins off the Coast of Skikda?"
 description: "Dolphin watching in Skikda: species present in the Algerian Mediterranean, best conditions, boat excursions from Stora and realistic expectations."
-heroAlt: "Open sea off the rocky coastline of Skikda, an area where dolphins occasionally travel"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Can you really see dolphins in Skikda?"
     a: "It's possible but never guaranteed. The common dolphin and the striped dolphin frequent the Mediterranean waters off the wilaya of Skikda, and fishermen and excursion pilots occasionally report sightings, mostly offshore, beyond the rocky coastline. No operator can promise an encounter: this is wildlife in open water, not a scheduled show."

@@ -12,7 +12,7 @@ keywords:
   - tarif basse saison skikda
   - affluence skikda saison
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Vue de la côte de Filfila hors haute saison depuis la Résidence Oasis, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il mieux venir à Skikda en juin ou en septembre ?"
@@ -133,4 +133,3 @@ faq:
 
 <h3 class="p1">Faut-il réserver plus à l'avance en juin qu'en septembre ?</h3>
 <p class="p2">Non, les deux périodes offrent des disponibilités nettement plus larges qu'en juillet-août. Une réservation <strong>deux à trois semaines à l'avance</strong> suffit généralement, contre quatre à six semaines pour la haute saison. Réserver via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
-</content>

@@ -1,7 +1,7 @@
 ---
 title: "What to Pack for a Stay in Skikda?"
 description: "Packing for Skikda: seasonal clothing, electrical adapter, beach gear, documents, and what's already provided at Oasis Residence in Filfila."
-heroAlt: "Suitcase and beach gear ready for departure to Oasis Residence in Filfila, Skikda"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What should you pack for a stay in Skikda?"
     a: "The essentials fall into four groups: light clothing and swimwear for the bathing season that runs from June to November, a beach kit, travel documents, and an electrical adapter if coming from a country outside the European zone. Oasis Residence apartments, 700 m from the sea, already provide air conditioning, an equipped kitchen and bed and bath linen, which noticeably lightens the suitcase."
@@ -27,7 +27,7 @@ faq:
 
 <h3>The summer suitcase: June to September</h3>
 
-<p>For a stay between June and September, when the water reaches about <strong>26 °C at the height of August</strong>, light, breathable clothing (cotton, linen) is more than enough. Several swimsuits allow you to alternate while one dries, a practical necessity for anyone planning a daily swim. A pair of beach sandals and a lighter pair of closed shoes for outings in town or in the Filfila forest round out the essentials.</p>
+<p>For a stay between June and September, when the water reaches about <strong>26 °C at the height of August</strong>, light, breathable clothing (cotton, linen) is more than enough. Several swimsuits allow you to alternate while one dries, a practical necessity for anyone planning a daily swim. A pair of beach sandals and a lighter pair of closed shoes for outings in town round out the essentials.</p>
 
 <h3>The off-season suitcase: October to May</h3>
 
@@ -39,7 +39,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>June - September</td><td>Light clothing, swimwear</td><td>Sandals, hat, sunscreen</td></tr>
-    <tr><td>October - November</td><td>Light clothing + a light jacket</td><td>Closed shoes, swimwear for the afternoon</td></tr>
+    <tr><td>October - November</td><td>Light clothing + a light jacket</td><td>Closed shoes, windbreaker for the beach</td></tr>
     <tr><td>December - February</td><td>Sweaters, waterproof jacket</td><td>Closed shoes, compact umbrella</td></tr>
     <tr><td>March - May</td><td>Layerable clothing</td><td>Light jacket, walking shoes</td></tr>
   </tbody>
@@ -116,7 +116,7 @@ faq:
 
 <h2>Where to stay once the suitcase is packed</h2>
 
-<p>Once the bag is ready, all that remains is confirming accommodation for the stay. <a href="/en/apartments">Our beachfront apartments</a> cover every group size, from the studio to the F3 with private terrace, all located 700 m from the sea in the Jeanne d'Arc district of Filfila. Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer and the balance payable on arrival in dinars or euros, no deposit required. A 10% discount applies automatically from 7 nights onward, allowing for an extended stay without stretching the overall budget.</p>
+<p>Once the bag is ready, all that remains is confirming accommodation for the stay. <a href="/en/apartments">Our beachfront apartments</a> cover every group size, from the studio to the F3 with private terrace, all located 700 m from the sea in the Jeanne d'Arc district of Filfila. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance payable on arrival in dinars or euros, no deposit required. A 10% discount applies automatically from 7 nights onward, allowing for an extended stay without stretching the overall budget.</p>
 
 <h2>Conclusion</h2>
 

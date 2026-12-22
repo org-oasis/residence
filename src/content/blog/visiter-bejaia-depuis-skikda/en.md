@@ -1,12 +1,12 @@
 ---
 title: "Is Béjaïa worth visiting from Skikda?"
 description: "Day trip to Béjaïa from Skikda: the route via Jijel, what to see, and why staying in Filfila makes planning the trip easier."
-heroAlt: "Winding coastal road in eastern Algeria heading toward Béjaïa, starting from Skikda province"
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "Is Béjaïa worth visiting from Skikda?"
-    a: "Yes, as long as you plan for more than a same-day round trip. Béjaïa lies far to the west of Skikda, beyond Jijel, and the road follows a good stretch of the eastern Algerian coast. For a stay based in Filfila, 700 m from the sea, it's best to treat Béjaïa as a full-day excursion, or even an overnight stay, rather than a quick outing."
+    a: "Yes, as long as you plan for more than a same-day round trip. Béjaïa lies far to the west of Skikda, beyond Jijel, and the road follows the coast from Jijel onwards. For a stay based in Filfila, 700 m from the sea, it's best to treat Béjaïa as a full-day excursion, or even an overnight stay, rather than a quick outing."
   - q: "Which route connects Skikda and Béjaïa?"
-    a: "The usual route follows the coast through Jijel before continuing on to Béjaïa. It's a longer trip than an excursion to Collo or Cap Bougaroun, but the coastal scenery is part of the appeal. Plan for a full day of driving round trip if the goal is to be back in Filfila that same night."
+    a: "The usual route runs inland as far as Jijel, then follows the coast to Béjaïa. It's a longer trip than an excursion to Collo or Cap Bougaroun, but the coastal scenery is part of the appeal. Plan for a full day of driving round trip if the goal is to be back in Filfila that same night."
   - q: "What can you see in Béjaïa in one day?"
     a: "Béjaïa is known for its setting between sea and mountains, its old harbour, and its views over the gulf. With only one day, it's better to focus on the town centre and the waterfront rather than trying to see everything, since the round trip from Skikda leaves limited time on site."
   - q: "Should Béjaïa be combined with Jijel rather than visited from Skikda alone?"
@@ -27,7 +27,7 @@ faq:
 
 <h3>A destination further away than the province's classics</h3>
 
-<p>Unlike Collo or Cap Bougaroun, which stay within Skikda province and suit a half-day or a full day from Filfila, Béjaïa belongs to another province, further west along the coast. The distance and driving time are notably greater than a classic excursion to Jijel or Collo, which completely changes the logistics of the trip.</p>
+<p>Unlike Collo or Cap Bougaroun, which stay within Skikda province and suit a full day from Filfila, Béjaïa belongs to another province, further west along the coast. The distance and driving time are notably greater than a classic excursion to Jijel or Collo, which completely changes the logistics of the trip.</p>
 
 <h3>A different view of the coast around Skikda</h3>
 
@@ -35,7 +35,7 @@ faq:
 
 <h2>The route from Skikda: going via Jijel</h2>
 
-<p>The most logical route to reach <strong>Béjaïa from Skikda</strong> follows the coast through Jijel. It's a longer trip than a direct excursion to Collo, and it requires factoring the driving time into the day's planning.</p>
+<p>The most logical route to reach <strong>Béjaïa from Skikda</strong> runs inland as far as Jijel, then follows the coast. It's a longer trip than a direct excursion to Collo, and it requires factoring the driving time into the day's planning.</p>
 
 <h3>Splitting the trip into two stages</h3>
 
@@ -123,7 +123,7 @@ faq:
 <p class="p2">Yes, as long as you plan for more than a same-day round trip. Béjaïa lies far to the west of Skikda, beyond Jijel. For a stay based in Filfila, <strong>700 m from the sea</strong>, it's best to treat Béjaïa as a full-day excursion, or even an overnight stay.</p>
 
 <h3 class="p1">Which route connects Skikda and Béjaïa?</h3>
-<p class="p2">The usual route follows the coast through <strong>Jijel</strong>, before continuing on to Béjaïa. Plan for a full day of driving round trip if the goal is to be back in Filfila that same night.</p>
+<p class="p2">The usual route runs inland as far as <strong>Jijel</strong>, then follows the coast to Béjaïa. Plan for a full day of driving round trip if the goal is to be back in Filfila that same night.</p>
 
 <h3 class="p1">What can you see in Béjaïa in one day?</h3>
 <p class="p2">The old harbour, the town centre and the viewpoints over the gulf. With only one day, it's better to focus on the <strong>town centre and the waterfront</strong> rather than trying to see everything.</p>

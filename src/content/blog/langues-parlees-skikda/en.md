@@ -1,7 +1,7 @@
 ---
 title: "Is French or English Spoken in Skikda?"
 description: "Languages spoken in Skikda: the place of French, everyday Algerian Arabic and English, to communicate easily and book a stay in Filfila."
-heroAlt: "Friendly exchange by the seafront in Filfila, Skikda wilaya"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Is French spoken in Skikda?"
     a: "Yes, widely. French remains a very common second language in Algeria since independence in 1962, taught from school onward and commonly used in business, tourism and administration. In Skikda as in Filfila, a French-speaking traveller communicates with no difficulty with most residents, shopkeepers and hosts."

@@ -3,6 +3,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { allApartments } from "../src/data/appData.ts";
 import { WEEKLY_DISCOUNT_PCT } from "../src/data/pricing.ts";
 import { parseBlogSource } from "../scripts/blog-frontmatter.mjs";
 
@@ -48,6 +49,48 @@ describe("blog corpus", () => {
     }, {});
     expect(byLang.fr).toBe(byLang.en);
     expect(byLang.fr).toBe(byLang.ar);
+  });
+});
+
+describe("no article ends with a leftover tag", () => {
+  test("no closing tag from the writing tool is left in the text", () => {
+    expect(ARTICLES.filter(({ text }) => /<\/?(?:content|invoke|parameter)\b/u.test(text)).map(({ id }) => id)).toEqual([]);
+  });
+});
+
+describe("a reception needs the owner's prior agreement", () => {
+  const EVENTS = /^(?:fete-(?:mariage|fiancailles|anniversaire)|aqiqa-septieme-jour|anniversaire-mariage)-residence-oasis\//u;
+  const AGREEMENT = { fr: /accord (?:préalable )?du propriétaire/u, en: /owner['’]s (?:prior )?agreement/u, ar: /موافقة (?:مسبقة من )?المالك/u };
+  const langOf = (id) => id.split("/")[1].replace(".md", "");
+
+  test("every event article gives the condition in its FAQ and in its text", () => {
+    const events = ARTICLES.filter(({ id }) => EVENTS.test(id));
+    expect(events.length).toBeGreaterThanOrEqual(12);
+    const silent = events.filter(({ id, text }) => {
+      // `text` is the frontmatter as one line of JSON, then the body.
+      const end = text.indexOf("\n");
+      return ![text.slice(0, end), text.slice(end)].every((part) => AGREEMENT[langOf(id)].test(part));
+    });
+    expect(silent.map(({ id }) => id)).toEqual([]);
+  });
+});
+
+describe("the supervised season ends in September", () => {
+  const OFFICIAL = [
+    /offici[^.!?\n]{0,80}juin à novembre|juin à novembre[^.!?\n]{0,60}offici/iu,
+    /official[^.!?\n]{0,80}June (?:to|through|until) November|June (?:to|through|until) November[^.!?\n]{0,60}official/iu,
+    /رسمي[^.!؟\n]{0,80}(?:يونيو|جوان) (?:إلى|حتى) نوفمبر|(?:يونيو|جوان) (?:إلى|حتى) نوفمبر[^.!؟\n]{0,60}رسمي/u,
+  ];
+  const claimsIt = (text) => OFFICIAL.some((re) => re.test(text.replace(/<[^>]+>/g, "")));
+
+  test("the patterns catch the claim they are for", () => {
+    expect(claimsIt("La saison de baignade s'étend officiellement de juin à novembre.")).toBe(true);
+    expect(claimsIt("The swimming season officially runs from June to November.")).toBe(true);
+    expect(claimsIt("L'eau reste agréable de juin à novembre.")).toBe(false);
+  });
+
+  test("no article calls June to November the official season", () => {
+    expect(ARTICLES.filter(({ text }) => claimsIt(text)).map(({ id }) => id)).toEqual([]);
   });
 });
 
@@ -192,10 +235,16 @@ describe("places are where the road says they are", () => {
   // 30 minutes. Filfila already lies east of Skikda, so a trip east (Guerbès,
   // Chetaïbi) never goes back through the city.
   const STORA = {
-    fr: /Stora[^.<|"]{0,60}?\b(?:1[05]|20|vingtaine de) min|\b20 min\w*[^.<|"]{0,40}Stora/giu,
-    en: /Stora[^.<|"]{0,60}?\b(?:1[05]|20|twenty)[ -]min|\b(?:20|twenty)[ -]min\w*[^.<|"]{0,40}Stora/giu,
-    ar: /ستور[ةا][^.<|"]{0,60}?(?:20|عشرين) دقيقة|(?:20|عشرين) دقيقة[^.<|"]{0,40}ستور[ةا]/gu,
+    name: /Stora|ستور[ةا]/u,
+    // A range ("5 à 15 minutes") is a walk or a waiting time, never this drive.
+    time: /(?<!\d (?:à|to|إلى) )(?<![\dو])(?:1[05]|20)[\s-](?:min|دقيقة)|vingtaine de min|twenty[ -]min|عشرين دقيقة/iu,
+    // A walk, or the time to be there before sunrise.
+    other: /à pied|marche|\bwalk|on foot|سير|minutes (?:avant|before)|دقيقة (?:من )?قبل/iu,
   };
+  // One paragraph, list item or table row at a time, read without its tags: the
+  // time often stands in the next sentence or in another cell.
+  const paragraphs = (text) => text.split(/<\/(?:p|li|tr|h2|h3)>|\n|(?<!\\)","|"\},\{"/u).map((part) => part.replace(/<[^>]+>/g, " "));
+  const tooClose = (text) => paragraphs(text).filter((p) => STORA.name.test(p) && STORA.time.test(p) && !STORA.other.test(p));
   const DETOUR = {
     fr: /il faut d'abord rejoindre Skikda|demande de traverser Skikda|en traversant la ville de Skikda/giu,
     en: /first need to reach Skikda|requires crossing Skikda|by crossing the town of Skikda/giu,
@@ -203,14 +252,16 @@ describe("places are where the road says they are", () => {
   };
 
   test("the patterns catch the claims they are for", () => {
-    expect("le port de Stora, à environ 20 minutes").toMatch(STORA.fr);
-    expect("Stora harbour, about twenty minutes").toMatch(STORA.en);
-    expect("ميناء ستورة، على بعد حوالي 20 دقيقة").toMatch(STORA.ar);
+    expect(tooClose("<p>Le <strong>port de Stora</strong>, à une vingtaine de minutes</p>")).toHaveLength(1);
+    expect(tooClose("<tr><td>Stora harbour</td><td>~20 minutes by car</td></tr>")).toHaveLength(1);
+    expect(tooClose("<p>تقع ستورة غرب المدينة. احسب حوالي 20 دقيقة بالسيارة.</p>")).toHaveLength(1);
+    expect(tooClose("<p>Stora, à environ 30 minutes</p>")).toEqual([]);
     expect("Depuis Filfila, il faut d'abord rejoindre Skikda").toMatch(DETOUR.fr);
   });
 
   test("Stora is not twenty minutes away", () => {
-    expect(claims(STORA)).toEqual([]);
+    const offenders = ARTICLES.flatMap(({ id, text }) => tooClose(text).map((p) => `${id}: ${p.trim().slice(0, 200)}`));
+    expect(offenders).toEqual([]);
   });
 
   test("a trip east does not go back through Skikda", () => {
@@ -230,5 +281,71 @@ describe("Rusica Park has its own water park", () => {
       readFileSync(join(BLOG_DIR, "rusica-park-filfila", `${lang}.md`), "utf8").match(PATTERNS[lang]),
     );
     expect(raw).toEqual([]);
+  });
+});
+
+describe("swimming is banned on some beaches", () => {
+  // Every summer an order of the wali lists the authorised and the banned
+  // beaches. An article that denies it, or sends people to a beach from the
+  // banned list without a word, is unsafe.
+  const DENIED = {
+    fr: /pas de (?:<strong>)?restriction (?:générale )?(?:de baignade|générale)|pas de (?:réglementation|texte)[^.]{0,80}(?:baignade|interdit)|baignade reste libre/giu,
+    en: /no (?:<strong>)?general swimming restriction|no (?:uniform, documented regulation|publicly accessible text)|swimming remains free/giu,
+    ar: /قيد(?:ًا|ٌ)? عام(?:ًا|ٌ)? (?:دائم )?للسباحة|تبقى السباحة حرة|لا يوجد (?:نظام موحّد وموثّق يمنع|نص متاح للعموم)/gu,
+  };
+  const BANNED_IN_2023 = /Calatines|كالاتين|Oued Saboune|وادي الصابون|Oued Tanji|وادي طنجي|El Hdjar|وادي الحجر/u;
+  const RULES = "restrictions-baignade-skikda";
+
+  test("the patterns catch the claims they are for", () => {
+    expect("Il n'existe <strong>pas de restriction générale de baignade</strong>").toMatch(DENIED.fr);
+    expect("There is <strong>no general swimming restriction</strong>").toMatch(DENIED.en);
+    expect("لا يوجد <strong>قيد عام للسباحة</strong>").toMatch(DENIED.ar);
+  });
+
+  test("no article says that swimming is free everywhere", () => {
+    expect(claims(DENIED)).toEqual([]);
+  });
+
+  test("an article that names a beach from the banned list links to the rules", () => {
+    const silent = ARTICLES.filter(({ id, text }) => !id.startsWith(`${RULES}/`) && BANNED_IN_2023.test(text) && !text.includes(`/blog/${RULES}`));
+    expect(silent.map(({ id }) => id)).toEqual([]);
+  });
+});
+
+describe("every apartment is upstairs", () => {
+  // The data has apartments on floors 1 to 3 and no lift. Promising a ground
+  // floor or a step-free way in brings a guest who cannot climb the stairs.
+  const CLAIM = {
+    fr: /rez-de-chauss|plain-pied|sans (?:aucune? )?(?:escalier|marches?(?! d['’]approche| dangereu))/iu,
+    en: /ground[- ]floor|step-free|(?:no|without|avoid(?:s|ing)?) (?:any )?(?:stairs|steps)/iu,
+    ar: /(?:ال)?طابق (?:ال)?أرضي|(?:دون|بدون|بلا) (?:أي )?(?:سلالم|درج(?!ة| خطير)|أدراج)/u,
+  };
+  // A sentence that says there is none, or that asks or talks about elsewhere.
+  const HONEST = {
+    fr: /\b(?:aucune?s?|pas|ni|jamais|autre|ailleurs|hôtel|chercher|demander|dire si)\b|n['’]est|n['’]a |n['’]y|\?/iu,
+    en: /\b(?:no|not|none|never|neither|nor|isn['’]t|another|elsewhere|hotel|ask|look for|whether)\b(?! (?:any )?(?:stairs|steps))|\?/iu,
+    ar: /لا |ليس|ليست|لم |أي شقة|غير|فندق|آخر|أخرى|اسأل|السؤال|ما إذا|؟/u,
+  };
+  const sentences = (text) => text.replace(/<[^>]+>/g, "").split(/(?<=[.!?؟])\s|\n|(?<=")[,\s]/u);
+  const promises = (text, lang) => sentences(text).filter((s) => CLAIM[lang].test(s) && !HONEST[lang].test(s));
+
+  test("the apartments start on the first floor", () => {
+    expect(Math.min(...allApartments.map(({ floor }) => floor))).toBe(1);
+  });
+
+  test("the patterns catch the claims they are for, and let an honest answer through", () => {
+    expect(promises("Le studio est au rez-de-chaussée, sans escalier.", "fr")).toHaveLength(1);
+    expect(promises("The ground-floor studio has no stairs.", "en")).toHaveLength(1);
+    expect(promises("يقع الاستوديو في الطابق الأرضي.", "ar")).toHaveLength(1);
+    expect(promises("Aucun appartement n'est au rez-de-chaussée.", "fr")).toEqual([]);
+    expect(promises("There is no ground-floor apartment.", "en")).toEqual([]);
+    expect(promises("لا توجد شقة في الطابق الأرضي.", "ar")).toEqual([]);
+  });
+
+  test("no article promises a ground floor or a way in without stairs", () => {
+    const offenders = ARTICLES.flatMap(({ id, text }) =>
+      promises(text, id.split("/")[1].replace(".md", "")).map((s) => `${id}: ${s.trim().slice(0, 160)}`),
+    );
+    expect(offenders).toEqual([]);
   });
 });

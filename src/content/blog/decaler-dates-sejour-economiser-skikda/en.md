@@ -1,7 +1,7 @@
 ---
 title: "Does Shifting Your Dates Change the Rate in Skikda?"
 description: "Understanding Residence Oasis's pricing periods and the real effect of shifting a stay by a few days on the nightly rate in Filfila."
-heroAlt: "Filfila coastline between two seasons, illustrating the change in pricing period at Residence Oasis"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Does shifting your stay dates really change the rate at Residence Oasis?"
     a: "Yes, in some cases. The rate grid is split into several periods across the year, with different rates for each. If a stay starts or ends within a few days of a boundary between two periods, shifting the dates slightly can move all or part of the stay into a cheaper period. The effect depends on the exact dates being considered and should be checked case by case."

@@ -12,15 +12,15 @@ keywords:
   - skikda winter outings
   - skikda off season winter
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Filfila coastline under a soft winter sky, Skikda province"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What to do in Skikda in winter?"
-    a: "Winter (December to February) mainly revolves around heritage, the traditional hammam, Skikda's museum, the covered souks, and excursions to Constantine or Annaba. Swimming isn't the priority outside the official June-to-November season, but the coastline remains beautiful to walk."
+    a: "Winter (December to February) mainly revolves around heritage, the traditional hammam, Skikda's museum, the covered souks, and excursions to Constantine or Annaba. Swimming isn't the priority in winter: the water is cool and no rescue post is open (in 2023 they were staffed from 17 June to 30 September). The coastline remains beautiful to walk."
   - q: "Is it too cold to go out in Skikda in winter?"
     a: "No. The Mediterranean climate stays mild, without the harsh cold of the country's interior. Sunny days allow for comfortable outdoor outings, provided you plan for rain and wind, which are more frequent than the rest of the year."
   - q: "Which excursions should you favor in Skikda in winter?"
-    a: "Constantine (about 100 km) and Annaba (about 110 km) remain reachable in a day and suit winter well, a cooler period for extended walking in town. Trips to Collo or Cap Bougaroun depend more on the day's weather."
+    a: "Constantine (about 90 km from Filfila) and Annaba (about 85 km) remain reachable in a day and suit winter well, a cooler period for extended walking in town. Trips to Collo or Cap Bougaroun depend more on the day's weather."
   - q: "What to do on a rainy winter day in Skikda?"
     a: "Skikda's museum, the covered souks, the traditional hammam, and fresh-fish restaurants remain accessible regardless of weather. An afternoon in an apartment with a kitchen also helps avoid depending entirely on the day's forecast."
   - q: "Are rates the lowest of the year in winter?"
@@ -29,7 +29,7 @@ faq:
     a: "Yes, for families who favor cultural outings and a quiet pace over a daily beach routine. The museum, covered markets, and day excursions work well with children, with short trips and rainy-day alternatives."
 ---
 
-<p>In <strong>winter</strong> (December to February), Skikda is discovered differently: the traditional hammam, the museum, the city center's covered souks, and excursions to Constantine (about 100 km) or Annaba (about 110 km) replace the beach, which stays outside the official swimming season (June to November). The Mediterranean climate remains mild, and apartment rates reach their most affordable level of the year.</p>
+<p>In <strong>winter</strong> (December to February), Skikda is discovered differently: the traditional hammam, the museum, the city center's covered souks, and excursions to Constantine (about 90 km from Filfila) or Annaba (about 85 km) replace the beach, where no rescue post is open at that time (in 2023 they were staffed from 17 June to 30 September). The Mediterranean climate remains mild, and apartment rates reach their most affordable level of the year.</p>
 
 <p>Many travelers rule out winter for a Skikda stay, associating it only with rain and no swimming. Yet it's a season apart, where the pace changes radically: less beach, more heritage, gastronomy, and cultural excursions, in a region emptied of summer tourists. This article covers what there still is to do in Skikda in winter, how to work around the weather, and how to organize a stay at Résidence Oasis during this calm and affordable period.</p>
 
@@ -72,8 +72,8 @@ faq:
     <tr><th>Destination</th><th>Approximate distance</th><th>Appeal in winter</th></tr>
   </thead>
   <tbody>
-    <tr><td>Constantine</td><td>~100 km, via Mohamed Boudiaf airport</td><td>Heritage, suspended bridges, full day at a comfortable temperature</td></tr>
-    <tr><td>Annaba</td><td>~110 km</td><td>Coastal heritage, full day</td></tr>
+    <tr><td>Constantine</td><td>~90 km from Filfila, 1 h 20</td><td>Heritage, suspended bridges, full day at a comfortable temperature</td></tr>
+    <tr><td>Annaba</td><td>~85 km from Filfila, 1 h 25</td><td>Coastal heritage, full day</td></tr>
     <tr><td>Collo</td><td>Coast west of Skikda</td><td>Trip depending on the day's weather</td></tr>
     <tr><td>Skikda city center</td><td>~20 km from Filfila</td><td>Museum, souks, short distance, accessible in any weather</td></tr>
   </tbody>
@@ -131,13 +131,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What to do in Skikda in winter?</h3>
-<p class="p2">Winter mainly revolves around <strong>heritage</strong>, the traditional hammam, Skikda's museum, the covered souks, and excursions to Constantine or Annaba. Swimming isn't the priority outside the June-to-November season, but the coastline remains beautiful to walk.</p>
+<p class="p2">Winter mainly revolves around <strong>heritage</strong>, the traditional hammam, Skikda's museum, the covered souks, and excursions to Constantine or Annaba. Swimming isn't the priority in winter: the water is cool and no rescue post is open (in 2023 they were staffed from 17 June to 30 September). The coastline remains beautiful to walk.</p>
 
 <h3 class="p1">Is it too cold to go out in Skikda in winter?</h3>
 <p class="p2">No. The <strong>Mediterranean climate</strong> stays mild, without the harsh cold of the country's interior. Sunny days allow comfortable outings, provided you plan for rain and wind.</p>
 
 <h3 class="p1">Which excursions should you favor in Skikda in winter?</h3>
-<p class="p2"><strong>Constantine (~100 km) and Annaba (~110 km)</strong> remain reachable in a day and suit winter well. Trips to Collo or Cap Bougaroun depend more on the day's weather.</p>
+<p class="p2"><strong>Constantine (~90 km from Filfila) and Annaba (~85 km)</strong> remain reachable in a day and suit winter well. Trips to Collo or Cap Bougaroun depend more on the day's weather.</p>
 
 <h3 class="p1">What to do on a rainy winter day in Skikda?</h3>
 <p class="p2"><strong>Skikda's museum</strong>, the covered souks, the traditional hammam, and fresh-fish restaurants remain accessible regardless of weather.</p>

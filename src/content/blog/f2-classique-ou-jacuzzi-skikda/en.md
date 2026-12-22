@@ -4,7 +4,7 @@ description: "Classic F2 or F2 with private jacuzzi in Filfila: differences in c
 heroAlt: "F2 apartment with private jacuzzi compared to the classic F2 at Résidence Oasis, Filfila, Skikda province"
 faq:
   - q: "Classic F2 or jacuzzi F2: what's the real difference?"
-    a: "Both apartments share the same base capacity, 4 guests, the same living space and the same equipment base (air conditioning, equipped kitchen, high-speed Wi-Fi, free parking). The only difference is the private jacuzzi and Norwegian sauna in the jacuzzi F2, absent from the classic F2. The choice comes down to budget and the type of stay you want, not a need for extra space."
+    a: "Both apartments share the same base capacity, 4 guests, and the same equipment base (air conditioning, equipped kitchen, high-speed Wi-Fi, free parking). The jacuzzi F2 is larger, 44 m² against 33 m² for the classic F2, and adds a private jacuzzi and a Norwegian sauna. The choice comes down to budget and the type of stay you want, not the number of travellers."
   - q: "What's the price difference between the two formats?"
     a: "The classic F2 starts from €{{TIER_F2_EUR}} / {{TIER_F2_DZD}} DA per night, the jacuzzi F2 from €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA, outside peak season. These reference rates apply for the rest of the year; both rise together during the summer according to the same seasonal pricing grid. A 10% discount applies to both from 7 nights onward."
   - q: "Does the jacuzzi F2 also work for a family of 4?"
@@ -23,7 +23,7 @@ faq:
 
 <h2>Two F2 apartments, one capacity, two different experiences</h2>
 
-<p>Before getting into detail, it's worth clearing up a point that often causes confusion: the classic F2 and the jacuzzi F2 are not distinguished by size. Both apartments sleep up to 4 guests at base capacity, with the option to add extra guests under the same conditions. The <a href="/en/blog/quelle-taille-appartement-choisir">apartment size guide by number of travellers</a> confirms this point for every format at the residence.</p>
+<p>Before getting into detail, it's worth clearing up a point that often causes confusion: the jacuzzi F2 is larger, 44 m² against 33 m² for the classic F2, but it does not sleep more people. Both apartments sleep up to 4 guests at base capacity, with the option to add extra guests under the same conditions. The <a href="/en/blog/quelle-taille-appartement-choisir">apartment size guide by number of travellers</a> compares the capacity of every format at the residence.</p>
 
 <h3>What the two F2 apartments have in common</h3>
 
@@ -31,7 +31,7 @@ faq:
 
 <h3>What actually sets them apart</h3>
 
-<p>The only structural difference is the addition, in the jacuzzi F2, of a two-seat private jacuzzi and a wood-cabin Norwegian sauna, both for free use and included in the nightly rate. The classic F2 includes neither. This wellness equipment, and this alone, accounts for the price gap between the two formats.</p>
+<p>The jacuzzi F2 has 11 m² more than the classic F2. Above all, it adds a two-seat private jacuzzi and a wood-cabin Norwegian sauna, both for free use and included in the nightly rate. The classic F2 includes neither. This wellness equipment, more than the floor area, accounts for the price gap between the two formats.</p>
 
 <h2>The classic F2: simplicity and a controlled budget</h2>
 
@@ -69,7 +69,7 @@ faq:
 
 <h2>Price comparison between the two formats</h2>
 
-<p>The rates below correspond to the base rate, applicable for the rest of the year; both formats rise together according to the same seasonal grid in June, July-August and September, with the relative gap between the two F2 units staying broadly consistent from one period to the next.</p>
+<p>The rates below correspond to the base rate, applicable for the rest of the year; both formats rise together according to the same seasonal grid in June, July-August and September, with the gap in dinars between the two F2 units staying broadly consistent from one period to the next.</p>
 
 <table>
   <thead>
@@ -89,7 +89,7 @@ faq:
 
 <ul>
   <li>Couple on a romantic getaway or honeymoon: the jacuzzi F2 better suits this type of stay</li>
-  <li>Family of 4 on a tight budget: the classic F2 covers the same space needs at a more accessible rate</li>
+  <li>Family of 4 on a tight budget: the classic F2 sleeps the same number of people at a more accessible rate</li>
   <li>Off-season stay, autumn or winter: the jacuzzi and sauna really come into their own after a cool coastal walk</li>
   <li>Short stopover, one to three nights: the classic F2 remains sufficient without extra equipment</li>
   <li>Couple's anniversary or a special occasion: the jacuzzi F2 adds a dimension the classic F2 doesn't offer</li>
@@ -128,7 +128,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Classic F2 or jacuzzi F2: what's the real difference?</h3>
-<p class="p2">Both apartments share the <strong>same base capacity of 4 guests</strong> and the same equipment base. The only difference is the private jacuzzi and Norwegian sauna in the jacuzzi F2, absent from the classic F2. See the <a href="/en/blog/appartement-jacuzzi-skikda">full details of the apartment with jacuzzi</a> for more.</p>
+<p class="p2">Both apartments share the <strong>same base capacity of 4 guests</strong> and the same equipment base. The jacuzzi F2 is larger (44 m² against 33 m²) and adds a private jacuzzi and a Norwegian sauna, absent from the classic F2. See the <a href="/en/blog/appartement-jacuzzi-skikda">full details of the apartment with jacuzzi</a> for more.</p>
 
 <h3 class="p1">What's the price difference between the two formats?</h3>
 <p class="p2">The classic F2 starts <strong>from €{{TIER_F2_EUR}} / {{TIER_F2_DZD}} DA</strong> per night, the jacuzzi F2 from <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong>, outside peak season. A 10% discount applies to both from 7 nights onward.</p>

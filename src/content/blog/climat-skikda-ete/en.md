@@ -1,10 +1,10 @@
 ---
 title: "What's the Weather Like in Skikda in Summer?"
 description: "Skikda's summer climate: heat, the sea at 26°C in August, crowds and rates. July vs August comparison and tips for picking your dates in 2026."
-heroAlt: "Filfila beach under the summer sun, Skikda region"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "What's the weather like in Skikda in summer?"
-    a: "Summer in Skikda, from July to August, is hot and dry with strong daily sunshine and a sea that reaches about 26°C in the height of August. It's the busiest period of the year on the coast, driven by a bathing season that officially runs from June to November."
+    a: "Summer in Skikda, from July to August, is hot and dry with strong daily sunshine and a sea that reaches about 26°C in the height of August. It's the busiest period of the year on the coast. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm."
   - q: "July or August: which month should you choose for a stay in Skikda?"
     a: "July marks the real start of the high season, with heat already well established and crowds building gradually. August concentrates the year's most stable heat and the peak tourist crowd, with the sea at its highest temperature, around 26°C. The two months are climatically similar; the main difference is the level of crowding, which is more pronounced in August."
   - q: "Is the sea really 26°C in summer in Skikda?"
@@ -17,7 +17,7 @@ faq:
     a: "The first half of July stays a bit calmer than the height of summer, while already offering a well-warmed sea and stable weather. For an even better balance between warm sea and reduced crowds, late September, outside the strict summer season, is also worth considering."
 ---
 
-<p>In Skikda, summer settles in from July to August with a hot, dry Mediterranean climate, strong sunshine and a sea that reaches about 26°C in the height of August. It's the busiest time of year on the coast, driven by a bathing season that officially runs from June to November.</p>
+<p>In Skikda, summer settles in from July to August with a hot, dry Mediterranean climate, strong sunshine and a sea that reaches about 26°C in the height of August. It's the busiest time of year on the coast. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm.</p>
 
 <p>For a French-speaking traveller, an expatriate, or a member of the diaspora planning a stay, summer in Skikda raises a simple but decisive question: when to book to enjoy a warm sea without the heaviest crowds, and what the days of July and August actually look like on this stretch of the Algerian coast. This article breaks down the summer climate month by month, sea temperature, how rates and crowds evolve, and the activities and habits that make the most of the season.</p>
 
@@ -47,7 +47,7 @@ faq:
 
 <h2>The sea in summer: temperature and bathing comfort</h2>
 
-<p>The <strong>bathing season</strong> in Skikda officially runs from June to November, but summer is undeniably its core. The sea warms up progressively from June, crosses a clear threshold in July, then reaches its annual peak of about 26°C in the height of August. This water temperature, combined with long, sunny days, explains why July-August remains the most sought-after period for families and groups enjoying the beaches of <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> or Grande Plage.</p>
+<p>In Skikda, the <strong>water stays pleasant</strong> from June to November, but summer is undeniably the core of the season, and the only period when the authorised beaches are supervised. The sea warms up progressively from June, crosses a clear threshold in July, then reaches its annual peak of about 26°C in the height of August. This water temperature, combined with long, sunny days, explains why July-August remains the most sought-after period for families and groups enjoying the beaches of <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> or Grande Plage.</p>
 
 <p>Compared to neighbouring seasons, summer's water clearly outshines <a href="/en/blog/climat-skikda-printemps">spring's</a>, still cold in May, and stays warmer than autumn's from late September onward. For a swimmer who values a comfortable sea above all for long sessions, summer remains the reference period, despite heavier crowds than the rest of the year.</p>
 
@@ -73,7 +73,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Summer (July-August)</td><td>Warmest sea, most stable weather</td><td>Rates and crowds at their peak</td></tr>
-    <tr><td><a href="/en/blog/climat-skikda-automne">Autumn</a> (October-November)</td><td>Sea still warm in October, falling rates</td><td>Bathing window closing</td></tr>
+    <tr><td><a href="/en/blog/climat-skikda-automne">Autumn</a> (October-November)</td><td>Sea still warm in October, falling rates</td><td>No rescue post open, sea cooling</td></tr>
     <tr><td><a href="/en/blog/climat-skikda-hiver">Winter</a> (December-February)</td><td>Lowest rates, mild climate compared to Europe</td><td>No swimming, more frequent rain</td></tr>
     <tr><td><a href="/en/blog/climat-skikda-printemps">Spring</a> (March-May)</td><td>Soft light, favourable rates</td><td>Sea still too cold for swimming</td></tr>
   </tbody>
@@ -96,7 +96,7 @@ faq:
 <ul>
   <li>Booking at the last minute expecting to easily find an available F3 or F2 jacuzzi in the height of August</li>
   <li>Planning a long car trip in the early afternoon, the hottest time of day</li>
-  <li>Underestimating crowds at the best-known beaches without planning an alternative like Les Calatines</li>
+  <li>Underestimating crowds at the best-known beaches without planning to come early in the morning or late in the day</li>
   <li>Forgetting to check the air conditioning is working properly before confirming a booking in peak heat</li>
   <li>Comparing Skikda's summer directly to more humid Northern European summers, when the heat here stays dry and tempered by the sea breeze</li>
 </ul>
@@ -107,7 +107,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, a welcome advantage for an extended summer stay despite base rates being higher than in low season. The <a href="/en/contact">contact page and directions</a> lets you check exact availability for your planned dates.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, a welcome advantage for an extended summer stay despite base rates being higher than in low season. The <a href="/en/contact">contact page and directions</a> lets you check exact availability for your planned dates.</p>
 
 <h2>Conclusion</h2>
 
@@ -116,7 +116,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What's the weather like in Skikda in summer?</h3>
-<p class="p2">Summer in Skikda, from July to August, is <strong>hot and dry</strong> with strong daily sunshine and a sea that reaches about 26°C in the height of August. It's the busiest time of year, driven by a bathing season running from June to November.</p>
+<p class="p2">Summer in Skikda, from July to August, is <strong>hot and dry</strong> with strong daily sunshine and a sea that reaches about 26°C in the height of August. It's the busiest time of year. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm.</p>
 
 <h3 class="p1">July or August: which month should you choose for a stay in Skikda?</h3>
 <p class="p2"><strong>July</strong> marks the real start of high season, with crowds building gradually. <strong>August</strong> concentrates peak crowds and the sea at its highest temperature, around 26°C. The main difference is the level of crowding.</p>

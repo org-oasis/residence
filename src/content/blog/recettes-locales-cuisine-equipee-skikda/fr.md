@@ -2,7 +2,7 @@
 title: "Quelles recettes algériennes cuisiner à Skikda ?"
 description: "Chorba, couscous, chakhchoukha, poisson grillé : recettes algériennes à préparer dans la cuisine équipée d'un appartement à Filfila, Skikda."
 datePublished: "2026-10-02"
-dateModified: "2026-10-02"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - chorba couscous skikda
   - poisson grillé maison skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Ingrédients et plat algérien préparé dans la cuisine équipée d'un appartement de la Résidence Oasis à Filfila"
+heroAlt: "Parc aquatique vu du ciel, avec ses bassins et ses toboggans, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on vraiment cuisiner des plats algériens traditionnels dans un appartement de vacances à Skikda ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Quels plats algériens sont les plus simples à préparer en appartement de vacances ?"
     a: "La chorba frik, le mhadjeb et le poisson grillé citron-huile d'olive restent les plus accessibles avec un équipement standard, en une trentaine de minutes à une heure. Le couscous et la chakhchoukha demandent davantage de temps et de place sur le plan de travail, plus adaptés à un F3 avec terrasse qu'à un studio."
   - q: "Où acheter les ingrédients pour cuisiner ces recettes autour de Filfila ?"
-    a: "Les commerces de proximité de Filfila couvrent l'épicerie courante, tandis que le marché de Filfila et les étals du centre de Skikda, à environ 20 km, offrent un choix plus large de fruits, légumes et poisson frais. Le poisson s'achète idéalement le matin, directement au débarquement ou au marché, pour une fraîcheur optimale."
+    a: "Les commerces de proximité de Filfila couvrent l'épicerie courante, tandis que le marché et les étals du centre de Skikda, à environ 20 km, offrent un choix plus large de fruits et de légumes. Pour le poisson, le port de Stora, à environ 30 minutes de route, reste la référence : demandez la veille sur le quai quand revenir, car l'heure dépend de la météo."
   - q: "Cuisiner soi-même revient-il vraiment moins cher qu'au restaurant à Skikda ?"
     a: "Oui, sur un séjour de plusieurs jours l'écart reste net, en particulier pour une famille. Acheter du poisson frais ou des légumes au marché puis les cuisiner soi-même coûte sensiblement moins qu'une succession de dîners au restaurant, un levier budgétaire qui s'ajoute à la remise de 10 % accordée à partir de 7 nuits de réservation."
   - q: "Quel format d'appartement choisir pour cuisiner un couscous ou un repas pour un grand groupe ?"
@@ -93,9 +93,9 @@ faq:
 
 <ul>
   <li>Commerces de proximité à Filfila pour l'épicerie de base (semoule, épices, conserves)</li>
-  <li>Le <a href="/fr/blog/marche-filfila-produits-frais">marché de Filfila pour les produits frais</a> : fruits, légumes, parfois poisson selon les arrivages</li>
+  <li>Les mêmes commerces pour les <a href="/fr/blog/marche-filfila-produits-frais">fruits et légumes du quotidien à Filfila</a>, qui n'a pas de marché</li>
   <li>Le centre-ville de Skikda, à environ 20 km, pour un choix plus large de viande, poisson et épices</li>
-  <li>Achat du poisson de préférence le matin, pour une fraîcheur optimale avant la cuisson du soir</li>
+  <li>Le port de Stora, à environ 30 minutes de route, pour le poisson du jour, à garder au froid jusqu'à la cuisson</li>
 </ul>
 
 <h2>Adapter la recette au format d'appartement</h2>
@@ -123,7 +123,7 @@ faq:
   <li>Réserver les plats longs (couscous, chakhchoukha) aux jours sans excursion prévue</li>
   <li>Alterner cuisine maison et sorties au restaurant pour équilibrer budget et découverte</li>
   <li>Vérifier la liste des ustensiles disponibles avant réservation si un plat précis est prévu</li>
-  <li>Privilégier le poisson du matin pour les recettes de poisson grillé</li>
+  <li>Privilégier le poisson du jour pour les recettes de poisson grillé</li>
 </ul>
 
 <h2>Réserver le bon format pour cuisiner à Skikda</h2>
@@ -145,7 +145,7 @@ faq:
 <p class="p2">La <strong>chorba frik, le mhadjeb et le poisson grillé</strong> restent les plus accessibles avec un équipement standard, en une trentaine de minutes à une heure. Le couscous et la chakhchoukha demandent davantage de temps, plus adaptés à un <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse</a> qu'à un studio.</p>
 
 <h3 class="p1">Où acheter les ingrédients pour cuisiner ces recettes autour de Filfila ?</h3>
-<p class="p2">Les commerces de proximité de Filfila couvrent l'épicerie courante, tandis que le <a href="/fr/blog/marche-filfila-produits-frais">marché de Filfila</a> et les étals du centre de Skikda, à environ 20 km, offrent un choix plus large de fruits, légumes et poisson frais.</p>
+<p class="p2">Les commerces de proximité de Filfila couvrent l'épicerie courante, tandis que le <a href="/fr/blog/souks-marches-skikda">marché du centre de Skikda</a>, à environ 20 km, offre un choix plus large de fruits et de légumes. Pour le poisson, le port de Stora reste la référence.</p>
 
 <h3 class="p1">Cuisiner soi-même revient-il vraiment moins cher qu'au restaurant à Skikda ?</h3>
 <p class="p2">Oui, sur un séjour de plusieurs jours l'écart reste net, en particulier pour une famille. Ce levier budgétaire s'ajoute à la <strong>remise de 10 % accordée à partir de 7 nuits</strong> de réservation.</p>

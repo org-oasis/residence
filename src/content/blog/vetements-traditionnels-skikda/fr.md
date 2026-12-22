@@ -12,7 +12,7 @@ keywords:
   - vêtement algérien skikda
   - où acheter tenue traditionnelle
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Tissus et broderies colorées évoquant les tenues traditionnelles algériennes dans un souk de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où trouver une tenue traditionnelle algérienne à Skikda ?"

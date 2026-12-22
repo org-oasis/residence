@@ -1,12 +1,12 @@
 ---
 title: "Where to Eat Fresh Fish in Collo, Near Skikda?"
-description: "Fresh fish in Collo: a fishing village over an hour from Filfila, what's on the plate, and how to plan the trip."
-heroAlt: "Small fish restaurants in the fishing village of Collo, on the western coast of Skikda province"
+description: "Fresh fish in Collo: a fishing village 1 h 35 from Filfila, what's on the plate, and how to plan the trip."
+heroAlt: "Aerial view of a tourist complex and the seafront road, Skikda province"
 faq:
   - q: "Where can you eat fresh fish in Collo?"
-    a: "In the small restaurants set up near the village harbour, over an hour's drive from Filfila. The choice is more limited than in Stora, but the fish comes straight from local fishing, in a village atmosphere still largely untouched by mass tourism."
+    a: "In the small restaurants set up near the village harbour, about 1 hour 35 minutes' drive from Filfila. The choice is more limited than in Stora, but the fish comes straight from local fishing, in a village atmosphere still largely untouched by mass tourism."
   - q: "Is Collo far from Filfila?"
-    a: "Allow over an hour's drive from the Jeanne d'Arc district in Filfila, along the coastal road that follows the western coastline of the Skikda region. No direct, regular public transport serves Collo, so a vehicle remains necessary to plan the trip."
+    a: "Allow about 1 hour 35 minutes of driving (85 km) from the Jeanne d'Arc district in Filfila, on an inland road. No direct public transport line is confirmed from Filfila, so a vehicle remains necessary to plan the trip."
   - q: "Does the fish in Collo differ from the fish in Stora?"
     a: "The species available stay broadly similar, since it's the same stretch of coast in the Skikda region: sardine, sea bream, red mullet, grouper and octopus depending on the season. The real difference lies in the atmosphere: Collo keeps a more authentic fishing-village pace, with a more limited choice of restaurants than the lively harbour of Stora."
   - q: "Should you book a table in Collo in summer?"
@@ -14,10 +14,10 @@ faq:
   - q: "Can you combine Collo with a day at the beach?"
     a: "Yes, but it's better to treat Collo as a separate excursion rather than a quick stop. The round trip already takes up a good part of the day, leaving little time for a proper swim the same day on top of lunch."
   - q: "Where should you stay to plan a food trip to Collo?"
-    a: "The Jeanne d'Arc district in Filfila remains the most practical starting point, 700 m from the sea and with direct access to the coastal road heading west. Résidence Oasis offers seven apartments there, from studio to F3 with terrace, to combine daily beach time with occasional food excursions."
+    a: "The Jeanne d'Arc district in Filfila remains the most practical starting point, 700 m from the sea and with direct access to the road heading west. Résidence Oasis offers seven apartments there, from studio to F3 with terrace, to combine daily beach time with occasional food excursions."
 ---
 
-<p><strong>Fresh fish in Collo</strong> is best eaten at the small restaurants of the village, over an hour's drive from Filfila, on the western coast of the Skikda region. The choice there is more modest than in Stora, but the fish comes straight from local fishing, in a village atmosphere still largely untouched by beach tourism.</p>
+<p><strong>Fresh fish in Collo</strong> is best eaten at the small restaurants of the village, about 1 hour 35 minutes' drive from Filfila, on the western coast of the Skikda region. The choice there is more modest than in Stora, but the fish comes straight from local fishing, in a village atmosphere still largely untouched by beach tourism.</p>
 
 <p>For a traveller based in Filfila, Collo represents a different kind of outing from those focused on the beach or heritage: a food-and-landscape excursion to a wilder stretch of coastline, where daily life is still shaped by fishing rather than by the tourist calendar. This article details what's on the plate in Collo, how to plan the trip from Filfila, and how it compares to the region's other fish addresses.</p>
 
@@ -31,11 +31,11 @@ faq:
 
 <h3>What local fishing brings to the table</h3>
 
-<p>As along the rest of the region's coast, fishing in Collo varies by season. Sardine, sea bream, red mullet, grouper and octopus come up regularly on the tables, rounded out by squid or shrimp depending on the day's catch. The menu at Collo's small restaurants therefore naturally changes from one day to the next, depending on what the boats brought back that morning.</p>
+<p>As along the rest of the region's coast, fishing in Collo varies by season. Sardine, sea bream, red mullet, grouper and octopus come up regularly on the tables, rounded out by squid or shrimp depending on the day's catch. The menu at Collo's small restaurants therefore naturally changes from one day to the next, depending on what the boats brought back.</p>
 
 <h2>How to get to Collo from Filfila</h2>
 
-<p>From the Jeanne d'Arc district in Filfila, allow over an hour's drive to reach Collo, along the coastal road that follows a good stretch of the region's western coastline. The drive itself is pleasant, with sea views along the way, but requires careful driving on a winding coastal road.</p>
+<p>From the Jeanne d'Arc district in Filfila, allow about 1 hour 35 minutes of driving to reach Collo, 85 km away. The road runs inland, through Tamalous, not along the sea. It requires careful driving on a winding road.</p>
 
 <h3>A vehicle is essential</h3>
 
@@ -48,7 +48,7 @@ faq:
     <tr><th>Criterion</th><th>Collo</th><th>Stora</th><th>Filfila / Jeanne d'Arc</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance from Filfila</td><td>Over an hour's drive</td><td>~20 minutes</td><td>On site</td></tr>
+    <tr><td>Distance from Filfila</td><td>~1 h 35 drive</td><td>~30 minutes</td><td>On site</td></tr>
     <tr><td>Number of restaurants</td><td>Limited</td><td>Numerous, renowned</td><td>Varied, more scattered</td></tr>
     <tr><td>Atmosphere</td><td>Authentic fishing village</td><td>Lively, touristic harbour</td><td>Seaside, family-friendly</td></tr>
     <tr><td>Best suited for</td><td>Full-day food excursion</td><td>Half-day outing</td><td>Everyday meal</td></tr>
@@ -57,7 +57,7 @@ faq:
 
 <h2>Planning a food day in Collo</h2>
 
-<p>A trip to Collo is best built around a fish lunch rather than treated as a quick stop. Since the round trip already takes up a good part of the day, it's best to plan an early departure, a stop in the village to watch the harbour's activity in late morning, then lunch before heading back.</p>
+<p>A trip to Collo is best built around a fish lunch rather than treated as a quick stop. Since the round trip already takes up a good part of the day, it's best to plan an early departure, a stop in the village to watch the harbour's activity, then lunch before heading back.</p>
 
 <h3>When to go to make the most of Collo</h3>
 
@@ -86,7 +86,7 @@ faq:
   <li>Combining Collo with another distant excursion on the same day</li>
   <li>Expecting as wide a choice of restaurants as in Stora or the Jeanne d'Arc district</li>
   <li>Setting off without a vehicle, relying on a regular public transport line that doesn't exist</li>
-  <li>Arriving late in the early afternoon, missing the harbour's activity in late morning</li>
+  <li>Coming to watch the boats return without asking the time at the harbour: it depends on the sea and the season</li>
 </ul>
 
 <h2>Collo for groups and families</h2>
@@ -95,11 +95,11 @@ faq:
 
 <h2>Where to stay to easily plan a trip to Collo</h2>
 
-<p>To combine daily beaches with an occasional trip to Collo, staying in the Jeanne d'Arc district in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, with direct access to the coastal road heading west. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>To combine daily beaches with an occasional trip to Collo, staying in the Jeanne d'Arc district in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, with direct access to the road heading west. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, with no deposit required at all. A 10% discount applies from 7 nights onward, useful for organising a stay combining several days in Filfila with a food excursion to Collo without stretching the budget.</p>
+<p>Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, with no deposit required at all. A 10% discount applies from 7 nights onward, useful for organising a stay combining several days in Filfila with a food excursion to Collo without stretching the budget.</p>
 
 <h2>Conclusion</h2>
 
@@ -108,10 +108,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you eat fresh fish in Collo?</h3>
-<p class="p2">In the small restaurants set up near the <strong>village harbour</strong>, over an hour's drive from Filfila. The choice is more limited than in Stora, but the fish comes straight from local fishing.</p>
+<p class="p2">In the small restaurants set up near the <strong>village harbour</strong>, about 1 hour 35 minutes' drive from Filfila. The choice is more limited than in Stora, but the fish comes straight from local fishing.</p>
 
 <h3 class="p1">Is Collo far from Filfila?</h3>
-<p class="p2">Allow <strong>over an hour's drive</strong> from the Jeanne d'Arc district in Filfila, along the coastal road that follows the western coastline of the Skikda region. No direct, regular public transport serves Collo.</p>
+<p class="p2">Allow <strong>about 1 hour 35 minutes of driving</strong> (85 km) from the Jeanne d'Arc district in Filfila, on an inland road. No direct public transport line is confirmed from Filfila.</p>
 
 <h3 class="p1">Does the fish in Collo differ from the fish in Stora?</h3>
 <p class="p2">The species stay broadly similar: sardine, sea bream, red mullet, grouper and octopus depending on the season. The difference lies mainly in the atmosphere, closer to the <strong>daily life of fishermen</strong> than in Stora.</p>

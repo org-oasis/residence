@@ -12,7 +12,7 @@ keywords:
   - algerian sweets skikda
   - where to eat dessert in skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Assortment of oriental pastries and mint tea served on a table in Skikda"
+heroAlt: "Aerial view of the seafront, the coast road and a water park, Skikda province"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What are the traditional desserts to try in Skikda?"
@@ -75,7 +75,7 @@ faq:
   <tbody>
     <tr><td>Jeanne d'Arc neighbourhood (Filfila)</td><td>On-site</td><td>Local shops, limited choice</td></tr>
     <tr><td>Central Skikda</td><td>~20 km</td><td>Traditional pastry shops, wide choice</td></tr>
-    <tr><td>Stora port</td><td>~20 minutes by car</td><td>Seafront cafés with pastries</td></tr>
+    <tr><td>Stora port</td><td>~30 minutes by car</td><td>Seafront cafés with pastries</td></tr>
   </tbody>
 </table>
 
@@ -125,7 +125,7 @@ faq:
 
 <p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from central Skikda, a convenient spot for reaching central Skikda's traditional pastry shops while enjoying the beach every day. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people, all with a full kitchen. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> lets you see the equipped kitchens.</p>
 
-<p>Booking is handled directly via WhatsApp, with a one-night deposit paid by bank transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
+<p>Booking is handled directly via WhatsApp, with a one-night deposit paid by CCP transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 
 <h2>Conclusion</h2>
 
@@ -143,7 +143,7 @@ faq:
 <p class="p2">Yes, many are traditionally associated with <strong>weddings, Eid or Friday family meals</strong>. During Ramadan, they hold a special place at the moment of breaking the fast.</p>
 
 <h3 class="p1">Can you make these desserts yourself during your stay?</h3>
-<p class="p2">Yes, with a <strong>kitchen that has an oven</strong>. The apartments at Résidence Oasis in Filfila all include a full kitchen, making it possible to buy semolina, honey and dried fruit locally, including via <a href="/en/blog/marche-filfila-produits-frais">Filfila's market</a>.</p>
+<p class="p2">Yes, with a <strong>kitchen that has an oven</strong>. The apartments at Résidence Oasis in Filfila all include a full kitchen, making it possible to buy semolina, honey and dried fruit in <a href="/en/blog/marche-filfila-produits-frais">Filfila's neighbourhood shops</a> for the basics, or at the market in central Skikda, about 20 km away, for a wider choice.</p>
 
 <h3 class="p1">Are these desserts suitable for children?</h3>
 <p class="p2">Generally yes, especially <strong>kalb el louz and griouech</strong>, served in small bites that are easy to share. Baklawa and makroud remain very sweet, so it's worth watching younger children's portions.</p>

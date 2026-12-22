@@ -12,20 +12,20 @@ keywords:
   - fruit vegetables filfila
   - stora fresh fish shopping
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Fresh fruit and vegetable stall typical of a market near Skikda"
+heroAlt: "Water park seen from the air, with its pools and slides, Skikda province"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you buy fresh produce in Filfila?"
     a: "The Jeanne d'Arc neighborhood in Filfila has local shops (fruit, vegetables, groceries) that are convenient for everyday shopping. For a wider selection of fruit and vegetables or a traditional market atmosphere, downtown Skikda, about 20 km away, remains the reference. For fresh fish, the port of Stora, about thirty minutes away, is the most reliable address in the province."
   - q: "Can you buy fresh fish directly at Stora?"
-    a: "Yes, the port of Stora lets you buy fresh fish directly, alongside the restaurants set up on site. Fishing boats return in the late morning and early afternoon, guaranteeing a freshness hard to match elsewhere along the province's coastline."
+    a: "Yes, the port of Stora lets you buy fresh fish directly, alongside the restaurants set up on site. The time the boats return changes with the weather and the season: the simplest way is to ask on the quay the day before."
   - q: "Do you need to go all the way downtown to Skikda for proper grocery shopping?"
     a: "Not necessarily. Filfila's local shops cover everyday needs. Downtown, about 20 km away, becomes useful for a wider selection, larger quantities, or simply the experience of a traditional Algerian market."
   - q: "Is it easy to cook in the apartment with fresh produce bought locally?"
     a: "Yes. Every Résidence Oasis apartment has a fully equipped kitchen (stovetop, oven, refrigerator), making it easy to store and prepare fresh produce bought in Filfila, Stora, or downtown, without relying exclusively on restaurants during the stay."
   - q: "What's the best time to find seasonal fruit and vegetables in Skikda?"
     a: "The summer season, from June to September, is when summer fruit is at its peak on the stalls — watermelon, melon, grapes, and figs are among the local classics. This period coincides with the busiest swimming season, which keeps Filfila's local shops especially active."
-  - q: "Does the Filfila or Skikda market accept card payments?"
+  - q: "Do Filfila's shops and the Skikda market accept cards?"
     a: "Local shops and traditional markets run very largely on cash, in Algerian dinars. It's recommended to carry enough cash for buying fresh produce, whether in Filfila, downtown Skikda, or the port of Stora."
 ---
 
@@ -51,11 +51,11 @@ faq:
 
 <h2>Stora, the reference for fresh fish</h2>
 
-<p>The <a href="/en/blog/poisson-frais-stora">port of Stora</a>, about twenty minutes from Filfila, remains the best address in the whole province for buying fresh fish directly. Fishing boats return in the late morning and early afternoon, supplying both the port's restaurants and individuals coming to buy fish to cook in their apartment.</p>
+<p>The <a href="/en/blog/poisson-frais-stora">port of Stora</a>, about thirty minutes from Filfila, remains the best address in the whole province for buying fresh fish directly. The time the fishing boats return changes with the weather and the season, but their catch supplies both the port's restaurants and individuals coming to buy fish to cook in their apartment.</p>
 
 <h3>How buying fish at Stora works</h3>
 
-<p>Vendors sell the day's catch depending on what came in, generally right on the quay or at small stalls near the boats. It's worth arriving relatively early after the boats return to benefit from the widest choice, before the best pieces go to the port's restaurants or the first buyers.</p>
+<p>Vendors sell the day's catch depending on what came in, generally right on the quay or at small stalls near the boats. It's worth asking the day before when the boats return and arriving soon after, to benefit from the widest choice, before the best pieces go to the port's restaurants or the first buyers.</p>
 
 <h3>Cooking Stora's fish at Résidence Oasis</h3>
 
@@ -71,7 +71,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Jeanne d'Arc neighborhood (Filfila)</td><td>On site</td><td>Fruit, vegetables, basic groceries</td></tr>
-    <tr><td>Port of Stora</td><td>~20 minutes by car</td><td>Fresh fish of the day</td></tr>
+    <tr><td>Port of Stora</td><td>~30 minutes by car</td><td>Fresh fish of the day</td></tr>
     <tr><td>Downtown Skikda</td><td>~20 km</td><td>Markets, wider choice, specialty products</td></tr>
   </tbody>
 </table>
@@ -106,7 +106,7 @@ faq:
 
 <ul>
   <li>Waiting until the last day of the stay to look for fresh produce, when local shops cover everyday needs from the moment you arrive</li>
-  <li>Heading to Stora late in the afternoon expecting the best fish selection, when boats return in the late morning</li>
+  <li>Heading to Stora late in the afternoon expecting the best fish selection, without having asked when the boats come in</li>
   <li>Planning to pay only by card, when cash remains largely dominant for this type of purchase</li>
   <li>Underestimating the travel time downtown for a fuller shop, about 20 km from Filfila</li>
   <li>Never using the apartment's equipped kitchen, when it makes it easy to put locally bought produce to good use</li>
@@ -134,7 +134,7 @@ faq:
 <p class="p2">The <strong>Jeanne d'Arc neighborhood</strong> has local shops for everyday shopping. For a wider choice, downtown Skikda, about 20 km away, remains the reference. For fresh fish, the <a href="/en/blog/poisson-frais-stora">port of Stora</a> is the most reliable address.</p>
 
 <h3 class="p1">Can you buy fresh fish directly at Stora?</h3>
-<p class="p2">Yes, alongside the port's restaurants. <strong>Fishing boats</strong> return in the late morning and early afternoon, guaranteeing a freshness hard to match elsewhere along the coast.</p>
+<p class="p2">Yes, alongside the port's restaurants. The time the <strong>fishing boats</strong> return changes with the weather and the season: ask on the quay the day before.</p>
 
 <h3 class="p1">Do you need to go all the way downtown for proper grocery shopping?</h3>
 <p class="p2">Not necessarily. Filfila's shops cover everyday needs. <strong>Downtown</strong>, about 20 km away, becomes useful for a wider selection or larger quantities.</p>
@@ -145,5 +145,5 @@ faq:
 <h3 class="p1">What's the best time to find seasonal fruit and vegetables in Skikda?</h3>
 <p class="p2">The <strong>summer season, from June to September</strong>, is when summer fruit peaks on the stalls (watermelon, melon, grapes, figs), matching the busiest swimming season.</p>
 
-<h3 class="p1">Does the Filfila or Skikda market accept card payments?</h3>
+<h3 class="p1">Do Filfila's shops and the Skikda market accept cards?</h3>
 <p class="p2">Local shops and traditional markets run very largely on <strong>cash</strong>, in Algerian dinars. Carrying cash is recommended for this type of purchase.</p>

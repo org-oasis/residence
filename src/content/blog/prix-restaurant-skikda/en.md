@@ -1,7 +1,7 @@
 ---
 title: "How Much Does a Restaurant Meal Cost in Skikda? 2026 Guide"
 description: "Restaurant meal prices in Skikda in 2026: sandwich shop, local diner, classic restaurant, fresh fish. Budget grid by traveller profile."
-heroAlt: "Seaside café terrace in Skikda, Skikda province"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "How much does a restaurant meal cost in Skikda?"
     a: "Plan for about 400 to 800 DA for a sandwich or a popular local diner, 1,200 to 2,500 DA for a single dish at a classic restaurant, and 2,500 to 5,000 DA or more for a fish or seafood meal by the sea. Cafés and breakfasts stay noticeably cheaper, often under 500 DA."

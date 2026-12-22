@@ -1,7 +1,7 @@
 ---
 title: "Can You Go Diving in Skikda? 2026 Guide"
 description: "Diving in Skikda: sea conditions, best spots, ideal season, snorkeling or scuba, and practical tips for organising an outing in 2026."
-heroAlt: "Rocky Skikda coastline suited to diving and snorkeling near Stora"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Can you go diving in Skikda?"
     a: "Yes. The Skikda coast, particularly around Stora and Cap Bougaroun, offers a rocky underwater relief suited to both snorkeling and supervised scuba diving. The water reaches around 26 °C in August, with a favourable season from June to November. The activity remains more niche than on the western part of the country, which means checking available providers carefully before heading out."

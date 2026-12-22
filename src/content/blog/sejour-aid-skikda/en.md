@@ -12,7 +12,7 @@ keywords:
   - family eid stay
   - eid holiday skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "A festive street in Skikda with families gathering near Filfila"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you spend Eid in Skikda away from your immediate family?"
@@ -22,7 +22,7 @@ faq:
   - q: "Should you book accommodation earlier for a stay during Eid?"
     a: "Yes, this is recommended. Both Eid holidays trigger heavy family travel within Algeria, which tightens accommodation availability and increases traffic on the roads leading to Skikda and Filfila. Booking several weeks ahead, especially for an extended family group, avoids last-minute disappointments."
   - q: "Can you swim in Skikda during Eid?"
-    a: "This mostly depends on where Eid falls that year, since the Islamic calendar is lunar and shifts each year relative to the solar calendar. If Eid falls between June and November, the swimming season is open and Filfila's beaches remain accessible as usual, with morning and late afternoon being the most comfortable times during peak heat."
+    a: "This mostly depends on where Eid falls that year, since the Islamic calendar is lunar and shifts each year relative to the solar calendar. If Eid falls between June and November, the water is pleasant and Filfila's beaches remain accessible, with morning and late afternoon being the most comfortable times during peak heat. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021."
   - q: "What is the difference between Eid al-Fitr and Eid al-Adha for a stay?"
     a: "Eid al-Fitr marks the end of Ramadan and centers on family visits, new clothes for children, and pastries exchanged with neighbors. Eid al-Adha, a couple of months later, revolves around the ritual sacrifice and a large family meal at home, which makes this period more centered on the accommodation than on outings."
   - q: "What kind of accommodation suits an extended-family Eid stay best?"
@@ -82,7 +82,7 @@ faq:
 
 <h2>Road traffic and accommodation availability</h2>
 
-<p>Both Eid holidays trigger heavy family travel within Algeria. Many residents of other provinces or of the diaspora return to Skikda for the occasion, which mechanically tightens accommodation availability and increases traffic on the roads leading to the city, about 20 km from Filfila, as well as on the roads coming from Constantine, about 100 km away, and Annaba, about 110 km away.</p>
+<p>Both Eid holidays trigger heavy family travel within Algeria. Many residents of other provinces or of the diaspora return to Skikda for the occasion, which mechanically tightens accommodation availability and increases traffic on the roads leading to the city, about 20 km from Filfila, as well as on the roads coming from Constantine, about 90 km from Filfila, and Annaba, about 85 km away.</p>
 
 <h3>Booking ahead</h3>
 
@@ -94,7 +94,7 @@ faq:
 
 <h3>The beach, still accessible</h3>
 
-<p>Filfila's beaches, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), remain accessible as usual during Eid, whatever day the holiday falls on. If the date coincides with the swimming season from June to November, the day can easily combine prayer and family visits in the morning with a relaxing moment by the sea in the afternoon.</p>
+<p>Filfila's beaches, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), remain accessible as usual during Eid, whatever day the holiday falls on. If the date falls in summer, the day can easily combine prayer and family visits in the morning with a relaxing moment by the sea in the afternoon.</p>
 
 <h3>Family outings beyond the holiday itself</h3>
 
@@ -147,7 +147,7 @@ faq:
 <p class="p2">Yes. Both Eid holidays trigger <strong>heavy family travel</strong> within Algeria, which tightens accommodation availability and traffic on the roads leading to Skikda. Booking several weeks ahead remains recommended.</p>
 
 <h3 class="p1">Can you swim in Skikda during Eid?</h3>
-<p class="p2">It depends on where Eid falls that year, since the Islamic calendar is lunar. If Eid falls between <strong>June and November</strong>, the swimming season is open and Filfila's beaches remain accessible as usual.</p>
+<p class="p2">It depends on where Eid falls that year, since the Islamic calendar is lunar. If Eid falls between <strong>June and November</strong>, the water is pleasant and Filfila's beaches remain accessible. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">What is the difference between Eid al-Fitr and Eid al-Adha for a stay?</h3>
 <p class="p2"><strong>Eid al-Fitr</strong> marks the end of Ramadan with visits and new clothes for children. <strong>Eid al-Adha</strong>, a couple of months later, centers on the ritual sacrifice and a large family meal at home.</p>

@@ -12,7 +12,7 @@ keywords:
   - architecture religieuse skikda
   - centre-ville skikda mosquées
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Rues du centre-ville de Skikda où se concentrent les mosquées historiques et récentes"
+heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles mosquées visiter en priorité à Skikda ?"

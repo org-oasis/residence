@@ -12,7 +12,7 @@ keywords:
   - where to stay near skikda beach
   - oasis residence filfila
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Furnished residence 700 metres from the sea in Filfila, Jeanne d'Arc district, Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Which residence is closest to the sea in Skikda?"
@@ -140,4 +140,3 @@ faq:
 
 <h3 class="p1">Do you need to book far in advance for a seaside residence in Skikda?</h3>
 <p class="p2">Yes, especially for <strong>July and August</strong>, when the best-located residences fill up 4 to 6 weeks ahead. The rest of the year, one to two weeks' notice is usually enough. Contact via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
-</content>

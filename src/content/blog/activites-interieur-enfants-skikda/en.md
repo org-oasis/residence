@@ -1,7 +1,7 @@
 ---
 title: "Indoor activities with kids in Skikda: our ideas"
 description: "Games, amenities and tips to keep kids entertained at the apartment in Filfila: Wi-Fi, equipped kitchen, jacuzzi, terrace and occasional babysitting in 2026."
-heroAlt: "Living room of an F2 apartment at Résidence Oasis in Filfila, suited to a family evening with children"
+heroAlt: "Kitchen and living room of an F2 at Résidence Oasis in Filfila"
 faq:
   - q: "What indoor activities should I plan with kids at Résidence Oasis?"
     a: "Every apartment includes Wi-Fi, a TV and an equipped kitchen, enough to fill an evening or a rain shower without leaving the building. Packing a couple of compact board games, a deck of cards or a puzzle usefully rounds out these amenities. The F3 with private terrace, which holds up to 8 guests at base capacity, also leaves room for a board game with the extended family."

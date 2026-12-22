@@ -2,7 +2,7 @@
 title: "Comment se déplacer dans Skikda sans voiture ? Guide 2026"
 description: "Se déplacer à Skikda sans voiture : taxis, transport urbain, marche et transferts organisés pour profiter de Filfila et de ses plages sereinement."
 datePublished: "2026-07-31"
-dateModified: "2026-07-31"
+dateModified: "2026-12-22"
 cluster: "transports"
 funnel: "TOFU"
 keywords:
@@ -12,13 +12,13 @@ keywords:
   - bus skikda
   - filfila sans voiture
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Rue résidentielle calme du quartier Jeanne d'Arc à Filfila, accessible à pied depuis la Résidence Oasis"
+heroAlt: "Plage de sable et mer sous un ciel bleu, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on se déplacer à Skikda sans voiture ?"
     a: "Oui. Les taxis, le transport urbain, la marche pour les trajets courts et les transferts organisés à l'avance couvrent l'essentiel des besoins pour un séjour centré sur Filfila et ses plages proches. Une voiture reste utile pour explorer des sites plus éloignés de la wilaya, mais n'est pas indispensable pour profiter du séjour."
   - q: "Comment se déplacer entre Filfila et le centre de Skikda sans voiture ?"
-    a: "Le taxi reste l'option la plus directe pour relier Filfila au centre-ville. Le transport urbain dessert également cet axe, avec des fréquences variables selon l'heure de la journée. Convenir du prix ou vérifier les horaires en amont facilite le trajet, surtout en haute saison."
+    a: "Le taxi reste l'option la plus directe pour relier Filfila au centre-ville, à environ 20 km et 25 minutes de route. Pour un bus ou un taxi collectif, la ligne et l'horaire se demandent sur place. Convenir du prix ou vérifier les horaires en amont facilite le trajet, surtout en haute saison."
   - q: "Peut-on rejoindre les plages de Filfila à pied depuis la résidence ?"
     a: "Oui. La Résidence Oasis se trouve à 700 m de la mer, une distance qui se parcourt facilement à pied en quelques minutes. C'est l'un des grands avantages du quartier Jeanne d'Arc pour les voyageurs qui préfèrent limiter leurs déplacements motorisés pendant le séjour."
   - q: "Comment organiser une excursion dans la wilaya sans voiture personnelle ?"
@@ -71,7 +71,7 @@ faq:
 
 <h3>Ce qui nécessite un déplacement motorisé</h3>
 
-<p>Pour rejoindre le centre-ville de Skikda, les sites plus éloignés comme Stora, ou des plages situées à plusieurs kilomètres comme la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), un taxi ou un transport urbain reste nécessaire, la distance dépassant ce qui est raisonnable à parcourir à pied avec des enfants ou du matériel de plage.</p>
+<p>Pour rejoindre le centre-ville de Skikda (20 km), les sites plus éloignés comme Stora (22 km), ou des plages situées de l'autre côté de la ville comme la Grande Plage (33 km), un taxi ou un transport urbain reste nécessaire, la distance dépassant ce qui est raisonnable à parcourir à pied avec des enfants ou du matériel de plage.</p>
 
 <h2>Organiser une excursion dans la wilaya sans voiture</h2>
 
@@ -134,7 +134,7 @@ faq:
 <p class="p2">Oui. Les <strong>taxis, le transport urbain, la marche</strong> pour les trajets courts et les transferts organisés à l'avance couvrent l'essentiel des besoins pour un séjour centré sur Filfila et ses plages proches. Une voiture reste utile pour explorer des sites plus éloignés, mais n'est pas indispensable.</p>
 
 <h3 class="p1">Comment se déplacer entre Filfila et le centre de Skikda sans voiture ?</h3>
-<p class="p2">Le <strong>taxi</strong> reste l'option la plus directe pour relier Filfila au centre-ville. Le transport urbain dessert également cet axe, avec des fréquences variables selon l'heure de la journée. Convenir du prix ou vérifier les horaires en amont facilite le trajet.</p>
+<p class="p2">Le <strong>taxi</strong> reste l'option la plus directe pour relier Filfila au centre-ville, à environ 20 km et 25 minutes de route. Pour un bus ou un taxi collectif, la ligne et l'horaire se demandent sur place. Convenir du prix ou vérifier les horaires en amont facilite le trajet.</p>
 
 <h3 class="p1">Peut-on rejoindre les plages de Filfila à pied depuis la résidence ?</h3>
 <p class="p2">Oui. La <strong>Résidence Oasis se trouve à 700 m de la mer</strong>, une distance qui se parcourt facilement à pied en quelques minutes. C'est l'un des grands avantages du quartier Jeanne d'Arc pour les voyageurs qui préfèrent limiter leurs déplacements motorisés.</p>

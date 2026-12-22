@@ -12,7 +12,7 @@ keywords:
   - activités nautiques filfila
   - bateau plage filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Mer calme devant la plage Larbi Ben M'hidi à Filfila, wilaya de Skikda, zone de baignade et d'activités nautiques"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer un jet-ski à Filfila ?"
@@ -132,7 +132,7 @@ faq:
 <p class="p2">Oui, des <strong>prestataires locaux</strong> proposent la location de jet-ski sur certaines plages de Filfila et de Skikda, surtout en haute saison entre juillet et août. L'offre reste saisonnière et informelle, sans grille tarifaire officielle publiée.</p>
 
 <h3 class="p1">Où trouver une location de bateau près de Filfila ?</h3>
-<p class="p2">Le <strong>port de Stora</strong>, à environ 20 minutes de route de Filfila, est le point de départ le plus actif pour louer un bateau ou organiser une excursion encadrée. Sur les plages de Filfila, l'offre se limite surtout à de petites embarcations saisonnières.</p>
+<p class="p2">Le <strong>port de Stora</strong>, à environ 30 minutes de route de Filfila, est le point de départ le plus actif pour louer un bateau ou organiser une excursion encadrée. Sur les plages de Filfila, l'offre se limite surtout à de petites embarcations saisonnières.</p>
 
 <h3 class="p1">Faut-il un permis pour conduire un jet-ski à Filfila ?</h3>
 <p class="p2">Les règles varient selon le <strong>prestataire</strong> et la puissance de l'engin, sans information officielle fixe garantie d'une année sur l'autre. Il est indispensable de demander directement sur place quelles conditions s'appliquent avant toute location.</p>

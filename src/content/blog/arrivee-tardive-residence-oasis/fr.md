@@ -2,7 +2,7 @@
 title: "Comment se passe une arrivée tardive à la Résidence Oasis ?"
 description: "Vol de nuit via Constantine ou Annaba : réception 24h/24, trajet vers Filfila, remise des clés et conseils pratiques pour un check-in tardif."
 datePublished: "2026-09-20"
-dateModified: "2026-09-20"
+dateModified: "2026-12-22"
 cluster: "réservation"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - transfert aéroport annaba filfila
   - réserver appartement skikda vol tardif
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Accueil nocturne à la Résidence Oasis à Filfila après un vol tardif vers Constantine ou Annaba"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-contact.png"
 faq:
   - q: "Peut-on arriver tard le soir à la Résidence Oasis après un vol de nuit ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Faut-il prévenir la résidence de son heure d'arrivée exacte ?"
     a: "C'est fortement recommandé, surtout pour une arrivée après 22h ou 23h. Un message WhatsApp avec l'heure d'atterrissage prévue et le temps de route estimé depuis l'aéroport suffit. Cela permet à l'équipe d'ajuster l'accueil et d'éviter tout malentendu sur le créneau de remise des clés."
   - q: "Quel trajet prévoir depuis l'aéroport de Constantine ou d'Annaba pour une arrivée de nuit ?"
-    a: "Aucun aéroport ne dessert directement Skikda : les vols passent par l'aéroport Mohamed-Boudiaf de Constantine, à environ 100 km, ou par l'aéroport Rabah-Bitat d'Annaba, à environ 110 km. De nuit, le trajet en voiture jusqu'à Filfila prend généralement un peu plus de temps qu'en journée en raison d'une conduite plus prudente sur route inconnue."
+    a: "Aucun aéroport ne dessert directement Skikda : les vols passent par l'aéroport Mohamed-Boudiaf de Constantine, à environ 100 km, ou par l'aéroport Rabah-Bitat d'Annaba, à environ 100 km. De nuit, le trajet en voiture jusqu'à Filfila prend généralement un peu plus de temps qu'en journée en raison d'une conduite plus prudente sur route inconnue."
   - q: "Que faire en cas de vol retardé ou avancé ?"
     a: "Il suffit d'envoyer un nouveau message WhatsApp dès que le changement d'horaire est connu. La réception étant disponible 24h/24, un retard de vol ne remet pas en cause l'arrivée le jour même, tant que l'équipe est informée pour ajuster l'heure de remise des clés en conséquence."
   - q: "Le solde du séjour peut-il être réglé de nuit à l'arrivée ?"
@@ -29,13 +29,13 @@ faq:
     a: "Non, aucun supplément n'est appliqué pour une arrivée en soirée ou en pleine nuit. Le tarif reste celui de la formule choisie, {{TIER_STUDIO_DZD}} DA la nuit pour un studio par exemple. Un séjour d'une semaine ou plus bénéficie en plus d'une remise de 10 % à partir de 7 nuits, indépendamment de l'heure d'arrivée."
 ---
 
-<p>Une <strong>arrivée tardive à la Résidence Oasis</strong> se déroule normalement : la réception fonctionne 24h/24, ce qui couvre les vols qui atterrissent en soirée à Constantine (environ 100 km) ou à Annaba (environ 110 km), les deux aéroports les plus proches de Skikda. Il suffit de prévenir l'heure d'arrivée estimée par WhatsApp pour que la remise des clés soit organisée sans attente sur place, de jour comme en pleine nuit.</p>
+<p>Une <strong>arrivée tardive à la Résidence Oasis</strong> se déroule normalement : la réception fonctionne 24h/24, ce qui couvre les vols qui atterrissent en soirée à Constantine (environ 100 km) ou à Annaba (environ 100 km), les deux aéroports les plus proches de Skikda. Il suffit de prévenir l'heure d'arrivée estimée par WhatsApp pour que la remise des clés soit organisée sans attente sur place, de jour comme en pleine nuit.</p>
 
 <p>Pour un voyageur qui prépare un séjour à Filfila depuis l'étranger ou une autre wilaya, la question de l'arrivée tardive revient souvent : les vols internationaux ou les correspondances intérieures atterrissent fréquemment en fin d'après-midi ou en soirée, loin de Skikda elle-même. Cet article détaille comment se passe concrètement un check-in de nuit à la résidence, le trajet à prévoir depuis les deux aéroports de référence, et les bons réflexes pour que cette première soirée se passe sans stress.</p>
 
 <h2>Pourquoi l'arrivée tardive est si fréquente pour un séjour à Skikda</h2>
 
-<p>Il n'existe aucun aéroport à Skikda même. Tout voyageur qui rejoint la wilaya par avion transite obligatoirement par l'un des deux aéroports voisins : Mohamed-Boudiaf à Constantine, à environ 100 km, ou Rabah-Bitat à Annaba, à environ 110 km. Ces deux plateformes accueillent des vols en provenance de plusieurs villes françaises et européennes, mais les horaires d'atterrissage tombent souvent en fin de journée, ce qui repousse mécaniquement l'arrivée finale à Filfila après la tombée de la nuit une fois la route parcourue.</p>
+<p>Il n'existe aucun aéroport à Skikda même. Tout voyageur qui rejoint la wilaya par avion transite obligatoirement par l'un des deux aéroports voisins : Mohamed-Boudiaf à Constantine, à environ 100 km, ou Rabah-Bitat à Annaba, à environ 100 km. Ces deux plateformes accueillent des vols en provenance de plusieurs villes françaises et européennes, mais les horaires d'atterrissage tombent souvent en fin de journée, ce qui repousse mécaniquement l'arrivée finale à Filfila après la tombée de la nuit une fois la route parcourue.</p>
 
 <h3>Un décalage logique entre l'horaire de vol et l'arrivée sur place</h3>
 
@@ -55,7 +55,7 @@ faq:
 
 <h2>Le trajet de nuit depuis Constantine ou Annaba jusqu'à Filfila</h2>
 
-<p>Le choix de l'aéroport d'arrivée influence directement la durée du trajet final. Depuis Constantine, environ 100 km séparent Skikda de l'aéroport ; depuis Annaba, la distance avoisine 110 km. Dans les deux cas, la route se termine par la traversée de Skikda ville, située à environ 20 km de Filfila, avant de rejoindre le quartier Jeanne d'Arc où se trouve la résidence, à 700 m de la mer.</p>
+<p>Le choix de l'aéroport d'arrivée influence directement la durée du trajet final. Depuis Constantine, environ 100 km séparent Filfila de l'aéroport ; depuis Annaba, la distance avoisine aussi 100 km. Dans les deux cas, comptez environ 1 h 30 de route, sans traverser Skikda ville : elle est à environ 20 km de Filfila, et l'itinéraire passe à l'écart. La résidence se trouve dans le quartier Jeanne d'Arc, à 700 m de la mer.</p>
 
 <table>
   <thead>
@@ -63,13 +63,13 @@ faq:
   </thead>
   <tbody>
     <tr><td>Constantine (Mohamed-Boudiaf)</td><td>~100 km</td><td>Route la plus fréquentée pour rejoindre Skikda</td></tr>
-    <tr><td>Annaba (Rabah-Bitat)</td><td>~110 km</td><td>Alternative selon les vols disponibles</td></tr>
+    <tr><td>Annaba (Rabah-Bitat)</td><td>~100 km</td><td>Alternative selon les vols disponibles</td></tr>
   </tbody>
 </table>
 
 <h3>Voiture de location ou taxi de nuit</h3>
 
-<p>De nuit, un trajet en voiture de location demande davantage de prudence qu'en plein jour, notamment sur les portions moins éclairées entre l'aéroport et Skikda ville. Un taxi ou un transfert organisé à l'avance reste une option confortable pour un voyageur qui préfère ne pas conduire après un vol, surtout en arrivant seul ou avec de jeunes enfants.</p>
+<p>De nuit, un trajet en voiture de location demande davantage de prudence qu'en plein jour, notamment sur les portions moins éclairées entre l'aéroport et Filfila. Un taxi ou un transfert organisé à l'avance reste une option confortable pour un voyageur qui préfère ne pas conduire après un vol, surtout en arrivant seul ou avec de jeunes enfants.</p>
 
 <h2>Check-in tardif : ce qu'il faut anticiper avant de partir</h2>
 
@@ -141,7 +141,7 @@ faq:
 <p class="p2">C'est fortement recommandé, surtout après 22h ou 23h. Un message <strong>WhatsApp</strong> avec l'heure d'atterrissage prévue permet à l'équipe d'ajuster l'accueil sans malentendu sur le créneau de remise des clés.</p>
 
 <h3 class="p1">Quel trajet prévoir depuis l'aéroport de Constantine ou d'Annaba pour une arrivée de nuit ?</h3>
-<p class="p2">Aucun aéroport ne dessert directement Skikda : les vols passent par <strong>Constantine (~100 km)</strong> ou <strong>Annaba (~110 km)</strong>. De nuit, le trajet jusqu'à Filfila demande une conduite plus prudente sur route moins éclairée.</p>
+<p class="p2">Aucun aéroport ne dessert directement Skikda : les vols passent par <strong>Constantine (~100 km)</strong> ou <strong>Annaba (~100 km)</strong>. De nuit, le trajet jusqu'à Filfila demande une conduite plus prudente sur route moins éclairée.</p>
 
 <h3 class="p1">Que faire en cas de vol retardé ou avancé ?</h3>
 <p class="p2">Il suffit d'envoyer un nouveau message WhatsApp dès que le changement est connu. La <strong>réception 24h/24</strong> permet d'ajuster l'heure de remise des clés sans frais ni pénalité.</p>

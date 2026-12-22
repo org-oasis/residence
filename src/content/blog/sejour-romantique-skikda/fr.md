@@ -2,7 +2,7 @@
 title: "La Résidence Oasis convient-elle pour un séjour romantique ?"
 description: "Séjour romantique à Skikda : le F2 avec jacuzzi et sauna, les autres formats pour un couple, tarifs indicatifs et activités en bord de mer à Filfila."
 datePublished: "2026-08-25"
-dateModified: "2026-08-25"
+dateModified: "2026-12-22"
 cluster: "équipements"
 funnel: "MOFU"
 keywords:
@@ -11,7 +11,7 @@ keywords:
   - appartement jacuzzi couple skikda
   - séjour en couple algérie
   - résidence oasis filfila couple
-heroImage: "/assets/3-F2/05.avif"
+heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Jacuzzi privatif de la F2 Suite à la Résidence Oasis, idéal pour un séjour romantique à Filfila"
 ogImage: "/og/og-apartments.png"
 faq:
@@ -108,7 +108,7 @@ faq:
 
 <h3>Un dîner de poisson frais à Stora</h3>
 
-<p>Le port de <a href="/fr/blog/plage-stora">Stora</a>, à environ 20 minutes en voiture, est réputé pour ses restaurants de poisson frais servis à quelques mètres des bateaux de pêche. C'est une sortie appréciée en couple, éventuellement combinée avec une courte excursion en bateau le long de la côte rocheuse.</p>
+<p>Le port de <a href="/fr/blog/plage-stora">Stora</a>, à un peu moins de 30 minutes en voiture, est réputé pour ses restaurants de poisson frais servis à quelques mètres des bateaux de pêche. C'est une sortie appréciée en couple, éventuellement combinée avec une courte excursion en bateau le long de la côte rocheuse.</p>
 
 <h3>Un coucher de soleil en bord de mer</h3>
 
@@ -149,7 +149,7 @@ faq:
 <p class="p2">Le tarif de base démarre <strong>à partir de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong> la nuit. Les tarifs varient ensuite selon la saison, la grille complète étant consultable lors de la réservation directe par WhatsApp.</p>
 
 <h3 class="p1">Quelles activités faire en couple autour de Filfila ?</h3>
-<p class="p2">La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> à 700 m, une excursion en bateau depuis <a href="/fr/blog/plage-stora">Stora</a>, un dîner de poisson frais et un <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil</a> sur les hauteurs de Filfila composent un programme facile à organiser sans voiture.</p>
+<p class="p2">La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> à 700 m, une excursion en bateau depuis <a href="/fr/blog/plage-stora">Stora</a>, un dîner de poisson frais et un <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil</a> sur les hauteurs de Filfila composent un programme facile à organiser, sans voiture sauf pour Stora.</p>
 
 <h3 class="p1">Faut-il réserver longtemps à l'avance pour un séjour romantique en haute saison ?</h3>
 <p class="p2">Oui, la <strong>F2 jacuzzi étant unique</strong> dans la résidence, elle se réserve plus tôt que les autres formats en juillet-août. Un contact via la <a href="/fr/contact">page contact et plan d'accès</a> quelques semaines à l'avance reste recommandé.</p>

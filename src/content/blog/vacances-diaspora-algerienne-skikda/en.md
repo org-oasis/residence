@@ -12,13 +12,13 @@ keywords:
   - family holiday skikda
   - residence oasis diaspora
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Calm seaside view at Filfila, Skikda province, for a homeland family holiday"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Do we have to stay with family for a homeland holiday in Skikda?"
     a: "No, and more and more diaspora families now mix the two: a few nights with relatives to keep the family bond, then part of the stay in an independent apartment in Filfila. This avoids overcrowding a family home that is already full in summer and gives everyone a space to rest without giving up the reunion."
   - q: "Which airport should we use to reach Skikda from abroad?"
-    a: "There is no airport in Skikda itself. The two options are Constantine Mohamed Boudiaf Airport, about 100 km from Filfila, and Annaba Rabah Bitat Airport, about 110 km away. The choice mostly depends on which flights are available from your departure city in France or elsewhere in Europe when you book."
+    a: "There is no airport in Skikda itself. The two options are Constantine Mohamed Boudiaf Airport, about 100 km from Filfila, and Annaba Rabah Bitat Airport, about 100 km away. The choice mostly depends on which flights are available from your departure city in France or elsewhere in Europe when you book."
   - q: "What budget should we plan for an independent apartment during a homeland trip?"
     a: "Rates start from {{TIER_STUDIO_DZD}} DA a night for a studio and {{TIER_F3_DZD}} DA for an F3 with terrace, outside peak season. A 10% discount applies automatically from 7 nights, which meaningfully lowers the cost of the longer stays typical of a summer return."
   - q: "What capacity should we choose for a stay bringing several generations together?"
@@ -29,7 +29,7 @@ faq:
     a: "The swimming season runs from June to November, with water reaching around 26°C in August. July-August remains the most requested period because it matches school holidays, but booking early becomes essential since that is also the peak period for diaspora returns."
 ---
 
-<p>A <strong>homeland holiday in Skikda</strong> is planned like any organised trip: choosing an arrival airport between Constantine (about 100 km away) and Annaba (about 110 km away), since no airport serves Skikda itself, then deciding between staying with family and booking an independent apartment. More and more diaspora families combine both, with accommodation in Filfila, 700 m from the sea, for the days they want their own pace.</p>
+<p>A <strong>homeland holiday in Skikda</strong> is planned like any organised trip: choosing an arrival airport between Constantine (about 100 km away) and Annaba (about 100 km away), since no airport serves Skikda itself, then deciding between staying with family and booking an independent apartment. More and more diaspora families combine both, with accommodation in Filfila, 700 m from the sea, for the days they want their own pace.</p>
 
 <p>Coming back every summer to see parents, grandparents and cousins is always a moment to look forward to, but the practical organisation often raises the same questions: where to sleep without overcrowding a family home that is already full, how to budget for a stay that can last several weeks, and which apartment size suits a group spanning several generations. This article covers the practical markers for organising a homeland trip to Skikda without surprises, from the airport arrival to booking the apartment.</p>
 
@@ -55,7 +55,7 @@ faq:
 
 <h3>Annaba Rabah Bitat Airport</h3>
 
-<p>Annaba airport, about 110 km from Filfila, is a useful alternative when flights to Constantine are full or pricier on the desired dates, which happens often during the July-August peak linked to the mass return of the diaspora.</p>
+<p>Annaba airport, about 100 km from Filfila, is a useful alternative when flights to Constantine are full or pricier on the desired dates, which happens often during the July-August peak linked to the mass return of the diaspora.</p>
 
 <h2>Choosing the right apartment size for a multi-generational stay</h2>
 
@@ -69,7 +69,7 @@ faq:
 
 <p>The studio suits a couple or a parent travelling with one child, while the classic F2 or the F2 with jacuzzi offer a separate bedroom that is appreciated by a family of 4. The F2 with jacuzzi remains a pleasant option for a couple who want a moment of relaxation after days spent with the extended family.</p>
 
-<h3>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> to host the whole family</h3>
+<h3>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> to house the whole family</h3>
 
 <p>For a homeland trip that brings grandparents, parents and children together under one roof for a few days, the F3 with private terrace sleeps 8 people as base capacity. The terrace then serves as a shared outdoor dining area, much like the courtyard of a family home, while still keeping two separate bedrooms to preserve each generation's privacy.</p>
 
@@ -117,7 +117,7 @@ faq:
 <p class="p2">No, and more and more diaspora families now choose a <strong>mixed arrangement</strong>: a few nights with relatives for the family bond, then part of the stay in an independent apartment in Filfila. This avoids overcrowding a family home that is already full in summer.</p>
 
 <h3 class="p1">Which airport should we use to reach Skikda from abroad?</h3>
-<p class="p2">There is no airport in Skikda itself. The two options are <strong>Constantine Mohamed Boudiaf Airport</strong>, about 100 km from Filfila, and <strong>Annaba Rabah Bitat Airport</strong>, about 110 km away. The choice depends on the flights available when you book.</p>
+<p class="p2">There is no airport in Skikda itself. The two options are <strong>Constantine Mohamed Boudiaf Airport</strong>, about 100 km from Filfila, and <strong>Annaba Rabah Bitat Airport</strong>, about 100 km away. The choice depends on the flights available when you book.</p>
 
 <h3 class="p1">What budget should we plan for an independent apartment during a homeland trip?</h3>
 <p class="p2">Rates start from <strong>{{TIER_STUDIO_DZD}} DA</strong> a night for a studio and <strong>{{TIER_F3_DZD}} DA</strong> for an F3 with terrace, outside peak season. A 10% discount applies from 7 nights.</p>

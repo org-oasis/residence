@@ -12,7 +12,7 @@ keywords:
   - appartement équipé lave-linge
   - séjour long lessive skikda
 heroImage: "/assets/1-STUDIO/01.avif"
-heroAlt: "Intérieur équipé d'un appartement de la Résidence Oasis à Filfila, wilaya de Skikda"
+heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Les appartements de la Résidence Oasis disposent-ils tous d'un lave-linge ?"

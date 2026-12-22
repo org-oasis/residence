@@ -2,7 +2,7 @@
 title: "Comment passer le Nouvel An à Skikda ?"
 description: "Nouvel An à Skikda : climat d'hiver, activités possibles hors baignade, tarifs de base et remise de 10 % dès 7 nuits pour un séjour cocooning à Filfila."
 datePublished: "2026-09-11"
-dateModified: "2026-09-11"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - résidence oasis hors saison
   - jacuzzi hiver skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Littoral de Filfila sous un ciel doux d'hiver pour un séjour de Nouvel An, wilaya de Skikda"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on se baigner à Skikda pour le Nouvel An ?"
@@ -51,7 +51,7 @@ faq:
 
 <h3>Excursions à la journée</h3>
 
-<p>Fin décembre reste une bonne période pour une excursion à la journée vers l'intérieur des terres, en particulier vers Constantine, à environ 100 km, dont l'altitude apporte un climat plus frais et sec. Annaba, à environ 110 km, offre une alternative côtière pour une sortie d'une journée complète.</p>
+<p>Fin décembre reste une bonne période pour une excursion à la journée vers l'intérieur des terres, en particulier vers Constantine, à environ 90 km de Filfila, dont l'altitude apporte un climat plus frais et sec. Annaba, à environ 85 km, offre une alternative côtière pour une sortie d'une journée complète.</p>
 
 <h3>Détente à l'appartement</h3>
 

@@ -1,7 +1,7 @@
 ---
 title: "The history of Skikda, from Rusicade to today"
 description: "How Skikda went from an ancient trading post to colonial Philippeville and today's city: the key stages to know before visiting."
-heroAlt: "General view of the city of Skikda and its seafront"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What was the ancient name of the city of Skikda?"
     a: "Skikda was called Rusicade in antiquity, a trading post of Punic origin that became an important port under the Roman Empire. This ancient name remains the most cited reference when discussing the city's origins, long before French colonization in the 19th century."
@@ -27,7 +27,7 @@ faq:
 
 <h3>Rusicade under the Roman Empire</h3>
 
-<p>As the Roman Empire expanded across North Africa, Rusicade developed as a secondary port serving Cirta, present-day Constantine, then an important regional capital. This relationship between the coastal port and the major inland city foreshadows, in a way, the link that still exists today between Skikda and Constantine, now connected by a road of about 100 km used by travelers and trade alike.</p>
+<p>As the Roman Empire expanded across North Africa, Rusicade developed as a secondary port serving Cirta, present-day Constantine, then an important regional capital. This relationship between the coastal port and the major inland city foreshadows, in a way, the link that still exists today between Skikda and Constantine, now connected by a road of about 80 km used by travelers and trade alike.</p>
 
 <h3>Ancient heritage scattered across the region</h3>
 

@@ -12,7 +12,7 @@ keywords:
   - séjour familial skikda
   - skikda enfants
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Famille en promenade au bord de mer près de Filfila, wilaya de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle une bonne destination pour des vacances en famille ?"

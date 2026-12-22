@@ -12,7 +12,7 @@ keywords:
   - last minute skikda summer
   - whatsapp booking skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Entrance and facade of Résidence Oasis in Filfila, available for last-minute booking, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-contact.png"
 faq:
   - q: "Can you book Résidence Oasis at the last minute?"

@@ -12,7 +12,7 @@ keywords:
   - how many guests apartment filfila
   - rent apartment large group skikda
 heroImage: "/assets/7-F3/01.avif"
-heroAlt: "F3 with private terrace at Résidence Oasis, the best-suited unit for extra guests"
+heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 ogImage: "/og/og-home.png"
 faq:
   - q: "How many extra guests can be added to an apartment?"
@@ -107,7 +107,7 @@ faq:
 
 <p>The number of extra guests to plan for often depends on the chosen period. In high season, from July to August, extended families and groups of friends typically use school holidays to gather across several generations, which makes the extra-guest option particularly useful during that period. Off-season, between October and May, stays are more often limited to a unit's base capacity, as occasional visits from relatives are less frequent.</p>
 
-<p>For a stay of 7 nights or more with extra guests, the 10% discount applied to the base nightly rate makes the overall cost more accessible, even though the per-guest surcharge is still calculated separately for each night of the stay. It remains advisable to state the final number of travelers at booking time rather than during the stay, so the host can arrange bedding and linens accordingly.</p>
+<p>For a stay of 7 nights or more with extra guests, the 10% discount applied to the base nightly rate makes the overall cost more accessible, even though the per-guest surcharge is still calculated separately for each night of the stay. It remains advisable to state the final number of travelers at booking time rather than during the stay, so the host can prepare the apartment accordingly.</p>
 
 <h2>Booking several apartments rather than exceeding the cap</h2>
 

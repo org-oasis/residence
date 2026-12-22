@@ -12,7 +12,7 @@ keywords:
   - budget vacances deux personnes algérie
   - F2 jacuzzi budget skikda
 heroImage: "/assets/3-F2/05.avif"
-heroAlt: "Jacuzzi privatif d'un appartement de la Résidence Oasis à Filfila, adapté à un séjour en amoureux"
+heroAlt: "Cuisine équipée du F2 n° 3 de la Résidence Oasis à Filfila, avec lave-linge et four"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quel budget prévoir pour un séjour en amoureux à Skikda ?"

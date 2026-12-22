@@ -12,7 +12,7 @@ keywords:
   - vacances sûres algérie
   - conseils sécurité skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Front de mer paisible de Filfila en fin de journée, wilaya de Skikda"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle une destination sûre pour les vacances ?"

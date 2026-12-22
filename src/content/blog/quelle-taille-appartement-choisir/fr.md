@@ -2,7 +2,7 @@
 title: "Quelle taille d'appartement pour combien de voyageurs ? Guide 2026"
 description: "Studio, F2, F2 jacuzzi ou F3 à Skikda : capacité réelle par format, règles pour personnes supplémentaires et conseils pour bien dimensionner son séjour."
 datePublished: "2026-07-21"
-dateModified: "2026-07-21"
+dateModified: "2026-12-22"
 cluster: "équipements"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - F3 6 personnes skikda
   - studio 3 personnes skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Comparatif des formats d'appartements Studio, F2 et F3 à la Résidence Oasis, Filfila, Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle taille d'appartement choisir selon le nombre de voyageurs ?"
@@ -65,7 +65,7 @@ faq:
 
 <h2>Studio Deluxe : le format pour 1 à 3 voyageurs</h2>
 
-<p>Le <a href="/fr/apartments/studio-deluxe-1">studio meublé pour deux</a> au rez-de-chaussée est le format le plus compact de la résidence. Il convient parfaitement à un couple, un voyageur seul ou un couple avec un jeune enfant. Sa surface de 23 m² inclut un coin nuit, un coin salon et une cuisine équipée dans un espace unique.</p>
+<p>Le <a href="/fr/apartments/studio-deluxe-1">studio meublé pour deux</a> au 1er étage est le format le plus compact de la résidence. Il convient parfaitement à un couple, un voyageur seul ou un couple avec un jeune enfant. Sa surface de 23 m² inclut un coin nuit, un coin salon et une cuisine équipée dans un espace unique.</p>
 
 <h3>Pourquoi ne pas dépasser 3 personnes en studio</h3>
 

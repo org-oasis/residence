@@ -2,7 +2,7 @@
 title: "Que faire à Skikda en hiver ?"
 description: "Activités à Skikda en hiver : hammam, patrimoine, musée, excursions vers Constantine et gastronomie locale à Filfila, hors saison de baignade."
 datePublished: "2026-10-17"
-dateModified: "2026-10-17"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,15 +12,15 @@ keywords:
   - sortir skikda hiver
   - skikda hors saison hiver
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Littoral de Filfila sous un ciel doux d'hiver, wilaya de Skikda"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda en hiver ?"
-    a: "L'hiver (décembre à février) tourne surtout autour du patrimoine, du hammam traditionnel, du musée de Skikda, des souks couverts et des excursions vers Constantine ou Annaba. La baignade n'est pas la priorité hors saison, qui court officiellement de juin à novembre, mais le littoral reste magnifique à parcourir à pied."
+    a: "L'hiver (décembre à février) tourne surtout autour du patrimoine, du hammam traditionnel, du musée de Skikda, des souks couverts et des excursions vers Constantine ou Annaba. La baignade n'est pas la priorité en hiver : l'eau est fraîche et aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre). Le littoral reste magnifique à parcourir à pied."
   - q: "Fait-il trop froid pour sortir à Skikda en hiver ?"
     a: "Non. Le climat méditerranéen reste doux, sans les grands froids de l'intérieur du pays. Les journées ensoleillées permettent des sorties extérieures confortables, à condition de prévoir une protection contre la pluie et le vent, plus fréquents que le reste de l'année."
   - q: "Quelles excursions privilégier à Skikda en hiver ?"
-    a: "Constantine (environ 100 km) et Annaba (environ 110 km) restent accessibles à la journée et conviennent bien à l'hiver, période moins chaude pour la marche prolongée en ville. Les sorties vers Collo ou le cap Bougaroun dépendent davantage des conditions météo du jour."
+    a: "Constantine (environ 90 km de Filfila) et Annaba (environ 85 km) restent accessibles à la journée et conviennent bien à l'hiver, période moins chaude pour la marche prolongée en ville. Les sorties vers Collo ou le cap Bougaroun dépendent davantage des conditions météo du jour."
   - q: "Quelles activités en cas de pluie en hiver à Skikda ?"
     a: "Le musée de Skikda, les souks couverts, le hammam traditionnel et les restaurants de poisson frais restent accessibles quel que soit le temps. Une après-midi dans un appartement équipé d'une cuisine permet aussi de ne pas dépendre entièrement de la météo du jour."
   - q: "Les tarifs sont-ils les plus bas de l'année en hiver ?"
@@ -29,7 +29,7 @@ faq:
     a: "Oui, pour des familles qui privilégient les sorties culturelles et un rythme calme plutôt que la plage au quotidien. Le musée, les marchés couverts et les excursions d'une journée s'adaptent bien aux enfants, avec des trajets limités et des alternatives en cas de pluie."
 ---
 
-<p>En <strong>hiver</strong> (décembre à février), Skikda se découvre autrement : hammam traditionnel, musée, souks couverts du centre-ville et excursions vers Constantine (environ 100 km) ou Annaba (environ 110 km) remplacent la plage, qui reste hors saison de baignade officielle (juin à novembre). Le climat méditerranéen demeure doux, et les tarifs d'hébergement atteignent leur niveau le plus accessible de l'année.</p>
+<p>En <strong>hiver</strong> (décembre à février), Skikda se découvre autrement : hammam traditionnel, musée, souks couverts du centre-ville et excursions vers Constantine (environ 90 km de Filfila) ou Annaba (environ 85 km) remplacent la plage, où aucun poste de secours n'est ouvert à cette période (en 2023, ils étaient tenus du 17 juin au 30 septembre). Le climat méditerranéen demeure doux, et les tarifs d'hébergement atteignent leur niveau le plus accessible de l'année.</p>
 
 <p>Beaucoup de voyageurs excluent spontanément l'hiver de leurs dates de séjour à Skikda, en l'associant uniquement à la pluie et à l'absence de baignade. C'est pourtant une saison à part, où le rythme change radicalement : moins de plage, davantage de patrimoine, de gastronomie et d'excursions culturelles, dans une région qui se vide des touristes estivaux. Cet article détaille ce qu'il reste à faire concrètement à Skikda en hiver, comment composer avec la météo, et comment organiser un séjour à la Résidence Oasis pendant cette période calme et économique.</p>
 
@@ -72,8 +72,8 @@ faq:
     <tr><th>Destination</th><th>Distance approximative</th><th>Intérêt en hiver</th></tr>
   </thead>
   <tbody>
-    <tr><td>Constantine</td><td>~100 km, via l'aéroport Mohamed Boudiaf</td><td>Patrimoine, ponts suspendus, journée complète à température confortable</td></tr>
-    <tr><td>Annaba</td><td>~110 km</td><td>Patrimoine côtier, journée complète</td></tr>
+    <tr><td>Constantine</td><td>~90 km de Filfila, 1 h 20</td><td>Patrimoine, ponts suspendus, journée complète à température confortable</td></tr>
+    <tr><td>Annaba</td><td>~85 km de Filfila, 1 h 25</td><td>Patrimoine côtier, journée complète</td></tr>
     <tr><td>Collo</td><td>Littoral à l'ouest de Skikda</td><td>Sortie dépendant de la météo du jour</td></tr>
     <tr><td>Centre-ville de Skikda</td><td>~20 km de Filfila</td><td>Musée, souks, courte distance, accessible par tout temps</td></tr>
   </tbody>
@@ -131,13 +131,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Que faire à Skikda en hiver ?</h3>
-<p class="p2">L'hiver tourne surtout autour du <strong>patrimoine</strong>, du hammam traditionnel, du musée de Skikda, des souks couverts et des excursions vers Constantine ou Annaba. La baignade n'est pas la priorité hors saison (juin à novembre), mais le littoral reste magnifique à parcourir à pied.</p>
+<p class="p2">L'hiver tourne surtout autour du <strong>patrimoine</strong>, du hammam traditionnel, du musée de Skikda, des souks couverts et des excursions vers Constantine ou Annaba. La baignade n'est pas la priorité en hiver : l'eau est fraîche et aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre). Le littoral reste magnifique à parcourir à pied.</p>
 
 <h3 class="p1">Fait-il trop froid pour sortir à Skikda en hiver ?</h3>
 <p class="p2">Non. Le <strong>climat méditerranéen</strong> reste doux, sans les grands froids de l'intérieur du pays. Les journées ensoleillées permettent des sorties confortables, à condition de prévoir une protection contre la pluie et le vent.</p>
 
 <h3 class="p1">Quelles excursions privilégier à Skikda en hiver ?</h3>
-<p class="p2"><strong>Constantine (~100 km) et Annaba (~110 km)</strong> restent accessibles à la journée et conviennent bien à l'hiver. Les sorties vers Collo ou le cap Bougaroun dépendent davantage des conditions météo du jour.</p>
+<p class="p2"><strong>Constantine (~90 km de Filfila) et Annaba (~85 km)</strong> restent accessibles à la journée et conviennent bien à l'hiver. Les sorties vers Collo ou le cap Bougaroun dépendent davantage des conditions météo du jour.</p>
 
 <h3 class="p1">Quelles activités en cas de pluie en hiver à Skikda ?</h3>
 <p class="p2">Le <strong>musée de Skikda</strong>, les souks couverts, le hammam traditionnel et les restaurants de poisson frais restent accessibles quel que soit le temps.</p>

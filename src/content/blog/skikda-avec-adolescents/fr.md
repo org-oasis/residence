@@ -12,7 +12,7 @@ keywords:
   - sorties ados filfila
   - vie nocturne skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Adolescents profitant du front de mer de Stora en soirée, wilaya de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Skikda est-elle une destination intéressante avec des adolescents ?"

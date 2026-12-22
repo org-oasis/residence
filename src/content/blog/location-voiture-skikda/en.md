@@ -12,7 +12,7 @@ keywords:
   - car for skikda excursions
   - getting around skikda by car
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Coastal road between Skikda and Filfila, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you rent a car in Skikda?"
@@ -131,13 +131,13 @@ faq:
   <li>Photograph the vehicle's condition at pickup and on return</li>
   <li>Check the agreed fuel level at departure to avoid a dispute on return</li>
   <li>Keep a digital copy of the rental contract accessible offline</li>
-  <li>Allow for more cautious driving on the winding coastal roads towards Collo or Cap Bougaroun</li>
+  <li>Allow for more cautious driving on the winding roads towards Collo or Cap Bougaroun</li>
   <li>Check available petrol stations before trips to the wilaya's more remote areas</li>
 </ul>
 
 <h2>Fuel and maintenance during the stay</h2>
 
-<p>Petrol stations are present in sufficient numbers along the wilaya's main routes and in urban areas like Filfila and the city centre. On secondary roads towards Collo or the coast's more remote areas, it stays prudent to fill up before a long trip, as stations are more spaced out there. Checking tyre pressure and fluid levels before an extended trip is a basic check not to neglect, particularly on winding coastal roads that put more strain on the vehicle.</p>
+<p>Petrol stations are present in sufficient numbers along the wilaya's main routes and in urban areas like Filfila and the city centre. On secondary roads towards Collo or the coast's more remote areas, it stays prudent to fill up before a long trip, as stations are more spaced out there. Checking tyre pressure and fluid levels before an extended trip is a basic check not to neglect, particularly on winding roads that put more strain on the vehicle.</p>
 
 <p>In case of breakdown or mechanical issue, contacting the rental agency directly remains the fastest step, most contracts including some form of assistance. Keeping the agency's number at hand, along with the contract documents, avoids wasting time in case of an unexpected issue far from the city centre.</p>
 

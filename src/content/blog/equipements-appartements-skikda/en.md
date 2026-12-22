@@ -1,7 +1,7 @@
 ---
 title: "What Equipment Is Provided in Skikda Apartments? 2026 Guide"
 description: "Full list of equipment included in furnished rentals in Skikda: kitchen, air conditioning, Wi-Fi, bedding, parking, differences by format."
-heroAlt: "Furnished, fully equipped living room in an Oasis Residence apartment in Filfila, Skikda"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What equipment is provided in Skikda apartments?"
     a: "The common base includes an equipped kitchen (hob, oven, fridge, coffee maker), reversible air conditioning, high-speed Wi-Fi, full bedding, a bathroom with hot water, TV and free parking. Higher formats such as the F2 with jacuzzi or the F3 with terrace add specific equipment: private jacuzzi, Norwegian sauna or a private outdoor space."

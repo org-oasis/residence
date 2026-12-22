@@ -1,7 +1,7 @@
 ---
 title: "Can You Cook Your Own Meals in Skikda Apartments? 2026 Guide"
 description: "Equipped kitchens in Skikda: what's included, the benefits of cooking on holiday, local produce and tips for organising your stay in an apartment."
-heroAlt: "Equipped kitchen in an apartment at Oasis Residence, Filfila, Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Can you cook your own meals in Skikda apartments?"
     a: "Yes. Every apartment at Oasis Residence in Filfila comes with an equipped kitchen: at minimum a stovetop, oven, refrigerator and coffee maker. This lets you prepare every meal of the day on site, from breakfast to dinner, without systematically relying on restaurants."
@@ -10,7 +10,7 @@ faq:
   - q: "Is it cheaper to cook than to eat out in Skikda?"
     a: "Yes, noticeably. Cooking with locally bought produce, especially the fresh fish widely available along the coast, sharply reduces the food budget compared to eating out for every meal. This is one of the main levers for controlling the budget of a week-long or longer family stay."
   - q: "Where can you buy fresh produce near the residence?"
-    a: "Filfila and central Skikda have local shops, grocery stores and markets where you can stock up on fruit, vegetables, meat and fresh fish. It's worth locating the nearest shops as soon as you arrive to organise your shopping efficiently throughout the stay."
+    a: "Filfila has local shops and grocery stores for everyday shopping. The market is in central Skikda, about 20 km away, and fresh fish is sold at Stora harbour. It's worth locating the nearest shops as soon as you arrive to organise your shopping efficiently throughout the stay."
   - q: "Is an equipped kitchen suitable for a baby or young child?"
     a: "Yes. An equipped kitchen with a stovetop, refrigerator and clean water lets you prepare bottles and homemade baby food, a real advantage for families with a baby compared to a standard hotel room. Still bring your own specific equipment (bottle warmer, baby food blender) if needed."
   - q: "Can you cook for a large group in an F3?"
@@ -66,8 +66,8 @@ faq:
   </thead>
   <tbody>
     <tr><td>Local grocery stores</td><td>Dry goods, drinks, everyday top-ups</td><td>As needed</td></tr>
-    <tr><td>Local markets</td><td>Fresh fruit, vegetables, sometimes fish</td><td>Every 2-3 days</td></tr>
-    <tr><td>Fishmongers / seafront</td><td>Fish fresh off the boat</td><td>Depending on availability, ideally in the morning</td></tr>
+    <tr><td>Market in central Skikda (~20 km)</td><td>Fresh fruit, vegetables, spices</td><td>Every 2-3 days</td></tr>
+    <tr><td>Fishmongers / seafront</td><td>Fish fresh off the boat</td><td>Depending on the sea and the season</td></tr>
     <tr><td>Bakeries</td><td>Fresh bread, pastries</td><td>Daily</td></tr>
   </tbody>
 </table>
@@ -126,7 +126,7 @@ faq:
 <ul>
   <li>Check the precise equipment list before booking if you have a specific need (blender, steamer, microwave)</li>
   <li>Plan your first shopping trip right on arrival to avoid depending on a restaurant the first night</li>
-  <li>Locate nearby shops (grocery store, market, bakery) within the first few days of the stay</li>
+  <li>Locate nearby shops (grocery store, fruit and vegetables, bakery) within the first few days of the stay</li>
   <li>Favour the day's fresh fish for an authentic local culinary experience</li>
   <li>Alternate home-cooked meals with restaurant outings to balance budget and culinary discovery</li>
   <li>Flag any specific need related to a baby or a particular diet ahead of time</li>
@@ -148,7 +148,7 @@ faq:
 <p class="p2">Yes, noticeably. Cooking with local produce, especially the <strong>fresh fish</strong> widely available along the coast, sharply reduces the food budget compared to eating out for every meal. This is one of the main levers for controlling a family stay's budget.</p>
 
 <h3 class="p1">Where can you buy fresh produce near the residence?</h3>
-<p class="p2">Filfila and central Skikda have <strong>local shops, grocery stores and markets</strong> where you can stock up on fruit, vegetables, meat and fresh fish. Locating the nearest shops on arrival makes organising your shopping easier.</p>
+<p class="p2">Filfila has <strong>local shops and grocery stores</strong> for everyday shopping. The market is in central Skikda, about 20 km away, and fresh fish is sold at Stora harbour. Locating the nearest shops on arrival makes organising your shopping easier.</p>
 
 <h3 class="p1">Is an equipped kitchen suitable for a baby or young child?</h3>
 <p class="p2">Yes. A kitchen with a stovetop, refrigerator and clean water lets you <strong>prepare bottles and homemade baby food</strong>, a real advantage over a standard hotel room. Bring your own specific equipment (bottle warmer, baby food blender) if needed.</p>

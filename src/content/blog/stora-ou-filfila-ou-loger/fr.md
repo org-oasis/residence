@@ -2,7 +2,7 @@
 title: "Stora ou Filfila : où loger pour ses vacances à Skikda ?"
 description: "Stora ou Filfila pour loger à Skikda : ambiance, distance à la mer, plages et prix comparés pour choisir le bon secteur selon votre séjour."
 datePublished: "2026-10-11"
-dateModified: "2026-10-11"
+dateModified: "2026-12-22"
 cluster: "plages"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - meilleur quartier skikda vacances
   - loger près de la mer skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Vue comparée du quartier balnéaire de Filfila et du port de pêche de Stora, wilaya de Skikda"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il mieux loger à Filfila ou à Stora pour des vacances à Skikda ?"
@@ -93,7 +93,7 @@ faq:
 
 <h2>Comment combiner les deux sans se tromper</h2>
 
-<p>La formule la plus efficace consiste à loger à Filfila pour la plage quotidienne, puis à consacrer une demi-journée à Stora en excursion. Un départ matinal permet d'observer les bateaux de pêche rentrer leurs prises, de profiter d'une éventuelle sortie en mer, puis de déjeuner de poisson frais avant de reprendre la route vers Filfila en fin d'après-midi.</p>
+<p>La formule la plus efficace consiste à loger à Filfila pour la plage quotidienne, puis à consacrer une demi-journée à Stora en excursion. Un départ matinal permet de profiter d'une éventuelle sortie en mer, puis de déjeuner de poisson frais avant de reprendre la route vers Filfila en fin d'après-midi. Pour voir rentrer les bateaux de pêche, demandez l'heure au port : elle dépend de la mer et de la saison.</p>
 
 <ul>
   <li>Réserver son hébergement principal à Filfila, à proximité immédiate de la plage</li>
@@ -137,7 +137,7 @@ faq:
 <p class="p2">Pour un séjour balnéaire au quotidien, <strong>Filfila</strong> est nettement plus adapté : c'est un quartier résidentiel organisé autour de la plage, à quelques centaines de mètres de la mer. Stora reste un port de pêche actif, intéressant pour une excursion, pas pour y baser tout un séjour.</p>
 
 <h3 class="p1">Quelle est la distance entre Filfila et Stora ?</h3>
-<p class="p2">Comptez <strong>environ 20 minutes de route</strong> entre le quartier Jeanne d'Arc à Filfila et le port de Stora. La route longe une partie du littoral, ce qui rend le trajet agréable pour une sortie ponctuelle.</p>
+<p class="p2">Comptez <strong>environ 30 minutes de route</strong> entre le quartier Jeanne d'Arc à Filfila et le port de Stora. La route longe une partie du littoral, ce qui rend le trajet agréable pour une sortie ponctuelle.</p>
 
 <h3 class="p1">Trouve-t-on des appartements de vacances à Stora ?</h3>
 <p class="p2">L'offre y est beaucoup plus limitée qu'à Filfila. Stora reste structurée autour de son <strong>activité de pêche</strong>, pas autour de résidences meublées. Filfila concentre la majorité des studios, F2 et F3 destinés à la location saisonnière dans la wilaya.</p>

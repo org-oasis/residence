@@ -1,7 +1,7 @@
 ---
 title: "Is Skikda a Safe Destination for a Holiday? 2026 Guide"
 description: "Safety in Skikda: general level, beaches, families, women travelling alone, health precautions and practical tips for a worry-free stay."
-heroAlt: "Peaceful Filfila seafront at dusk, Skikda province"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Is Skikda a safe destination for a holiday?"
     a: "Yes, Skikda is generally considered a safe destination for holidaymakers, with a calm social climate, especially in residential and seaside areas like Filfila. The precautions to take remain the usual ones for any stay: watching over personal belongings, caution at night in quieter areas, and following swimming guidelines."

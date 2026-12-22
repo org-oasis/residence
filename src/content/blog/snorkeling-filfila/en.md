@@ -12,7 +12,7 @@ keywords:
   - snorkel gear filfila skikda
   - marine life filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Rocky area suited for snorkeling near Larbi Ben M'hidi beach in Filfila, Skikda province"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you go snorkeling in Filfila?"
@@ -29,7 +29,7 @@ faq:
     a: "No, the two activities complement each other rather than compete. Snorkeling stays accessible without training or heavy gear and is practiced at the surface, while scuba diving reaches deeper spots inaccessible from above, under professional supervision. Many visitors combine a free snorkeling session with a guided dive during the same stay."
 ---
 
-<p>Yes, <strong>snorkeling works well in Filfila</strong>, less than 1 km from Résidence Oasis: the rocky points framing Larbi Ben M'hidi beach shelter sea urchins, small fish and crabs visible from just 1 to 2 m deep. The most favorable season runs from June to November, with water around 26 °C in August, ideal for a first session without a wetsuit.</p>
+<p>Yes, <strong>snorkeling works well in Filfila</strong>, less than 1 km from Résidence Oasis: the rocky points framing Larbi Ben M'hidi beach shelter sea urchins, small fish and crabs visible from just 1 to 2 m deep. The most favorable season is summer, with water around 26 °C in August, ideal for a first session without a wetsuit.</p>
 
 <p>Unlike scuba diving, which requires training and professional supervision, <strong>snorkeling (or free diving)</strong> stays accessible to the whole family with lightweight gear: mask, snorkel, fins. The trick is knowing where to go along the Skikda coastline to find clear water and interesting rocky terrain rather than a flat, featureless stretch of sand. This article covers the best spots around Filfila, the gear to bring, the ideal season, and the precautions worth knowing before getting started.</p>
 
@@ -73,7 +73,7 @@ faq:
 
 <h2>When to go snorkeling in Skikda</h2>
 
-<p>The <strong>swimming season</strong> in Skikda runs roughly from June to November. Each period has different advantages for snorkeling, in terms of water temperature, visibility and crowding at the best rocky spots.</p>
+<p>The <strong>swimming season</strong> in Skikda runs roughly from June to November. Each period has different advantages for snorkeling, in terms of water temperature, visibility and crowding at the best rocky spots. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <table>
   <thead>
@@ -144,11 +144,11 @@ faq:
 
 <p>Off-season rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio, and from {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA for the F3 with terrace. {{EXTRA_PERSON_NOTE}} A 10% discount applies from 7 nights, which suits a stay built around several snorkeling outings spread over a full week.</p>
 
-<p>Booking is handled directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
+<p>Booking is handled directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
 
 <h2>Conclusion</h2>
 
-<p><strong>Snorkeling in Filfila</strong> is easy to enjoy on the rocky points framing Larbi Ben M'hidi beach, less than a kilometer from Résidence Oasis, as well as on the wilder coves heading toward Stora. Light gear (mask, snorkel, fins, water shoes) is enough, provided you follow a few basic safety rules and pick a suitable period between June and November. To picture the surroundings and compare accommodation formats, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning.</p>
+<p><strong>Snorkeling in Filfila</strong> is easy to enjoy on the rocky points framing Larbi Ben M'hidi beach, less than a kilometer from Résidence Oasis, as well as on the wilder coves heading toward Stora. Light gear (mask, snorkel, fins, water shoes) is enough, provided you follow a few basic safety rules and pick a day with a calm sea, preferably in summer. To picture the surroundings and compare accommodation formats, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -2,7 +2,7 @@
 title: "Que faire à Skikda pendant un week-end ? Guide 2026"
 description: "Un week-end à Skikda : plages de Filfila, port de Stora, excursion en bateau, restaurants et hébergement. Programme jour par jour pour 2026."
 datePublished: "2026-07-22"
-dateModified: "2026-07-22"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,13 +12,13 @@ keywords:
   - plages filfila week-end
   - court séjour skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la côte de Filfila, point de départ d'un week-end à Skikda"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda pendant un week-end ?"
-    a: "Un week-end à Skikda tient facilement en deux temps forts : le premier jour dédié aux plages de Filfila (Larbi Ben M'hidi, Grande Plage) et à la détente près de la résidence, le second jour consacré à Stora pour le port, une excursion en bateau et les criques environnantes. Ce découpage limite les trajets et laisse plusieurs heures de plage chaque jour, ce qui reste l'activité la plus demandée sur un séjour court."
+    a: "Un week-end à Skikda tient facilement en deux temps forts : le premier jour dédié aux plages de Filfila (Larbi Ben M'hidi) et à la détente près de la résidence, le second jour consacré à Stora pour le port, une excursion en bateau et les criques environnantes. Ce découpage limite les trajets et laisse plusieurs heures de plage chaque jour, ce qui reste l'activité la plus demandée sur un séjour court."
   - q: "Quel est le meilleur programme pour 2 jours à Skikda ?"
-    a: "Jour 1 : matinée plage à Filfila, déjeuner léger, après-midi farniente ou Marina d'Or Water Park pour les familles, soirée restaurant en bord de mer. Jour 2 : matinée à Stora avec excursion en bateau vers les criques et grottes marines, après-midi sur la Grande Plage ou Les Calatines, retour en fin de journée. Ce programme couvre l'essentiel sans surcharge de déplacements."
+    a: "Jour 1 : matinée plage à Filfila, déjeuner léger, après-midi farniente ou Marina d'Or Water Park pour les familles, soirée restaurant en bord de mer. Jour 2 : matinée à Stora avec excursion en bateau vers les criques et grottes marines, après-midi sur la Grande Plage, retour en fin de journée. Ce programme couvre l'essentiel sans surcharge de déplacements."
   - q: "Faut-il une voiture pour un week-end à Skikda ?"
     a: "Une voiture facilite nettement le week-end, surtout pour rejoindre Stora et enchaîner plusieurs plages dans la même journée. Sans véhicule, les plages de Filfila restent accessibles en taxi depuis le centre-ville, mais les allers-retours vers Stora ou une excursion en bateau demandent davantage d'organisation. Louer une voiture pour deux jours reste une option simple et abordable sur place."
   - q: "Où loger pour un week-end à Skikda ?"
@@ -39,11 +39,11 @@ faq:
 
 <h3>Le rythme conseillé pour un court séjour</h3>
 
-<p>Arriver le vendredi soir ou tôt le samedi matin permet de profiter de deux journées pleines. Repartir le dimanche en fin d'après-midi laisse le temps d'une dernière baignade avant la route. Ce rythme convient aussi bien à un couple qu'à une famille avec enfants, à condition d'alterner activité et repos plutôt que d'accumuler les déplacements.</p>
+<p>En Algérie, le week-end tombe le vendredi et le samedi. Arriver le jeudi soir ou tôt le vendredi matin permet de profiter de deux journées pleines. À la résidence, l'appartement est disponible à partir de 14 h et se libère avant 12 h (midi) : une fois les clés rendues, repartir le samedi en fin d'après-midi laisse le temps d'une dernière baignade, pendant les heures des postes de secours, avant la route. Le vendredi, beaucoup de commerces ferment autour de la prière de la mi-journée : mieux vaut faire ses courses le matin ou la veille. Ce rythme convient aussi bien à un couple qu'à une famille avec enfants, à condition d'alterner activité et repos plutôt que d'accumuler les déplacements.</p>
 
 <h2>À quelle période organiser son week-end à Skikda</h2>
 
-<p>La saison de baignade s'étend de juin à novembre, ce qui laisse une large fenêtre pour organiser un week-end. Juillet et août offrent la mer la plus chaude mais aussi la plus forte affluence et les tarifs les plus élevés, avec une réservation à anticiper plusieurs semaines à l'avance pour être sûr d'avoir de la place. Un week-end en juin ou en septembre reste tout aussi agréable côté météo, avec moins de monde sur les plages et des tarifs nettement plus accessibles. Hors saison, d'octobre à mai, un week-end change de nature : moins orienté baignade prolongée, mais toujours agréable pour la marche côtière, la gastronomie locale et la tranquillité, avec des tarifs d'hébergement parmi les plus bas de l'année.</p>
+<p>Pour la baignade, l'été reste la bonne période : en 2023, les postes de secours étaient tenus du 17 juin au 30 septembre. Juillet et août offrent la mer la plus chaude mais aussi la plus forte affluence et les tarifs les plus élevés, avec une réservation à anticiper plusieurs semaines à l'avance pour être sûr d'avoir de la place. Un week-end fin juin ou en septembre reste tout aussi agréable côté météo, avec moins de monde sur les plages et des tarifs nettement plus accessibles. Hors saison, d'octobre à mai, un week-end change de nature : sans baignade surveillée, mais toujours agréable pour la marche côtière, la gastronomie locale et la tranquillité, avec des tarifs d'hébergement parmi les plus bas de l'année.</p>
 
 <h3>Repères pratiques autour de Filfila</h3>
 
@@ -55,11 +55,11 @@ faq:
 
 <h3>Matinée : la plage Larbi Ben M'hidi</h3>
 
-<p>La plage Larbi Ben M'hidi (anciennement Jeanne d'Arc) reste la référence du secteur : sable fin, accès facile et proximité immédiate des résidences meublées de Filfila. C'est l'endroit idéal pour une matinée de baignade tranquille, avant que l'affluence ne monte en milieu de journée en haute saison.</p>
+<p>La plage Larbi Ben M'hidi (anciennement Jeanne d'Arc) reste la référence du secteur : sable fin, accès facile et proximité immédiate des résidences meublées de Filfila. C'est l'endroit idéal pour une matinée de baignade tranquille, entre les postes de secours et loin du rejet d'eaux usées, avant que l'affluence ne monte en milieu de journée en haute saison.</p>
 
 <h3>Après-midi : farniente ou Marina d'Or Water Park</h3>
 
-<p>Pour une famille avec enfants, l'après-midi peut basculer vers le <strong>Marina d'Or Water Park</strong> de Filfila, un aquaparc qui change du rythme plage classique et occupe les plus jeunes pendant plusieurs heures. Pour un couple ou un groupe sans enfants, poursuivre la détente sur la plage ou explorer la Grande Plage voisine reste une alternative simple.</p>
+<p>Pour une famille avec enfants, l'après-midi peut basculer vers le <strong>Marina d'Or Water Park</strong> de Filfila, un aquaparc qui change du rythme plage classique et occupe les plus jeunes pendant plusieurs heures. Pour un couple ou un groupe sans enfants, poursuivre la détente sur la plage ou marcher vers une partie plus calme de Larbi Ben M'hidi reste une alternative simple.</p>
 
 <h3>Soirée : restaurant en bord de mer</h3>
 
@@ -73,9 +73,9 @@ faq:
 
 <p>Le port de Stora est le point de départ le plus pratique pour une <strong>excursion en bateau</strong> le long de la côte rocheuse, avec ses criques et ses grottes marines difficilement accessibles autrement. C'est l'activité phare pour sortir du programme plage-uniquement et voir la côte sous un autre angle.</p>
 
-<h3>Après-midi : Grande Plage et Les Calatines</h3>
+<h3>Après-midi : Grande Plage ou randonnée courte</h3>
 
-<p>L'après-midi peut se partager entre la Grande Plage, plus vaste et animée, et Les Calatines, plus confidentielle, pour une dernière baignade avant le retour. Ceux qui préfèrent la marche peuvent enchaîner avec la courte randonnée Stora-Carrière, praticable en une trentaine de minutes.</p>
+<p>L'après-midi peut se passer à la Grande Plage, vaste et animée, à Aïn Zouit, à l'ouest de Stora (40 à 45 minutes de route depuis Filfila), pour une dernière baignade avant le retour si la plage est autorisée cet été et que les postes de secours sont encore ouverts. Ceux qui préfèrent la marche peuvent choisir la courte randonnée Stora-Carrière, praticable en une trentaine de minutes.</p>
 
 <h2>Variantes selon le profil du voyage</h2>
 
@@ -145,10 +145,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Que faire à Skikda pendant un week-end ?</h3>
-<p class="p2">Un week-end tient facilement en deux temps forts : le premier jour dédié aux <strong>plages de Filfila</strong> (Larbi Ben M'hidi, Grande Plage) et à la détente près de la résidence, le second jour consacré à Stora pour le port, une excursion en bateau et les criques environnantes. Ce découpage limite les trajets et laisse plusieurs heures de plage chaque jour.</p>
+<p class="p2">Un week-end tient facilement en deux temps forts : le premier jour dédié aux <strong>plages de Filfila</strong> (Larbi Ben M'hidi) et à la détente près de la résidence, le second jour consacré à Stora pour le port, une excursion en bateau et les criques environnantes. Ce découpage limite les trajets et laisse plusieurs heures de plage chaque jour.</p>
 
 <h3 class="p1">Quel est le meilleur programme pour 2 jours à Skikda ?</h3>
-<p class="p2">Jour 1 : matinée plage à Filfila, après-midi farniente ou <strong>Marina d'Or Water Park</strong> pour les familles, soirée restaurant en bord de mer. Jour 2 : matinée à Stora avec excursion en bateau, après-midi sur la Grande Plage ou Les Calatines. Ce programme couvre l'essentiel sans surcharge de déplacements.</p>
+<p class="p2">Jour 1 : matinée plage à Filfila, après-midi farniente ou <strong>Marina d'Or Water Park</strong> pour les familles, soirée restaurant en bord de mer. Jour 2 : matinée à Stora avec excursion en bateau, après-midi sur la Grande Plage. Ce programme couvre l'essentiel sans surcharge de déplacements.</p>
 
 <h3 class="p1">Faut-il une voiture pour un week-end à Skikda ?</h3>
 <p class="p2">Une voiture facilite nettement le week-end, surtout pour rejoindre Stora et enchaîner plusieurs plages dans la même journée. Sans véhicule, les plages de Filfila restent accessibles en taxi depuis le centre-ville, mais les allers-retours vers <strong>Stora</strong> demandent davantage d'organisation.</p>

@@ -12,7 +12,7 @@ keywords:
   - traditional dishes skikda
   - what to eat in skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Table set with traditional Algerian dishes and a sea view in Skikda"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What are Skikda's culinary specialties?"
@@ -123,7 +123,7 @@ faq:
 
 <p>Résidence Oasis, in Filfila, is located 700 m from the sea and about 20 km from central Skikda, a central spot for reaching out to the province's food addresses. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people, plus F2 units and the F2 with jacuzzi. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes.</p>
 
-<p>Booking is handled directly via WhatsApp, with a one-night deposit paid by bank transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights, which suits an extended food-discovery stay well. Base rates start from {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA per night for an F2 outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
+<p>Booking is handled directly via WhatsApp, with a one-night deposit paid by CCP transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights, which suits an extended food-discovery stay well. Base rates start from {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA per night for an F2 outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 
 <h2>Conclusion</h2>
 

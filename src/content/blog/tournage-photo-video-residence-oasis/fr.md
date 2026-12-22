@@ -12,7 +12,7 @@ keywords:
   - lieu de tournage résidence oasis
   - location shooting mariage skikda
 heroImage: "/assets/3-F2/05.avif"
-heroAlt: "Jacuzzi privatif du F2 Suite de la Résidence Oasis à Filfila, décor possible pour un shooting photo ou vidéo"
+heroAlt: "Cuisine équipée du F2 n° 3 de la Résidence Oasis à Filfila, avec lave-linge et four"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on louer un appartement de la Résidence Oasis pour un shooting photo ?"

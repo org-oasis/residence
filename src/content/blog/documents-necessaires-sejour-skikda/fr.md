@@ -2,7 +2,7 @@
 title: "Quels documents prévoir pour un séjour à Skikda ?"
 description: "Séjour à Skikda : pièce d'identité, réservation, numéros utiles et documents pratiques à préparer avant de partir, diaspora comme étrangers."
 datePublished: "2026-09-04"
-dateModified: "2026-09-04"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - pièce identité algérie
   - checklist voyage skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Valise et documents de voyage préparés avant un départ pour Skikda, Algérie"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels documents faut-il pour un séjour à Skikda ?"
@@ -29,7 +29,7 @@ faq:
     a: "Oui, il reste recommandé de prévoir une réserve de dinars algériens en liquide pour les dépenses courantes, en complément du règlement du séjour. Le solde de la location à la Résidence Oasis se règle à l'arrivée en dinars ou en euros, sans caution demandée, ce qui simplifie la préparation financière du séjour."
 ---
 
-<p>Préparer un <strong>séjour à Skikda</strong> demande peu de documents, mais quelques oublis peuvent compliquer l'arrivée : une pièce d'identité valide, la confirmation de réservation de l'hébergement, et les justificatifs liés au vol si le trajet passe par un aéroport. Aucun aéroport n'existe à Skikda même : les vols internationaux transitent par Constantine ou Annaba, à environ 100 et 110 km de la ville, ce qui ajoute une étape de transport terrestre à anticiper dans les documents et le timing du voyage.</p>
+<p>Préparer un <strong>séjour à Skikda</strong> demande peu de documents, mais quelques oublis peuvent compliquer l'arrivée : une pièce d'identité valide, la confirmation de réservation de l'hébergement, et les justificatifs liés au vol si le trajet passe par un aéroport. Aucun aéroport n'existe à Skikda même : les vols internationaux transitent par Constantine ou Annaba, à environ 100 km de Filfila, ce qui ajoute une étape de transport terrestre à anticiper dans les documents et le timing du voyage.</p>
 
 <p>Pour un membre de la diaspora qui revient en famille ou un visiteur étranger découvrant la côte pour la première fois, la liste des documents utiles diffère légèrement selon le statut du voyageur. Cet article détaille les pièces d'identité à prévoir, les documents liés à la réservation, les numéros à garder sous la main, et quelques précautions pratiques pour arriver à Filfila sans mauvaise surprise administrative.</p>
 
@@ -47,7 +47,7 @@ faq:
 
 <h2>Documents liés au vol et au transport</h2>
 
-<p>Comme <strong>aucun aéroport n'existe à Skikda</strong>, le voyage international passe nécessairement par l'aéroport de Constantine (Mohamed Boudiaf), à environ 100 km, ou par celui d'Annaba (Rabah Bitat), à environ 110 km. Les documents habituels de transport aérien (carte d'embarquement, réservation de vol) doivent donc être prêts pour cette étape, en plus de la suite du trajet routier vers Skikda puis Filfila.</p>
+<p>Comme <strong>aucun aéroport n'existe à Skikda</strong>, le voyage international passe nécessairement par l'aéroport de Constantine (Mohamed Boudiaf), à environ 100 km, ou par celui d'Annaba (Rabah Bitat), à environ 100 km. Les documents habituels de transport aérien (carte d'embarquement, réservation de vol) doivent donc être prêts pour cette étape, en plus de la suite du trajet routier vers Skikda puis Filfila.</p>
 
 <h3>Prévoir la suite du trajet depuis l'aéroport</h3>
 

@@ -2,7 +2,7 @@
 title: "Comment se passe l'arrivée dans un appartement à Filfila ?"
 description: "Arrivée à la Résidence Oasis à Filfila : réservation WhatsApp, acompte CCP, accueil 24h/24, aucune caution, parking gratuit. Le déroulé complet du check-in."
 datePublished: "2026-09-01"
-dateModified: "2026-09-01"
+dateModified: "2026-12-22"
 cluster: "réservation"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - accueil 24h skikda
   - aucune caution location skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Accueil et remise des clés à l'arrivée dans un appartement de la Résidence Oasis à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Comment se passe l'arrivée dans un appartement de la Résidence Oasis ?"
@@ -26,7 +26,7 @@ faq:
   - q: "Le solde du séjour se paie-t-il en euros ou en dinars ?"
     a: "Les deux sont acceptés. Le solde, c'est-à-dire le montant du séjour moins l'acompte déjà versé, se règle à l'arrivée en dinars algériens (DZD) ou en euros (EUR), selon ce qui arrange le voyageur. Cette flexibilité est utile pour les familles de la diaspora qui arrivent avec une partie de leur budget déjà en euros."
   - q: "Y a-t-il un parking disponible à l'arrivée ?"
-    a: "Oui, la résidence dispose d'un parking gratuit, accessible dès l'arrivée sans réservation ni supplément. C'est un point pratique pour les voyageurs qui louent une voiture à l'aéroport de Constantine ou d'Annaba et roulent directement jusqu'à Filfila, ou pour ceux qui explorent ensuite la wilaya de Skikda en voiture."
+    a: "Oui, un parking de rue gratuit se trouve juste en face de la résidence, sans gardien ni clôture, accessible dès l'arrivée sans réservation ni supplément. C'est un point pratique pour les voyageurs qui louent une voiture à l'aéroport de Constantine ou d'Annaba et roulent directement jusqu'à Filfila, ou pour ceux qui explorent ensuite la wilaya de Skikda en voiture."
 ---
 
 <p>L'arrivée dans un appartement de la <strong>Résidence Oasis</strong> se prépare avant le départ, par WhatsApp : un acompte d'une nuit confirme la réservation, le solde se règle sur place en dinars ou en euros, et l'accueil reste disponible 24h/24, à 700 m de la mer, sans aucune caution demandée à aucun moment du séjour.</p>
@@ -62,11 +62,11 @@ faq:
 
 <h2>Le jour de l'arrivée à Filfila</h2>
 
-<p>Le jour J, il suffit de prévenir l'équipe de l'heure d'arrivée estimée, surtout après un vol qui atterrit à l'aéroport de Constantine (Mohamed Boudiaf) ou à celui d'Annaba (Rabah Bitat), les deux aéroports les plus proches de Skikda, situés respectivement à environ 100 km et 110 km de la résidence. Comptez une route d'un peu plus d'une heure depuis l'un ou l'autre, selon le trafic et l'itinéraire.</p>
+<p>Le jour J, il suffit de prévenir l'équipe de l'heure d'arrivée estimée, surtout après un vol qui atterrit à l'aéroport de Constantine (Mohamed Boudiaf) ou à celui d'Annaba (Rabah Bitat), les deux aéroports les plus proches de Skikda, situés chacun à environ 100 km de la résidence. Comptez une route d'environ 1 heure 30 depuis l'un ou l'autre, selon le trafic et l'itinéraire.</p>
 
 <h3>Accès à la résidence et parking</h3>
 
-<p>La Résidence Oasis se situe dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer. Un <strong>parking gratuit</strong> est disponible dès l'arrivée, sans réservation ni supplément, ce qui simplifie beaucoup les choses pour les voyageurs arrivant en voiture de location depuis l'un des deux aéroports.</p>
+<p>La Résidence Oasis se situe dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer. Un <strong>parking de rue gratuit</strong> se trouve juste en face, sans gardien ni clôture. Il est accessible dès l'arrivée, sans réservation ni supplément, ce qui simplifie beaucoup les choses pour les voyageurs arrivant en voiture de location depuis l'un des deux aéroports.</p>
 
 <h3>Accueil, remise des clés et état des lieux</h3>
 
@@ -119,7 +119,7 @@ faq:
     <tr><td>Caution</td><td>Souvent demandée</td><td>Aucune</td></tr>
     <tr><td>Horaires d'accueil</td><td>Souvent limités</td><td>24h/24</td></tr>
     <tr><td>Paiement du solde</td><td>Généralement en dinars uniquement</td><td>DZD ou EUR</td></tr>
-    <tr><td>Parking</td><td>Rarement inclus</td><td>Gratuit et sécurisé</td></tr>
+    <tr><td>Parking</td><td>Rarement inclus</td><td>Gratuit, dans la rue en face, sans gardien</td></tr>
   </tbody>
 </table>
 
@@ -145,7 +145,7 @@ faq:
 
 <h2>Que faire une fois installé</h2>
 
-<p>Une fois les clés en main, la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) se rejoint à pied depuis la résidence, à 700 m seulement. Pour les premiers jours, un tour par le <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a> permet de garer la voiture de location en toute tranquillité, et les <a href="/fr/blog/numeros-urgence-skikda">numéros utiles à connaître à Skikda</a> valent la peine d'être enregistrés dès l'arrivée, par précaution plus que par nécessité.</p>
+<p>Une fois les clés en main, la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) se rejoint à pied depuis la résidence, à 700 m seulement. Pour les premiers jours, l'article sur le <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a> explique où garer la voiture de location, et les <a href="/fr/blog/numeros-urgence-skikda">numéros utiles à connaître à Skikda</a> valent la peine d'être enregistrés dès l'arrivée, par précaution plus que par nécessité.</p>
 
 <h2>Conclusion</h2>
 
@@ -169,4 +169,4 @@ faq:
 <p class="p2">Les deux sont acceptés. Le <strong>solde</strong> se règle à l'arrivée en dinars algériens (DZD) ou en euros (EUR), selon ce qui arrange le voyageur.</p>
 
 <h3 class="p1">Y a-t-il un parking disponible à l'arrivée ?</h3>
-<p class="p2">Oui, la résidence dispose d'un <strong>parking gratuit</strong>, accessible dès l'arrivée sans réservation ni supplément. Voir le détail du <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a>.</p>
+<p class="p2">Oui, un <strong>parking de rue gratuit</strong> se trouve juste en face de la résidence, sans gardien ni clôture, accessible dès l'arrivée sans réservation ni supplément. Voir le détail du <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a>.</p>

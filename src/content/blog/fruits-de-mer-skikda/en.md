@@ -1,7 +1,7 @@
 ---
 title: "Where to Eat Fresh Seafood in Skikda?"
 description: "Squid, shrimp, octopus and mussels: where to find good fresh seafood in Skikda, between Stora harbour and the coast's restaurants."
-heroAlt: "Platter of fresh seafood, squid and shrimp served near Stora harbour in Skikda"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Where can you eat fresh seafood in Skikda?"
     a: "Stora harbour, about 30 minutes from Filfila, remains the most reliable address for fresh seafood, with restaurants set up just a few metres from the fishing boats. Collo harbour, further along the coast, and a few restaurants in downtown Skikda also serve seafood plates depending on the day's catch."
@@ -35,7 +35,7 @@ faq:
 
 <h2>Stora harbour, the reference address for seafood</h2>
 
-<p><a href="/en/blog/poisson-frais-stora">Stora harbour</a> holds the region's best seafood addresses, about 20 minutes by car from the Jeanne d'Arc district in Filfila. The restaurants along the quay serve a selection that depends directly on the catch brought in that same morning.</p>
+<p><a href="/en/blog/poisson-frais-stora">Stora harbour</a> holds the region's best seafood addresses, about 30 minutes by car from the Jeanne d'Arc district in Filfila. The restaurants along the quay serve a selection that depends directly on the day's catch.</p>
 
 <h3>What you typically find in Stora</h3>
 
@@ -43,7 +43,7 @@ faq:
 
 <h3>Timing and crowds</h3>
 
-<p>Boats generally come back in late morning and early afternoon, which makes a slightly later lunch often more rewarding than an overly early meal if you want the day's catch. In the evening, the most reputed tables fill up fast during high season.</p>
+<p>The time the boats return depends on the sea and the season: ask at the harbour so you can time your lunch and enjoy the day's catch. In the evening, the most reputed tables fill up fast during high season.</p>
 
 <h2>Other addresses along the coast: Collo and downtown</h2>
 
@@ -97,7 +97,7 @@ faq:
 
 <h2>Where to stay to enjoy the coast's seafood</h2>
 
-<p>Staying in Filfila, in the Jeanne d'Arc district, places you at a reasonable distance from both Stora harbour and downtown Skikda, making it easy to go out for meals throughout the stay. Résidence Oasis sits 700 m from the sea, with an equipped kitchen in each of its seven apartments. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by bank transfer and a 10% discount from 7 nights, which makes it possible to plan several seafood outings without weighing down the stay's budget.</p>
+<p>Staying in Filfila, in the Jeanne d'Arc district, places you at a reasonable distance from both Stora harbour and downtown Skikda, making it easy to go out for meals throughout the stay. Résidence Oasis sits 700 m from the sea, with an equipped kitchen in each of its seven apartments. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and a 10% discount from 7 nights, which makes it possible to plan several seafood outings without weighing down the stay's budget.</p>
 
 <h2>Conclusion</h2>
 
@@ -106,7 +106,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you eat fresh seafood in Skikda?</h3>
-<p class="p2"><strong>Stora harbour</strong>, about 20 minutes from Filfila, remains the most reliable address, with restaurants set up just metres from the fishing boats. <a href="/en/blog/poisson-frais-collo">Collo harbour</a> and a few downtown restaurants also serve plates depending on the day's catch.</p>
+<p class="p2"><strong>Stora harbour</strong>, about 30 minutes from Filfila, remains the most reliable address, with restaurants set up just metres from the fishing boats. <a href="/en/blog/poisson-frais-collo">Collo harbour</a> and a few downtown restaurants also serve plates depending on the day's catch.</p>
 
 <h3 class="p1">What's the difference between fish and seafood?</h3>
 <p class="p2"><strong>Fish</strong> refers to species such as sea bass or sardine, while <strong>seafood</strong> covers squid, shrimp, octopus and shellfish. The two categories often arrive together on the boats but are prepared differently.</p>

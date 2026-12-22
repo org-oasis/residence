@@ -1,12 +1,12 @@
 ---
 title: "Is Skikda Suitable for a Business Trip?"
 description: "Work assignment in Skikda: furnished apartment, high-speed Wi-Fi, fitted kitchen and a discount from 7 nights for a business stay in Filfila."
-heroAlt: "Bright living area of an Oasis Residence apartment in Filfila, suited to a business trip"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Is Skikda suitable for a business trip or work assignment?"
     a: "Yes. Skikda is a port and industrial wilaya in eastern Algeria that generates a steady flow of business travel. Oasis Residence in Filfila, 20 km from the city centre, offers 7 furnished apartments with high-speed Wi-Fi and a fitted kitchen, with a 10% discount from 7 nights onward for extended assignments."
   - q: "Which apartment should be chosen for a solo business trip?"
-    a: "The deluxe studio, on the ground floor and able to host up to 3 people, suits a solo trip or an occasional companion well. It combines a compact space, a fitted kitchen and reversible air conditioning, enough for an assignment of a few days to several weeks."
+    a: "The deluxe studio, on the first floor and able to host up to 3 people, suits a solo trip or an occasional companion well. It combines a compact space, a fitted kitchen and reversible air conditioning, enough for an assignment of a few days to several weeks."
   - q: "Is the Wi-Fi stable enough for remote work or video calls?"
     a: "Yes, every apartment at the residence has high-speed Wi-Fi, with measured speeds up to 240 Mbps on some units. This comfortably covers video conferencing, sending large files and remote work across several devices at once."
   - q: "Is there a deposit or hidden fees for a company stay?"
@@ -14,7 +14,7 @@ faq:
   - q: "Can several apartments be booked for a team?"
     a: "Yes. With 7 apartments split between studio, F2 and F3 with terrace, the residence allows a small team to be housed across several units close to each other, a more practical option than a hotel for a group of colleagues on a joint assignment."
   - q: "What is the best way to reach Filfila from the airport for a work trip?"
-    a: "The two nearest airports are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 110 km away; no airport serves Skikda directly. A private transfer booked in advance or a rental car remain the most reliable options for a business arrival with a schedule to keep."
+    a: "The two nearest airports are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 100 km away; no airport serves Skikda directly. A private transfer booked in advance or a rental car remain the most reliable options for a business arrival with a schedule to keep."
 ---
 
 <p><strong>Skikda</strong> suits a business trip thanks to a furnished accommodation offer adapted to short assignments as well as extended stays. Oasis Residence in Filfila, 20 km from the city centre and 700 m from the sea, offers 7 apartments with high-speed Wi-Fi, a fitted kitchen and air conditioning, with a 10% discount from 7 nights onward for a multi-week assignment.</p>
@@ -46,7 +46,7 @@ faq:
     <tr><th>Trip profile</th><th>Recommended format</th><th>Base capacity</th><th>Main advantage</th></tr>
   </thead>
   <tbody>
-    <tr><td>Solo trip, short assignment</td><td>Deluxe Studio</td><td>3 guests</td><td>Compact, ground floor, controlled budget</td></tr>
+    <tr><td>Solo trip, short assignment</td><td>Deluxe Studio</td><td>3 guests</td><td>Compact, first floor, controlled budget</td></tr>
     <tr><td>Two-person or extended assignment</td><td>Classic or Modern F2</td><td>4 guests</td><td>Separate bedroom, dedicated workspace</td></tr>
     <tr><td>Executive on a premium assignment</td><td>F2 with jacuzzi</td><td>4 guests</td><td>Relaxation after a working day</td></tr>
     <tr><td>Small team on site</td><td>F3 with terrace or several units</td><td>8 guests</td><td>Shared space for informal meetings</td></tr>
@@ -69,7 +69,7 @@ faq:
 
 <h3>Reaching Filfila from the airport</h3>
 
-<p>No airport serves Skikda directly. The two nearest options are Constantine airport (Mohamed Boudiaf), about 100 km away, and Annaba airport (Rabah Bitat), about 110 km away. For a business arrival with a schedule to keep, the article <a href="/en/blog/transfert-aeroport-filfila">airport transfer to Filfila</a> compares travel options, from a taxi taken on site to a private transfer booked in advance, with the actual travel time to expect from each of the two airports.</p>
+<p>No airport serves Skikda directly. The two nearest options are Constantine airport (Mohamed Boudiaf), about 100 km away, and Annaba airport (Rabah Bitat), about 100 km away. For a business arrival with a schedule to keep, the article <a href="/en/blog/transfert-aeroport-filfila">airport transfer to Filfila</a> compares travel options, from a taxi taken on site to a private transfer booked in advance, with the actual travel time to expect from each of the two airports.</p>
 
 <h3>Parking a company vehicle</h3>
 
@@ -83,7 +83,7 @@ faq:
 
 <ul>
   <li>Booking at the last minute during peak summer season, when tourist demand pushes up occupancy of available units</li>
-  <li>Underestimating travel time from Constantine or Annaba, each about 100-110 km from Filfila, especially for a late arrival</li>
+  <li>Underestimating travel time from Constantine or Annaba, each about 100 km from Filfila, especially for a late arrival</li>
   <li>Choosing a studio to house several colleagues when an F2 or a second unit would be more suitable</li>
   <li>Not checking Wi-Fi stability in advance if the assignment involves daily video conferences</li>
   <li>Forgetting to anticipate the surcharge that applies beyond the chosen unit's base capacity</li>
@@ -130,7 +130,7 @@ faq:
 <p class="p2">Yes. <strong>Skikda</strong> is a port and industrial wilaya that generates a steady flow of business travel. Oasis Residence in Filfila, 20 km from the city centre, offers 7 furnished apartments with a 10% discount from 7 nights onward.</p>
 
 <h3 class="p1">Which apartment should be chosen for a solo business trip?</h3>
-<p class="p2">The <strong>deluxe studio</strong>, on the ground floor and able to host up to 3 people, suits a solo trip well. See the <a href="/en/apartments/studio-deluxe-1">ground-floor deluxe studio</a> for details.</p>
+<p class="p2">The <strong>deluxe studio</strong>, on the first floor and able to host up to 3 people, suits a solo trip well. See the <a href="/en/apartments/studio-deluxe-1">first-floor deluxe studio</a> for details.</p>
 
 <h3 class="p1">Is the Wi-Fi stable enough for remote work or video calls?</h3>
 <p class="p2">Yes, every apartment has <strong>high-speed Wi-Fi</strong>, with measured speeds up to 240 Mbps on some units, enough for video conferencing and remote work.</p>
@@ -142,4 +142,4 @@ faq:
 <p class="p2">Yes. With <strong>7 apartments</strong> split between studio, F2 and F3, the residence allows a small team to be housed across several nearby units. See <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">several apartments for a large group</a>.</p>
 
 <h3 class="p1">What is the best way to reach Filfila from the airport for a work trip?</h3>
-<p class="p2">The nearest airports are <strong>Constantine</strong> (about 100 km) and <strong>Annaba</strong> (about 110 km); no airport serves Skikda directly. <a href="/en/contact">WhatsApp, Telegram and phone</a> allow a private transfer to be arranged in advance.</p>
+<p class="p2">The nearest airports are <strong>Constantine</strong> (about 100 km) and <strong>Annaba</strong> (about 100 km); no airport serves Skikda directly. <a href="/en/contact">WhatsApp, Telegram and phone</a> allow a private transfer to be arranged in advance.</p>

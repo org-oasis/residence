@@ -1,7 +1,7 @@
 ---
 title: "When to Go to Skikda for the Sea? 2026 Guide"
 description: "Best time to visit Skikda: month-by-month climate, bathing season, crowds, prices and advice tailored to your kind of trip."
-heroAlt: "View of the Filfila coastline under the sun, Skikda wilaya, illustrating the different stay seasons"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "When should you go to Skikda for the sea?"
     a: "The best window runs from June to September, with a peak in July-August when the water is at its warmest. June and September remain excellent alternatives, with the sea already or still pleasant and noticeably lower crowds. The choice mostly comes down to trading maximum warmth for quiet."
@@ -10,7 +10,7 @@ faq:
   - q: "Is Skikda worth visiting outside the bathing season?"
     a: "Yes. From October to May, swimming becomes secondary but the mild climate still allows coastal hikes, heritage visits and local markets, with much more accessible accommodation rates. It's an under-used window even though it shows a genuinely different side of the wilaya."
   - q: "Are there months to avoid when coming to Skikda?"
-    a: "No month is really to be avoided, but winter (December to February) brings more rain and cooler temperatures, less suited to a beach-focused stay. For a traveller mainly after the sea, June to October is a better target than the heart of winter."
+    a: "No month is really to be avoided, but winter (December to February) brings more rain and cooler temperatures, less suited to a beach-focused stay. For a traveller mainly after the sea, summer is the better target, when the rescue posts are staffed (in 2023, from 17 June to 30 September)."
   - q: "When should you book accommodation depending on the period chosen?"
     a: "For July-August, booking 4 to 6 weeks ahead is recommended given the strong demand. For June, September or low season, two to three weeks is usually enough, with far wider availability and more flexible rates."
   - q: "Is the weather stable in Skikda during summer?"
@@ -101,7 +101,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance paid on arrival in dinars or euros, with no deposit required. A 10 % discount automatically applies from 7 nights, particularly useful for an extended stay outside high season. The <a href="/en/contact">contact page and directions</a> gives an accurate quote for the dates you have in mind.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no deposit required. A 10 % discount automatically applies from 7 nights, particularly useful for an extended stay outside high season. The <a href="/en/contact">contact page and directions</a> gives an accurate quote for the dates you have in mind.</p>
 
 <h2>Common planning mistakes</h2>
 

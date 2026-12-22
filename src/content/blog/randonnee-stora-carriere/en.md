@@ -1,7 +1,7 @@
 ---
 title: "How to Do the Stora - Carrière Hike (30 min)? 2026 Guide"
 description: "Stora - Carrière hike in Skikda: route, duration, difficulty, best time to go and practical tips for this 30-minute coastal walk."
-heroAlt: "Rocky coastal trail between Stora and Carrière, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "How long does the Stora - Carrière hike take?"
     a: "The walk takes about thirty minutes at an easy pace, making it one of the shortest nature outings in the Skikda wilaya. Plan for 45 minutes to 1 hour round trip with photo stops at the viewpoints, and a bit longer if the group includes young children or walkers unused to coastal trails."
@@ -14,7 +14,7 @@ faq:
   - q: "Can this hike be done with children?"
     a: "Yes, for children used to walking and accompanied by adults, the short duration suits a family outing well. Constant vigilance is needed near sections overlooking the rocky coast, with no guardrail along most of the route. For very young children, a classic beach outing is more suitable."
   - q: "Can this hike be combined with a swim at Stora?"
-    a: "Yes, that is actually the most common combination. The hike works well as a morning outing, before the heat rises, followed by a swim at Stora's Grande Plage or time at the harbour to watch the boats and possibly book an afternoon boat trip."
+    a: "Yes, that is actually the most common combination. The hike works well as a morning outing, before the heat rises, followed by a swim at Grande Plage, in Aïn Zouit, west of Stora, or time at the harbour to watch the boats and possibly book an afternoon boat trip."
 ---
 
 <p>The <strong>Stora - Carrière hike</strong> is a short, thirty-minute coastal walk along the rocky shoreline west of Skikda, between the seaside resort of Stora and the area locally known as the Carrière. Accessible without special gear or hiking experience, it offers clear views over the sea and is one of the easiest nature activities to fit into a Skikda stay, even for a single morning or late afternoon.</p>
@@ -66,7 +66,7 @@ faq:
   </tbody>
 </table>
 
-<p>The Skikda bathing season runs from June to November, with sea water around 26 °C in August. Combining the hike with a swim therefore works well across that whole period, with the cool morning air being particularly pleasant in July-August before temperatures climb.</p>
+<p>Sea water reaches around 26 °C in August. Combining the hike with a swim works well in summer, at an authorised beach and during the rescue posts' hours, with the cool morning air being particularly pleasant in July-August before temperatures climb.</p>
 
 <h2>Equipment and precautions</h2>
 
@@ -103,8 +103,7 @@ faq:
 
 <ul>
   <li>A boat trip from Stora's harbour, to follow the rocky coast and discover coves inaccessible on foot</li>
-  <li>A swim at Stora's Grande Plage, larger and livelier</li>
-  <li>Time at Les Calatines beach, for a somewhat quieter setting</li>
+  <li>A swim at Grande Plage, large and lively, a drive away in Aïn Zouit, west of Stora</li>
   <li>A fresh fish lunch at one of the harbour's restaurants, after the effort of the morning walk</li>
 </ul>
 
@@ -117,8 +116,8 @@ faq:
     <tr><th>Mode of transport</th><th>Approximate duration</th><th>Note</th></tr>
   </thead>
   <tbody>
-    <tr><td>Personal or rental car</td><td>~20 minutes</td><td>Most flexible, parking available at Stora</td></tr>
-    <tr><td>Taxi</td><td>~20-25 minutes</td><td>Convenient for a one-way trip without parking constraints</td></tr>
+    <tr><td>Personal or rental car</td><td>~30 minutes</td><td>Most flexible, parking available at Stora</td></tr>
+    <tr><td>Taxi</td><td>~30 minutes</td><td>Convenient for a one-way trip without parking constraints</td></tr>
     <tr><td>Arranged via the residence</td><td>Variable</td><td>Ask directly about local options</td></tr>
   </tbody>
 </table>
@@ -145,4 +144,4 @@ faq:
 <p class="p2">Yes, for children used to walking and accompanied by adults. <strong>Constant vigilance</strong> is needed near sections overlooking the coast. For very young children, a classic beach outing is more suitable, with the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> as a family base.</p>
 
 <h3 class="p1">Can this hike be combined with a swim at Stora?</h3>
-<p class="p2">Yes, this is the most common combination: a <strong>morning outing</strong>, before the heat rises, followed by a swim at Stora's Grande Plage or time at the harbour to book an afternoon boat trip.</p>
+<p class="p2">Yes, this is the most common combination: a <strong>morning outing</strong>, before the heat rises, followed by a swim at Grande Plage, in Aïn Zouit, west of Stora, or time at the harbour to book an afternoon boat trip.</p>

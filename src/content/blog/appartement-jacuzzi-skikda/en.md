@@ -1,14 +1,14 @@
 ---
 title: "Is There an Apartment with Jacuzzi in Skikda? 2026 Guide"
 description: "Apartment with private jacuzzi in Skikda: actual supply in Filfila, equipment to check, indicative rates and common pre-booking mistakes."
-heroAlt: "F2 Suite with private jacuzzi and Norwegian sauna at Oasis Residence, Filfila, Skikda wilaya"
+heroAlt: "Private jacuzzi of F2 no. 3 at Résidence Oasis in Filfila, Skikda province"
 faq:
   - q: "Does a true apartment with private jacuzzi exist in Skikda?"
     a: "Yes, but supply remains scarce. The F2 Suite with jacuzzi and Norwegian sauna in Filfila is one of the few reliable options in the Skikda wilaya. It combines a two-person acrylic jacuzzi and a wooden sauna cabin, both in private use inside the apartment. Most other local listings point to whirlpool tubs or shared hotel spas."
   - q: "What is the difference between a private jacuzzi and a whirlpool tub?"
     a: "A private jacuzzi is a dedicated vessel with continuous filtration, heating and hydromassage jets configured by zone (back, lower back, feet). A whirlpool tub is a standard bathtub fitted with a few jets. The jacuzzi holds a stable temperature between 32 and 38 °C; the whirlpool tub empties after each use and does not heat water continuously."
   - q: "How much does a night in an F2 with jacuzzi in Skikda cost?"
-    a: "The reference high-season rate is €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA per night. Off-season, the rate drops to around €42 / 11,500 DA. Gaps between July-August and low season can reach 40 %. For a full pricing grid by format and season, other articles on the blog detail rates by period."
+    a: "From October to May, the base rate starts at €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA per night. It rises in steps in June and September and peaks in July and August. The F2 with jacuzzi page gives the price for each period."
   - q: "Is the sauna really included in the rental?"
     a: "Yes. The Norwegian sauna in the F2 Suite is in free use and included in the nightly rate. The wooden cabin seats two and heats up to about 75 °C. No surcharge applies to sauna or jacuzzi electricity consumption: energy, water and maintenance are all part of the advertised rate."
   - q: "Is the jacuzzi F2 suitable for a family with children?"
@@ -84,7 +84,7 @@ faq:
 
 <h3>Inclusions and reference rate</h3>
 
-<p>The high-season nightly rate is <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong>. All standard utilities are included: water, electricity, high-speed Wi-Fi, air conditioning, fully fitted kitchen, free parking and maintenance. No deposit is required, lowering the financial barrier on arrival.</p>
+<p>The base rate starts at <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night from October to May; it goes up from June to September. All standard utilities are included: water, electricity, high-speed Wi-Fi, air conditioning, fully fitted kitchen, free parking and maintenance. No deposit is required, lowering the financial barrier on arrival.</p>
 
 <table>
   <thead>
@@ -103,7 +103,7 @@ faq:
 
 <h2>Seasonality and rate evolution</h2>
 
-<p>As with any Skikda rental, the <strong>F2 with jacuzzi price</strong> varies by season. July and August concentrate demand, September slides into intermediate rates, October to May deliver the most affordable rates. Seasonal gaps can exceed 40 % at strictly identical equipment.</p>
+<p>As with any Skikda rental, the <strong>F2 with jacuzzi price</strong> varies by season. July and August concentrate demand, June and September have intermediate rates, October to May deliver the most affordable rates, with strictly identical equipment.</p>
 
 <h3>Indicative F2 jacuzzi grid by period</h3>
 
@@ -112,10 +112,10 @@ faq:
     <tr><th>Period</th><th>Indicative rate / night</th><th>Observation</th></tr>
   </thead>
   <tbody>
-    <tr><td>July - August (high season)</td><td>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</td><td>Strong demand, book 6 weeks ahead</td></tr>
-    <tr><td>1 - 15 September</td><td>~€55 / 15,000 DA</td><td>Sea still warm, wider availability</td></tr>
-    <tr><td>15 - 30 September</td><td>~€50 / 13,500 DA</td><td>Best quality-price-weather balance</td></tr>
-    <tr><td>October - May</td><td>~€42 / 11,500 DA</td><td>Ideal for jacuzzi-sauna stay, off-crowd</td></tr>
+    <tr><td>July - August (high season)</td><td>Highest rate</td><td>Strong demand, book 6 weeks ahead</td></tr>
+    <tr><td>15 - 30 June and 1 - 15 September</td><td>Upper intermediate rate</td><td>Wider availability than in high summer</td></tr>
+    <tr><td>1 - 15 June and 15 - 30 September</td><td>Lower intermediate rate</td><td>Best quality-price-weather balance</td></tr>
+    <tr><td>October - May</td><td>From €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</td><td>Ideal for jacuzzi-sauna stay, off-crowd</td></tr>
   </tbody>
 </table>
 
@@ -125,7 +125,7 @@ faq:
 
 <h2>Best practices before booking an apartment with jacuzzi</h2>
 
-<p>A <strong>private jacuzzi in a rental</strong> is a sensitive cost line: the equipment weighs 20 to 40 % of the nightly rate compared with a standard F2. Listings must therefore be verified before confirming a booking.</p>
+<p>A <strong>private jacuzzi in a rental</strong> is a sensitive cost line: at the base rate, a night starts at €{{TIER_F2JACUZZI_EUR}}, against €{{TIER_F2_EUR}} for a classic F2. Listings must therefore be verified before confirming a booking.</p>
 
 <ul>
   <li>Ask for recent photos of the jacuzzi taken in operation (heated water, jets running)</li>
@@ -180,7 +180,7 @@ faq:
 <p class="p2">A <strong>private jacuzzi</strong> is a dedicated vessel with continuous filtration, heating and hydromassage jets configured by zone (back, lower back, feet). A whirlpool tub is a standard bathtub fitted with a few jets. The jacuzzi holds a stable temperature between 32 and 38 °C; the whirlpool tub empties after each use and does not heat water continuously.</p>
 
 <h3 class="p1">How much does a night in an F2 with jacuzzi in Skikda cost?</h3>
-<p class="p2">The reference high-season rate is <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong>. Off-season, the rate drops to around €42 / 11,500 DA. For a full pricing grid by format and season, see <a href="/en/blog">more tips on the blog</a>.</p>
+<p class="p2">From October to May, the base rate starts at <strong>€{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night. It rises in steps in June and September and peaks in July and August. The <a href="/en/apartments/f2-jacuzzi-3">F2 with jacuzzi page</a> gives the price for each period.</p>
 
 <h3 class="p1">Is the sauna really included in the rental?</h3>
 <p class="p2">Yes. The <strong>Norwegian sauna</strong> in the F2 Suite is in free use and included in the nightly rate. The wooden cabin seats two. No surcharge applies to sauna or jacuzzi electricity consumption: everything is part of the advertised booking rate.</p>

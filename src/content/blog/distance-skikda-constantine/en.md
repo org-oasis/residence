@@ -12,30 +12,30 @@ keywords:
   - skikda constantine road
   - constantine from filfila
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Mountain road connecting Skikda to the highlands toward Constantine"
+heroAlt: "Sandy beach and sea under a blue sky, Skikda wilaya"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What is the distance between Skikda and Constantine?"
-    a: "The road distance is about 130 km, via the RN3 heading south then the outskirts of Constantine on the highlands. It's one of the shortest inter-wilaya trips from Skikda, making it a feasible day trip."
+    a: "The road distance is about 80 km from central Skikda and 90 km from Filfila, via the RN3 heading south then the East-West highway. It's one of the shortest inter-wilaya trips from Skikda, making it a feasible day trip."
   - q: "How long does the car trip between Skikda and Constantine take?"
-    a: "Generally count on 2 to 2.5 hours of driving, excluding breaks, depending on traffic and conditions on the mountain section approaching Constantine. The trip can lengthen in case of fog on the highlands, common in winter, or heavy traffic during holiday periods."
+    a: "Count on about 1 hour 10 minutes of driving from central Skikda and 1 hour 20 minutes from Filfila, excluding breaks and traffic jams. The trip can lengthen in case of fog on the highlands, common in winter, or heavy traffic during holiday periods."
   - q: "Is there a train between Skikda and Constantine?"
-    a: "The Algerian rail network serves the Skikda-Constantine route. Schedules and frequencies change regularly: it's recommended to check up-to-date information directly with SNTF before planning a train trip."
+    a: "It's better not to count on it. Regional trains appear on the network between Skikda and Constantine, but no up-to-date timetable is confirmed. Plan on the road, and check directly with SNTF before considering the train."
   - q: "Can you do a Skikda-Constantine round trip in one day?"
-    a: "Yes, with about 2 hours of driving each way, a day trip to Constantine remains entirely feasible from Filfila, leaving early in the morning and planning the return before nightfall."
+    a: "Yes, with about 1 hour 20 minutes of driving each way, a day trip to Constantine remains entirely feasible from Filfila, leaving early in the morning and planning the return before nightfall."
   - q: "Is there a useful airport in Constantine when coming from Skikda?"
-    a: "Yes, Constantine airport serves domestic and international connections, which can be useful for travellers in transit. For a stay in Filfila, the more practical airport remains the one that directly serves the Skikda wilaya."
+    a: "Yes, Constantine airport serves domestic and international connections, which can be useful for travellers in transit. Skikda has no airport: the one in Constantine, about 100 km from Filfila, is one of the two nearest, along with Annaba, about 100 km away."
   - q: "Is the road between Skikda and Constantine difficult?"
     a: "The section that leaves the coast to reach the highlands includes more winding stretches at altitude than the rest of the trip. Careful driving is recommended, especially at night or in bad weather, without making the trip inaccessible to drivers used to mountain roads."
 ---
 
-<p>The <strong>distance between Skikda and Constantine</strong> is about 130 km by road, a trip that links the Mediterranean coast to the inland highlands via the RN3. Generally count on 2 to 2.5 hours of driving depending on traffic and conditions on the mountain section, making it one of the shortest and most accessible inter-wilaya trips from Skikda. This relative proximity opens up the possibility of a day trip to Constantine, the "city of bridges," without disrupting the organisation of a beach stay in Filfila.</p>
+<p>The <strong>distance between Skikda and Constantine</strong> is about 80 km by road from the city centre, and 90 km from Filfila. The trip links the Mediterranean coast to the inland highlands via the RN3 then the East-West highway. Count on about 1 hour 10 minutes from central Skikda and 1 hour 20 minutes from Filfila, excluding traffic jams, making it one of the shortest and most accessible inter-wilaya trips from Skikda. This relative proximity opens up the possibility of a day trip to Constantine, the "city of bridges," without disrupting the organisation of a beach stay in Filfila.</p>
 
 <p>For English-speaking travellers, expats or diaspora members considering combining beach time with a cultural discovery, knowing the exact mileage, the real travel time and the available transport options makes planning this outing much easier. This article details the distance, transport modes, travel time to expect and best practices for organising a comfortable round trip between Skikda and Constantine.</p>
 
 <h2>The distance between Skikda and Constantine</h2>
 
-<p>The <strong>Skikda-Constantine distance</strong> by road is about 130 km, a trip that leaves the coastal strip to climb gradually toward the Constantine highlands. The route mainly follows the RN3 heading south, a historic axis linking the coast to the inland region for decades.</p>
+<p>The <strong>Skikda-Constantine distance</strong> by road is about 80 km from the city centre and 90 km from Filfila, a trip that leaves the coastal strip to climb gradually toward the Constantine highlands. The route first follows the RN3 heading south, a historic axis linking the coast to the inland region for decades, then the East-West highway.</p>
 
 <h3>A route between coastline and highlands</h3>
 
@@ -43,27 +43,27 @@ faq:
 
 <h3>The roads used</h3>
 
-<p>The RN3 remains the reference route for reaching Constantine from Skikda. Some drivers combine a highway stretch depending on the exact starting point within the Skikda wilaya, but most of the trip runs on a two-lane national road, with more winding sections as it approaches the Constantine relief.</p>
+<p>The RN3 remains the reference route for leaving Skikda to the south, as far as El Harrouch. The East-West highway then takes over for a little under half of the trip, before a more winding arrival in the Constantine relief.</p>
 
 <h2>Options for reaching Constantine from Skikda</h2>
 
-<p>Several options cover this distance, each suited to a different traveller profile: flexibility for the car, economy for the bus and inter-wilaya taxi, comfort for the train.</p>
+<p>Several options cover this distance, each suited to a different traveller profile: flexibility for the car, economy for the bus and inter-wilaya taxi. The train remains uncertain.</p>
 
 <h3>Car: the most direct option</h3>
 
-<p>Travelling <strong>by car between Skikda and Constantine</strong> remains the most direct and flexible option, particularly for a day trip where the return time needs to stay flexible. Count on about 2 to 2.5 hours of driving excluding breaks. For travellers without a personal vehicle, renting a car from Skikda is an alternative worth considering; <a href="/en/blog">more tips on the blog</a> cover this option.</p>
+<p>Travelling <strong>by car between Skikda and Constantine</strong> remains the most direct and flexible option, particularly for a day trip where the return time needs to stay flexible. Count on about 1 hour 20 minutes of driving from Filfila, excluding breaks. For travellers without a personal vehicle, renting a car from Skikda is an alternative worth considering; <a href="/en/blog">more tips on the blog</a> cover this option.</p>
 
 <h3>Inter-wilaya taxi and bus</h3>
 
-<p>Inter-wilaya taxi and long-distance bus regularly serve the Skikda-Constantine route, with frequent departures from the bus station given the relatively short distance between the two cities. This option stays economical and requires no driving, a relevant choice for travellers who prefer to rest during the trip.</p>
+<p>Inter-wilaya taxi and long-distance bus cover the Skikda-Constantine route. Ask for departure times on the spot, at the bus station. This option stays economical and requires no driving, a relevant choice for travellers who prefer to rest during the trip.</p>
 
 <h3>The train</h3>
 
-<p>The Algerian rail network also serves the Skikda-Constantine route. Schedules and frequencies change regularly depending on the season and infrastructure works: it's recommended to check up-to-date information directly with SNTF before planning a train trip, especially if the excursion needs to happen in a single day with a precise return time.</p>
+<p>It's better not to count on the train for this excursion. Regional trains appear on the network between Skikda and Constantine, but no up-to-date timetable is confirmed. Check directly with SNTF before considering it, especially if the excursion needs to happen in a single day with a precise return time.</p>
 
 <h3>Plane: useful for connections</h3>
 
-<p>Constantine has an airport serving domestic and international connections, which can be useful for a traveller in transit or connecting from another region. For a typical stay in Filfila, the more practical airport remains the one that directly serves the Skikda wilaya, generally closer to the residence.</p>
+<p>Constantine has an airport serving domestic and international connections, which can be useful for a traveller in transit or connecting from another region. Skikda has no airport. For a typical stay in Filfila, the one in Constantine is about 100 km from the residence and the one in Annaba about 100 km, roughly 1 hour 30 minutes of driving in both cases.</p>
 
 <h3>Comparative table of transport options</h3>
 
@@ -72,20 +72,20 @@ faq:
     <tr><th>Transport mode</th><th>Approximate duration</th><th>Main advantage</th></tr>
   </thead>
   <tbody>
-    <tr><td>Personal car</td><td>~2 to 2.5 hours</td><td>Total flexibility, ideal for a day trip</td></tr>
-    <tr><td>Bus / inter-wilaya taxi</td><td>Comparable to driving</td><td>Economical, frequent departures</td></tr>
-    <tr><td>Train</td><td>Variable depending on schedule</td><td>Comfort, no driving</td></tr>
+    <tr><td>Personal car</td><td>~1 h 10 from Skikda, ~1 h 20 from Filfila</td><td>Total flexibility, ideal for a day trip</td></tr>
+    <tr><td>Bus / inter-wilaya taxi</td><td>Comparable to driving</td><td>Economical, departure times to ask on the spot</td></tr>
+    <tr><td>Train</td><td>Not confirmed</td><td>Check with SNTF</td></tr>
     <tr><td>Plane (via Constantine airport)</td><td>Relevant for connections</td><td>Useful for international transit</td></tr>
   </tbody>
 </table>
 
 <h2>How much time to really plan for the trip</h2>
 
-<p>The stated 2 to 2.5 hours corresponds to a direct trip without a long stop. In practice, several factors can noticeably vary this time, especially on the section climbing toward the highlands.</p>
+<p>The stated 1 hour 10 to 1 hour 20 minutes corresponds to a direct trip without a long stop. In practice, several factors can noticeably vary this time, especially on the section climbing toward the highlands.</p>
 
 <h3>Direct trip versus trip with stops</h3>
 
-<p>A direct trip without a break remains achievable in just over 2 hours under good traffic conditions. With one or two short breaks, especially for families with children, it's more realistic to plan on 2.5 to 3 hours in total to cover the distance comfortably.</p>
+<p>A direct trip without a break remains achievable in under 1 hour 30 minutes in good traffic conditions. With one or two short breaks, especially for families with children, it's more realistic to plan on about 2 hours in total to cover the distance comfortably.</p>
 
 <h3>Sections requiring extra caution</h3>
 
@@ -93,7 +93,7 @@ faq:
 
 <h2>Doing a Constantine-Skikda round trip as a day excursion</h2>
 
-<p>With about 2 hours of driving each way, a <strong>day trip to Constantine</strong> from Filfila remains entirely feasible for travellers who want to vary their beach stay with a cultural and heritage discovery.</p>
+<p>With about 1 hour 20 minutes of driving each way, a <strong>day trip to Constantine</strong> from Filfila remains entirely feasible for travellers who want to vary their beach stay with a cultural and heritage discovery.</p>
 
 <h3>What to see in Constantine in one day</h3>
 
@@ -119,7 +119,7 @@ faq:
 
 <p>Oasis Residence, in Filfila, is located 700 m from the sea, a convenient location for a beach stay that still leaves room for one or more excursions inland, including Constantine. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a couple to an extended family, with free parking for travellers with a personal vehicle for this type of excursion.</p>
 
-<p>Booking is done directly by WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount automatically applies from 7 nights, leaving more budget available for one or more excursion days.</p>
+<p>Booking is done directly by WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount automatically applies from 7 nights, leaving more budget available for one or more excursion days.</p>
 
 <h2>Common mistakes to avoid on this trip</h2>
 
@@ -133,24 +133,24 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>distance between Skikda and Constantine</strong>, about 130 km for 2 to 2.5 hours of driving, makes it one of the shortest and most accessible inter-wilaya trips from the coast. Whether by car, inter-wilaya taxi, bus or train, this proximity allows for a day excursion without complicating the organisation of a beach stay in Filfila. To preview the residence's setting before planning excursions, the <a href="/en/gallery">residence photo gallery</a> gives a concrete glimpse, and <a href="/en/blog">more tips on the blog</a> cover other trips and activities around Skikda.</p>
+<p>The <strong>distance between Skikda and Constantine</strong>, about 80 km from the city centre and 90 km from Filfila for 1 hour 10 to 1 hour 20 minutes of driving, makes it one of the shortest and most accessible inter-wilaya trips from the coast. Whether by car, inter-wilaya taxi or bus, this proximity allows for a day excursion without complicating the organisation of a beach stay in Filfila. To preview the residence's setting before planning excursions, the <a href="/en/gallery">residence photo gallery</a> gives a concrete glimpse, and <a href="/en/blog">more tips on the blog</a> cover other trips and activities around Skikda.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is the distance between Skikda and Constantine?</h3>
-<p class="p2">The road distance is about <strong>130 km</strong>, via the RN3 heading south then the outskirts of Constantine on the highlands. It's one of the shortest inter-wilaya trips from Skikda.</p>
+<p class="p2">The road distance is about <strong>80 km from central Skikda and 90 km from Filfila</strong>, via the RN3 heading south then the East-West highway. It's one of the shortest inter-wilaya trips from Skikda.</p>
 
 <h3 class="p1">How long does the car trip between Skikda and Constantine take?</h3>
-<p class="p2">Generally count on <strong>2 to 2.5 hours of driving</strong>, excluding breaks, depending on traffic and conditions on the mountain section. The trip can lengthen in case of fog or heavy traffic during holiday periods.</p>
+<p class="p2">Count on about <strong>1 hour 10 minutes from central Skikda and 1 hour 20 minutes from Filfila</strong>, excluding breaks and traffic jams. The trip can lengthen in case of fog or heavy traffic during holiday periods.</p>
 
 <h3 class="p1">Is there a train between Skikda and Constantine?</h3>
-<p class="p2">The Algerian rail network serves the Skikda-Constantine route, but <strong>schedules and frequencies change regularly</strong>. Check up-to-date information directly with SNTF before planning a train trip.</p>
+<p class="p2">It's better not to count on it: <strong>no up-to-date timetable is confirmed</strong> between Skikda and Constantine. Plan on the road, and check directly with SNTF before considering the train.</p>
 
 <h3 class="p1">Can you do a Skikda-Constantine round trip in one day?</h3>
-<p class="p2">Yes, with about 2 hours of driving each way, a <strong>day trip</strong> to Constantine remains entirely feasible from Filfila, leaving early in the morning and planning the return before nightfall.</p>
+<p class="p2">Yes, with about 1 hour 20 minutes of driving each way, a <strong>day trip</strong> to Constantine remains entirely feasible from Filfila, leaving early in the morning and planning the return before nightfall.</p>
 
 <h3 class="p1">Is there a useful airport in Constantine when coming from Skikda?</h3>
-<p class="p2">Yes, <strong>Constantine airport</strong> serves domestic and international connections, useful for travellers in transit. For a stay in Filfila, the more practical airport remains the one that directly serves the Skikda wilaya.</p>
+<p class="p2">Yes, <strong>Constantine airport</strong> serves domestic and international connections, useful for travellers in transit. Skikda has no airport: the one in Constantine, about 100 km from Filfila, is one of the two nearest, along with Annaba, about 100 km away.</p>
 
 <h3 class="p1">Is the road between Skikda and Constantine difficult?</h3>
 <p class="p2">The section leaving the coast to reach the <strong>highlands</strong> includes more winding stretches at altitude than the rest of the trip. Careful driving is recommended, especially at night or in bad weather. See the <a href="/en/contact">contact page and directions</a> to coordinate departure or return.</p>

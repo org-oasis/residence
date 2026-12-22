@@ -1,7 +1,7 @@
 ---
 title: "Are There Activities for Children in Skikda? 2026 Guide"
 description: "Activities for children in Skikda and Filfila: beach, water park, excursions, games. Program by age, practical tips and local recommendations."
-heroAlt: "Children playing on the beach near Filfila, Skikda province"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "What activities for children exist in Skikda?"
     a: "The beach remains the main activity, complemented by the Marina d'Or Water Park in Filfila (slides, pools), boat excursions, walks along the Stora seafront, and outdoor games organised by families themselves along the coast."

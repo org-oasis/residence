@@ -12,7 +12,7 @@ keywords:
   - daily program filfila
   - daily life residence skikda
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Terrace and sea view at Résidence Oasis, the setting for a typical vacation day in Filfila, Skikda province"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What does a typical day at Résidence Oasis look like?"

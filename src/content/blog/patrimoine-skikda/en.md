@@ -1,7 +1,7 @@
 ---
 title: "Skikda's heritage side: what to see first"
 description: "Colonial architecture, a historic port and ancient Rusicade remains: Skikda's heritage sites to explore on a trip from Filfila."
-heroAlt: "Seafront and architecture of Skikda's historic city center"
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "What should you prioritize on a heritage visit to Skikda?"
     a: "Three elements cover most of the interest: the colonial-era street grid of the city center inherited from the Philippeville period, the still-active historic port, and the ancient Rusicade remains scattered near the harbor. Half a day is enough to cover all three from Filfila, about 20 km away."

@@ -12,11 +12,11 @@ keywords:
   - stora excursion filfila
   - skikda coastline by car
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "View of the Stora coastal road and rocky cliffs near Skikda"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What is the Stora coastal road?"
-    a: "The Stora coastal road is the route that runs along the rocky coastline between Skikda and the port of Stora, offering several viewpoints over the sea and cliffs. Expect around 20 minutes of driving from the Jeanne d'Arc neighborhood in Filfila, with several possible stops along the way to enjoy the scenery."
+    a: "The Stora coastal road is the route that runs along the rocky coastline between Skikda and the port of Stora, offering several viewpoints over the sea and cliffs. Expect around 30 minutes of driving from the Jeanne d'Arc neighborhood in Filfila, with several possible stops along the way to enjoy the scenery."
   - q: "Can you walk along the Stora coastal road?"
     a: "Some sections are walkable, especially near the port, but the route as a whole is mainly designed to be discovered by car or taxi, with occasional stops at viewpoints. Visitors who want to walk more can combine the coastal road with a hike on the Stora quarry trail."
   - q: "What stops should you plan along the Stora coastal road?"
@@ -108,7 +108,7 @@ faq:
 
 <h2>Where to stay for an easy trip to the Stora coastal road</h2>
 
-<p>To combine beach days in Filfila with an occasional outing on the Stora coastal road, staying in the Jeanne d'Arc neighborhood remains convenient. Résidence Oasis sits 700 m from the sea, letting you enjoy the beaches daily while staying a reasonable distance from the start of the coastal road, about 20 minutes' drive away.</p>
+<p>To combine beach days in Filfila with an occasional outing on the Stora coastal road, staying in the Jeanne d'Arc neighborhood remains convenient. Résidence Oasis sits 700 m from the sea, letting you enjoy the beaches daily while staying a reasonable distance from the start of the coastal road, about 30 minutes' drive away.</p>
 
 <p>The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the solo traveler to the extended family planning a joint outing to Stora and its coastal road.</p>
 
@@ -116,16 +116,16 @@ faq:
 
 <p>Off-season rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio, and from {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA for a classic F2. {{EXTRA_PERSON_NOTE}} A 10% discount applies from 7 nights, which helps fit in several coastal excursions over the course of the stay without stretching the budget.</p>
 
-<p>Booking is handled directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
+<p>Booking is handled directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
 
 <h2>Conclusion</h2>
 
-<p>The <strong>Stora coastal road</strong> offers one of the most beautiful scenic drives in Skikda province, about 20 minutes from Filfila, with several viewpoints over the cliffs and a natural arrival at the Stora fishing port. A half-day is enough to fully enjoy it, as a complement to a main beach stay in Filfila. To compare all the sites in the region and plan the rest of the trip, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover each excursion in depth.</p>
+<p>The <strong>Stora coastal road</strong> offers one of the most beautiful scenic drives in Skikda province, about 30 minutes from Filfila, with several viewpoints over the cliffs and a natural arrival at the Stora fishing port. A half-day is enough to fully enjoy it, as a complement to a main beach stay in Filfila. To compare all the sites in the region and plan the rest of the trip, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover each excursion in depth.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is the Stora coastal road?</h3>
-<p class="p2">The <strong>Stora coastal road</strong> is the route that runs along the rocky coastline between Skikda and the <a href="/en/blog/plage-stora">port of Stora</a>, offering several viewpoints over the sea and cliffs. Expect around 20 minutes of driving from Filfila.</p>
+<p class="p2">The <strong>Stora coastal road</strong> is the route that runs along the rocky coastline between Skikda and the <a href="/en/blog/plage-stora">port of Stora</a>, offering several viewpoints over the sea and cliffs. Expect around 30 minutes of driving from Filfila.</p>
 
 <h3 class="p1">Can you walk along the Stora coastal road?</h3>
 <p class="p2">Some sections are walkable, especially near the port, but the route as a whole is mainly designed to be discovered by car. Visitors can combine the coastal road with the <a href="/en/blog/randonnee-stora-carriere">Stora quarry hike</a>.</p>

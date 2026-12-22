@@ -12,7 +12,7 @@ keywords:
   - hydratation vacances skikda
   - qualité eau algérie
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Carafe et verres d'eau sur une table dressée face à la mer à Filfila, Skikda"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "L'eau du robinet est-elle potable à Skikda ?"

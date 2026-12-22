@@ -2,7 +2,7 @@
 title: "Quel budget prévoir pour une semaine à Skikda ? Guide 2026"
 description: "Budget complet pour une semaine à Skikda : hébergement, repas, transport et activités. Grille par profil de voyageur et conseils pour dépenser moins."
 datePublished: "2026-07-18"
-dateModified: "2026-07-18"
+dateModified: "2026-12-22"
 cluster: "budget"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - budget famille skikda
   - location appartement skikda pas cher
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Vue sur la mer depuis la Résidence Oasis à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel budget prévoir pour une semaine à Skikda ?"
@@ -71,7 +71,7 @@ faq:
 
 <h3>L'option cuisine : le levier d'économie principal</h3>
 
-<p>Préparer soi-même le petit-déjeuner et une partie des déjeuners ou dîners réduit fortement le budget alimentation par rapport à une restauration systématique, tout en offrant plus de souplesse pour les familles avec de jeunes enfants ou des contraintes alimentaires. Les marchés et commerces de proximité de Filfila et du centre de Skikda permettent de s'approvisionner en produits frais, notamment en poisson, très présent sur la côte.</p>
+<p>Préparer soi-même le petit-déjeuner et une partie des déjeuners ou dîners réduit fortement le budget alimentation par rapport à une restauration systématique, tout en offrant plus de souplesse pour les familles avec de jeunes enfants ou des contraintes alimentaires. Les commerces de proximité de Filfila couvrent les courses courantes, et le marché du centre de Skikda, à environ 20 km, offre plus de choix. Le poisson frais s'achète au port de Stora.</p>
 
 <h3>L'option restaurant : un budget resté abordable</h3>
 
@@ -92,7 +92,7 @@ faq:
 
 <h2>Budget activités : miser sur les plages gratuites</h2>
 
-<p>La wilaya de Skikda offre un avantage budgétaire notable : la plupart des activités principales, à commencer par la plage, sont entièrement gratuites. Filfila, Stora, Larbi Ben M'hidi et Les Calatines ne demandent aucun droit d'entrée, ce qui permet de construire un séjour riche en activités sans faire exploser le budget.</p>
+<p>La wilaya de Skikda offre un avantage budgétaire notable : la plupart des activités principales, à commencer par la plage, sont entièrement gratuites. Filfila, Stora et Larbi Ben M'hidi ne demandent aucun droit d'entrée, ce qui permet de construire un séjour riche en activités sans faire exploser le budget.</p>
 
 <p>Les activités payantes, comme un aquaparc ou une excursion en bateau, restent ponctuelles et peuvent être ajoutées au budget selon les envies de la famille, sans être indispensables pour profiter pleinement du littoral.</p>
 

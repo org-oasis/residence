@@ -1,14 +1,14 @@
 ---
-title: "What Are the Must-See Tourist Sites in the Skikda Region? 2026 Guide"
+title: "Must-See Tourist Sites in the Skikda Region: 2026 Guide"
 description: "Beaches, heritage, waterfalls and excursions: an overview of the must-see tourist sites in the Skikda region to plan your 2026 stay."
-heroAlt: "Coastal panorama of the Skikda region, between cliffs, beaches and heritage"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What are the must-see tourist sites in the Skikda region?"
-    a: "The must-sees fall into four groups: beaches (Filfila, Stora, Grande Plage, Les Calatines), natural sites (Cap Bougaroun, inland waterfalls, the Stora-Carrière hike), heritage (historical remains, mosques, museum, souks) and family activities (Marina d'Or Water Park, boat excursions from Stora). A week on site lets you combine several of these categories without rushing."
+    a: "The must-sees fall into four groups: beaches (Filfila, Stora, Grande Plage), natural sites (Cap Bougaroun, inland waterfalls, the Stora-Carrière hike), heritage (historical remains, mosques, museum, souks) and family activities (Marina d'Or Water Park, boat excursions from Stora). A week on site lets you combine several of these categories without rushing."
   - q: "How many days does it take to visit the Skikda region?"
     a: "Three to four days cover the essentials: the Filfila beaches, Stora harbour with a sea excursion, a heritage site in the town centre, and an excursion towards Collo or Cap Bougaroun. A full week allows adding the inland waterfalls and a further trip to Constantine or Annaba."
   - q: "What is the most beautiful beach in the Skikda region?"
-    a: "There is no single answer: Larbi Ben M'hidi (formerly Jeanne d'Arc) appeals for its fine sand and proximity to Filfila, Grande Plage impresses with its size, Les Calatines attracts those seeking a more low-key setting, and Stora combines a beach with a lively harbour atmosphere. The choice mainly depends on the vibe you're after."
+    a: "There is no single answer: Larbi Ben M'hidi (formerly Jeanne d'Arc) appeals for its fine sand and proximity to Filfila, Grande Plage impresses with its size, and Stora combines a beach with a lively harbour atmosphere. The choice mainly depends on the vibe you're after."
   - q: "What heritage sites can be visited in the Skikda region?"
     a: "Skikda town centre retains traces of its colonial and ancient past, with several remains and historical buildings scattered around the harbour. The region also has notable mosques, a museum dedicated to local history and lively traditional markets. These sites are easily visited in half a day from Filfila."
   - q: "Do you need a car to visit the region's tourist sites?"
@@ -27,7 +27,7 @@ faq:
 
 <h3>Filfila and its beaches near the residence</h3>
 
-<p>Filfila concentrates several beaches reachable within a few minutes from the serviced residences in the Jeanne d'Arc district. Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the local reference point, with fine sand and easy access. Grande Plage, larger, suits big families well, while Les Calatines appeal to visitors after a quieter setting.</p>
+<p>Filfila concentrates several beaches reachable within a few minutes from the serviced residences in the Jeanne d'Arc district. Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the local reference point, with fine sand and easy access. Grande Plage, larger, suits big families well, but it is in Aïn Zouit, west of Stora, about 33 km from Filfila. For a quieter setting, coming early in the morning or late in the day is often enough.</p>
 
 <h3>Stora, between harbour and beach</h3>
 
@@ -88,7 +88,7 @@ faq:
     <tr><th>Category</th><th>Main sites</th><th>Time to plan</th></tr>
   </thead>
   <tbody>
-    <tr><td>Beaches</td><td>Filfila, Larbi Ben M'hidi, Grande Plage, Les Calatines, Stora, Collo</td><td>Half a day to a full day per site</td></tr>
+    <tr><td>Beaches</td><td>Filfila, Larbi Ben M'hidi, Grande Plage, Stora, Collo</td><td>Half a day to a full day per site</td></tr>
     <tr><td>Nature</td><td>Cap Bougaroun, inland waterfalls, Stora-Carrière hike</td><td>Half a day to a full day</td></tr>
     <tr><td>Heritage</td><td>Historical remains, mosques, museum, souks</td><td>Half a day</td></tr>
     <tr><td>Family</td><td>Marina d'Or Water Park, boat excursion</td><td>Half a day each</td></tr>
@@ -97,7 +97,7 @@ faq:
 
 <h2>When to visit the region's tourist sites</h2>
 
-<p>The bathing season runs from June to November, with the water reaching around 26 °C in August. This wide window allows combining beaches and nature excursions in good conditions for nearly six months. For heritage sites and inland waterfalls, visiting remains pleasant year-round, including in the off-season when the beaches are less crowded.</p>
+<p>Summer allows combining beaches and nature excursions, with the water reaching around 26 °C in August. For swimming, keep in mind the rescue posts, staffed from 17 June to 30 September in 2023. For heritage sites and inland waterfalls, visiting remains pleasant year-round, including in the off-season when the beaches are less crowded.</p>
 
 <h2>Where to stay to explore the whole region</h2>
 
@@ -110,7 +110,7 @@ faq:
     <tr><th>Day</th><th>Programme</th></tr>
   </thead>
   <tbody>
-    <tr><td>Day 1</td><td>Filfila beaches (Larbi Ben M'hidi, Grande Plage), Marina d'Or Water Park with the family</td></tr>
+    <tr><td>Day 1</td><td>Filfila beaches (Larbi Ben M'hidi), Marina d'Or Water Park with the family</td></tr>
     <tr><td>Day 2</td><td>Stora: harbour, boat excursion, then Skikda town centre for heritage</td></tr>
     <tr><td>Day 3</td><td>Excursion to Collo or Cap Bougaroun, return in the late afternoon</td></tr>
   </tbody>
@@ -133,13 +133,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What are the must-see tourist sites in the Skikda region?</h3>
-<p class="p2">The must-sees fall into four groups: <strong>beaches</strong> (Filfila, Stora, Grande Plage, Les Calatines), natural sites (Cap Bougaroun, waterfalls, the Stora-Carrière hike), heritage (historical remains, mosques, museum, souks) and family activities (Marina d'Or Water Park, boat excursions). A week lets you combine several of these categories.</p>
+<p class="p2">The must-sees fall into four groups: <strong>beaches</strong> (Filfila, Stora, Grande Plage), natural sites (Cap Bougaroun, waterfalls, the Stora-Carrière hike), heritage (historical remains, mosques, museum, souks) and family activities (Marina d'Or Water Park, boat excursions). A week lets you combine several of these categories.</p>
 
 <h3 class="p1">How many days does it take to visit the Skikda region?</h3>
 <p class="p2">Three to four days cover the essentials: the Filfila beaches, Stora harbour with a sea excursion, a heritage site in the town centre, and an excursion towards Collo or Cap Bougaroun. A full week allows adding the <strong>inland waterfalls</strong> and a trip to Constantine or Annaba.</p>
 
 <h3 class="p1">What is the most beautiful beach in the Skikda region?</h3>
-<p class="p2">There is no single answer: <strong>Larbi Ben M'hidi</strong> (formerly Jeanne d'Arc) appeals for its fine sand and proximity to Filfila, Grande Plage impresses with its size, Les Calatines attract those after a quieter setting, and Stora combines a beach with harbour life. The choice depends on the vibe sought.</p>
+<p class="p2">There is no single answer: <strong>Larbi Ben M'hidi</strong> (formerly Jeanne d'Arc) appeals for its fine sand and proximity to Filfila, Grande Plage impresses with its size, and Stora combines a beach with harbour life. The choice depends on the vibe sought.</p>
 
 <h3 class="p1">What heritage sites can be visited in the Skikda region?</h3>
 <p class="p2">Skikda town centre retains <strong>historical remains</strong> around the harbour, notable mosques, a museum dedicated to local history and lively traditional markets. These sites are easily visited in half a day from Filfila.</p>

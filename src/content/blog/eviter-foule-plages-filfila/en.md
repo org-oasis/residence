@@ -12,15 +12,15 @@ keywords:
   - uncrowded beach skikda
   - low season filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Quiet beach at the end of the day in Filfila, Skikda province"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What is the best time of day to avoid crowds at the beach in Filfila?"
-    a: "Morning before 9 a.m. and late afternoon after 5 p.m. remain the quietest windows, even in July and August. The beach fills up mostly between 11 a.m. and 4 p.m., when the heat pushes most holidaymakers out at the same time. Arriving early also means cooler water and softer light for photos."
+    a: "Morning before 9 a.m. and late afternoon after 5 p.m. remain the quietest windows, even in July and August. The beach fills up mostly between 11 a.m. and 4 p.m., when the heat pushes most holidaymakers out at the same time. Arriving early also means choosing your spot and softer light for photos. To swim, wait for the rescue posts to open: they were staffed from 9 am to 7 pm in 2023."
   - q: "Which months are the least crowded on Skikda's beaches?"
-    a: "June and September are noticeably quieter than July and August, while the sea remains swimmable. The swimming season runs from June to November, with water reaching about 26°C in August. Choosing early June or late September lets you enjoy the beach with far fewer people."
+    a: "June and September are noticeably quieter than July and August, while the sea remains swimmable. The water reaches about 26°C in August. In 2023 the rescue posts were staffed from 17 June to 30 September: choosing late June or late September lets you enjoy the beach with far fewer people."
   - q: "Are there lesser-known beaches than Larbi Ben M'hidi beach in Filfila?"
-    a: "Yes. Larbi Ben M'hidi beach stretches for about 7 km, which already makes it easy to find a quieter spot away from the main access points. Les Calatines, in Skikda, offers a more low-key alternative, as do some stretches of the Grande Plage, less busy than the seafront town center in peak season."
+    a: "Yes. Larbi Ben M'hidi beach stretches for about 7 km, which already makes it easy to find a quieter spot away from the main access points. Some stretches of the Grande Plage, in Aïn Zouit, are also less busy than the seafront town center in peak season. Les Calatines, however, was on the list of beaches where swimming was banned in 2023: the list changes every summer, so check it before going there."
   - q: "Are weekdays quieter than weekends on Filfila's beaches?"
     a: "Yes, local attendance rises noticeably on Fridays and Saturdays, the rest days for many Algerian families. Planning a stay from Sunday to Thursday means noticeably less crowded beaches, worth considering when booking your dates."
   - q: "Does staying in Filfila help avoid the busiest areas of Skikda?"
@@ -29,7 +29,7 @@ faq:
     a: "Booking stays simpler than in July-August, but planning a few weeks ahead avoids disappointment on availability for the most requested unit types. A 10% discount also applies from 7 nights, which makes these periods appealing both for the calm and for the budget."
 ---
 
-<p>Enjoying <strong>Filfila's beaches without the crowds</strong> comes down to three levers: the time of day, the time of year, and which beach you choose. With Larbi Ben M'hidi beach stretching for about 7 km and a swimming season running from June to November, there is plenty of room to move away from the busiest spots without giving up a pleasant sea.</p>
+<p>Enjoying <strong>Filfila's beaches without the crowds</strong> comes down to three levers: the time of day, the time of year, and which beach you choose. With Larbi Ben M'hidi beach stretching for about 7 km, there is plenty of room to move away from the busiest spots without giving up a pleasant sea.</p>
 
 <p>Every summer, the same time slots and the same stretches of sand attract most holidaymakers in Skikda, while the rest of the coastline stays largely underused. This article details the quietest hours, the months to favor, alternative beaches around Filfila, and a few practical pointers for organizing a calmer beach stay.</p>
 
@@ -43,7 +43,7 @@ faq:
 
 <h3>Access points that concentrate the crowds</h3>
 
-<p>The access points closest to main roads and commercial areas naturally draw more people than more remote stretches of beach. On a beach as long as Larbi Ben M'hidi (formerly Jeanne d'Arc), which stretches for about 7 km, walking a few hundred meters past the main entrance is often enough to find a noticeably more open space.</p>
+<p>The access points closest to main roads and commercial areas naturally draw more people than more remote stretches of beach. On a beach as long as Larbi Ben M'hidi (formerly Jeanne d'Arc), which stretches for about 7 km, walking a few hundred meters past the main entrance is often enough to find a noticeably more open space. To swim, come back between the rescue posts.</p>
 
 <h2>The best times for a calmer beach</h2>
 
@@ -54,21 +54,21 @@ faq:
     <tr><th>Time slot</th><th>Crowd level</th><th>Extra benefit</th></tr>
   </thead>
   <tbody>
-    <tr><td>Before 9 a.m.</td><td>Very low</td><td>Cooler water, soft light</td></tr>
+    <tr><td>Before 9 a.m.</td><td>Very low</td><td>Soft light, rescue posts not open yet</td></tr>
     <tr><td>9 a.m. - 11 a.m.</td><td>Low to moderate</td><td>Good visibility, still reasonable heat</td></tr>
     <tr><td>11 a.m. - 4 p.m.</td><td>High</td><td>Warmest water of the day</td></tr>
     <tr><td>4 p.m. - 6 p.m.</td><td>Moderate, declining</td><td>Heat gradually easing off</td></tr>
-    <tr><td>After 6 p.m.</td><td>Low</td><td>Sunset, relaxed atmosphere</td></tr>
+    <tr><td>After 6 p.m.</td><td>Low</td><td>Sunset, rescue posts closed at 7 p.m. in 2023</td></tr>
   </tbody>
 </table>
 
 <h3>The morning slot, often underused</h3>
 
-<p>Arriving before 9 a.m. remains the most reliable option for a near-empty access point, even in August. The water is cooler at this hour, which suits children and heat-sensitive visitors alike, and the low morning light works particularly well for beach photos.</p>
+<p>Arriving before 9 a.m. remains the most reliable option for a near-empty access point, even in August. The air is cooler at this hour, which suits children and heat-sensitive visitors alike, and the low morning light works particularly well for beach photos. To swim, wait for the rescue posts to open.</p>
 
 <h3>Late afternoon, between beach time and sunset</h3>
 
-<p>After 6 p.m., attendance drops noticeably while the temperature stays pleasant for swimming. It is also the ideal moment to enjoy <a href="/en/blog/coucher-soleil-skikda">the sunset over the Filfila coastline</a>, an activity that naturally extends a late afternoon at the beach without the midday density.</p>
+<p>After 6 p.m., attendance drops noticeably and the temperature becomes pleasant for a walk on the sand. The rescue posts closed at 7 p.m. in 2023: get out of the water before they close. It is also the ideal moment to enjoy <a href="/en/blog/coucher-soleil-skikda">the sunset over the Filfila coastline</a>, an activity that naturally extends a late afternoon at the beach without the midday density.</p>
 
 <h2>Which months to choose for a less crowded beach</h2>
 
@@ -76,7 +76,7 @@ faq:
 
 <h3>June and September, an effective compromise</h3>
 
-<p>June and September offer a sea that is already or still swimmable, within a swimming season that runs from June to November, with noticeably lower attendance than July-August. Water temperature stays comfortable across both months, without reaching the roughly 26°C peak seen in August, which remains a worthwhile trade-off for anyone favoring calm over peak heat.</p>
+<p>June and September offer a sea that is already or still swimmable, with rescue posts staffed from 17 June to 30 September in 2023 and noticeably lower attendance than July-August. Water temperature stays comfortable across both months, without reaching the roughly 26°C peak seen in August, which remains a worthwhile trade-off for anyone favoring calm over peak heat.</p>
 
 <h3>The heart of summer, best left to early risers and night owls</h3>
 
@@ -88,11 +88,11 @@ faq:
 
 <h3>Spreading out along Larbi Ben M'hidi beach</h3>
 
-<p>At about 7 km long, <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> makes it easy to move away from the busiest access points simply by walking a few minutes. The far ends of the beach, further from the main shops and parking areas, generally stay more open, even at the height of the season.</p>
+<p>At about 7 km long, <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> makes it easy to move away from the busiest access points simply by walking a few minutes. The far ends of the beach, further from the main shops and parking areas, generally stay more open, even at the height of the season. They are good for walking or settling in a quiet spot, not for swimming: swim between the civil protection posts. In 2023 swimming was banned within 150 m of the waste-water outlet.</p>
 
-<h3>Les Calatines, a more low-key alternative</h3>
+<h3>Les Calatines, a beach to check before setting off</h3>
 
-<p>Les Calatines beach, in Skikda, offers a different setting and generally more moderate crowds than Filfila's best-known beaches. It is a good option for a change-of-scenery day while staying within a reasonable distance.</p>
+<p><a href="/en/blog/plage-les-calatines-skikda">Les Calatines beach</a> is sometimes mentioned as a quieter alternative. It is in Aïn Zouit, west of Stora, about 31 km from Filfila by road, and swimming was banned there on the list published in July 2023. The list changes every summer: before setting off, check the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a> and call the civil protection service (14 or 1021) or the town hall.</p>
 
 <h3>Stora, for an outing that isn't centered on swimming</h3>
 
@@ -131,13 +131,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is the best time of day to avoid crowds at the beach in Filfila?</h3>
-<p class="p2"><strong>Morning before 9 a.m.</strong> and late afternoon after 5 p.m. remain the quietest windows, even in July and August. The beach fills up mostly between 11 a.m. and 4 p.m.</p>
+<p class="p2"><strong>Morning before 9 a.m.</strong> and late afternoon after 5 p.m. remain the quietest windows, even in July and August. The beach fills up mostly between 11 a.m. and 4 p.m. To swim, wait for the rescue posts to open: they were staffed from 9 am to 7 pm in 2023.</p>
 
 <h3 class="p1">Which months are the least crowded on Skikda's beaches?</h3>
-<p class="p2"><strong>June and September</strong> are noticeably quieter than July and August, while the sea stays swimmable within a season that runs from June to November.</p>
+<p class="p2"><strong>June and September</strong> are noticeably quieter than July and August, while the sea stays swimmable. In 2023 the rescue posts were staffed from 17 June to 30 September.</p>
 
 <h3 class="p1">Are there lesser-known beaches than Larbi Ben M'hidi beach in Filfila?</h3>
-<p class="p2">Yes. Larbi Ben M'hidi beach stretches for about <strong>7 km</strong>. Les Calatines, in Skikda, offers a more low-key alternative. See <a href="/en/blog/plage-les-calatines-skikda">Les Calatines beach</a>.</p>
+<p class="p2">Yes. Larbi Ben M'hidi beach stretches for about <strong>7 km</strong>, and moving away from the main access points is often enough to find a quieter spot. Les Calatines, however, was on the list of beaches where swimming was banned in 2023. See <a href="/en/blog/restrictions-baignade-skikda">the swimming restrictions in Skikda</a> before going there.</p>
 
 <h3 class="p1">Are weekdays quieter than weekends on Filfila's beaches?</h3>
 <p class="p2">Yes, local attendance rises on <strong>Fridays and Saturdays</strong>. A stay from Sunday to Thursday means noticeably less crowded beaches.</p>

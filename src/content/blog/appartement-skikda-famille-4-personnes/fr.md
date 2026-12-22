@@ -12,7 +12,7 @@ keywords:
   - F3 famille bord de mer
   - hébergement famille skikda été
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Salon spacieux d'un appartement familial à la Résidence Oasis, Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel format d'appartement choisir pour une famille de 4 à Skikda ?"
@@ -22,11 +22,11 @@ faq:
   - q: "Quelle est la distance entre les appartements et la plage à Filfila ?"
     a: "La Résidence Oasis se situe à 700 m de la plage Larbi Ben M'hidi (ex-Jeanne d'Arc). À pied, compter 8 à 10 minutes, 15 avec de jeunes enfants. En voiture, le trajet prend 2 à 3 minutes. Une distance qui permet plusieurs allers-retours par jour sans contrainte."
   - q: "Les appartements sont-ils sûrs pour de jeunes enfants ?"
-    a: "Oui. Les balcons disposent de garde-corps aux normes. Les cuisines sont équipées de plaques avec sécurité enfant. Aucun équipement piscine ouvert ne se trouve dans la zone commune, ce qui élimine un risque classique. Les escaliers intérieurs des duplex restent à surveiller pour les enfants de moins de 4 ans."
+    a: "Avec la surveillance d'un adulte. Les appartements vont du 1er au 3e étage : l'escalier a une rampe, mais tenez les jeunes enfants par la main. La terrasse du F3, au 3e étage, est entourée d'un mur de hauteur normale : un jeune enfant n'y reste jamais seul. La résidence n'a pas de piscine. Demandez par téléphone ou WhatsApp le type de plaque de cuisson avant de réserver."
   - q: "Quel budget hebdomadaire prévoir pour une famille de 4 ?"
     a: "Compter en haute saison entre 700 et 1 100 € pour le logement (F2 ou F3) sur sept nuits. À cela s'ajoutent environ 250-400 € de courses et restaurants, 80-150 € d'essence et péages locaux, et 100-200 € d'activités (aquaparc, excursion bateau). Le budget total réaliste se situe entre 1 200 et 1 800 € pour une semaine complète."
   - q: "Vaut-il mieux cuisiner soi-même ou aller au restaurant à Skikda ?"
-    a: "Pour une famille de 4, la cuisine équipée des appartements compresse fortement le budget repas. Un petit-déjeuner familial maison coûte 3 à 5 € contre 20 à 35 € au café. Les marchés de Filfila et Skikda proposent du poisson frais et des produits locaux à bon prix. Conserver 2 ou 3 sorties restaurant par semaine pour les spécialités (poisson grillé à Stora) reste optimal."
+    a: "Pour une famille de 4, la cuisine équipée des appartements compresse fortement le budget repas. Un petit-déjeuner familial maison coûte 3 à 5 € contre 20 à 35 € au café. Les commerces de Filfila couvrent les courses du quotidien, le marché du centre de Skikda (environ 20 km) offre plus de choix, et le poisson frais s'achète au port de Stora. Conserver 2 ou 3 sorties restaurant par semaine pour les spécialités (poisson grillé à Stora) reste optimal."
   - q: "Y a-t-il des activités adaptées aux enfants à Skikda ?"
     a: "Oui. Le Marina d'Or Water Park de Filfila propose des bassins enfants et toboggans. Le Rusica Park offre des aires de jeux et balades en bord de mer. La plage de Stora et la Grande Plage de Skikda sont surveillées en haute saison. Les excursions en bateau partent de Stora pour 30 à 45 minutes, format adapté à des enfants de plus de 5 ans."
   - q: "Faut-il une voiture pour voyager à Skikda en famille ?"
@@ -60,7 +60,7 @@ faq:
 <p>Avec des <strong>enfants de 10 ans et plus</strong>, la question de l'intimité change radicalement. Les adolescents ne dorment plus volontiers dans le salon, ni dans la même pièce qu'un frère ou une sœur opposé en âge. Un F3 avec deux chambres séparées et un salon vivant devient la configuration confortable. Cette différence de format conditionne aussi le rythme du séjour : coucher autonome des enfants, soirées parents tranquilles.</p>
 
 <h3 class="p1">Configuration multi-générationnelle exceptionnelle</h3>
-<p>Une famille de 4 incluant un <strong>parent senior</strong> (grand-parent en visite, parent isolé voyageant avec ses enfants et un proche) demande un format avec accès facile, idéalement au rez-de-chaussée ou avec ascenseur. Le studio deluxe en rez-de-chaussée peut compléter un F2 pour répartir le groupe sur deux unités voisines, solution courante quand le F3 est complet ou indisponible aux dates voulues.</p>
+<p>Une famille de 4 incluant un <strong>parent senior</strong> (grand-parent en visite, parent isolé voyageant avec ses enfants et un proche) demande un format avec le moins d'étages possible à monter. La résidence n'a ni logement au rez-de-chaussée ni ascenseur : le niveau le plus bas est le 1er étage, par l'escalier. Le studio deluxe et deux F2 s'y trouvent, ce qui permet de répartir le groupe sur deux logements du même étage, solution courante quand le F3 est complet ou indisponible aux dates voulues.</p>
 
 <h2 class="p3">F2 ou F3 : le choix structurant</h2>
 
@@ -117,13 +117,13 @@ faq:
 <p>Les <strong>critères enfants</strong> dépassent largement la capacité de couchage. Plusieurs points pratiques, ignorés dans la phase de réservation, deviennent visibles dès l'arrivée et conditionnent le rythme de toute la semaine.</p>
 
 <ul>
-  <li>Garde-corps balcon de hauteur réglementaire et sans ouvertures dangereuses</li>
+  <li>Mur de hauteur normale autour de la terrasse, avec chaises et tables loin du bord</li>
   <li>Prises électriques avec sécurité enfant ou cache-prises disponibles</li>
   <li>Plaques de cuisson avec sécurité enfant intégrée</li>
   <li>Distance à la plage adaptée à pied avec un enfant fatigué ou portant</li>
   <li>Plage à proximité avec zone surveillée pendant la saison de baignade</li>
   <li>Pharmacie de garde et médecin joignable dans un rayon de 5 km</li>
-  <li>Espace extérieur (terrasse, balcon profond) où jouer sans risque</li>
+  <li>Espace extérieur, comme la terrasse du F3, où jouer avec un adulte à côté</li>
 </ul>
 
 <h3 class="p1">Plages adaptées aux jeunes enfants</h3>
@@ -133,7 +133,7 @@ faq:
 <p>La <strong>distance résidence-plage</strong> sur Filfila se mesure en minutes d'effort réel, pas en kilomètres absolus. Les 700 m entre la Résidence Oasis et la plage Larbi Ben M'hidi se parcourent en 8 à 10 minutes entre adultes, plutôt 15 avec un enfant de 3 ans, une glacière et des serviettes. En plein soleil de midi, deux à trois minutes de voiture règlent la question. Cette proximité permet 2 à 3 allers-retours plage par jour, sieste comprise.</p>
 
 <h3 class="p1">Parking gratuit et déplacements en voiture</h3>
-<p>Un <strong>stationnement gratuit</strong> dans la rue, juste en face de la résidence, change l'équation des déplacements pour une famille de 4. Pas de stationnement payant en centre-ville pour les sorties shopping, pas de recherche de place près des plages bondées. C'est un parking de rue, sans gardien ni clôture : ne laissez rien de visible dans la voiture la nuit. Pour les familles arrivant en voiture depuis Alger (5 h de route) ou la diaspora venant d'Europe via Marseille-Skikda, c'est un critère structurant.</p>
+<p>Un <strong>stationnement gratuit</strong> dans la rue, juste en face de la résidence, change l'équation des déplacements pour une famille de 4. Pas de stationnement payant en centre-ville pour les sorties shopping, pas de recherche de place près des plages bondées. C'est un parking de rue, sans gardien ni clôture : ne laissez rien de visible dans la voiture la nuit. Pour les familles arrivant en voiture depuis Alger (5 à 6 h de route) ou la diaspora venant d'Europe via Marseille-Skikda, c'est un critère structurant.</p>
 
 <h2 class="p3">Budget réaliste pour une famille de 4</h2>
 
@@ -206,7 +206,7 @@ faq:
 <p class="p2">La résidence se situe à <strong>700 m de la plage Larbi Ben M'hidi</strong>. À pied, 8 à 10 minutes, 15 avec de jeunes enfants. En voiture, 2 à 3 minutes. Une distance qui permet plusieurs allers-retours par jour sans contrainte.</p>
 
 <h3 class="p1">Les appartements sont-ils sûrs pour de jeunes enfants ?</h3>
-<p class="p2">Oui. Les balcons disposent de garde-corps aux normes. Les cuisines sont équipées de plaques avec sécurité enfant. Aucun équipement piscine ouvert ne se trouve dans la zone commune, ce qui élimine un risque classique.</p>
+<p class="p2">Avec la surveillance d'un adulte. Les appartements vont du 1er au 3e étage : l'escalier a une rampe, mais tenez les jeunes enfants par la main. La terrasse du F3, au 3e étage, est entourée d'un mur de hauteur normale : un jeune enfant n'y reste jamais seul. La résidence n'a pas de piscine. Demandez par téléphone ou WhatsApp le type de plaque de cuisson avant de réserver.</p>
 
 <h3 class="p1">Quel budget hebdomadaire prévoir pour une famille de 4 ?</h3>
 <p class="p2">Compter <strong>1 200 à 1 800 €</strong> pour une semaine complète en haute saison, tout compris. Le poste logement représente 60 %, les repas 20 %, déplacements et activités 20 %. Une cuisine équipée maison divise le budget repas par 3 à 4 par rapport au restaurant quotidien.</p>

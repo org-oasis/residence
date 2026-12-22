@@ -1,8 +1,8 @@
 ---
 title: "Où déguster du poisson frais à Collo, près de Skikda ?"
-description: "Poisson frais à Collo : village de pêcheurs à plus d'une heure de Filfila, ce qu'on trouve dans l'assiette et comment organiser la sortie en 2026."
+description: "Poisson frais à Collo : village de pêcheurs à 1 h 35 de Filfila, ce qu'on trouve dans l'assiette et comment organiser la sortie en 2026."
 datePublished: "2026-10-11"
-dateModified: "2026-10-11"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "TOFU"
 keywords:
@@ -12,13 +12,13 @@ keywords:
   - village pêcheurs collo
   - excursion collo gastronomie
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Petits restaurants de poisson du village de pêcheurs de Collo, littoral ouest de la wilaya de Skikda"
+heroAlt: "Vue aérienne d'un complexe touristique et de la route du front de mer, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où manger du poisson frais à Collo ?"
-    a: "Dans les petits restaurants installés près du port du village, à plus d'une heure de route de Filfila. L'offre y est plus restreinte qu'à Stora, mais le poisson est servi directement issu de la pêche locale, dans une ambiance de village encore peu tournée vers le tourisme de masse."
+    a: "Dans les petits restaurants installés près du port du village, à environ 1 heure 35 de route de Filfila. L'offre y est plus restreinte qu'à Stora, mais le poisson est servi directement issu de la pêche locale, dans une ambiance de village encore peu tournée vers le tourisme de masse."
   - q: "Collo est-elle loin de Filfila ?"
-    a: "Comptez plus d'une heure de route depuis le quartier Jeanne d'Arc à Filfila, par la route côtière qui longe le littoral ouest de la wilaya de Skikda. Aucune ligne de transport en commun directe et régulière ne dessert Collo, un véhicule reste donc nécessaire pour organiser la sortie."
+    a: "Comptez environ 1 heure 35 de route (85 km) depuis le quartier Jeanne d'Arc à Filfila, par l'intérieur des terres. Aucune ligne de transport en commun directe n'est confirmée depuis Filfila, un véhicule reste donc nécessaire pour organiser la sortie."
   - q: "Le poisson de Collo diffère-t-il de celui de Stora ?"
     a: "Les espèces disponibles restent globalement similaires, puisqu'il s'agit du même littoral de la wilaya de Skikda : sardine, dorade, rouget, mérou et poulpe selon la saison. La différence tient surtout à l'ambiance : Collo garde un rythme de village de pêcheurs plus authentique, avec une offre de restaurants plus restreinte que le port animé de Stora."
   - q: "Faut-il réserver une table à Collo en été ?"
@@ -26,10 +26,10 @@ faq:
   - q: "Peut-on combiner Collo avec une journée à la plage ?"
     a: "Oui, mais mieux vaut considérer Collo comme une excursion à part plutôt que comme une étape rapide. La route aller-retour occupe déjà une bonne partie de la journée, ce qui laisse peu de temps pour une vraie session de baignade le même jour en plus du déjeuner."
   - q: "Où loger pour organiser une sortie gastronomique vers Collo ?"
-    a: "Le quartier Jeanne d'Arc à Filfila reste le point de départ le plus pratique, à 700 m de la mer et avec un accès direct à la route côtière vers l'ouest de la wilaya. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et excursions gastronomiques ponctuelles."
+    a: "Le quartier Jeanne d'Arc à Filfila reste le point de départ le plus pratique, à 700 m de la mer et avec un accès direct à la route vers l'ouest de la wilaya. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et excursions gastronomiques ponctuelles."
 ---
 
-<p>Le <strong>poisson frais à Collo</strong> se mange dans les petits restaurants du village, à plus d'une heure de route de Filfila, sur le littoral ouest de la wilaya de Skikda. L'offre y est plus modeste qu'à Stora, mais le poisson provient directement de la pêche locale, dans une ambiance de village encore largement préservée du tourisme balnéaire.</p>
+<p>Le <strong>poisson frais à Collo</strong> se mange dans les petits restaurants du village, à environ 1 heure 35 de route de Filfila, sur le littoral ouest de la wilaya de Skikda. L'offre y est plus modeste qu'à Stora, mais le poisson provient directement de la pêche locale, dans une ambiance de village encore largement préservée du tourisme balnéaire.</p>
 
 <p>Pour un voyageur basé à Filfila, Collo représente une sortie différente de celles orientées plage ou patrimoine : une excursion gastronomique et paysagère vers un littoral plus sauvage, où le rythme de vie reste dicté par la pêche plutôt que par le calendrier touristique. Cet article détaille ce qu'on trouve dans l'assiette à Collo, comment organiser la sortie depuis Filfila, et comment elle se compare aux autres adresses de poisson de la wilaya.</p>
 
@@ -43,11 +43,11 @@ faq:
 
 <h3>Ce que la pêche locale apporte à la table</h3>
 
-<p>Comme sur le reste du littoral de la wilaya, la pêche à Collo varie selon la saison. Sardine, dorade, rouget, mérou et poulpe reviennent régulièrement sur les tables, complétés par des calamars ou des crevettes selon les arrivages du jour. La carte des petits restaurants du village change donc naturellement d'un jour à l'autre, en fonction de ce que les bateaux ont ramené le matin même.</p>
+<p>Comme sur le reste du littoral de la wilaya, la pêche à Collo varie selon la saison. Sardine, dorade, rouget, mérou et poulpe reviennent régulièrement sur les tables, complétés par des calamars ou des crevettes selon les arrivages du jour. La carte des petits restaurants du village change donc naturellement d'un jour à l'autre, en fonction de ce que les bateaux ont ramené.</p>
 
 <h2>Comment se rendre à Collo depuis Filfila</h2>
 
-<p>Depuis le quartier Jeanne d'Arc à Filfila, comptez plus d'une heure de route pour rejoindre Collo, par la route côtière qui longe une bonne partie du littoral ouest de la wilaya. Le trajet lui-même reste agréable, avec des points de vue sur la mer, mais demande une conduite attentive sur une route en corniche.</p>
+<p>Depuis le quartier Jeanne d'Arc à Filfila, comptez environ 1 heure 35 de route pour rejoindre Collo, à 85 km. Le trajet passe par l'intérieur des terres, par Tamalous, et non en bord de mer. Il demande une conduite attentive sur une route sinueuse.</p>
 
 <h3>Un véhicule indispensable</h3>
 
@@ -60,7 +60,7 @@ faq:
     <tr><th>Critère</th><th>Collo</th><th>Stora</th><th>Filfila / Jeanne d'Arc</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance depuis Filfila</td><td>Plus d'une heure de route</td><td>~20 minutes</td><td>Sur place</td></tr>
+    <tr><td>Distance depuis Filfila</td><td>~1 h 35 de route</td><td>~30 minutes</td><td>Sur place</td></tr>
     <tr><td>Nombre de restaurants</td><td>Limité</td><td>Nombreux, réputés</td><td>Variés, plus dispersés</td></tr>
     <tr><td>Ambiance</td><td>Village de pêcheurs authentique</td><td>Port animé, touristique</td><td>Balnéaire, familiale</td></tr>
     <tr><td>Idéal pour</td><td>Excursion gastronomique d'une journée</td><td>Sortie d'une demi-journée</td><td>Repas du quotidien</td></tr>
@@ -77,7 +77,7 @@ faq:
 
 <h2>Organiser une journée gastronomique à Collo</h2>
 
-<p>Une sortie à Collo se construit plus facilement autour d'un déjeuner de poisson que comme simple étape rapide. Le trajet aller-retour occupant déjà une bonne partie de la journée, mieux vaut prévoir un départ matinal, une halte dans le village pour observer l'activité du port en fin de matinée, puis le déjeuner avant de reprendre la route.</p>
+<p>Une sortie à Collo se construit plus facilement autour d'un déjeuner de poisson que comme simple étape rapide. Le trajet aller-retour occupant déjà une bonne partie de la journée, mieux vaut prévoir un départ matinal, une halte dans le village pour observer l'activité du port, puis le déjeuner avant de reprendre la route.</p>
 
 <h3>Quand partir pour profiter pleinement de Collo</h3>
 
@@ -100,7 +100,7 @@ faq:
   <li>Combiner Collo avec une autre excursion lointaine sur la même journée</li>
   <li>S'attendre à un choix de restaurants aussi large qu'à Stora ou dans le quartier Jeanne d'Arc</li>
   <li>Partir sans véhicule en comptant sur une ligne de transport en commun régulière</li>
-  <li>Arriver tard en début d'après-midi, en manquant l'animation du port en fin de matinée</li>
+  <li>Venir voir rentrer les bateaux sans avoir demandé l'heure au port : elle dépend de la mer et de la saison</li>
 </ul>
 
 <h2>Collo pour les groupes et les familles</h2>
@@ -109,7 +109,7 @@ faq:
 
 <h2>Où loger pour organiser facilement une sortie vers Collo</h2>
 
-<p>Pour combiner les plages du quotidien et une excursion ponctuelle vers Collo, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, avec un accès direct à la route côtière vers l'ouest de la wilaya. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>Pour combiner les plages du quotidien et une excursion ponctuelle vers Collo, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, avec un accès direct à la route vers l'ouest de la wilaya. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -122,10 +122,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où manger du poisson frais à Collo ?</h3>
-<p class="p2">Dans les petits restaurants installés près du <strong>port du village</strong>, à plus d'une heure de route de Filfila. L'offre y est plus restreinte qu'à Stora, mais le poisson est servi directement issu de la pêche locale.</p>
+<p class="p2">Dans les petits restaurants installés près du <strong>port du village</strong>, à environ 1 heure 35 de route de Filfila. L'offre y est plus restreinte qu'à Stora, mais le poisson est servi directement issu de la pêche locale.</p>
 
 <h3 class="p1">Collo est-elle loin de Filfila ?</h3>
-<p class="p2">Comptez <strong>plus d'une heure de route</strong> depuis le quartier Jeanne d'Arc à Filfila, par la route côtière qui longe le littoral ouest de la wilaya de Skikda. Aucune ligne de transport en commun directe et régulière ne dessert Collo.</p>
+<p class="p2">Comptez <strong>environ 1 heure 35 de route</strong> (85 km) depuis le quartier Jeanne d'Arc à Filfila, par l'intérieur des terres. Aucune ligne de transport en commun directe n'est confirmée depuis Filfila.</p>
 
 <h3 class="p1">Le poisson de Collo diffère-t-il de celui de Stora ?</h3>
 <p class="p2">Les espèces restent globalement similaires : sardine, dorade, rouget, mérou et poulpe selon la saison. La différence tient surtout à l'ambiance, plus proche de la <strong>vie quotidienne des pêcheurs</strong> qu'à Stora.</p>

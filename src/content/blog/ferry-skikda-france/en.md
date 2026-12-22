@@ -12,7 +12,7 @@ keywords:
   - arrive in skikda by ferry
   - skikda port
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Boats moored in a harbor on the Skikda coast, a possible arrival point by sea from France"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Is there a ferry between France and Skikda?"
@@ -26,10 +26,10 @@ faq:
   - q: "Should the ferry be booked well in advance?"
     a: "Yes, very far in advance for summer departures, a period when demand surges due to the seasonal return of many diaspora families. Spots for a vehicle are generally booked several months before the crossing. For foot-passenger-only tickets there is a bit more flexibility, but it is still risky in the middle of summer."
   - q: "What is the alternative if no ferry is available on the desired dates?"
-    a: "Flying via Constantine or Annaba airports, both located about a hundred kilometres from Filfila, remains the most reliable option year-round. Driving from Algiers, about 450 km and 6 hours, is a third option for travellers already in Algeria or arriving through another entry point."
+    a: "Flying via Constantine or Annaba airports, both located about a hundred kilometres from Filfila, remains the most reliable option year-round. Driving from Algiers, about 470 km and 6 hours, is a third option for travellers already in Algeria or arriving through another entry point."
 ---
 
-<p>Yes: <strong>Skikda's port hosts sea crossings</strong> to France, mainly to Marseille, run seasonally by the Algerian national shipping companies. For travellers who prefer to avoid flying, or who are bringing a vehicle, this is a direct alternative, complemented the rest of the year by the airports of Constantine (about 100 km) and Annaba (about 110 km).</p>
+<p>Yes: <strong>Skikda's port hosts sea crossings</strong> to France, mainly to Marseille, run seasonally by the Algerian national shipping companies. For travellers who prefer to avoid flying, or who are bringing a vehicle, this is a direct alternative, complemented the rest of the year by the airports of Constantine (about 100 km) and Annaba (about 100 km).</p>
 
 <p>This question comes up often among members of the Algerian diaspora living in France who are preparing a summer return home loaded with everything: children, bulky suitcases, gifts for family, sometimes a car packed for the whole stay. For this type of traveller, the ferry changes the logic of the trip compared to a simple flight to Constantine or Annaba. This guide explains how this sea link works, when it makes more sense than flying, and how to organise the rest of the journey to Filfila and Résidence Oasis.</p>
 
@@ -66,8 +66,8 @@ faq:
   <tbody>
     <tr><td>Ferry (Skikda port)</td><td>Carries a vehicle and heavy luggage</td><td>Long crossing, limited summer spots</td></tr>
     <tr><td>Flight via Constantine (~100 km)</td><td>Widest range of flights</td><td>Requires a drive or transfer afterward</td></tr>
-    <tr><td>Flight via Annaba (~110 km)</td><td>Good alternative with a more direct flight</td><td>Slightly longer driving distance</td></tr>
-    <tr><td>Road from Algiers (~450 km, 6h)</td><td>Flexible for those already in Algeria</td><td>Long drive in a single day</td></tr>
+    <tr><td>Flight via Annaba (~100 km)</td><td>Good alternative with a more direct flight</td><td>Same driving distance</td></tr>
+    <tr><td>Road from Algiers (~470 km, 6h)</td><td>Flexible for those already in Algeria</td><td>Long drive in a single day</td></tr>
   </tbody>
 </table>
 
@@ -132,4 +132,4 @@ faq:
 <p class="p2">Yes, very far in advance for <strong>summer</strong> departures, when demand surges due to the seasonal return of many families. Spots for a vehicle are generally booked several months before the crossing.</p>
 
 <h3 class="p1">What is the alternative if no ferry is available on the desired dates?</h3>
-<p class="p2">Flying via <strong>Constantine or Annaba</strong> airports, both about a hundred kilometres from Filfila, remains the most reliable option year-round. Driving from Algiers, about 450 km and 6 hours, is a third option.</p>
+<p class="p2">Flying via <strong>Constantine or Annaba</strong> airports, both about a hundred kilometres from Filfila, remains the most reliable option year-round. Driving from Algiers, about 470 km and 6 hours, is a third option.</p>

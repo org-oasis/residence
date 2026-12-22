@@ -12,7 +12,7 @@ keywords:
   - algerian garment skikda
   - where to buy traditional dress
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Colourful fabrics and embroidery evoking traditional Algerian dress in a Skikda souk"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you find traditional Algerian dress in Skikda?"
@@ -127,7 +127,7 @@ faq:
 
 <h2>Where to stay to organise this outing from the coast</h2>
 
-<p>Residence Oasis, in Filfila, 700 m from the sea and about 20 km from central Skikda, offers a practical base for alternating a seaside stay with cultural or shopping trips downtown. Seven apartments are available, from studio to F3 with terrace, with base rates starting from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD a night for a studio outside peak season. Booking is done directly via WhatsApp, with a one-night deposit by bank transfer and the balance paid on arrival, with no deposit required. <a href="/en/apartments">Available studios and F2/F3 units</a> let you choose the format suited to the length of your stay.</p>
+<p>Residence Oasis, in Filfila, 700 m from the sea and about 20 km from central Skikda, offers a practical base for alternating a seaside stay with cultural or shopping trips downtown. Seven apartments are available, from studio to F3 with terrace, with base rates starting from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD a night for a studio outside peak season. Booking is done directly via WhatsApp, with a one-night deposit by CCP transfer and the balance paid on arrival, with no deposit required. <a href="/en/apartments">Available studios and F2/F3 units</a> let you choose the format suited to the length of your stay.</p>
 
 <h2>Conclusion</h2>
 

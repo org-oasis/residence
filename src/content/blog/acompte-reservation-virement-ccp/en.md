@@ -1,7 +1,7 @@
 ---
 title: "How Does the Booking Deposit Work in Skikda?"
 description: "Booking at Oasis Residence: a one-night deposit by CCP transfer, balance paid on arrival in DZD or EUR, and no security deposit ever required."
-heroAlt: "Facade and grounds of Oasis Residence in Filfila, Skikda wilaya, 700 m from the sea"
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "How much deposit is needed to book at Oasis Residence?"
     a: "The deposit equals the rate of a single night in the chosen apartment, regardless of the total number of nights booked. It is paid by CCP transfer once availability is confirmed on WhatsApp. No other payment is requested before arrival."

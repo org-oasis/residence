@@ -1,7 +1,7 @@
 ---
 title: "Visiting a Student at Skikda: Where to Stay?"
 description: "Parents visiting the University of Skikda: why stay 20 km from campus, in Filfila by the sea, rather than in town, and how to plan the trip."
-heroAlt: "View of the Filfila coastline, 20 km from the University of Skikda, for visiting families"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Where should you stay to visit a student at the University of Skikda?"
     a: "The city of Skikda, where the university is located, has standard hotels, but staying in Filfila, about 20 km away, lets you combine the visit with a real seaside stay, 700 m from the water, often for a better budget than a hotel downtown."
@@ -31,7 +31,7 @@ faq:
 
 <h3>A More Restful Setting After the Drive</h3>
 
-<p>For relatives coming from afar, sometimes after several hours on the road from Constantine or Annaba, arriving at a seaside apartment rather than a standard hotel room noticeably changes recovery after the trip. The sea, 700 m from the residence, makes it easy to unwind between campus visits, especially during a stay that stretches over several days.</p>
+<p>For relatives coming from afar, sometimes after more than an hour on the road from Constantine or Annaba, arriving at a seaside apartment rather than a standard hotel room noticeably changes recovery after the trip. The sea, 700 m from the residence, makes it easy to unwind between campus visits, especially during a stay that stretches over several days.</p>
 
 <h2>Which Apartment to Choose Depending on the Purpose of the Visit</h2>
 
@@ -71,7 +71,7 @@ faq:
 
 <h2>Staying in Town or by the Sea: How to Choose</h2>
 
-<p>The question often comes down to balancing immediate proximity to campus against the quality of the stay. Staying downtown keeps the daily trip to a minimum, which suits a very short visit with little free time. Staying in Filfila adds about 20 minutes of travel, but brings the sea, calm, and usually a better value in return.</p>
+<p>The question often comes down to balancing immediate proximity to campus against the quality of the stay. Staying downtown keeps the daily trip to a minimum, which suits a very short visit with little free time. Staying in Filfila adds about 25 minutes of travel, but brings the sea, calm, and usually a better value in return.</p>
 
 <p>For families coming from abroad or from another wilaya who combine the visit with some rest, Filfila is usually the more satisfying choice. For a strictly practical visit limited to a single day with no overnight stay, downtown can still make sense, but this case remains a minority compared with the multi-day stays usually seen around this kind of visit.</p>
 
@@ -112,7 +112,7 @@ faq:
 <p class="p2">Yes, there's no minimum stay. A short two- or three-night stay is booked exactly like a regular vacation stay, via WhatsApp and a one-night deposit.</p>
 
 <h3 class="p1">Is it simpler to stay in town or by the sea near Filfila?</h3>
-<p class="p2">It depends on the purpose of the visit: town shortens the daily commute, while <a href="/en/blog/residence-proche-plage-skikda">Filfila by the sea</a> adds about 20 minutes of travel for a calmer setting and often better rates.</p>
+<p class="p2">It depends on the purpose of the visit: town shortens the daily commute, while <a href="/en/blog/residence-proche-plage-skikda">Filfila by the sea</a> adds about 25 minutes of travel for a calmer setting and often better rates.</p>
 
 <h3 class="p1">How do you book a stay to visit a student in Skikda?</h3>
 <p class="p2">Via <a href="/en/contact">WhatsApp, Telegram and phone</a>, stating the dates and number of people. A one-night deposit by CCP transfer confirms the stay, with <strong>no deposit</strong> required.</p>

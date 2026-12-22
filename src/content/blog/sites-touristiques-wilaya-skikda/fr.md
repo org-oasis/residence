@@ -1,8 +1,8 @@
 ---
-title: "Quels sites touristiques visiter dans la wilaya de Skikda ? Guide 2026"
+title: "Quels sites touristiques visiter dans la wilaya de Skikda ?"
 description: "Plages, patrimoine, cascades et excursions : le tour d'horizon des sites touristiques incontournables de la wilaya de Skikda pour organiser son séjour 2026."
 datePublished: "2026-07-23"
-dateModified: "2026-07-23"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,15 +12,15 @@ keywords:
   - attractions touristiques skikda
   - visiter skikda algérie
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Panorama côtier de la wilaya de Skikda, entre falaises, plages et patrimoine"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les sites touristiques incontournables de la wilaya de Skikda ?"
-    a: "Les incontournables se répartissent en quatre familles : les plages (Filfila, Stora, Grande Plage, Les Calatines), les sites naturels (cap Bougaroun, cascades de l'arrière-pays, randonnée Stora-Carrière), le patrimoine (vestiges historiques, mosquées, musée, souks) et les activités familiales (Marina d'Or Water Park, excursions en bateau depuis Stora). Une semaine sur place permet de combiner plusieurs de ces catégories sans se presser."
+    a: "Les incontournables se répartissent en quatre familles : les plages (Filfila, Stora, Grande Plage), les sites naturels (cap Bougaroun, cascades de l'arrière-pays, randonnée Stora-Carrière), le patrimoine (vestiges historiques, mosquées, musée, souks) et les activités familiales (Marina d'Or Water Park, excursions en bateau depuis Stora). Une semaine sur place permet de combiner plusieurs de ces catégories sans se presser."
   - q: "Combien de jours faut-il pour visiter la wilaya de Skikda ?"
     a: "Trois à quatre jours suffisent pour voir l'essentiel : les plages de Filfila, le port de Stora avec une excursion en mer, un site patrimonial en centre-ville et une excursion vers Collo ou le cap Bougaroun. Une semaine complète permet d'ajouter les cascades de l'arrière-pays et une sortie plus lointaine vers Constantine ou Annaba."
   - q: "Quelle est la plus belle plage de la wilaya de Skikda ?"
-    a: "Il n'existe pas de réponse unique : Larbi Ben M'hidi (ex-Jeanne d'Arc) séduit par son sable fin et sa proximité avec les résidences de Filfila, la Grande Plage impressionne par son étendue, Les Calatines attire pour son cadre plus confidentiel, et Stora combine plage et ambiance de port animé. Le choix dépend surtout du profil recherché : farniente familial, tranquillité ou vie de port."
+    a: "Il n'existe pas de réponse unique : Larbi Ben M'hidi (ex-Jeanne d'Arc) séduit par son sable fin et sa proximité avec les résidences de Filfila, la Grande Plage impressionne par son étendue, et Stora combine plage et ambiance de port animé. Le choix dépend surtout du profil recherché : farniente familial, grands espaces ou vie de port."
   - q: "Quels sites patrimoniaux visiter dans la wilaya de Skikda ?"
     a: "Le centre-ville de Skikda conserve des traces de son passé colonial et antique, avec plusieurs vestiges et bâtiments historiques répartis autour du port. La wilaya compte également des mosquées notables, un musée consacré à l'histoire locale et des marchés traditionnels animés. Ces sites se visitent facilement en une demi-journée depuis Filfila."
   - q: "Faut-il une voiture pour visiter les sites touristiques de la wilaya ?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Filfila et ses plages proches de la résidence</h3>
 
-<p>Filfila concentre plusieurs plages accessibles en quelques minutes depuis les résidences meublées du quartier Jeanne d'Arc. La plage Larbi Ben M'hidi (ex-Jeanne d'Arc) reste la référence locale, avec un sable fin et un accès facile. La Grande Plage, plus vaste, convient bien aux familles nombreuses, tandis que Les Calatines séduisent les visiteurs en quête d'un cadre plus tranquille.</p>
+<p>Filfila concentre plusieurs plages accessibles en quelques minutes depuis les résidences meublées du quartier Jeanne d'Arc. La plage Larbi Ben M'hidi (ex-Jeanne d'Arc) reste la référence locale, avec un sable fin et un accès facile. La Grande Plage, plus vaste, convient bien aux familles nombreuses, mais elle se trouve à Aïn Zouit, à l'ouest de Stora, à environ 33 km de Filfila. Pour un cadre plus tranquille, il suffit souvent de venir tôt le matin ou en fin de journée.</p>
 
 <h3>Stora, entre port et plage</h3>
 
@@ -100,7 +100,7 @@ faq:
     <tr><th>Catégorie</th><th>Sites principaux</th><th>Temps à prévoir</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plages</td><td>Filfila, Larbi Ben M'hidi, Grande Plage, Les Calatines, Stora, Collo</td><td>Demi-journée à une journée par site</td></tr>
+    <tr><td>Plages</td><td>Filfila, Larbi Ben M'hidi, Grande Plage, Stora, Collo</td><td>Demi-journée à une journée par site</td></tr>
     <tr><td>Nature</td><td>Cap Bougaroun, cascades de l'arrière-pays, randonnée Stora-Carrière</td><td>Demi-journée à une journée complète</td></tr>
     <tr><td>Patrimoine</td><td>Vestiges historiques, mosquées, musée, souks</td><td>Demi-journée</td></tr>
     <tr><td>Familial</td><td>Marina d'Or Water Park, excursion en bateau</td><td>Demi-journée chacune</td></tr>
@@ -109,7 +109,7 @@ faq:
 
 <h2>Quand visiter les sites touristiques de la wilaya de Skikda</h2>
 
-<p>La saison de baignade s'étend de juin à novembre, avec une température de l'eau atteignant environ 26 °C en août. Cette large fenêtre permet de combiner plages et excursions nature dans de bonnes conditions sur près de six mois. Pour les sites patrimoniaux et les cascades de l'arrière-pays, la visite reste agréable toute l'année, y compris en basse saison lorsque les plages sont moins fréquentées.</p>
+<p>L'été permet de combiner plages et excursions nature, avec une température de l'eau atteignant environ 26 °C en août. Pour la baignade, il faut tenir compte des postes de secours, tenus du 17 juin au 30 septembre en 2023. Pour les sites patrimoniaux et les cascades de l'arrière-pays, la visite reste agréable toute l'année, y compris en basse saison lorsque les plages sont moins fréquentées.</p>
 
 <h2>Où loger pour rayonner sur toute la wilaya</h2>
 
@@ -122,7 +122,7 @@ faq:
     <tr><th>Jour</th><th>Programme</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jour 1</td><td>Plages de Filfila (Larbi Ben M'hidi, Grande Plage), Marina d'Or Water Park en famille</td></tr>
+    <tr><td>Jour 1</td><td>Plages de Filfila (Larbi Ben M'hidi), Marina d'Or Water Park en famille</td></tr>
     <tr><td>Jour 2</td><td>Stora : port, excursion en bateau, puis centre-ville de Skikda pour le patrimoine</td></tr>
     <tr><td>Jour 3</td><td>Excursion vers Collo ou le cap Bougaroun, retour en fin de journée</td></tr>
   </tbody>
@@ -145,13 +145,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quels sont les sites touristiques incontournables de la wilaya de Skikda ?</h3>
-<p class="p2">Les incontournables se répartissent en quatre familles : les <strong>plages</strong> (Filfila, Stora, Grande Plage, Les Calatines), les sites naturels (cap Bougaroun, cascades, randonnée Stora-Carrière), le patrimoine (vestiges historiques, mosquées, musée, souks) et les activités familiales (Marina d'Or Water Park, excursions en bateau). Une semaine permet de combiner plusieurs de ces catégories.</p>
+<p class="p2">Les incontournables se répartissent en quatre familles : les <strong>plages</strong> (Filfila, Stora, Grande Plage), les sites naturels (cap Bougaroun, cascades, randonnée Stora-Carrière), le patrimoine (vestiges historiques, mosquées, musée, souks) et les activités familiales (Marina d'Or Water Park, excursions en bateau). Une semaine permet de combiner plusieurs de ces catégories.</p>
 
 <h3 class="p1">Combien de jours faut-il pour visiter la wilaya de Skikda ?</h3>
 <p class="p2">Trois à quatre jours suffisent pour voir l'essentiel : les plages de Filfila, le port de Stora avec une excursion en mer, un site patrimonial en centre-ville et une excursion vers Collo ou le cap Bougaroun. Une semaine complète permet d'ajouter les <strong>cascades de l'arrière-pays</strong> et une sortie vers Constantine ou Annaba.</p>
 
 <h3 class="p1">Quelle est la plus belle plage de la wilaya de Skikda ?</h3>
-<p class="p2">Il n'existe pas de réponse unique : <strong>Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc) séduit par son sable fin et sa proximité avec Filfila, la Grande Plage impressionne par son étendue, Les Calatines attirent pour leur cadre confidentiel, et Stora combine plage et ambiance de port. Le choix dépend du profil recherché.</p>
+<p class="p2">Il n'existe pas de réponse unique : <strong>Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc) séduit par son sable fin et sa proximité avec Filfila, la Grande Plage impressionne par son étendue, et Stora combine plage et ambiance de port. Le choix dépend du profil recherché.</p>
 
 <h3 class="p1">Quels sites patrimoniaux visiter dans la wilaya de Skikda ?</h3>
 <p class="p2">Le centre-ville de Skikda conserve des <strong>vestiges historiques</strong> autour du port, des mosquées notables, un musée consacré à l'histoire locale et des marchés traditionnels animés. Ces sites se visitent facilement en une demi-journée depuis Filfila.</p>

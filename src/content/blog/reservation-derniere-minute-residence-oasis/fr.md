@@ -12,7 +12,7 @@ keywords:
   - dernière minute skikda été
   - whatsapp réservation skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Entrée et façade de la Résidence Oasis à Filfila, disponible pour une réservation de dernière minute, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-contact.png"
 faq:
   - q: "Peut-on réserver la Résidence Oasis à la dernière minute ?"

@@ -12,7 +12,7 @@ keywords:
   - entretien pendant le séjour
   - location meublée skikda ménage
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Linge de lit et serviettes propres préparés dans un appartement de la Résidence Oasis, Filfila, wilaya de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Le ménage est-il assuré pendant mon séjour à la Résidence Oasis ?"

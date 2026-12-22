@@ -12,7 +12,7 @@ keywords:
   - tarif plongée skikda
   - activités mer petit budget filfila
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Activités nautiques et sports d'eau sur la côte de Filfila, wilaya de Skikda"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Combien coûte une session de kayak ou de paddle à Filfila ?"

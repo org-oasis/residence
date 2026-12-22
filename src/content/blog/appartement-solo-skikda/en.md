@@ -1,7 +1,7 @@
 ---
 title: "Which apartment for a solo trip to Skikda?"
 description: "Traveling solo to Skikda: the 3-guest Studio Deluxe at Résidence Oasis, 700 m from the sea, rates from, WhatsApp booking with no deposit."
-heroAlt: "Furnished Studio Deluxe for a solo stay at Résidence Oasis, Filfila, Skikda province"
+heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
 faq:
   - q: "Which apartment should I choose for a solo trip to Skikda?"
     a: "The <strong>Studio Deluxe</strong> at Résidence Oasis, capped at 3 guests over 23 m², is the best-suited format for a solo traveler. It avoids paying for the space and amenities of an F2 or F3 built for a family, while staying 700 m from the sea, in the Jeanne d'Arc district of Filfila."
@@ -35,7 +35,7 @@ faq:
 
 <h2>The Studio Deluxe, a format built for a solo stay</h2>
 
-<p>Among the <a href="/en/apartments/studio-deluxe-1">available studios and F2/F3 units</a> at Résidence Oasis, the Studio Deluxe stands out as the most compact and affordable format. It sits on the ground floor of the residence, which spares an arriving traveler any stairs after a long journey with luggage.</p>
+<p>Among the <a href="/en/apartments/studio-deluxe-1">available studios and F2/F3 units</a> at Résidence Oasis, the Studio Deluxe stands out as the most compact and affordable format. It sits on the first floor, the lowest level with apartments in the residence, so there is still one floor of stairs to climb with luggage.</p>
 
 <h3>Size, layout and amenities</h3>
 
@@ -91,7 +91,7 @@ faq:
 
 <h2>Compare the residence's formats before booking</h2>
 
-<p>Before settling on a choice, it helps to compare the different formats available. <a href="/en/blog/quelle-taille-appartement-choisir">A dedicated guide on the blog</a> details how to choose the apartment size that fits each traveler profile, while <a href="/en/blog/equipements-appartements-skikda">an article on apartment amenities</a> reviews what's actually included in each unit. For solo travelers who care about year-round thermal comfort, <a href="/en/blog/climatisation-location-skikda">an article on air conditioning in rentals</a> usefully rounds out this comparison. Travelers specifically looking for step-free access will also find <a href="/en/blog/appartement-rez-de-chaussee-skikda">a dedicated article on the residence's ground-floor units</a>.</p>
+<p>Before settling on a choice, it helps to compare the different formats available. <a href="/en/blog/quelle-taille-appartement-choisir">A dedicated guide on the blog</a> details how to choose the apartment size that fits each traveler profile, while <a href="/en/blog/equipements-appartements-skikda">an article on apartment amenities</a> reviews what's actually included in each unit. For solo travelers who care about year-round thermal comfort, <a href="/en/blog/climatisation-location-skikda">an article on air conditioning in rentals</a> usefully rounds out this comparison. No unit in the residence is step-free: <a href="/en/blog/appartement-rez-de-chaussee-skikda">a dedicated article on the ground floor and the upper floors</a> explains this in detail.</p>
 
 <h2>Booking your solo stay at Résidence Oasis</h2>
 

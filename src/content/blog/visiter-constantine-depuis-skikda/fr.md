@@ -2,7 +2,7 @@
 title: "Constantine depuis Skikda : l'excursion vaut-elle le coup ?"
 description: "Visiter Constantine depuis Skikda : temps de route, ce qu'il y a à voir, faut-il dormir sur place, et comment combiner l'excursion avec un séjour à Filfila."
 datePublished: "2026-08-19"
-dateModified: "2026-08-19"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -12,15 +12,15 @@ keywords:
   - que voir à constantine
   - ville des ponts algérie
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Vue sur les hauts plateaux constantinois depuis la route reliant Skikda à Constantine"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il le coup de visiter Constantine depuis Skikda ?"
-    a: "Oui, pour un séjour qui inclut au moins une nuit sur place ou une journée complète bien organisée. Constantine est à environ 100 km de Skikda, un trajet d'une à deux heures de route qui donne accès à un patrimoine urbain (gorges du Rhummel, ponts suspendus, vieille ville) totalement différent de la côte de Filfila. En simple aller-retour pressé, l'intérêt reste réel mais le temps sur place devient limité."
+    a: "Oui, pour un séjour qui inclut au moins une nuit sur place ou une journée complète bien organisée. Constantine est à environ 90 km de Filfila, un trajet d'environ 1 h 20 qui donne accès à un patrimoine urbain (gorges du Rhummel, ponts suspendus, vieille ville) totalement différent de la côte de Filfila. En simple aller-retour pressé, l'intérêt reste réel mais le temps sur place devient limité."
   - q: "Combien de temps prévoir pour visiter Constantine correctement ?"
     a: "Une journée complète permet de voir l'essentiel : gorges du Rhummel, quelques ponts suspendus emblématiques et la vieille ville. Pour flâner sans se presser, explorer plusieurs quartiers ou intégrer une pause déjeuner tranquille, une nuitée sur place avant de reprendre la route vers Filfila reste plus confortable qu'un aller-retour dans la même journée."
   - q: "Faut-il dormir sur place ou rentrer le soir même à Filfila ?"
-    a: "Cela dépend du rythme de voyage souhaité. Avec environ deux heures de route dans chaque sens, un aller-retour dans la journée reste faisable en partant tôt le matin, mais laisse peu de marge pour la flânerie. Pour profiter pleinement de la ville sans regarder l'heure, une nuitée sur place puis un retour le lendemain vers la résidence est la formule la plus reposante."
+    a: "Cela dépend du rythme de voyage souhaité. Avec environ 1 h 20 de route dans chaque sens depuis Filfila, un aller-retour dans la journée se fait bien en partant tôt le matin, avec un temps de flânerie limité. Pour profiter pleinement de la ville sans regarder l'heure, une nuitée sur place puis un retour le lendemain vers la résidence est la formule la plus reposante."
   - q: "Que voir en priorité à Constantine ?"
     a: "Les gorges du Rhummel et leurs célèbres ponts suspendus constituent le passage obligé : ce sont eux qui valent à Constantine son surnom de « ville des ponts ». La vieille ville, avec ses ruelles et son architecture ancienne perchée au-dessus du canyon, complète naturellement la visite pour qui dispose d'une demi-journée supplémentaire."
   - q: "Quelle est la meilleure période pour cette excursion depuis Filfila ?"
@@ -29,7 +29,7 @@ faq:
     a: "Constantine s'intègre bien en milieu ou en fin de séjour, après quelques jours de plage à Filfila, pour varier le programme sans renoncer au farniente. L'itinéraire de 3 jours à Skikda propose justement une trame qui alterne plages et excursion vers l'intérieur des terres, dont Constantine fait partie des options les plus courantes."
 ---
 
-<p>Visiter <strong>Constantine depuis Skikda</strong> vaut le coup pour qui y consacre une journée complète. Constantine se trouve à environ 100 km de Skikda, soit une à deux heures de route. La « ville des ponts » offre en échange un patrimoine sans équivalent sur la côte : gorges du Rhummel, ponts suspendus et vieille ville perchée au-dessus du canyon.</p>
+<p>Visiter <strong>Constantine depuis Skikda</strong> vaut le coup pour qui y consacre une journée complète. Constantine se trouve à environ 90 km de Filfila, soit environ 1 h 20 de route. La « ville des ponts » offre en échange un patrimoine sans équivalent sur la côte : gorges du Rhummel, ponts suspendus et vieille ville perchée au-dessus du canyon.</p>
 
 <p>Pour un voyageur en séjour balnéaire à Filfila, la question se pose souvent en ces termes : le détour vaut-il le temps de route, et faut-il l'organiser en aller-retour dans la journée ou prévoir une nuit sur place ? Cet article détaille ce qui rend Constantine différente de la côte, le temps à prévoir pour en profiter, ce qu'il y a à voir en priorité, et comment intégrer cette excursion à un séjour organisé autour des plages de la wilaya de Skikda.</p>
 
@@ -47,7 +47,7 @@ faq:
 
 <h2>Combien de temps prévoir pour profiter de Constantine</h2>
 
-<p>Le temps de route entre Filfila et Constantine, environ une à deux heures selon le trafic et la portion de montagne à l'approche de la ville, conditionne directement la façon d'organiser l'excursion. Deux formules coexistent, chacune avec ses avantages.</p>
+<p>Le temps de route entre Filfila et Constantine, environ 1 h 20 hors pauses, un peu plus selon le trafic à l'approche de la ville, conditionne directement la façon d'organiser l'excursion. Deux formules coexistent, chacune avec ses avantages.</p>
 
 <h3>Excursion d'une journée : possible mais serré</h3>
 
@@ -102,18 +102,18 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Visiter <strong>Constantine depuis Skikda</strong> vaut le détour pour qui accepte le temps de route, environ une à deux heures pour une centaine de kilomètres, et organise l'excursion en conséquence : une journée complète pour l'essentiel, une nuitée sur place pour en profiter sans se presser. Les gorges du Rhummel, les ponts suspendus et la vieille ville offrent un contraste marquant avec le rythme balnéaire de Filfila, un bon complément plutôt qu'un substitut à un séjour organisé autour des plages. Pour visualiser le cadre de départ avant l'excursion, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres excursions possibles depuis Skikda, dont le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a> et la <a href="/fr/blog/distance-skikda-constantine">distance précise entre Skikda et Constantine</a>.</p>
+<p>Visiter <strong>Constantine depuis Skikda</strong> vaut le détour pour qui accepte le temps de route, environ 1 h 20 pour 90 km depuis Filfila, et organise l'excursion en conséquence : une journée complète pour l'essentiel, une nuitée sur place pour en profiter sans se presser. Les gorges du Rhummel, les ponts suspendus et la vieille ville offrent un contraste marquant avec le rythme balnéaire de Filfila, un bon complément plutôt qu'un substitut à un séjour organisé autour des plages. Pour visualiser le cadre de départ avant l'excursion, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres excursions possibles depuis Skikda, dont le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a> et la <a href="/fr/blog/distance-skikda-constantine">distance précise entre Skikda et Constantine</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Vaut-il le coup de visiter Constantine depuis Skikda ?</h3>
-<p class="p2">Oui, pour un séjour qui inclut au moins une nuit sur place ou une journée complète bien organisée. Constantine est à <strong>environ 100 km de Skikda</strong>, un trajet d'une à deux heures de route qui donne accès à un patrimoine urbain totalement différent de la côte de Filfila.</p>
+<p class="p2">Oui, pour un séjour qui inclut au moins une nuit sur place ou une journée complète bien organisée. Constantine est à <strong>environ 90 km de Filfila</strong>, un trajet d'environ 1 h 20 qui donne accès à un patrimoine urbain totalement différent de la côte de Filfila.</p>
 
 <h3 class="p1">Combien de temps prévoir pour visiter Constantine correctement ?</h3>
 <p class="p2">Une <strong>journée complète</strong> permet de voir l'essentiel : gorges du Rhummel, ponts suspendus emblématiques et vieille ville. Pour flâner sans se presser, une nuitée sur place avant de reprendre la route reste plus confortable qu'un aller-retour dans la même journée.</p>
 
 <h3 class="p1">Faut-il dormir sur place ou rentrer le soir même à Filfila ?</h3>
-<p class="p2">Avec environ <strong>deux heures de route</strong> dans chaque sens, un aller-retour dans la journée reste faisable en partant tôt, mais laisse peu de marge pour la flânerie. Une nuitée sur place reste la formule la plus reposante.</p>
+<p class="p2">Avec environ <strong>1 h 20 de route</strong> dans chaque sens depuis Filfila, un aller-retour dans la journée se fait bien en partant tôt, avec un temps de flânerie limité. Une nuitée sur place reste la formule la plus reposante.</p>
 
 <h3 class="p1">Que voir en priorité à Constantine ?</h3>
 <p class="p2">Les <strong>gorges du Rhummel</strong> et leurs célèbres ponts suspendus constituent le passage obligé : ils valent à Constantine son surnom de « ville des ponts ». La vieille ville complète naturellement la visite.</p>

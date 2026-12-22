@@ -12,7 +12,7 @@ keywords:
   - solde arrivée dzd eur
   - caution location skikda
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Façade et extérieurs de la Résidence Oasis à Filfila, wilaya de Skikda, à 700 m de la mer"
+heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Combien faut-il verser comme acompte pour réserver à la Résidence Oasis ?"

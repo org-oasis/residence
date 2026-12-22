@@ -12,7 +12,7 @@ keywords:
   - séjour solo filfila
   - location courte durée skikda
 heroImage: "/assets/1-STUDIO/01.avif"
-heroAlt: "Studio Deluxe meublé pour un séjour en solo à la Résidence Oasis, Filfila, wilaya de Skikda"
+heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel appartement choisir pour un séjour en solo à Skikda ?"
@@ -47,7 +47,7 @@ faq:
 
 <h2>Le Studio Deluxe, un format pensé pour un séjour en solo</h2>
 
-<p>Parmi les <a href="/fr/apartments/studio-deluxe-1">studios et F2/F3 disponibles</a> de la Résidence Oasis, le Studio Deluxe se distingue comme le format le plus compact et le plus économique. Il est situé au rez-de-chaussée de la résidence, ce qui évite tout escalier pour un voyageur arrivant avec des bagages après un long trajet.</p>
+<p>Parmi les <a href="/fr/apartments/studio-deluxe-1">studios et F2/F3 disponibles</a> de la Résidence Oasis, le Studio Deluxe se distingue comme le format le plus compact et le plus économique. Il est situé au 1er étage, le niveau le plus bas de la résidence : il reste donc un étage d'escalier à monter avec les bagages.</p>
 
 <h3>Surface, agencement et équipements</h3>
 
@@ -103,7 +103,7 @@ faq:
 
 <h2>Comparer les formats de la résidence avant de réserver</h2>
 
-<p>Avant d'arrêter son choix, il reste utile de comparer les différents formats disponibles. <a href="/fr/blog/quelle-taille-appartement-choisir">Un guide dédié sur le blog</a> détaille comment choisir la taille d'appartement adaptée à chaque profil de voyageur, tandis qu'<a href="/fr/blog/equipements-appartements-skikda">un article sur les équipements des appartements</a> passe en revue ce qui est réellement inclus dans chaque logement. Pour les voyageurs solos sensibles au confort thermique toute l'année, <a href="/fr/blog/climatisation-location-skikda">un article sur la climatisation en location</a> complète utilement cette comparaison. Les voyageurs qui cherchent en particulier un accès sans escalier trouveront également <a href="/fr/blog/appartement-rez-de-chaussee-skikda">un article dédié aux logements de plain-pied</a> de la résidence.</p>
+<p>Avant d'arrêter son choix, il reste utile de comparer les différents formats disponibles. <a href="/fr/blog/quelle-taille-appartement-choisir">Un guide dédié sur le blog</a> détaille comment choisir la taille d'appartement adaptée à chaque profil de voyageur, tandis qu'<a href="/fr/blog/equipements-appartements-skikda">un article sur les équipements des appartements</a> passe en revue ce qui est réellement inclus dans chaque logement. Pour les voyageurs solos sensibles au confort thermique toute l'année, <a href="/fr/blog/climatisation-location-skikda">un article sur la climatisation en location</a> complète utilement cette comparaison. Aucun logement de la résidence n'est de plain-pied : <a href="/fr/blog/appartement-rez-de-chaussee-skikda">un article dédié au rez-de-chaussée et aux étages</a> l'explique en détail.</p>
 
 <h2>Réserver son séjour solo à la Résidence Oasis</h2>
 

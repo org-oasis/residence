@@ -12,7 +12,7 @@ keywords:
   - chetaibi village de pêcheurs
   - criques chetaibi wilaya skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Côte rocheuse et criques du village de pêcheurs de Chetaïbi, dans la wilaya d'Annaba, à l'est de Filfila"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Comment visiter Chetaïbi depuis Skikda ?"
@@ -22,11 +22,11 @@ faq:
   - q: "Qu'est-ce qui rend Chetaïbi différente des plages de Filfila ?"
     a: "Chetaïbi reste un village de pêcheurs peu aménagé pour le tourisme de masse, avec des criques rocheuses et de petites baies abritées plutôt qu'une plage de sable étendue. L'ambiance y est plus authentique et plus tranquille que sur les plages familiales de Filfila, mais les infrastructures touristiques (restaurants, location de matériel) sont nettement moins développées."
   - q: "Peut-on se baigner à Chetaïbi ?"
-    a: "Oui, dans les criques abritées, pendant la saison de baignade qui s'étend de juin à novembre sur l'ensemble de ce littoral. L'eau y est généralement plus claire qu'en zone de plage très fréquentée, ce qui attire les amateurs de snorkeling, mais mieux vaut arriver avec son propre équipement, l'offre de location sur place restant limitée."
+    a: "Oui, dans les criques abritées, par mer calme ; l'eau est agréable de juin à novembre sur l'ensemble de ce littoral. Dans une crique, il ne faut compter sur aucun poste de secours, encore moins en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. L'eau y est généralement plus claire qu'en zone de plage très fréquentée, ce qui attire les amateurs de snorkeling, mais mieux vaut arriver avec son propre équipement, l'offre de location sur place restant limitée."
   - q: "Chetaïbi convient-elle à une sortie en famille avec de jeunes enfants ?"
     a: "Elle convient mieux à des familles avec des enfants déjà habitués aux longs trajets en voiture. Pour une sortie plus courte et plus simple avec de jeunes enfants, Stora, à environ 30 minutes de Filfila, ou les plages de Filfila elles-mêmes restent des options plus pratiques au quotidien."
   - q: "Peut-on combiner Chetaïbi avec une autre visite le même jour ?"
-    a: "Oui, Chetaïbi se combine bien avec une étape à Annaba, plus loin sur la même route côtière vers l'est, pour les voyageurs disposant de deux journées. Pour une sortie plus courte, la réserve de Guerbès-Senhadja, sur le chemin, permet une pause nature avant ou après les criques."
+    a: "Oui, Chetaïbi se combine bien avec une étape à Annaba, plus loin vers l'est, pour les voyageurs disposant de deux journées. Pour une sortie plus courte, la réserve de Guerbès-Senhadja, sur le chemin, permet une pause nature avant ou après les criques."
 ---
 
 <p>Visiter <strong>Chetaïbi depuis Skikda</strong> demande une voiture et un peu d'organisation : environ 70 km et 1 h 20 de route depuis le centre-ville, ou 55 km et un peu plus d'une heure depuis Filfila, pour atteindre ce village de pêcheurs de la wilaya d'Annaba resté largement à l'écart du tourisme de masse. Aucune ligne régulière de transport en commun ne dessert Chetaïbi directement, ce qui fait d'un véhicule personnel ou loué le point de départ obligé de l'excursion.</p>
@@ -63,7 +63,7 @@ faq:
 
 <h3>Les criques et petites baies abritées</h3>
 
-<p>Les criques rocheuses qui ponctuent la côte autour de Chetaïbi offrent des eaux généralement plus calmes et plus claires qu'en zone de plage très fréquentée, propices à la baignade et au snorkeling pendant la saison qui s'étend de juin à novembre. Certaines ne sont accessibles qu'à pied depuis les points d'arrêt les plus proches, ce qui limite naturellement la foule même en plein été.</p>
+<p>Les criques rocheuses qui ponctuent la côte autour de Chetaïbi offrent des eaux généralement plus calmes et plus claires qu'en zone de plage très fréquentée, propices à la baignade et au snorkeling en été, par mer calme. Dans une crique, il ne faut compter sur aucun poste de secours, encore moins en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Certaines ne sont accessibles qu'à pied depuis les points d'arrêt les plus proches, ce qui limite naturellement la foule même en plein été.</p>
 
 <h3>Le port de pêche et le village</h3>
 
@@ -138,7 +138,7 @@ faq:
 <p class="p2">Chetaïbi reste un <strong>village de pêcheurs</strong> peu aménagé pour le tourisme de masse, avec des criques rocheuses plutôt qu'une plage de sable étendue. Les infrastructures touristiques y sont nettement moins développées qu'à Filfila.</p>
 
 <h3 class="p1">Peut-on se baigner à Chetaïbi ?</h3>
-<p class="p2">Oui, dans les criques abritées, pendant la <strong>saison de baignade de juin à novembre</strong>. L'eau y est généralement plus claire qu'en zone de plage fréquentée, mais mieux vaut arriver avec son propre équipement de snorkeling.</p>
+<p class="p2">Oui, dans les criques abritées, par mer calme ; <strong>l'eau est agréable de juin à novembre</strong>. Dans une crique, il ne faut compter sur aucun poste de secours, encore moins en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. L'eau y est généralement plus claire qu'en zone de plage fréquentée, mais mieux vaut arriver avec son propre équipement de snorkeling.</p>
 
 <h3 class="p1">Chetaïbi convient-elle à une sortie en famille avec de jeunes enfants ?</h3>
 <p class="p2">Elle convient mieux à des familles habituées aux longs trajets en voiture. Pour une sortie plus courte, <strong>Stora, à environ 30 minutes de Filfila</strong>, ou les plages de Filfila restent plus pratiques au quotidien.</p>

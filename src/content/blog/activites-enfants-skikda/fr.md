@@ -12,7 +12,7 @@ keywords:
   - loisirs enfants filfila
   - vacances enfants skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Enfants jouant sur la plage près de Filfila, wilaya de Skikda"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles activités pour enfants existent à Skikda ?"

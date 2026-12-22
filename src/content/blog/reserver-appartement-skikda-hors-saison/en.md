@@ -1,7 +1,7 @@
 ---
 title: "Should You Book Early for an Off-Season Stay?"
 description: "Booking an apartment in Skikda off-season (October-May): realistic lead time, availability by format, and differences from summer booking."
-heroAlt: "Filfila coastline under a calm autumn sky, Skikda region, outside the beach season"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Do I need to book far in advance for an off-season stay in Skikda?"
     a: "No, not to the same extent as in summer. From October to May, demand is much lower than in July-August, leaving more availability across every format, even a few days before departure. Booking is still recommended as soon as the dates are known to secure a specific format, notably the F2 with jacuzzi or the F3 with terrace, both rarer than the classic F2."
@@ -12,7 +12,7 @@ faq:
   - q: "Can you book an F3 with terrace last minute off-season?"
     a: "It's easier off-season than in summer, but the F3 with terrace remains a sought-after format year-round for groups and extended families, with a base capacity of 8. Booking as soon as the dates are set remains preferable to a last-minute decision, even off-season."
   - q: "How do you book an apartment in Skikda for an off-season stay?"
-    a: "Booking works directly via WhatsApp, just as for a summer stay: a one-night deposit by bank transfer confirms the booking, the balance is settled on arrival in dinars or euros, with no deposit required. The 10% discount from 7 nights onward applies off-season just as it does in summer."
+    a: "Booking works directly via WhatsApp, just as for a summer stay: a one-night deposit by CCP transfer confirms the booking, the balance is settled on arrival in dinars or euros, with no deposit required. The 10% discount from 7 nights onward applies off-season just as it does in summer."
   - q: "What if a specific format is no longer available on the desired dates off-season?"
     a: "It's recommended to contact the residence directly via WhatsApp to check exact availability for the intended date: availability changes continuously, and an alternative format (a classic F2 instead of a jacuzzi F2, for example) is often offered for the same dates."
 ---
@@ -73,7 +73,7 @@ faq:
 <ul>
   <li>Contact the residence via WhatsApp with the precise dates and desired format</li>
   <li>Confirm availability and the rate applicable to the chosen period</li>
-  <li>Pay a one-night deposit by bank transfer to lock in the dates</li>
+  <li>Pay a one-night deposit by CCP transfer to lock in the dates</li>
   <li>Settle the balance on arrival, in dinars or euros, with no deposit required</li>
   <li>Notify the estimated arrival time ahead of the day, as reception stays available 24/7</li>
 </ul>
@@ -98,7 +98,7 @@ faq:
 
 <h3>School holidays and public holidays</h3>
 
-<p>School holiday periods, both in Algeria and for diaspora families returning home, along with certain public holidays that encourage short family trips, concentrate part of the off-season bookings. Without requiring the same lead time as August, these periods deserve to be planned a few weeks rather than a few days ahead, particularly for the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, often chosen for extended family gatherings.</p>
+<p>School holiday periods, both in Algeria and for diaspora families returning home, along with certain public holidays that encourage short family trips, concentrate part of the off-season bookings. Without requiring the same lead time as August, these periods deserve to be planned a few weeks rather than a few days ahead, particularly for the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, often chosen by large families.</p>
 
 <h3>The rest of the year: a comfortable margin</h3>
 
@@ -133,7 +133,7 @@ faq:
 <p class="p2">It's easier off-season than in summer, but the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> remains sought after year-round for groups. Booking as soon as dates are set remains preferable to a last-minute decision.</p>
 
 <h3 class="p1">How do you book an apartment in Skikda for an off-season stay?</h3>
-<p class="p2">Booking works directly via WhatsApp: a <strong>one-night deposit</strong> by bank transfer confirms the booking, the balance is settled on arrival in dinars or euros, with no deposit. The 10% discount from 7 nights also applies off-season.</p>
+<p class="p2">Booking works directly via WhatsApp: a <strong>one-night deposit</strong> by CCP transfer confirms the booking, the balance is settled on arrival in dinars or euros, with no deposit. The 10% discount from 7 nights also applies off-season.</p>
 
 <h3 class="p1">What if a specific format is no longer available on the desired dates off-season?</h3>
 <p class="p2">It's recommended to contact the residence directly via <a href="/en/contact">WhatsApp, Telegram and phone</a> to check exact availability: an alternative format is often offered for the same dates.</p>

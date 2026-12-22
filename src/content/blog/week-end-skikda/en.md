@@ -1,12 +1,12 @@
 ---
 title: "What to Do in Skikda for a Weekend? 2026 Guide"
 description: "A weekend in Skikda: Filfila beaches, Stora harbour, boat excursion, restaurants and where to stay. A day-by-day 2026 programme."
-heroAlt: "Sunset over the Filfila coastline, the starting point for a weekend in Skikda"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "What is there to do in Skikda for a weekend?"
-    a: "A weekend in Skikda splits neatly into two highlights: the first day devoted to the Filfila beaches (Larbi Ben M'hidi, Grande Plage) and relaxing near the residence, the second day given over to Stora for the harbour, a boat excursion and the surrounding coves. This split limits travel time and leaves several hours of beach each day, still the most requested activity on a short stay."
+    a: "A weekend in Skikda splits neatly into two highlights: the first day devoted to the Filfila beaches (Larbi Ben M'hidi) and relaxing near the residence, the second day given over to Stora for the harbour, a boat excursion and the surrounding coves. This split limits travel time and leaves several hours of beach each day, still the most requested activity on a short stay."
   - q: "What is the best 2-day itinerary for Skikda?"
-    a: "Day 1: morning at the beach in Filfila, light lunch, afternoon lounging or Marina d'Or Water Park for families, evening restaurant by the sea. Day 2: morning in Stora with a boat excursion to the coves and sea caves, afternoon at Grande Plage or Les Calatines, return in the late afternoon. This programme covers the essentials without piling on travel."
+    a: "Day 1: morning at the beach in Filfila, light lunch, afternoon lounging or Marina d'Or Water Park for families, evening restaurant by the sea. Day 2: morning in Stora with a boat excursion to the coves and sea caves, afternoon at Grande Plage, return in the late afternoon. This programme covers the essentials without piling on travel."
   - q: "Do you need a car for a weekend in Skikda?"
     a: "A car makes the weekend noticeably easier, especially for reaching Stora and combining several beaches in a single day. Without a vehicle, the Filfila beaches remain reachable by taxi from the town centre, but round trips to Stora or a boat excursion require more planning. Renting a car for two days remains a simple and affordable option locally."
   - q: "Where to stay for a weekend in Skikda?"
@@ -27,11 +27,11 @@ faq:
 
 <h3>The recommended pace for a short stay</h3>
 
-<p>Arriving on Friday evening or early Saturday morning allows two full days to be enjoyed. Leaving on Sunday in the late afternoon leaves time for one last swim before the road. This pace suits a couple as much as a family with children, provided activity and rest are alternated rather than travel piled up.</p>
+<p>In Algeria, the weekend falls on Friday and Saturday. Arriving on Thursday evening or early Friday morning allows two full days to be enjoyed. At the residence, the apartment is available from 2:00 PM and must be vacated before 12:00 PM (noon): once the keys are returned, leaving on Saturday in the late afternoon leaves time for one last swim, during the rescue posts' hours, before the road. On Fridays, many shops close around the midday prayer: it is best to do your shopping in the morning or the day before. This pace suits a couple as much as a family with children, provided activity and rest are alternated rather than travel piled up.</p>
 
 <h2>Which time of year to plan a weekend in Skikda</h2>
 
-<p>The bathing season runs from June to November, leaving a wide window for planning a weekend. July and August offer the warmest sea but also the heaviest crowds and the highest rates, with booking best done several weeks ahead to be sure of a spot. A weekend in June or September remains just as pleasant weather-wise, with fewer people on the beaches and noticeably more accessible rates. Off-season, from October to May, a weekend takes on a different character: less focused on extended swimming, but still enjoyable for coastal walks, local food and quiet, with some of the lowest accommodation rates of the year.</p>
+<p>For swimming, summer remains the right time: in 2023 the rescue posts were staffed from 17 June to 30 September. July and August offer the warmest sea but also the heaviest crowds and the highest rates, with booking best done several weeks ahead to be sure of a spot. A weekend in late June or September remains just as pleasant weather-wise, with fewer people on the beaches and noticeably more accessible rates. Off-season, from October to May, a weekend takes on a different character: with no supervised swimming, but still enjoyable for coastal walks, local food and quiet, with some of the lowest accommodation rates of the year.</p>
 
 <h3>Practical landmarks around Filfila</h3>
 
@@ -43,11 +43,11 @@ faq:
 
 <h3>Morning: Larbi Ben M'hidi beach</h3>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the area's reference point: fine sand, easy access and immediate proximity to Filfila's serviced residences. It is the ideal spot for a quiet morning swim, before crowds build up around midday in high season.</p>
+<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the area's reference point: fine sand, easy access and immediate proximity to Filfila's serviced residences. It is the ideal spot for a quiet morning swim, between the rescue posts and away from the waste-water outlet, before crowds build up around midday in high season.</p>
 
 <h3>Afternoon: lounging or Marina d'Or Water Park</h3>
 
-<p>For a family with children, the afternoon can shift to the <strong>Marina d'Or Water Park</strong> in Filfila, a water park that breaks up the classic beach routine and keeps younger visitors occupied for several hours. For a couple or a group without children, continuing to relax on the beach or exploring the neighbouring Grande Plage remains a simple alternative.</p>
+<p>For a family with children, the afternoon can shift to the <strong>Marina d'Or Water Park</strong> in Filfila, a water park that breaks up the classic beach routine and keeps younger visitors occupied for several hours. For a couple or a group without children, continuing to relax on the beach or walking to a quieter part of Larbi Ben M'hidi remains a simple alternative.</p>
 
 <h3>Evening: restaurant by the sea</h3>
 
@@ -61,9 +61,9 @@ faq:
 
 <p>Stora harbour is the most practical starting point for a <strong>boat excursion</strong> along the rocky coastline, with its coves and sea caves that are hard to reach otherwise. It is the flagship activity for breaking out of a beach-only programme and seeing the coast from another angle.</p>
 
-<h3>Afternoon: Grande Plage and Les Calatines</h3>
+<h3>Afternoon: Grande Plage or a short hike</h3>
 
-<p>The afternoon can be split between Grande Plage, larger and livelier, and Les Calatines, more low-key, for one last swim before heading back. Those who prefer walking can follow up with the short Stora-Carrière hike, doable in around thirty minutes.</p>
+<p>The afternoon can be spent at Grande Plage, large and lively, in Aïn Zouit, west of Stora, 40 to 45 minutes from Filfila, for one last swim before heading back, if the beach is authorised this summer and the rescue posts are still open. Those who prefer walking can choose the short Stora-Carrière hike, doable in around thirty minutes.</p>
 
 <h2>Variations depending on the type of trip</h2>
 
@@ -133,10 +133,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is there to do in Skikda for a weekend?</h3>
-<p class="p2">A weekend splits neatly into two highlights: the first day devoted to the <strong>Filfila beaches</strong> (Larbi Ben M'hidi, Grande Plage) and relaxing near the residence, the second day given over to Stora for the harbour, a boat excursion and the surrounding coves. This split limits travel time and leaves several hours of beach each day.</p>
+<p class="p2">A weekend splits neatly into two highlights: the first day devoted to the <strong>Filfila beaches</strong> (Larbi Ben M'hidi) and relaxing near the residence, the second day given over to Stora for the harbour, a boat excursion and the surrounding coves. This split limits travel time and leaves several hours of beach each day.</p>
 
 <h3 class="p1">What is the best 2-day itinerary for Skikda?</h3>
-<p class="p2">Day 1: morning at the beach in Filfila, afternoon lounging or <strong>Marina d'Or Water Park</strong> for families, evening restaurant by the sea. Day 2: morning in Stora with a boat excursion, afternoon at Grande Plage or Les Calatines. This programme covers the essentials without piling on travel.</p>
+<p class="p2">Day 1: morning at the beach in Filfila, afternoon lounging or <strong>Marina d'Or Water Park</strong> for families, evening restaurant by the sea. Day 2: morning in Stora with a boat excursion, afternoon at Grande Plage. This programme covers the essentials without piling on travel.</p>
 
 <h3 class="p1">Do you need a car for a weekend in Skikda?</h3>
 <p class="p2">A car makes the weekend noticeably easier, especially for reaching Stora and combining several beaches in a single day. Without a vehicle, the Filfila beaches remain reachable by taxi from the town centre, but round trips to <strong>Stora</strong> require more planning.</p>

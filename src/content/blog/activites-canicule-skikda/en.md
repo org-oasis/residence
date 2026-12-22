@@ -12,7 +12,7 @@ keywords:
   - shaded activities skikda
   - skikda vacation heatwave
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Filfila beach in Skikda under a clear sky during a summer heat spike"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What should you do in Skikda during a heatwave?"
@@ -22,7 +22,7 @@ faq:
   - q: "Is the sea an effective way to cope with a heatwave?"
     a: "Yes, it is the most direct option at Filfila. Water at around 26°C in peak summer stays noticeably cooler than the surrounding air during a heat spike. Repeated short swim sessions help regulate body temperature better than a shaded activity with no access to water."
   - q: "Should planned excursions be cancelled during a heatwave?"
-    a: "Not necessarily, but shifting the timing helps. A trip to Constantine or Annaba, roughly 100 km and 110 km from Skikda respectively, is far more bearable with an early departure before 8am rather than a midday start. For a shorter outing, Skikda's museum or covered souks remain a shaded or air-conditioned alternative available year-round."
+    a: "Not necessarily, but shifting the timing helps. A trip to Constantine or Annaba, roughly 90 km and 85 km from Filfila respectively, is far more bearable with an early departure before 8am rather than a midday start. For a shorter outing, Skikda's museum or covered souks remain a shaded or air-conditioned alternative available year-round."
   - q: "Are the Résidence Oasis apartments air-conditioned?"
     a: "Yes, all 7 apartments include air conditioning at no extra charge. This is a decisive comfort factor during a heat spike, both for midday rest and for nighttime, when temperatures can stay high well after sunset."
   - q: "How to stay properly hydrated during a heatwave in Skikda?"
@@ -94,7 +94,7 @@ faq:
 
 <h2>Excursions and travel during a heat spike</h2>
 
-<p>A heatwave doesn't have to cancel an already-planned excursion, but it does justify adjusting the departure time. For a trip to Constantine, about 100 km from Skikda, or Annaba, about 110 km away, leaving before 8am avoids driving and sightseeing during the hottest part of the day.</p>
+<p>A heatwave doesn't have to cancel an already-planned excursion, but it does justify adjusting the departure time. For a trip to Constantine, about 90 km from Filfila, or Annaba, about 85 km away, leaving before 8am avoids driving and sightseeing during the hottest part of the day.</p>
 
 <h3>Carry water and plan shaded breaks on the road</h3>
 
@@ -146,7 +146,7 @@ faq:
 <p class="p2">Yes. Water at around <strong>26°C in peak summer</strong> stays noticeably cooler than the air during a heat spike. Repeated short swim sessions help regulate body temperature.</p>
 
 <h3 class="p1">Should planned excursions be cancelled during a heatwave?</h3>
-<p class="p2">Not necessarily, but shifting the timing helps. A trip to Constantine (~100 km) or Annaba (~110 km) is far more bearable with a <strong>departure before 8am</strong>. Skikda's museum or covered souks remain available year-round.</p>
+<p class="p2">Not necessarily, but shifting the timing helps. A trip to Constantine (~90 km from Filfila) or Annaba (~85 km) is far more bearable with a <strong>departure before 8am</strong>. Skikda's museum or covered souks remain available year-round.</p>
 
 <h3 class="p1">Are the Résidence Oasis apartments air-conditioned?</h3>
 <p class="p2">Yes, all <strong>7 apartments</strong> include air conditioning at no extra charge. A decisive comfort factor for midday rest during a heat spike.</p>

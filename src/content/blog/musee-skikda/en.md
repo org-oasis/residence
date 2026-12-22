@@ -1,14 +1,14 @@
 ---
 title: "Is there a museum in Skikda?"
 description: "The state of museum offerings in Skikda and practical alternatives for exploring the heritage: Rusicade remains, the historic center and Constantine."
-heroAlt: "Historic center of Skikda, where much of the local heritage reads in the absence of a major museum"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "Is there an actual museum in Skikda?"
     a: "Structured museum offerings remain limited in town, with no major institution comparable to those in Constantine or Algiers. The local heritage mostly reads outdoors, through the ancient Rusicade remains near the port and the architecture of the historic center. Asking locally is the best way to check the current cultural offering."
   - q: "Where can you see Skikda's ancient heritage if not in a museum?"
     a: "The ancient Rusicade remains, including elements of a Roman theater, survive outdoors near today's port. Downtown, with its colonial architecture and streets inherited from the 19th century, rounds out this in-situ reading of the heritage, without going through an enclosed museum route."
   - q: "Do you need to go to Constantine for a proper museum visit from Skikda?"
-    a: "Constantine, about 100 km from Skikda, has a more developed museum offering and remains the most logical destination for a full museum visit during your stay. The trip is generally made by road; if you're combining it with a flight, Constantine's airport is the closest entry point to the Skikda wilaya."
+    a: "Constantine, about 90 km from Filfila, has a more developed museum offering and remains the most logical destination for a full museum visit during your stay. The trip is generally made by road; if you're combining it with a flight, Constantine's airport is the closest entry point to the Skikda wilaya."
   - q: "Is Skikda's ancient heritage showcased in another way?"
     a: "It's mainly showcased through downtown's urban heritage and the remains visible near the port, rather than through a dedicated museum space. This is modest compared to major sites in eastern Algeria such as Djemila or Timgad, but it allows for direct discovery, without an institutional intermediary."
   - q: "How much time should you set aside to explore Skikda's heritage without a dedicated museum?"
@@ -17,7 +17,7 @@ faq:
     a: "The most reliable approach is to ask directly in town, particularly shopkeepers downtown or an independent guide recommended on the spot, since the local cultural offering changes over time. No such information should be treated as fixed from one year to the next."
 ---
 
-<p>Skikda has no major <strong>museum</strong> comparable to those in Constantine or Algiers: structured museum offerings remain limited in town. Local heritage is mostly discovered outdoors, through the ancient Rusicade remains near the port and the architecture of the historic center, about 20 km from Filfila. For a full museum visit, Constantine, about 100 km away, remains the most logical destination.</p>
+<p>Skikda has no major <strong>museum</strong> comparable to those in Constantine or Algiers: structured museum offerings remain limited in town. Local heritage is mostly discovered outdoors, through the ancient Rusicade remains near the port and the architecture of the historic center, about 20 km from Filfila. For a full museum visit, Constantine, about 90 km away, remains the most logical destination.</p>
 
 <p>For a traveler curious about history during a stay at Résidence Oasis, the question deserves an honest answer rather than a list of unverified addresses: is there really a museum worth visiting on site, or should you look elsewhere? This article details the actual state of Skikda's museum offering, practical alternatives for exploring the local heritage, and the fuller options accessible on a day trip from Filfila.</p>
 
@@ -76,7 +76,7 @@ faq:
 
 <h2>Constantine, the closest museum destination</h2>
 
-<p>For anyone set on a full museum visit during their stay, <a href="/en/blog/visiter-constantine-depuis-skikda">Constantine</a>, about 100 km from Skikda, has a more developed cultural and museum offering, in line with its status as a major university and administrative city in eastern Algeria. The trip is generally made by road; for a visitor arriving by air, Constantine's airport (Mohamed Boudiaf) is the closest air entry point to the Skikda wilaya, since Skikda itself has no airport.</p>
+<p>For anyone set on a full museum visit during their stay, <a href="/en/blog/visiter-constantine-depuis-skikda">Constantine</a>, about 90 km from Filfila, has a more developed cultural and museum offering, in line with its status as a major university and administrative city in eastern Algeria. The trip is generally made by road; for a visitor arriving by air, Constantine's airport (Mohamed Boudiaf) is the closest air entry point to the Skikda wilaya, since Skikda itself has no airport.</p>
 
 <table>
   <thead>
@@ -85,7 +85,7 @@ faq:
   <tbody>
     <tr><td>Rusicade remains (port of Skikda)</td><td>~20 km</td><td>Outdoor ancient heritage</td></tr>
     <tr><td>Historic center of Skikda</td><td>~20 km</td><td>Colonial architecture, urban route</td></tr>
-    <tr><td>Constantine's museum offering</td><td>~100 km</td><td>Structured museum, day trip</td></tr>
+    <tr><td>Constantine's museum offering</td><td>~90 km from Filfila</td><td>Structured museum, day trip</td></tr>
   </tbody>
 </table>
 
@@ -115,7 +115,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Skikda has no major structured <strong>museum</strong>, but its heritage is discovered outdoors, through the ancient Rusicade remains near the port and the architecture of the historic center, about 20 km from Filfila. For a full museum visit, Constantine, about 100 km away, remains the most logical option as a day trip. To go deeper into the local heritage, the <a href="/en/blog/sites-archeologiques-skikda">archaeological sites of the wilaya</a> and <a href="/en/blog/patrimoine-skikda">Skikda's heritage side: architecture</a> each cover a complementary part, and <a href="/en/blog">more tips on the blog</a> cover the rest of the trips possible from the residence.</p>
+<p>Skikda has no major structured <strong>museum</strong>, but its heritage is discovered outdoors, through the ancient Rusicade remains near the port and the architecture of the historic center, about 20 km from Filfila. For a full museum visit, Constantine, about 90 km away, remains the most logical option as a day trip. To go deeper into the local heritage, the <a href="/en/blog/sites-archeologiques-skikda">archaeological sites of the wilaya</a> and <a href="/en/blog/patrimoine-skikda">Skikda's heritage side: architecture</a> each cover a complementary part, and <a href="/en/blog">more tips on the blog</a> cover the rest of the trips possible from the residence.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -126,7 +126,7 @@ faq:
 <p class="p2">The <strong>ancient Rusicade remains</strong>, including elements of a Roman theater, survive outdoors near today's port. Downtown, with its colonial architecture, rounds out this in-situ reading.</p>
 
 <h3 class="p1">Do you need to go to Constantine for a proper museum visit from Skikda?</h3>
-<p class="p2"><strong>Constantine</strong>, about 100 km from Skikda, has a more developed museum offering. The city is reached on a day trip, or via Constantine's airport for an air journey.</p>
+<p class="p2"><strong>Constantine</strong>, about 90 km from Filfila, has a more developed museum offering. The city is reached on a day trip, or via Constantine's airport for an air journey.</p>
 
 <h3 class="p1">Is Skikda's ancient heritage showcased in another way?</h3>
 <p class="p2">Mainly through downtown's <strong>urban heritage</strong> and the remains visible near the port, rather than a dedicated museum space. See <a href="/en/blog/patrimoine-skikda">Skikda's heritage side: architecture</a> for details.</p>

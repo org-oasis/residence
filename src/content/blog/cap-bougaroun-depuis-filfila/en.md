@@ -1,14 +1,14 @@
 ---
 title: "How to Reach Cap Bougaroun from Filfila"
-description: "Reaching Cap Bougaroun from Filfila: the coastal route, travel time, what there is to see at the lighthouse and tips for planning the trip."
-heroAlt: "Rugged coastal panorama at Cap Bougaroun, the northernmost point of the Skikda wilaya"
+description: "Reaching Cap Bougaroun from Filfila: the route, travel time, what there is to see at the lighthouse and tips for planning the trip."
+heroAlt: "Aerial view of a water park on the Skikda coast"
 faq:
   - q: "How do you reach Cap Bougaroun from Filfila?"
-    a: "By car, along a winding coastal road that passes through Collo before climbing to the tip of the cape. The trip requires a full day round-trip from Filfila, as the cliffside road in the final kilometres is slower than a standard road despite the stated distance."
+    a: "By car, on a road that runs inland as far as Collo, then becomes narrow and winding up to the tip of the cape: about 105 km and 2 hours each way. The trip requires a full day round-trip from Filfila, as the cliffside road in the final kilometres is slower than a standard road despite the stated distance."
   - q: "How long does it take to reach Cap Bougaroun from Filfila?"
-    a: "Allow a good part of the day for the round trip, as the winding final kilometres noticeably slow the pace compared with a straight road. An early morning start remains essential to enjoy the site without driving back after dark on a cliffside road."
+    a: "Allow about 2 hours of driving each way, so a good part of the day for the round trip, as the winding final kilometres noticeably slow the pace compared with a straight road. An early morning start remains essential to enjoy the site without driving back after dark on a cliffside road."
   - q: "What is there to see at Cap Bougaroun?"
-    a: "The lighthouse at Cap Bougaroun, one of the tallest in Algeria, overlooks the Mediterranean from one of the northernmost points of the Algerian coast. The rugged terrain and cliffs plunging into the sea are the site's main draw, more than any tourist infrastructure."
+    a: "The lighthouse at Cap Bougaroun, whose light stands 91 m above the sea, overlooks the Mediterranean from one of the northernmost points of the Algerian coast. The rugged terrain and cliffs plunging into the sea are the site's main draw, more than any tourist infrastructure."
   - q: "Do you need a 4x4 to reach Cap Bougaroun?"
     a: "A standard vehicle is enough on the main road, but careful driving is needed on the winding final kilometres. A reliable rental car and a full tank before leaving Filfila are the only real precautions to take."
   - q: "Is Cap Bougaroun suitable for a family outing?"
@@ -17,9 +17,9 @@ faq:
     a: "It's theoretically possible since the road to the cape passes through Collo, but it further lengthens an already demanding, winding day. To fully enjoy both without rushing, it's better to devote two separate days of the stay to them."
 ---
 
-<p>Cap Bougaroun is reached from Filfila via a coastal road that passes through Collo before climbing to the northernmost tip of the Algerian coast. The trip requires a full day round-trip: the stated distance matters less than the winding final kilometres, which noticeably slow the pace all the way to the lighthouse.</p>
+<p>Cap Bougaroun is reached from Filfila via an inland road as far as Collo, before climbing to the northernmost tip of the Algerian coast. The trip requires a full day round-trip: the distance, about 105 km, matters less than the winding final kilometres, which noticeably slow the pace all the way to the lighthouse.</p>
 
-<p>For a stay built around the beaches of Filfila, Cap Bougaroun offers one of the most spectacular outings in the Skikda wilaya: a lighthouse among the tallest in Algeria, cliffs plunging into the Mediterranean, and a panorama that breaks from the seaside rhythm of the Jeanne d'Arc neighbourhood. This article covers the route from Filfila, what there is to see on site, the precautions to take, and how to plan the day without rushing.</p>
+<p>For a stay built around the beaches of Filfila, Cap Bougaroun offers one of the most spectacular outings in the Skikda wilaya: a lighthouse whose light stands 91 m above the sea, cliffs plunging into the Mediterranean, and a panorama that breaks from the seaside rhythm of the Jeanne d'Arc neighbourhood. This article covers the route from Filfila, what there is to see on site, the precautions to take, and how to plan the day without rushing.</p>
 
 <h2>Where Cap Bougaroun is located</h2>
 
@@ -27,7 +27,7 @@ faq:
 
 <h3>The drive from Filfila</h3>
 
-<p>From the Jeanne d'Arc neighbourhood in Filfila, the road first follows the coastline toward Collo before turning off onto a narrower, winding road leading to the tip of the cape. This final stretch, along the cliffside, calls for attentive driving and noticeably slows the pace compared with a trip on a standard road, even over a seemingly modest distance.</p>
+<p>From the Jeanne d'Arc neighbourhood in Filfila, the road first runs inland, through Tamalous, as far as Collo, before turning off onto a narrower, winding road leading to the tip of the cape. This final stretch, along the cliffside, calls for attentive driving and noticeably slows the pace compared with a trip on a standard road, even over a seemingly modest distance.</p>
 
 <h3>Own car, rental or taxi?</h3>
 
@@ -37,9 +37,9 @@ faq:
 
 <p>The site is visited above all for its panorama and lighthouse, in a preserved natural setting quite different from the wilaya's busiest seaside areas.</p>
 
-<h3>The lighthouse, among the tallest in Algeria</h3>
+<h3>The lighthouse, 91 m above the sea</h3>
 
-<p>The Cap Bougaroun lighthouse stands at the tip of the cape and ranks among the tallest on the Algerian coast. Its position atop steep cliffs offers an open view over the Mediterranean that alone justifies the detour for lovers of coastal scenery.</p>
+<p>The Cap Bougaroun lighthouse stands at the tip of the cape: its tower is only about ten metres high, but its light is 91 m above the sea. Its position atop steep cliffs offers an open view over the Mediterranean that alone justifies the detour for lovers of coastal scenery.</p>
 
 <h3>Cliffs and a Mediterranean panorama</h3>
 
@@ -57,7 +57,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Atmosphere</td><td>Wild panorama, lighthouse</td><td>Fishing village</td><td>Developed seaside</td></tr>
-    <tr><td>Route</td><td>Winding on the final km</td><td>Cliffside, over an hour</td><td>On site / ~30 min for Stora</td></tr>
+    <tr><td>Route</td><td>Winding on the final km</td><td>Inland, ~1 h 35</td><td>On site / ~30 min for Stora</td></tr>
     <tr><td>Recommended duration</td><td>Full day</td><td>Full day</td><td>Half-day to on site</td></tr>
     <tr><td>Best for</td><td>Hikers, photographers</td><td>Coastal excursion</td><td>Daily seaside stay</td></tr>
     <tr><td>Public transport</td><td>No regular line</td><td>No regular direct line</td><td>Taxis common</td></tr>
@@ -98,7 +98,7 @@ faq:
 
 <p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early start toward Cap Bougaroun benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or precautions to take depending on the season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
-<p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the coastal road to Cap Bougaroun.</p>
+<p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the road to Cap Bougaroun.</p>
 
 <h2>Common mistakes to avoid</h2>
 
@@ -117,13 +117,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How do you reach Cap Bougaroun from Filfila?</h3>
-<p class="p2">By car, along a winding coastal road that passes through <strong>Collo</strong> before reaching the tip of the cape. The trip requires a <strong>full day</strong> round-trip from Filfila.</p>
+<p class="p2">By car, inland as far as <strong>Collo</strong>, then on a narrow, winding road to the tip of the cape: about 105 km and 2 hours each way. The trip requires a <strong>full day</strong> round-trip from Filfila.</p>
 
 <h3 class="p1">How long does it take to reach Cap Bougaroun from Filfila?</h3>
-<p class="p2">Allow a <strong>good part of the day</strong> for the round trip, as the winding final kilometres noticeably slow the pace. See also the <a href="/en/blog/excursion-une-journee-skikda">other day trips from Skikda</a>.</p>
+<p class="p2">Allow about 2 hours of driving each way, so a <strong>good part of the day</strong> for the round trip, as the winding final kilometres noticeably slow the pace. See also the <a href="/en/blog/excursion-une-journee-skikda">other day trips from Skikda</a>.</p>
 
 <h3 class="p1">What is there to see at Cap Bougaroun?</h3>
-<p class="p2">The <strong>lighthouse</strong>, among the tallest in Algeria, overlooks the Mediterranean from one of the northernmost points of the Algerian coast, amid cliffs and rugged terrain.</p>
+<p class="p2">The <strong>lighthouse</strong>, whose light stands 91 m above the sea, overlooks the Mediterranean from one of the northernmost points of the Algerian coast, amid cliffs and rugged terrain.</p>
 
 <h3 class="p1">Do you need a 4x4 to reach Cap Bougaroun?</h3>
 <p class="p2">A standard vehicle is enough, but <strong>careful driving</strong> is needed on the winding final kilometres. A full tank of fuel before leaving Filfila is recommended.</p>

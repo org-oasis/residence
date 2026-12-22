@@ -1,7 +1,7 @@
 ---
 title: "What Traditional Music Can You Hear in Skikda?"
 description: "Chaâbi, Constantinois music and local celebrations: the traditional music to hear in Skikda, where it's really played and how to approach it."
-heroAlt: "Neighbourhood atmosphere and local life in Filfila, where traditional music is sometimes heard during family celebrations, Skikda region"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "What traditional music can you hear in Skikda?"
     a: "Chaâbi and so-called Constantinois music (close to the malouf of eastern Algeria) dominate the region's family celebrations, weddings above all. This repertoire, played on the oud, viola, derbouka and tar, is passed on mainly at private ceremonies rather than in dedicated concert halls, making it a living but discreet musical culture for a passing visitor."
@@ -88,7 +88,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, leaving time to organize one or more cultural outings alongside the main beach stay. The <a href="/en/contact">contact page and directions</a> centralizes every available channel for any question before departure.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, leaving time to organize one or more cultural outings alongside the main beach stay. The <a href="/en/contact">contact page and directions</a> centralizes every available channel for any question before departure.</p>
 
 <h2>Conclusion</h2>
 

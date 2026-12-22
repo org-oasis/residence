@@ -12,7 +12,7 @@ keywords:
   - où loger près de la plage skikda
   - résidence oasis filfila
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Résidence meublée à 700 mètres de la mer à Filfila, quartier Jeanne d'Arc, Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle est la résidence la plus proche de la mer à Skikda ?"
@@ -140,4 +140,3 @@ faq:
 
 <h3 class="p1">Faut-il réserver longtemps à l'avance pour une résidence bord de mer à Skikda ?</h3>
 <p class="p2">Oui, en particulier pour <strong>juillet et août</strong> où les résidences les mieux placées se remplissent 4 à 6 semaines avant la période. Le reste de l'année, une à deux semaines de délai suffisent généralement. Contact via la <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
-</content>

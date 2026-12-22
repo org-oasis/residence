@@ -1,7 +1,7 @@
 ---
 title: "Can You Cycle Around Filfila and Stora?"
 description: "Cycling around Filfila and Stora, Skikda province: coastal route, terrain profile, safety and the best season for a bike ride from the residence."
-heroAlt: "Coastal road between Filfila and Stora, suited to a bike ride near Skikda"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Can you cycle around Filfila and Stora?"
     a: "Yes. The coastal road linking Filfila to Stora harbour, covered in about 30 minutes by car, suits a bike ride for a cyclist comfortable on hilly roads. The wooded Filfila massif adds more technical trails suited to mountain biking, just minutes from the residence."
@@ -12,7 +12,7 @@ faq:
   - q: "What's the best time of year to cycle in Skikda?"
     a: "Spring and autumn offer the most comfortable conditions, with moderate temperatures and less tourist traffic than July-August. The bathing season runs June to November, but bike rides stay more pleasant outside the hottest midday hours in the height of summer."
   - q: "Is the Filfila massif suited to mountain biking?"
-    a: "Yes, its forest trails offer a rougher profile than the coastal road, suited to a mountain bike rather than a road bike. The terrain alternates short climbs and more technical sections, best explored in late morning or late afternoon to avoid the heat."
+    a: "Yes, outside the fire season. Its forest trails offer a rougher profile than the coastal road, suited to a mountain bike rather than a road bike. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts)."
   - q: "Can you combine cycling and the beach in the same day at Filfila?"
     a: "Easily. Résidence Oasis sits 700 m from the sea, letting you head out early for a ride then enjoy the beach in the afternoon once the heat sets in. It's a common arrangement for active travellers staying in Filfila for several days."
 ---
@@ -39,11 +39,11 @@ faq:
 
 <h3>The coastal road to Stora</h3>
 
-<p>The Filfila-Stora route remains the most obvious itinerary for a bike ride from the Jeanne d'Arc district. It broadly follows the same axis used by car or taxi, covered in about 20 minutes by motor vehicle, so longer by bike depending on pace and stops. Arriving at Stora harbour, with its fishing boats and restaurants, makes a natural reward halfway through or at the end of the ride.</p>
+<p>The Filfila-Stora route remains the most obvious itinerary for a bike ride from the Jeanne d'Arc district. It broadly follows the same axis used by car or taxi, covered in about 30 minutes by motor vehicle, so longer by bike depending on pace and stops. Arriving at Stora harbour, with its fishing boats and restaurants, makes a natural reward halfway through or at the end of the ride.</p>
 
 <h3>The trails of the Filfila massif</h3>
 
-<p>For cyclists after a more varied terrain, the wooded Filfila massif, detailed in the article on <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a>, offers forest trails partly rideable by mountain bike. The terrain there is more technical than on the coastal road, with woodland sections that call for solid off-road bike handling.</p>
+<p>For cyclists after a more varied terrain, the wooded Filfila massif, detailed in the article on <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a>, offers forest trails partly rideable by mountain bike. The terrain there is more technical than on the coastal road, with woodland sections that call for solid off-road bike handling. These trails are not open all year round. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts).</p>
 
 <h2>Road bike or mountain bike: what to choose around Skikda</h2>
 
@@ -55,7 +55,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Filfila-Stora coastal road</td><td>Road or hybrid bike</td><td>Intermediate</td></tr>
-    <tr><td>Filfila massif trails</td><td>Mountain bike</td><td>Advanced</td></tr>
+    <tr><td>Filfila massif trails (outside the fire season)</td><td>Mountain bike</td><td>Advanced</td></tr>
     <tr><td>Jeanne d'Arc district streets</td><td>Any bike type</td><td>Beginner</td></tr>
     <tr><td>Route toward Skikda town centre</td><td>Road bike</td><td>Intermediate, mind the traffic</td></tr>
   </tbody>
@@ -82,7 +82,7 @@ faq:
 
 <h2>When to cycle in Skikda: the best time of year</h2>
 
-<p>The bathing season runs from June to November in Skikda, but it doesn't necessarily match the best conditions for cycling. The height of summer, in July and August, brings heat that limits bike rides to the morning hours. Spring and early autumn, with milder temperatures, offer superior comfort for extended sporty activity, while still falling within the period when the sea remains pleasant for a swim after the effort.</p>
+<p>The bathing season runs from June to November in Skikda, but it doesn't necessarily match the best conditions for cycling. The height of summer, in July and August, brings heat that limits bike rides to the morning hours. Spring and early autumn, with milder temperatures, offer superior comfort for extended sporty activity, with a sea that is still pleasant in September and October. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h2>Combining cycling with other activities around Filfila</h2>
 
@@ -114,7 +114,7 @@ faq:
 
 <h3>Booking and rates</h3>
 
-<p>Rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio, with a full grid varying by format and season. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, a useful benefit for an active stay combining several bike rides, hikes and beach relaxation.</p>
+<p>Rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio, with a full grid varying by format and season. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, a useful benefit for an active stay combining several bike rides, hikes and beach relaxation.</p>
 
 <h2>Conclusion</h2>
 
@@ -135,7 +135,7 @@ faq:
 <p class="p2">Spring and autumn offer the most comfortable conditions. The <strong>bathing season</strong> runs June to November, but bike rides stay more pleasant outside the hottest midday hours in the height of summer.</p>
 
 <h3 class="p1">Is the Filfila massif suited to mountain biking?</h3>
-<p class="p2">Yes, its forest trails offer a rougher profile than the coastal road, suited to a <strong>mountain bike</strong> rather than a road bike. See <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a> for trail details.</p>
+<p class="p2">Yes, outside the fire season: in 2026, forests were closed to the public from 1 May to the end of October. The profile is rougher than on the coastal road, suited to a <strong>mountain bike</strong> rather than a road bike. See <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a> for trail details.</p>
 
 <h3 class="p1">Can you combine cycling and the beach in the same day at Filfila?</h3>
 <p class="p2">Easily. Résidence Oasis sits <strong>700 m from the sea</strong>, letting you head out for a ride early then enjoy the beach in the afternoon. See the <a href="/en/apartments">available studios and F2/F3 units</a> to plan the stay.</p>

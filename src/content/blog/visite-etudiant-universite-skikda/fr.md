@@ -2,7 +2,7 @@
 title: "Visiter un étudiant à Skikda : où loger ?"
 description: "Parents en visite à l'université de Skikda : pourquoi loger à 20 km du campus, à Filfila en bord de mer, plutôt qu'en ville, et comment organiser le séjour."
 datePublished: "2026-10-14"
-dateModified: "2026-10-14"
+dateModified: "2026-12-22"
 cluster: "où loger"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - université 20 août 1955 skikda
   - appartement famille étudiant skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Vue de la côte de Filfila, à 20 km de l'université de Skikda, pour l'hébergement des familles en visite"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où loger pour visiter un étudiant à l'université de Skikda ?"
@@ -43,7 +43,7 @@ faq:
 
 <h3>Un cadre plus reposant après la route</h3>
 
-<p>Pour des proches venus de loin, parfois après plusieurs heures de route depuis Constantine ou Annaba, arriver dans un appartement en bord de mer plutôt que dans une chambre d'hôtel standard change sensiblement la récupération après le trajet. La proximité de la mer, à 700 m de la résidence, permet de décompresser entre deux visites au campus, en particulier lors d'un séjour qui s'étire sur plusieurs jours.</p>
+<p>Pour des proches venus de loin, parfois après plus d'une heure de route depuis Constantine ou Annaba, arriver dans un appartement en bord de mer plutôt que dans une chambre d'hôtel standard change sensiblement la récupération après le trajet. La proximité de la mer, à 700 m de la résidence, permet de décompresser entre deux visites au campus, en particulier lors d'un séjour qui s'étire sur plusieurs jours.</p>
 
 <h2>Quel appartement choisir selon le motif de la visite</h2>
 
@@ -83,7 +83,7 @@ faq:
 
 <h2>Loger en ville ou en bord de mer : comment choisir</h2>
 
-<p>La question se résume souvent à l'équilibre entre proximité immédiate du campus et qualité du cadre de séjour. Un hébergement en centre-ville réduit le trajet quotidien au minimum, ce qui convient à une visite très courte avec peu de temps libre. Un hébergement à Filfila ajoute environ 20 minutes de trajet, mais apporte en échange la mer, le calme et souvent un meilleur rapport qualité-prix.</p>
+<p>La question se résume souvent à l'équilibre entre proximité immédiate du campus et qualité du cadre de séjour. Un hébergement en centre-ville réduit le trajet quotidien au minimum, ce qui convient à une visite très courte avec peu de temps libre. Un hébergement à Filfila ajoute environ 25 minutes de trajet, mais apporte en échange la mer, le calme et souvent un meilleur rapport qualité-prix.</p>
 
 <p>Pour les familles qui viennent de l'étranger ou d'une autre wilaya et combinent la visite à l'étudiant avec un moment de repos, Filfila reste généralement le choix le plus satisfaisant. Pour une visite strictement utilitaire, limitée à une journée sans nuitée, le centre-ville peut rester pertinent, mais ce cas reste minoritaire par rapport aux séjours de plusieurs jours observés autour de ce type de visite.</p>
 
@@ -124,7 +124,7 @@ faq:
 <p class="p2">Oui, aucune durée minimale n'est imposée. Un court séjour de deux ou trois nuits se réserve exactement comme un séjour de vacances classique, par WhatsApp et un acompte d'une nuit.</p>
 
 <h3 class="p1">Est-il plus simple de loger en ville ou en bord de mer près de Filfila ?</h3>
-<p class="p2">Cela dépend de l'objectif du séjour : la ville rapproche du campus au quotidien, tandis que <a href="/fr/blog/residence-proche-plage-skikda">Filfila en bord de mer</a> ajoute environ 20 minutes de trajet pour un cadre plus reposant et des tarifs souvent plus doux.</p>
+<p class="p2">Cela dépend de l'objectif du séjour : la ville rapproche du campus au quotidien, tandis que <a href="/fr/blog/residence-proche-plage-skikda">Filfila en bord de mer</a> ajoute environ 25 minutes de trajet pour un cadre plus reposant et des tarifs souvent plus doux.</p>
 
 <h3 class="p1">Comment réserver un séjour pour accompagner un étudiant à Skikda ?</h3>
 <p class="p2">Par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, en indiquant les dates et le nombre de personnes. Un acompte d'une nuit par virement CCP confirme le séjour, <strong>aucune caution</strong> n'étant demandée.</p>

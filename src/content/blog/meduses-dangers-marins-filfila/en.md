@@ -12,7 +12,7 @@ keywords:
   - jellyfish sting what to do
   - safe swimming filfila
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Clear water and coastal rocks typical of the Filfila swimming area near Skikda"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Are there jellyfish at Filfila?"
@@ -97,7 +97,7 @@ faq:
 <p>None of these precautions require special equipment or complex preparation; they mostly rely on common sense and reasonable vigilance, without turning swimming into a source of constant worry.</p>
 
 <ul>
-  <li>Favor supervised beaches during the swimming season, June to November</li>
+  <li>Choose a supervised beach, during rescue post hours (in 2023, from 17 June to 30 September, 9 am to 7 pm)</li>
   <li>Watch the water for a moment before entering, especially in late summer</li>
   <li>Bring lightweight water shoes for outings on rocky stretches</li>
   <li>Keep vinegar or a basic first-aid kit in the beach bag</li>
@@ -122,7 +122,7 @@ faq:
 
 <h3>Booking and practical arrangements</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights onward, leaving plenty of time to fully enjoy the sea over a week-long stay without these marine precautions weighing on the daily organization.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights onward, leaving plenty of time to fully enjoy the sea over a week-long stay without these marine precautions weighing on the daily organization.</p>
 
 <h2>Conclusion</h2>
 

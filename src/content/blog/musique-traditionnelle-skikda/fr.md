@@ -12,7 +12,7 @@ keywords:
   - fêtes locales skikda
   - culture musicale algérie
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Ambiance de quartier et vie locale à Filfila, où se perçoit parfois la musique traditionnelle lors des fêtes familiales, wilaya de Skikda"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle musique traditionnelle écouter à Skikda ?"

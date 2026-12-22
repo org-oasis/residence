@@ -1,7 +1,7 @@
 ---
 title: "Are there archaeological sites to visit in Skikda?"
 description: "Rusicade, a Roman theater and ancient remains across the Skikda wilaya: what's left to see, where to find it, and how to plan the visit."
-heroAlt: "Coastline and hinterland of the Skikda wilaya, home to the ancient Rusicade remains"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Are there really archaeological sites in Skikda?"
     a: "Yes. Skikda sits on the site of ancient Rusicade, a Punic trading post that became a port under the Roman Empire. Remains from that period, including elements of a Roman theater, survive near today's port. This ancient heritage gets less attention than the beaches, but it is real and reachable alongside a trip into town."

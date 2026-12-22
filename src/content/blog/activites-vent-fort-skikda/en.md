@@ -1,10 +1,10 @@
 ---
 title: "What to Do in Skikda When the Wind Picks Up?"
 description: "Strong wind in Skikda: water activities on hold, sheltered sites to prioritise, and how to plan a day without depending on the beach."
-heroAlt: "Choppy sea and windy sky along the Filfila coastline, Skikda province"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "What to do in Skikda when the wind picks up?"
-    a: "Several options don't depend on a calm sea: the Skikda museum, the historic mosques and the souks downtown for a cultural outing, or a hike through Filfila forest, better sheltered from the wind than the coastline. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road, making it easy to switch to these alternatives as soon as the sea picks up."
+    a: "Several options don't depend on a calm sea: the Skikda museum, the historic mosques and the souks downtown for a cultural outing, or, outside the fire season, a hike through Filfila forest, better sheltered from the wind than the coastline. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road, making it easy to switch to these alternatives as soon as the sea picks up."
   - q: "Does wind stop you from swimming in Skikda?"
     a: "Not systematically, but strong wind stirs up the sea and can make swimming uncomfortable or inadvisable on the more exposed beaches. Filfila's sheltered beaches generally stay more usable than a beach fully open to the open sea. Either way, it's better to check the actual state of the sea than to rely on the previous day's forecast."
   - q: "Are boat excursions cancelled in strong wind?"
@@ -14,10 +14,10 @@ faq:
   - q: "Is diving possible on a windy day?"
     a: "Underwater visibility drops noticeably when wind stirs up the sea and resuspends sand and coastal sediment. Most diving centres postpone outings in these conditions, both for divers' safety and for the quality of the dive. A one- or two-day delay is usually enough to find a workable sea again."
   - q: "Does a windy day ruin a stay in Filfila?"
-    a: "No, especially on a stay of several days. A windy day is easily offset by a cultural outing to Skikda, a hike through the forest sheltered from the wind, or simply a break at the equipped apartment before resuming beach activities once the sea settles, which usually happens within a day or two."
+    a: "No, especially on a stay of several days. A windy day is easily offset by a cultural outing to Skikda, a hike through the forest outside the fire season, or simply a break at the equipped apartment before resuming beach activities once the sea settles, which usually happens within a day or two."
 ---
 
-<p>A <strong>windy day in Skikda</strong> doesn't ruin a holiday, but it does change the plan for anything that depends on a calm sea. Swimming on the more exposed beaches, boat excursions from Stora, diving or water sports can be put on hold as a precaution, while the Skikda museum, the downtown mosques or a hike through Filfila forest remain workable. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road, plenty of time to organise an alternative while the wind settles.</p>
+<p>A <strong>windy day in Skikda</strong> doesn't ruin a holiday, but it does change the plan for anything that depends on a calm sea. Swimming on the more exposed beaches, boat excursions from Stora, diving or water sports can be put on hold as a precaution, while the Skikda museum, the downtown mosques or, outside the fire season, a hike through Filfila forest remain workable. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road, plenty of time to organise an alternative while the wind settles.</p>
 
 <p>For a traveller planning a beach stay in Filfila, the question mostly comes up outside the height of summer: what to do if the sea picks up for two or three days of the stay? This article details the activities affected by wind, the ones that stay workable without depending on the sea, and the best way to organise the day from Résidence Oasis.</p>
 
@@ -58,7 +58,7 @@ faq:
 
 <h2>Hiking and nature: what still works despite the wind</h2>
 
-<p>Filfila forest, covering part of the massif behind the coast, offers a natural alternative well sheltered from the sea wind thanks to its tree cover. A hike through the forest stays workable even when the coastline turns uncomfortable, with an atmosphere very different from a seafront stroll. It's a good option to keep in mind to turn a windy day into a successful nature outing instead.</p>
+<p>Filfila forest, covering part of the massif behind the coast, offers a natural alternative well sheltered from the sea wind thanks to its tree cover. A hike through the forest stays workable even when the coastline turns uncomfortable, with an atmosphere very different from a seafront stroll. It's a good option to keep in mind to turn a windy day into a successful nature outing instead, but not all year round. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts).</p>
 
 <h2>Beach flags and safety instructions</h2>
 
@@ -75,8 +75,8 @@ faq:
   <tbody>
     <tr><td>Swimming, exposed beach</td><td>High</td><td>Sheltered Filfila beach or postpone</td></tr>
     <tr><td>Boat excursion</td><td>High</td><td>Postpone by a day or two</td></tr>
-    <tr><td>Diving</td><td>High (visibility)</td><td>Postpone, nature outing in the forest</td></tr>
-    <tr><td>Hike in Filfila forest</td><td>Low</td><td>Workable almost always</td></tr>
+    <tr><td>Diving</td><td>High (visibility)</td><td>Postpone, museum visit</td></tr>
+    <tr><td>Hike in Filfila forest</td><td>Low</td><td>Outside the fire season only</td></tr>
     <tr><td>Museum, mosques, souks</td><td>None</td><td>Workable year-round</td></tr>
     <tr><td>Restaurant, sheltered café</td><td>Low</td><td>Choose an indoor room</td></tr>
   </tbody>
@@ -88,11 +88,11 @@ faq:
 
 <h2>Organising the day from Filfila</h2>
 
-<p>From Résidence Oasis, reaching downtown Skikda takes about 25 to 30 minutes by car or taxi, leaving a good margin to improvise an outing as soon as strong wind is forecast. Filfila forest, just a few minutes from the residence, remains the quickest alternative to organise without depending on a trip downtown.</p>
+<p>From Résidence Oasis, reaching downtown Skikda takes about 25 to 30 minutes by car or taxi, leaving a good margin to improvise an outing as soon as strong wind is forecast. Outside the fire season, Filfila forest, just a few minutes from the residence, remains the quickest alternative to organise without depending on a trip downtown.</p>
 
 <h3>A windy day doesn't always come with advance warning</h3>
 
-<p>A spell of strong wind sometimes sets in within a few hours, which limits the point of planning everything several days ahead. It's better to keep two or three reliable options in mind (culture downtown, a forest hike, a leisurely restaurant break) and decide on the morning itself based on actual sea conditions, rather than locking in a rigid programme.</p>
+<p>A spell of strong wind sometimes sets in within a few hours, which limits the point of planning everything several days ahead. It's better to keep two or three reliable options in mind (culture downtown, a forest hike outside the fire season, a leisurely restaurant break) and decide on the morning itself based on actual sea conditions, rather than locking in a rigid programme.</p>
 
 <h2>Where to stay to adapt easily to marine weather</h2>
 
@@ -100,12 +100,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>windy day in Skikda</strong> mostly puts water activities on hold: swimming on exposed beaches, boat excursions, diving. The regional museum, the downtown mosques and souks, and a hike through Filfila forest all remain workable without depending on the sea, each reachable in 25 to 30 minutes from Filfila. Over a stay of several days, one or two unsettled days are easily made up once calm returns. To plan other outings to combine depending on the weather, <a href="/en/blog">more tips on the blog</a> cover activities, food and the heritage of the province.</p>
+<p>A <strong>windy day in Skikda</strong> mostly puts water activities on hold: swimming on exposed beaches, boat excursions, diving. The regional museum, the downtown mosques and souks, and, outside the fire season, Filfila forest all remain workable without depending on the sea, each reachable in 25 to 30 minutes from Filfila. Over a stay of several days, one or two unsettled days are easily made up once calm returns. To plan other outings to combine depending on the weather, <a href="/en/blog">more tips on the blog</a> cover activities, food and the heritage of the province.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What to do in Skikda when the wind picks up?</h3>
-<p class="p2">Several options don't depend on a calm sea: the <strong>Skikda museum</strong>, the historic mosques and the souks downtown for a cultural outing, or a hike through Filfila forest, better sheltered from the wind than the coastline. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road.</p>
+<p class="p2">Several options don't depend on a calm sea: the <strong>Skikda museum</strong>, the historic mosques and the souks downtown for a cultural outing, or, outside the fire season, a hike through Filfila forest, better sheltered from the wind than the coastline. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road.</p>
 
 <h3 class="p1">Does wind stop you from swimming in Skikda?</h3>
 <p class="p2">Not systematically, but strong wind stirs up the sea and can make swimming uncomfortable or inadvisable on the more exposed beaches. <strong>Filfila's sheltered beaches</strong> generally stay more usable than a beach fully open to the open sea.</p>
@@ -120,4 +120,4 @@ faq:
 <p class="p2">Underwater visibility drops noticeably when wind stirs up the sea. Most <strong>diving centres</strong> postpone outings in these conditions, both for divers' safety and for the quality of the dive.</p>
 
 <h3 class="p1">Does a windy day ruin a stay in Filfila?</h3>
-<p class="p2">No, especially on a stay of several days. A windy day is easily offset by a cultural outing to Skikda, a hike through the forest, or a break at the equipped apartment before resuming beach activities once the sea settles.</p>
+<p class="p2">No, especially on a stay of several days. A windy day is easily offset by a cultural outing to Skikda, a hike through the forest outside the fire season, or a break at the equipped apartment before resuming beach activities once the sea settles.</p>

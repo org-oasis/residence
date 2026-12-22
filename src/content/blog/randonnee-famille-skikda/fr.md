@@ -2,7 +2,7 @@
 title: "Quelles randonnées faire en famille près de Skikda ?"
 description: "Randonnées en famille autour de Skikda : sentiers adaptés aux enfants, meilleure saison, matériel à prévoir et comparatif des parcours de Filfila et Stora."
 datePublished: "2026-08-30"
-dateModified: "2026-08-30"
+dateModified: "2026-12-22"
 cluster: "famille"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - randonnée stora carrière famille
   - activité nature famille skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Famille en randonnée sur un sentier côtier près de Filfila, wilaya de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles randonnées conviennent aux familles avec enfants autour de Skikda ?"
@@ -24,7 +24,7 @@ faq:
   - q: "Quel équipement prévoir pour une randonnée en famille à Skikda ?"
     a: "Des chaussures fermées à semelle antidérapante pour chaque membre de la famille, de l'eau en quantité suffisante, une protection solaire, quelques en-cas et, pour les plus petits, un porte-bébé plutôt qu'une poussette sur les portions les plus irrégulières. Un téléphone chargé pour prévenir la réception en cas de besoin reste une précaution simple."
   - q: "Quelle est la meilleure saison pour randonner en famille à Skikda ?"
-    a: "Le printemps et l'automne offrent les conditions les plus confortables pour marcher avec des enfants, grâce à des températures modérées. En été, pendant la saison de baignade qui s'étend de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée pour éviter la chaleur, puis profiter de la plage aux heures les plus chaudes."
+    a: "Le printemps et l'automne offrent les conditions les plus confortables pour marcher avec des enfants, grâce à des températures modérées. En été, pendant la saison de baignade qui s'étend de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée pour éviter la chaleur, puis profiter de la plage aux heures les plus chaudes. Les pistes en forêt, elles, sont fermées au public pendant la saison des incendies."
   - q: "Peut-on combiner randonnée et plage le même jour en famille ?"
     a: "Oui, c'est même la formule la plus courante et la mieux adaptée aux enfants. Une marche courte en matinée, avant que la chaleur ne monte, suivie d'un retour à la plage l'après-midi, permet de varier le programme sans épuiser les plus jeunes ni sacrifier la journée de baignade."
 ---
@@ -55,7 +55,7 @@ faq:
 
 <h3>Ce qui convient aux familles</h3>
 
-<p>Les sentiers côtiers les plus proches du littoral, avec un dénivelé limité, conviennent bien à une sortie familiale courte d'une trentaine de minutes à une heure. Les pistes plus longues en forêt demandent davantage d'endurance et se prêtent mieux à des enfants plus grands ou déjà habitués à la marche.</p>
+<p>Les sentiers côtiers les plus proches du littoral, avec un dénivelé limité, conviennent bien à une sortie familiale courte d'une trentaine de minutes à une heure. Les pistes plus longues en forêt demandent davantage d'endurance et se prêtent mieux à des enfants plus grands ou déjà habitués à la marche. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts.</p>
 
 <h3>Poussette, porte-bébé ou marche autonome ?</h3>
 
@@ -72,7 +72,7 @@ faq:
     <tr><td>Terrain</td><td>Roche, sentier étroit en falaise</td><td>Côtier ou forestier selon le tracé</td></tr>
     <tr><td>Âge conseillé</td><td>À partir de 6-7 ans environ</td><td>Dès la petite enfance sur les tronçons courts</td></tr>
     <tr><td>Poussette</td><td>Non recommandée</td><td>Possible sur certaines portions courtes</td></tr>
-    <tr><td>Distance depuis Filfila</td><td>~20 minutes en voiture</td><td>Quelques minutes à pied ou en voiture</td></tr>
+    <tr><td>Distance depuis Filfila</td><td>~30 minutes en voiture</td><td>Quelques minutes à pied ou en voiture</td></tr>
     <tr><td>Combinable avec la plage</td><td>Oui, avec la Grande Plage de Stora</td><td>Oui, avec la plage Larbi Ben M'hidi</td></tr>
   </tbody>
 </table>
@@ -90,7 +90,7 @@ faq:
 
 <h2>Meilleure saison pour randonner en famille à Skikda</h2>
 
-<p>Le printemps et l'automne offrent les températures les plus confortables pour marcher avec des enfants, sans la chaleur qui peut vite épuiser les plus jeunes en plein été. Pendant la <strong>saison de baignade</strong>, qui s'étend de juin à novembre, mieux vaut réserver la randonnée au début de matinée ou à la fin d'après-midi, puis profiter de la plage aux heures les plus chaudes de la journée, un rythme qui convient particulièrement bien aux enfants en bas âge.</p>
+<p>Le printemps et l'automne offrent les températures les plus confortables pour marcher avec des enfants, sans la chaleur qui peut vite épuiser les plus jeunes en plein été. Pendant la <strong>saison de baignade</strong>, qui s'étend de juin à novembre, mieux vaut réserver la randonnée au début de matinée ou à la fin d'après-midi, puis profiter de la plage aux heures les plus chaudes de la journée, un rythme qui convient particulièrement bien aux enfants en bas âge. Les pistes en forêt, elles, sont fermées au public pendant la saison des incendies.</p>
 
 <h2>Combiner randonnée et plage le même jour</h2>
 
@@ -135,7 +135,7 @@ faq:
 <p class="p2">Des <strong>chaussures fermées</strong> pour chaque membre de la famille, de l'eau en quantité suffisante, une protection solaire, quelques en-cas et un porte-bébé plutôt qu'une poussette sur les portions irrégulières.</p>
 
 <h3 class="p1">Quelle est la meilleure saison pour randonner en famille à Skikda ?</h3>
-<p class="p2">Le <strong>printemps et l'automne</strong> offrent les conditions les plus confortables. En été, pendant la saison de baignade de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée puis profiter de la plage aux heures chaudes.</p>
+<p class="p2">Le <strong>printemps et l'automne</strong> offrent les conditions les plus confortables. En été, pendant la saison de baignade de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée puis profiter de la plage aux heures chaudes. Les pistes en forêt, elles, sont fermées au public pendant la saison des incendies.</p>
 
 <h3 class="p1">Peut-on combiner randonnée et plage le même jour en famille ?</h3>
 <p class="p2">Oui, c'est la formule la plus courante : une marche courte en matinée suivie d'un retour à la <strong>plage l'après-midi</strong>. Voir le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> pour les familles nombreuses.</p>

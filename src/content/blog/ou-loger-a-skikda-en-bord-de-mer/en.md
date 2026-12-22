@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay in Skikda by the Sea? Complete 2026 Guide"
 description: "Choosing your beachfront accommodation in Skikda: zones, apartment types, equipment, prices and mistakes to avoid before you book."
-heroAlt: "View of the Mediterranean coast near Oasis Residence in Filfila, Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Which area of Skikda should I choose for a beachfront stay?"
     a: "The Filfila coast is the most popular zone for a beachfront stay in Skikda: walkable beaches, quiet residential setting, immediate proximity to the Rusica Park and Marina d'Or tourist complexes. The city centre suits travellers seeking urban life, while Stora attracts fans of coves and fresh fish."

@@ -12,7 +12,7 @@ keywords:
   - downtown skikda shopping
   - skikda crafts
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Lively shopping street in downtown Skikda, colonial-era facades and boutiques"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you go shopping in Skikda?"
@@ -20,7 +20,7 @@ faq:
   - q: "What's the difference between shopping and Skikda's traditional souks?"
     a: "Shopping in the sense of boutiques and clothing stores is concentrated on specific downtown streets, while traditional souks and markets are more focused on food (fruit, vegetables, spices). Both are found within the same downtown area and can easily be combined into a single half-day outing."
   - q: "Can you go shopping directly in Filfila?"
-    a: "Filfila offers local shops that are sufficient for everyday purchases (groceries, basic necessities), but no real range of textile or craft boutiques. For more complete shopping, you need to head to downtown Skikda, about twenty minutes by road."
+    a: "Filfila offers local shops that are sufficient for everyday purchases (groceries, basic necessities), but no real range of textile or craft boutiques. For more complete shopping, you need to head to downtown Skikda, about 25 minutes by road."
   - q: "What's the best time to go shopping in Skikda?"
     a: "Morning and early afternoon remain the most practical times, before the peak summer heat. Heading out early also lets you combine shopping with a heritage visit before returning to the beach in Filfila later in the day."
   - q: "Can you pay by card in Skikda's shops?"
@@ -77,7 +77,7 @@ faq:
 
 <h2>How to get downtown from Filfila</h2>
 
-<p>From the Jeanne d'Arc district in Filfila, downtown Skikda is reached by car or taxi in about twenty minutes, on a road that follows part of the coastline. Once parked on the edge of downtown, most of the shopping streets are easily covered on foot, avoiding the need to drive between each boutique.</p>
+<p>From the Jeanne d'Arc district in Filfila, downtown Skikda is reached by car or taxi in about 25 minutes, on a road that follows part of the coastline. Once parked on the edge of downtown, most of the shopping streets are easily covered on foot, avoiding the need to drive between each boutique.</p>
 
 <h3>Combining shopping and heritage in a half-day</h3>
 
@@ -112,7 +112,7 @@ faq:
 
 <p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from downtown Skikda, a practical starting point for a half-day shopping trip without giving up the rest of the beach holiday. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> gives an overview of the setting, between beach and cultural outings.</p>
 
-<p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights onward. Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. The <a href="/en/contact">contact page and directions</a> let you ask any questions before booking.</p>
+<p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights onward. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. The <a href="/en/contact">contact page and directions</a> let you ask any questions before booking.</p>
 
 <h2>Conclusion</h2>
 
@@ -127,7 +127,7 @@ faq:
 <p class="p2">Shopping (boutiques, textiles) is concentrated on specific shopping streets, while the <a href="/en/blog/souks-marches-skikda">traditional souks and markets</a> remain focused on food. Both are found within the same downtown area.</p>
 
 <h3 class="p1">Can you go shopping directly in Filfila?</h3>
-<p class="p2">Filfila offers <strong>local shops</strong> sufficient for everyday purchases, but no real range of textile boutiques. For complete shopping, you need to reach downtown, about twenty minutes by road.</p>
+<p class="p2">Filfila offers <strong>local shops</strong> sufficient for everyday purchases, but no real range of textile boutiques. For complete shopping, you need to reach downtown, about 25 minutes by road.</p>
 
 <h3 class="p1">What's the best time to go shopping in Skikda?</h3>
 <p class="p2"><strong>Morning and early afternoon</strong> remain the most practical time slots, before the peak summer heat. This also lets you combine shopping with a heritage visit before returning to the beach.</p>

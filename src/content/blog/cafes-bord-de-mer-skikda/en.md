@@ -12,7 +12,7 @@ keywords:
   - algerian coffee skikda
   - where to get coffee in skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Seafront café terrace with a sea view in Skikda, Jeanne d'Arc neighbourhood"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Are there seafront cafés in Skikda?"
@@ -71,7 +71,7 @@ faq:
 
 <h2>When to enjoy a café facing the sea</h2>
 
-<p>The time of day makes a big difference to the experience. Early in the morning, the light is soft and the terraces are still quiet, which suits a peaceful break before the beach. In late afternoon, the atmosphere gets livelier, especially in Stora where the fishing boats' return animates the seafront.</p>
+<p>The time of day makes a big difference to the experience. Early in the morning, the light is soft and the terraces are still quiet, which suits a peaceful break before the beach. In late afternoon, the atmosphere gets livelier, especially on the Stora seafront. The time the fishing boats return depends on the sea and the season: ask at the harbour.</p>
 
 <h3>Peak season versus the rest of the year</h3>
 
@@ -117,7 +117,7 @@ faq:
 
 <p>Résidence Oasis, in Filfila, sits 700 m from the sea, within walking distance of the quietest stretches of coastline, and about a 30-minute drive from Stora for a café-and-fishing-port outing. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> lets you see the surroundings.</p>
 
-<p>Booking is handled directly via WhatsApp, with a one-night deposit paid by bank transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
+<p>Booking is handled directly via WhatsApp, with a one-night deposit paid by CCP transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 
 <h2>Conclusion</h2>
 
@@ -126,7 +126,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Are there seafront cafés in Skikda?</h3>
-<p class="p2">Yes, mainly around <strong>Filfila and the Stora port</strong>, about a 20-minute drive apart. The offering stays concentrated around these two beach areas rather than spread across the whole coastline.</p>
+<p class="p2">Yes, mainly around <strong>Filfila and the Stora port</strong>, about a 30-minute drive apart. The offering stays concentrated around these two beach areas rather than spread across the whole coastline.</p>
 
 <h3 class="p1">What do these cafés typically serve?</h3>
 <p class="p2"><strong>Algerian-style coffee and mint tea</strong> dominate the menu, alongside fresh fruit juice in summer and a few <a href="/en/blog/desserts-traditionnels-skikda">oriental pastries</a>.</p>

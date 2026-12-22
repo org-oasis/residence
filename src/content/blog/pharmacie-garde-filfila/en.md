@@ -1,14 +1,14 @@
 ---
 title: "Is There an On-Duty Pharmacy in Filfila? 2026 Guide"
 description: "On-duty pharmacy in Filfila and Skikda: how the rota system works, how to find one open at night, and what to pack in your travel kit."
-heroAlt: "Busy shopping street near Filfila, Skikda province"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "Is there an on-duty pharmacy in Filfila?"
     a: "Yes. As everywhere in Algeria, a rotating duty system guarantees at least one open pharmacy in the evening, on weekends and on public holidays across Filfila and the wider Skikda province. The on-duty pharmacy changes on a rota, so the exact address varies from week to week."
   - q: "How does the pharmacy duty rota work in Algeria?"
     a: "Pharmacies within the same area take turns covering off-hours, including nights, so continuous coverage is guaranteed. The schedule is usually posted on each pharmacy's window, published by local health authorities, or available through your accommodation. Outside its duty slot, an outlet stays closed but shows where to go instead."
   - q: "Where can I find a pharmacy open at night or on weekends near Filfila?"
-    a: "The most reliable move is to ask your accommodation staff on arrival: they usually know the current on-duty pharmacy and can point you there quickly. Central Skikda, about twenty minutes from Filfila, has more outlets and improves the odds of finding one open outside the rota."
+    a: "The most reliable move is to ask your accommodation staff on arrival: they usually know the current on-duty pharmacy and can point you there quickly. Central Skikda, about 25 minutes from Filfila, has more outlets and improves the odds of finding one open outside the rota."
   - q: "What if no pharmacy is open nearby?"
     a: "For a non-urgent need, it is best to wait until normal opening the next morning. For something that cannot wait, national emergency services operate across the whole territory, including Filfila and the surrounding towns of Skikda province."
   - q: "Should I bring my own travel medicine kit to Skikda?"
@@ -43,7 +43,7 @@ faq:
 
 <h3>Head toward central Skikda if needed</h3>
 
-<p>Downtown Skikda, about a twenty-minute drive from Filfila depending on traffic, concentrates a higher number of pharmacies. If in doubt about local availability, especially late at night, heading toward the city centre statistically improves your chances of finding an open outlet, on duty or not.</p>
+<p>Downtown Skikda, about a 25-minute drive from Filfila depending on traffic, concentrates a higher number of pharmacies. If in doubt about local availability, especially late at night, heading toward the city centre statistically improves your chances of finding an open outlet, on duty or not.</p>
 
 <h3>Plan ahead before heading further afield</h3>
 
@@ -133,7 +133,7 @@ faq:
 <p class="p2">Pharmacies in the same area take turns covering off-hours through a <strong>rota</strong>, guaranteeing continuous coverage including at night. The schedule is usually posted on each pharmacy's window or shared by local health authorities.</p>
 
 <h3 class="p1">Where can I find a pharmacy open at night or on weekends near Filfila?</h3>
-<p class="p2">The most reliable move is to <strong>ask your accommodation staff</strong> on arrival via the <a href="/en/contact">contact page and directions</a>: they usually know the current on-duty pharmacy. Central Skikda, about twenty minutes away, has more outlets.</p>
+<p class="p2">The most reliable move is to <strong>ask your accommodation staff</strong> on arrival via the <a href="/en/contact">contact page and directions</a>: they usually know the current on-duty pharmacy. Central Skikda, about 25 minutes away, has more outlets.</p>
 
 <h3 class="p1">What if no pharmacy is open nearby?</h3>
 <p class="p2">For a non-urgent need, it is best to wait until the next morning. For something that cannot wait, <strong>national emergency services</strong> operate across the whole territory, including Filfila and the surrounding towns.</p>

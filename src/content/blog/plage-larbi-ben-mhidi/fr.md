@@ -12,7 +12,7 @@ keywords:
   - plage larbi ben mhidi skikda
   - itinéraire plage skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Étendue de sable fin de la plage Larbi Ben M'hidi, ex-Jeanne d'Arc, à Filfila, wilaya de Skikda"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Comment accéder à la plage Larbi Ben M'hidi depuis Filfila ?"

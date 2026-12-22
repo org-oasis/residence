@@ -1,7 +1,7 @@
 ---
 title: "What Services Are Baby-Friendly in Skikda Rentals? 2026 Guide"
 description: "Baby-friendly rentals in Skikda: travel cot, high chair, equipped kitchen, home safety and practical tips for a stress-free family trip."
-heroAlt: "Family apartment equipped for a stay with a baby at Oasis Residence, Filfila, Skikda"
+heroAlt: "Living room with fitted kitchen in an F2 at Résidence Oasis in Filfila"
 faq:
   - q: "What services are baby-friendly in Skikda rentals?"
     a: "Key points to check before booking: whether a travel cot or crib can be provided, an equipped kitchen for preparing bottles and meals, a quiet, air-conditioned apartment, a washing machine for laundry, and a layout without obvious hazards for a toddler starting to move around. These are not always standard, so it's best to confirm them directly before arrival."
@@ -10,7 +10,7 @@ faq:
   - q: "Can you easily prepare bottles in the apartment?"
     a: "Yes, provided the apartment has an equipped kitchen with a stovetop, refrigerator and clean water supply, which is standard in professional furnished residences in Filfila. Bringing a personal bottle warmer or a kettle is still advisable, as this specific item is not always supplied."
   - q: "Which apartment format should you choose for a stay with a baby?"
-    a: "An F2 suits a couple with a baby, with enough room for an extra cot without crowding the main bedroom. For an extended family with a baby and other children, an F3 with private terrace offers more living space and an outdoor area that can be secured for naps or supervised play."
+    a: "An F2 suits a couple with a baby, with enough room for an extra cot without crowding the main bedroom. For an extended family with a baby and other children, an F3 with private terrace offers more living space and a 3rd-floor terrace for meals outside. A baby or young child is never left there alone, even for a nap."
   - q: "How do you request baby equipment before booking?"
     a: "The most effective approach is to contact the accommodation directly via WhatsApp, Telegram or phone before confirming, detailing your exact needs (baby's age, cot, high chair, sterilising equipment). This direct approach gives a clear answer on what's available on site and what to bring yourself."
   - q: "Is there a pharmacy nearby in case of need for the baby?"
@@ -109,7 +109,7 @@ faq:
 <p class="p2">Yes, provided the apartment has an <strong>equipped kitchen</strong> with a stovetop, refrigerator and clean water supply, standard in professional furnished residences in Filfila. Bringing a personal bottle warmer is still advisable.</p>
 
 <h3 class="p1">Which apartment format should you choose for a stay with a baby?</h3>
-<p class="p2">An <strong>F2</strong> suits a couple with a baby. For an extended family, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers more separated living space and a terrace that can be secured for naps or supervised play.</p>
+<p class="p2">An <strong>F2</strong> suits a couple with a baby. For an extended family, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers more separated living space and a 3rd-floor terrace, where a baby or young child is never left alone, even for a nap.</p>
 
 <h3 class="p1">How do you request baby equipment before booking?</h3>
 <p class="p2">Contact the accommodation directly via <a href="/en/contact">WhatsApp, Telegram and phone</a> before confirming, detailing your exact needs. This direct approach gives a clear answer on what's available on site.</p>

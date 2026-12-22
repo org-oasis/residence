@@ -1,7 +1,7 @@
 ---
 title: "Stora or Filfila: Where Should You Stay in Skikda?"
 description: "Stora vs Filfila for your Skikda stay: atmosphere, distance to the sea, beaches and prices compared to help you pick the right area."
-heroAlt: "Comparison of the seaside district of Filfila and the fishing harbour of Stora, Skikda province"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "Is it better to stay in Filfila or in Stora for a holiday in Skikda?"
     a: "For a daily beach stay, Filfila is clearly the better choice: it's a residential, tourist-oriented district built around the beach, with accommodation just a few hundred metres from the sea. Stora remains above all an active fishing harbour, interesting for a half-day trip, not as a base for an entire stay."
@@ -81,7 +81,7 @@ faq:
 
 <h2>How to combine the two without getting it wrong</h2>
 
-<p>The most effective approach is to stay in Filfila for the daily beach, then devote half a day to Stora as an excursion. An early departure lets you watch the fishing boats come in with their catch, enjoy a possible sea trip, then have a fresh fish lunch before heading back to Filfila in the late afternoon.</p>
+<p>The most effective approach is to stay in Filfila for the daily beach, then devote half a day to Stora as an excursion. An early departure lets you enjoy a possible sea trip, then have a fresh fish lunch before heading back to Filfila in the late afternoon. To see the fishing boats come in, ask the time at the harbour: it depends on the sea and the season.</p>
 
 <ul>
   <li>Book your main accommodation in Filfila, close to the beach</li>
@@ -123,7 +123,7 @@ faq:
 <p class="p2">For a daily beach stay, <strong>Filfila</strong> is clearly the better choice: it's a residential district built around the beach, a few hundred metres from the sea. Stora remains an active fishing harbour, interesting for an excursion, not as a base for an entire stay.</p>
 
 <h3 class="p1">What is the distance between Filfila and Stora?</h3>
-<p class="p2">Allow <strong>about 20 minutes by car</strong> between the Jeanne d'Arc district in Filfila and Stora harbour. The road follows part of the coastline, making the trip pleasant for an occasional outing.</p>
+<p class="p2">Allow <strong>about 30 minutes by car</strong> between the Jeanne d'Arc district in Filfila and Stora harbour. The road follows part of the coastline, making the trip pleasant for an occasional outing.</p>
 
 <h3 class="p1">Are there holiday apartments available in Stora?</h3>
 <p class="p2">The supply there is far more limited than in Filfila. Stora remains structured around its <strong>fishing activity</strong>, not around furnished residences. Filfila concentrates most of the studios, F2 and F3 units available for seasonal rental in the region.</p>

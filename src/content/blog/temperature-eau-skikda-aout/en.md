@@ -1,7 +1,7 @@
 ---
 title: "What Is the Water Temperature in Skikda in August? 2026 Guide"
 description: "Water temperature in Skikda in August: figures, how it evolves through the month, comparison with July and September, and tips for enjoying a swim."
-heroAlt: "Turquoise sea and swimmers enjoying warm water in Skikda in August"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What is the water temperature in Skikda in August?"
     a: "The water reaches its yearly peak of around 26 °C in August, across the whole wilaya coastline, from Filfila to Stora. It is the highest temperature of the year, the result of heat building up since spring. It stays stable throughout the month, with only slight day-to-day and zone-to-zone variation."
@@ -106,7 +106,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Since August is the most in-demand month of the year, booking is best done several weeks ahead, directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance paid on arrival in dinars or euros, with no deposit required. The <a href="/en/contact">contact page and directions</a> gives an accurate quote and lets you check remaining availability.</p>
+<p>Since August is the most in-demand month of the year, booking is best done several weeks ahead, directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no deposit required. The <a href="/en/contact">contact page and directions</a> gives an accurate quote and lets you check remaining availability.</p>
 
 <h2>Conclusion</h2>
 

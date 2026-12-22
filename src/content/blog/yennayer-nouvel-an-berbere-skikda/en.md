@@ -1,7 +1,7 @@
 ---
 title: "How Is Yennayer Celebrated in Skikda?"
-description: "Yennayer, the Berber New Year on 12 January: origin, festive meal, and an off-season stay in Filfila, Skikda province, 100 km from Constantine."
-heroAlt: "Festive table prepared for Yennayer, the Berber New Year, winter atmosphere near Filfila, Skikda province"
+description: "Yennayer, the Berber New Year on 12 January: origin, festive meal, and an off-season stay in Filfila, Skikda province, 90 km from Constantine."
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "What is Yennayer and when is it celebrated?"
     a: "Yennayer is the New Year of the Berber agrarian calendar, celebrated every 12 January in Algeria and other North African countries. It marks the start of a new agricultural year, independent of the lunar Muslim calendar. In Algeria, Yennayer has been a national public holiday since 2018, celebrated in both Berber-speaking regions and Arabic-speaking provinces like Skikda."
@@ -107,7 +107,7 @@ faq:
 
 <h3>Booking a January stay</h3>
 
-<p>Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. This off-season period generally offers more flexibility on available dates than the months of July and August.</p>
+<p>Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. This off-season period generally offers more flexibility on available dates than the months of July and August.</p>
 
 <h2>Mistakes and sensitivities to avoid around Yennayer</h2>
 

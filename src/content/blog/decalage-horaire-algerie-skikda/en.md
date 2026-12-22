@@ -1,7 +1,7 @@
 ---
 title: "What's the Time Difference Between Algeria and Europe?"
 description: "Algeria's time zone versus France and Europe by season: what to know to plan calls and your stay in Skikda without confusion."
-heroAlt: "Sunset over the Filfila coastline, wilaya of Skikda, illustrating Algerian local time"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What's the time difference between Algeria and France?"
     a: "It varies by season. Algeria stays on UTC+1 all year, with no daylight saving time. France switches to summer time (UTC+2) from late March to late October, creating a 1-hour difference: France is ahead of Algeria during that period. In winter, when France returns to UTC+1, both countries share the same time."

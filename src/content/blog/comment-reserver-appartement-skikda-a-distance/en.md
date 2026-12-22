@@ -1,7 +1,7 @@
 ---
 title: "How to Book a Skikda Apartment Remotely? Practical Guide"
 description: "Booking a Skikda apartment from abroad: available channels, required documents, WhatsApp payment, no deposit, scam signals to watch for."
-heroAlt: "View of the Filfila coast from Oasis Residence, Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "How can I safely book a Skikda apartment from abroad?"
     a: "Prefer a direct channel (WhatsApp, Telegram, phone) with an identifiable owner, request recent dated photos, verify the exact address on Google Maps before any payment, and confirm each condition in writing. Platforms like Airbnb add an intermediary payment guarantee useful for a first stay."

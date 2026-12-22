@@ -12,7 +12,7 @@ keywords:
   - car oasis residence
   - parking in filfila
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Quiet residential street in front of Oasis Residence in Filfila, Jeanne d'Arc district, Skikda"
+heroAlt: "Sandy beach and sea under a blue sky, Skikda wilaya"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Is there parking at Oasis Residence in Filfila?"
@@ -24,9 +24,9 @@ faq:
   - q: "Can you easily find a spot during peak summer season?"
     a: "Yes, in the great majority of cases. The Jeanne d'Arc district stays residential and less saturated than areas near the busiest beaches. A few extra vehicles may circulate in July-August, but a spot is generally still available close to the residence."
   - q: "Do you need a car to stay in Filfila?"
-    a: "A car clearly makes it easier to reach farther beaches, restaurants and excursions, but it is not strictly required for a stay centred on the residence and its immediate surroundings. For travellers without a vehicle, taxis and transfers remain a viable alternative from Skikda or the airport."
+    a: "A car clearly makes it easier to reach farther beaches, restaurants and excursions, but it is not strictly required for a stay centred on the residence and its immediate surroundings. For travellers without a vehicle, taxis and transfers remain a viable alternative from Skikda or from Constantine or Annaba airport."
   - q: "How do you drive to the residence from Algiers, Constantine or Annaba?"
-    a: "The residence sits in Filfila, about 20 km from Skikda and 100 km from Constantine. From Algiers, Constantine or Annaba, the journey follows the main roads connecting these cities to Skikda, then heads towards the Filfila area and the Jeanne d'Arc district. Detailed directions are shared directly upon booking."
+    a: "The residence sits in Filfila, about 20 km from central Skikda and 90 km from Constantine. From Algiers, Constantine or Annaba, the journey follows the main roads connecting these cities to Skikda, then heads towards the Filfila area and the Jeanne d'Arc district. Detailed directions are shared directly upon booking."
 ---
 
 <p>Yes, <strong>Oasis Residence in Filfila</strong> offers parking: free street parking, available right in front of the building. It is not a closed car park with a guard or a barrier, but a simple kerbside parking space, in a quiet residential neighbourhood where no incident has been reported in recent years.</p>
@@ -59,7 +59,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Filfila (Jeanne d'Arc district)</td><td>Street, free</td><td>Free</td><td>Good, residential area</td></tr>
-    <tr><td>Central Skikda</td><td>Street or paid car park</td><td>Often paid</td><td>Tight in tourist season</td></tr>
+    <tr><td>Central Skikda</td><td>Street or car park</td><td>To check on the spot</td><td>Tight in tourist season</td></tr>
     <tr><td>Stora (seafront)</td><td>Street, high traffic</td><td>Variable</td><td>Difficult in July-August</td></tr>
   </tbody>
 </table>
@@ -87,11 +87,11 @@ faq:
 
 <h2>Driving to Filfila</h2>
 
-<p>The residence sits on the Filfila coast, about 20 km from central Skikda and 100 km from Constantine. That is a useful reference point for estimating travel time from the major cities of eastern Algeria.</p>
+<p>The residence sits on the Filfila coast, about 20 km from central Skikda and 90 km from Constantine. That is a useful reference point for estimating travel time from the major cities of eastern Algeria.</p>
 
 <h3>From Algiers, Constantine or Annaba</h3>
 
-<p>Travellers coming from Algiers, Constantine or Annaba reach Skikda via the main road routes before turning towards the Filfila area and the Jeanne d'Arc district. The final leg from the city of Skikda stays short, around twenty minutes depending on traffic. Precise directions are shared directly upon booking confirmation, via the <a href="/en/contact">contact page and directions</a>.</p>
+<p>Travellers coming from Algiers, Constantine or Annaba reach Skikda via the main road routes before turning towards the Filfila area and the Jeanne d'Arc district. The final leg from the city of Skikda stays short, around 25 minutes depending on traffic. Precise directions are shared directly upon booking confirmation, via the <a href="/en/contact">contact page and directions</a>.</p>
 
 <h3>For travellers without a personal vehicle</h3>
 
@@ -124,8 +124,7 @@ faq:
 <p class="p2">Yes, in the great majority of cases. The <strong>Jeanne d'Arc district stays residential</strong> and less saturated than areas near the busiest beaches. A spot is generally still available close to the residence, even in July-August.</p>
 
 <h3 class="p1">Do you need a car to stay in Filfila?</h3>
-<p class="p2">A car clearly makes it easier to reach farther beaches and excursions, but it is not strictly required for a stay centred on the residence. For travellers without a vehicle, <strong>taxis and transfers</strong> remain an alternative from Skikda or the airport.</p>
+<p class="p2">A car clearly makes it easier to reach farther beaches and excursions, but it is not strictly required for a stay centred on the residence. For travellers without a vehicle, <strong>taxis and transfers</strong> remain an alternative from Skikda or from Constantine or Annaba airport.</p>
 
 <h3 class="p1">How do you drive to the residence from Algiers, Constantine or Annaba?</h3>
-<p class="p2">The residence sits in Filfila, about <strong>20 km from Skikda and 100 km from Constantine</strong>. From Algiers, Constantine or Annaba, the journey follows the roads connecting these cities to Skikda, then heads towards the Jeanne d'Arc district. Detailed directions are shared via the <a href="/en/contact">contact page and directions</a>.</p>
-</content>
+<p class="p2">The residence sits in Filfila, about <strong>20 km from central Skikda and 90 km from Constantine</strong>. From Algiers, Constantine or Annaba, the journey follows the roads connecting these cities to Skikda, then heads towards the Jeanne d'Arc district. Detailed directions are shared via the <a href="/en/contact">contact page and directions</a>.</p>

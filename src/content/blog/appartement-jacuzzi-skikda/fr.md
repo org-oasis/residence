@@ -11,8 +11,8 @@ keywords:
   - location premium skikda
   - sauna appartement skikda
   - équipements appartement skikda
-heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "F2 Suite avec jacuzzi privatif et sauna norvégien à la Résidence Oasis, Filfila, wilaya de Skikda"
+heroImage: "/assets/3-F2/01.avif"
+heroAlt: "Jacuzzi privatif du F2 n° 3 de la Résidence Oasis à Filfila, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il un appartement avec jacuzzi privatif à Skikda ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Quelle différence entre un jacuzzi privatif et un bain balnéo ?"
     a: "Un jacuzzi privatif est une cuve dédiée avec filtration continue, chauffage et jets hydromassants configurés par zones (dos, lombaires, pieds). Un bain balnéo est une baignoire standard équipée de quelques jets. Le jacuzzi maintient une température stable entre 32 et 38 °C ; le balnéo se vide après chaque usage et ne chauffe pas l'eau en continu."
   - q: "Combien coûte une nuit en F2 avec jacuzzi à Skikda ?"
-    a: "Le tarif de référence en haute saison est de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA la nuit. Hors saison, le tarif descend autour de 42 € / 11 500 DA. Les écarts entre juillet-août et la basse saison peuvent atteindre 40 %. Pour une grille tarifaire complète par format et saison, d'autres articles du blog détaillent les prix par période."
+    a: "D'octobre à mai, le tarif de base démarre à {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA la nuit. Il monte par paliers en juin et en septembre, et atteint son niveau le plus haut en juillet-août. La fiche du F2 avec jacuzzi donne le prix de chaque période."
   - q: "Le sauna est-il vraiment inclus dans la location ?"
     a: "Oui. Le sauna norvégien de la F2 Suite est en usage libre et inclus dans le tarif nuit. La cabine bois peut accueillir deux personnes assises et monte à environ 75 °C. Aucun supplément n'est appliqué pour la consommation électrique du sauna ni du jacuzzi : l'énergie, l'eau et l'entretien font partie du tarif affiché."
   - q: "Le F2 jacuzzi convient-il pour une famille avec enfants ?"
@@ -96,7 +96,7 @@ faq:
 
 <h3>Inclusions et tarif de référence</h3>
 
-<p>Le tarif de nuit en haute saison est de <strong>{{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong>. Tous les consommables courants sont inclus : eau, électricité, Wi-Fi haut débit, climatisation, cuisine équipée, parking gratuit et entretien. Aucune caution n'est demandée, ce qui réduit la barrière financière à l'arrivée.</p>
+<p>Le tarif de base démarre à <strong>{{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong> la nuit, d'octobre à mai ; il augmente de juin à septembre. Tous les consommables courants sont inclus : eau, électricité, Wi-Fi haut débit, climatisation, cuisine équipée, parking gratuit et entretien. Aucune caution n'est demandée, ce qui réduit la barrière financière à l'arrivée.</p>
 
 <table>
   <thead>
@@ -115,7 +115,7 @@ faq:
 
 <h2>Saisonnalité et évolution des tarifs</h2>
 
-<p>Comme pour toute location à Skikda, le <strong>prix du F2 avec jacuzzi</strong> varie selon la saison. Juillet et août concentrent la demande, septembre glisse vers des tarifs intermédiaires, octobre à mai offrent les tarifs les plus accessibles. Les écarts saisonniers peuvent dépasser 40 % à équipement strictement identique.</p>
+<p>Comme pour toute location à Skikda, le <strong>prix du F2 avec jacuzzi</strong> varie selon la saison. Juillet et août concentrent la demande, juin et septembre ont des tarifs intermédiaires, octobre à mai offrent les tarifs les plus accessibles, à équipement strictement identique.</p>
 
 <h3>Grille indicative du F2 jacuzzi par période</h3>
 
@@ -124,10 +124,10 @@ faq:
     <tr><th>Période</th><th>Prix indicatif / nuit</th><th>Observation</th></tr>
   </thead>
   <tbody>
-    <tr><td>Juillet - août (haute saison)</td><td>{{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</td><td>Forte demande, réserver 6 semaines avant</td></tr>
-    <tr><td>1er - 15 septembre</td><td>~55 € / 15 000 DA</td><td>Mer encore chaude, disponibilités plus larges</td></tr>
-    <tr><td>15 - 30 septembre</td><td>~50 € / 13 500 DA</td><td>Meilleur rapport qualité-prix-météo</td></tr>
-    <tr><td>Octobre - mai</td><td>~42 € / 11 500 DA</td><td>Idéal pour séjour jacuzzi-sauna, hors foule</td></tr>
+    <tr><td>Juillet - août (haute saison)</td><td>Tarif le plus élevé</td><td>Forte demande, réserver 6 semaines avant</td></tr>
+    <tr><td>15 - 30 juin et 1er - 15 septembre</td><td>Tarif intermédiaire haut</td><td>Disponibilités plus larges qu'en plein été</td></tr>
+    <tr><td>1er - 15 juin et 15 - 30 septembre</td><td>Tarif intermédiaire bas</td><td>Meilleur rapport qualité-prix-météo</td></tr>
+    <tr><td>Octobre - mai</td><td>À partir de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</td><td>Idéal pour séjour jacuzzi-sauna, hors foule</td></tr>
   </tbody>
 </table>
 
@@ -137,7 +137,7 @@ faq:
 
 <h2>Bonnes pratiques avant de réserver un appartement jacuzzi</h2>
 
-<p>Un <strong>jacuzzi privatif en location</strong> représente un poste tarifaire sensible : l'équipement pèse 20 à 40 % du prix de la nuit par rapport à un F2 standard. Il faut donc s'assurer que l'annonce tient ses promesses avant de confirmer la réservation.</p>
+<p>Un <strong>jacuzzi privatif en location</strong> représente un poste tarifaire sensible : au tarif de base, la nuit démarre à {{TIER_F2JACUZZI_EUR}} €, contre {{TIER_F2_EUR}} € pour un F2 classique. Il faut donc s'assurer que l'annonce tient ses promesses avant de confirmer la réservation.</p>
 
 <ul>
   <li>Exiger des photos récentes du jacuzzi prises en fonctionnement (eau chauffée, jets allumés)</li>
@@ -192,7 +192,7 @@ faq:
 <p class="p2">Un <strong>jacuzzi privatif</strong> est une cuve dédiée avec filtration continue, chauffage et jets hydromassants configurés par zones (dos, lombaires, pieds). Un bain balnéo est une baignoire standard équipée de quelques jets. Le jacuzzi maintient une température stable entre 32 et 38 °C ; le balnéo se vide après chaque usage et ne chauffe pas l'eau en continu.</p>
 
 <h3 class="p1">Combien coûte une nuit en F2 avec jacuzzi à Skikda ?</h3>
-<p class="p2">Le tarif de référence en haute saison est de <strong>{{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong>. Hors saison, le tarif descend autour de 42 € / 11 500 DA. Pour une grille tarifaire complète par format et saison, consulter <a href="/fr/blog">d'autres conseils sur le blog</a>.</p>
+<p class="p2">D'octobre à mai, le tarif de base démarre à <strong>{{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong> la nuit. Il monte par paliers en juin et en septembre, et atteint son niveau le plus haut en juillet-août. La <a href="/fr/apartments/f2-jacuzzi-3">fiche du F2 avec jacuzzi</a> donne le prix de chaque période.</p>
 
 <h3 class="p1">Le sauna est-il vraiment inclus dans la location ?</h3>
 <p class="p2">Oui. Le <strong>sauna norvégien</strong> de la F2 Suite est en usage libre et inclus dans le tarif nuit. La cabine bois peut accueillir deux personnes assises. Aucun supplément n'est appliqué pour la consommation électrique du sauna ni du jacuzzi : tout est compris dans le tarif affiché à la réservation.</p>

@@ -1,7 +1,7 @@
 ---
 title: "Gluten-Free Meals and Allergies in Skikda"
 description: "Gluten-free meals and food allergies in Skikda: traditional dishes to avoid or favor, restaurants in Filfila, and cooking your own meals in-apartment."
-heroAlt: "Fresh produce market and grilled fish in Skikda, a food option suited to allergies"
+heroAlt: "Beach and parasols seen from above at sunset, Skikda province"
 faq:
   - q: "Are there gluten-free restaurants in Skikda?"
     a: "Menus with an official gluten-free certification remain rare in Skikda. That said, many traditional dishes (grilled meats, fish, sauce-free salads) are naturally gluten-free when ordered without bread or breading. Stating the allergy or intolerance directly to staff, and avoiding semolina or dough-based dishes, remains the most reliable approach."
@@ -71,7 +71,7 @@ faq:
 
 <h3>Where to buy fresh, verified produce</h3>
 
-<p><a href="/en/blog/specialites-culinaires-skikda">An article on culinary specialties to try in Skikda</a> covers local products worth discovering, while a fresh produce market also exists near Filfila to stock up on fruit, vegetables, meat and fish in their raw state, naturally gluten-free. Processed goods (sauces, canned foods, spice blends) call for careful label-reading, since allergen mentions are not always systematic on locally sold packaging.</p>
+<p><a href="/en/blog/specialites-culinaires-skikda">An article on culinary specialties to try in Skikda</a> covers local products worth discovering, while the market in central Skikda, about 20 km from Filfila, is the place to stock up on fruit and vegetables in their raw state, naturally gluten-free. In Filfila itself, neighborhood shops cover everyday groceries. Processed goods (sauces, canned foods, spice blends) call for careful label-reading, since allergen mentions are not always systematic on locally sold packaging.</p>
 
 <h3>Preparing suitable meals for allergic children</h3>
 

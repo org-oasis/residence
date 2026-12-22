@@ -12,7 +12,7 @@ keywords:
   - activités l'ombre skikda
   - vacances skikda canicule
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Plage de Filfila à Skikda sous un ciel dégagé pendant un pic de chaleur estivale"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda pendant une canicule ?"
@@ -22,7 +22,7 @@ faq:
   - q: "La mer est-elle une solution efficace contre la canicule ?"
     a: "Oui, c'est la solution la plus directe à Filfila. Une eau à environ 26 °C en plein été reste nettement plus fraîche que l'air ambiant pendant un pic de chaleur. Les sessions de baignade répétées, même courtes, aident à réguler la température corporelle mieux qu'une activité à l'ombre sans accès à l'eau."
   - q: "Faut-il annuler les excursions prévues en cas de canicule ?"
-    a: "Pas nécessairement, mais il vaut mieux les décaler. Une excursion vers Constantine ou Annaba, à environ 100 et 110 km de Skikda, se supporte mieux tôt le matin avec un départ avant 8 h plutôt qu'en milieu de journée. Pour une sortie plus courte, le musée ou les souks couverts de Skikda restent une alternative climatisée ou à l'ombre, accessibles toute l'année."
+    a: "Pas nécessairement, mais il vaut mieux les décaler. Une excursion vers Constantine ou Annaba, à environ 90 et 85 km de Filfila, se supporte mieux tôt le matin avec un départ avant 8 h plutôt qu'en milieu de journée. Pour une sortie plus courte, le musée ou les souks couverts de Skikda restent une alternative climatisée ou à l'ombre, accessibles toute l'année."
   - q: "Les appartements de la Résidence Oasis sont-ils climatisés ?"
     a: "Oui, les 7 appartements disposent tous de la climatisation, incluse dans le tarif de nuit sans supplément. C'est un point de confort déterminant pendant un pic de chaleur, pour les heures de repos en milieu de journée ou pour la nuit, lorsque les températures restent élevées même après le coucher du soleil."
   - q: "Comment s'hydrater correctement pendant une canicule à Skikda ?"
@@ -94,7 +94,7 @@ faq:
 
 <h2>Excursions et déplacements pendant un pic de chaleur</h2>
 
-<p>Une canicule ne doit pas forcément annuler une excursion déjà prévue, mais elle justifie d'ajuster l'horaire de départ. Pour une sortie vers Constantine, à environ 100 km de Skikda, ou vers Annaba, à environ 110 km, un départ avant 8 h évite de rouler puis de visiter en pleine chaleur de milieu de journée.</p>
+<p>Une canicule ne doit pas forcément annuler une excursion déjà prévue, mais elle justifie d'ajuster l'horaire de départ. Pour une sortie vers Constantine, à environ 90 km de Filfila, ou vers Annaba, à environ 85 km, un départ avant 8 h évite de rouler puis de visiter en pleine chaleur de milieu de journée.</p>
 
 <h3>Prévoir de l'eau et des pauses à l'ombre sur la route</h3>
 
@@ -146,7 +146,7 @@ faq:
 <p class="p2">Oui. Une eau à environ <strong>26 °C en plein été</strong> reste nettement plus fraîche que l'air pendant un pic de chaleur. Des sessions de baignade répétées, même courtes, aident à réguler la température corporelle.</p>
 
 <h3 class="p1">Faut-il annuler les excursions prévues en cas de canicule ?</h3>
-<p class="p2">Pas nécessairement, mais mieux vaut les décaler. Une excursion vers Constantine (~100 km) ou Annaba (~110 km) se supporte mieux avec un <strong>départ avant 8 h</strong>. Le musée ou les souks couverts de Skikda restent une alternative accessible toute l'année.</p>
+<p class="p2">Pas nécessairement, mais mieux vaut les décaler. Une excursion vers Constantine (~90 km de Filfila) ou Annaba (~85 km) se supporte mieux avec un <strong>départ avant 8 h</strong>. Le musée ou les souks couverts de Skikda restent une alternative accessible toute l'année.</p>
 
 <h3 class="p1">Les appartements de la Résidence Oasis sont-ils climatisés ?</h3>
 <p class="p2">Oui, les <strong>7 appartements</strong> disposent tous de la climatisation, incluse dans le tarif sans supplément. Un atout déterminant pour les heures de repos en milieu de journée pendant un pic de chaleur.</p>

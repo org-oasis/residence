@@ -12,7 +12,7 @@ keywords:
   - réserver sans surprise filfila
   - tarif tout compris skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Voyageurs vérifiant les conditions de réservation d'un appartement avant un séjour à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les frais cachés les plus fréquents en location saisonnière à Skikda ?"

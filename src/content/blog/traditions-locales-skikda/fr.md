@@ -2,7 +2,7 @@
 title: "Quelles traditions et fêtes locales découvrir à Skikda ?"
 description: "Traditions de Skikda : fêtes religieuses, artisanat, cuisine et vie de quartier à découvrir à Filfila, entre héritage de Rusicade et usages algériens."
 datePublished: "2026-08-29"
-dateModified: "2026-08-29"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - artisanat filfila
   - vie locale wilaya de skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Vie de quartier et commerces traditionnels près de Filfila, wilaya de Skikda"
+heroAlt: "Parc aquatique avec ses toboggans devant des bâtiments blancs, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les principales traditions à découvrir à Skikda ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Le Ramadan influence-t-il un séjour à Skikda ?"
     a: "Oui, sensiblement. Pendant le mois de jeûne, les rythmes de la journée changent : commerces et restaurants adaptent leurs horaires, l'ambiance se transforme après la rupture du jeûne le soir avec une vie de rue plus animée. Un visiteur non musulman reste libre de manger en journée dans son logement, mais gagnera à observer une certaine discrétion dans les lieux publics par respect pour le jeûne environnant."
   - q: "Où observer l'artisanat traditionnel à Skikda ?"
-    a: "Les souks et marchés traditionnels de la wilaya restent le meilleur point d'observation : poterie, vannerie, tissages et petits objets en cuivre y sont visibles, parfois travaillés sur place par les artisans eux-mêmes. Le marché de Filfila et les souks du centre-ville de Skikda offrent chacun une ambiance différente, entre vente de produits frais et artisanat plus décoratif."
+    a: "Le marché et les rues commerçantes du centre-ville de Skikda, à environ 20 km de Filfila, restent le meilleur point de départ. L'offre d'artisanat y est modeste et change d'un jour à l'autre : poterie, vannerie ou petits objets en cuivre selon les étals. Filfila n'a pas de marché, seulement des commerces de proximité."
   - q: "Existe-t-il des fêtes locales propres à la région de Skikda ?"
     a: "Au-delà du calendrier religieux national, certaines localités de la wilaya organisent des moussems ou fêtes de quartier ponctuelles, souvent liées à un saint local ou à une tradition de pêche pour les villages côtiers comme Stora. Ces événements restent informels et leur tenue exacte varie d'une année à l'autre ; se renseigner sur place au moment du séjour reste la meilleure approche."
   - q: "Comment se déroule un mariage traditionnel dans la région ?"
@@ -96,7 +96,7 @@ faq:
   <tbody>
     <tr><td>Ramadan</td><td>Un mois, dates variables selon le calendrier lunaire</td><td>Rythme commercial modifié, animation nocturne</td></tr>
     <tr><td>Aïd El-Fitr / Aïd El-Adha</td><td>Après Ramadan / quelques mois plus tard</td><td>Visites familiales, pâtisseries, déplacements accrus</td></tr>
-    <tr><td>Artisanat (poterie, cuivre)</td><td>Souks du centre-ville et marché de Filfila</td><td>Objets travaillés sur place, souvenirs authentiques</td></tr>
+    <tr><td>Artisanat (poterie, cuivre)</td><td>Marché et rues commerçantes du centre-ville de Skikda</td><td>Quelques étals, offre variable selon les jours</td></tr>
     <tr><td>Moussems locaux</td><td>Ponctuels, villages côtiers dont Stora</td><td>Fêtes de quartier informelles, à confirmer sur place</td></tr>
     <tr><td>Cuisine de poisson</td><td>Restaurants du littoral, dont Stora</td><td>Plats liés à la vocation portuaire de la ville</td></tr>
   </tbody>
@@ -133,7 +133,7 @@ faq:
 <p class="p2">Oui, sensiblement. Pendant le mois de jeûne, les <strong>rythmes de la journée changent</strong> : commerces et restaurants adaptent leurs horaires, l'ambiance se transforme après la rupture du jeûne le soir. Un visiteur non musulman reste libre de manger en journée dans son logement, en restant discret dans les lieux publics.</p>
 
 <h3 class="p1">Où observer l'artisanat traditionnel à Skikda ?</h3>
-<p class="p2">Les <a href="/fr/blog/souks-marches-skikda">souks et marchés traditionnels</a> de la wilaya restent le meilleur point d'observation : poterie, vannerie, tissages et objets en cuivre y sont visibles, parfois travaillés sur place. Le marché de Filfila et les souks du centre-ville offrent chacun une ambiance différente.</p>
+<p class="p2">Le <a href="/fr/blog/souks-marches-skikda">marché et les rues commerçantes du centre-ville de Skikda</a>, à environ 20 km de Filfila, restent le meilleur point de départ. L'offre d'artisanat y est modeste et change d'un jour à l'autre. Filfila n'a que des commerces de proximité.</p>
 
 <h3 class="p1">Existe-t-il des fêtes locales propres à la région de Skikda ?</h3>
 <p class="p2">Au-delà du calendrier religieux national, certaines localités organisent des <strong>moussems</strong> ou fêtes de quartier ponctuelles, souvent liées à un saint local ou à une tradition de pêche pour les villages côtiers comme Stora. Ces événements restent informels ; se renseigner sur place reste la meilleure approche.</p>

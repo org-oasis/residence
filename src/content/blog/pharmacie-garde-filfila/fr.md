@@ -2,7 +2,7 @@
 title: "Y a-t-il une pharmacie de garde à Filfila ? Guide 2026"
 description: "Pharmacie de garde à Filfila et Skikda : fonctionnement du système, comment trouver une pharmacie ouverte le soir, et trousse à emporter."
 datePublished: "2026-08-06"
-dateModified: "2026-08-06"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - trousse pharmacie voyage skikda
   - santé vacances skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Ruelle commerçante animée près de Filfila, wilaya de Skikda"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il une pharmacie de garde à Filfila ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Comment fonctionne le système de garde des pharmacies en Algérie ?"
     a: "Les pharmacies d'un même secteur se relaient par roulement pour assurer une couverture continue, y compris la nuit. Le planning est généralement affiché sur la vitrine de chaque officine, communiqué par les autorités sanitaires locales, ou consultable auprès de son hébergement. En dehors des horaires de garde, l'officine reste fermée mais indique où se rendre."
   - q: "Où trouver une pharmacie ouverte le soir ou le week-end près de Filfila ?"
-    a: "Le réflexe le plus fiable est de demander à l'équipe de l'hébergement dès l'arrivée : elle connaît généralement la pharmacie de garde du moment et peut orienter rapidement en cas de besoin. Le centre de Skikda, à une vingtaine de minutes de Filfila, concentre davantage d'officines et augmente les chances d'en trouver une ouverte hors roulement."
+    a: "Le réflexe le plus fiable est de demander à l'équipe de l'hébergement dès l'arrivée : elle connaît généralement la pharmacie de garde du moment et peut orienter rapidement en cas de besoin. Le centre de Skikda, à environ 25 minutes de Filfila, concentre davantage d'officines et augmente les chances d'en trouver une ouverte hors roulement."
   - q: "Que faire si aucune pharmacie n'est ouverte à proximité ?"
     a: "Pour un besoin non urgent, mieux vaut patienter jusqu'à l'ouverture normale du lendemain matin. Pour un problème de santé qui ne peut attendre, les services d'urgence nationaux interviennent sur l'ensemble du territoire, y compris à Filfila et dans les communes environnantes de la wilaya de Skikda."
   - q: "Faut-il apporter sa propre trousse à pharmacie en vacances à Skikda ?"
@@ -55,7 +55,7 @@ faq:
 
 <h3>Se rapprocher du centre de Skikda si nécessaire</h3>
 
-<p>Le centre-ville de Skikda, à environ vingt minutes de route de Filfila selon la circulation, concentre un nombre plus élevé de pharmacies. En cas de doute sur la disponibilité locale, notamment tard le soir, se diriger vers le centre-ville augmente statistiquement les chances de trouver une officine ouverte, qu'elle soit de garde ou non.</p>
+<p>Le centre-ville de Skikda, à environ 25 minutes de route de Filfila selon la circulation, concentre un nombre plus élevé de pharmacies. En cas de doute sur la disponibilité locale, notamment tard le soir, se diriger vers le centre-ville augmente statistiquement les chances de trouver une officine ouverte, qu'elle soit de garde ou non.</p>
 
 <h3>Anticiper avant un déplacement en périphérie</h3>
 
@@ -145,7 +145,7 @@ faq:
 <p class="p2">Les pharmacies d'un même secteur se relaient par <strong>roulement</strong> pour assurer une couverture continue, y compris la nuit. Le planning est généralement affiché sur la vitrine de chaque officine ou communiqué par les autorités sanitaires locales.</p>
 
 <h3 class="p1">Où trouver une pharmacie ouverte le soir ou le week-end près de Filfila ?</h3>
-<p class="p2">Le réflexe le plus fiable est de <strong>demander à l'équipe de l'hébergement</strong> dès l'arrivée via la <a href="/fr/contact">page contact et plan d'accès</a> : elle connaît généralement la pharmacie de garde du moment. Le centre de Skikda, à une vingtaine de minutes, concentre davantage d'officines.</p>
+<p class="p2">Le réflexe le plus fiable est de <strong>demander à l'équipe de l'hébergement</strong> dès l'arrivée via la <a href="/fr/contact">page contact et plan d'accès</a> : elle connaît généralement la pharmacie de garde du moment. Le centre de Skikda, à environ 25 minutes de route, concentre davantage d'officines.</p>
 
 <h3 class="p1">Que faire si aucune pharmacie n'est ouverte à proximité ?</h3>
 <p class="p2">Pour un besoin non urgent, mieux vaut patienter jusqu'au lendemain matin. Pour un problème qui ne peut attendre, les <strong>services d'urgence nationaux</strong> interviennent sur l'ensemble du territoire, y compris à Filfila et dans les communes environnantes.</p>

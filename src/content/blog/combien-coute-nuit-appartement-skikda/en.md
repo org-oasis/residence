@@ -1,7 +1,7 @@
 ---
 title: "How Much Does a Night in a Skikda Apartment Cost? 2026 Pricing Guide"
 description: "Skikda apartment prices in 2026: rates by format (studio, F2, F3), seasonality, market comparison and how to get the best rate."
-heroAlt: "View of the Filfila coast from Oasis Residence, Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "What is the average price for a night in a Skikda apartment?"
     a: "Base rates start at €{{TIER_STUDIO_EUR}} per night ({{TIER_STUDIO_DZD}} DA) for a studio, €{{TIER_F2_EUR}} ({{TIER_F2_DZD}} DA) for a classic F2, €{{TIER_F2JACUZZI_EUR}} ({{TIER_F2JACUZZI_DZD}} DA) for an F2 with jacuzzi and sauna, €{{TIER_F3_EUR}} ({{TIER_F3_DZD}} DA) for an F3 with private terrace. These apply outside high season; July-August is the top step of the grid."

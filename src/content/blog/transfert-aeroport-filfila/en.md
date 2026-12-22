@@ -12,11 +12,11 @@ keywords:
   - reaching filfila from annaba
   - arriving résidence oasis
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Coastal road leading to Filfila, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Which airport does the transfer to Filfila start from?"
-    a: "From Constantine (Mohamed Boudiaf) or Annaba (Rabah Bitat). Skikda has no commercial airport, so every transfer starts at one of these two points, roughly 100 and 110 km from Filfila. The drive takes one to two hours depending on traffic and season."
+    a: "From Constantine (Mohamed Boudiaf) or Annaba (Rabah Bitat). Skikda has no commercial airport, so every transfer starts at one of these two points, each roughly 100 km from Filfila. The drive takes one to two hours depending on traffic and season."
   - q: "Is there a regular shuttle between the airport and Filfila?"
     a: "There is no dedicated scheduled shuttle linking the airports to Filfila. Travellers use a taxi, a private transfer booked in advance, or a rental car. For a night arrival or with a family, a transfer arranged beforehand remains the most reliable option."
   - q: "Should the transfer be booked in advance?"
@@ -29,7 +29,7 @@ faq:
     a: "A WhatsApp message with the date, the airport and the expected landing time is enough. Reception operates around the clock, so a late arrival causes no difficulty as long as it is announced. It also lets us point you to the best transfer option."
 ---
 
-<p>There is no dedicated scheduled shuttle to Filfila, but arranging a transfer is straightforward: the journey starts at <strong>Constantine</strong> or <strong>Annaba</strong>, roughly 100 and 110 km away, and takes one to two hours. Three options coexist — a taxi, a private transfer booked ahead, and a rental car — and the choice mostly depends on when your flight lands.</p>
+<p>There is no dedicated scheduled shuttle to Filfila, but arranging a transfer is straightforward: the journey starts at <strong>Constantine</strong> or <strong>Annaba</strong>, each roughly 100 km away, and takes one to two hours. Three options coexist — a taxi, a private transfer booked ahead, and a rental car — and the choice mostly depends on when your flight lands.</p>
 
 <p>The question comes up constantly among travellers planning a stay at <strong>Résidence Oasis</strong>: once the ticket is bought, how do you cover that last hundred kilometres without an unpleasant surprise? This guide sets out the options, realistic durations, and how to announce your arrival so everything is ready.</p>
 
@@ -43,7 +43,7 @@ faq:
 
 <h3>From Annaba (Rabah Bitat)</h3>
 
-<p>At roughly 110 km, the distance is comparable and the driving time equivalent. The choice between the two is therefore made when booking the ticket, on the basis of the available flight rather than proximity. Our full comparison of the <a href="/en/blog/quel-aeroport-pour-skikda">airports serving Skikda</a> details what each one offers.</p>
+<p>At roughly 100 km, the distance is comparable and the driving time equivalent. The choice between the two is therefore made when booking the ticket, on the basis of the available flight rather than proximity. Our full comparison of the <a href="/en/blog/quel-aeroport-pour-skikda">airports serving Skikda</a> details what each one offers.</p>
 
 <h2>Three ways to reach Filfila</h2>
 
@@ -103,7 +103,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Which airport does the transfer to Filfila start from?</h3>
-<p class="p2">From <strong>Constantine (Mohamed Boudiaf)</strong> or <strong>Annaba (Rabah Bitat)</strong>. Skikda has no commercial airport, so every transfer starts at one of these two points, roughly 100 and 110 km from Filfila. The drive takes one to two hours depending on traffic and season.</p>
+<p class="p2">From <strong>Constantine (Mohamed Boudiaf)</strong> or <strong>Annaba (Rabah Bitat)</strong>. Skikda has no commercial airport, so every transfer starts at one of these two points, each roughly 100 km from Filfila. The drive takes one to two hours depending on traffic and season.</p>
 
 <h3 class="p1">Is there a regular shuttle between the airport and Filfila?</h3>
 <p class="p2">There is no <strong>dedicated scheduled shuttle</strong> linking the airports to Filfila. Travellers use a taxi, a private transfer booked in advance, or a rental car. For a night arrival or with a family, a transfer arranged beforehand remains the most reliable option.</p>

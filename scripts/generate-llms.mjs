@@ -59,12 +59,14 @@ const NEARBY_PLACES = [
   ]),
   [`${wildKm.length} plages sauvages à l'est et à l'ouest`, `de ${Math.min(...wildKm)} à ${Math.max(...wildKm)} km par la route`],
   ["Centre-ville de Skikda", "environ 20 km"],
-  ["Port et village de Stora", "environ 20 minutes en voiture"],
+  ["Port et village de Stora", "environ 22 km, 30 minutes en voiture"],
   ["Sentier de randonnée Stora – La Carrière", "environ 30 minutes de marche"],
-  ["Collo et son littoral sauvage", "environ 85 km, 1 h 30 de route (excursion à la journée)"],
-  ["Cap Bougaroun et son phare", "environ 110 km, 2 h de route (excursion à la journée)"],
-  ["Constantine et son aéroport Mohamed Boudiaf", "environ 100 km"],
-  ["Annaba et son aéroport Rabah Bitat", "environ 110 km"],
+  ["Collo et son littoral sauvage", "environ 85 km, 1 h 35 de route (excursion à la journée)"],
+  ["Cap Bougaroun et son phare", "environ 105 km, 2 h de route (excursion à la journée)"],
+  ["Constantine", "environ 90 km, 1 h 20 de route"],
+  ["Aéroport Mohamed Boudiaf de Constantine", "environ 100 km"],
+  ["Annaba", "environ 85 km, 1 h 25 de route"],
+  ["Aéroport Rabah Bitat d'Annaba", "environ 100 km"],
 ];
 
 const formatDzd = (n) => n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g, " ");

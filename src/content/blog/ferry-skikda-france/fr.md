@@ -2,7 +2,7 @@
 title: "Comment rejoindre Skikda en ferry depuis la France ?"
 description: "Le port de Skikda accueille des traversées maritimes vers la France : fonctionnement, saisonnalité, comparatif avec l'avion et trajet jusqu'à Filfila."
 datePublished: "2026-10-16"
-dateModified: "2026-10-16"
+dateModified: "2026-12-22"
 cluster: "transports"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - arriver à skikda en ferry
   - port de skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Bateaux amarrés dans un port de la côte de Skikda, point d'arrivée possible par voie maritime depuis la France"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il un ferry entre la France et Skikda ?"
@@ -26,10 +26,10 @@ faq:
   - q: "Faut-il réserver le ferry longtemps à l'avance ?"
     a: "Oui, très largement à l'avance pour les départs d'été, période où la demande explose du fait du retour saisonnier de nombreuses familles de la diaspora. Les places pour un véhicule se réservent généralement plusieurs mois avant la traversée. Pour les places piéton seules, la marge de manœuvre reste un peu plus grande mais reste risquée en plein été."
   - q: "Quelle alternative si aucun ferry n'est disponible aux dates souhaitées ?"
-    a: "L'avion via les aéroports de Constantine ou d'Annaba, situés tous deux à une centaine de kilomètres de Filfila, reste la solution la plus fiable toute l'année. La route depuis Alger, environ 450 km et 6 heures de trajet, est une troisième option pour les voyageurs déjà en Algérie ou arrivant par un autre point d'entrée."
+    a: "L'avion via les aéroports de Constantine ou d'Annaba, situés tous deux à une centaine de kilomètres de Filfila, reste la solution la plus fiable toute l'année. La route depuis Alger, environ 470 km et 6 heures de trajet, est une troisième option pour les voyageurs déjà en Algérie ou arrivant par un autre point d'entrée."
 ---
 
-<p>Oui : le <strong>port de Skikda accueille des traversées maritimes</strong> reliées à la France, principalement vers Marseille, opérées de façon saisonnière par les compagnies nationales algériennes. Pour les voyageurs qui préfèrent éviter l'avion ou qui emmènent un véhicule, c'est une alternative directe, à compléter avec les aéroports de Constantine (environ 100 km) et d'Annaba (environ 110 km) le reste de l'année.</p>
+<p>Oui : le <strong>port de Skikda accueille des traversées maritimes</strong> reliées à la France, principalement vers Marseille, opérées de façon saisonnière par les compagnies nationales algériennes. Pour les voyageurs qui préfèrent éviter l'avion ou qui emmènent un véhicule, c'est une alternative directe, à compléter avec les aéroports de Constantine (environ 100 km) et d'Annaba (environ 100 km) le reste de l'année.</p>
 
 <p>Cette question revient souvent chez les membres de la diaspora algérienne installés en France, qui préparent un retour estival avec armes et bagages : enfants, valises volumineuses, cadeaux pour la famille, parfois une voiture chargée pour tout le séjour. Pour ce profil de voyageur, le ferry change la logique du trajet par rapport à un simple vol vers Constantine ou Annaba. Ce guide explique comment fonctionne cette liaison maritime, dans quels cas elle a du sens par rapport à l'avion, et comment organiser la suite du trajet jusqu'à Filfila et la Résidence Oasis.</p>
 
@@ -66,8 +66,8 @@ faq:
   <tbody>
     <tr><td>Ferry (port de Skikda)</td><td>Transport de véhicule et gros bagages</td><td>Traversée longue, places limitées en été</td></tr>
     <tr><td>Avion via Constantine (~100 km)</td><td>Offre de vols la plus large</td><td>Nécessite ensuite une route ou un transfert</td></tr>
-    <tr><td>Avion via Annaba (~110 km)</td><td>Bonne alternative si vol plus direct</td><td>Distance routière légèrement supérieure</td></tr>
-    <tr><td>Route depuis Alger (~450 km, 6h)</td><td>Flexible pour qui est déjà en Algérie</td><td>Trajet long sur une seule journée</td></tr>
+    <tr><td>Avion via Annaba (~100 km)</td><td>Bonne alternative si vol plus direct</td><td>Distance routière équivalente</td></tr>
+    <tr><td>Route depuis Alger (~470 km, 6h)</td><td>Flexible pour qui est déjà en Algérie</td><td>Trajet long sur une seule journée</td></tr>
   </tbody>
 </table>
 
@@ -132,4 +132,4 @@ faq:
 <p class="p2">Oui, très largement à l'avance pour les départs d'<strong>été</strong>, période où la demande explose du fait du retour saisonnier de nombreuses familles. Les places pour un véhicule se réservent généralement plusieurs mois avant la traversée.</p>
 
 <h3 class="p1">Quelle alternative si aucun ferry n'est disponible aux dates souhaitées ?</h3>
-<p class="p2">L'avion via les aéroports de <strong>Constantine ou d'Annaba</strong>, situés tous deux à une centaine de kilomètres de Filfila, reste la solution la plus fiable toute l'année. La route depuis Alger, environ 450 km et 6 heures de trajet, est une troisième option.</p>
+<p class="p2">L'avion via les aéroports de <strong>Constantine ou d'Annaba</strong>, situés tous deux à une centaine de kilomètres de Filfila, reste la solution la plus fiable toute l'année. La route depuis Alger, environ 470 km et 6 heures de trajet, est une troisième option.</p>

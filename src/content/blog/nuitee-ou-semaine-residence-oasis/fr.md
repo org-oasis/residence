@@ -12,7 +12,7 @@ keywords:
   - réserver une semaine skikda
   - location courte durée skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Chambre meublée d'un appartement de la Résidence Oasis à Filfila, disponible à la réservation dès une nuit"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on réserver une seule nuit à Résidence Oasis ?"

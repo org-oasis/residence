@@ -2,7 +2,7 @@
 title: "Peut-on télétravailler depuis la Résidence Oasis ?"
 description: "Télétravail à Filfila : Wi-Fi inclus dans les 7 logements, studio calme à 700 m de la mer, F3 avec terrasse pour un séjour prolongé, réservation directe."
 datePublished: "2026-09-25"
-dateModified: "2026-09-25"
+dateModified: "2026-12-22"
 cluster: "équipements"
 funnel: "MOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - séjour longue durée résidence oasis
   - digital nomad algérie
 heroImage: "/assets/1-STUDIO/01.avif"
-heroAlt: "Studio Deluxe calme et lumineux de la Résidence Oasis, adapté au télétravail, Filfila, wilaya de Skikda"
+heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on télétravailler depuis la Résidence Oasis ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Le Wi-Fi est-il inclus dans tous les logements ?"
     a: "Oui, le Wi-Fi fait partie des équipements communs à tous les logements de la résidence, au même titre que la climatisation, la télévision, le réfrigérateur et le lave-linge. Aucun supplément n'est facturé pour la connexion internet."
   - q: "Quel format choisir pour un séjour télétravail en solo ?"
-    a: "Le Studio Deluxe, au rez-de-chaussée et sans escalier, correspond au profil d'un télétravailleur seul : un coin nuit, une cuisine équipée et une salle de bain sur 23 m², pour une capacité de base de 3 personnes."
+    a: "Le Studio Deluxe, au 1er étage, correspond au profil d'un télétravailleur seul : un coin nuit, une cuisine équipée et une salle de bain sur 23 m², pour une capacité de base de 3 personnes."
   - q: "Peut-on rester plusieurs semaines pour un séjour télétravail ?"
     a: "Oui, la résidence accueille des séjours de longue durée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui réduit le coût d'un séjour d'un mois ou plus combinant travail et vacances."
   - q: "Y a-t-il un décalage horaire à gérer avec l'Europe ?"
@@ -51,11 +51,11 @@ faq:
 
 <h3>Studio Deluxe pour un travailleur seul</h3>
 
-<p>Le <a href="/fr/apartments/studio-deluxe-1">studio deluxe au rez-de-chaussée</a> convient à une personne qui voyage seule pour travailler à distance. Sur 23 m², il regroupe un coin nuit, une cuisine équipée et une salle de bain, pour une capacité de base de 3 personnes. Situé au rez-de-chaussée, sans escalier, il facilite aussi les allers-retours quotidiens avec du matériel ou des courses. Un article dédié détaille plus largement <a href="/fr/blog/appartement-solo-skikda">le choix d'un appartement pour un séjour solo</a>.</p>
+<p>Le <a href="/fr/apartments/studio-deluxe-1">studio deluxe au 1er étage</a> convient à une personne qui voyage seule pour travailler à distance. Sur 23 m², il regroupe un coin nuit, une cuisine équipée et une salle de bain, pour une capacité de base de 3 personnes. Il n'y a qu'un étage à monter, par l'escalier, avec du matériel ou des courses. Un article dédié détaille plus largement <a href="/fr/blog/appartement-solo-skikda">le choix d'un appartement pour un séjour solo</a>.</p>
 
 <h3>F2 pour un couple qui travaille à distance</h3>
 
-<p>Pour deux personnes qui télétravaillent en parallèle, un F2 classique ou moderne offre une pièce de vie distincte de la chambre, ce qui permet de séparer un espace bureau improvisé du reste du logement. La capacité de base est de 4 personnes, avec possibilité d'ajouter jusqu'à 2 personnes supplémentaires moyennant un supplément si le séjour inclut des invités ponctuels.</p>
+<p>Pour deux personnes qui télétravaillent en parallèle, un F2 classique ou moderne offre une pièce de vie distincte de la chambre, ce qui permet de séparer un espace bureau improvisé du reste du logement. La capacité de base est de 4 personnes, avec possibilité d'ajouter jusqu'à 2 personnes supplémentaires moyennant un supplément si d'autres personnes dorment sur place, à déclarer dès la réservation.</p>
 
 <h3>F3 avec terrasse pour une famille en télétravail prolongé</h3>
 
@@ -112,7 +112,7 @@ faq:
 <p class="p2">Oui, le Wi-Fi fait partie des <strong>équipements communs</strong> à tous les logements de la résidence, au même titre que la climatisation, la télévision et le lave-linge. Aucun supplément n'est facturé pour la connexion internet.</p>
 
 <h3 class="p1">Quel format choisir pour un séjour télétravail en solo ?</h3>
-<p class="p2">Le <a href="/fr/apartments/studio-deluxe-1">studio deluxe au rez-de-chaussée</a>, sans escalier, correspond au profil d'un télétravailleur seul : coin nuit, cuisine équipée et salle de bain sur 23 m², pour une capacité de base de 3 personnes.</p>
+<p class="p2">Le <a href="/fr/apartments/studio-deluxe-1">studio deluxe au 1er étage</a> correspond au profil d'un télétravailleur seul : coin nuit, cuisine équipée et salle de bain sur 23 m², pour une capacité de base de 3 personnes.</p>
 
 <h3 class="p1">Peut-on rester plusieurs semaines pour un séjour télétravail ?</h3>
 <p class="p2">Oui, la résidence accueille des séjours de longue durée. Une <strong>remise de 10 % s'applique à partir de 7 nuits</strong>, ce qui réduit le coût d'un séjour d'un mois ou plus combinant travail et vacances.</p>

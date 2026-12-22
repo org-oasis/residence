@@ -12,7 +12,7 @@ keywords:
   - heure été algérie
   - planifier séjour skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Coucher de soleil sur la côte de Filfila, wilaya de Skikda, illustrant l'heure locale algérienne"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le décalage horaire entre l'Algérie et la France ?"

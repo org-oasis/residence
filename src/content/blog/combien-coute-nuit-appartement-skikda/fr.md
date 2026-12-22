@@ -12,7 +12,7 @@ keywords:
   - location appartement skikda
   - réduction long séjour skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Vue de la côte de Filfila depuis la Résidence Oasis, Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le prix moyen d'une nuit en appartement à Skikda ?"

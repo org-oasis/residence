@@ -1,90 +1,105 @@
 ---
 title: "Is Residence Oasis Accessible for Disabled Guests?"
-description: "Accessibility at Residence Oasis: ground-floor studio, first-floor F2 units, included parking and tips before booking in Filfila, Skikda."
-heroAlt: "Ground-floor Deluxe Studio at Residence Oasis, step-free, Filfila, Skikda province"
+description: "No: the 7 apartments at Residence Oasis are on floors 1 to 3, by the stairs. What to ask before booking in Filfila, and when to look for another place."
+heroAlt: "Deluxe Studio on the first floor of Residence Oasis, with bed and seating area, Filfila, Skikda province"
 faq:
   - q: "Is Residence Oasis accessible for guests with reduced mobility?"
-    a: "Partly. The Deluxe Studio sits on the ground floor with no stairs, and the two F2 units on the first level limit the climb to a single floor. No certified medical accessibility feature (approved wheelchair ramp, adapted roll-in shower) is guaranteed across the residence's 7 apartments: any specific need must be described over WhatsApp before booking to confirm the layout works."
-  - q: "Which unit should I pick first for a mobility need?"
-    a: "The Deluxe Studio, the only unit directly at ground level, is the priority choice. It sleeps up to 3 people. For a couple or small family of 4 who can manage one flight of stairs, the Classic F2 or the F2 with private jacuzzi, both on the first level, remain reasonable alternatives."
-  - q: "Is there parking close to the entrance to make access easier?"
-    a: "Yes, free parking is a shared feature across every unit at the residence. It keeps the distance between the vehicle and the building entrance short, which matters for a wheelchair, a walker, or bulky medical equipment."
-  - q: "How do I reach Filfila by plane from abroad with reduced mobility?"
-    a: "There is no airport in Skikda itself. The closest air route runs through Constantine airport (Mohamed Boudiaf), about 100 km from Filfila, or Annaba airport (Rabah Bitat), about 110 km away. Reduced-mobility passenger assistance is normally requested in advance directly with the airline, before the final road transfer to Filfila."
-  - q: "Are rates different for an adapted unit?"
-    a: "No, no surcharge applies for the access level. The base rate for the Deluxe Studio starts at {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD per night, with a 10% discount from 7 nights, same as every other unit at the residence."
-  - q: "What if my specific needs aren't confirmed in the listing?"
-    a: "Contacting the team directly on WhatsApp before paying the deposit is the only reliable way to confirm a unit matches a specific need. Describing the required door width, the mobility aid used (wheelchair, walker, cane) and any bathroom constraint gets you a concrete answer before booking."
+    a: "<strong>No</strong>, not in a wheelchair. The 7 apartments are on floors 1 to 3, by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay."
+  - q: "Which unit should I pick if I can climb one floor?"
+    a: "A <strong>first-floor</strong> unit: the deluxe studio for 3 guests, or the classic F2 or the F2 with private jacuzzi for 4 guests. Ask for the number of steps first."
+  - q: "Is there parking close to the entrance?"
+    a: "Parking is free on the street, opposite the residence, with no attendant. No disabled bay is advertised, and there are still stairs between the street and the apartments."
+  - q: "How do I reach Filfila by plane with reduced mobility?"
+    a: "There is no airport in Skikda. The closest are <strong>Constantine</strong> (Mohamed Boudiaf), about 100 km from Filfila, and <strong>Annaba</strong> (Rabah Bitat), about 110 km away. Assistance is requested in advance from the airline."
+  - q: "Do rates change with the floor?"
+    a: "No. The rate depends on the format and the season, not on the floor. The first-floor studio starts at <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD</strong> per night, with a 10% discount from 7 nights."
+  - q: "What should I ask before paying the deposit?"
+    a: "Ask by phone, WhatsApp or Telegram for the number of steps, the door width and the bathroom layout, with photos. If an answer does not match your need, do not book."
 ---
 
-<p>Residence Oasis is <strong>partly accessible</strong> for guests with reduced mobility: one studio sits directly on the ground floor and two F2 units on the first level limit the stairs, across the residence's 7 apartments in Filfila, 700 m from the sea. No certified medical equipment is guaranteed across the whole building, which means describing your exact need before booking is essential.</p>
+<p><strong>No, Residence Oasis is not wheelchair accessible.</strong> None of the 7 apartments is on the ground floor: the lowest ones are on the first floor, one level up. You reach them by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay.</p>
 
-<p>Accessibility comes up often among travelers planning a stay with a mobility limitation, whether permanent or temporary after surgery. Between listings that overstate the word "accessible" with no real detail and those that say nothing at all, it is hard to plan ahead. This article covers what is actually verifiable at Residence Oasis, what still needs confirming case by case, and how to organize a smooth stay in Filfila, Skikda province, with a mobility constraint.</p>
+<p>The answer is less clear-cut for a traveler who walks with a cane, tires quickly or is recovering from an injury. One floor may be possible, as long as you know the number of steps before you pay. This article sets out what is certain, what is not documented and the questions to ask for a stay in Filfila, Skikda province.</p>
 
-<h2>Understanding PRM accessibility in Algeria and Skikda</h2>
+<h2>Understanding accessibility before you book</h2>
 
-<p>Accessible tourism remains a young segment in Algeria, and Skikda province is no exception. Few establishments carry an official accessibility certification, and the urban infrastructure (sidewalks, pedestrian crossings, public ramps) stays uneven depending on the area, including around Filfila. That does not make a stay impossible, but it does mean individual preparation matters more than in a country with uniform, enforced accessibility standards.</p>
+<p>A listing can use the word "accessible" without saying how you get into the unit. The only reliable method is to ask for facts: a number of steps, a door width, a photo of the entrance.</p>
 
-<h3>What "accessible" covers here, and what it does not guarantee</h3>
+<h3>What the word "accessible" should guarantee</h3>
 
-<p>In this article, "accessible" specifically means no stairs, or fewer stairs, between the building entrance and the unit, plus nearby parking. It does not guarantee a standardized door width, a roll-in shower, grab bars, or certified wheelchair access. Those specifics must be checked directly with the team before booking, rather than assumed from the words "ground floor" alone.</p>
+<p>A unit is not suitable for a wheelchair unless it has a step-free entrance or a wide enough lift, wide enough doors and a bathroom with room to turn. Residence Oasis does not meet the first condition, which is enough to answer no.</p>
 
-<h2>The most suitable units at Residence Oasis</h2>
+<h2>The floors of the 7 apartments</h2>
 
-<p>Of the residence's 7 apartments, three sit on the ground floor or first level, which meaningfully reduces stair constraints compared with the units on higher floors.</p>
+<table>
+  <thead>
+    <tr><th>Apartment</th><th>Floor</th><th>Floors to climb</th><th>Base capacity</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Deluxe Studio</td><td>1st</td><td>1</td><td>3 guests</td></tr>
+    <tr><td>Classic F2</td><td>1st</td><td>1</td><td>4 guests</td></tr>
+    <tr><td>F2 with private jacuzzi</td><td>1st</td><td>1</td><td>4 guests</td></tr>
+    <tr><td>The three other F2 units</td><td>2nd</td><td>2</td><td>4 guests</td></tr>
+    <tr><td>F3 with private terrace</td><td>3rd</td><td>3</td><td>8 guests</td></tr>
+  </tbody>
+</table>
 
-<h3>The Deluxe Studio on the ground floor</h3>
+<h3>The first-floor units</h3>
 
-<p>The <a href="/en/apartments/studio-deluxe-1">ground-floor deluxe studio</a> is the only unit directly at ground level, with no steps at all between the residence entrance and the apartment door. It suits a solo traveler, a couple, or a parent with one child, with a base capacity of 3 people. This is the format to prioritize for a mobility need.</p>
+<p>The <a href="/en/apartments/studio-deluxe-1">deluxe studio</a>, the <a href="/en/apartments/f2-classique-2">classic F2</a> and the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> need one floor of stairs, and the staircase has a handrail. They may suit someone who climbs stairs slowly, with a pause or the help of a relative.</p>
 
-<h3>The first-floor F2 units</h3>
+<h3>The second and third floors, best avoided</h3>
 
-<p>The <a href="/en/apartments/f2-classique-2">F2 family-friendly apartment</a> and the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> both sit on the first level of the building. They involve climbing a single flight of stairs from the entrance, against two or three for the units on higher floors. Each sleeps up to 4 people as a base, with up to 2 extra guests possible for a surcharge.</p>
+<p>The other F2 units are on the second floor and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is on the third. Despite its size, the F3 does not suit a traveler who has trouble walking: there are three floors to climb on every outing.</p>
 
-<h3>The F3: a less suitable format</h3>
+<h2>Parking and arrival on site</h2>
 
-<p>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, sized for 8 people, sits on an upper floor of the building. Despite its terrace and generous capacity for an extended family, it is not the recommended priority for a traveler with reduced mobility, because of the number of steps from the entrance.</p>
+<p>Parking is free on the street, opposite the residence, with no attendant and no advertised disabled bay. A relative can drop the luggage at the entrance, but it then has to go up the stairs. For heavy or bulky medical equipment, these stairs are a real obstacle.</p>
 
-<h2>Parking, transfer and arriving on site</h2>
+<h2>Bathroom and door width: what to ask</h2>
 
-<p>Free parking is a shared feature across every unit at the residence. It sits close to the building entrance, which limits the distance between the vehicle and the unit — an important point for a wheelchair, a walker, or bulky medical equipment (a portable oxygen concentrator, a foldable medical bed, and so on). Unloading luggage directly from the parking area avoids an intermediate transfer that often complicates arrival at places with no dedicated parking.</p>
-
-<h2>Bathroom and door width: what to check before booking</h2>
-
-<p>Neither the exact door width nor the precise bathroom layout (roll-in shower, grab bars, sink height) is standardized across the residence's 7 apartments. Before booking, it remains essential to describe:</p>
+<p>The door widths and bathroom layouts are not published. No grab bar or step-free shower is advertised. Before booking, ask for:</p>
 
 <ul>
-  <li>The mobility aid used (manual or electric wheelchair, walker, cane, crutches)</li>
-  <li>The minimum door width needed</li>
-  <li>Whether a roll-in shower is required rather than a bathtub</li>
-  <li>Whether a companion is traveling along and the total number of guests</li>
-  <li>Any medical equipment to set up or plug in on site</li>
+  <li>The number of steps between the street and the apartment door</li>
+  <li>The width of the front door and the bathroom door</li>
+  <li>The type of shower or bathtub, and the height of the edge to step over</li>
+  <li>The space available beside the bed for a walker</li>
 </ul>
 
-<p>A clear answer over <a href="/en/contact">WhatsApp, Telegram and phone</a> before paying the deposit is the only reliable way to confirm a format matches the real need, rather than discovering a mismatch on arrival.</p>
+<p>Ask these questions <a href="/en/contact">by phone, WhatsApp or Telegram</a> before paying the deposit, and request photos. If an answer does not suit you, do not book.</p>
 
 <h2>Getting around Skikda and Filfila with reduced mobility</h2>
 
-<p>Once on site, renting a car remains the most flexible solution for a traveler with reduced mobility, as local public transport is not designed for wheelchair accessibility. Sidewalks and pedestrian access stay uneven depending on the area, particularly around the beaches and traditional markets, which is reason enough to favor car-based outings over extended walking, especially away from Filfila's main thoroughfares.</p>
+<p>A car, with a relative or a driver, remains the simplest option for outings. Check the state of the pavements and the access to each beach on the spot: sand and steps make it hard for a wheelchair to pass. Also ask restaurants and sites whether there are steps at the entrance before you go.</p>
 
-<h2>Traveling to Filfila from abroad or another province</h2>
+<h2>Travelling to Filfila from abroad</h2>
 
-<p>There is no airport in Skikda. The closest air route runs through Constantine airport (Mohamed Boudiaf), about 100 km from Filfila, or Annaba airport (Rabah Bitat), about 110 km away. Reduced-mobility passenger assistance is normally booked in advance directly with the airline, before organizing the final road transfer to Filfila, ideally by private car or with a driver informed of the specific need.</p>
+<p>There is no airport in Skikda. The two closest are Constantine (Mohamed Boudiaf), about 100 km from Filfila, and Annaba (Rabah Bitat), about 110 km away. Request reduced-mobility assistance from your airline as soon as you book the ticket, then arrange the road transfer with a driver who knows your needs.</p>
 
-<h2>Checklist before booking for a mobility need</h2>
+<h2>Finding a suitable place elsewhere</h2>
+
+<p>If stairs are out of the question, look for a hotel with a lift or a ground-floor unit, in Skikda or in another town. Get these three points confirmed in writing before you pay.</p>
 
 <ul>
-  <li>Prioritize the ground-floor Deluxe Studio, or one of the two first-level F2 units</li>
-  <li>Describe precisely the mobility aid used and the required door width</li>
-  <li>Check the bathroom layout before booking, rather than assuming it</li>
-  <li>Confirm the need for parking near the entrance for medical equipment transport</li>
-  <li>Plan the transfer from Constantine or Annaba airport and the related assistance services</li>
-  <li>Arrange a rental car on site to limit extended walking</li>
+  <li>You enter from the street on the level, or by an access ramp</li>
+  <li>The lift serves the lobby and the floor of the room, and the wheelchair fits inside</li>
+  <li>The bathroom lets you use the shower and the toilet with your mobility aid</li>
+</ul>
+
+<h2>Checklist before booking at Residence Oasis</h2>
+
+<ul>
+  <li>Check that the person can climb at least one floor of stairs, several times a day</li>
+  <li>Ask for a first-floor unit, and have it confirmed</li>
+  <li>Get the number of steps and the bathroom layout</li>
+  <li>Plan for someone to carry the luggage</li>
+  <li>Ask a doctor's opinion after a recent operation or injury</li>
 </ul>
 
 <h2>Comparing the formats available at the residence</h2>
 
-<p>The table below summarizes the access level, base capacity and rate of each format at the residence.</p>
+<p>The table below sums up the capacity and base rate of each format.</p>
 
 {{PRICING_TABLE}}
 
@@ -92,32 +107,32 @@ faq:
 
 <h2>Compare before booking</h2>
 
-<p>For more detail, <a href="/en/blog/appartement-rez-de-chaussee-skikda">a dedicated article on the ground-floor apartment</a> covers the three units at ground level or the first floor in depth. <a href="/en/blog/equipements-appartements-skikda">An article on apartment amenities</a> reviews what each unit includes, and <a href="/en/blog/quelle-taille-appartement-choisir">a guide on choosing the right apartment size</a> helps compare formats based on the traveling group.</p>
+<p><a href="/en/blog/appartement-rez-de-chaussee-skikda">An article on the floor of each apartment</a> explains how to limit the effort on the first floor. <a href="/en/blog/equipements-appartements-skikda">An article on amenities</a> reviews each unit, and <a href="/en/blog/quelle-taille-appartement-choisir">a guide on apartment size</a> helps you compare the formats by number of travelers.</p>
 
-<h2>Booking an adapted unit at Residence Oasis</h2>
+<h2>Booking, if one floor is possible</h2>
 
-<p>Booking happens directly over WhatsApp, with no intermediary or platform commission. A one-night deposit paid by CCP bank transfer confirms the dates, and the balance is settled on arrival in dinars or euros, with no deposit required. Mentioning the exact mobility need at the first contact gets a concrete answer before committing to anything.</p>
+<p>Booking is done directly, with no middleman and no commission. Describe your need first, wait for a clear answer, then pay the one-night deposit by CCP bank transfer. The balance is paid on arrival, in dinars or euros, with no security deposit.</p>
 
 <h2>Conclusion</h2>
 
-<p>Residence Oasis offers real but partial accessibility: a ground-floor studio and two first-level F2 units reduce stair constraints compared with a building with no step-free alternative, without amounting to a strictly certified accessible accommodation. Transparency before booking remains the deciding factor: describing your exact need over WhatsApp gets a reliable answer rather than relying on assumptions. To picture the units, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/apartments">all residence accommodations</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> cover the other practical aspects of the stay.</p>
+<p>Residence Oasis <strong>does not suit a wheelchair user or anyone who cannot climb stairs</strong>: its apartments start on the first floor. For a traveler who can climb one floor, the studio and two F2 units remain possible, once the number of steps and the bathroom have been checked. The <a href="/en/gallery">residence photo gallery</a> and <a href="/en/apartments">all the accommodations</a> show each format, and <a href="/en/blog">more tips on the blog</a> help you prepare the stay.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is Residence Oasis accessible for guests with reduced mobility?</h3>
-<p class="p2">Partly. The <strong>Deluxe Studio</strong> is on the ground floor with no stairs, and the two F2 units on the first level limit the climb to a single floor. No certified medical equipment is guaranteed across the residence's 7 apartments: describe your specific need over <a href="/en/contact">WhatsApp, Telegram and phone</a> before booking.</p>
+<p class="p2"><strong>No</strong>, not in a wheelchair. The 7 apartments are on floors 1 to 3, by the stairs, and there is no lift. Anyone who cannot climb stairs should choose another place to stay.</p>
 
-<h3 class="p1">Which unit should I pick first for a mobility need?</h3>
-<p class="p2">The <strong>Deluxe Studio</strong>, the only unit directly at ground level, is the priority choice. For a couple or small family managing one flight of stairs, the <a href="/en/apartments/f2-classique-2">Classic F2</a> or the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, both on the first level, remain reasonable alternatives.</p>
+<h3 class="p1">Which unit should I pick if I can climb one floor?</h3>
+<p class="p2">A <strong>first-floor</strong> unit: the <a href="/en/apartments/studio-deluxe-1">deluxe studio</a> for 3 guests, or the <a href="/en/apartments/f2-classique-2">classic F2</a> or the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> for 4 guests. Ask for the number of steps first.</p>
 
-<h3 class="p1">Is there parking close to the entrance to make access easier?</h3>
-<p class="p2">Yes, <strong>free parking</strong> is shared across every unit at the residence, close to the building entrance, which limits the distance to cover for a wheelchair or bulky medical equipment.</p>
+<h3 class="p1">Is there parking close to the entrance?</h3>
+<p class="p2">Parking is free on the street, opposite the residence, with no attendant. No disabled bay is advertised, and there are still stairs between the street and the apartments.</p>
 
 <h3 class="p1">How do I reach Filfila by plane with reduced mobility?</h3>
-<p class="p2">There is no airport in Skikda itself. The route runs through <strong>Constantine</strong> airport (Mohamed Boudiaf), about 100 km from Filfila, or <strong>Annaba</strong> airport (Rabah Bitat), about 110 km away. PRM assistance is requested in advance with the airline.</p>
+<p class="p2">There is no airport in Skikda. The closest are <strong>Constantine</strong> (Mohamed Boudiaf), about 100 km from Filfila, and <strong>Annaba</strong> (Rabah Bitat), about 110 km away. Assistance is requested in advance from the airline.</p>
 
-<h3 class="p1">Are rates different for an adapted unit?</h3>
-<p class="p2">No, no surcharge applies for the access level. The base rate stays from <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD</strong> per night for the Deluxe Studio, with a 10% discount from 7 nights.</p>
+<h3 class="p1">Do rates change with the floor?</h3>
+<p class="p2">No. The rate depends on the format and the season, not on the floor. The first-floor studio starts at <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DZD</strong> per night, with a 10% discount from 7 nights.</p>
 
-<h3 class="p1">What if my specific needs aren't confirmed in the listing?</h3>
-<p class="p2">Contacting the team directly over <a href="/en/contact">WhatsApp, Telegram and phone</a> before paying the deposit is the only reliable way to confirm a unit matches a specific need, whether about door width, bathroom layout or mobility aid used.</p>
+<h3 class="p1">What should I ask before paying the deposit?</h3>
+<p class="p2">Ask <a href="/en/contact">by phone, WhatsApp or Telegram</a> for the number of steps, the door width and the bathroom layout, with photos. If an answer does not match your need, do not book.</p>

@@ -1,6 +1,6 @@
 ---
 title: "Où observer les oiseaux près de Skikda, à Guerbès-Senhadja ?"
-description: "Réserve humide de Guerbès-Senhadja près de Skikda : observation ornithologique, meilleure période, accès depuis Filfila et conseils pratiques."
+description: "Zone humide de Guerbès-Senhadja près de Skikda : observation ornithologique, meilleure période, accès depuis Filfila et conseils pratiques."
 datePublished: "2026-10-20"
 dateModified: "2026-12-22"
 cluster: "excursions"
@@ -12,7 +12,7 @@ keywords:
   - ornithologie wilaya skikda
   - excursion nature skikda
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Zone humide côtière de Guerbès-Senhadja, halte d'oiseaux migrateurs à l'est de la wilaya de Skikda"
+heroAlt: "Plage de sable et vagues devant des montagnes boisées"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve la zone humide de Guerbès-Senhadja ?"
@@ -24,9 +24,9 @@ faq:
   - q: "Faut-il un guide pour visiter la zone humide ?"
     a: "Ce n'est pas obligatoire, mais un accompagnateur local ou un guide connaissant le site aide à repérer les meilleurs points d'observation et à adopter une distance respectueuse envers la faune. Sans guide, prévoir des jumelles et rester sur les chemins existants reste la meilleure approche pour une première visite."
   - q: "Peut-on combiner cette visite avec Chetaïbi ?"
-    a: "Oui, la réserve se trouve sur le même axe que l'excursion vers Chetaïbi, ce qui permet d'enchaîner une matinée nature et une après-midi sur les criques du village de pêcheurs, ou inversement, pour les voyageurs disposant d'une journée complète."
+    a: "Oui, le site se trouve sur le même axe que l'excursion vers Chetaïbi, ce qui permet d'enchaîner une matinée nature et une après-midi sur les criques du village de pêcheurs, ou inversement, pour les voyageurs disposant d'une journée complète."
   - q: "La visite convient-elle aux enfants ?"
-    a: "Elle convient surtout à des enfants déjà sensibilisés à la nature et capables de rester calmes et silencieux près des zones d'observation, condition nécessaire pour apercevoir les oiseaux sans les effrayer. Pour une sortie nature plus courte et plus accessible en famille, la réserve naturelle de Filfila, bien plus proche de la résidence, reste une alternative plus simple."
+    a: "Elle convient surtout à des enfants déjà sensibilisés à la nature et capables de rester calmes et silencieux près des zones d'observation, condition nécessaire pour apercevoir les oiseaux sans les effrayer. Pour une sortie plus courte et plus simple en famille, une marche sur la plage Larbi Ben M'hidi, à Filfila, reste une bonne alternative."
 ---
 
 <p>La <strong>zone humide de Guerbès-Senhadja</strong>, à l'est de la wilaya de Skikda, compte parmi les sites les moins connus des visiteurs de passage mais parmi les plus intéressants pour l'observation ornithologique de la région. Depuis Filfila, la route part vers l'est, sur le même axe que Chetaïbi : environ 23 km et une demi-heure jusqu'aux abords de cette zone humide protégée.</p>
@@ -39,11 +39,11 @@ faq:
 
 <h3>Localisation par rapport à Skikda et Chetaïbi</h3>
 
-<p>La zone humide se situe à l'intérieur des terres, à l'est du centre de Skikda, sur un axe proche de celui qui dessert Chetaïbi plus loin sur la côte. La réserve naturelle de Filfila est directement accessible depuis le quartier Jeanne d'Arc. Guerbès-Senhadja demande environ une demi-heure de voiture vers l'est, sans passer par Skikda : une excursion d'une demi-journée.</p>
+<p>La zone humide se situe à l'intérieur des terres, à l'est du centre de Skikda, sur un axe proche de celui qui dessert Chetaïbi plus loin sur la côte. Depuis le quartier Jeanne d'Arc, Guerbès-Senhadja demande environ une demi-heure de voiture vers l'est, sans passer par Skikda : une excursion d'une demi-journée.</p>
 
 <h3>Un écosystème différent de celui de Filfila</h3>
 
-<p>Là où la réserve de Filfila combine forêt de chêne-liège, dunes et zone humide sur un même massif côtier, Guerbès-Senhadja est dominée par des plans d'eau et des marais plus ouverts, un habitat qui favorise particulièrement les oiseaux d'eau plutôt que la faune forestière.</p>
+<p>Là où Filfila associe des collines boisées et une longue plage de sable, Guerbès-Senhadja est dominée par des plans d'eau et des marais plus ouverts, un habitat qui favorise particulièrement les oiseaux d'eau plutôt que la faune forestière.</p>
 
 <h2>Quels oiseaux observer à Guerbès-Senhadja</h2>
 
@@ -83,26 +83,26 @@ faq:
 
 <p>Contrairement aux plages de Filfila ou au port de Stora, Guerbès-Senhadja reçoit peu de visiteurs en dehors des amateurs d'ornithologie et des habitants de la région. Cette faible fréquentation profite directement à la faune, moins dérangée qu'elle ne le serait sur un site plus médiatisé. Les visiteurs occasionnels gagnent à adopter les mêmes réflexes que les habitués : rester discret, limiter le bruit et éviter de s'écarter des chemins existants pour ne pas abîmer la végétation des marais.</p>
 
-<h2>Guerbès-Senhadja comparée à la réserve naturelle de Filfila</h2>
+<h2>Guerbès-Senhadja comparée à la forêt de Filfila</h2>
 
 <table>
   <thead>
-    <tr><th>Critère</th><th>Guerbès-Senhadja</th><th>Réserve naturelle de Filfila</th></tr>
+    <tr><th>Critère</th><th>Guerbès-Senhadja</th><th>Forêt de Filfila</th></tr>
   </thead>
   <tbody>
     <tr><td>Distance depuis Filfila</td><td>Environ 23 km, à l'est</td><td>Sur place, massif de Filfila</td></tr>
-    <tr><td>Écosystème dominant</td><td>Plans d'eau et marais</td><td>Forêt de chêne-liège, dunes, zone humide</td></tr>
-    <tr><td>Activité phare</td><td>Observation ornithologique</td><td>Promenade nature, faune variée</td></tr>
-    <tr><td>Accès</td><td>Voiture indispensable</td><td>Proche, accès facilité</td></tr>
-    <tr><td>Idéal pour</td><td>Amateurs d'ornithologie</td><td>Sortie nature en famille</td></tr>
+    <tr><td>Écosystème dominant</td><td>Plans d'eau et marais</td><td>Collines boisées, chêne-liège et maquis</td></tr>
+    <tr><td>Activité phare</td><td>Observation ornithologique</td><td>Marche, hors saison des incendies</td></tr>
+    <tr><td>Accès</td><td>Voiture indispensable</td><td>Proche, fermée au public pendant la saison des incendies</td></tr>
+    <tr><td>Idéal pour</td><td>Amateurs d'ornithologie</td><td>Marche courte en automne ou en hiver</td></tr>
   </tbody>
 </table>
 
-<p>Pour une première approche de la nature de la wilaya sans long trajet, la <a href="/fr/blog/reserve-naturelle-filfila">réserve naturelle de Filfila</a> reste la sortie la plus simple depuis la résidence. Guerbès-Senhadja s'adresse davantage aux voyageurs déjà familiers du secteur ou spécifiquement intéressés par l'observation ornithologique.</p>
+<p>La <a href="/fr/blog/reserve-naturelle-filfila">forêt de Filfila</a> est la plus proche de la résidence, mais elle n'est pas ouverte toute l'année. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts. Guerbès-Senhadja reste la meilleure sortie pour qui s'intéresse aux oiseaux.</p>
 
 <h2>Combiner avec Chetaïbi et le reste de l'est de la wilaya</h2>
 
-<p>La zone humide se trouve sur le même axe que l'excursion vers <a href="/fr/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, ce qui permet d'enchaîner une matinée d'observation ornithologique et une après-midi sur les criques du village de pêcheurs. Pour un programme plus ambitieux, l'ensemble de la sortie peut aussi s'intégrer à un trajet vers <a href="/fr/blog/annaba-depuis-skikda">Annaba</a>, plus loin sur la même route côtière. Les voyageurs qui cherchent d'autres idées de randonnées ou de sorties nature dans la wilaya peuvent aussi consulter l'article sur les <a href="/fr/blog/meilleures-randonnees-wilaya-skikda">meilleures randonnées de la wilaya de Skikda</a>.</p>
+<p>La zone humide se trouve sur le même axe que l'excursion vers <a href="/fr/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, ce qui permet d'enchaîner une matinée d'observation ornithologique et une après-midi sur les criques du village de pêcheurs. Pour un programme plus ambitieux, l'ensemble de la sortie peut aussi s'intégrer à un trajet vers <a href="/fr/blog/annaba-depuis-skikda">Annaba</a>, plus loin vers l'est. Les voyageurs qui cherchent d'autres idées de randonnées ou de sorties nature dans la wilaya peuvent aussi consulter l'article sur les <a href="/fr/blog/meilleures-randonnees-wilaya-skikda">meilleures randonnées de la wilaya de Skikda</a>.</p>
 
 <h2>Erreurs fréquentes à éviter</h2>
 
@@ -145,7 +145,7 @@ faq:
 <p class="p2">Ce n'est pas obligatoire, mais un <strong>accompagnateur local</strong> aide à repérer les meilleurs points d'observation. Sans guide, prévoir des jumelles et rester sur les chemins existants.</p>
 
 <h3 class="p1">Peut-on combiner cette visite avec Chetaïbi ?</h3>
-<p class="p2">Oui, la réserve se trouve sur le même axe que l'excursion vers <a href="/fr/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, ce qui permet d'enchaîner une matinée nature et une après-midi sur les criques.</p>
+<p class="p2">Oui, le site se trouve sur le même axe que l'excursion vers <a href="/fr/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, ce qui permet d'enchaîner une matinée nature et une après-midi sur les criques.</p>
 
 <h3 class="p1">La visite convient-elle aux enfants ?</h3>
-<p class="p2">Elle convient surtout à des enfants capables de rester calmes près des zones d'observation. Pour une sortie nature plus simple, la <a href="/fr/blog/reserve-naturelle-filfila">réserve naturelle de Filfila</a>, bien plus proche de la résidence, reste une alternative plus accessible.</p>
+<p class="p2">Elle convient surtout à des enfants capables de rester calmes près des zones d'observation. Pour une sortie plus simple, une marche sur la <strong>plage Larbi Ben M'hidi</strong>, à Filfila, reste une bonne alternative.</p>

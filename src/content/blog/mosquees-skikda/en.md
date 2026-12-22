@@ -1,7 +1,7 @@
 ---
 title: "Which mosques are worth visiting in Skikda?"
 description: "Skikda's mosques: where they cluster downtown, what to wear and how to behave, and how to combine the visit with the rest of the city's heritage."
-heroAlt: "Downtown Skikda streets where historic and recent mosques cluster"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Which mosques should you prioritize in Skikda?"
     a: "Downtown holds most of the offering, with the main mosque of the historic quarter as the most visible landmark thanks to its minaret. Beyond that central point, several more recent mosques dot the surrounding neighborhoods. This isn't a fixed list: it's best to ask locally, in town, to find out which buildings are open to visitors on the day."

@@ -2,7 +2,7 @@
 title: "Comment organiser la garde des enfants à Filfila ?"
 description: "Pas de service de baby-sitting à la Résidence Oasis : quel appartement choisir, matériel bébé et solutions pratiques pour un séjour en famille à Filfila."
 datePublished: "2026-09-19"
-dateModified: "2026-09-19"
+dateModified: "2026-12-22"
 cluster: "famille"
 funnel: "MOFU"
 keywords:
@@ -12,13 +12,13 @@ keywords:
   - appartement famille filfila
   - vacances enfants skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Appartement familial de la Résidence Oasis à Filfila, adapté à un séjour avec de jeunes enfants"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Existe-t-il un service de garde d'enfants à la Résidence Oasis ?"
     a: "Non, la résidence ne propose pas de service formel de baby-sitting sur place. En revanche, plusieurs solutions pratiques permettent d'organiser un séjour en famille sans stress : choix de l'appartement, location de matériel bébé sur demande et réservation de plusieurs logements pour la famille élargie."
   - q: "Quel appartement choisir pour surveiller facilement de jeunes enfants ?"
-    a: "Le F3 avec terrasse privative offre le plus d'espace pour surveiller des enfants en bas âge sans les perdre de vue, avec un séjour spacieux et un extérieur privé. Pour éviter les escaliers avec une poussette ou un enfant qui commence à marcher, le Studio Deluxe ou les F2 du premier niveau restent les options les plus pratiques."
+    a: "Le F3 avec terrasse privative offre le plus d'espace pour surveiller des enfants en bas âge sans les perdre de vue, avec un séjour spacieux et un extérieur privé. Aucun logement n'est de plain-pied : avec une poussette ou un enfant qui commence à marcher, le Studio Deluxe ou les F2 du 1er étage limitent la montée à un seul étage."
   - q: "Peut-on louer du matériel bébé pendant le séjour ?"
     a: "La disponibilité de matériel bébé (lit parapluie, chaise haute) doit être signalée à l'avance et vérifiée selon l'appartement choisi, ce point n'étant pas fourni en standard dans tous les logements. La cuisine équipée permet en revanche de préparer biberons et repas sans dépendre d'un équipement spécifique supplémentaire."
   - q: "Les plages de Filfila sont-elles sécurisées pour de jeunes enfants ?"
@@ -45,11 +45,11 @@ faq:
 
 <h3>Le F3 avec terrasse pour les familles avec plusieurs enfants</h3>
 
-<p>Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> accueille jusqu'à 8 personnes en capacité de base, ce qui en fait le format le plus adapté à une famille nombreuse ou à plusieurs enfants en bas âge. La terrasse privative offre un espace extérieur sécurisé, sans vis-à-vis direct, où les enfants peuvent jouer sous surveillance sans quitter le logement.</p>
+<p>Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> accueille jusqu'à 8 personnes en capacité de base, ce qui en fait le format le plus adapté à une famille nombreuse ou à plusieurs enfants en bas âge. La terrasse privative offre un espace extérieur sans vis-à-vis direct. Elle est au 3e étage, entourée d'un mur de hauteur normale : les enfants y jouent avec un adulte à côté, jamais seuls.</p>
 
-<h3>Le rez-de-chaussée et le premier niveau pour éviter les escaliers</h3>
+<h3>Le 1er étage pour limiter les escaliers</h3>
 
-<p>Avec une poussette ou un enfant qui commence tout juste à marcher, monter plusieurs étages à chaque sortie devient vite contraignant. Le Studio Deluxe et les F2 situés au premier niveau limitent ce désagrément. Le guide dédié à l'<a href="/fr/blog/appartement-rez-de-chaussee-skikda">appartement sans escalier à Skikda</a> détaille précisément quels logements de la résidence se trouvent au rez-de-chaussée ou au premier niveau.</p>
+<p>Avec une poussette ou un enfant qui commence tout juste à marcher, monter plusieurs étages à chaque sortie devient vite contraignant. La résidence n'a pas de logement au rez-de-chaussée. Le Studio Deluxe et les F2 situés au 1er étage limitent la montée à un seul étage. Un guide indique <a href="/fr/blog/appartement-rez-de-chaussee-skikda">à quel étage se trouve chaque appartement de la résidence</a>.</p>
 
 <h3>Le F2 avec jacuzzi, à réserver aux enfants un peu plus grands</h3>
 
@@ -107,7 +107,7 @@ faq:
 <p class="p2">Non, la résidence ne propose pas de service formel de <strong>baby-sitting</strong> sur place. Plusieurs solutions pratiques permettent néanmoins d'organiser un séjour en famille sans stress : choix de l'appartement, matériel bébé sur demande et réservation de plusieurs logements.</p>
 
 <h3 class="p1">Quel appartement choisir pour surveiller facilement de jeunes enfants ?</h3>
-<p class="p2">Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre le plus d'espace pour surveiller des enfants en bas âge. Pour éviter les escaliers, le <strong>Studio Deluxe ou les F2 du premier niveau</strong> restent les options les plus pratiques.</p>
+<p class="p2">Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre le plus d'espace pour surveiller des enfants en bas âge. Aucun logement n'est de plain-pied : le <strong>Studio Deluxe ou les F2 du 1er étage</strong> limitent la montée à un seul étage.</p>
 
 <h3 class="p1">Peut-on louer du matériel bébé pendant le séjour ?</h3>
 <p class="p2">La disponibilité de <strong>matériel bébé</strong> (lit parapluie, chaise haute) doit être signalée à l'avance. Voir le guide <a href="/fr/blog/location-bebe-skikda">location de matériel bébé à Skikda</a> pour les détails.</p>

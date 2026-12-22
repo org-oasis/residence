@@ -2,7 +2,7 @@
 title: "Que voir à Annaba en passant par Skikda ?"
 description: "Annaba depuis Skikda : distance, ce qu'il y a à voir (Hippone, basilique Saint-Augustin, cours de la Révolution) et comment organiser l'excursion."
 datePublished: "2026-08-19"
-dateModified: "2026-08-19"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -12,13 +12,13 @@ keywords:
   - ruines hippone annaba
   - visiter annaba
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Route côtière est-algérienne reliant Skikda à Annaba le long de la Méditerranée"
+heroAlt: "Longue plage de sable au pied de collines vertes, côte est-algérienne"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que voir à Annaba en venant de Skikda ?"
     a: "Le site archéologique d'Hippone, ancienne cité antique associée à Saint Augustin, et la basilique Saint-Augustin qui domine la ville depuis les hauteurs comptent parmi les incontournables. Le cours de la Révolution, artère centrale bordée d'arcades, complète la visite pour qui souhaite aussi découvrir le centre-ville animé."
   - q: "Combien de temps de route entre Skikda et Annaba ?"
-    a: "Comptez environ une à deux heures de route pour une distance d'environ 110 km, l'un des trajets interwilayas les plus courts de la côte est-algérienne. Cette proximité relative permet d'envisager Annaba en excursion d'une journée depuis Filfila sans bouleverser le reste du séjour."
+    a: "Comptez environ 1 heure 25 de route depuis Filfila pour une distance d'environ 85 km, l'un des trajets interwilayas les plus courts de la côte est-algérienne. Cette proximité relative permet d'envisager Annaba en excursion d'une journée depuis Filfila sans bouleverser le reste du séjour."
   - q: "Qu'est-ce que le site d'Hippone ?"
     a: "Hippone est le site archéologique de l'ancienne cité antique où a vécu Saint Augustin, l'une des figures majeures de la pensée chrétienne. Les vestiges visitables témoignent de plusieurs siècles d'occupation successive et constituent l'un des sites patrimoniaux les plus connus de la région d'Annaba."
   - q: "Faut-il une journée complète pour visiter Annaba ?"
@@ -29,7 +29,7 @@ faq:
     a: "Oui, le trajet relativement court par rapport à d'autres excursions de la wilaya rend Annaba accessible aux familles avec de jeunes enfants. Le site d'Hippone en plein air et la promenade en centre-ville offrent un bon équilibre entre découverte patrimoniale et liberté de mouvement pour les enfants."
 ---
 
-<p>Depuis Filfila, <strong>Annaba</strong> se rejoint en environ une à deux heures de route pour une distance d'environ 110 km, l'un des trajets interwilayas les plus courts de la côte est-algérienne. Cette proximité en fait une excursion d'une journée réaliste, avec au programme le site archéologique d'Hippone, la basilique Saint-Augustin et le centre-ville animé autour du cours de la Révolution.</p>
+<p>Depuis Filfila, <strong>Annaba</strong> se rejoint en environ 1 heure 25 de route pour une distance d'environ 85 km, l'un des trajets interwilayas les plus courts de la côte est-algérienne. Cette proximité en fait une excursion d'une journée réaliste, avec au programme le site archéologique d'Hippone, la basilique Saint-Augustin et le centre-ville animé autour du cours de la Révolution.</p>
 
 <p>Pour un voyageur en séjour balnéaire à Filfila, Annaba représente une alternative ou un complément à Constantine pour varier le programme avec une excursion patrimoniale. Cet article détaille ce qu'il y a à voir en priorité, le temps à prévoir pour la visite, la meilleure façon de s'y rendre depuis Skikda, et comment intégrer cette sortie à un séjour organisé autour des plages de la wilaya.</p>
 
@@ -66,8 +66,8 @@ faq:
     <tr><th>Critère</th><th>Annaba</th><th>Constantine</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance depuis Filfila</td><td>~110 km</td><td>~100 km</td></tr>
-    <tr><td>Temps de route</td><td>Une à deux heures</td><td>Une à deux heures</td></tr>
+    <tr><td>Distance depuis Filfila</td><td>~85 km</td><td>~90 km</td></tr>
+    <tr><td>Temps de route</td><td>~1 h 25</td><td>~1 h 20</td></tr>
     <tr><td>Type de patrimoine</td><td>Antique et colonial, ville littorale</td><td>Urbanisme sur canyon, ponts suspendus</td></tr>
     <tr><td>Site phare</td><td>Hippone et basilique Saint-Augustin</td><td>Gorges du Rhummel</td></tr>
     <tr><td>Ambiance</td><td>Ville côtière, front de mer proche</td><td>Ville des hauts plateaux, plus continentale</td></tr>
@@ -82,11 +82,11 @@ faq:
 
 <h3>Aller-retour dans la journée ou nuitée sur place</h3>
 
-<p>Avec environ une à deux heures de route dans chaque sens, un aller-retour dans la journée reste tout à fait réalisable en partant tôt le matin. Cette formule convient bien à un programme concentré sur Hippone et la basilique. Le guide sur les <a href="/fr/blog/excursion-une-journee-skikda">excursions d'une journée depuis Skikda</a> permet de comparer cette option à des sorties plus courtes comme Stora, ou plus longues comme <a href="/fr/blog/visiter-constantine-depuis-skikda">Constantine</a>.</p>
+<p>Avec environ 1 heure 25 de route dans chaque sens, un aller-retour dans la journée reste tout à fait réalisable en partant tôt le matin. Cette formule convient bien à un programme concentré sur Hippone et la basilique. Le guide sur les <a href="/fr/blog/excursion-une-journee-skikda">excursions d'une journée depuis Skikda</a> permet de comparer cette option à des sorties plus courtes comme Stora, ou de durée proche comme <a href="/fr/blog/visiter-constantine-depuis-skikda">Constantine</a>.</p>
 
 <h2>Comment se rendre à Annaba depuis Filfila</h2>
 
-<p>La route reste l'option la plus flexible pour ce trajet d'une à deux heures, avec la possibilité de s'arrêter dans l'une des localités côtières traversées. Pour les voyageurs sans véhicule personnel, le bus et le taxi interwilaya desservent également l'axe reliant les deux villes. Les modalités précises du trajet, kilométrage et options de transport, sont détaillées dans le guide dédié à la <a href="/fr/blog/annaba-skikda-distance">distance entre Annaba et Skikda</a>.</p>
+<p>La route reste l'option la plus flexible pour ce trajet d'environ 1 heure 25, avec la possibilité de s'arrêter dans l'une des localités traversées. Pour les voyageurs sans véhicule personnel, le bus et le taxi interwilaya desservent également l'axe reliant les deux villes. Les modalités précises du trajet, kilométrage et options de transport, sont détaillées dans le guide dédié à la <a href="/fr/blog/annaba-skikda-distance">distance entre Annaba et Skikda</a>.</p>
 
 <h2>Quand organiser cette excursion depuis Filfila</h2>
 
@@ -106,7 +106,7 @@ faq:
   <li>Vouloir tout voir en un aller-retour pressé sans prévoir de marge de temps sur place</li>
   <li>Sous-estimer l'intérêt du site d'Hippone en pensant se limiter au centre-ville</li>
   <li>Partir en pleine chaleur de milieu de journée en été pour la visite du site archéologique en extérieur</li>
-  <li>Ne pas anticiper le trafic côtier en période de forte affluence estivale</li>
+  <li>Ne pas anticiper le trafic en période de forte affluence estivale</li>
   <li>Combiner Annaba et une autre excursion lointaine le même jour, au risque de passer plus de temps sur la route que sur place</li>
 </ul>
 
@@ -118,7 +118,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Voir <strong>Annaba en passant par Skikda</strong> se justifie pleinement pour son héritage antique et patrimonial : le site d'Hippone, la basilique Saint-Augustin et le centre-ville animé autour du cours de la Révolution, à environ une à deux heures de route de Filfila pour 110 km. Une journée complète permet de couvrir l'essentiel, une nuitée sur place apporte plus de confort pour approfondir la visite. Pour visualiser le cadre de départ avant l'excursion, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres excursions possibles depuis Skikda, dont <a href="/fr/blog/visiter-constantine-depuis-skikda">Constantine</a> et le cap Bougaroun.</p>
+<p>Voir <strong>Annaba en passant par Skikda</strong> se justifie pleinement pour son héritage antique et patrimonial : le site d'Hippone, la basilique Saint-Augustin et le centre-ville animé autour du cours de la Révolution, à environ 1 heure 25 de route de Filfila pour 85 km. Une journée complète permet de couvrir l'essentiel, une nuitée sur place apporte plus de confort pour approfondir la visite. Pour visualiser le cadre de départ avant l'excursion, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres excursions possibles depuis Skikda, dont <a href="/fr/blog/visiter-constantine-depuis-skikda">Constantine</a> et le cap Bougaroun.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -126,7 +126,7 @@ faq:
 <p class="p2">Le site archéologique d'<strong>Hippone</strong>, ancienne cité antique associée à Saint Augustin, et la <strong>basilique Saint-Augustin</strong> comptent parmi les incontournables. Le cours de la Révolution complète la visite du centre-ville.</p>
 
 <h3 class="p1">Combien de temps de route entre Skikda et Annaba ?</h3>
-<p class="p2">Comptez <strong>environ une à deux heures de route</strong> pour une distance d'environ 110 km, l'un des trajets interwilayas les plus courts de la côte est-algérienne.</p>
+<p class="p2">Comptez <strong>environ 1 heure 25 de route</strong> depuis Filfila pour une distance d'environ 85 km, l'un des trajets interwilayas les plus courts de la côte est-algérienne.</p>
 
 <h3 class="p1">Qu'est-ce que le site d'Hippone ?</h3>
 <p class="p2">Hippone est le <strong>site archéologique</strong> de l'ancienne cité antique où a vécu Saint Augustin. Les vestiges visitables témoignent de plusieurs siècles d'occupation successive.</p>

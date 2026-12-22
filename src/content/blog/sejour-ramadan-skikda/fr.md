@@ -2,7 +2,7 @@
 title: "Comment vivre le Ramadan lors d'un séjour à Skikda ?"
 description: "Voyager à Skikda pendant le Ramadan : rythme des journées, iftar, activités compatibles avec le jeûne et logement à Filfila pour toute la famille."
 datePublished: "2026-08-31"
-dateModified: "2026-08-31"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,11 +12,11 @@ keywords:
   - séjour ramadan filfila
   - vacances ramadan algérie
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Ruelle et façades de Skikda en fin de journée, cadre pour un séjour pendant le Ramadan"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on visiter Skikda et se baigner pendant le Ramadan ?"
-    a: "Oui, rien n'empêche la baignade pendant le Ramadan, y compris pour les personnes qui jeûnent : l'eau de mer ne rompt pas le jeûne tant qu'elle n'est pas avalée. La saison de baignade à Skikda s'étend de juin à novembre ; si le Ramadan tombe dans cette période une année donnée, les plages de Filfila restent accessibles normalement. Beaucoup de familles adaptent simplement l'horaire de la baignade au matin ou en fin d'après-midi, hors des heures les plus chaudes."
+    a: "Oui, rien n'empêche la baignade pendant le Ramadan, y compris pour les personnes qui jeûnent : l'eau de mer ne rompt pas le jeûne tant qu'elle n'est pas avalée. À Skikda, l'eau est agréable de juin à novembre ; si le Ramadan tombe dans cette période une année donnée, les plages de Filfila restent accessibles. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Beaucoup de familles adaptent simplement l'horaire de la baignade au matin ou en fin d'après-midi, hors des heures les plus chaudes."
   - q: "Les restaurants sont-ils ouverts pendant la journée à Skikda pendant le Ramadan ?"
     a: "La majorité des restaurants et cafés ajustent leurs horaires : beaucoup ferment en journée et rouvrent en fin d'après-midi pour le service de l'iftar, la rupture du jeûne au coucher du soleil. Quelques établissements orientés voyageurs et zones touristiques maintiennent un service allégé en journée. Le plus simple reste de vérifier sur place ou par téléphone avant de se déplacer, les horaires pouvant varier d'un établissement à l'autre."
   - q: "Où trouver un iftar à Skikda ou à Filfila ?"
@@ -110,7 +110,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on visiter Skikda et se baigner pendant le Ramadan ?</h3>
-<p class="p2">Oui, rien n'empêche la <strong>baignade pendant le Ramadan</strong>, y compris pour les personnes qui jeûnent : l'eau de mer ne rompt pas le jeûne tant qu'elle n'est pas avalée. La saison de baignade s'étend de juin à novembre ; si le Ramadan tombe dans cette période, les plages de Filfila restent accessibles normalement.</p>
+<p class="p2">Oui, rien n'empêche la <strong>baignade pendant le Ramadan</strong>, y compris pour les personnes qui jeûnent : l'eau de mer ne rompt pas le jeûne tant qu'elle n'est pas avalée. L'eau est agréable de juin à novembre ; si le Ramadan tombe dans cette période, les plages de Filfila restent accessibles. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h3 class="p1">Les restaurants sont-ils ouverts pendant la journée à Skikda pendant le Ramadan ?</h3>
 <p class="p2">La majorité des restaurants et cafés <strong>ajustent leurs horaires</strong> : beaucoup ferment en journée et rouvrent en fin d'après-midi pour le service de l'iftar. Le plus simple reste de vérifier sur place avant de se déplacer, les horaires variant d'un établissement à l'autre.</p>

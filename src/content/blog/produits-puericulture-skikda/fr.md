@@ -12,7 +12,7 @@ keywords:
   - pharmacie bébé skikda
   - courses bébé algérie
 heroImage: "/assets/2-F2/01.avif"
-heroAlt: "Appartement familial calme adapté à un séjour avec bébé à la Résidence Oasis, Filfila, Skikda"
+heroAlt: "Séjour avec cuisine équipée d'un F2 de la Résidence Oasis à Filfila"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Trouve-t-on des couches et du lait infantile à Filfila ?"
@@ -51,7 +51,7 @@ faq:
 
 <h3>Organiser une sortie ravitaillement</h3>
 
-<p>Une sortie au centre-ville pour compléter les besoins de bébé se combine facilement avec d'autres courses ou une sortie découverte, plutôt que de se limiter à un aller-retour dédié. Comptez environ une vingtaine de minutes de route depuis Filfila, un trajet qui longe en partie le littoral.</p>
+<p>Une sortie au centre-ville pour compléter les besoins de bébé se combine facilement avec d'autres courses ou une sortie découverte, plutôt que de se limiter à un aller-retour dédié. Comptez environ 25 minutes de route depuis Filfila, un trajet qui longe en partie le littoral.</p>
 
 <h2>Pharmacies et produits de santé pour bébé</h2>
 

@@ -12,7 +12,7 @@ keywords:
   - climatisation coupure skikda
   - voyager skikda électricité
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Prise électrique et équipements d'un appartement de la Résidence Oasis, Filfila, wilaya de Skikda"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Les coupures de courant sont-elles fréquentes à Skikda ?"

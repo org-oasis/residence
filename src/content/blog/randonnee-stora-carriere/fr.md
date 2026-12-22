@@ -1,8 +1,8 @@
 ---
-title: "Comment faire la randonnée Stora - Carrière (30 min) ? Guide 2026"
+title: "Comment faire la randonnée Stora - Carrière (30 min) ?"
 description: "Randonnée Stora - Carrière à Skikda : itinéraire, durée, difficulté, meilleure période et conseils pratiques pour cette balade côtière de 30 minutes."
 datePublished: "2026-07-24"
-dateModified: "2026-07-24"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - que faire à stora
   - randonnée courte skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Sentier côtier rocheux entre Stora et la Carrière, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Combien de temps dure la randonnée Stora - Carrière ?"
@@ -26,7 +26,7 @@ faq:
   - q: "Peut-on faire cette randonnée avec des enfants ?"
     a: "Oui pour des enfants habitués à marcher et accompagnés, la courte durée du parcours convenant bien à un public familial. Une vigilance constante reste nécessaire près des passages en surplomb de la côte rocheuse, sans garde-corps sur la majorité du tracé. Pour de très jeunes enfants, privilégier plutôt une sortie plage classique à Filfila ou à Stora."
   - q: "Peut-on combiner cette randonnée avec une baignade à Stora ?"
-    a: "Oui, c'est même la combinaison la plus courante. La randonnée se prête bien à une sortie en matinée, avant que la chaleur ne monte, suivie d'une baignade sur la Grande Plage de Stora ou d'un moment au port pour observer les bateaux et éventuellement réserver une excursion en mer l'après-midi."
+    a: "Oui, c'est même la combinaison la plus courante. La randonnée se prête bien à une sortie en matinée, avant que la chaleur ne monte, suivie d'une baignade sur la Grande Plage, à Aïn Zouit, à l'ouest de Stora, ou d'un moment au port pour observer les bateaux et éventuellement réserver une excursion en mer l'après-midi."
 ---
 
 <p>La <strong>randonnée Stora - Carrière</strong> est une courte balade côtière d'une trentaine de minutes qui longe la côte rocheuse à l'ouest de Skikda, entre la station balnéaire de Stora et le secteur connu localement sous le nom de la Carrière. Accessible sans équipement particulier ni expérience de randonneur confirmé, elle offre des vues dégagées sur la mer et constitue l'une des activités nature les plus faciles à intégrer dans un séjour à Skikda, même pour une matinée ou une fin d'après-midi.</p>
@@ -78,7 +78,7 @@ faq:
   </tbody>
 </table>
 
-<p>La saison de baignade à Skikda s'étend de juin à novembre, avec une eau de mer autour de 26 °C en août. Combiner la randonnée avec une baignade fonctionne donc bien sur toute cette période, la fraîcheur matinale étant particulièrement agréable en juillet-août avant la montée des températures.</p>
+<p>L'eau de mer atteint environ 26 °C en août. Combiner la randonnée avec une baignade fonctionne bien en été, sur une plage autorisée et pendant les heures des postes de secours, la fraîcheur matinale étant particulièrement agréable en juillet-août avant la montée des températures.</p>
 
 <h2>Équipement et précautions</h2>
 
@@ -115,8 +115,7 @@ faq:
 
 <ul>
   <li>Une excursion en bateau depuis le port de Stora, pour longer la côte rocheuse et découvrir des criques inaccessibles à pied</li>
-  <li>Une baignade sur la Grande Plage de Stora, plus vaste et animée</li>
-  <li>Un moment à la plage Les Calatines, pour un cadre un peu plus confidentiel</li>
+  <li>Une baignade sur la Grande Plage, vaste et animée, à rejoindre en voiture à Aïn Zouit, à l'ouest de Stora</li>
   <li>Un déjeuner de poisson frais dans l'un des établissements du port, après l'effort de la marche matinale</li>
 </ul>
 
@@ -129,8 +128,8 @@ faq:
     <tr><th>Mode de transport</th><th>Durée approximative</th><th>Remarque</th></tr>
   </thead>
   <tbody>
-    <tr><td>Voiture personnelle ou de location</td><td>~20 minutes</td><td>Le plus flexible, stationnement disponible à Stora</td></tr>
-    <tr><td>Taxi</td><td>~20 à 25 minutes</td><td>Pratique pour un aller simple sans contrainte de stationnement</td></tr>
+    <tr><td>Voiture personnelle ou de location</td><td>~30 minutes</td><td>Le plus flexible, stationnement disponible à Stora</td></tr>
+    <tr><td>Taxi</td><td>~30 minutes</td><td>Pratique pour un aller simple sans contrainte de stationnement</td></tr>
     <tr><td>Organisation via la résidence</td><td>Variable</td><td>Se renseigner directement pour les options locales</td></tr>
   </tbody>
 </table>
@@ -157,4 +156,4 @@ faq:
 <p class="p2">Oui pour des enfants habitués à marcher et accompagnés. Une <strong>vigilance constante</strong> reste nécessaire près des passages en surplomb de la côte. Pour de très jeunes enfants, privilégier plutôt une sortie plage classique à Filfila ou à Stora, avec par exemple le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> comme base familiale.</p>
 
 <h3 class="p1">Peut-on combiner cette randonnée avec une baignade à Stora ?</h3>
-<p class="p2">Oui, c'est la combinaison la plus courante : une sortie en <strong>matinée</strong>, avant la chaleur, suivie d'une baignade sur la Grande Plage de Stora ou d'un moment au port pour réserver une excursion en mer l'après-midi.</p>
+<p class="p2">Oui, c'est la combinaison la plus courante : une sortie en <strong>matinée</strong>, avant la chaleur, suivie d'une baignade sur la Grande Plage, à Aïn Zouit, à l'ouest de Stora, ou d'un moment au port pour réserver une excursion en mer l'après-midi.</p>

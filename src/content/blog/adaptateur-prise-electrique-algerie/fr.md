@@ -12,7 +12,7 @@ keywords:
   - courant électrique algérie
   - préparer bagages skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Prise électrique et équipements d'un appartement de la Résidence Oasis à Filfila, Skikda"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Faut-il un adaptateur de prise électrique pour l'Algérie ?"

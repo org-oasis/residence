@@ -1,14 +1,14 @@
 ---
 title: "Which Beaches Are Best for Kids in Skikda? 2026 Guide"
 description: "Kid-friendly beaches in Skikda and Filfila: gentle slope, calm water, easy access. Comparison, safety tips and practical advice for families."
-heroAlt: "Children playing at the water's edge on a calm beach near Filfila, Skikda province"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Which is the best beach for kids in Skikda?"
-    a: "Grande Plage and Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remain the top choices for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. Grande Plage also offers more room to set up parasols and watch several children at once."
+    a: "Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the top choice for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. Grande Plage offers more room, but it is in Aïn Zouit, about 33 km from Filfila, a drive of 40 to 45 minutes."
   - q: "Are there beaches with a gentle slope in Skikda?"
-    a: "Yes. Most beaches around Filfila, including Larbi Ben M'hidi and Grande Plage, have a gentle slope for the first few metres, which limits sudden depth and reassures parents of young swimmers. Rockier zones such as parts of Les Calatines require extra caution."
+    a: "Yes. Most beaches around Filfila, including Larbi Ben M'hidi, have a gentle slope for the first few metres, which limits sudden depth and reassures parents of young swimmers. Rockier parts of the coast require extra caution."
   - q: "Are Skikda's beaches supervised in summer?"
-    a: "A watch presence is more likely on the busiest beaches in high season, such as Larbi Ben M'hidi or Grande Plage. On more isolated coves, supervision is weaker or absent, which calls for closer parental vigilance."
+    a: "Yes, at the beaches where swimming is authorised, where the civil protection service sets up its posts in summer. In 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm. Elsewhere, or outside those hours, do not count on a lifeguard. Even near a post, an adult should keep the children in sight."
   - q: "How far is Oasis Residence from family-friendly beaches?"
     a: "Oasis Residence sits 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children."
   - q: "What gear should you bring to the beach with young children?"
@@ -17,7 +17,7 @@ faq:
     a: "June and September offer an excellent balance: the sea is already or still warm (around 24 to 26 °C), crowds are lighter than in July-August, and temperatures stay comfortable for children at midday without excessive heat."
 ---
 
-<p>For a family planning a seaside stay, the question of <strong>which beach is best for children in Skikda</strong> often shapes the choice of neighbourhood and accommodation. The short answer: Grande Plage and Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remain the most reliable options, thanks to a gentle slope into the water, fine sand without immediate rocky patches, and easy access from Filfila residences. Other beaches in the area work well too, provided you know their specifics before bringing young children.</p>
+<p>For a family planning a seaside stay, the question of <strong>which beach is best for children in Skikda</strong> often shapes the choice of neighbourhood and accommodation. The short answer: Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the most reliable option, thanks to a gentle slope into the water, fine sand without immediate rocky patches, and easy access from Filfila residences. Grande Plage, which is larger, means a drive of about 33 km to Aïn Zouit. Other beaches in the area work well too, provided you know their specifics before bringing young children.</p>
 
 <p>This guide details the criteria that make a beach safe and enjoyable for children, compares the main options around Skikda and Filfila, and offers practical safety and gear tips. The goal is to help French-speaking travellers and the diaspora plan calm beach days, without surprises about water depth or the seabed.</p>
 
@@ -31,15 +31,15 @@ faq:
 
 <h3>The nature of the seabed</h3>
 
-<p>A sandy, even seabed limits the risk of injury and makes it easier for children to move around in the water. Rocky or mixed zones, common on some stretches of coast around Filfila and towards Les Calatines, call for water shoes and extra care, especially for toddlers who still walk unsteadily.</p>
+<p>A sandy, even seabed limits the risk of injury and makes it easier for children to move around in the water. Rocky or mixed zones, common on some stretches of coast around Filfila, call for water shoes and extra care, especially for toddlers who still walk unsteadily.</p>
 
 <h3>Access and proximity to accommodation</h3>
 
 <p>A beach reachable on foot within a few minutes of the apartment completely changes how a family day works out: less gear to carry at once, the option to head back for a nap or a meal, and less logistical stress in case of sunburn or a child's sudden tiredness.</p>
 
-<h3>Supervision level and crowd density</h3>
+<h3>Supervision level</h3>
 
-<p>A busier beach usually means more people around, which is reassuring in case of an incident, even without a formal lifeguard post. A secluded cove, on the other hand, offers more peace but also fewer witnesses and less immediate help if something goes wrong.</p>
+<p>What matters is whether there is a rescue post. With children, it is best to choose a beach where swimming is authorised, in summer, and to settle between the civil protection posts during their hours. A crowd does not replace a lifeguard: a packed beach with no rescue post is not a supervised beach. In case of an accident at sea, call 14 or 1021, or the coast guard on 1054.</p>
 
 <h2>The best beaches for children in Skikda and Filfila</h2>
 
@@ -47,29 +47,28 @@ faq:
 
 <h3>Grande Plage: the most spacious option</h3>
 
-<p>Grande Plage lives up to its name with its size, a major asset for families: more room to set up a parasol, beach tent and toys without being crowded by neighbours. Its size also makes it easier to find a quieter spot even in peak season, while still keeping children in view across a larger stretch of sand.</p>
+<p>Grande Plage lives up to its name with its size, a major asset for families: more room to set up a parasol, beach tent and toys without being crowded by neighbours. Its size also makes it easier to find a quieter spot even in peak season, while still keeping children in view across a larger stretch of sand. It is not in Filfila: it is in Aïn Zouit, west of Stora, about 33 km by road, or 40 to 45 minutes. It is best to check the depth on site before letting children into the water.</p>
 
 <h3>Larbi Ben M'hidi (formerly Jeanne d'Arc): the historic reference</h3>
 
-<p>The <strong>Larbi Ben M'hidi</strong> beach, larger and well established within Skikda's tourist area, remains a reference for families seeking an organised setting, with light dining options nearby and a family atmosphere during the day. Its popularity does mean heavier crowds in July-August, especially around midday on weekends.</p>
+<p>The <strong>Larbi Ben M'hidi</strong> beach, larger and well established within Skikda's tourist area, remains a reference for families seeking an organised setting, with light dining options nearby and a family atmosphere during the day. Its popularity does mean heavier crowds in July-August, especially around midday on weekends. Swim between the rescue posts, well away from the waste-water outlet.</p>
 
 <h3>The beaches close to Filfila</h3>
 
-<p>The stretches of coastline closest to Filfila residences offer quick, practical access for short or repeated outings during the day, a real advantage with young children who tire quickly or need several breaks. Some of these areas have more submerged rocks: it's worth scouting them at low tide before letting a child splash around freely.</p>
+<p>The stretches of coastline closest to Filfila residences offer quick, practical access for short or repeated outings during the day, a real advantage with young children who tire quickly or need several breaks. Some of these areas have more submerged rocks: it's worth spotting them before settling in, and keeping swimming for the area between the rescue posts.</p>
 
-<h3>Les Calatines: better suited to older children</h3>
+<h3>Les Calatines: check first whether swimming is authorised</h3>
 
-<p>Wilder and less developed, the Les Calatines area appeals for its natural setting but suits older children who are comfortable in the water and mindful of rocky zones. Access usually requires more walking or a vehicle, which also limits how many other families are nearby if help is needed.</p>
+<p>Les Calatines beach is in Aïn Zouit, west of Stora, about 31 km from Filfila by road. Swimming was banned there on the list published in July 2023, and the list changes every summer. With children, it is better to choose an authorised, supervised beach, and to check the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a> before setting off. The civil protection service (14 or 1021) and the town hall can confirm the current list.</p>
 
 <table>
   <thead>
     <tr><th>Beach</th><th>Slope</th><th>Seabed</th><th>Suitable for children</th></tr>
   </thead>
   <tbody>
-    <tr><td>Grande Plage</td><td>Gentle</td><td>Sandy</td><td>Very suitable, young children included</td></tr>
+    <tr><td>Grande Plage (Aïn Zouit)</td><td>Check on site</td><td>Sandy</td><td>Spacious, but about 33 km from Filfila</td></tr>
     <tr><td>Larbi Ben M'hidi</td><td>Gentle</td><td>Sandy</td><td>Suitable, busier</td></tr>
     <tr><td>Beaches near Filfila</td><td>Variable</td><td>Sand and rocky patches</td><td>Suitable with caution</td></tr>
-    <tr><td>Les Calatines</td><td>Uneven</td><td>Rocky in places</td><td>Older children</td></tr>
   </tbody>
 </table>
 
@@ -80,7 +79,7 @@ faq:
 <ul>
   <li>Never leave a child unsupervised, even in shallow water or wearing armbands</li>
   <li>Check flags and local signage before entering the water, and respect marked zones</li>
-  <li>Prefer swimming in the morning or late afternoon, avoiding the hottest hours between noon and 4pm</li>
+  <li>Swim between the rescue posts and during their hours, avoiding the hottest time, between noon and 4pm</li>
   <li>Check sea conditions before swimming after a spell of strong wind, as swell can make some areas dangerous</li>
   <li>Fit children with water shoes on stretches of coast with submerged rocks</li>
   <li>Set a fixed visual landmark (parasol, personal flag) to quickly find your spot on a busy beach</li>
@@ -112,18 +111,18 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>For a family in Skikda, Grande Plage and Larbi Ben M'hidi beach remain the safest choices for young children, thanks to their gentle slope and sandy seabed. The stretches closer to Filfila offer practical daily access, while coves like Les Calatines suit older, more water-confident children. Constant supervision, suitable gear and choosing accommodation close to the sea remain the best levers for a successful family beach stay. To picture the surroundings and the real distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning, before finalising a booking via the <a href="/en/contact">contact page and directions</a>.</p>
+<p>For a family in Skikda, Larbi Ben M'hidi beach remains the safest choice for young children, thanks to its gentle slope and sandy seabed, as long as you stay between the civil protection posts. Grande Plage offers more room, but it is about 33 km from Filfila. The stretches closer to Filfila offer practical daily access. For any lesser-known beach, first check that swimming is authorised there this year. Constant supervision, suitable gear and choosing accommodation close to the sea remain the best levers for a successful family beach stay. To picture the surroundings and the real distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning, before finalising a booking via the <a href="/en/contact">contact page and directions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Which is the best beach for kids in Skikda?</h3>
-<p class="p2"><strong>Grande Plage</strong> and <strong>Larbi Ben M'hidi</strong> beach (formerly Jeanne d'Arc) remain the top choices for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. Grande Plage offers more room to watch several children at once.</p>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> beach (formerly Jeanne d'Arc) remains the top choice for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. <strong>Grande Plage</strong> offers more room, but it is in Aïn Zouit, about 33 km from Filfila, a drive of 40 to 45 minutes.</p>
 
 <h3 class="p1">Are there beaches with a gentle slope in Skikda?</h3>
-<p class="p2">Yes. Most beaches around Filfila, including Larbi Ben M'hidi and Grande Plage, have a <strong>gentle slope</strong> for the first few metres, which limits sudden depth. Rockier zones such as parts of Les Calatines require extra caution.</p>
+<p class="p2">Yes. Most beaches around Filfila, including Larbi Ben M'hidi, have a <strong>gentle slope</strong> for the first few metres, which limits sudden depth. Rockier parts of the coast require extra caution.</p>
 
 <h3 class="p1">Are Skikda's beaches supervised in summer?</h3>
-<p class="p2">A watch presence is more likely on the busiest beaches in high season, such as Larbi Ben M'hidi or Grande Plage. On more isolated coves, supervision is weaker, which calls for <strong>closer parental vigilance</strong>.</p>
+<p class="p2">Yes, at the beaches where swimming is authorised, where the civil protection service sets up its posts <strong>in summer</strong>. In 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm. Elsewhere, or outside those hours, do not count on a lifeguard.</p>
 
 <h3 class="p1">How far is Oasis Residence from family-friendly beaches?</h3>
 <p class="p2">Oasis Residence sits <strong>700 m from Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
@@ -133,4 +132,3 @@ faq:
 
 <h3 class="p1">What is the best time to take children to the beach in Skikda?</h3>
 <p class="p2"><strong>June and September</strong> offer an excellent balance: the sea is already or still warm (24 to 26 °C), crowds are lighter than in July-August, and temperatures stay comfortable for children at midday.</p>
-</content>

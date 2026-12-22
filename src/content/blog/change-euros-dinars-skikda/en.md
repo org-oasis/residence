@@ -1,10 +1,10 @@
 ---
 title: "How to Exchange Euros for Dinars in Skikda?"
-description: "Euro-to-dinar exchange in Skikda: banks, official bureaux, cash to bring, and paying your stay in DZD or EUR to manage your travel budget well."
-heroAlt: "Coastal landscape of the Skikda region, useful to know before planning your budget and currency exchange"
+description: "Euro-to-dinar exchange in Skikda: bank or authorised counter, street exchange banned, cash to bring, and paying your stay in DZD or EUR."
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "How do you exchange euros for dinars in Skikda?"
-    a: "Exchange is mainly done through banks and official bureaux de change in Skikda's city centre, about 20 km from Filfila. The Algerian dinar (DZD) is not freely convertible abroad, so you need to arrive with foreign currency and exchange it locally, keeping the exchange receipts in case you need them."
+    a: "Money is changed at a bank or an authorised counter, with a passport, for example in Skikda's city centre, about 20 km from Filfila. Check before going that the branch changes foreign currency. The Algerian dinar (DZD) is not freely convertible abroad, so you need to arrive with foreign currency and exchange it locally, keeping the exchange slips, which customs may ask for when you leave the country."
   - q: "Can you pay directly in euros in Skikda?"
     a: "Not in everyday shops: the dinar remains the currency of daily use. However, for accommodation like Résidence Oasis, the balance of your stay can be settled on arrival in either dinars or euros, which simplifies budget management for a traveller coming from abroad."
   - q: "Do foreign bank cards work in Skikda?"
@@ -14,12 +14,12 @@ faq:
   - q: "How is the stay at Résidence Oasis settled?"
     a: "A one-night deposit by CCP transfer confirms the booking, with the balance settled on arrival in dinars or euros, no deposit required. This setup avoids having to exchange the entire stay budget before even arriving on site."
   - q: "Is there a difference between the official and informal exchange rate in Algeria?"
-    a: "Yes, this is a well-known reality of currency exchange in Algeria: the rate found on the street often differs from the official bank rate. Checking locally before exchanging a significant amount, and favouring official channels for any sizeable transaction, remains the safest approach."
+    a: "Yes, but street exchange is illegal in Algeria, whatever the amount. It exposes you to prosecution, seizure of the money and counterfeit notes, with no recourse. Change money only at a bank or an authorised counter, and keep the slips."
 ---
 
-<p>Exchanging <strong>euros for dinars in Skikda</strong> mainly goes through banks and official bureaux de change in the city centre, about 20 km from Filfila. Since the Algerian dinar isn't freely convertible abroad, it isn't possible to get hold of dinars before departure: it's best to arrive with the currency you need and organise your exchange during the first days of your stay.</p>
+<p>Exchanging <strong>euros for dinars in Skikda</strong> goes through a bank or an authorised counter, for example in the city centre, about 20 km from Filfila. Since the Algerian dinar isn't freely convertible abroad, it isn't possible to get hold of dinars before departure: it's best to arrive with the currency you need and organise your exchange during the first days of your stay.</p>
 
-<p>For a traveller coming from Europe or the diaspora planning a holiday in Filfila, the question of exchange and cash budgeting comes up systematically. This article covers where to exchange euros, what to know about the gap between the official and informal rate, the question of bank cards, and how paying for a stay at Résidence Oasis simplifies part of this management.</p>
+<p>For a traveller coming from Europe or the diaspora planning a holiday in Filfila, the question of exchange and cash budgeting comes up systematically. This article covers where to exchange euros, why to avoid street exchange, which is illegal, the question of bank cards, and how paying for a stay at Résidence Oasis simplifies part of this management.</p>
 
 <h2>The Algerian dinar, a currency that isn't freely convertible</h2>
 
@@ -31,17 +31,17 @@ faq:
 
 <h2>Where to exchange euros for dinars in Skikda</h2>
 
-<p><strong>Official exchange</strong> takes place through banks and licensed bureaux de change, mainly located in Skikda's city centre. Filfila, largely residential and tourist-oriented, doesn't concentrate this type of service: a trip to the city centre, about 20 km away, remains necessary to access the widest range of exchange counters.</p>
+<p><strong>Official exchange</strong> takes place at a bank or an authorised counter. In Skikda, start with the bank branches in the city centre, checking before you go that they change foreign currency. Filfila, largely residential and tourist-oriented, doesn't concentrate this type of service: a trip to the city centre, about 20 km away, is generally necessary.</p>
 
 <h3>Documents to bring</h3>
 
-<p>A passport remains the reference document for any official exchange transaction. Keeping the exchange receipt issued on that occasion can prove useful, notably to justify the origin of the dinars in case of a check, or for a possible reconversion at the end of the stay, although this last option remains marginal in practice for a short tourist trip.</p>
+<p>A passport remains the reference document for any official exchange transaction. Keep every exchange slip: since the 2026 finance law, a non-resident traveller who leaves with currency declared on entry must be able to show customs proof of the exchange made in Algeria. Check the declaration threshold on arrival with customs before departure.</p>
 
 <h2>Official rate vs. informal rate: what to know</h2>
 
-<p>Currency exchange in Algeria is marked by a well-known gap between the <strong>official rate</strong> applied by banks and licensed bureaux, and an informal rate found on the street, often more favourable to the traveller but without any legal framework. This article does not recommend any informal channel: it simply notes that this reality exists and that it partly explains why budgets can feel different from one traveller to another depending on how each person exchanged their currency.</p>
+<p>Currency exchange in Algeria is marked by a well-known gap between the <strong>official rate</strong> applied by banks and authorised counters, and an informal rate found on the street. <strong>Street exchange is illegal</strong>, whatever the amount: it exposes you to prosecution, seizure of the money and counterfeit notes, with no recourse. The rate offered changes nothing: change money only at a bank or an authorised counter, and ask for a slip.</p>
 
-<p>The exact rate fluctuates over time and can't be reliably given in an article: the safest approach remains to check directly on site, through local sources or your accommodation, before exchanging a significant amount.</p>
+<p>The exact rate fluctuates over time and can't be reliably given in an article: the safest approach remains to ask the bank for the day's rate, or to check the Bank of Algeria's, before exchanging a significant amount.</p>
 
 <h2>Can you pay directly in euros in Skikda?</h2>
 
@@ -78,7 +78,8 @@ faq:
   <li>Exchanging the entire stay budget on the very first day instead of spreading it out</li>
   <li>Neglecting to keep a cash margin for the unexpected (excursion, water activity, an extra meal out)</li>
   <li>Forgetting your passport for an official exchange transaction</li>
-  <li>Trusting an exchange rate found online without checking it on site, since gaps can be significant</li>
+  <li>Trusting an exchange rate found online without checking it at the bank, since gaps can be significant</li>
+  <li>Changing euros in the street, an illegal practice that exposes you to prosecution and counterfeit notes</li>
 </ul>
 
 <h2>Where to stay to simplify your budget management in Filfila</h2>
@@ -93,12 +94,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Exchanging <strong>euros for dinars in Skikda</strong> requires simple but genuine preparation: arriving with foreign currency, going through the city centre's official exchange channels, budgeting in cash rather than relying on foreign bank cards, and spreading exchange transactions over the length of the stay. Settling the accommodation in euros or dinars on arrival, with no deposit required, lightens part of this management for a stay at Résidence Oasis. To go further on overall budget planning, <a href="/en/blog">more tips on the blog</a> detail every spending item in depth.</p>
+<p>Exchanging <strong>euros for dinars in Skikda</strong> requires simple but genuine preparation: arriving with foreign currency, changing money only at a bank or an authorised counter, budgeting in cash rather than relying on foreign bank cards, and spreading exchange transactions over the length of the stay. Settling the accommodation in euros or dinars on arrival, with no deposit required, lightens part of this management for a stay at Résidence Oasis. To go further on overall budget planning, <a href="/en/blog">more tips on the blog</a> detail every spending item in depth.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How do you exchange euros for dinars in Skikda?</h3>
-<p class="p2">Exchange is done through <strong>banks and official bureaux de change</strong> in Skikda's city centre, about 20 km from Filfila. The dinar isn't convertible abroad, so you need to arrive with currency and exchange it locally.</p>
+<p class="p2">Money is changed <strong>at a bank or an authorised counter</strong>, with a passport, for example in Skikda's city centre, about 20 km from Filfila. The dinar isn't convertible abroad, so you need to arrive with currency, exchange it locally and keep the slips.</p>
 
 <h3 class="p1">Can you pay directly in euros in Skikda?</h3>
 <p class="p2">Not in everyday shops, where the <strong>dinar</strong> remains the currency of use. For accommodation like Résidence Oasis, though, the balance can be settled in dinars or euros on arrival.</p>
@@ -113,4 +114,4 @@ faq:
 <p class="p2">A <strong>one-night deposit by CCP transfer</strong> confirms the booking, balance on arrival in dinars or euros, no deposit. See <a href="/en/contact">WhatsApp, Telegram and phone</a> to arrange payment.</p>
 
 <h3 class="p1">Is there a difference between the official and informal rate?</h3>
-<p class="p2">Yes, a well-known reality of exchange in Algeria. The safest approach is to check locally and <strong>favour official channels</strong> for any significant exchange transaction.</p>
+<p class="p2">Yes, but <strong>street exchange is illegal</strong> in Algeria, whatever the amount. It exposes you to prosecution, seizure of the money and counterfeit notes. Change money only at a bank or an authorised counter, and keep the slips.</p>

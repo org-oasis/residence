@@ -1,7 +1,7 @@
 ---
 title: "What Is the Weather Like in Skikda in Winter?"
 description: "Skikda's winter climate: weather from December to February, the sea outside bathing season, activities in Filfila and base rates for a quiet stay."
-heroAlt: "Filfila coastline under a soft winter sky, Skikda wilaya"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What is the weather like in Skikda in winter?"
     a: "Winter in Skikda (December to February) is mild and rainy, typical of the Algerian Mediterranean climate: cooler and wetter than summer, but without the harsh cold of the inland regions. Sunny days alternate with rain spells, sometimes with wind. It is a season outside bathing, since the sea is suited for swimming from June to November."
@@ -12,9 +12,9 @@ faq:
   - q: "What are the rates in Skikda in winter?"
     a: "Winter applies the base rate, the most affordable of the year, since the seasonal grid only raises prices from June to the end of September. At Oasis Residence, this base rate starts from €{{TIER_STUDIO_EUR}} a night for a studio, €{{TIER_F2_EUR}} for an F2, up to €{{TIER_F3_EUR}} for an F3 with terrace. A 10% discount applies from 7 nights."
   - q: "What to do in Skikda in winter without swimming?"
-    a: "The wilaya stays active off-season: hiking in Filfila forest, visiting the museum and archaeological sites in Skikda, exploring the souks and traditional markets, tasting local specialities and desserts, or a day trip to Constantine, about 100 km away. Winter suits a slower pace of discovery than summer."
+    a: "The wilaya stays active off-season: hiking in Filfila forest, visiting the museum and archaeological sites in Skikda, exploring the souks and traditional markets, tasting local specialities and desserts, or a day trip to Constantine, about 90 km from Filfila. Winter suits a slower pace of discovery than summer."
   - q: "Is it better to visit Skikda in winter, autumn or spring?"
-    a: "It depends on the purpose of the stay. Autumn and spring offer an interesting balance between mild weather and, in autumn, the tail end of the bathing season. Winter targets a stay without swimming, centred on calm, culture and the lowest rate of the year. None of these three seasons suits a traveller coming purely for the beach."
+    a: "It depends on the purpose of the stay. Autumn and spring offer an interesting balance between mild weather and, in autumn, a sea that is still mild but not supervised. Winter targets a stay without swimming, centred on calm, culture and the lowest rate of the year. None of these three seasons suits a traveller coming purely for the beach."
 ---
 
 <p>In winter, from December to February, Skikda has a mild but noticeably wetter Mediterranean climate than in summer: the wilaya moves out of its <strong>bathing season, which runs from June to November</strong>, into a period of calm, intermittent rain and the lowest rates of the year. Filfila, just 700 m from the sea, keeps its coastal charm even without an active beach.</p>
@@ -41,7 +41,7 @@ faq:
 
 <p>Yes. <strong>Skikda's bathing season runs from June to November</strong>, with the water reaching its most comfortable point in the height of summer. Beyond that window, the water becomes too cool for an extended swim, even if a few determined swimmers try it briefly on especially sunny days. Winter is therefore not the season to prioritise for a beach-centred stay, but that does not mean the coast loses all appeal: it simply changes function, from a bathing spot to the backdrop for a walk or a fishing moment.</p>
 
-<p>For travellers weighing the best window to enjoy both the climate and the sea, other articles on the blog detail precisely <a href="/en/blog/climat-skikda-automne">Skikda's climate in autumn</a> and <a href="/en/blog/climat-skikda-printemps">in spring</a>, two intermediate seasons where swimming remains partly possible.</p>
+<p>For travellers weighing the best window to enjoy both the climate and the sea, other articles on the blog detail precisely <a href="/en/blog/climat-skikda-automne">Skikda's climate in autumn</a> and <a href="/en/blog/climat-skikda-printemps">in spring</a>, two intermediate seasons when the water is sometimes mild enough for swimming. No rescue post is open at that time: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h2>What to do in Skikda in winter, without the beach</h2>
 
@@ -52,7 +52,7 @@ faq:
   <li>Visiting the museum and archaeological sites in central Skikda</li>
   <li>Exploring the souks and traditional markets, less crowded than in summer</li>
   <li>Tasting the region's local specialities and traditional desserts</li>
-  <li>A day trip to Constantine, about 100 km away, to discover the city of suspended bridges</li>
+  <li>A day trip to Constantine, about 90 km from Filfila, to discover the city of suspended bridges</li>
   <li>A coastal walk in Filfila, watching fishing boats from the shore</li>
 </ul>
 
@@ -83,7 +83,7 @@ faq:
     <tr><th>Criterion</th><th>Winter (Dec.-Feb.)</th><th>Autumn (Oct.-Nov.)</th><th>Spring (Mar.-May)</th></tr>
   </thead>
   <tbody>
-    <tr><td>Swimming</td><td>Not recommended</td><td>Possible in October, marginal in November</td><td>Still cool, rarely practised</td></tr>
+    <tr><td>Swimming</td><td>Not recommended</td><td>Without supervision: mild water in October, cool in November</td><td>Still cool, rarely practised</td></tr>
     <tr><td>Rainfall</td><td>Wettest season</td><td>Moderate, rising</td><td>Moderate, falling</td></tr>
     <tr><td>Crowds</td><td>Very low</td><td>Low</td><td>Low to moderate</td></tr>
     <tr><td>Rates</td><td>Base rate</td><td>Base rate for most of the period</td><td>Base rate</td></tr>
@@ -124,7 +124,7 @@ faq:
 <p class="p2">Winter applies the <strong>base rate</strong>, the most affordable of the year. At Oasis Residence, it starts from €{{TIER_STUDIO_EUR}} a night for a studio, up to €{{TIER_F3_EUR}} for an F3 with terrace. A 10% discount applies from 7 nights. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
 
 <h3 class="p1">What to do in Skikda in winter without swimming?</h3>
-<p class="p2">Hiking in Filfila forest, visiting the museum and archaeological sites, exploring the souks, tasting local specialities, or a day trip to <strong>Constantine, about 100 km away</strong>. Winter suits a slower pace of discovery than summer.</p>
+<p class="p2">Hiking in Filfila forest, visiting the museum and archaeological sites, exploring the souks, tasting local specialities, or a day trip to <strong>Constantine, about 90 km from Filfila</strong>. Winter suits a slower pace of discovery than summer.</p>
 
 <h3 class="p1">Is it better to visit Skikda in winter, autumn or spring?</h3>
-<p class="p2">It depends on the purpose of the stay. <strong>Autumn and spring</strong> offer a balance between mild weather and, in autumn, the tail end of the bathing season. Winter targets a stay without swimming, centred on calm and the lowest rate of the year.</p>
+<p class="p2">It depends on the purpose of the stay. <strong>Autumn and spring</strong> offer a balance between mild weather and, in autumn, a sea that is still mild but not supervised. Winter targets a stay without swimming, centred on calm and the lowest rate of the year.</p>

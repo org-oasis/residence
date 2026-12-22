@@ -12,7 +12,7 @@ keywords:
   - change apartment booking skikda
   - résidence oasis booking terms
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Bright living room of a Résidence Oasis apartment in Filfila, illustrating booking terms"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 ogImage: "/og/og-reglement.png"
 faq:
   - q: "What is Résidence Oasis's cancellation policy?"
@@ -94,7 +94,7 @@ faq:
 
 <h3>Common case: a delayed or rescheduled flight</h3>
 
-<p>No airport serves Skikda directly: arrivals go through Constantine (Mohamed Boudiaf), about 100 km away, or Annaba (Rabah Bitat), about 110 km away. A flight delay or a longer-than-expected drive from either airport does not put the booking at risk if the residence is informed in advance; see also the practical advice on <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival at Résidence Oasis</a> for handling this kind of situation without stress.</p>
+<p>No airport serves Skikda directly: arrivals go through Constantine (Mohamed Boudiaf), about 100 km away, or Annaba (Rabah Bitat), about 100 km away. A flight delay or a longer-than-expected drive from either airport does not put the booking at risk if the residence is informed in advance; see also the practical advice on <a href="/en/blog/arrivee-tardive-residence-oasis">late arrival at Résidence Oasis</a> for handling this kind of situation without stress.</p>
 
 <h2>Booking while limiting cancellation risk</h2>
 

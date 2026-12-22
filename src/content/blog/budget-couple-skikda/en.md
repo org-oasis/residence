@@ -1,7 +1,7 @@
 ---
 title: "What Budget for a Romantic Trip to Skikda?"
 description: "Budget for a couple's trip to Skikda: accommodation, meals, wellness and activities in Filfila, with three sample profiles for two people."
-heroAlt: "Private jacuzzi in an apartment at Résidence Oasis in Filfila, suited to a romantic getaway"
+heroAlt: "Fitted kitchen of F2 no. 3 at Résidence Oasis in Filfila, with washing machine and oven"
 faq:
   - q: "What budget should I plan for a romantic trip to Skikda?"
     a: "Three items dominate: accommodation, meals and, for a premium stay, wellness (jacuzzi, sauna). A couple staying in a classic F2 and cooking part of their meals spends noticeably less than a couple choosing the F2 with jacuzzi and eating out often. Accommodation remains the most predictable item, from {{TIER_F2_EUR}} to {{TIER_F2JACUZZI_EUR}} € a night depending on the format chosen."

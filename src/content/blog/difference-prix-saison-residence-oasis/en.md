@@ -12,7 +12,7 @@ keywords:
   - price variation skikda rental
   - nightly rate apartment skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Exterior view of Residence Oasis in Filfila, apartments available year-round at rates that vary by season"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Does the nightly rate at Residence Oasis change by season?"
@@ -79,7 +79,7 @@ faq:
 
 <h3>Choosing dates outside July-August</h3>
 
-<p>Shifting a stay toward late spring, September, or autumn unlocks a noticeably more accessible rate while keeping pleasant weather. The sea remains swimmable until November, leaving a wide window to step outside the summer peak without giving up the beach.</p>
+<p>Shifting a stay toward late spring, September, or autumn unlocks a noticeably more accessible rate while keeping pleasant weather. The water stays mild until November, leaving a wide window to step outside the summer peak without giving up the beach. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3>Booking 7 nights or more for the automatic discount</h3>
 

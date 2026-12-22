@@ -12,11 +12,11 @@ keywords:
   - annaba airport skikda
   - flights to skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Clear sky above the Filfila coast, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Is there an airport in Skikda?"
-    a: "No. The city of Skikda has no commercial airport. The two airports serving the province are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 110 km away. Every flight to Skikda or Filfila therefore lands at one of the two, followed by one to two hours on the road."
+    a: "No. The city of Skikda has no commercial airport. The two airports serving the province are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 100 km away. Every flight to Skikda or Filfila therefore lands at one of the two, followed by one to two hours on the road."
   - q: "Should I land in Constantine or Annaba?"
     a: "Constantine is slightly closer and offers the widest range of connections, especially to Europe. Annaba sits at a comparable driving distance and makes a good alternative when the flight there is more direct or cheaper. Compare both before booking rather than picking one on principle."
   - q: "How long is the drive from the airport to Filfila?"
@@ -29,7 +29,7 @@ faq:
     a: "Yes. Reception operates around the clock and a late arrival is not a problem, provided you give your expected time. Sharing your flight number and arrival airport over WhatsApp lets us adjust the welcome and recommend the best transfer option."
 ---
 
-<p>The city of <strong>Skikda has no commercial airport</strong>. Two airports serve the region: <strong>Constantine (Mohamed Boudiaf)</strong>, about 100 km away, and <strong>Annaba (Rabah Bitat)</strong>, about 110 km away. Either way, expect one to two hours on the road to reach Filfila. The choice therefore comes down to the flights available from your departure city, not to distance.</p>
+<p>The city of <strong>Skikda has no commercial airport</strong>. Two airports serve the region: <strong>Constantine (Mohamed Boudiaf)</strong>, about 100 km away, and <strong>Annaba (Rabah Bitat)</strong>, about 100 km away. Either way, expect one to two hours on the road to reach Filfila. The choice therefore comes down to the flights available from your departure city, not to distance.</p>
 
 <p>This is the first question travellers ask when planning a stay at <strong>Résidence Oasis</strong>, especially members of the diaspora booking from France months ahead. This guide compares both airports, details the final leg to Filfila, and explains how to organise the arrival so you don't lose half a holiday day in transit.</p>
 
@@ -45,7 +45,7 @@ faq:
 
 <h3>Annaba airport (Rabah Bitat)</h3>
 
-<p>Around 110 km from Filfila, <strong>Annaba airport</strong> sits at a comparable driving distance. Its offer is narrower than Constantine's, but it also runs domestic flights and a few international routes. It becomes the better choice when the flight there is more direct, cheaper, or better placed in the day.</p>
+<p>Around 100 km from Filfila, <strong>Annaba airport</strong> sits at a comparable driving distance. Its offer is narrower than Constantine's, but it also runs domestic flights and a few international routes. It becomes the better choice when the flight there is more direct, cheaper, or better placed in the day.</p>
 
 <p>For a traveller planning to explore the eastern coastline during the stay, arriving via Annaba also allows combining the arrival with a first sightseeing stop. Our guide on the <a href="/en/blog/annaba-skikda-distance">distance between Annaba and Skikda</a> describes that route in detail.</p>
 
@@ -56,7 +56,7 @@ faq:
     <tr><th>Criterion</th><th>Constantine (Mohamed Boudiaf)</th><th>Annaba (Rabah Bitat)</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance from Filfila</td><td>About 100 km</td><td>About 110 km</td></tr>
+    <tr><td>Distance from Filfila</td><td>About 100 km</td><td>About 100 km</td></tr>
     <tr><td>Road journey</td><td>One to two hours</td><td>One to two hours</td></tr>
     <tr><td>Flight offer</td><td>Widest, domestic and international</td><td>Narrower</td></tr>
     <tr><td>Best suited to</td><td>Arrivals from Europe, families</td><td>A direct flight or a better fare</td></tr>
@@ -114,7 +114,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is there an airport in Skikda?</h3>
-<p class="p2">No. The city of Skikda has no commercial airport. The two airports serving the province are <strong>Constantine (Mohamed Boudiaf)</strong>, about 100 km away, and <strong>Annaba (Rabah Bitat)</strong>, about 110 km away. Every flight to Skikda or Filfila therefore lands at one of the two, followed by one to two hours on the road.</p>
+<p class="p2">No. The city of Skikda has no commercial airport. The two airports serving the province are <strong>Constantine (Mohamed Boudiaf)</strong>, about 100 km away, and <strong>Annaba (Rabah Bitat)</strong>, about 100 km away. Every flight to Skikda or Filfila therefore lands at one of the two, followed by one to two hours on the road.</p>
 
 <h3 class="p1">Should I land in Constantine or Annaba?</h3>
 <p class="p2">Constantine is slightly closer and offers the widest range of connections, especially to Europe. Annaba sits at a <strong>comparable driving distance</strong> and makes a good alternative when the flight there is more direct or cheaper. Compare both before booking rather than picking one on principle.</p>

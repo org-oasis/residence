@@ -1,7 +1,7 @@
 ---
 title: "How to Get the 10% Discount From 7 Nights?"
 description: "Oasis Residence applies a 10% discount from 7 nights of rental, with no other tier. How it's calculated, examples and conditions."
-heroAlt: "Furnished apartment at Oasis Residence in Filfila, ideal for a stay of a week or more"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "From how many nights does the 10% discount apply?"
     a: "From 7 consecutive nights, whatever the apartment format booked. There is no other tier: no extra discount at 14 nights, no variable percentage. The single 7-night threshold triggers the 10% reduction."

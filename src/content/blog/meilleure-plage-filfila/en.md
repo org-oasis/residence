@@ -1,20 +1,20 @@
 ---
 title: "Which Is the Best Beach in Filfila? 2026 Guide"
-description: "Best beach in Filfila: comparison between Larbi Ben M'hidi, Grande Plage and Les Calatines — access, atmosphere and tips for choosing well."
-heroAlt: "Panoramic view of Filfila beach near Skikda with turquoise water"
+description: "Best beach in Filfila: comparison between Larbi Ben M'hidi, Grande Plage and Stora — access, atmosphere and tips for choosing well."
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Which is the best beach in Filfila?"
     a: "Larbi Ben M'hidi beach, formerly Jeanne d'Arc, remains the reference for most Filfila visitors: fine sand, generally clear water, easy access and immediate proximity to the neighbourhood's serviced residences. It is also the best-served and busiest beach in high season, which guarantees a lively atmosphere but also more crowds in July-August."
   - q: "Which beach should be preferred for quiet?"
-    a: "Les Calatines and the coves accessible via Grande Plage generally offer more calm than Larbi Ben M'hidi, especially outside weekend peaks. These areas often require a bit more walking or vehicle access, which naturally limits crowds."
+    a: "The simplest option is to stay on Larbi Ben M'hidi and move away from the main access points: the beach stretches for about 7 km, and crowds drop clearly early in the morning and late in the day. For swimming, it is better to stay between the rescue posts. Grande Plage, in Aïn Zouit, also offers plenty of space, but it means a drive of about 33 km."
   - q: "Which beach is closest to Oasis Residence?"
     a: "Oasis Residence sits 700 m from the sea, in the Jeanne d'Arc neighbourhood, which makes Larbi Ben M'hidi beach the closest and fastest option to reach, on foot or within minutes by car."
   - q: "Are Filfila's beaches suitable for children?"
     a: "Yes overall, most Filfila beaches have a gentle slope and shallow water near the shore, which suits families. It remains recommended to supervise children at all times and favour areas with less boat traffic."
   - q: "What is the bathing season in Filfila?"
-    a: "The bathing season runs from June to November, with particularly warm water in July-August, around 26 °C. June and September-October remain excellent options for enjoying the beaches with fewer crowds and still pleasant weather."
+    a: "Summer, when the rescue posts are open: from 17 June to 30 September in 2023. The water is particularly warm in July-August, around 26 °C. Late June and September remain excellent options for enjoying the beaches with fewer crowds and still pleasant weather."
   - q: "How to reach Filfila's beaches without a car?"
-    a: "For visitors staying in Filfila itself, most beaches remain reachable on foot within a few minutes from the neighbourhood's residences. To explore farther beaches like Stora or Les Calatines, a rental car or taxi remains preferable, as public transport is limited along this coastal stretch."
+    a: "For visitors staying in Filfila itself, most beaches remain reachable on foot within a few minutes from the neighbourhood's residences. To explore farther beaches like Stora, a rental car or taxi remains preferable, as public transport is limited along this coastal stretch."
 ---
 
 <p>To the question <strong>which is the best beach in Filfila</strong>, the most common answer remains <strong>Larbi Ben M'hidi</strong> beach (formerly Jeanne d'Arc), thanks to its unique combination of easy access, fine sand and proximity to the neighbourhood's accommodations. But "best" mostly depends on what one is looking for: a lively atmosphere, relative quiet, ease of access or a particular landscape. Filfila and its surroundings count several beaches with different profiles, each worth knowing before making a choice.</p>
@@ -35,15 +35,15 @@ faq:
 
 <h2>The area's other beaches: comparison</h2>
 
-<p>Beyond Larbi Ben M'hidi, several beaches structure Filfila's and its immediate surroundings' seaside offering, each with a distinct profile.</p>
+<p>Beyond Larbi Ben M'hidi, other beaches in the region can round out a stay in Filfila, each with a distinct profile. The ones below require a drive.</p>
 
 <h3>Grande Plage</h3>
 
-<p>Larger, Grande Plage offers more room to settle in, even at peak season. Its size makes it easier to find a quiet corner, away from the busiest zone near the main access points.</p>
+<p>Larger, Grande Plage offers more room to settle in, even at peak season. Its size makes it easier to find a quiet corner, away from the busiest zone near the main access points. It is in Aïn Zouit, west of Stora, about 33 km from Filfila by road, or 40 to 45 minutes.</p>
 
-<h3>Les Calatines</h3>
+<h3>Les Calatines: check before swimming</h3>
 
-<p>More discreet and less known to passing visitors, Les Calatines beach appeals to those seeking a wilder setting and some distance from the summer bustle. Access there generally requires a bit more effort, which naturally filters part of the crowd.</p>
+<p>Les Calatines beach is not in Filfila: it is in Aïn Zouit, west of Stora, about 31 km away by road, or around 45 minutes. It was among the beaches where swimming was banned on the list published in July 2023. The list changes every summer: before going there, check the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a> and ask the civil protection service (14 or 1021) or the town hall to confirm.</p>
 
 <h3>Stora</h3>
 
@@ -55,8 +55,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Larbi Ben M'hidi</td><td>Lively, family-friendly</td><td>Very easy, on foot from Filfila</td><td>First stay, close to accommodation</td></tr>
-    <tr><td>Grande Plage</td><td>Spacious, calmer</td><td>Easy</td><td>Large families, groups</td></tr>
-    <tr><td>Les Calatines</td><td>Discreet, natural</td><td>Moderate, some walking or a vehicle</td><td>Quiet, calm-lovers</td></tr>
+    <tr><td>Grande Plage</td><td>Spacious, calmer</td><td>By car, about 33 km</td><td>Large families, groups</td></tr>
     <tr><td>Stora</td><td>Picturesque, fishing port</td><td>Requires a vehicle</td><td>Change of scenery, a stroll</td></tr>
   </tbody>
 </table>
@@ -67,19 +66,19 @@ faq:
 
 <ul>
   <li>Couple's trip seeking simplicity and proximity: Larbi Ben M'hidi remains the most practical choice</li>
-  <li>Family with young children: favour Grande Plage for the space and gentle slope</li>
-  <li>Seeking calm and quiet: Les Calatines or early-morning slots on the other beaches</li>
+  <li>Family with young children: favour Larbi Ben M'hidi, reachable on foot and gently sloping, and stay between the civil protection posts</li>
+  <li>Seeking calm and quiet: the parts of Larbi Ben M'hidi away from the main access points, or early-morning slots, coming back between the rescue posts to swim</li>
   <li>Wanting a change of scenery during the stay: combine Filfila with a trip to Stora</li>
   <li>First stay in the region: start with Larbi Ben M'hidi before exploring further</li>
 </ul>
 
 <h2>Bathing season and best period</h2>
 
-<p>The <strong>bathing season in Filfila</strong> runs from June to November, with a peak in crowding in July-August when the water reaches around 26 °C. June and the September-October period offer an excellent balance between pleasant weather and reduced crowding across all the area's beaches.</p>
+<p>The <strong>bathing season in Filfila</strong> follows the opening of the rescue posts, staffed from 17 June to 30 September in 2023, with a peak in crowding in July-August when the water reaches around 26 °C. Late June and September offer an excellent balance between pleasant weather and reduced crowding across all the area's beaches.</p>
 
 <h3>Avoiding crowds without sacrificing the weather</h3>
 
-<p>Arriving early in the morning, before 9 a.m., remains the most effective strategy for enjoying a quiet beach even at peak season, including at Larbi Ben M'hidi. Outside July-August, all the area's beaches regain a pleasant calm while keeping comfortable bathing water until October.</p>
+<p>Arriving early in the morning, before 9 a.m., remains the most effective strategy for enjoying a quiet beach even at peak season, including at Larbi Ben M'hidi. Outside July-August, all the area's beaches regain a pleasant calm, and the water stays comfortable in September. To swim, wait for the rescue posts to open: they were staffed from 9 am to 7 pm in 2023.</p>
 
 <h2>Safety and good practices at the beach</h2>
 
@@ -87,11 +86,11 @@ faq:
 
 <h3>Vigilance and supervision</h3>
 
-<p>Crowd levels and supervision vary by beach and period. In the busiest areas like Larbi Ben M'hidi in high season, a lifeguard presence is more likely than at isolated coves like Les Calatines. It remains essential to stay attentive to flags and local signage, and to never leave a child unsupervised, even in shallow water.</p>
+<p>Crowd levels and supervision vary by beach and period. In summer, the civil protection service sets up its posts at authorised beaches such as Larbi Ben M'hidi: swim between the posts, away from the waste-water outlet. At isolated coves along the coast, do not count on a lifeguard. It remains essential to stay attentive to flags and local signage, and to never leave a child unsupervised, even in shallow water.</p>
 
 <h3>Rocky areas and caution</h3>
 
-<p>Some sections of the coastline around Filfila have submerged rocky areas, particularly near coves like Les Calatines. Water shoes ease access and prevent minor injuries. It is also advisable to check locally which zones to avoid in case of swell, particularly after a spell of strong wind.</p>
+<p>Some sections of the coastline around Filfila have submerged rocky areas, particularly near the coves. Water shoes ease access and prevent minor injuries. It is also advisable to check locally which zones to avoid in case of swell, particularly after a spell of strong wind.</p>
 
 <h3>Crowding and parking</h3>
 
@@ -105,7 +104,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>There isn't a single <strong>best beach in Filfila</strong> but several good options depending on each person's priorities. Larbi Ben M'hidi remains the most practical and popular choice for its proximity to accommodations, while Grande Plage, Les Calatines and Stora offer alternatives for varying the atmosphere or seeking more calm. Oasis Residence's proximity to the sea makes it easy to explore all these options during a single stay. To picture the surroundings and the actual distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip preparation.</p>
+<p>There isn't a single <strong>best beach in Filfila</strong> but several good options depending on each person's priorities. Larbi Ben M'hidi remains the most practical and popular choice for its proximity to accommodations, while Grande Plage and Stora offer alternatives for varying the atmosphere. From Oasis Residence, the first is reached on foot and the other two by car. To picture the surroundings and the actual distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip preparation.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -113,7 +112,7 @@ faq:
 <p class="p2"><strong>Larbi Ben M'hidi</strong> beach, formerly Jeanne d'Arc, remains the reference for most visitors: fine sand, generally clear water, easy access and immediate proximity to serviced residences. It is also the best-served and busiest beach in high season.</p>
 
 <h3 class="p1">Which beach should be preferred for quiet?</h3>
-<p class="p2"><strong>Les Calatines</strong> and the coves accessible via Grande Plage generally offer more calm than Larbi Ben M'hidi, especially outside weekend peaks. These areas often require a bit more walking or vehicle access.</p>
+<p class="p2">The simplest option is to stay on <strong>Larbi Ben M'hidi</strong> and move away from the main access points: the beach stretches for about 7 km, and crowds drop early in the morning and late in the day. For swimming, it is better to stay between the rescue posts. Grande Plage, in Aïn Zouit, is about 33 km away by car.</p>
 
 <h3 class="p1">Which beach is closest to Oasis Residence?</h3>
 <p class="p2">Oasis Residence sits <strong>700 m from the sea</strong>, in the Jeanne d'Arc neighbourhood, which makes Larbi Ben M'hidi beach the closest and fastest option to reach, on foot or within minutes by car.</p>
@@ -122,8 +121,7 @@ faq:
 <p class="p2">Yes overall, most Filfila beaches have a <strong>gentle slope and shallow water</strong> near the shore, which suits families. It remains recommended to supervise children at all times.</p>
 
 <h3 class="p1">What is the bathing season in Filfila?</h3>
-<p class="p2">The bathing season runs from <strong>June to November</strong>, with particularly warm water in July-August, around 26 °C. June and September-October remain excellent options for enjoying the beaches with fewer crowds.</p>
+<p class="p2">The bathing season follows the opening of the rescue posts, <strong>from 17 June to 30 September</strong> in 2023, with particularly warm water in July-August, around 26 °C. Late June and September remain excellent options for enjoying the beaches with fewer crowds.</p>
 
 <h3 class="p1">How to reach Filfila's beaches without a car?</h3>
 <p class="p2">For visitors staying in Filfila itself, most beaches remain <strong>reachable on foot</strong> within a few minutes from the neighbourhood's residences. To explore farther beaches like Stora, a rental car or taxi remains preferable.</p>
-</content>

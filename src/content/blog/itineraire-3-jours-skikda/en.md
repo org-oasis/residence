@@ -1,7 +1,7 @@
 ---
-title: "What 3-Day Itinerary Should You Follow in Skikda and Nearby? 2026 Guide"
+title: "A 3-Day Itinerary in Skikda and Nearby: 2026 Guide"
 description: "Complete 3-day Skikda itinerary: Filfila beaches, Stora port, nearby excursions. Day-by-day plan, budget and practical tips."
-heroAlt: "Rocky coastline and beaches of Filfila, starting point for a 3-day Skikda itinerary"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "What 3-day itinerary should you follow in Skikda and nearby?"
     a: "A balanced program devotes the first day to the beaches of Filfila and settling in near the residence, the second day to Stora (port, boat trip, Grande Plage) and the third day to a wider excursion toward Collo or the wilaya's tourist sites. This split avoids long daily drives and leaves real beach time each day."
@@ -45,13 +45,13 @@ faq:
 
 <p>The port of Stora concentrates most of the wilaya's pleasure-boating activity. A morning boat excursion, when the sea is generally calmest, allows you to follow the rocky coastline, discover isolated coves and sometimes sea caves only reachable by boat. Booking or negotiating the trip directly at the port remains the local norm.</p>
 
-<h3>Afternoon: Grande Plage and Les Calatines</h3>
+<h3>Afternoon: relaxing at Grande Plage</h3>
 
-<p>The afternoon can be split between the Grande Plage in Stora, lively and well equipped, and Les Calatines beach, a complementary option for those seeking a slightly different setting. Both sites remain accessible by car from the heart of Stora within a few minutes.</p>
+<p>The afternoon can be spent at the Grande Plage, large and lively, in the commune of Aïn Zouit, west of Stora. It is reached by car from the port. Those who want more calm can come in the late afternoon, when the crowd thins out.</p>
 
 <h3>Evening: port atmosphere</h3>
 
-<p>Stora in the evening keeps a lively seaside-resort atmosphere, with seafront dining options. It's a good chance to try fresh fish before heading back to the accommodation in Filfila, about a twenty-minute drive.</p>
+<p>Stora in the evening keeps a lively seaside-resort atmosphere, with seafront dining options. It's a good chance to try fresh fish before heading back to the accommodation in Filfila, about a thirty-minute drive.</p>
 
 <h2>Day 3: excursion toward Collo or the wilaya's sites</h2>
 
@@ -77,7 +77,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Day 1</td><td>Filfila</td><td>Settling in, beach, Marina d'Or Water Park</td><td>All profiles, ideal for families</td></tr>
-    <tr><td>Day 2</td><td>Stora</td><td>Port, boat excursion, Grande Plage, Les Calatines</td><td>Couples, families with teens</td></tr>
+    <tr><td>Day 2</td><td>Stora</td><td>Port, boat excursion, Grande Plage</td><td>Couples, families with teens</td></tr>
     <tr><td>Day 3</td><td>Collo or central Skikda</td><td>Coastal excursion or heritage tour</td><td>Depending on appetite for driving</td></tr>
   </tbody>
 </table>

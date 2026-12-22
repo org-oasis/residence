@@ -1,16 +1,16 @@
 ---
 title: "How Does Check-Out Work at Oasis Residence?"
-description: "Leaving an apartment in Filfila: key handover, no deposit to reclaim, flexible timing. The full check-out process at Oasis Residence explained."
-heroAlt: "Departure and key handover at the end of a stay in an apartment of Oasis Residence in Filfila, Skikda wilaya"
+description: "Leaving an apartment in Filfila: keys returned before noon, no deposit to reclaim. The full check-out process at Oasis Residence explained."
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "How does check-out work at an apartment of Oasis Residence?"
     a: "Check-out comes down to letting the team know the departure time, handing over the keys and doing a quick walk-through of the apartment. There is no room-by-room formal inspection, and no deposit was paid on arrival, so there is nothing to reclaim or dispute at departure. The whole process takes a few minutes across the residence's 7 apartments, from the studio to the F3 with terrace."
   - q: "Should guests worry about a deposit being withheld at departure?"
     a: "No, since no deposit is ever requested at any stage of a stay at Oasis Residence, neither at booking nor on arrival. There is therefore no blocked amount that could be withheld over a disagreement about the apartment's condition. Only deliberate, significant damage would be billed separately, but that case remains rare and distinct from normal check-out."
   - q: "Is there a fixed check-out time?"
-    a: "There is no single time imposed on every guest as in a classic hotel. The departure time is coordinated directly by WhatsApp with the team, taking into account the next guest's schedule and the planned journey, for example to Constantine airport or Annaba airport, located roughly 100 km and 110 km from Filfila respectively."
+    a: "Yes. Check-out is before 12:00 PM (noon) and check-in is from 2:00 PM. Within that limit, the exact time is agreed by WhatsApp with the team, taking into account the planned journey, for example to Constantine airport or Annaba airport, each located roughly 100 km from Filfila."
   - q: "Can departure time be pushed back slightly on the last day?"
-    a: "Often yes, within the limits of the apartment's availability for the next guest. It is enough to notify the team the day before or that same morning by WhatsApp to check whether a slightly later departure is possible at no extra cost. For a longer extension of the stay, this is best arranged ahead of time rather than on the day."
+    a: "Only on request, at least 24 hours in advance, and if the apartment is free. The request is made by WhatsApp or phone; without the team's agreement, departure remains before 12:00 PM (noon). For a longer extension of the stay, this is best arranged ahead of time rather than on the day."
   - q: "What should be done with the apartment before leaving?"
     a: "A minimum of tidying is enough: dishes clean or in the sink, bins taken out, windows closed and air conditioning turned off. Guests are not asked to remake the beds or wash the sheets, as this is handled by the housekeeping team between stays. The goal is simply to leave the apartment in a reasonable state, not to do a full clean."
   - q: "How to get an invoice or proof of stay after departure?"
@@ -27,7 +27,7 @@ faq:
 
 <h3>Letting the team know the departure time</h3>
 
-<p>The day before or the morning of departure, a message on the WhatsApp conversation used for the booking is enough to state the expected time. This lets the team organise the turnover between stays, including cleaning and preparing the apartment for the next guest.</p>
+<p>The day before or the morning of departure, a message on the WhatsApp conversation used for the booking is enough to state the expected time, before 12:00 PM (noon). This lets the team organise the turnover between stays, including cleaning and preparing the apartment for the next guest.</p>
 
 <h3>Key handover and a quick check-in</h3>
 
@@ -55,15 +55,15 @@ faq:
 
 <h2>What time should be planned for departure?</h2>
 
-<p>Oasis Residence does not set a single check-out time imposed on all guests, unlike many hotels that apply a strict cut-off, often mid-morning. The timing is coordinated case by case over WhatsApp, depending on the apartment's availability for the next guest.</p>
+<p>At Oasis Residence, check-out is <strong>before 12:00 PM (noon)</strong> and check-in is from 2:00 PM. The interval is used to clean and prepare the apartment for the next guest. Within that limit, the exact time is agreed by WhatsApp with the team.</p>
 
 <h3>An early departure to catch a flight</h3>
 
-<p>For a flight departing from Constantine airport (Mohamed Boudiaf) or Annaba airport (Rabah Bitat), located roughly 100 km and 110 km from Filfila respectively, an early departure is arranged the day before with the team. Allow a little over an hour's drive to either airport depending on traffic, on top of the usual margin before a flight.</p>
+<p>For a flight departing from Constantine airport (Mohamed Boudiaf) or Annaba airport (Rabah Bitat), each located roughly 100 km from Filfila, an early departure is arranged the day before with the team. Allow about 1 hour 30 minutes' drive to either airport depending on traffic, on top of the usual margin before a flight.</p>
 
 <h3>A slightly later departure</h3>
 
-<p>When the apartment isn't immediately booked by another guest, a slightly delayed departure is often possible at no extra cost, on simple request the day before or that morning. This isn't guaranteed during the swimming season, a period when the turnover between stays is tighter.</p>
+<p>When the apartment isn't immediately booked by another guest, a later departure can be granted, on request at least 24 hours in advance. This isn't guaranteed during the swimming season, a period when the turnover between stays is tighter.</p>
 
 <h2>What to do before leaving the apartment</h2>
 
@@ -74,12 +74,12 @@ faq:
   <li>Take out the bins if full</li>
   <li>Close the windows and turn off the air conditioning</li>
   <li>Check that no personal items were left behind (chargers, clothes, documents)</li>
-  <li>Hand over the keys at the time agreed with the team</li>
+  <li>Hand over the keys at the time agreed with the team, before noon</li>
 </ul>
 
 <h3>Items forgotten after departure</h3>
 
-<p>If something is found missing after departure, a message on the same WhatsApp conversation makes it possible to flag the item and arrange its retrieval or shipping, depending on distance and how much time remains before the next guest's stay.</p>
+<p>If something is found missing after departure, a message on the same WhatsApp conversation makes it possible to flag the item. How to get it back is then decided case by case with the team.</p>
 
 <h2>Extending the stay instead of leaving</h2>
 
@@ -87,18 +87,18 @@ faq:
 
 <h2>Check-out in an apartment vs. check-out at a hotel</h2>
 
-<p>How departure works at Oasis Residence differs sharply from a classic hotel, particularly regarding deposits and rigid schedules.</p>
+<p>How departure works at Oasis Residence differs sharply from a classic hotel, particularly regarding deposits and the exit inspection.</p>
 
 <table>
   <thead>
     <tr><th>Criteria</th><th>Classic hotel</th><th>Oasis Residence (apartment)</th></tr>
   </thead>
   <tbody>
-    <tr><td>Departure time</td><td>Often fixed, in the morning</td><td>Coordinated by WhatsApp</td></tr>
+    <tr><td>Departure time</td><td>Often fixed, in the morning</td><td>Before 12:00 PM (noon)</td></tr>
     <tr><td>Deposit</td><td>Often required on arrival</td><td>None, at any stage</td></tr>
     <tr><td>Inspection</td><td>Sometimes formal</td><td>Quick, non-exhaustive check</td></tr>
     <tr><td>Contact after departure</td><td>Front desk or hotline</td><td>Same WhatsApp conversation</td></tr>
-    <tr><td>Late-departure fees</td><td>Common</td><td>Rare, handled case by case</td></tr>
+    <tr><td>Late departure</td><td>Often charged</td><td>On request 24 hours ahead, if the apartment is free</td></tr>
   </tbody>
 </table>
 
@@ -108,7 +108,7 @@ faq:
 
 <ul>
   <li>Not notifying the departure time, which complicates organising the cleaning between stays</li>
-  <li>Waiting until the morning of departure to ask for a later check-out during high season</li>
+  <li>Waiting until the morning of departure to ask for a later check-out, when the request must be made at least 24 hours in advance</li>
   <li>Underestimating the drive time to Constantine or Annaba airport before a flight</li>
   <li>Forgetting to check drawers and the bathroom before handing over the keys</li>
   <li>Deciding at the last minute to extend the stay without having checked the apartment's availability</li>
@@ -132,7 +132,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Checking out of an apartment at <strong>Oasis Residence in Filfila</strong> stays deliberately simple: no deposit to reclaim, no formal exit inspection, a time coordinated by WhatsApp rather than imposed. That means ending a stay in Skikda without unnecessary paperwork, whether before a flight from Constantine or Annaba or before hitting the road to another wilaya. For any question before the last day, the <a href="/en/contact">contact page and directions</a> remains the fastest starting point, and <a href="/en/blog">more tips on the blog</a> cover booking, budget and local activities.</p>
+<p>Checking out of an apartment at <strong>Oasis Residence in Filfila</strong> stays deliberately simple: no deposit to reclaim, no formal exit inspection, a departure before noon at a time agreed by WhatsApp. That means ending a stay in Skikda without unnecessary paperwork, whether before a flight from Constantine or Annaba or before hitting the road to another wilaya. For any question before the last day, the <a href="/en/contact">contact page and directions</a> remains the fastest starting point, and <a href="/en/blog">more tips on the blog</a> cover booking, budget and local activities.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -143,10 +143,10 @@ faq:
 <p class="p2">No, since <strong>no deposit</strong> is ever requested at any stage of a stay, neither at booking nor on arrival. There is therefore no blocked amount that could be withheld over a disagreement about the apartment's condition.</p>
 
 <h3 class="p1">Is there a fixed check-out time?</h3>
-<p class="p2">No, there is no single time imposed as in a classic hotel. The departure time is coordinated directly by <strong>WhatsApp</strong> with the team, taking into account the planned journey, for example to Constantine or Annaba airport.</p>
+<p class="p2">Yes. Check-out is <strong>before 12:00 PM (noon)</strong> and check-in is from 2:00 PM. Within that limit, the exact time is agreed by WhatsApp with the team, taking into account the planned journey, for example to Constantine or Annaba airport.</p>
 
 <h3 class="p1">Can departure time be pushed back slightly on the last day?</h3>
-<p class="p2">Often yes, within the limits of the apartment's availability for the next guest. It is enough to notify the team by WhatsApp. For a longer <strong>extension of the stay</strong>, see the article on <a href="/en/blog/prolonger-sejour-residence-oasis">extending a stay at Oasis Residence</a>.</p>
+<p class="p2">Only on request, at least 24 hours in advance, and if the apartment is free. Without the team's agreement, departure remains before 12:00 PM (noon). For a longer <strong>extension of the stay</strong>, see the article on <a href="/en/blog/prolonger-sejour-residence-oasis">extending a stay at Oasis Residence</a>.</p>
 
 <h3 class="p1">What should be done with the apartment before leaving?</h3>
 <p class="p2">A minimum of tidying is enough: dishes clean or in the sink, bins taken out, windows closed and air conditioning turned off. Guests are not asked to <strong>remake the beds</strong> or wash the sheets, as this is handled by the housekeeping team.</p>

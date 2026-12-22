@@ -1,8 +1,8 @@
 ---
 title: "Comment accéder au cap Bougaroun depuis Filfila ?"
-description: "Rejoindre le cap Bougaroun depuis Filfila : route côtière, temps de trajet, ce qu'il y a à voir au phare et conseils pour organiser l'excursion."
+description: "Rejoindre le cap Bougaroun depuis Filfila : route, temps de trajet, ce qu'il y a à voir au phare et conseils pour organiser l'excursion."
 datePublished: "2026-08-16"
-dateModified: "2026-08-16"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -12,15 +12,15 @@ keywords:
   - excursion cap bougaroun
   - route cap bougaroun
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Panorama côtier accidenté du cap Bougaroun, pointe nord de la wilaya de Skikda"
+heroAlt: "Vue aérienne d'un parc aquatique de la côte de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Comment accéder au cap Bougaroun depuis Filfila ?"
-    a: "En voiture, par une route côtière sinueuse qui traverse Collo avant de rejoindre la pointe du cap. Le trajet demande une journée complète aller-retour depuis Filfila, la route en corniche des derniers kilomètres étant plus lente qu'une route classique malgré la distance annoncée."
+    a: "En voiture, par une route qui passe par l'intérieur des terres jusqu'à Collo, puis devient étroite et sinueuse jusqu'à la pointe du cap : environ 105 km et 2 heures dans chaque sens. Le trajet demande une journée complète aller-retour depuis Filfila, la route en corniche des derniers kilomètres étant plus lente qu'une route classique malgré la distance annoncée."
   - q: "Combien de temps faut-il pour aller au cap Bougaroun depuis Filfila ?"
-    a: "Comptez une bonne partie de la journée pour l'aller-retour, la route sinueuse des derniers kilomètres ralentissant nettement le rythme par rapport à une route droite. Un départ matinal reste indispensable pour profiter du site sans repartir à la nuit tombée sur une route en corniche."
+    a: "Comptez environ 2 heures de route dans chaque sens, donc une bonne partie de la journée pour l'aller-retour, la route sinueuse des derniers kilomètres ralentissant nettement le rythme par rapport à une route droite. Un départ matinal reste indispensable pour profiter du site sans repartir à la nuit tombée sur une route en corniche."
   - q: "Que voir au cap Bougaroun ?"
-    a: "Le phare du cap Bougaroun, l'un des plus hauts d'Algérie, domine un panorama sur la Méditerranée depuis l'une des pointes les plus septentrionales du littoral algérien. Le relief accidenté et les falaises qui plongent dans la mer constituent l'attrait principal du site, plus que des infrastructures touristiques."
+    a: "Le phare du cap Bougaroun, dont le feu se trouve à 91 m au-dessus de la mer, domine un panorama sur la Méditerranée depuis l'une des pointes les plus septentrionales du littoral algérien. Le relief accidenté et les falaises qui plongent dans la mer constituent l'attrait principal du site, plus que des infrastructures touristiques."
   - q: "Faut-il un véhicule tout-terrain pour rejoindre le cap Bougaroun ?"
     a: "Un véhicule classique suffit sur la route principale, mais une conduite prudente s'impose sur les derniers kilomètres sinueux. Une voiture de location fiable et un plein de carburant avant de quitter Filfila restent les seules vraies précautions à prendre."
   - q: "Le cap Bougaroun convient-il à une sortie en famille ?"
@@ -29,9 +29,9 @@ faq:
     a: "C'est possible en théorie puisque la route vers le cap traverse Collo, mais cela allonge encore la journée déjà chargée par la route sinueuse. Pour profiter pleinement des deux sans se presser, mieux vaut leur consacrer deux journées distinctes du séjour."
 ---
 
-<p>Le cap Bougaroun se rejoint depuis Filfila par une route côtière qui traverse Collo avant de grimper vers la pointe la plus septentrionale du littoral algérien. L'excursion demande une journée complète aller-retour : la distance affichée compte moins que la route sinueuse des derniers kilomètres, qui ralentit nettement le rythme jusqu'au phare.</p>
+<p>Le cap Bougaroun se rejoint depuis Filfila par l'intérieur des terres jusqu'à Collo, avant de grimper vers la pointe la plus septentrionale du littoral algérien. L'excursion demande une journée complète aller-retour : la distance, environ 105 km, compte moins que la route sinueuse des derniers kilomètres, qui ralentit nettement le rythme jusqu'au phare.</p>
 
-<p>Pour un séjour organisé autour des plages de Filfila, le cap Bougaroun offre l'une des sorties les plus spectaculaires de la wilaya de Skikda : un phare parmi les plus hauts d'Algérie, des falaises qui plongent dans la Méditerranée, et un panorama qui change du rythme balnéaire du quartier Jeanne d'Arc. Cet article détaille la route depuis Filfila, ce qu'il y a à voir sur place, les précautions à prendre, et comment organiser la journée sans se presser.</p>
+<p>Pour un séjour organisé autour des plages de Filfila, le cap Bougaroun offre l'une des sorties les plus spectaculaires de la wilaya de Skikda : un phare dont le feu domine la mer de 91 m, des falaises qui plongent dans la Méditerranée, et un panorama qui change du rythme balnéaire du quartier Jeanne d'Arc. Cet article détaille la route depuis Filfila, ce qu'il y a à voir sur place, les précautions à prendre, et comment organiser la journée sans se presser.</p>
 
 <h2>Où se trouve le cap Bougaroun</h2>
 
@@ -39,7 +39,7 @@ faq:
 
 <h3>Le trajet depuis Filfila</h3>
 
-<p>Depuis le quartier Jeanne d'Arc à Filfila, la route suit d'abord le littoral en direction de Collo avant de bifurquer vers la pointe du cap sur une route plus étroite et sinueuse. Cette dernière portion, en corniche, demande une conduite attentive et ralentit sensiblement le rythme par rapport à un trajet sur route classique, même sur une distance en apparence modeste.</p>
+<p>Depuis le quartier Jeanne d'Arc à Filfila, la route passe d'abord par l'intérieur des terres, par Tamalous, jusqu'à Collo, avant de bifurquer vers la pointe du cap sur une route plus étroite et sinueuse. Cette dernière portion, en corniche, demande une conduite attentive et ralentit sensiblement le rythme par rapport à un trajet sur route classique, même sur une distance en apparence modeste.</p>
 
 <h3>Voiture personnelle, location ou taxi ?</h3>
 
@@ -49,9 +49,9 @@ faq:
 
 <p>Le site se visite avant tout pour son panorama et son phare, dans un cadre naturel préservé bien différent des zones balnéaires les plus fréquentées de la wilaya.</p>
 
-<h3>Le phare, parmi les plus hauts d'Algérie</h3>
+<h3>Le phare, à 91 m au-dessus de la mer</h3>
 
-<p>Le phare du cap Bougaroun domine la pointe et compte parmi les plus élevés du littoral algérien. Sa position, au sommet de falaises abruptes, offre une vue dégagée sur la Méditerranée qui justifie à elle seule le détour pour les amateurs de paysages côtiers.</p>
+<p>Le phare du cap Bougaroun domine la pointe : sa tour ne mesure qu'une dizaine de mètres, mais son feu se trouve à 91 m au-dessus de la mer. Sa position, au sommet de falaises abruptes, offre une vue dégagée sur la Méditerranée qui justifie à elle seule le détour pour les amateurs de paysages côtiers.</p>
 
 <h3>Des falaises et un panorama sur la Méditerranée</h3>
 
@@ -69,7 +69,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Ambiance</td><td>Panorama sauvage, phare</td><td>Village de pêcheurs</td><td>Balnéaire aménagé</td></tr>
-    <tr><td>Route</td><td>Sinueuse sur les derniers km</td><td>Corniche, plus d'une heure</td><td>Sur place / ~30 min pour Stora</td></tr>
+    <tr><td>Route</td><td>Sinueuse sur les derniers km</td><td>Par l'intérieur, ~1 h 35</td><td>Sur place / ~30 min pour Stora</td></tr>
     <tr><td>Durée conseillée</td><td>Journée complète</td><td>Journée complète</td><td>Demi-journée à sur place</td></tr>
     <tr><td>Idéal pour</td><td>Randonneurs, photographes</td><td>Excursion côtière</td><td>Séjour balnéaire au quotidien</td></tr>
     <tr><td>Transport en commun</td><td>Pas de ligne régulière</td><td>Pas de ligne directe régulière</td><td>Taxis courants</td></tr>
@@ -110,7 +110,7 @@ faq:
 
 <p>Depuis <a href="/fr/apartments">nos appartements en bord de mer</a> à Filfila, un départ matinal vers le cap Bougaroun profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les précautions à prendre selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
-<p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plages de Filfila et route côtière vers le cap Bougaroun.</p>
+<p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plages de Filfila et route vers le cap Bougaroun.</p>
 
 <h2>Erreurs fréquentes à éviter</h2>
 
@@ -129,13 +129,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Comment accéder au cap Bougaroun depuis Filfila ?</h3>
-<p class="p2">En voiture, par une route côtière sinueuse qui traverse <strong>Collo</strong> avant de rejoindre la pointe du cap. Le trajet demande une <strong>journée complète</strong> aller-retour depuis Filfila.</p>
+<p class="p2">En voiture, par l'intérieur des terres jusqu'à <strong>Collo</strong>, puis par une route étroite et sinueuse jusqu'à la pointe du cap : environ 105 km et 2 heures dans chaque sens. Le trajet demande une <strong>journée complète</strong> aller-retour depuis Filfila.</p>
 
 <h3 class="p1">Combien de temps faut-il pour aller au cap Bougaroun depuis Filfila ?</h3>
-<p class="p2">Comptez une <strong>bonne partie de la journée</strong> pour l'aller-retour, la route sinueuse des derniers kilomètres ralentissant nettement le rythme. Voir aussi les <a href="/fr/blog/excursion-une-journee-skikda">autres excursions d'une journée depuis Skikda</a>.</p>
+<p class="p2">Comptez environ 2 heures de route dans chaque sens, donc une <strong>bonne partie de la journée</strong> pour l'aller-retour, la route sinueuse des derniers kilomètres ralentissant nettement le rythme. Voir aussi les <a href="/fr/blog/excursion-une-journee-skikda">autres excursions d'une journée depuis Skikda</a>.</p>
 
 <h3 class="p1">Que voir au cap Bougaroun ?</h3>
-<p class="p2">Le <strong>phare</strong>, parmi les plus hauts d'Algérie, domine un panorama sur la Méditerranée depuis l'une des pointes les plus septentrionales du littoral algérien, entre falaises et relief accidenté.</p>
+<p class="p2">Le <strong>phare</strong>, dont le feu se trouve à 91 m au-dessus de la mer, domine un panorama sur la Méditerranée depuis l'une des pointes les plus septentrionales du littoral algérien, entre falaises et relief accidenté.</p>
 
 <h3 class="p1">Faut-il un véhicule tout-terrain pour rejoindre le cap Bougaroun ?</h3>
 <p class="p2">Un véhicule classique suffit, mais une <strong>conduite prudente</strong> s'impose sur les derniers kilomètres sinueux. Un plein de carburant avant de quitter Filfila reste recommandé.</p>

@@ -2,7 +2,7 @@
 title: "La qualité de l'eau des plages de Skikda est-elle bonne ?"
 description: "Qualité de l'eau de baignade à Skikda et Filfila : clarté, facteurs qui l'influencent, plages à privilégier et signaux à observer avant d'entrer dans l'eau."
 datePublished: "2026-10-05"
-dateModified: "2026-10-05"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - mer propre skikda
   - plage filfila eau claire
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Eau claire et littoral rocheux typique de la zone de baignade de Filfila près de Skikda"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "La qualité de l'eau des plages de Skikda est-elle bonne pour se baigner ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Existe-t-il un bulletin officiel de qualité de l'eau à Skikda ?"
     a: "Il n'existe pas de bulletin quotidien public facilement accessible aux visiteurs, contrairement à certaines stations balnéaires européennes affichant un pavillon de qualité. En l'absence de signalétique visible partout, l'observation directe de l'eau avant la baignade reste le réflexe le plus fiable, en complément des informations communiquées localement."
   - q: "Quelles plages ont l'eau la plus claire autour de Skikda ?"
-    a: "Les plages de sable fin de Filfila, ainsi que Larbi Ben M'hidi (ex-Jeanne d'Arc) et la Grande Plage, offrent généralement une eau plus claire que les secteurs proches du port de Stora ou du centre-ville de Skikda, où l'activité portuaire et urbaine influence davantage la turbidité."
+    a: "Les plages de sable fin de Filfila, dont Larbi Ben M'hidi (ex-Jeanne d'Arc), offrent généralement une eau plus claire que les secteurs proches du port de Stora ou du centre-ville de Skikda, où l'activité portuaire et urbaine influence davantage la turbidité. À Larbi Ben M'hidi, il faut rester loin du rejet d'eaux usées : en 2023, la baignade était interdite à moins de 150 m."
   - q: "Le vent affecte-t-il la clarté de l'eau à Filfila ?"
     a: "Oui, nettement. Un épisode de vent fort ou de mer agitée remue le sable et les sédiments côtiers, ce qui trouble temporairement l'eau sur plusieurs heures voire un jour ou deux. Une mer calme après plusieurs jours sans vent offre presque toujours la meilleure visibilité de la saison."
   - q: "Faut-il se méfier de l'eau après la pluie ?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>La distance par rapport aux zones portuaires et urbaines</h3>
 
-<p>Les secteurs proches d'un port actif, comme celui de Stora, ou du centre urbain de Skikda, connaissent naturellement une activité plus dense qui peut influencer la turbidité de l'eau à proximité immédiate des quais. À l'inverse, les plages de sable fin de Filfila, plus éloignées de cette activité et davantage exposées au large, bénéficient généralement d'une eau plus claire au quotidien.</p>
+<p>Les secteurs proches d'un port actif, comme celui de Stora, ou du centre urbain de Skikda, connaissent naturellement une activité plus dense qui peut influencer la turbidité de l'eau à proximité immédiate des quais. À l'inverse, les plages de sable fin de Filfila, plus éloignées de cette activité et davantage exposées au large, bénéficient généralement d'une eau plus claire au quotidien. Il y a une exception à connaître : la plage Larbi Ben M'hidi reçoit un rejet d'eaux usées. En 2023, la baignade y était autorisée entre les postes de la Protection civile et interdite à moins de 150 m de ce rejet, même quand l'eau paraît claire.</p>
 
 <h3>Le vent et l'état de la mer</h3>
 
@@ -51,7 +51,7 @@ faq:
 
 <h3>La saison et la fréquentation</h3>
 
-<p>En dehors de la haute saison, lorsque la fréquentation baisse, l'eau tend à rester plus stable, avec moins de remous liés à la baignade elle-même. La saison de baignade s'étend de juin à novembre ; juin et septembre offrent souvent un bon compromis entre température agréable de l'eau et moindre affluence.</p>
+<p>En dehors de la haute saison, lorsque la fréquentation baisse, l'eau tend à rester plus stable, avec moins de remous liés à la baignade elle-même. Les postes de secours, eux, ne sont tenus qu'en saison, du 17 juin au 30 septembre en 2023 ; la fin juin et septembre offrent souvent un bon compromis entre température agréable de l'eau et moindre affluence.</p>
 
 <h2>Comparatif des secteurs de baignade de la wilaya</h2>
 
@@ -60,8 +60,7 @@ faq:
     <tr><th>Secteur</th><th>Type de fond</th><th>Clarté habituelle</th><th>Facteur principal</th></tr>
   </thead>
   <tbody>
-    <tr><td>Filfila (Larbi Ben M'hidi, Grande Plage)</td><td>Sable fin</td><td>Bonne à très bonne</td><td>Éloignement du port, exposition au large</td></tr>
-    <tr><td>Les Calatines</td><td>Sable et roches</td><td>Variable</td><td>Zones rocheuses plus sensibles au vent</td></tr>
+    <tr><td>Filfila (Larbi Ben M'hidi)</td><td>Sable fin</td><td>Bonne à très bonne, sauf près du rejet d'eaux usées</td><td>Éloignement du port, exposition au large</td></tr>
     <tr><td>Stora</td><td>Mixte, zone portuaire</td><td>Plus trouble près des quais</td><td>Activité du port de pêche</td></tr>
     <tr><td>Centre-ville de Skikda</td><td>Urbain</td><td>Variable, plus faible</td><td>Proximité urbaine</td></tr>
   </tbody>
@@ -95,7 +94,7 @@ faq:
 
 <h2>Pourquoi les plages surveillées restent un repère utile</h2>
 
-<p>Au-delà de la seule clarté de l'eau, les <a href="/fr/blog/plages-surveillees-skikda">plages surveillées de Skikda</a> offrent un cadre où la fréquentation régulière et la présence d'autres baigneurs permettent de repérer plus facilement une anomalie ponctuelle. Une plage très fréquentée et appréciée localement tend aussi à bénéficier d'un entretien plus régulier du rivage et des abords immédiats.</p>
+<p>Au-delà de la seule clarté de l'eau, les <a href="/fr/blog/plages-surveillees-skikda">plages surveillées de Skikda</a> offrent le cadre le plus sûr en été : la baignade s'y fait entre les postes de la Protection civile, pendant leurs heures, et le drapeau du poste indique si elle est possible. La foule, elle, ne dit rien de la qualité de l'eau ni de la surveillance.</p>
 
 <h2>Erreurs fréquentes à éviter</h2>
 
@@ -132,7 +131,7 @@ faq:
 <p class="p2">Il n'existe pas de bulletin quotidien public facilement accessible aux visiteurs. En l'absence de signalétique visible partout, l'<strong>observation directe de l'eau</strong> avant la baignade reste le réflexe le plus fiable.</p>
 
 <h3 class="p1">Quelles plages ont l'eau la plus claire autour de Skikda ?</h3>
-<p class="p2">Les plages de sable fin de <strong>Filfila</strong>, ainsi que Larbi Ben M'hidi (ex-Jeanne d'Arc) et la Grande Plage, offrent généralement une eau plus claire que les secteurs proches du port de Stora ou du centre-ville de Skikda.</p>
+<p class="p2">Les plages de sable fin de <strong>Filfila</strong>, dont Larbi Ben M'hidi (ex-Jeanne d'Arc), offrent généralement une eau plus claire que les secteurs proches du port de Stora ou du centre-ville de Skikda. À Larbi Ben M'hidi, il faut rester loin du rejet d'eaux usées : en 2023, la baignade était interdite à moins de 150 m.</p>
 
 <h3 class="p1">Le vent affecte-t-il la clarté de l'eau à Filfila ?</h3>
 <p class="p2">Oui, nettement. Un épisode de <strong>vent fort</strong> remue le sable et les sédiments côtiers, ce qui trouble temporairement l'eau sur plusieurs heures voire un jour ou deux. Une mer calme offre presque toujours la meilleure visibilité.</p>

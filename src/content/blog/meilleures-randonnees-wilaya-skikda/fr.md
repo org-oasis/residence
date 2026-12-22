@@ -2,7 +2,7 @@
 title: "Quelles sont les meilleures randonnées à Skikda ?"
 description: "Panorama des meilleures randonnées de la wilaya de Skikda : massif de Filfila, Stora-Carrière, cascades de l'arrière-pays, saisons et conseils pratiques."
 datePublished: "2026-09-29"
-dateModified: "2026-09-29"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - marche nature skikda
   - randonnée filfila stora
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Sentier de randonnée côtier dans la wilaya de Skikda, entre forêt et littoral rocheux"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les meilleures randonnées à Skikda ?"
@@ -22,7 +22,7 @@ faq:
   - q: "Faut-il un véhicule pour randonner dans la wilaya de Skikda ?"
     a: "Pas systématiquement. Les sentiers du massif de Filfila et le départ de la randonnée Stora - Carrière se rejoignent facilement depuis un hébergement à Filfila ou à Stora. Les cascades de l'arrière-pays, en revanche, nécessitent un véhicule, aucune ligne de transport en commun régulière ne desservant ces sites."
   - q: "Quelle est la meilleure saison pour randonner à Skikda ?"
-    a: "Le printemps et l'automne offrent les conditions les plus confortables, avec des températures modérées sur l'ensemble des sentiers. En été, pendant la saison de baignade qui s'étend de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée, puis réserver les heures les plus chaudes à la plage."
+    a: "Le printemps et l'automne offrent les conditions les plus confortables, avec des températures modérées sur l'ensemble des sentiers. Les forêts, elles, ferment au public pendant la saison des incendies : en 2026, du 1er mai à la fin octobre. En été, il reste les marches en bord de mer, tôt le matin ou en fin de journée."
   - q: "Peut-on combiner randonnée et baignade le même jour ?"
     a: "Oui, c'est la formule la plus courante à Skikda. Une marche matinale sur l'un des sentiers du littoral, suivie d'un retour à la plage l'après-midi, permet de varier le programme sans sacrifier la journée de baignade, notamment depuis un hébergement proche de la mer à Filfila."
   - q: "Quel équipement prévoir pour randonner dans la wilaya de Skikda ?"
@@ -44,7 +44,7 @@ faq:
   <tbody>
     <tr><td>Sentiers côtiers de Filfila</td><td>30 min à 2 h selon le tracé</td><td>Facile</td><td>Sortie courte, combinée à la plage</td></tr>
     <tr><td>Stora - Carrière</td><td>~30 min (45 min à 1 h aller-retour)</td><td>Facile</td><td>Couples, familles, fin de journée</td></tr>
-    <tr><td>Forêt de chêne-liège de Filfila</td><td>Variable, 1 h et plus</td><td>Facile à modérée</td><td>Marcheurs curieux de nature</td></tr>
+    <tr><td>Forêt de Filfila (hors saison des incendies)</td><td>Variable, 1 h et plus</td><td>Facile à modérée</td><td>Marcheurs curieux de nature</td></tr>
     <tr><td>Cascades de l'arrière-pays</td><td>Demi-journée</td><td>Modérée</td><td>Sortie complète, fraîcheur</td></tr>
   </tbody>
 </table>
@@ -55,7 +55,7 @@ faq:
 
 <h3>Ce qui distingue ces sentiers</h3>
 
-<p>La proximité immédiate avec la plage est l'atout principal de cette zone : une marche matinale dans le massif, avant que la chaleur ne monte, se combine naturellement avec un retour à la plage Larbi Ben M'hidi l'après-midi. Le terrain, en grande partie ombragé, reste praticable même en plein été si la sortie se fait tôt le matin. Pour les amateurs d'observation naturaliste, la <a href="/fr/blog/reserve-naturelle-filfila">réserve naturelle de Filfila</a>, qui borde une partie du massif, ajoute une dimension supplémentaire avec sa zone humide et ses oiseaux migrateurs selon la saison.</p>
+<p>La proximité immédiate avec la plage est l'atout principal de cette zone : une marche matinale dans le massif, avant que la chaleur ne monte, se combine naturellement avec un retour à la plage Larbi Ben M'hidi l'après-midi. La partie en forêt n'est toutefois pas ouverte toute l'année. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts. Pour les amateurs d'observation naturaliste, la <a href="/fr/blog/reserve-guerbes-senhadja">zone humide de Guerbès-Senhadja</a>, à environ 23 km à l'est de Filfila, accueille des oiseaux d'eau et des espèces migratrices selon la saison.</p>
 
 <h3>Adapté aux familles</h3>
 
@@ -88,13 +88,13 @@ faq:
 <ul>
   <li><strong>Couple en fin de journée :</strong> le sentier Stora - Carrière, court et accessible en fin d'après-midi avant le coucher du soleil</li>
   <li><strong>Famille avec jeunes enfants :</strong> les sentiers côtiers les plus proches de Filfila, au dénivelé limité et combinables avec la plage</li>
-  <li><strong>Amateur de nature et d'observation :</strong> la réserve naturelle de Filfila et sa forêt de chêne-liège, pour une sortie plus contemplative</li>
+  <li><strong>Amateur de nature et d'observation :</strong> la zone humide de Guerbès-Senhadja, à environ 23 km de Filfila, pour une sortie plus contemplative</li>
   <li><strong>Voyageur disposant d'une journée complète :</strong> les cascades de l'arrière-pays, pour une excursion qui sort vraiment du cadre balnéaire</li>
 </ul>
 
 <h2>Quand randonner dans la wilaya de Skikda</h2>
 
-<p>Le printemps et l'automne offrent les conditions les plus confortables pour la marche sur l'ensemble des sentiers de la wilaya, avec des températures modérées et une lumière agréable pour la photo. En été, pendant la saison de baignade qui s'étend de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée pour éviter la chaleur, puis réserver les heures les plus chaudes à la plage. L'hiver reste praticable sur les sentiers côtiers de Filfila et de Stora, avec une ambiance plus calme et moins de monde sur les parcours les plus fréquentés en saison.</p>
+<p>Le printemps et l'automne offrent les conditions les plus confortables pour la marche sur l'ensemble des sentiers de la wilaya, avec des températures modérées et une lumière agréable pour la photo. En été, les forêts sont fermées au public à cause du risque d'incendie (en 2026, du 1er mai à la fin octobre) : mieux vaut s'en tenir aux marches en bord de mer, tôt le matin ou en fin de journée, puis réserver les heures les plus chaudes à la plage. L'hiver reste praticable sur les sentiers côtiers de Filfila et de Stora, avec une ambiance plus calme et moins de monde sur les parcours les plus fréquentés en saison.</p>
 
 <h2>Équipement et précautions communes à tous les sentiers</h2>
 
@@ -104,7 +104,7 @@ faq:
   <li>Chapeau et protection solaire, y compris tôt le matin en été</li>
   <li>Un départ matinal pour les sorties les plus longues, afin d'éviter la chaleur et profiter de la meilleure lumière</li>
   <li>Un téléphone chargé pour prévenir la réception de l'hébergement en cas de besoin</li>
-  <li>Se renseigner sur place sur l'état des accès, en particulier pour la réserve naturelle et les cascades, dont les conditions varient selon la saison</li>
+  <li>Se renseigner sur place sur l'état des accès, en particulier pour la forêt et les cascades, dont les conditions varient selon la saison</li>
 </ul>
 
 <h2>Erreurs fréquentes à éviter</h2>
@@ -116,7 +116,7 @@ faq:
   <li>Porter des sandales de plage sur un terrain rocheux ou irrégulier, notamment sur le tracé Stora - Carrière</li>
   <li>Sous-estimer le temps de trajet en voiture nécessaire pour rejoindre les cascades de l'arrière-pays</li>
   <li>Prévoir une randonnée longue avec de très jeunes enfants sans avoir testé une sortie plus courte au préalable</li>
-  <li>Négliger de se renseigner sur les accès ouverts du moment, en particulier autour de la réserve naturelle de Filfila</li>
+  <li>Négliger de se renseigner sur les accès ouverts du moment, en particulier dans la forêt de Filfila, fermée au public pendant la saison des incendies</li>
 </ul>
 
 <h2>Où loger pour combiner randonnée et plage à Skikda</h2>
@@ -143,7 +143,7 @@ faq:
 <p class="p2">Pas systématiquement. Les sentiers du massif de Filfila et le départ de Stora - Carrière se rejoignent facilement depuis un hébergement à Filfila. Les <strong>cascades de l'arrière-pays</strong>, en revanche, nécessitent un véhicule, aucune ligne de transport en commun régulière ne desservant ces sites.</p>
 
 <h3 class="p1">Quelle est la meilleure saison pour randonner à Skikda ?</h3>
-<p class="p2">Le <strong>printemps et l'automne</strong> offrent les conditions les plus confortables. En été, pendant la saison de baignade qui s'étend de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée, puis réserver les heures les plus chaudes à la plage.</p>
+<p class="p2">Le <strong>printemps et l'automne</strong> offrent les conditions les plus confortables. Les forêts, elles, ferment au public pendant la saison des incendies : en 2026, du 1er mai à la fin octobre. En été, il reste les marches en bord de mer, tôt le matin ou en fin de journée.</p>
 
 <h3 class="p1">Peut-on combiner randonnée et baignade le même jour ?</h3>
 <p class="p2">Oui, c'est la formule la plus courante à Skikda. Une marche matinale sur l'un des sentiers du littoral, suivie d'un retour à la plage l'après-midi, permet de varier le programme sans sacrifier la journée de baignade, notamment depuis un hébergement proche de la mer à Filfila.</p>

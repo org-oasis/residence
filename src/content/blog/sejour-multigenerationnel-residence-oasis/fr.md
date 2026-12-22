@@ -1,8 +1,8 @@
 ---
 title: "Comment organiser un séjour multigénérationnel à l'Oasis ?"
-description: "Séjour multigénérationnel à la Résidence Oasis : capacité du F3 avec terrasse, combiner avec un studio au rez-de-chaussée et budget pour toute la famille."
+description: "Séjour multigénérationnel à la Résidence Oasis : capacité du F3 avec terrasse, combiner avec un studio au 1er étage et budget pour toute la famille."
 datePublished: "2026-10-01"
-dateModified: "2026-10-01"
+dateModified: "2026-12-22"
 cluster: "où loger"
 funnel: "MOFU"
 keywords:
@@ -12,19 +12,19 @@ keywords:
   - logement famille nombreuse skikda
   - résidence oasis plusieurs générations
 heroImage: "/assets/7-F3/01.avif"
-heroAlt: "F3 avec terrasse privative de la Résidence Oasis, adapté à un séjour multigénérationnel à Filfila"
+heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Quel logement choisir pour un séjour multigénérationnel à la Résidence Oasis ?"
-    a: "Le F3 avec terrasse privative reste le format le plus adapté : il accueille 8 personnes en capacité de base, avec deux chambres distinctes qui permettent de séparer les générations la nuit tout en partageant la terrasse pour les repas communs. Pour un groupe plus large, le combiner avec un studio au rez-de-chaussée reste la solution la plus pratique."
+    a: "Le F3 avec terrasse privative reste le format le plus adapté : il accueille 8 personnes en capacité de base, avec deux chambres distinctes qui permettent de séparer les générations la nuit tout en partageant la terrasse pour les repas communs. Pour un groupe plus large, le combiner avec le studio du 1er étage reste la solution la plus pratique."
   - q: "Combien de personnes peut accueillir le F3 avec terrasse ?"
     a: "Le F3 avec terrasse privative affiche une capacité de base de 8 personnes. Il est possible d'ajouter jusqu'à 2 personnes supplémentaires moyennant un supplément par personne et par nuit, ce qui porte la capacité maximale à 10 dans ce même logement."
   - q: "Le F3 convient-il aux grands-parents avec une mobilité réduite ?"
-    a: "Le F3 avec terrasse se situe au dernier étage de la résidence. Pour un grand-parent qui préfère éviter les étages, le studio du rez-de-chaussée offre une alternative de plain-pied, tout en restant dans la même résidence pour garder le groupe réuni au quotidien."
+    a: "Pas vraiment : le F3 avec terrasse se situe au 3e étage, par l'escalier. Le studio, au 1er étage, réduit la montée à un seul étage dans la même résidence, mais il n'est pas de plain-pied. Pour un grand-parent qui ne peut pas monter d'escalier, mieux vaut chercher un autre hébergement."
   - q: "Comment répartir le budget entre plusieurs générations qui partagent un séjour ?"
     a: "Les tarifs partent de {{TIER_F3_DZD}} DA la nuit pour le F3, hors haute saison, soit un coût par personne très réduit une fois réparti sur 8 occupants. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui allège encore le budget d'un séjour prolongé en famille élargie."
   - q: "Faut-il réserver un logement supplémentaire si le groupe dépasse 10 personnes ?"
-    a: "Oui, au-delà de la capacité maximale du F3, il devient plus confortable de réserver un second appartement, un F2 par exemple, pour loger une partie du groupe tout en gardant le F3 et sa terrasse comme espace de vie commun pour les repas et les soirées familiales."
+    a: "Oui, au-delà de la capacité maximale du F3, il devient plus confortable de réserver un second appartement, un F2 par exemple, pour loger une partie du groupe. Réunir ensuite toute la famille au F3 pour un repas demande l'accord préalable du propriétaire."
   - q: "Comment réserver pour toute la famille en une seule fois ?"
     a: "La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution demandée, et une seule personne peut centraliser l'échange avec l'équipe pour tout le groupe."
 ---
@@ -49,11 +49,11 @@ faq:
 
 <h2>Que faire si le groupe dépasse la capacité du F3</h2>
 
-<p>Au-delà de 10 personnes, un seul logement ne suffit plus confortablement. La solution la plus pratique reste de réserver un second appartement de la résidence, un F2 par exemple, pour loger une partie du groupe tout en gardant le F3 et sa terrasse comme point de ralliement pour les repas et les moments partagés. Cette approche, détaillée dans <a href="/fr/blog/louer-plusieurs-appartements-groupe-skikda">cet article sur la location de plusieurs appartements en groupe</a>, permet à chaque sous-groupe de garder son intimité la nuit sans éclater la famille sur plusieurs adresses différentes dans la ville.</p>
+<p>Au-delà de 10 personnes, un seul logement ne suffit plus confortablement. La solution la plus pratique reste de réserver un second appartement de la résidence, un F2 par exemple, pour loger une partie du groupe. Réunir ensuite toute la famille au F3 pour un repas demande l'accord préalable du propriétaire, avec le nombre de personnes et les horaires. Cette approche, détaillée dans <a href="/fr/blog/louer-plusieurs-appartements-groupe-skikda">cet article sur la location de plusieurs appartements en groupe</a>, permet à chaque sous-groupe de garder son intimité la nuit sans éclater la famille sur plusieurs adresses différentes dans la ville.</p>
 
 <h2>Le cas des grands-parents à mobilité réduite</h2>
 
-<p>Le F3 avec terrasse se situe au dernier étage de la résidence, ce qui peut représenter une contrainte pour un grand-parent qui préfère éviter les escaliers au quotidien. Dans ce cas, réserver en parallèle le <a href="/fr/apartments/studio-deluxe-1">studio meublé pour deux</a>, situé au rez-de-chaussée, permet à ce membre de la famille de profiter d'un accès de plain-pied tout en restant dans la même résidence que le reste du groupe, à quelques mètres du F3 et de sa terrasse.</p>
+<p>Le F3 avec terrasse se situe au 3e étage, le dernier de la résidence, ce qui peut représenter une contrainte pour un grand-parent qui préfère éviter les escaliers au quotidien. Dans ce cas, réserver en parallèle le <a href="/fr/apartments/studio-deluxe-1">studio meublé pour deux</a>, situé au 1er étage, réduit la montée à un seul étage tout en gardant ce membre de la famille dans la même résidence que le reste du groupe. Aucun logement n'est de plain-pied et il n'y a pas d'ascenseur ; l'escalier a une rampe. Pour une personne qui ne peut pas monter d'escalier, mieux vaut chercher un autre hébergement. Demandez le nombre de marches par téléphone ou WhatsApp avant de réserver.</p>
 
 <h2>Budget d'un séjour multigénérationnel</h2>
 
@@ -66,7 +66,7 @@ faq:
   <tbody>
     <tr><td>8 personnes, 2 générations</td><td>F3 avec terrasse seul</td><td>8</td></tr>
     <tr><td>9 à 10 personnes</td><td>F3 avec terrasse + suppléments</td><td>10</td></tr>
-    <tr><td>Grand-parent à mobilité réduite</td><td>F3 avec terrasse + studio rez-de-chaussée</td><td>8 + 3</td></tr>
+    <tr><td>Grand-parent qui peut monter un étage</td><td>F3 avec terrasse + studio au 1er étage</td><td>8 + 3</td></tr>
     <tr><td>Plus de 10 personnes</td><td>F3 avec terrasse + F2</td><td>8 + 4 (+ suppléments)</td></tr>
   </tbody>
 </table>
@@ -81,7 +81,7 @@ faq:
 
 <h3>Juin, septembre et octobre pour plus de confort</h3>
 
-<p>Pour un grand-parent sensible à la chaleur, organiser le séjour en juin ou en septembre-octobre offre une eau de mer encore agréable sans les pics de température de juillet-août, tout en bénéficiant de tarifs moins élevés et d'une résidence généralement moins occupée. Ce calendrier laisse aussi plus de souplesse pour obtenir le F3 avec terrasse à la dernière minute, contrairement au cœur de l'été où les réservations se font souvent plusieurs semaines à l'avance.</p>
+<p>Pour un grand-parent sensible à la chaleur, organiser le séjour en juin ou en septembre-octobre offre une eau de mer encore agréable sans les pics de température de juillet-août, tout en bénéficiant de tarifs moins élevés et d'une résidence généralement moins occupée. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Ce calendrier laisse aussi plus de souplesse pour obtenir le F3 avec terrasse à la dernière minute, contrairement au cœur de l'été où les réservations se font souvent plusieurs semaines à l'avance.</p>
 
 <h3>Juillet-août quand toute la famille doit se synchroniser</h3>
 
@@ -112,7 +112,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Un <strong>séjour multigénérationnel réussi à la Résidence Oasis</strong> repose sur un dimensionnement réaliste du logement : le F3 avec terrasse privative couvre la plupart des familles élargies jusqu'à 8, voire 10 personnes avec supplément, et peut se combiner avec un studio de plain-pied pour un grand-parent moins mobile ou avec un F2 pour un groupe encore plus nombreux. La terrasse privative joue le rôle de point de rassemblement quotidien, pendant que les chambres séparées préservent le repos de chacun. Pour visualiser l'ensemble des formats disponibles, <a href="/fr/apartments">tous les hébergements de la résidence</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> donnent une vue complète, et <a href="/fr/blog">d'autres conseils sur le blog</a> approfondissent l'organisation d'un séjour en famille élargie.</p>
+<p>Un <strong>séjour multigénérationnel réussi à la Résidence Oasis</strong> repose sur un dimensionnement réaliste du logement : le F3 avec terrasse privative couvre la plupart des familles élargies jusqu'à 8, voire 10 personnes avec supplément, et peut se combiner avec le studio du 1er étage pour un grand-parent qui préfère monter moins d'étages ou avec un F2 pour un groupe encore plus nombreux. La terrasse privative joue le rôle de point de rassemblement quotidien, pendant que les chambres séparées préservent le repos de chacun. Pour visualiser l'ensemble des formats disponibles, <a href="/fr/apartments">tous les hébergements de la résidence</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> donnent une vue complète, et <a href="/fr/blog">d'autres conseils sur le blog</a> approfondissent l'organisation d'un séjour en famille élargie.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -123,13 +123,13 @@ faq:
 <p class="p2">Le F3 avec terrasse privative affiche une <strong>capacité de base de 8 personnes</strong>. Il est possible d'ajouter jusqu'à 2 personnes supplémentaires moyennant un supplément par personne et par nuit, ce qui porte la capacité maximale à 10.</p>
 
 <h3 class="p1">Le F3 convient-il aux grands-parents avec une mobilité réduite ?</h3>
-<p class="p2">Le F3 se situe au <strong>dernier étage</strong> de la résidence. Pour un grand-parent qui préfère éviter les étages, le <a href="/fr/apartments/studio-deluxe-1">studio meublé pour deux</a> au rez-de-chaussée offre une alternative de plain-pied dans la même résidence.</p>
+<p class="p2">Pas vraiment : le F3 se situe au <strong>3e étage</strong>, par l'escalier. Le <a href="/fr/apartments/studio-deluxe-1">studio meublé pour deux</a>, au 1er étage, réduit la montée à un seul étage, mais il n'est pas de plain-pied. Pour un grand-parent qui ne peut pas monter d'escalier, mieux vaut chercher un autre hébergement.</p>
 
 <h3 class="p1">Comment répartir le budget entre plusieurs générations qui partagent un séjour ?</h3>
 <p class="p2">Les tarifs partent de <strong>{{TIER_F3_DZD}} DA</strong> la nuit pour le F3, hors haute saison, soit un coût par personne réduit une fois réparti sur 8 occupants. Une <strong>remise de 10 %</strong> s'applique à partir de 7 nuits.</p>
 
 <h3 class="p1">Faut-il réserver un logement supplémentaire si le groupe dépasse 10 personnes ?</h3>
-<p class="p2">Oui, au-delà de la capacité maximale du F3, il devient plus confortable de réserver un second appartement pour loger une partie du groupe, tout en gardant le F3 et sa terrasse comme espace de vie commun.</p>
+<p class="p2">Oui, au-delà de la capacité maximale du F3, il devient plus confortable de réserver un second appartement pour loger une partie du groupe. Réunir ensuite toute la famille au F3 pour un repas demande l'accord préalable du propriétaire.</p>
 
 <h3 class="p1">Comment réserver pour toute la famille en une seule fois ?</h3>
 <p class="p2">La réservation se fait directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, avec un acompte d'une nuit réglé par virement CCP. Le solde se règle à l'arrivée, en dinars ou en euros, <strong>sans caution</strong> demandée.</p>

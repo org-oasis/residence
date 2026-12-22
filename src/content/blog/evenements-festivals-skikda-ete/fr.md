@@ -12,7 +12,7 @@ keywords:
   - sortie soir skikda été
   - vie estivale skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Ambiance estivale sur le front de mer de Skikda en soirée"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des événements ou festivals à Skikda en été ?"

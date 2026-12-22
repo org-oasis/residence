@@ -1,7 +1,7 @@
 ---
 title: "Housekeeping and Linen During Your Stay at Oasis Residence"
 description: "What's provided on arrival, how often linen is renewed, and what stays on the guest during a stay at Oasis Residence, Filfila, Skikda."
-heroAlt: "Clean bed linen and towels prepared in an apartment at Oasis Residence, Filfila, Skikda wilaya"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Is housekeeping provided during my stay at Oasis Residence?"
     a: "A full clean is carried out before every arrival and after every departure. During the stay itself, day-to-day upkeep (dishes, trash, daily tidying) is the guest's responsibility, as with any independent furnished rental. For stays of 7 nights or more, bed linen and towels are renewed once, mid-stay."

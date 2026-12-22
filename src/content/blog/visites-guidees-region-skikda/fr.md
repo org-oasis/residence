@@ -2,7 +2,7 @@
 title: "Visites guidées à Skikda : comment les organiser ?"
 description: "Visites guidées ou excursions en autonomie autour de Skikda : agences locales, location de voiture, combinaisons possibles et erreurs à éviter."
 datePublished: "2026-09-27"
-dateModified: "2026-09-27"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - visiter la région de skikda
   - organiser une excursion filfila
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Route côtière sinueuse entre Filfila et le littoral rocheux de la wilaya de Skikda"
+heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il des visites guidées organisées à Skikda ?"
@@ -68,7 +68,7 @@ faq:
 
 <h3>Quand une voiture de location suffit</h3>
 
-<p>Pour deux ou trois excursions ciblées depuis Filfila, comme Stora, la plage Les Calatines ou une matinée dans le centre-ville de Skikda, une voiture de location suffit largement. Les distances restent courtes et les routes principales sont bien indiquées. L'article <a href="/fr/blog/excursion-une-journee-skikda">quelle excursion d'une journée faire depuis Skikda</a> détaille plusieurs options accessibles en autonomie complète.</p>
+<p>Pour deux ou trois excursions ciblées depuis Filfila, comme Stora, la Grande Plage ou une matinée dans le centre-ville de Skikda, une voiture de location suffit largement. La plus éloignée des trois, la Grande Plage, à Aïn Zouit, est à environ 33 km, et les routes principales sont bien indiquées. L'article <a href="/fr/blog/excursion-une-journee-skikda">quelle excursion d'une journée faire depuis Skikda</a> détaille plusieurs options accessibles en autonomie complète.</p>
 
 <h3>Quand un guide ou un chauffeur devient utile</h3>
 
@@ -88,7 +88,7 @@ faq:
 
 <h2>Le cas particulier de Constantine et Annaba</h2>
 
-<p>Une excursion vers Constantine ou Annaba change d'échelle par rapport aux sorties de proximité. Constantine se trouve à environ 100 km de Skikda et Annaba à environ 110 km ; les deux villes abritent également les aéroports les plus proches de la région, Mohamed Boudiaf pour Constantine et Rabah Bitat pour Annaba, aucun aéroport ne desservant directement Skikda. Une journée entière est nécessaire pour profiter de l'une ou l'autre destination sans se presser, que ce soit en voiture de location ou avec un chauffeur.</p>
+<p>Une excursion vers Constantine ou Annaba change d'échelle par rapport aux sorties de proximité. Constantine se trouve à environ 90 km de Filfila et Annaba à environ 85 km ; les deux villes abritent également les aéroports les plus proches de la région, Mohamed Boudiaf pour Constantine et Rabah Bitat pour Annaba, aucun aéroport ne desservant directement Skikda. Une journée entière est nécessaire pour profiter de l'une ou l'autre destination sans se presser, que ce soit en voiture de location ou avec un chauffeur.</p>
 
 <h3>Autonomie ou accompagnement pour ces deux villes</h3>
 

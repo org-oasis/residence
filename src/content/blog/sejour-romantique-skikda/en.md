@@ -11,7 +11,7 @@ keywords:
   - jacuzzi apartment couple skikda
   - couple trip algeria
   - oasis residence filfila couple
-heroImage: "/assets/3-F2/05.avif"
+heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Private jacuzzi in the F2 Suite at Oasis Residence, ideal for a romantic getaway in Filfila"
 ogImage: "/og/og-apartments.png"
 faq:
@@ -108,7 +108,7 @@ faq:
 
 <h3>A fresh fish dinner in Stora</h3>
 
-<p>The harbour of <a href="/en/blog/plage-stora">Stora</a>, about 20 minutes by car, is known for its fresh fish restaurants served a few metres from the fishing boats. This is a popular outing for couples, possibly combined with a short boat trip along the rocky coastline.</p>
+<p>The harbour of <a href="/en/blog/plage-stora">Stora</a>, just under 30 minutes by car, is known for its fresh fish restaurants served a few metres from the fishing boats. This is a popular outing for couples, possibly combined with a short boat trip along the rocky coastline.</p>
 
 <h3>A seaside sunset</h3>
 
@@ -128,7 +128,7 @@ faq:
 
 <h2>Booking for a couple's stay</h2>
 
-<p>Booking is done directly by WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. For the F2 jacuzzi in particular, reaching out a few weeks ahead in peak season is recommended, as this apartment is unique in the residence.</p>
+<p>Booking is done directly by WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. For the F2 jacuzzi in particular, reaching out a few weeks ahead in peak season is recommended, as this apartment is unique in the residence.</p>
 
 <h2>Conclusion</h2>
 
@@ -149,7 +149,7 @@ faq:
 <p class="p2">The base rate starts <strong>from €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night. Rates then vary by season, with the full grid available when booking directly by WhatsApp.</p>
 
 <h3 class="p1">What romantic activities can a couple do around Filfila?</h3>
-<p class="p2"><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> 700 m away, a boat trip from <a href="/en/blog/plage-stora">Stora</a>, a fresh fish dinner, and a <a href="/en/blog/coucher-soleil-skikda">sunset</a> on the Filfila hills make up an easy programme without a car.</p>
+<p class="p2"><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> 700 m away, a boat trip from <a href="/en/blog/plage-stora">Stora</a>, a fresh fish dinner, and a <a href="/en/blog/coucher-soleil-skikda">sunset</a> on the Filfila hills make up an easy programme, without a car except for Stora.</p>
 
 <h3 class="p1">Should a couple book far in advance for a romantic stay in peak season?</h3>
 <p class="p2">Yes, since the <strong>F2 jacuzzi is unique</strong> in the residence, it books up earlier than the other formats in July-August. Reaching out via the <a href="/en/contact">contact page and directions</a> a few weeks ahead is recommended.</p>

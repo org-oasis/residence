@@ -12,7 +12,7 @@ keywords:
   - travel data plan skikda
   - esim algeria
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Traveler checking their phone with a local SIM card near the Skikda coastline"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Which SIM card should you get for a stay in Skikda?"
@@ -20,7 +20,7 @@ faq:
   - q: "Does European roaming work in Skikda?"
     a: "No, Algeria is not part of the roaming zones included in standard European or French plans. A phone left on its home plan therefore risks either high charges or no connection at all on arrival. It is better to plan for a local SIM card or a dedicated eSIM before departure rather than rely on automatic roaming."
   - q: "Can you buy a SIM card straight at the airport before reaching Skikda?"
-    a: "Yes, but not in Skikda itself: the wilaya has no airport at all. Travelers arriving by plane land either at Constantine Airport (Mohamed Boudiaf), about 100 km away, or at Annaba Airport (Rabah Bitat), about 110 km away. Operator shops or agents are usually located near both airports for a first purchase before the drive to Skikda."
+    a: "Yes, but not in Skikda itself: the wilaya has no airport at all. Travelers arriving by plane land either at Constantine Airport (Mohamed Boudiaf), about 100 km away, or at Annaba Airport (Rabah Bitat), about 100 km away. Operator shops or agents are usually located near both airports for a first purchase before the drive to Skikda."
   - q: "What documents are needed to buy a SIM card in Algeria?"
     a: "A valid ID (a passport for a foreign visitor) is always required to buy a prepaid SIM card, regardless of the operator. Registration happens directly in-store at the time of purchase, usually within a few minutes. It's worth keeping a digital copy of your passport handy to speed up the process."
   - q: "Is Résidence Oasis's Wi-Fi enough without a local SIM card?"
@@ -59,7 +59,7 @@ faq:
 
 <h2>Buying your SIM card on arrival, before the drive to Skikda</h2>
 
-<p>One point is worth repeating clearly: the wilaya of Skikda has no airport at all. Travelers arriving by plane land either at <strong>Constantine Airport</strong> (Mohamed Boudiaf), about 100 km from Skikda, or at <strong>Annaba Airport</strong> (Rabah Bitat), about 110 km away. The final leg to Filfila is then done by road.</p>
+<p>One point is worth repeating clearly: the wilaya of Skikda has no airport at all. Travelers arriving by plane land either at <strong>Constantine Airport</strong> (Mohamed Boudiaf), about 100 km from Filfila, or at <strong>Annaba Airport</strong> (Rabah Bitat), about 100 km away. The final leg to Filfila is then done by road.</p>
 
 <p>It is precisely at these two airports, or at the operator agencies located nearby, that you get the most convenient opportunity to buy a first local SIM card, before even starting the drive to Skikda. This avoids driving an hour or more without an active data connection, useful for following a route or contacting the accommodation if needed.</p>
 
@@ -141,7 +141,7 @@ faq:
 <p class="p2">No, <strong>Algeria is not part of the included roaming zones</strong> for standard European or French plans. A phone left on its home plan risks high fees or no connection at all. It's better to plan for a local SIM card or a dedicated eSIM before departure.</p>
 
 <h3 class="p1">Can you buy a SIM card straight at the airport before reaching Skikda?</h3>
-<p class="p2">Yes, but not in Skikda itself: the wilaya <strong>has no airport at all</strong>. Travelers arriving by plane land at Constantine Airport (Mohamed Boudiaf), about 100 km away, or at Annaba Airport (Rabah Bitat), about 110 km away. Operator agencies are usually nearby for a first purchase before the drive to Skikda.</p>
+<p class="p2">Yes, but not in Skikda itself: the wilaya <strong>has no airport at all</strong>. Travelers arriving by plane land at Constantine Airport (Mohamed Boudiaf), about 100 km away, or at Annaba Airport (Rabah Bitat), about 100 km away. Operator agencies are usually nearby for a first purchase before the drive to Skikda.</p>
 
 <h3 class="p1">What documents are needed to buy a SIM card in Algeria?</h3>
 <p class="p2">A <strong>valid ID</strong> (a passport for a foreign visitor) is always required to buy a prepaid SIM card. Registration happens directly in-store, usually within a few minutes.</p>

@@ -12,7 +12,7 @@ keywords:
   - visiting the skikda region
   - organizing a trip filfila
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Winding coastal road between Filfila and the rocky shoreline of Skikda province"
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Are there organized guided tours in Skikda?"
@@ -68,7 +68,7 @@ faq:
 
 <h3>When a rental car is enough</h3>
 
-<p>For two or three targeted excursions from Filfila, such as Stora, Les Calatines beach, or a morning in downtown Skikda, a rental car is largely sufficient. Distances stay short and main roads are well signposted. The article <a href="/en/blog/excursion-une-journee-skikda">what day trip to take from Skikda</a> details several options accessible fully independently.</p>
+<p>For two or three targeted excursions from Filfila, such as Stora, the Grande Plage, or a morning in downtown Skikda, a rental car is largely sufficient. The furthest of the three, Grande Plage in Aïn Zouit, is about 33 km away, and main roads are well signposted. The article <a href="/en/blog/excursion-une-journee-skikda">what day trip to take from Skikda</a> details several options accessible fully independently.</p>
 
 <h3>When a guide or driver becomes useful</h3>
 
@@ -88,7 +88,7 @@ faq:
 
 <h2>The special case of Constantine and Annaba</h2>
 
-<p>An excursion to Constantine or Annaba changes scale compared with nearby outings. Constantine sits about 100 km from Skikda and Annaba about 110 km; both cities also host the region's closest airports, Mohamed Boudiaf for Constantine and Rabah Bitat for Annaba, since no airport serves Skikda directly. A full day is needed to enjoy either destination without rushing, whether by rental car or with a driver.</p>
+<p>An excursion to Constantine or Annaba changes scale compared with nearby outings. Constantine sits about 90 km from Filfila and Annaba about 85 km; both cities also host the region's closest airports, Mohamed Boudiaf for Constantine and Rabah Bitat for Annaba, since no airport serves Skikda directly. A full day is needed to enjoy either destination without rushing, whether by rental car or with a driver.</p>
 
 <h3>Independence or local support for these two cities</h3>
 
@@ -123,7 +123,7 @@ faq:
 
 <h3>Booking and practical arrangements</h3>
 
-<p>Booking an apartment is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights onward, which suits a stay combining several beach days with two or three organized excursions inland or to neighboring cities.</p>
+<p>Booking an apartment is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights onward, which suits a stay combining several beach days with two or three organized excursions inland or to neighboring cities.</p>
 
 <h2>Conclusion</h2>
 

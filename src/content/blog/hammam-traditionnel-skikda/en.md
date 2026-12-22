@@ -1,14 +1,14 @@
 ---
 title: "Where to Relax at a Traditional Hammam in Skikda?"
 description: "Traditional hammam in Skikda: where to find one, what a session involves, what to bring and the best time to enjoy one from Filfila."
-heroAlt: "The warm, steamy atmosphere of a traditional Algerian hammam, a living tradition in Skikda"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Where can you relax at a traditional hammam in Skikda?"
     a: "Skikda town centre, about 20 km from Filfila, concentrates most of the province's traditional hammams. Steam bathing, exfoliation with a kessa glove and black soap are part of a ritual still practised daily by residents, generally with separate time slots for men and women."
   - q: "Is there a hammam directly in Filfila?"
     a: "The offer stays more limited in Filfila than in Skikda town centre, where the most established traditional hammams are concentrated. For a full session, travelling to the town centre remains the most reliable option, worth combining with a look at the urban heritage."
   - q: "What should you bring for a hammam session?"
-    a: "The essentials are an exfoliating glove (kessa), traditional black soap, flip-flops, a towel and swimwear or underwear suited to the room's mixed use. Some establishments provide these items on site, but bringing your own guarantees personal use and controlled hygiene."
+    a: "The essentials are an exfoliating glove (kessa), traditional black soap, flip-flops, a towel and swimwear or spare underwear. Some establishments provide these items on site, but bringing your own guarantees personal use and controlled hygiene. Men and women go at separate times: the room is not mixed."
   - q: "How long does a hammam session last?"
     a: "A full session, including the rooms of increasing temperature, the exfoliation and the final rest, generally lasts between one hour and an hour and a half. The pace stays flexible: nothing stops you extending the rest period after exfoliation to fully enjoy the relaxation."
   - q: "What's the best time for a hammam during a stay in Skikda?"
@@ -31,7 +31,7 @@ faq:
 
 <h3>Hammams for men and women: alternating time slots</h3>
 
-<p>As in most traditional hammams across the Maghreb, access is generally organised into separate time slots for men and women, rather than a continuously mixed space. The exact hours vary from one establishment to another and are worth confirming on site or by phone before heading out.</p>
+<p>As in most traditional hammams across the Maghreb, access is generally organised into separate time slots for men and women, not in a mixed space. The exact hours vary from one establishment to another and are worth confirming on site or by phone before heading out.</p>
 
 <h2>Where to go for a traditional hammam</h2>
 
@@ -134,7 +134,7 @@ faq:
 
 <h3>Booking and rates</h3>
 
-<p>Rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night, with a full grid depending on format and season. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, useful for a stay combining beach, heritage and hammam relaxation over several days.</p>
+<p>Rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night, with a full grid depending on format and season. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, useful for a stay combining beach, heritage and hammam relaxation over several days.</p>
 
 <h2>Conclusion</h2>
 
@@ -149,7 +149,7 @@ faq:
 <p class="p2">The offer stays more limited in Filfila than in <strong>Skikda town centre</strong>. For a full session, travelling to the town centre remains the most reliable option, worth combining with the urban heritage.</p>
 
 <h3 class="p1">What should you bring for a hammam session?</h3>
-<p class="p2">The essentials are an <strong>exfoliating glove (kessa)</strong>, traditional black soap, flip-flops, a towel and attire suited to the room's mixed use. Many bring their own accessories for controlled hygiene.</p>
+<p class="p2">The essentials are an <strong>exfoliating glove (kessa)</strong>, traditional black soap, flip-flops, a towel and swimwear or spare underwear. Many bring their own accessories for controlled hygiene. Men and women go at separate times: the room is not mixed.</p>
 
 <h3 class="p1">How long does a hammam session last?</h3>
 <p class="p2">A full session generally lasts between <strong>one hour and an hour and a half</strong>, including the rooms of increasing temperature, exfoliation and final rest. The pace stays flexible.</p>

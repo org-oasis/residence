@@ -12,7 +12,7 @@ keywords:
   - baby pharmacy skikda
   - baby shopping algeria
 heroImage: "/assets/2-F2/01.avif"
-heroAlt: "Calm family apartment suited to a stay with a baby at Résidence Oasis, Filfila, Skikda"
+heroAlt: "Living room with fitted kitchen in an F2 at Résidence Oasis in Filfila"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you find diapers and baby formula in Filfila?"
@@ -51,7 +51,7 @@ faq:
 
 <h3>Organizing a supply run</h3>
 
-<p>A downtown trip to top up baby supplies is easy to combine with other errands or a sightseeing outing, rather than a dedicated round trip. Allow about twenty minutes by road from Filfila, on a route that follows part of the coastline.</p>
+<p>A downtown trip to top up baby supplies is easy to combine with other errands or a sightseeing outing, rather than a dedicated round trip. Allow about 25 minutes by road from Filfila, on a route that follows part of the coastline.</p>
 
 <h2>Pharmacies and baby health products</h2>
 
@@ -114,7 +114,7 @@ faq:
 
 <p>Résidence Oasis, in Filfila, sits 700 m from the sea, limiting daily car trips in the heat with a baby. The <a href="/en/apartments">available studios and F2/F3 units</a> all include a fully equipped kitchen, useful for preparing meals and bottles without relying exclusively on local shops.</p>
 
-<p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights onward, useful for an extended stay while the baby adjusts. Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer, balance settled on arrival in dinars or euros, no deposit required. The <a href="/en/contact">contact page and directions</a> let you detail specific needs before booking.</p>
+<p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights onward, useful for an extended stay while the baby adjusts. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer, balance settled on arrival in dinars or euros, no deposit required. The <a href="/en/contact">contact page and directions</a> let you detail specific needs before booking.</p>
 
 <h2>Conclusion</h2>
 

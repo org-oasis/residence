@@ -12,7 +12,7 @@ keywords:
   - séjour bébé skikda
   - équipement bébé appartement
 heroImage: "/assets/2-F2/01.avif"
-heroAlt: "Appartement familial équipé pour un séjour avec bébé à la Résidence Oasis, Filfila, Skikda"
+heroAlt: "Séjour avec cuisine équipée d'un F2 de la Résidence Oasis à Filfila"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels services sont adaptés aux bébés dans les locations à Skikda ?"
@@ -22,7 +22,7 @@ faq:
   - q: "Peut-on préparer les biberons facilement dans l'appartement ?"
     a: "Oui, à condition que le logement dispose d'une cuisine équipée avec plaque de cuisson, réfrigérateur et point d'eau propre, ce qui est le standard dans les résidences meublées professionnelles à Filfila. Prévoir un chauffe-biberon personnel ou une bouilloire reste conseillé, cet équipement précis n'étant pas systématiquement fourni."
   - q: "Quel format d'appartement choisir pour un séjour avec un bébé ?"
-    a: "Un F2 convient pour un couple avec un bébé, avec suffisamment d'espace pour un lit d'appoint sans encombrer la chambre principale. Pour une famille élargie avec un bébé et d'autres enfants, un F3 avec terrasse privative offre davantage d'espace de vie et un espace extérieur sécurisable pour les siestes en plein air ou les jeux surveillés."
+    a: "Un F2 convient pour un couple avec un bébé, avec suffisamment d'espace pour un lit d'appoint sans encombrer la chambre principale. Pour une famille élargie avec un bébé et d'autres enfants, un F3 avec terrasse privative offre davantage d'espace de vie et une terrasse au 3e étage pour les repas dehors. Un bébé ou un jeune enfant n'y reste jamais seul, même pour une sieste."
   - q: "Comment demander des équipements bébé avant la réservation ?"
     a: "Le plus efficace est de contacter directement l'hébergement par WhatsApp, Telegram ou téléphone avant de confirmer, en détaillant précisément les besoins (âge du bébé, lit, chaise haute, matériel de stérilisation). Cette démarche directe permet d'obtenir une réponse claire sur ce qui est disponible sur place et ce qu'il faut prévoir soi-même."
   - q: "Y a-t-il une pharmacie à proximité en cas de besoin pour le bébé ?"
@@ -121,7 +121,7 @@ faq:
 <p class="p2">Oui, à condition que le logement dispose d'une <strong>cuisine équipée</strong> avec plaque, réfrigérateur et point d'eau propre, standard dans les résidences meublées professionnelles à Filfila. Prévoir un chauffe-biberon personnel reste conseillé.</p>
 
 <h3 class="p1">Quel format d'appartement choisir pour un séjour avec un bébé ?</h3>
-<p class="p2">Un <strong>F2</strong> convient pour un couple avec un bébé. Pour une famille élargie, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre davantage d'espace de vie séparé et une terrasse sécurisable pour les siestes ou les jeux surveillés.</p>
+<p class="p2">Un <strong>F2</strong> convient pour un couple avec un bébé. Pour une famille élargie, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre davantage d'espace de vie séparé et une terrasse au 3e étage, où un bébé ou un jeune enfant ne reste jamais seul, même pour une sieste.</p>
 
 <h3 class="p1">Comment demander des équipements bébé avant la réservation ?</h3>
 <p class="p2">Contacter directement l'hébergement via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> avant de confirmer, en détaillant précisément les besoins. Cette démarche permet d'obtenir une réponse claire sur ce qui est disponible sur place.</p>

@@ -12,7 +12,7 @@ keywords:
   - excursion nature skikda
   - cascade fraîcheur skikda été
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Cascade dans l'arrière-pays boisé de la wilaya de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles cascades visiter dans la wilaya de Skikda ?"

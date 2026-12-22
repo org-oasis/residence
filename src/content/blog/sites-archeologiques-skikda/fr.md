@@ -12,7 +12,7 @@ keywords:
   - patrimoine antique skikda
   - ruines romaines wilaya skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Littoral et arrière-pays de la wilaya de Skikda, terrain des vestiges antiques de Rusicade"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il vraiment des sites archéologiques à Skikda ?"

@@ -1,7 +1,7 @@
 ---
 title: "Is Skikda a Good Destination for Families with Children? 2026 Guide"
 description: "Skikda with children: calm beaches, Filfila accommodation, activities, safety and budget. The complete guide to planning a family trip."
-heroAlt: "Family walking along the seafront near Filfila, Skikda province"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Is Skikda a good destination for a family holiday?"
     a: "Yes. Skikda combines gently sloping beaches, a long swimming season (June to November), a water park in Filfila and furnished apartments with equipped kitchens, which makes life easier with children. The Filfila district, 700 m from the sea, concentrates most of the residences designed for family stays."

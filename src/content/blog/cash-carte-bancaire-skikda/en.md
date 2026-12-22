@@ -7,29 +7,29 @@ keywords:
   - withdraw money skikda
   - algerian dinar filfila
   - paying for a stay skikda
-heroAlt: "Shopping street in downtown Skikda with storefronts and shops"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Do international bank cards work in Skikda?"
-    a: "Rarely. Visa or Mastercard cards issued outside Algeria are accepted neither in most shops nor at cash machines in the Skikda region. The Algerian dinar (DZD) remains a currency with restricted convertibility, and the local economy still runs largely on cash. Bringing cash in DZD is the rule, not the exception."
+    a: "Rarely in shops: most do not accept Visa or Mastercard cards issued outside Algeria. For withdrawals at a cash machine, ask your bank before travelling whether the card works in Algeria and what fees apply. The Algerian dinar (DZD) remains a currency with restricted convertibility, and the local economy still runs largely on cash. Bringing cash in DZD is the rule, not the exception."
   - q: "Should I bring euros in cash or already exchange them for dinars?"
     a: "Both can be useful. Cash euros are easy to exchange on arrival and also work as payment for some providers, including Residence Oasis. Algerian dinars remain necessary for everyday spending: taxis, small shops, markets, cafes. Bringing a mix of both cuts down on trips to exchange offices."
   - q: "How do I pay for my stay at Residence Oasis?"
     a: "Booking is confirmed directly via WhatsApp, with a one-night deposit sent by CCP transfer. The balance is paid on arrival, in Algerian dinars or in euros cash, whichever you prefer. No bank card is needed and no deposit is required, which greatly simplifies financial preparation for the stay."
   - q: "Where can I withdraw cash in Skikda if needed on site?"
-    a: "Cash machines exist in downtown Skikda, about twenty kilometres from Filfila, but they are reserved for Algerian bank cards (CIB, Edahabia) and don't always dispense large amounts in a single operation. A traveler coming from abroad should arrive with enough cash rather than count on a withdrawal once there."
+    a: "Cash machines exist in downtown Skikda, about twenty kilometres from Filfila. They work with Algerian cards (CIB, Edahabia); for a foreign card, ask your bank before travelling whether withdrawals are possible in Algeria. A traveler coming from abroad should arrive with enough cash rather than count on a withdrawal once there."
   - q: "How much cash should I plan for a week in Skikda?"
     a: "It depends on the pace of the stay, but it's better to plan generously than run short of cash along the way, especially at weekends when some exchange offices close. The budget mostly depends on restaurant meals, excursions and shopping, on top of the accommodation balance paid on arrival."
   - q: "Is there a risk to traveling with a lot of cash in Algeria?"
     a: "The main risk is loss or forgetfulness rather than day-to-day insecurity. It is recommended to split cash between several bags, keep a photo of important banknotes and avoid displaying large sums in public, as in any destination. The residence has a reception you can reach for any logistical question on arrival."
 ---
 
-<p>In Skikda, it's best to arrive with <strong>cash in Algerian dinars (DZD)</strong>: international Visa and Mastercard bank cards are accepted neither in the vast majority of shops nor at cash machines across the region. Only local Algerian cards (CIB, Edahabia) work on the national banking network. Preparing cash before departure avoids any unpleasant surprise once on site.</p>
+<p>In Skikda, it's best to arrive with <strong>cash in Algerian dinars (DZD)</strong>: the vast majority of shops do not accept international Visa and Mastercard bank cards. For withdrawals at a cash machine, ask your bank before travelling whether your card works in Algeria. Preparing cash before departure avoids any unpleasant surprise once on site.</p>
 
 <p>For a traveler coming from France, Europe or the Algerian diaspora, this reality often comes as a surprise: the habit of contactless payment or on-demand withdrawal doesn't apply the same way in Algeria. This article covers how the local banking system actually works, where and how to withdraw or exchange money around Skikda and Filfila, and how to concretely pay for your stay at Residence Oasis without any surprise on arrival.</p>
 
 <h2>Why international bank cards are of limited use in Algeria</h2>
 
-<p>The <strong>Algerian dinar (DZD)</strong> is a currency with restricted convertibility: it does not trade freely on international foreign exchange markets, and taking it out of the country is regulated. This has direct consequences for a foreign visitor. International payment networks (Visa, Mastercard) are poorly interconnected with Algerian banks for incoming transactions, which explains why a card issued in France, Belgium, Canada or elsewhere generally works neither for direct payment nor for withdrawal at a cash machine in the country.</p>
+<p>The <strong>Algerian dinar (DZD)</strong> is a currency with restricted convertibility: it does not trade freely on international foreign exchange markets, and taking it out of the country is regulated. This has direct consequences for a foreign visitor. Card payment relies mostly on the national networks, which explains why a card issued in France, Belgium, Canada or elsewhere is rarely accepted for direct payment. For withdrawals, only your bank can tell you whether the card works at cash machines in the country.</p>
 
 <h3>What does work: the local CIB and Edahabia cards</h3>
 
@@ -37,7 +37,7 @@ faq:
 
 <h3>The special case of withdrawals with a foreign card</h3>
 
-<p>Some banks occasionally offer withdrawals with a foreign card at a handful of branches in major cities, but the service remains limited, inconsistent and unreliable for building a travel budget. The safest approach is to assume that cash machines in the Skikda region are not a fallback option for a foreign visitor, and to prepare cash in advance rather than rely on a local withdrawal.</p>
+<p>Before you leave, ask your bank whether your card can withdraw money in Algeria, at which cash machines, with what fees and what limit. Even if the answer is yes, the safest approach is to prepare cash in advance rather than rely on a local withdrawal.</p>
 
 <h2>Where and how to get Algerian dinars</h2>
 
@@ -61,7 +61,7 @@ faq:
     <tr><td>Cash in dinars (DZD)</td><td>Yes, everywhere</td><td>—</td><td>Yes, balance on arrival</td></tr>
     <tr><td>Cash in euros (EUR)</td><td>Rarely accepted directly</td><td>—</td><td>Yes, balance on arrival</td></tr>
     <tr><td>Local CIB / Edahabia card</td><td>Yes, increasingly</td><td>Yes</td><td>Not needed</td></tr>
-    <tr><td>International Visa/Mastercard</td><td>Very rarely</td><td>Very rarely</td><td>No</td></tr>
+    <tr><td>International Visa/Mastercard</td><td>Very rarely</td><td>Ask your bank before travelling</td><td>No</td></tr>
     <tr><td>CCP transfer</td><td>No</td><td>—</td><td>Yes, for the deposit</td></tr>
   </tbody>
 </table>
@@ -131,7 +131,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Do international bank cards work in Skikda?</h3>
-<p class="p2">Rarely. <strong>Visa or Mastercard cards issued outside Algeria</strong> are accepted neither in most shops nor at cash machines in the Skikda region. The Algerian dinar (DZD) remains a currency with restricted convertibility. Bringing cash in DZD is the rule, not the exception.</p>
+<p class="p2">Rarely in shops: most do not accept <strong>Visa or Mastercard cards issued outside Algeria</strong>. For withdrawals at a cash machine, ask your bank before travelling whether the card works in Algeria and what fees apply. The Algerian dinar (DZD) remains a currency with restricted convertibility. Bringing cash in DZD is the rule, not the exception.</p>
 
 <h3 class="p1">Should I bring euros in cash or already exchange them for dinars?</h3>
 <p class="p2">Both can be useful. <strong>Cash euros</strong> are easy to exchange on arrival and also work as payment for some providers, including Residence Oasis. Algerian dinars remain necessary for everyday spending: taxis, small shops, markets, cafes.</p>
@@ -140,7 +140,7 @@ faq:
 <p class="p2">Booking is confirmed via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a <strong>one-night deposit sent by CCP transfer</strong>. The balance is paid on arrival, in Algerian dinars or in euros cash. No bank card is needed and no deposit is required.</p>
 
 <h3 class="p1">Where can I withdraw cash in Skikda if needed on site?</h3>
-<p class="p2">Cash machines exist in downtown Skikda, about twenty kilometres from Filfila, but they are reserved for <strong>Algerian bank cards</strong> (CIB, Edahabia). A traveler coming from abroad should arrive with enough cash rather than count on a withdrawal once there.</p>
+<p class="p2">Cash machines exist in downtown Skikda, about twenty kilometres from Filfila. They work with <strong>Algerian cards</strong> (CIB, Edahabia); for a foreign card, ask your bank before travelling whether withdrawals are possible in Algeria. A traveler coming from abroad should arrive with enough cash rather than count on a withdrawal once there.</p>
 
 <h3 class="p1">How much cash should I plan for a week in Skikda?</h3>
 <p class="p2">It depends on the pace of the stay, but it's better to <strong>plan generously</strong> than run short of cash along the way, especially at weekends when some exchange offices close. The budget mostly depends on meals, excursions and shopping, on top of the accommodation balance paid on arrival.</p>

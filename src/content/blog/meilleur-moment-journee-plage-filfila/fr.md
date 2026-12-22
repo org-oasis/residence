@@ -12,7 +12,7 @@ keywords:
   - heure baignade skikda
   - éviter chaleur plage filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Plage de Filfila au lever du jour près de Skikda, sable fin et mer calme"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le meilleur moment de la journée pour profiter de la plage à Filfila ?"

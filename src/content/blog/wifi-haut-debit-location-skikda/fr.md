@@ -12,7 +12,7 @@ keywords:
   - télétravail skikda appartement
   - connexion internet skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Espace de vie avec connexion Wi-Fi haut débit dans un appartement de la Résidence Oasis à Filfila, Skikda"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il le Wi-Fi haut débit dans les locations à Skikda ?"

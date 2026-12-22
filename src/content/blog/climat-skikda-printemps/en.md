@@ -1,12 +1,12 @@
 ---
 title: "What Is the Temperature in Skikda in Spring? 2026 Guide"
 description: "Skikda's spring climate: month-by-month temperatures, whether the sea is swimmable, crowd levels, rates and recommended activities between March and May."
-heroAlt: "Filfila coast under soft spring light, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "What is the temperature in Skikda in spring?"
     a: "Spring in Skikda is marked by a gradual warm-up: March stays cool, with temperatures still close to winter, April brings a clear improvement, and May approaches the first truly warm days. The air warms up much faster than the sea, which stays cool until June."
   - q: "Is the sea swimmable in spring in Skikda?"
-    a: "Not really comfortably. The official bathing season runs from June to November, the period when the water reaches an enjoyable temperature. In spring, the sea remains cold for most bathers, even if a few regulars venture in as early as May on the sunniest days."
+    a: "Not really comfortably. The water reaches an enjoyable temperature from June to November, and in 2023 the rescue posts were staffed only from 17 June to 30 September. In spring, the sea remains cold for most bathers, even if a few regulars venture in, without supervision, as early as May on the sunniest days."
   - q: "What is the best spring month to visit Skikda?"
     a: "May remains the most recommended month: days are longer and warmer than in March or April, without reaching the crowds or rates of summer. It is a good compromise for exploring the wilaya on foot, without the sometimes overwhelming heat of July-August."
   - q: "Is spring a good period for a budget stay in Skikda?"
@@ -52,7 +52,7 @@ faq:
 
 <h2>Is the sea swimmable in spring?</h2>
 
-<p>The <strong>bathing season</strong> in Skikda officially runs from June to November, a period during which the water reaches a comfortable temperature for most visitors, peaking around 26 °C in the heart of summer. In spring, the sea is still in a warming phase: it has stored little heat since winter and stays cool, even in May on a bright sunny day.</p>
+<p>In Skikda, the <strong>water reaches a comfortable temperature</strong> for most visitors from June to November, peaking around 26 °C in the heart of summer. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm. In spring, the sea is still in a warming phase: it has stored little heat since winter and stays cool, even in May on a bright sunny day.</p>
 
 <p>This does not mean the coastline loses all interest: the beaches of Filfila, Stora, the Grande Plage or Larbi Ben M'hidi (formerly Jeanne d'Arc) remain superb to visit, walk along or photograph in spring, simply without the prolonged-swimming component that characterizes summer.</p>
 
@@ -135,7 +135,7 @@ faq:
 <p class="p2">Spring in Skikda is marked by a <strong>gradual warm-up</strong>: March stays cool and close to winter, April brings a clear improvement, and May approaches the first truly warm days. The air warms up faster than the sea, which stays cool until June.</p>
 
 <h3 class="p1">Is the sea swimmable in spring in Skikda?</h3>
-<p class="p2">Not really comfortably. The <strong>bathing season</strong> officially runs from June to November. In spring, the sea remains cold for most bathers, even if a few regulars venture in as early as May on the sunniest days.</p>
+<p class="p2">Not really comfortably. The <strong>water becomes enjoyable</strong> from June, and in 2023 the rescue posts were staffed only from 17 June to 30 September. In spring, the sea remains cold for most bathers, even if a few regulars venture in, without supervision, as early as May on the sunniest days.</p>
 
 <h3 class="p1">What is the best spring month to visit Skikda?</h3>
 <p class="p2"><strong>May</strong> remains the most recommended month: longer and warmer days than in March or April, without reaching the crowds or rates of summer. See the <a href="/en/apartments">available studios and F2/F3 units</a> to compare formats.</p>

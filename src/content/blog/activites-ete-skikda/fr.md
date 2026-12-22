@@ -2,7 +2,7 @@
 title: "Quelles activités faire à Skikda en été ? Guide 2026"
 description: "Activités à Skikda en été : plages, aquaparc, excursion en bateau, randonnée et vie nocturne. Le guide complet pour profiter de la saison 2026."
 datePublished: "2026-07-22"
-dateModified: "2026-07-22"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,15 +12,15 @@ keywords:
   - plages skikda été
   - animations skikda juillet août
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Ambiance estivale sur la côte de Filfila pendant la haute saison de baignade à Skikda"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles activités faire à Skikda en été ?"
-    a: "L'été à Skikda s'organise autour des plages (Filfila, Stora, Larbi Ben M'hidi, Grande Plage, Les Calatines), du Marina d'Or Water Park pour les familles, des excursions en bateau depuis Stora vers les criques et grottes marines, d'une courte randonnée côtière et d'une vie de soirée simple autour des restaurants et cafés en bord de mer. La saison de baignade s'étend de juin à novembre, avec un pic de fréquentation en juillet-août."
+    a: "L'été à Skikda s'organise autour des plages (Filfila, Stora, Larbi Ben M'hidi, Grande Plage), du Marina d'Or Water Park pour les familles, des excursions en bateau depuis Stora vers les criques et grottes marines, d'une courte randonnée côtière et d'une vie de soirée simple autour des restaurants et cafés en bord de mer. La saison de baignade s'étend de juin à novembre, avec un pic de fréquentation en juillet-août."
   - q: "Quelle est la meilleure période de l'été pour visiter Skikda ?"
     a: "Juillet et août offrent la mer la plus chaude, autour de 26 °C en août, mais aussi la plus forte affluence sur les plages et les meilleurs tarifs à réserver bien à l'avance. Juin et septembre restent d'excellentes alternatives : mer déjà agréable, moins de monde, tarifs plus accessibles et activités toujours disponibles."
   - q: "Y a-t-il des activités pour enfants en été à Skikda ?"
-    a: "Oui. Le Marina d'Or Water Park de Filfila est l'activité familiale phare de l'été, avec des bassins et toboggans adaptés à différents âges. Les plages de la région offrent aussi des zones peu profondes adaptées aux enfants, notamment autour de Filfila et de la Grande Plage, en complément d'aires de jeux ponctuelles selon les quartiers."
+    a: "Oui. Le Marina d'Or Water Park de Filfila est l'activité familiale phare de l'été, avec des bassins et toboggans adaptés à différents âges. Les plages de la région offrent aussi des zones peu profondes adaptées aux enfants, notamment autour de Filfila, en complément d'aires de jeux ponctuelles selon les quartiers."
   - q: "Peut-on faire des excursions en mer en été à Skikda ?"
     a: "Oui, c'est même la meilleure saison pour cela. Les excursions en bateau partent principalement du port de Stora et longent la côte rocheuse jusqu'aux criques et grottes marines difficilement accessibles à pied. L'été offre une mer plus calme et des conditions plus stables qu'en hiver pour ce type de sortie."
   - q: "Y a-t-il une vie nocturne animée en été à Skikda ?"
@@ -35,7 +35,7 @@ faq:
 
 <h2>Les plages, activité n°1 de l'été à Skikda</h2>
 
-<p>La baignade reste, sans surprise, l'activité centrale de l'été à Skikda. La saison s'étend officiellement de juin à novembre, avec une eau qui atteint environ 26 °C en août, un des points forts de la destination pour les longs séjours estivaux.</p>
+<p>La baignade reste, sans surprise, l'activité centrale de l'été à Skikda. L'eau reste agréable de juin à novembre et atteint environ 26 °C en août, un des points forts de la destination pour les longs séjours estivaux. La surveillance est plus courte : en 2023, les postes de secours étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h.</p>
 
 <h3>Les principales plages du secteur</h3>
 
@@ -48,7 +48,6 @@ faq:
   <tbody>
     <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Animée, familiale</td><td>Sable fin, proximité résidences</td></tr>
     <tr><td>Grande Plage</td><td>Vaste, populaire</td><td>Beaucoup d'espace même en pic estival</td></tr>
-    <tr><td>Les Calatines</td><td>Plus confidentielle</td><td>Moins de monde, cadre naturel</td></tr>
     <tr><td>Stora</td><td>Maritime, port actif</td><td>Point de départ des excursions</td></tr>
     <tr><td>Filfila</td><td>Résidentielle, calme</td><td>Accès facile depuis les hébergements</td></tr>
   </tbody>
@@ -140,13 +139,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quelles activités faire à Skikda en été ?</h3>
-<p class="p2">L'été s'organise autour des <strong>plages</strong> (Filfila, Stora, Larbi Ben M'hidi, Grande Plage, Les Calatines), du Marina d'Or Water Park pour les familles, des excursions en bateau depuis Stora et d'une vie de soirée simple entre restaurants et cafés. La saison de baignade s'étend de juin à novembre, avec un pic en juillet-août.</p>
+<p class="p2">L'été s'organise autour des <strong>plages</strong> (Filfila, Stora, Larbi Ben M'hidi, Grande Plage), du Marina d'Or Water Park pour les familles, des excursions en bateau depuis Stora et d'une vie de soirée simple entre restaurants et cafés. La saison de baignade s'étend de juin à novembre, avec un pic en juillet-août.</p>
 
 <h3 class="p1">Quelle est la meilleure période de l'été pour visiter Skikda ?</h3>
 <p class="p2">Juillet et août offrent la mer la plus chaude, autour de <strong>26 °C en août</strong>, mais aussi la plus forte affluence. Juin et septembre restent d'excellentes alternatives : mer déjà agréable, moins de monde et tarifs plus accessibles.</p>
 
 <h3 class="p1">Y a-t-il des activités pour enfants en été à Skikda ?</h3>
-<p class="p2">Oui. Le <strong>Marina d'Or Water Park</strong> de Filfila est l'activité familiale phare de l'été. Les plages de la région offrent aussi des zones peu profondes adaptées aux enfants, notamment autour de Filfila et de la Grande Plage.</p>
+<p class="p2">Oui. Le <strong>Marina d'Or Water Park</strong> de Filfila est l'activité familiale phare de l'été. Les plages de la région offrent aussi des zones peu profondes adaptées aux enfants, notamment autour de Filfila.</p>
 
 <h3 class="p1">Peut-on faire des excursions en mer en été à Skikda ?</h3>
 <p class="p2">Oui, c'est même la meilleure saison. Les excursions en bateau partent du <strong>port de Stora</strong> et longent la côte rocheuse jusqu'aux criques et grottes marines. L'été offre une mer plus calme que l'hiver pour ce type de sortie.</p>

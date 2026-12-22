@@ -1,7 +1,7 @@
 ---
 title: "Is Skikda Pleasant Off-Season? 2026 Guide"
 description: "Skikda off-season: climate, activities, budget and local life from October to May. What the wilaya really offers outside the beach season."
-heroAlt: "Filfila coastline under a soft autumn sky, Skikda wilaya"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Is Skikda pleasant off-season?"
     a: "Yes. From October to May, Skikda keeps real appeal: mild climate, coastal hikes, heritage, local markets and an authentic neighbourhood pace. Swimming becomes secondary for most visitors, but the natural setting and calmer rhythm appeal to a growing number of travellers, especially those looking to avoid the summer crowds."
@@ -12,7 +12,7 @@ faq:
   - q: "Do accommodation rates really drop off-season?"
     a: "Yes, noticeably. From October to May, rental rates in Filfila fall well below July-August levels, with much wider availability and no need to book weeks in advance. It's the most cost-effective window of the year for an extended stay or a tighter budget."
   - q: "Can you still swim in Skikda in October or November?"
-    a: "The bathing season generally runs from June to November, so October often remains swimmable for travellers used to slightly cooler water. November marks the end of the comfortable swimming window. Beyond that, the sea stays beautiful to look at but is rarely suited to extended swimming."
+    a: "The water stays pleasant from June to November, still mild in October, cooler in November. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Beyond that, the sea stays beautiful to look at but is rarely suited to extended swimming."
   - q: "Is the off-season suitable for a family stay?"
     a: "Yes, outside school holidays. The off-season allows for a quieter, more affordable stay, with a wider choice of accommodation and dates. Activities shift toward heritage, markets and walks rather than the beach, which suits families curious about local culture well."
 ---
@@ -27,7 +27,7 @@ faq:
 
 <h3>Autumn (October-November): the gentle transition</h3>
 
-<p>Autumn naturally extends the good season. Daytime temperatures stay pleasant, the sea keeps residual warmth that still allows swimming in October for less cold-sensitive travellers, and rain remains occasional. It's an ideal period to enjoy a still-summery atmosphere without the crowds or the July-August rates.</p>
+<p>Autumn naturally extends the good season. Daytime temperatures stay pleasant, the sea keeps residual warmth in October, and rain remains occasional. The rescue posts, however, close at the end of September: you then swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. It's an ideal period to enjoy a still-summery atmosphere without the crowds or the July-August rates.</p>
 
 <h3>Winter (December-February): temperate but wetter</h3>
 
@@ -51,11 +51,11 @@ faq:
 
 <h3>Local markets and neighbourhood life</h3>
 
-<p>The traditional markets of Skikda and around Filfila run year-round and offer an authentic immersion into daily local life: fresh produce, crafts and neighbourhood atmosphere away from the most touristy areas.</p>
+<p>The market in central Skikda, about 20 km from Filfila, offers an authentic immersion into daily local life: fresh produce, spices and neighbourhood atmosphere away from the most touristy areas.</p>
 
 <h3>Excursions across the wilaya and beyond</h3>
 
-<p>The off-season suits longer excursions well: Collo and its coastal landscapes, Cap Bougaroun and its lighthouse, or a trip toward Constantine, a few hours' drive away. Roads are less busy and sites less crowded, making these excursions more comfortable.</p>
+<p>The off-season suits longer excursions well: Collo and its coastal landscapes, Cap Bougaroun and its lighthouse, or a trip toward Constantine, about 1 hour 20 minutes' drive from Filfila. Roads are less busy and sites less crowded, making these excursions more comfortable.</p>
 
 <h2>Skikda month by month, off-season</h2>
 
@@ -64,7 +64,7 @@ faq:
     <tr><th>Period</th><th>Weather</th><th>Atmosphere</th><th>Accommodation budget</th></tr>
   </thead>
   <tbody>
-    <tr><td>October</td><td>Mild, occasional rain, sea still swimmable</td><td>Calm, end of season</td><td>Reduced</td></tr>
+    <tr><td>October</td><td>Mild, occasional rain, sea still mild, not supervised</td><td>Calm, end of season</td><td>Reduced</td></tr>
     <tr><td>November</td><td>Cooler, more frequent rain</td><td>Very quiet, local atmosphere</td><td>Very reduced</td></tr>
     <tr><td>December - February</td><td>Temperate, the wettest of the year</td><td>Off tourist season</td><td>Very reduced</td></tr>
     <tr><td>March - April</td><td>Mild, warming up</td><td>Calm, nature awakening</td><td>Reduced</td></tr>
@@ -76,7 +76,7 @@ faq:
 
 <p>The main argument for the <strong>off-season in Skikda</strong> remains budget. Rental rates in Filfila drop well below July-August levels, and availability is wide: no need to book weeks in advance anymore. For travellers who prioritise a longer stay or a controlled budget, this period remains the most advantageous of the year.</p>
 
-<p>On the <a href="/en/contact">contact page and directions</a>, booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, and the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount automatically applies from 7 nights, a particularly useful advantage for an extended off-season stay.</p>
+<p>On the <a href="/en/contact">contact page and directions</a>, booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, and the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount automatically applies from 7 nights, a particularly useful advantage for an extended off-season stay.</p>
 
 <h2>Who is the off-season recommended for?</h2>
 
@@ -107,7 +107,7 @@ faq:
 <ul>
   <li>Assuming there is "nothing to do" off-season when heritage, hiking and excursions remain accessible year-round</li>
   <li>Planning a strictly beach-focused stay in the middle of winter without checking actual weather conditions first</li>
-  <li>Underestimating October, which still offers swimmable water with far fewer crowds</li>
+  <li>Underestimating October, still mild and far less crowded, or swimming then while counting on a rescue post: they are closed at that time</li>
   <li>Forgetting to check reduced hours for some shops or seasonal activities outside summer</li>
   <li>Comparing Skikda's winter to Northern Europe's, without accounting for its relative Mediterranean mildness</li>
 </ul>
@@ -131,7 +131,7 @@ faq:
 <p class="p2">Yes, noticeably. From October to May, rates fall well below July-August levels, with much wider availability. It's the most cost-effective window for an extended stay. See <a href="/en/contact">WhatsApp, Telegram and phone</a> for an accurate quote.</p>
 
 <h3 class="p1">Can you still swim in Skikda in October or November?</h3>
-<p class="p2">The bathing season generally runs from <strong>June to November</strong>, so October often remains swimmable. November marks the end of the comfortable swimming window. Beyond that, the sea stays beautiful to look at but is rarely suited to extended swimming.</p>
+<p class="p2">The water stays pleasant from <strong>June to November</strong>, still mild in October, cooler in November. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Beyond that, the sea stays beautiful to look at but is rarely suited to extended swimming.</p>
 
 <h3 class="p1">Is the off-season suitable for a family stay?</h3>
 <p class="p2">Yes, outside school holidays. The off-season allows for a quieter, more affordable stay, with a wider choice of accommodation and dates. Activities shift toward heritage, markets and walks rather than the beach.</p>

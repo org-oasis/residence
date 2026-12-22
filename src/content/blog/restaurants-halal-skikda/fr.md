@@ -2,7 +2,7 @@
 title: "Les restaurants sont-ils tous halal à Skikda ?"
 description: "À Skikda, la restauration respecte par défaut les principes halal. Ce que ça signifie concrètement, les trois zones à connaître et les cas particuliers."
 datePublished: "2026-08-13"
-dateModified: "2026-08-13"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - restaurant filfila halal
   - alimentation voyageur skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Plat traditionnel algérien servi en terrasse à Skikda"
+heroAlt: "Plage et parasols vus de haut au coucher du soleil, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Les restaurants sont-ils tous halal à Skikda ?"
@@ -55,7 +55,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Quartier Jeanne d'Arc (Filfila)</td><td>Sur place</td><td>Restauration de proximité, rapide</td><td>Oui</td></tr>
-    <tr><td>Port de Stora</td><td>~20 minutes en voiture</td><td>Poisson frais, fruits de mer</td><td>Oui, sans restriction</td></tr>
+    <tr><td>Port de Stora</td><td>~30 minutes en voiture</td><td>Poisson frais, fruits de mer</td><td>Oui, sans restriction</td></tr>
     <tr><td>Centre-ville de Skikda</td><td>~20 km</td><td>Cuisine traditionnelle, grand choix</td><td>Oui</td></tr>
   </tbody>
 </table>
@@ -96,7 +96,7 @@ faq:
 
 <h3>Où acheter les produits pour cuisiner</h3>
 
-<p>Le quartier de Filfila permet de s'approvisionner facilement en produits frais pour cuisiner sur place, une option détaillée dans notre article sur <a href="/fr/blog/marche-filfila-produits-frais">le marché de Filfila</a>. Cette solution complète utilement les sorties au restaurant, notamment pour les familles qui souhaitent limiter le nombre de repas pris à l'extérieur sur un séjour de plusieurs jours.</p>
+<p>Les commerces de proximité de Filfila permettent d'acheter de quoi cuisiner sur place, une option détaillée dans notre article sur <a href="/fr/blog/marche-filfila-produits-frais">les produits frais à Filfila</a>. Cette solution complète utilement les sorties au restaurant, notamment pour les familles qui souhaitent limiter le nombre de repas pris à l'extérieur sur un séjour de plusieurs jours.</p>
 
 <h2>Erreurs fréquentes des voyageurs sur ce sujet</h2>
 

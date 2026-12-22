@@ -1,7 +1,7 @@
 ---
 title: "Do You Need a Plug Adapter for Algeria?"
 description: "Electrical outlets, voltage and adapters for a stay in Skikda: what to know depending on where you're travelling from, before packing your bags."
-heroAlt: "Electrical outlet and apartment amenities at Résidence Oasis in Filfila, Skikda region"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "Do you need a plug adapter for Algeria?"
     a: "It depends on your country of departure. Algeria uses type C and E outlets, identical in format to France, Belgium or most of continental Europe, with power delivered at 230 volts and 50 Hz. A traveller coming from those countries needs no adapter at all. A traveller coming from the United Kingdom, the United States or Canada, however, needs to bring an adapter matching their plug shape and check the voltage rating of their devices."

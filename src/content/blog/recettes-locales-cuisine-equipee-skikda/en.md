@@ -12,7 +12,7 @@ keywords:
   - chorba couscous skikda
   - homemade grilled fish skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Ingredients and an Algerian dish prepared in the equipped kitchen of a Residence Oasis apartment in Filfila"
+heroAlt: "Water park seen from the air, with its pools and slides, Skikda province"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you really cook traditional Algerian dishes in a holiday apartment in Skikda?"
@@ -20,7 +20,7 @@ faq:
   - q: "Which Algerian dishes are easiest to prepare in a holiday apartment?"
     a: "Chorba frik, mhadjeb, and lemon-olive oil grilled fish remain the most accessible with standard equipment, taking thirty minutes to an hour. Couscous and chakhchoukha take more time and counter space, better suited to an F3 with terrace than a studio."
   - q: "Where can you buy ingredients for these recipes around Filfila?"
-    a: "Local shops in Filfila cover everyday groceries, while Filfila's market and the stalls in central Skikda, about 20 km away, offer a wider choice of fruit, vegetables, and fresh fish. Fish is best bought in the morning, directly off the boats or at the market, for optimal freshness."
+    a: "Local shops in Filfila cover everyday groceries, while the market and stalls in central Skikda, about 20 km away, offer a wider choice of fruit and vegetables. For fish, Stora harbour, about 30 minutes by road, remains the reference: ask on the quay the day before when to come back, as the time depends on the weather."
   - q: "Does cooking yourself really cost less than eating out in Skikda?"
     a: "Yes, over a stay of several days the gap stays clear, especially for a family. Buying fresh fish or vegetables at the market and cooking them yourself costs noticeably less than a string of restaurant dinners, a budget lever that adds to the 10% discount granted from 7 nights booked."
   - q: "Which apartment format should you choose to cook a couscous or a meal for a large group?"
@@ -73,7 +73,7 @@ faq:
 
 <h3>Homemade grilled fish, the local specialty to recreate</h3>
 
-<p>With fish bought fresh that same morning, the simplest recipe is grilled fish in the oven or on the hob, seasoned with lemon, garlic, and olive oil. For tips on where to find the freshest fish near the residence, the article on <a href="/en/blog/poisson-frais-stora">fresh fish in Stora</a> details the most reliable options.</p>
+<p>With fish bought fresh that same day, the simplest recipe is grilled fish in the oven or on the hob, seasoned with lemon, garlic, and olive oil. For tips on where to find the freshest fish near the residence, the article on <a href="/en/blog/poisson-frais-stora">fresh fish in Stora</a> details the most reliable options.</p>
 
 <h2>The more elaborate dishes: couscous and chakhchoukha</h2>
 
@@ -93,9 +93,9 @@ faq:
 
 <ul>
   <li>Local shops in Filfila for everyday groceries (semolina, spices, tinned goods)</li>
-  <li>The <a href="/en/blog/marche-filfila-produits-frais">Filfila market for fresh produce</a>: fruit, vegetables, sometimes fish depending on arrivals</li>
+  <li>The same shops for <a href="/en/blog/marche-filfila-produits-frais">everyday fruit and vegetables in Filfila</a>, which has no market</li>
   <li>Central Skikda, about 20 km away, for a wider choice of meat, fish, and spices</li>
-  <li>Buying fish preferably in the morning, for optimal freshness before cooking it that evening</li>
+  <li>Stora harbour, about 30 minutes by road, for the day's fish, to keep cold until you cook it</li>
 </ul>
 
 <h2>Matching the recipe to the apartment format</h2>
@@ -123,14 +123,14 @@ faq:
   <li>Save the longer dishes (couscous, chakhchoukha) for days without a planned excursion</li>
   <li>Alternate home cooking and restaurant outings to balance budget and discovery</li>
   <li>Check the list of available utensils before booking if a specific dish is planned</li>
-  <li>Favour morning-caught fish for grilled fish recipes</li>
+  <li>Favour the day's fish for grilled fish recipes</li>
 </ul>
 
 <h2>Booking the right format to cook in Skikda</h2>
 
 <p>Residence Oasis, 700 m from the sea in Filfila, offers 7 equipped apartments, from the 3-person studio to the F3 with terrace for up to 8 people. {{PRICING_TABLE}} shows every format and its capacity. Listed rates are net, with no deposit or hidden fees, and a 10% discount from 7 nights. {{EXTRA_PERSON_NOTE}}</p>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer and the balance paid on arrival, in dinars or euros. To compare kitchens by format, <a href="/en/apartments">all residence accommodations</a> present each apartment in detail, and the <a href="/en/contact">contact page and directions</a> let you ask any question before booking.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance paid on arrival, in dinars or euros. To compare kitchens by format, <a href="/en/apartments">all residence accommodations</a> present each apartment in detail, and the <a href="/en/contact">contact page and directions</a> let you ask any question before booking.</p>
 
 <h2>Conclusion</h2>
 
@@ -145,7 +145,7 @@ faq:
 <p class="p2"><strong>Chorba frik, mhadjeb, and grilled fish</strong> remain the most accessible with standard equipment, taking thirty minutes to an hour. Couscous and chakhchoukha take more time, better suited to an <a href="/en/apartments/f3-terrasse-7">F3 with terrace</a> than a studio.</p>
 
 <h3 class="p1">Where can you buy ingredients for these recipes around Filfila?</h3>
-<p class="p2">Local shops in Filfila cover everyday groceries, while the <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a> and the stalls in central Skikda, about 20 km away, offer a wider choice of fruit, vegetables, and fresh fish.</p>
+<p class="p2">Local shops in Filfila cover everyday groceries, while the <a href="/en/blog/souks-marches-skikda">market in central Skikda</a>, about 20 km away, offers a wider choice of fruit and vegetables. For fish, Stora harbour remains the reference.</p>
 
 <h3 class="p1">Does cooking yourself really cost less than eating out in Skikda?</h3>
 <p class="p2">Yes, over a stay of several days the gap stays clear, especially for a family. This budget lever adds to the <strong>10% discount granted from 7 nights</strong> booked.</p>

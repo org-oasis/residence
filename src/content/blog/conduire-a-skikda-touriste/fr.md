@@ -12,7 +12,7 @@ keywords:
   - conduire en algérie
   - stationnement skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Route côtière menant vers Filfila et le quartier Jeanne d'Arc, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Est-il facile de conduire à Skikda pour un visiteur étranger ?"
@@ -24,7 +24,7 @@ faq:
   - q: "Où se garer près de la Résidence Oasis et à Filfila ?"
     a: "La Résidence Oasis dispose d'un stationnement gratuit dans la rue, juste en face, ce qui simplifie nettement le stationnement pendant tout le séjour. Sur les plages les plus fréquentées de Filfila en haute saison, le stationnement en bord de mer peut se remplir rapidement en milieu de journée ; arriver tôt le matin reste le réflexe le plus simple."
   - q: "Combien de temps de route depuis l'aéroport de Constantine ou d'Annaba jusqu'à Filfila ?"
-    a: "Comptez généralement une à deux heures de route depuis l'un ou l'autre aéroport, pour une centaine de kilomètres dans les deux cas : environ 100 km depuis Constantine, environ 110 km depuis Annaba. La durée réelle dépend du trafic, de la saison et de l'heure d'arrivée du vol, la circulation sur la côte rallongeant sensiblement le trajet en plein été."
+    a: "Comptez généralement une à deux heures de route depuis l'un ou l'autre aéroport, pour une centaine de kilomètres dans les deux cas : environ 100 km depuis Constantine, environ 100 km depuis Annaba. La durée réelle dépend du trafic, de la saison et de l'heure d'arrivée du vol, la circulation sur la côte rallongeant sensiblement le trajet en plein été."
   - q: "Faut-il absolument une voiture pour un séjour à Filfila ?"
     a: "Non, pas pour un séjour centré sur la plage et le quartier Jeanne d'Arc, où l'essentiel se fait à pied depuis un hébergement situé à 700 m de la mer. La voiture devient en revanche un vrai atout pour explorer plus largement la wilaya, notamment Stora, Collo ou le cap Bougaroun, où les liaisons en transport collectif restent limitées."
 ---
@@ -70,7 +70,7 @@ faq:
 
 <h2>Depuis l'aéroport de Constantine ou d'Annaba jusqu'à Filfila</h2>
 
-<p>La ville de Skikda ne dispose d'aucun aéroport commercial. Deux plateformes desservent la région : celle de <strong>Constantine (Mohamed Boudiaf)</strong>, à environ 100 km, et celle d'<strong>Annaba (Rabah Bitat)</strong>, à environ 110 km. Dans les deux cas, il faut compter une à deux heures de route pour rejoindre Filfila, la durée réelle dépendant du trafic, de la saison et de l'heure d'arrivée du vol. Le choix de l'aéroport et le comparatif complet des deux options sont détaillés dans l'article <a href="/fr/blog/quel-aeroport-pour-skikda">quel aéroport pour Skikda</a>, tandis que la distance précise vers l'intérieur des terres est développée dans le guide sur <a href="/fr/blog/distance-skikda-constantine">la distance entre Skikda et Constantine</a>.</p>
+<p>La ville de Skikda ne dispose d'aucun aéroport commercial. Deux plateformes desservent la région : celle de <strong>Constantine (Mohamed Boudiaf)</strong>, à environ 100 km, et celle d'<strong>Annaba (Rabah Bitat)</strong>, à environ 100 km. Dans les deux cas, il faut compter une à deux heures de route pour rejoindre Filfila, la durée réelle dépendant du trafic, de la saison et de l'heure d'arrivée du vol. Le choix de l'aéroport et le comparatif complet des deux options sont détaillés dans l'article <a href="/fr/blog/quel-aeroport-pour-skikda">quel aéroport pour Skikda</a>, tandis que la distance précise vers l'intérieur des terres est développée dans le guide sur <a href="/fr/blog/distance-skikda-constantine">la distance entre Skikda et Constantine</a>.</p>
 
 <p>Trois solutions permettent de rejoindre Filfila depuis l'aéroport : le taxi pris sur place, un transfert privé organisé à l'avance, ou une voiture de location retirée directement au terminal. Pour un premier trajet en Algérie, en particulier de nuit ou avec des enfants, un transfert réservé en amont reste la solution la plus confortable, évitant de conduire fatigué sur un itinéraire inconnu dès la sortie de l'aéroport.</p>
 
@@ -90,7 +90,7 @@ faq:
     <tr><td>Séjour plage uniquement à Filfila</td><td>Non</td><td>Tout à pied depuis la résidence</td></tr>
     <tr><td>Sortie ponctuelle à Stora ou Skikda</td><td>Utile, non indispensable</td><td>Taxi</td></tr>
     <tr><td>Excursion vers Collo ou le cap Bougaroun</td><td>Recommandée</td><td>Location de voiture ou transfert privé</td></tr>
-    <tr><td>Excursion vers Constantine</td><td>Recommandée</td><td>Location de voiture, train selon disponibilité</td></tr>
+    <tr><td>Excursion vers Constantine</td><td>Recommandée</td><td>Location de voiture, bus ou taxi interwilaya</td></tr>
   </tbody>
 </table>
 
@@ -137,7 +137,7 @@ faq:
 <p class="p2">La résidence dispose d'un <strong>parking gratuit</strong> réservé aux résidents. Sur les plages les plus fréquentées, arriver tôt le matin reste le réflexe le plus simple en haute saison.</p>
 
 <h3 class="p1">Combien de temps de route depuis l'aéroport jusqu'à Filfila ?</h3>
-<p class="p2">Comptez <strong>une à deux heures</strong> depuis Constantine (environ 100 km) comme depuis Annaba (environ 110 km). Voir <a href="/fr/blog/quel-aeroport-pour-skikda">quel aéroport pour Skikda</a> pour le comparatif complet.</p>
+<p class="p2">Comptez <strong>une à deux heures</strong> depuis Constantine (environ 100 km) comme depuis Annaba (environ 100 km). Voir <a href="/fr/blog/quel-aeroport-pour-skikda">quel aéroport pour Skikda</a> pour le comparatif complet.</p>
 
 <h3 class="p1">Faut-il absolument une voiture pour un séjour à Filfila ?</h3>
 <p class="p2">Non, pas pour un séjour centré sur la plage, à <strong>700 m de la mer</strong> depuis la résidence. Elle devient utile pour explorer Stora, Collo ou le cap Bougaroun. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>

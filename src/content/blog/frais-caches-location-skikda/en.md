@@ -1,14 +1,14 @@
 ---
 title: "How to Avoid Hidden Fees When Renting in Skikda?"
 description: "Hidden fees in seasonal rentals in Skikda: deposit, cleaning, extra guests, platform commission, and how to avoid them in Filfila."
-heroAlt: "Travellers checking the booking terms of an apartment before a stay in Filfila, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "What are the most common hidden fees in seasonal rentals in Skikda?"
     a: "Five items come up most often: the platform commission (15 to 20% added to the listed rate), cleaning fees charged separately, a deposit held on a bank card, a surcharge for guests beyond the listed capacity, and late-checkout or off-hours arrival fees. The only way to avoid them is to ask for the final, all-inclusive price before confirming, whatever the booking channel."
   - q: "Does Résidence Oasis charge extra cleaning fees?"
     a: "No. Housekeeping is included in the listed nightly rate, along with water, electricity, Wi-Fi and parking. The rate given at booking time via WhatsApp matches the amount actually paid on site, with no extra line added on arrival or departure."
   - q: "Is a deposit required to book an apartment in Skikda?"
-    a: "It depends on the accommodation. Some rentals in Skikda require a deposit held on a bank card or paid in cash on arrival. Résidence Oasis requires no deposit: only a one-night down payment by bank transfer is needed to confirm the booking, with the balance settled on arrival in dinars or euros."
+    a: "It depends on the accommodation. Some rentals in Skikda require a deposit held on a bank card or paid in cash on arrival. Résidence Oasis requires no deposit: only a one-night down payment by CCP transfer is needed to confirm the booking, with the balance settled on arrival in dinars or euros."
   - q: "How can you tell if a platform's listed price already includes the commission?"
     a: "On most booking platforms, the price shown on the search listing is not the final price: the service commission, often between 15 and 20%, only appears at the payment summary stage. Comparing that final amount with the rate obtained by contacting the host directly shows the real gap before booking."
   - q: "How much does adding an extra guest to an apartment in Skikda cost?"
@@ -57,7 +57,7 @@ faq:
     <tr><td>Deposit</td><td>Frequently required</td><td>No deposit required</td></tr>
     <tr><td>Utilities (water, electricity, Wi-Fi)</td><td>Varies by listing</td><td>Always included</td></tr>
     <tr><td>Extra guest surcharge</td><td>Variable, sometimes unspecified</td><td>{{EXTRA_PERSON_EUR}}/night ({{EXTRA_PERSON_DZD}} DA), up to {{EXTRA_PERSON_MAX}} guests</td></tr>
-    <tr><td>Payment method</td><td>International bank card often required</td><td>Bank transfer + balance in DZD or EUR on arrival</td></tr>
+    <tr><td>Payment method</td><td>International bank card often required</td><td>CCP transfer + balance in DZD or EUR on arrival</td></tr>
   </tbody>
 </table>
 
@@ -98,7 +98,7 @@ faq:
 
 <h3>Ask for a written confirmation</h3>
 
-<p>A serious host answers these questions directly before any confirmation. Direct booking via <a href="/en/contact">WhatsApp, Telegram and phone</a> makes it possible to get this confirmation within a few exchanges, even before paying the one-night deposit by bank transfer that secures the dates.</p>
+<p>A serious host answers these questions directly before any confirmation. Direct booking via <a href="/en/contact">WhatsApp, Telegram and phone</a> makes it possible to get this confirmation within a few exchanges, even before paying the one-night deposit by CCP transfer that secures the dates.</p>
 
 <h2>Common traveller mistakes with hidden fees</h2>
 
@@ -129,7 +129,7 @@ faq:
 <p class="p2">No. Housekeeping is <strong>included in the listed nightly rate</strong>, along with water, electricity, Wi-Fi and parking. The rate given via WhatsApp matches the amount actually paid on site.</p>
 
 <h3 class="p1">Is a deposit required to book an apartment in Skikda?</h3>
-<p class="p2">It depends on the accommodation. <strong>Résidence Oasis requires no deposit</strong>: only a one-night down payment by bank transfer is needed, with the balance settled on arrival in dinars or euros.</p>
+<p class="p2">It depends on the accommodation. <strong>Résidence Oasis requires no deposit</strong>: only a one-night down payment by CCP transfer is needed, with the balance settled on arrival in dinars or euros.</p>
 
 <h3 class="p1">How can you tell if a platform's listed price already includes the commission?</h3>
 <p class="p2">On most platforms, the search price is not the final price: the <strong>service commission</strong> often only appears at the payment stage. See <a href="/en/blog/reserver-airbnb-vs-direct-skikda">Airbnb or direct booking in Skikda</a> for the full comparison.</p>

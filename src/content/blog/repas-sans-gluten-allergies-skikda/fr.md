@@ -2,7 +2,7 @@
 title: "Manger sans gluten ou avec allergies à Skikda"
 description: "Repas sans gluten et allergies alimentaires à Skikda : plats traditionnels à éviter ou privilégier, restaurants à Filfila et cuisine maison en appartement."
 datePublished: "2026-10-18"
-dateModified: "2026-10-18"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - cuisine maison allergies voyage
   - manger sans gluten algérie
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Marché de produits frais et poisson grillé à Skikda, option de repas adaptée aux allergies alimentaires"
+heroAlt: "Plage et parasols vus de haut au coucher du soleil, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Trouve-t-on des restaurants sans gluten à Skikda ?"
@@ -83,7 +83,7 @@ faq:
 
 <h3>Où acheter des produits frais et vérifiés</h3>
 
-<p><a href="/fr/blog/specialites-culinaires-skikda">Un article sur les spécialités culinaires à goûter à Skikda</a> détaille les produits locaux à découvrir, tandis qu'un marché de produits frais existe également à proximité de Filfila pour s'approvisionner en fruits, légumes, viande et poisson à l'état brut, naturellement sans gluten. Les produits transformés (sauces, conserves, mélanges d'épices) demandent en revanche une lecture attentive des étiquettes, la mention des allergènes n'étant pas toujours systématique sur les emballages vendus localement.</p>
+<p><a href="/fr/blog/specialites-culinaires-skikda">Un article sur les spécialités culinaires à goûter à Skikda</a> détaille les produits locaux à découvrir, tandis que le marché du centre de Skikda, à environ 20 km de Filfila, permet de s'approvisionner en fruits et légumes à l'état brut, naturellement sans gluten. À Filfila même, des commerces de proximité couvrent les courses courantes. Les produits transformés (sauces, conserves, mélanges d'épices) demandent en revanche une lecture attentive des étiquettes, la mention des allergènes n'étant pas toujours systématique sur les emballages vendus localement.</p>
 
 <h3>Préparer des repas adaptés aux enfants allergiques</h3>
 

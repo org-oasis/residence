@@ -12,7 +12,7 @@ keywords:
   - température mer algérie
   - baignade skikda août
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Mer turquoise et baigneurs profitant de l'eau chaude à Skikda au mois d'août"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle température de l'eau à Skikda en août ?"

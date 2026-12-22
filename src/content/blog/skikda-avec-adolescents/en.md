@@ -1,7 +1,7 @@
 ---
 title: "Can You Visit Skikda with Teenagers Without Getting Bored? 2026 Guide"
 description: "Skikda with teens: watersports, lively Stora, day trips and evening life. A concrete plan for a family stay that also appeals to 13-18 year-olds."
-heroAlt: "Teenagers enjoying the Stora seafront in the evening, Skikda wilaya"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Is Skikda an interesting destination with teenagers?"
     a: "Yes, provided the plan goes beyond just the beach. Skikda offers guided watersports (diving, boat trips), a thrill-based water park in Filfila, a lively Stora seafront and several day trips (Cap Bougaroun, Constantine, Collo) that give rhythm to a stay with 13-18 year-olds."

@@ -12,7 +12,7 @@ keywords:
   - payer en euros ou dinars skikda
   - réservation sans carte bancaire skikda
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Vue du littoral de Filfila depuis la Résidence Oasis, wilaya de Skikda"
+heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels moyens de paiement sont acceptés pour réserver à la Résidence Oasis ?"

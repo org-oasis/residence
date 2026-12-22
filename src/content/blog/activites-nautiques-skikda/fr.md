@@ -2,7 +2,7 @@
 title: "Quelles activités nautiques faire à Skikda ?"
 description: "Jet-ski, paddle, excursions en bateau, plongée et aquaparc : le tour des activités nautiques à pratiquer à Skikda et Filfila, à 700 m de la mer."
 datePublished: "2026-08-24"
-dateModified: "2026-08-24"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - excursion bateau skikda
   - sports nautiques algérie
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Petit bateau de loisirs longeant la côte rocheuse de Skikda entre Filfila et Stora"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles activités nautiques peut-on pratiquer à Skikda ?"
@@ -88,7 +88,7 @@ faq:
 
 <h2>Quand pratiquer ces activités nautiques ?</h2>
 
-<p>La saison de baignade à Skikda s'étend officiellement de <strong>juin à novembre</strong>, avec une eau qui atteint environ 26 °C en août. Juillet et août concentrent la plus forte affluence et donc la plus large offre de matériel et de sorties, mais aussi les délais d'attente les plus longs pour un créneau de jet-ski ou une place sur un bateau. Juin et septembre restent d'excellents compromis pour pratiquer ces activités avec davantage de disponibilité et une mer souvent plus calme.</p>
+<p>À Skikda, l'eau reste agréable de <strong>juin à novembre</strong> et atteint environ 26 °C en août. En 2023, les postes de secours étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h. En octobre et novembre, personne ne surveille la plage : ne sortez jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Juillet et août concentrent la plus forte affluence et donc la plus large offre de matériel et de sorties, mais aussi les délais d'attente les plus longs pour un créneau de jet-ski ou une place sur un bateau. Juin et septembre restent d'excellents compromis pour pratiquer ces activités avec davantage de disponibilité et une mer souvent plus calme.</p>
 
 <h2>Sécurité et bons réflexes</h2>
 

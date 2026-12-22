@@ -1,10 +1,10 @@
 ---
 title: "Is Stora Beach Worth the Detour? 2026 Guide"
 description: "Stora beach in Skikda: harbour atmosphere, boat excursions, access from Filfila and a comparison with the region's other beaches for 2026."
-heroAlt: "The fishing harbour and beach of Stora in Skikda, colourful boats and rocky coastline"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Is Stora beach worth the detour from Filfila?"
-    a: "Yes, for an atmosphere different from the classic sandy beaches. Stora combines an active fishing harbour, a smaller beach, and above all the starting point for boat excursions to the rocky coves. Allow about 20 minutes by car from Filfila, making it an easy half-day trip to fit into a stay."
+    a: "Yes, for an atmosphere different from the classic sandy beaches. Stora combines an active fishing harbour, a smaller beach, and above all the starting point for boat excursions to the rocky coves. Allow about 30 minutes by car from Filfila, making it an easy half-day trip to fit into a stay."
   - q: "What makes Stora beach distinctive?"
     a: "Unlike Larbi Ben M'hidi or Grande Plage, Stora pairs swimming with the life of an active fishing harbour. The atmosphere is livelier, with colourful boats, fresh fish restaurants right nearby, and direct access to sea excursions toward the caves and coves of the rocky coastline."
   - q: "Can you take a boat excursion from Stora?"
@@ -23,11 +23,11 @@ faq:
 
 <h2>What makes Stora different from Skikda's other beaches</h2>
 
-<p>Unlike Filfila or Grande Plage, whose main draw is swimming, <strong>Stora</strong> owes its reputation to its active fishing harbour. Colourful boats moored along the quays, fishermen's activity in the morning, and fresh fish restaurants give Stora a distinct identity along the region's coastline.</p>
+<p>Unlike Filfila or Grande Plage, whose main draw is swimming, <strong>Stora</strong> owes its reputation to its active fishing harbour. Colourful boats moored along the quays, fishermen at work, and fresh fish restaurants give Stora a distinct identity along the region's coastline.</p>
 
 <h3>A still-functioning fishing harbour</h3>
 
-<p>Stora harbour remains a working fishing harbour, not just a touristic backdrop. Boats return with their catch in late morning and early afternoon, naturally animating the waterfront and directly supplying the surrounding restaurants with fresh fish of the day.</p>
+<p>Stora harbour remains a working fishing harbour, not just a touristic backdrop. The boats' return brings the waterfront to life and supplies the surrounding restaurants with fresh fish. The time depends on the sea and the season: ask at the harbour.</p>
 
 <h3>A smaller but authentic beach</h3>
 
@@ -56,7 +56,7 @@ faq:
     <tr><td>Beach size</td><td>Modest</td><td>Spacious</td></tr>
     <tr><td>Main activity</td><td>Boat excursion</td><td>Daily swimming</td></tr>
     <tr><td>Restaurants</td><td>Renowned fresh fish</td><td>Varied, more scattered</td></tr>
-    <tr><td>Distance from Filfila</td><td>~20 minutes by car</td><td>On foot or a few minutes</td></tr>
+    <tr><td>Distance from Filfila</td><td>~30 minutes by car</td><td>On foot or a few minutes</td></tr>
     <tr><td>Best for</td><td>Half-day outing</td><td>Main beach stay</td></tr>
   </tbody>
 </table>
@@ -78,7 +78,7 @@ faq:
 <ul>
   <li>Coming to Stora expecting to spend a whole day sunbathing: the beach stays modest, better to plan the boat excursion or harbour visit as the main activity</li>
   <li>Booking a boat excursion without checking the day's sea conditions, especially outside high season</li>
-  <li>Arriving late morning to watch the fishing boats: the activity is liveliest early in the morning</li>
+  <li>Coming to watch the fishing boats return without asking the time at the harbour: it depends on the sea and the season</li>
   <li>Neglecting to book a table at the most popular restaurants during peak summer season</li>
   <li>Underestimating round-trip travel time if Stora is combined with another visit the same day</li>
 </ul>
@@ -89,7 +89,7 @@ faq:
 
 <h2>Where to eat in Stora</h2>
 
-<p>Stora's restaurants rank among the region's best addresses for fresh fish, served a few metres from the fishing boats that landed it that same morning. It's a recommended stop whether or not a boat excursion is on the agenda, particularly for a midday lunch after a swim.</p>
+<p>Stora's restaurants rank among the region's best addresses for fresh fish, served a few metres from the fishing boats. It's a recommended stop whether or not a boat excursion is on the agenda, particularly for a midday lunch after a swim.</p>
 
 <h2>Where to stay to enjoy Stora and Filfila's beaches</h2>
 
@@ -97,7 +97,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, useful for organizing a stay combining several days in Filfila with one or two trips to Stora without stretching the budget. For a couple, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> allows extending the relaxation after a day of excursion.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, useful for organizing a stay combining several days in Filfila with one or two trips to Stora without stretching the budget. For a couple, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> allows extending the relaxation after a day of excursion.</p>
 
 <h2>Conclusion</h2>
 
@@ -106,7 +106,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is Stora beach worth the detour from Filfila?</h3>
-<p class="p2">Yes, for a different atmosphere. <strong>Stora</strong> combines an active fishing harbour, a smaller beach, and the starting point for boat excursions. Allow about 20 minutes by car from Filfila.</p>
+<p class="p2">Yes, for a different atmosphere. <strong>Stora</strong> combines an active fishing harbour, a smaller beach, and the starting point for boat excursions. Allow about 30 minutes by car from Filfila.</p>
 
 <h3 class="p1">What makes Stora beach distinctive?</h3>
 <p class="p2">Unlike Larbi Ben M'hidi or Grande Plage, Stora pairs swimming with the life of an active <strong>fishing harbour</strong>, with colourful boats, fresh fish restaurants and direct access to sea excursions.</p>
@@ -115,7 +115,7 @@ faq:
 <p class="p2">Yes, Stora is the preferred starting point for <strong>boat excursions</strong> along the region's rocky coast. These trips reveal coves and sea caves unreachable on foot.</p>
 
 <h3 class="p1">How do you get to Stora from Filfila?</h3>
-<p class="p2">Stora is reached by car or taxi in <strong>about 20 minutes</strong> from the Jeanne d'Arc district in Filfila. Renting a car for the day is practical for combining several sites.</p>
+<p class="p2">Stora is reached by car or taxi in <strong>about 30 minutes</strong> from the Jeanne d'Arc district in Filfila. Renting a car for the day is practical for combining several sites.</p>
 
 <h3 class="p1">Are there restaurants in Stora?</h3>
 <p class="p2">Yes, Stora harbour is renowned for its <strong>fresh fish restaurants</strong>, served a few metres from the fishing boats. It's one of the region's best addresses for a seafood lunch.</p>

@@ -2,7 +2,7 @@
 title: "Qu'est-ce que le quartier Jeanne d'Arc à Skikda ?"
 description: "Quartier Jeanne d'Arc à Filfila, wilaya de Skikda : situation, plage Larbi Ben M'hidi, distances et hébergement à 700 m de la mer."
 datePublished: "2026-10-04"
-dateModified: "2026-10-04"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - où se trouve jeanne d'arc skikda
   - filfila quartier balnéaire
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Front de mer du quartier Jeanne d'Arc à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que le quartier Jeanne d'Arc à Skikda ?"
@@ -22,11 +22,11 @@ faq:
   - q: "À quelle distance de la mer se trouve le quartier Jeanne d'Arc ?"
     a: "La distance varie selon l'endroit exact du quartier, mais les hébergements les plus recherchés s'y trouvent à quelques centaines de mètres du rivage. La Résidence Oasis, par exemple, est à 700 m de la mer, ce qui permet de rejoindre la plage à pied en quelques minutes tout en restant dans un secteur résidentiel plus calme que le front de mer immédiat."
   - q: "Comment se rendre au quartier Jeanne d'Arc depuis Skikda ou les aéroports ?"
-    a: "Depuis le centre de Skikda, comptez environ 20 km de route vers Filfila. Aucun aéroport ne dessert Skikda directement : les deux aéroports les plus proches sont celui de Constantine (Mohamed Boudiaf), à environ 100 km, et celui d'Annaba (Rabah Bitat), à environ 110 km. Un transfert privé ou une voiture de location reste la solution la plus simple pour rejoindre le quartier depuis l'un ou l'autre."
+    a: "Depuis le centre de Skikda, comptez environ 20 km de route vers Filfila. Aucun aéroport ne dessert Skikda directement : les deux aéroports les plus proches sont celui de Constantine (Mohamed Boudiaf), à environ 100 km, et celui d'Annaba (Rabah Bitat), à environ 100 km. Un transfert privé ou une voiture de location reste la solution la plus simple pour rejoindre le quartier depuis l'un ou l'autre."
   - q: "Que trouve-t-on dans le quartier Jeanne d'Arc aujourd'hui ?"
     a: "Le secteur mélange résidences et petits immeubles d'habitation, quelques commerces de proximité et plusieurs hébergements touristiques tournés vers la plage Larbi Ben M'hidi. Il reste plus résidentiel et familial que le centre animé de Stora ou que les grands complexes comme Rusica Park, tout en restant à distance raisonnable de ces deux pôles d'activité."
   - q: "Le quartier Jeanne d'Arc convient-il à un premier séjour à Skikda ?"
-    a: "Oui. Sa position à Filfila, entre la plage Larbi Ben M'hidi et la réserve naturelle voisine, en fait un point de départ pratique pour alterner baignade, excursions courtes et tranquillité résidentielle, sans s'éloigner des commodités essentielles ni du littoral."
+    a: "Oui. Sa position à Filfila, entre la plage Larbi Ben M'hidi et les collines boisées voisines, en fait un point de départ pratique pour alterner baignade, excursions courtes et tranquillité résidentielle, sans s'éloigner des commodités essentielles ni du littoral."
 ---
 
 <p>Le <strong>quartier Jeanne d'Arc</strong> est un secteur résidentiel et balnéaire de la commune de Filfila, dans la wilaya de Skikda, à environ 20 km du centre-ville. Il doit son nom à la plage voisine, aujourd'hui rebaptisée officiellement plage Larbi Ben M'hidi et longue d'environ 7 km, mais l'ancien toponyme reste largement utilisé dans le langage courant. La Résidence Oasis y est installée à 700 m de la mer.</p>
@@ -35,7 +35,7 @@ faq:
 
 <h2>Où se situe exactement le quartier Jeanne d'Arc</h2>
 
-<p>Le <strong>quartier Jeanne d'Arc</strong> appartient à la commune de Filfila, sur la façade littorale de la wilaya de Skikda, à l'est du chef-lieu. Il se trouve à environ 20 km du centre-ville de Skikda par la route, dans le même secteur côtier que la plage Larbi Ben M'hidi et à proximité de la réserve naturelle de Filfila qui borde ce tronçon du littoral.</p>
+<p>Le <strong>quartier Jeanne d'Arc</strong> appartient à la commune de Filfila, sur la façade littorale de la wilaya de Skikda, à l'est du chef-lieu. Il se trouve à environ 20 km du centre-ville de Skikda par la route, dans le même secteur côtier que la plage Larbi Ben M'hidi et à proximité des collines boisées de Filfila qui bordent ce tronçon du littoral.</p>
 
 <h3>Un repère plus qu'une délimitation administrative stricte</h3>
 
@@ -51,7 +51,7 @@ faq:
     <tr><td>Quartier Jeanne d'Arc → mer (Résidence Oasis)</td><td>700 m</td></tr>
     <tr><td>Quartier Jeanne d'Arc → centre-ville de Skikda</td><td>20 km</td></tr>
     <tr><td>Quartier Jeanne d'Arc → aéroport de Constantine</td><td>~100 km</td></tr>
-    <tr><td>Quartier Jeanne d'Arc → aéroport d'Annaba</td><td>~110 km</td></tr>
+    <tr><td>Quartier Jeanne d'Arc → aéroport d'Annaba</td><td>~100 km</td></tr>
   </tbody>
 </table>
 
@@ -87,11 +87,11 @@ faq:
 
 <h3>Un secteur bien placé par rapport aux pôles d'activité de Filfila</h3>
 
-<p>Depuis le quartier, plusieurs sites de la zone restent accessibles sur une courte distance : la réserve naturelle de Filfila et sa forêt de chêne-liège, le parc aquatique Marina d'Or, le complexe Rusica Park, ou encore le port de pêche de Stora pour une sortie en bateau. Cette position centrale permet d'alterner plage, excursions courtes et retour à un logement calme sans multiplier les longs trajets.</p>
+<p>Depuis le quartier, plusieurs sites de la zone restent accessibles sur une courte distance : la forêt de Filfila (fermée au public pendant la saison des incendies, dates de l'année à vérifier auprès de la commune), le parc aquatique Marina d'Or, le complexe Rusica Park, ou encore le port de pêche de Stora pour une sortie en bateau. Cette position centrale permet d'alterner plage, excursions courtes et retour à un logement calme sans multiplier les longs trajets.</p>
 
 <h2>Comment s'y rendre</h2>
 
-<p>Depuis le centre de Skikda, comptez environ 20 km de route pour rejoindre le quartier Jeanne d'Arc à Filfila. Aucun aéroport ne dessert Skikda : les deux aéroports les plus proches sont celui de Constantine (Mohamed Boudiaf), à environ 100 km, et celui d'Annaba (Rabah Bitat), à environ 110 km. Depuis l'un ou l'autre, un transfert privé réservé à l'avance ou une voiture de location restent les options les plus fiables pour rejoindre directement le secteur, surtout avec des bagages ou un horaire d'arrivée à respecter.</p>
+<p>Depuis le centre de Skikda, comptez environ 20 km de route pour rejoindre le quartier Jeanne d'Arc à Filfila. Aucun aéroport ne dessert Skikda : les deux aéroports les plus proches sont celui de Constantine (Mohamed Boudiaf), à environ 100 km, et celui d'Annaba (Rabah Bitat), à environ 100 km. Depuis l'un ou l'autre, un transfert privé réservé à l'avance ou une voiture de location restent les options les plus fiables pour rejoindre directement le secteur, surtout avec des bagages ou un horaire d'arrivée à respecter.</p>
 
 <h3>Se déplacer une fois sur place</h3>
 
@@ -125,10 +125,10 @@ faq:
 <p class="p2">Cela varie selon l'endroit exact du quartier. La <strong>Résidence Oasis</strong> s'y trouve par exemple à 700 m de la mer, ce qui permet de rejoindre la plage à pied en quelques minutes. Voir les <a href="/fr/apartments">studios et F2/F3 disponibles</a>.</p>
 
 <h3 class="p1">Comment se rendre au quartier Jeanne d'Arc depuis Skikda ou les aéroports ?</h3>
-<p class="p2">Depuis le centre de Skikda, comptez environ <strong>20 km</strong> de route. Aucun aéroport ne dessert Skikda directement : les plus proches sont ceux de <strong>Constantine</strong> (~100 km) et d'<strong>Annaba</strong> (~110 km). Un transfert privé ou une location de voiture reste la solution la plus simple.</p>
+<p class="p2">Depuis le centre de Skikda, comptez environ <strong>20 km</strong> de route. Aucun aéroport ne dessert Skikda directement : les plus proches sont ceux de <strong>Constantine</strong> (~100 km) et d'<strong>Annaba</strong> (~100 km). Un transfert privé ou une location de voiture reste la solution la plus simple.</p>
 
 <h3 class="p1">Que trouve-t-on dans le quartier Jeanne d'Arc aujourd'hui ?</h3>
 <p class="p2">Le secteur mélange résidences, petits commerces de proximité et hébergements tournés vers la plage Larbi Ben M'hidi. Il reste plus résidentiel que le port animé de <strong>Stora</strong> ou que les grands complexes comme <strong>Rusica Park</strong>, tout en restant proche de ces deux pôles.</p>
 
 <h3 class="p1">Le quartier Jeanne d'Arc convient-il à un premier séjour à Skikda ?</h3>
-<p class="p2">Oui. Sa position entre la plage Larbi Ben M'hidi et la réserve naturelle de Filfila en fait un point de départ pratique pour alterner baignade, excursions courtes et tranquillité résidentielle. Voir la <a href="/fr/blog/sites-archeologiques-skikda">sites archéologiques de Skikda</a> pour prolonger la découverte culturelle de la wilaya.</p>
+<p class="p2">Oui. Sa position entre la plage Larbi Ben M'hidi et les collines boisées de Filfila en fait un point de départ pratique pour alterner baignade, excursions courtes et tranquillité résidentielle. Voir les <a href="/fr/blog/sites-archeologiques-skikda">sites archéologiques de Skikda</a> pour prolonger la découverte culturelle de la wilaya.</p>

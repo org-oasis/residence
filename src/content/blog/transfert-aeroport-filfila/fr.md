@@ -2,7 +2,7 @@
 title: "Transfert aéroport vers Filfila : comment s'organiser"
 description: "Depuis Constantine ou Annaba, comment rejoindre Filfila : taxi, transfert privé ou location. Organisation, durée et arrivée à la Résidence Oasis."
 datePublished: "2026-07-31"
-dateModified: "2026-08-10"
+dateModified: "2026-12-22"
 cluster: "transports"
 funnel: "MOFU"
 keywords:
@@ -12,11 +12,11 @@ keywords:
   - rejoindre filfila depuis annaba
   - arrivée résidence oasis
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Route côtière menant à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Depuis quel aéroport organise-t-on le transfert vers Filfila ?"
-    a: "Depuis Constantine (Mohamed Boudiaf) ou Annaba (Rabah Bitat). Skikda n'a pas d'aéroport commercial, donc tout transfert part de l'un de ces deux points, situés respectivement à environ 100 et 110 km de Filfila. Le trajet dure une à deux heures selon le trafic et la saison."
+    a: "Depuis Constantine (Mohamed Boudiaf) ou Annaba (Rabah Bitat). Skikda n'a pas d'aéroport commercial, donc tout transfert part de l'un de ces deux points, situés chacun à environ 100 km de Filfila. Le trajet dure une à deux heures selon le trafic et la saison."
   - q: "Existe-t-il une navette régulière entre l'aéroport et Filfila ?"
     a: "Il n'existe pas de navette régulière dédiée reliant les aéroports à Filfila. Les voyageurs utilisent le taxi, un transfert privé réservé à l'avance ou une voiture de location. Pour une arrivée de nuit ou en famille, le transfert organisé en amont reste la solution la plus fiable."
   - q: "Faut-il réserver le transfert à l'avance ?"
@@ -29,7 +29,7 @@ faq:
     a: "Un message WhatsApp avec la date, l'aéroport et l'heure prévue d'atterrissage suffit. La réception fonctionne 24h/24, donc une arrivée tardive ne pose pas de difficulté dès lors qu'elle est annoncée. Cela permet aussi d'être orienté vers la solution de transfert la mieux adaptée."
 ---
 
-<p>Il n'existe pas de navette régulière dédiée vers Filfila, mais organiser son transfert est simple : le trajet part de <strong>Constantine</strong> ou d'<strong>Annaba</strong>, à environ 100 et 110 km, et prend une à deux heures. Trois solutions coexistent — le taxi, le transfert privé réservé à l'avance et la voiture de location — et le choix se joue surtout sur l'heure d'arrivée du vol.</p>
+<p>Il n'existe pas de navette régulière dédiée vers Filfila, mais organiser son transfert est simple : le trajet part de <strong>Constantine</strong> ou d'<strong>Annaba</strong>, à environ 100 km, et prend une à deux heures. Trois solutions coexistent — le taxi, le transfert privé réservé à l'avance et la voiture de location — et le choix se joue surtout sur l'heure d'arrivée du vol.</p>
 
 <p>La question revient systématiquement chez les voyageurs qui préparent un séjour à la <strong>Résidence Oasis</strong> : une fois le billet acheté, comment franchir la dernière centaine de kilomètres sans mauvaise surprise ? Ce guide détaille les options, les durées réalistes et la manière d'annoncer son arrivée pour que tout soit prêt.</p>
 
@@ -43,7 +43,7 @@ faq:
 
 <h3>Depuis Annaba (Rabah Bitat)</h3>
 
-<p>À environ 110 km, la distance est comparable et la durée du trajet équivalente. Le choix entre les deux se fait donc au moment de réserver le billet, sur le critère du vol disponible plutôt que sur celui de la proximité. Notre comparatif complet des <a href="/fr/blog/quel-aeroport-pour-skikda">aéroports qui desservent Skikda</a> détaille les liaisons de chacun.</p>
+<p>À environ 100 km, la distance est comparable et la durée du trajet équivalente. Le choix entre les deux se fait donc au moment de réserver le billet, sur le critère du vol disponible plutôt que sur celui de la proximité. Notre comparatif complet des <a href="/fr/blog/quel-aeroport-pour-skikda">aéroports qui desservent Skikda</a> détaille les liaisons de chacun.</p>
 
 <h2>Les trois façons de rejoindre Filfila</h2>
 
@@ -103,7 +103,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Depuis quel aéroport organise-t-on le transfert vers Filfila ?</h3>
-<p class="p2">Depuis <strong>Constantine (Mohamed Boudiaf)</strong> ou <strong>Annaba (Rabah Bitat)</strong>. Skikda n'a pas d'aéroport commercial, donc tout transfert part de l'un de ces deux points, situés respectivement à environ 100 et 110 km de Filfila. Le trajet dure une à deux heures selon le trafic et la saison.</p>
+<p class="p2">Depuis <strong>Constantine (Mohamed Boudiaf)</strong> ou <strong>Annaba (Rabah Bitat)</strong>. Skikda n'a pas d'aéroport commercial, donc tout transfert part de l'un de ces deux points, situés chacun à environ 100 km de Filfila. Le trajet dure une à deux heures selon le trafic et la saison.</p>
 
 <h3 class="p1">Existe-t-il une navette régulière entre l'aéroport et Filfila ?</h3>
 <p class="p2">Il n'existe pas de <strong>navette régulière dédiée</strong> reliant les aéroports à Filfila. Les voyageurs utilisent le taxi, un transfert privé réservé à l'avance ou une voiture de location. Pour une arrivée de nuit ou en famille, le transfert organisé en amont reste la solution la plus fiable.</p>

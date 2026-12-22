@@ -2,7 +2,7 @@
 title: "Où se détendre dans un hammam traditionnel à Skikda ?"
 description: "Hammam traditionnel à Skikda : où en trouver un, déroulement d'une séance, ce qu'il faut apporter et meilleure période pour en profiter depuis Filfila."
 datePublished: "2026-09-08"
-dateModified: "2026-09-08"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - où se détendre skikda
   - hammam filfila
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Ambiance chaude et vapeur d'un hammam traditionnel algérien, tradition vivante à Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où se détendre dans un hammam traditionnel à Skikda ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Y a-t-il un hammam directement à Filfila ?"
     a: "L'offre reste plus limitée à Filfila que dans le centre-ville de Skikda, où se concentrent les hammams traditionnels les plus établis. Pour une séance complète, le déplacement vers le centre-ville reste la solution la plus fiable, à intégrer dans une sortie combinée avec la découverte du patrimoine urbain."
   - q: "Que faut-il apporter pour une séance de hammam ?"
-    a: "Les indispensables sont un gant de gommage (kessa), un savon noir traditionnel, des tongs, une serviette et un maillot de bain ou sous-vêtements adaptés à la mixité de la salle. Certains établissements fournissent ces accessoires sur place, mais les apporter soi-même garantit un usage personnel et une hygiène maîtrisée."
+    a: "Les indispensables sont un gant de gommage (kessa), un savon noir traditionnel, des tongs, une serviette et un maillot de bain ou des sous-vêtements de rechange. Certains établissements fournissent ces accessoires sur place, mais les apporter soi-même garantit un usage personnel et une hygiène maîtrisée. Hommes et femmes y vont à des horaires séparés : la salle n'est pas mixte."
   - q: "Combien de temps dure une séance de hammam ?"
     a: "Une séance complète, incluant les différentes salles de température croissante, le gommage et le repos final, dure généralement entre une heure et une heure et demie. Le rythme reste flexible : rien n'empêche de prolonger le moment de repos après le gommage pour profiter pleinement de la détente."
   - q: "Quelle est la meilleure période pour un hammam pendant un séjour à Skikda ?"
@@ -43,7 +43,7 @@ faq:
 
 <h3>Hammams pour hommes et femmes : horaires alternés</h3>
 
-<p>Comme dans la majorité des hammams traditionnels du Maghreb, l'accès est généralement organisé par créneaux horaires séparés pour les hommes et les femmes, plutôt que par un espace mixte en continu. Les horaires précis varient d'un établissement à l'autre et méritent d'être confirmés directement sur place ou par téléphone avant de se déplacer.</p>
+<p>Comme dans la majorité des hammams traditionnels du Maghreb, l'accès est généralement organisé par créneaux horaires séparés pour les hommes et les femmes, et non dans un espace mixte. Les horaires précis varient d'un établissement à l'autre et méritent d'être confirmés directement sur place ou par téléphone avant de se déplacer.</p>
 
 <h2>Où se rendre pour un hammam traditionnel</h2>
 
@@ -161,7 +161,7 @@ faq:
 <p class="p2">L'offre reste plus limitée à Filfila que dans le <strong>centre-ville de Skikda</strong>. Pour une séance complète, le déplacement vers le centre-ville reste la solution la plus fiable, à combiner avec la découverte du patrimoine urbain.</p>
 
 <h3 class="p1">Que faut-il apporter pour une séance de hammam ?</h3>
-<p class="p2">Les indispensables sont un <strong>gant de gommage (kessa)</strong>, un savon noir traditionnel, des tongs, une serviette et une tenue adaptée à la mixité de la salle. Certains apportent leurs propres accessoires pour une hygiène maîtrisée.</p>
+<p class="p2">Les indispensables sont un <strong>gant de gommage (kessa)</strong>, un savon noir traditionnel, des tongs, une serviette et un maillot de bain ou des sous-vêtements de rechange. Certains apportent leurs propres accessoires pour une hygiène maîtrisée. Hommes et femmes y vont à des horaires séparés : la salle n'est pas mixte.</p>
 
 <h3 class="p1">Combien de temps dure une séance de hammam ?</h3>
 <p class="p2">Une séance complète dure généralement entre <strong>une heure et une heure et demie</strong>, incluant les salles de température croissante, le gommage et le repos final. Le rythme reste flexible selon l'envie de prolonger la détente.</p>

@@ -12,7 +12,7 @@ keywords:
   - assistance location saisonnière skikda
   - wifi climatisation appartement filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Façade de la Résidence Oasis à Filfila, quartier Jeanne d'Arc, wilaya de Skikda"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-contact.png"
 faq:
   - q: "Que faire en cas de problème pendant le séjour à la Résidence Oasis ?"

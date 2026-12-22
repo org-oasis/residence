@@ -12,7 +12,7 @@ keywords:
   - prix nuit appartement filfila
   - réserver moins cher skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Littoral de Filfila entre deux saisons, illustrant le changement de période tarifaire à la Résidence Oasis"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Décaler ses dates de séjour change-t-il vraiment le tarif à la Résidence Oasis ?"

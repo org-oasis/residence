@@ -7,6 +7,7 @@ keywords:
   - eid skikda
   - ramadan skikda
   - book skikda vacation
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "What are the main holidays to know before coming to Skikda?"
     a: "Algeria has fixed civil holidays (January 1, Yennayer on January 12, May 1, July 5 for independence, November 1) and moving religious festivals set by the lunar calendar (Eid al-Fitr, Eid al-Adha, Mawlid, Islamic New Year). The religious ones shift by roughly 10 to 11 days each year against the Gregorian calendar, so the exact date should be checked for the year of travel rather than assumed from the previous year."

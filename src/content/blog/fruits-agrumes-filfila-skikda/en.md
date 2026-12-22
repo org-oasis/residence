@@ -1,7 +1,7 @@
 ---
 title: "What Local Fruit and Citrus to Try in Filfila?"
-description: "Winter citrus, summer fruit, and Filfila/Skikda markets: a seasonal fruit calendar, where to buy, and how to work it into your stay."
-heroAlt: "Fresh fruit and citrus stall typical of a market in the Skikda region"
+description: "Winter citrus, summer fruit, Filfila's shops and Skikda's market: a seasonal fruit calendar, where to buy, and how to work it into your stay."
+heroAlt: "Water park seen from the air, with its pools and slides, Skikda province"
 faq:
   - q: "What local fruit can you enjoy in Filfila?"
     a: "The Skikda region offers citrus (oranges, clementines, lemons) from November to February, then summer fruit such as figs, grapes, and watermelon from June to September. The shops in Filfila's Jeanne d'Arc district and Skikda city centre, 20 km away, cover most of these seasonal products."
@@ -58,7 +58,7 @@ faq:
   <tbody>
     <tr><td>Convenience shops, Jeanne d'Arc</td><td>Walking distance</td><td>Speed, small quantities</td></tr>
     <tr><td>Traditional market, Skikda city centre</td><td>~20 km</td><td>Wide choice, better bulk prices</td></tr>
-    <tr><td>Stora harbour (for fish)</td><td>~20 min by car</td><td>Same-day catch from the sea</td></tr>
+    <tr><td>Stora harbour (for fish)</td><td>~30 min by car</td><td>Same-day catch from the sea</td></tr>
   </tbody>
 </table>
 

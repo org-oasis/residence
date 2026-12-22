@@ -2,7 +2,7 @@
 title: "L'histoire de la ville de Skikda, de Rusicade à aujourd'hui"
 description: "Comment Skikda est passée de comptoir antique à Philippeville coloniale puis à la ville actuelle : les grandes étapes à connaître avant de visiter."
 datePublished: "2026-08-20"
-dateModified: "2026-08-20"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - patrimoine skikda
   - ville de skikda origine
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Vue générale de la ville de Skikda et de son front de mer"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel est le nom antique de la ville de Skikda ?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Rusicade sous l'Empire romain</h3>
 
-<p>Avec l'extension de l'Empire romain en Afrique du Nord, Rusicade s'est développée comme port secondaire au service de Cirta, l'actuelle Constantine, alors capitale régionale importante. Cette relation entre le port côtier et la grande ville de l'intérieur préfigure, d'une certaine manière, le lien qui existe encore aujourd'hui entre Skikda et Constantine, aujourd'hui reliées par une route d'environ 100 km empruntée aussi bien par les voyageurs que par les échanges commerciaux.</p>
+<p>Avec l'extension de l'Empire romain en Afrique du Nord, Rusicade s'est développée comme port secondaire au service de Cirta, l'actuelle Constantine, alors capitale régionale importante. Cette relation entre le port côtier et la grande ville de l'intérieur préfigure, d'une certaine manière, le lien qui existe encore aujourd'hui entre Skikda et Constantine, aujourd'hui reliées par une route d'environ 80 km empruntée aussi bien par les voyageurs que par les échanges commerciaux.</p>
 
 <h3>Un héritage antique disséminé dans la région</h3>
 

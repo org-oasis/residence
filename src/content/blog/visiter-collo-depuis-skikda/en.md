@@ -1,33 +1,33 @@
 ---
 title: "How to Visit Collo from Skikda"
 description: "Visiting Collo from Skikda: the drive from Filfila, what there is to see on the wild coastline, the best time to go and tips for planning the day."
-heroAlt: "Wild, rocky coastline of Collo west of the Skikda wilaya"
+heroAlt: "Aerial view of a tourist complex and the seafront road, Skikda wilaya"
 faq:
   - q: "How do you visit Collo from Skikda?"
-    a: "By car, along the coastal road that follows the western coastline of the wilaya for over an hour from Filfila. No regular direct public transport line serves Collo, which makes a personal or rented vehicle practically essential for planning the day without schedule constraints."
+    a: "By car, on the RN43 toward Tamalous then the RN85, inland: about 85 km and 1 hour 35 minutes from Filfila, or 70 km and 1 hour 20 minutes from central Skikda. No direct public transport line is confirmed from Filfila, which makes a personal or rented vehicle practically essential for planning the day without schedule constraints."
   - q: "How long does it take to reach Collo from Filfila?"
-    a: "Allow over an hour of driving each way, depending on traffic and the time of year. In summer, coastal traffic can noticeably lengthen the trip, especially at peak times. Leaving early in the morning remains the best way to make the most of the day on site."
+    a: "Allow about 1 hour 35 minutes of driving each way from Filfila, excluding traffic jams. In summer, traffic can noticeably lengthen the trip, especially at peak times. Leaving early in the morning remains the best way to make the most of the day on site."
   - q: "What is there to see in Collo for a day trip?"
-    a: "The main draw is the coastline, wilder and less developed than Filfila or Stora: rocky coves, coastal views from the cliffside road, and a fishing village more authentic than the wilaya's busiest seaside areas."
+    a: "The main draw is the coastline, wilder and less developed than Filfila or Stora: rocky coves, sea views, and a fishing village more authentic than the wilaya's busiest seaside areas."
   - q: "Is Collo suitable for a family outing with children?"
     a: "Yes for children used to several hours of driving, less so for very young children who tolerate long trips poorly. For a shorter, simpler outing with young children, Stora, about 30 minutes from Filfila, remains a more practical alternative."
   - q: "Is it better to visit Collo in high season or off-season?"
-    a: "Collo can be visited year-round, with the bathing season running from June to November on this part of the coast as elsewhere in the wilaya. Outside July-August, the roads are less busy and the coastline quieter, which makes driving the cliffside road easier."
+    a: "Collo can be visited year-round, with the bathing season running from June to November on this part of the coast as elsewhere in the wilaya. Outside July-August, the roads are less busy and the coastline quieter, which makes driving easier."
   - q: "Can you combine Collo with another excursion on the same day?"
     a: "It's not recommended: the drive to Collo already takes up a good part of the round-trip day. It's better to devote a full day to Collo and set aside another day for a different excursion, such as Stora or Cap Bougaroun."
 ---
 
-<p>Collo is reached from Filfila via the coastal road, over an hour's drive west across the Skikda wilaya. No regular direct public transport line runs there, which makes a vehicle the necessary starting point for planning a day trip to this coastline, less developed than Filfila or Stora.</p>
+<p>Collo is reached from Filfila via an inland road, about 1 hour 35 minutes (85 km) west across the Skikda wilaya. No direct public transport line is confirmed from Filfila, which makes a vehicle the necessary starting point for planning a day trip to this coastline, less developed than Filfila or Stora.</p>
 
 <p>For a stay built around the beaches of Filfila, Collo offers a different kind of break: a wilder coastline, fewer residences, and a fishing-village pace that contrasts with the summer buzz of the Jeanne d'Arc neighbourhood. This article covers how to get there from Filfila, what there is to see on site, the best time to plan the outing, and the mistakes to avoid so as not to lose too much time on the road.</p>
 
 <h2>Where Collo is and how to get there from Skikda</h2>
 
-<p>Collo lies west of the Skikda wilaya, beyond Stora, on a stretch of coast that is more rugged and less developed than the Filfila area. The road there follows a good part of the coastline, which makes the drive enjoyable in itself, regardless of the final destination.</p>
+<p>Collo lies west of the Skikda wilaya, beyond Stora, on a stretch of coast that is more rugged and less developed than the Filfila area. The road there does not follow the sea: it runs inland, through Tamalous, and only meets the coast again on the approach to Collo.</p>
 
 <h3>The drive from Filfila</h3>
 
-<p>From the Jeanne d'Arc neighbourhood in Filfila, allow over an hour of driving to reach Collo. The cliffside road alternates bends and sea views, which calls for attentive driving but remains manageable without particular difficulty for a driver used to coastal roads.</p>
+<p>From the Jeanne d'Arc neighbourhood in Filfila, allow about 1 hour 35 minutes of driving to reach Collo, 85 km away. The bends call for attentive driving, but the road remains manageable without particular difficulty for a driver used to winding roads.</p>
 
 <h3>Own car, rental or taxi?</h3>
 
@@ -39,15 +39,15 @@ faq:
 
 <h3>A wild coastline and rocky coves</h3>
 
-<p>The coastline between Stora and Collo has several coves reachable from the road or via short approach walks, with water often clearer than in busier beach areas. It's also one of the stretches covered by boat excursions organised from the port of Stora.</p>
+<p>The coastline between Stora and Collo has several coves, with water often clearer than in busier beach areas. The main road does not run along them: check access on foot on the spot. It's also one of the stretches covered by boat excursions organised from the port of Stora.</p>
 
 <h3>The village and harbour of Collo</h3>
 
-<p>The village of Collo keeps a more authentic fishing-harbour atmosphere, less geared toward seaside tourism than Filfila or Stora. A stop here reveals a different pace of life, with small fish restaurants and fishing activity still visible in the late morning.</p>
+<p>The village of Collo keeps a more authentic fishing-harbour atmosphere, less geared toward seaside tourism than Filfila or Stora. A stop here reveals a different pace of life, with small fish restaurants and fishing activity still visible.</p>
 
 <h2>When to visit Collo: high season or off-season</h2>
 
-<p>As on the rest of the wilaya's coastline, the <strong>bathing season in Collo runs from June to November</strong>. July and August draw the most visitors, including on the cliffside road, which can lengthen travel time at peak hours. Outside high season, the roads are clearer and the village atmosphere quieter, which suits travellers who prefer to avoid the crowds.</p>
+<p>As on the rest of the wilaya's coastline, the <strong>bathing season in Collo runs from June to November</strong>. July and August draw the most visitors, including on the road, which can lengthen travel time at peak hours. Outside high season, the roads are clearer and the village atmosphere quieter, which suits travellers who prefer to avoid the crowds.</p>
 
 <h2>Collo compared with Filfila and Stora</h2>
 
@@ -57,10 +57,10 @@ faq:
   </thead>
   <tbody>
     <tr><td>Atmosphere</td><td>Fishing village, wild coastline</td><td>Developed seaside, family-oriented</td></tr>
-    <tr><td>Distance from Filfila</td><td>Over an hour's drive</td><td>On site / ~30 minutes for Stora</td></tr>
+    <tr><td>Distance from Filfila</td><td>~85 km, about 1 h 35 by road</td><td>On site / ~30 minutes for Stora</td></tr>
     <tr><td>Amenities</td><td>Limited, more rustic</td><td>Residences, restaurants, parking</td></tr>
     <tr><td>Best for</td><td>Full day excursion</td><td>Daily seaside stay</td></tr>
-    <tr><td>Public transport</td><td>No regular direct line</td><td>Taxis common</td></tr>
+    <tr><td>Public transport</td><td>No direct line confirmed from Filfila</td><td>Taxis common</td></tr>
   </tbody>
 </table>
 
@@ -78,7 +78,7 @@ faq:
 
 <h3>Check the weather before leaving</h3>
 
-<p>The cliffside road is noticeably less pleasant in strong wind or rain, and some boat excursions in the area may be cancelled in poor conditions. A quick check of the day's forecast before setting off avoids unpleasant surprises, particularly outside the peak summer season.</p>
+<p>The winding road is noticeably less pleasant in strong wind or rain, and some boat excursions in the area may be cancelled in poor conditions. A quick check of the day's forecast before setting off avoids unpleasant surprises, particularly outside the peak summer season.</p>
 
 <h2>Collo's identity compared with the wilaya's seaside areas</h2>
 
@@ -92,32 +92,32 @@ faq:
 
 <p>From <a href="/en/apartments">our beachfront apartments</a> in Filfila, an early start toward Collo benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or recommended times by season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
-<p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the coastal road to Collo.</p>
+<p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the road to Collo.</p>
 
 <h2>Common mistakes to avoid</h2>
 
 <ul>
-  <li>Leaving in the late morning thinking the round trip will be quick: the drive takes over an hour each way</li>
+  <li>Leaving in the late morning thinking the round trip will be quick: the drive takes about 1 hour 35 minutes each way</li>
   <li>Combining Collo with another distant excursion the same day, risking more time in the car than on site</li>
   <li>Expecting the same amenities as Filfila (many residences, restaurants, ample parking): Collo remains more rustic</li>
-  <li>Underestimating the cliffside driving, which requires attention when summer traffic is heavy</li>
-  <li>Neglecting to check the weather before leaving, since the coastal road is less pleasant in strong wind or rain</li>
+  <li>Underestimating the winding road, which requires attention when summer traffic is heavy</li>
+  <li>Neglecting to check the weather before leaving, since the road is less pleasant in strong wind or rain</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>Visiting Collo from Skikda requires a vehicle and over an hour of driving each way, but rewards travellers with a wild coastline and a fishing-village pace that contrasts with Filfila's developed seaside area. A full day, without an additional excursion the same day, remains the most comfortable approach. To compare Collo with other outings possible from the residence, <a href="/en/blog">more tips on the blog</a> cover excursions, budget and the best times to plan a stay in the Skikda wilaya.</p>
+<p>Visiting Collo from Skikda requires a vehicle and about 1 hour 35 minutes of driving each way from Filfila, but rewards travellers with a wild coastline and a fishing-village pace that contrasts with Filfila's developed seaside area. A full day, without an additional excursion the same day, remains the most comfortable approach. To compare Collo with other outings possible from the residence, <a href="/en/blog">more tips on the blog</a> cover excursions, budget and the best times to plan a stay in the Skikda wilaya.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How do you visit Collo from Skikda?</h3>
-<p class="p2">By car, along the coastal road that follows the western coastline of the wilaya for <strong>over an hour</strong> from Filfila. No regular direct public transport line serves Collo, making a vehicle practically essential.</p>
+<p class="p2">By car, on the RN43 toward Tamalous then the RN85, inland: about 85 km and <strong>1 hour 35 minutes</strong> from Filfila, or 70 km and 1 hour 20 minutes from central Skikda. No direct public transport line is confirmed from Filfila, making a vehicle practically essential.</p>
 
 <h3 class="p1">How long does it take to reach Collo from Filfila?</h3>
-<p class="p2">Allow <strong>over an hour of driving</strong> each way, depending on traffic and the time of year. Leaving early in the morning remains the best way to make the most of the day on site. See also <a href="/en/blog/excursion-une-journee-skikda">other day trips from Skikda</a>.</p>
+<p class="p2">Allow <strong>about 1 hour 35 minutes of driving</strong> each way from Filfila, excluding traffic jams. Leaving early in the morning remains the best way to make the most of the day on site. See also <a href="/en/blog/excursion-une-journee-skikda">other day trips from Skikda</a>.</p>
 
 <h3 class="p1">What is there to see in Collo for a day trip?</h3>
-<p class="p2">The <strong>wild coastline</strong>, less developed than Filfila or Stora, is the main draw: rocky coves, coastal views from the cliffside road, and a more authentic fishing village.</p>
+<p class="p2">The <strong>wild coastline</strong>, less developed than Filfila or Stora, is the main draw: rocky coves, sea views, and a more authentic fishing village.</p>
 
 <h3 class="p1">Is Collo suitable for a family outing with children?</h3>
 <p class="p2">Yes for children used to several hours of driving, less so for very young children. For a shorter outing, <strong>Stora, about 30 minutes from Filfila</strong>, remains a more practical alternative.</p>

@@ -1,7 +1,7 @@
 ---
 title: "Rusica Park in Filfila: What to Know Before You Go"
 description: "Rusica Park in Filfila: 4-star hotel, water park, pools and private beach, a 600 m walk from Résidence Oasis. Access, landmarks and practical tips."
-heroAlt: "The Rusica Park complex in Filfila, Skikda province, close to Résidence Oasis"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "What is Rusica Park in Filfila?"
     a: "Rusica Park is a hotel complex rated 4 stars, located in Filfila's tourist hub, a few minutes from the area's furnished apartments. Opened in July 2023, it combines a hotel, a water park, pools, on-site dining and a paid private beach."

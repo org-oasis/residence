@@ -35,9 +35,9 @@ export const INTERNAL_LINKS: InternalLink[] = [
   {
     path: "/apartments/studio-deluxe-1",
     anchors: {
-      fr: ["le studio deluxe au rez-de-chaussée", "studio meublé pour deux"],
-      en: ["the ground-floor deluxe studio", "furnished studio for two"],
-      ar: ["ستوديو ديلوكس في الطابق الأرضي", "ستوديو مفروش لشخصين"],
+      fr: ["le studio deluxe au 1er étage", "studio meublé pour deux"],
+      en: ["the first-floor deluxe studio", "furnished studio for two"],
+      ar: ["ستوديو ديلوكس في الطابق الأول", "ستوديو مفروش لشخصين"],
     },
   },
   {

@@ -2,7 +2,7 @@
 title: "Où voir le coucher de soleil à Skikda et Filfila ?"
 description: "Coucher de soleil à Skikda et Filfila : meilleurs points de vue en bord de mer, plage Larbi Ben M'hidi, hauteurs de Filfila et conseils pratiques."
 datePublished: "2026-08-25"
-dateModified: "2026-08-25"
+dateModified: "2026-12-22"
 cluster: "plages"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - meilleur point de vue skikda
   - filfila bord de mer soleil couchant
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Ciel orangé au coucher du soleil au-dessus de la mer à Filfila, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où voir le plus beau coucher de soleil à Skikda ?"
@@ -47,7 +47,7 @@ faq:
 
 <h3>Stora, entre port et littoral rocheux</h3>
 
-<p>Le <a href="/fr/blog/plage-stora">port de pêche de Stora</a> propose une ambiance différente en fin de journée : bateaux qui rentrent, quais animés et vue sur la côte rocheuse qui s'étend au-delà du port. C'est une option à combiner avec une sortie déjà prévue vers Stora plutôt qu'un déplacement dédié uniquement au coucher de soleil.</p>
+<p>Le <a href="/fr/blog/plage-stora">port de pêche de Stora</a> propose une ambiance différente en fin de journée : bateaux de pêche à quai et vue sur la côte rocheuse qui s'étend au-delà du port. C'est une option à combiner avec une sortie déjà prévue vers Stora plutôt qu'un déplacement dédié uniquement au coucher de soleil.</p>
 
 <h2>Le cap Bougaroun, pour un panorama plus sauvage</h2>
 
@@ -55,13 +55,13 @@ faq:
 
 <h3>Bien organiser sa sortie au cap Bougaroun</h3>
 
-<p>Pour profiter du site avant la tombée de la nuit sans presser le retour, mieux vaut partir en milieu d'après-midi. La route côtière qui mène au cap traverse des paysages qui valent le détour en eux-mêmes, ce qui rend le trajet aller aussi agréable que la destination finale.</p>
+<p>Pour profiter du site avant la tombée de la nuit sans presser le retour, mieux vaut partir en milieu d'après-midi. La route qui mène au cap traverse des paysages qui valent le détour en eux-mêmes, ce qui rend le trajet aller aussi agréable que la destination finale.</p>
 
 <ul>
   <li>Prévoir le départ en milieu d'après-midi pour arriver avec de la marge avant le coucher du soleil</li>
   <li>Emporter de l'eau et des vêtements légers en été, plus chauds en dehors de la saison de baignade</li>
   <li>Vérifier la météo et l'état de la route avant de partir, surtout hors saison</li>
-  <li>Prévoir le trajet retour de nuit avec de bons phares, la route côtière n'étant pas toujours éclairée</li>
+  <li>Prévoir le trajet retour de nuit avec de bons phares, la route n'étant pas toujours éclairée</li>
 </ul>
 
 <h2>Profiter du coucher de soleil depuis son logement à Filfila</h2>
@@ -72,9 +72,9 @@ faq:
 
 <p>Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> dispose du plus grand espace extérieur de la résidence, adapté à un dîner en soirée avec vue sur les environs. La terrasse permet de profiter du ciel du soir sans contrainte d'horaire, contrairement à une sortie qui dépend de la météo ou de la circulation.</p>
 
-<h3>Balcons et étages supérieurs</h3>
+<h3>Vue depuis les étages supérieurs</h3>
 
-<p>Les appartements situés aux étages supérieurs bénéficient généralement d'une vue plus dégagée sur les toits et la végétation environnante que ceux du rez-de-chaussée. Ce n'est pas toujours suffisant pour une vue directe sur la mer, mais cela reste appréciable pour observer le ciel changer de teinte en fin de journée, verre à la main sur le balcon.</p>
+<p>Les appartements des 2e et 3e étages ont généralement une vue plus dégagée que ceux du 1er, le niveau le plus bas de la résidence. Ce n'est pas toujours suffisant pour une vue directe sur la mer, mais cela reste appréciable pour observer le ciel changer de teinte en fin de journée, un thé à la main.</p>
 
 <h2>Quand partir pour un coucher de soleil réussi</h2>
 

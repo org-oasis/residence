@@ -1,7 +1,7 @@
 ---
 title: "What Water Activities Can You Do in Skikda?"
 description: "Jet-ski, paddleboarding, boat trips, diving and a water park: a full tour of water activities in Skikda and Filfila, just 700 m from the sea."
-heroAlt: "Small leisure boat along Skikda's rocky coastline between Filfila and Stora"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "What water activities can you do in Skikda?"
     a: "The Skikda coast lets you try jet-skiing, paddleboarding, kayaking, tubing, boat excursions to the coves, snorkelling and guided scuba diving. The swimming season runs from June to November, with water reaching about 26°C in August, leaving plenty of time to combine several of these activities in a single stay."
@@ -76,7 +76,7 @@ faq:
 
 <h2>When to practise these water activities</h2>
 
-<p>Skikda's swimming season officially runs from <strong>June to November</strong>, with water reaching about 26°C in August. July and August bring the biggest crowds and therefore the widest range of equipment and excursions, but also the longest waits for a jet-ski slot or a seat on a boat. June and September remain excellent trade-offs, with more availability and often calmer seas.</p>
+<p>In Skikda, the water stays pleasant from <strong>June to November</strong> and reaches about 26°C in August. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm. In October and November nobody supervises the beach: never go out alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. July and August bring the biggest crowds and therefore the widest range of equipment and excursions, but also the longest waits for a jet-ski slot or a seat on a boat. June and September remain excellent trade-offs, with more availability and often calmer seas.</p>
 
 <h2>Safety and good habits</h2>
 

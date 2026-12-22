@@ -2,7 +2,7 @@
 title: "Peut-on voyager avec un animal de compagnie à Skikda ?"
 description: "Voyager avec un chien ou un chat à Skikda : documents, transport depuis Constantine ou Annaba, vétérinaire local et politique d'hébergement à vérifier."
 datePublished: "2026-08-28"
-dateModified: "2026-08-28"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - transport animal avion algérie
   - vacances chien chat skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Bord de mer à Filfila, wilaya de Skikda, secteur où se situe la Résidence Oasis"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on emmener un chien ou un chat en vacances à Skikda ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Quels documents faut-il pour voyager avec un animal vers l'Algérie ?"
     a: "Un carnet de vaccination à jour, incluant la rage, et un certificat sanitaire international sont généralement exigés pour l'entrée d'un animal de compagnie sur le territoire algérien. Les exigences précises dépendant de la compagnie aérienne et de la réglementation en vigueur au moment du voyage, il est indispensable de les vérifier directement auprès du transporteur et des autorités avant de réserver le billet."
   - q: "Comment transporter un animal depuis l'aéroport jusqu'à Filfila ?"
-    a: "Aucun aéroport n'existe à Skikda même : les vols arrivent à Constantine (Mohamed Boudiaf), à environ 100 km, ou à Annaba (Rabah Bitat), à environ 110 km. Depuis l'un de ces deux aéroports, la suite du trajet vers Filfila se fait en voiture, personnelle ou de location, avec une cage de transport adaptée pour le confort et la sécurité de l'animal sur la route."
+    a: "Aucun aéroport n'existe à Skikda même : les vols arrivent à Constantine (Mohamed Boudiaf), à environ 100 km, ou à Annaba (Rabah Bitat), à environ 100 km. Depuis l'un de ces deux aéroports, la suite du trajet vers Filfila se fait en voiture, personnelle ou de location, avec une cage de transport adaptée pour le confort et la sécurité de l'animal sur la route."
   - q: "La Résidence Oasis accepte-t-elle les animaux de compagnie ?"
     a: "La politique animaux peut varier selon la période et le logement. Le plus fiable est de poser directement la question par WhatsApp avant de réserver, en précisant le type d'animal, sa taille et la durée du séjour, pour obtenir une réponse claire adaptée à votre situation."
   - q: "Trouve-t-on un vétérinaire à Skikda en cas de besoin ?"
@@ -47,7 +47,7 @@ faq:
 
 <h2>Le trajet réel depuis l'aéroport jusqu'à Filfila</h2>
 
-<p>Il n'existe aucun aéroport à Skikda même. Les vols vers la région atterrissent soit à l'<strong>aéroport de Constantine</strong> (Mohamed Boudiaf), à environ 100 km de Filfila, soit à l'<strong>aéroport d'Annaba</strong> (Rabah Bitat), à environ 110 km. Le choix entre les deux dépend surtout des vols disponibles au moment de la réservation.</p>
+<p>Il n'existe aucun aéroport à Skikda même. Les vols vers la région atterrissent soit à l'<strong>aéroport de Constantine</strong> (Mohamed Boudiaf), à environ 100 km de Filfila, soit à l'<strong>aéroport d'Annaba</strong> (Rabah Bitat), à environ 100 km. Le choix entre les deux dépend surtout des vols disponibles au moment de la réservation.</p>
 
 <h3>De l'aéroport à la résidence, en voiture</h3>
 
@@ -79,7 +79,7 @@ faq:
 
 <h2>Profiter des plages et activités locales avec un animal</h2>
 
-<p>Les plages surveillées de la wilaya, actives pendant la saison de baignade de juin à novembre, appliquent des règles pensées avant tout pour la baignade humaine en haute saison. La présence d'animaux y est rarement organisée ou encadrée, ce qui invite à la prudence plutôt qu'à l'improvisation.</p>
+<p>Les plages surveillées de la wilaya, dont les postes de secours étaient tenus du 17 juin au 30 septembre en 2023, appliquent des règles pensées avant tout pour la baignade humaine en haute saison. La présence d'animaux y est rarement organisée ou encadrée, ce qui invite à la prudence plutôt qu'à l'improvisation.</p>
 
 <h3>Adapter les horaires de sortie</h3>
 
@@ -104,7 +104,7 @@ faq:
 <ul>
   <li>Réserver l'hébergement avant d'avoir confirmé la politique animaux, au risque de devoir tout réorganiser à la dernière minute</li>
   <li>Sous-estimer les délais administratifs liés aux documents sanitaires, notamment la vaccination antirabique</li>
-  <li>Négliger la durée réelle du trajet routier depuis l'aéroport de Constantine ou d'Annaba, environ 100 à 110 km</li>
+  <li>Négliger la durée réelle du trajet routier depuis l'aéroport de Constantine ou d'Annaba, environ 100 km</li>
   <li>Ne pas repérer de vétérinaire local avant d'en avoir réellement besoin</li>
   <li>Exposer l'animal aux heures les plus chaudes de la journée pendant la saison de baignade de juin à novembre</li>
 </ul>
@@ -122,7 +122,7 @@ faq:
 <p class="p2">Un carnet de vaccination à jour, incluant la <strong>rage</strong>, et un certificat sanitaire international sont généralement exigés. Les exigences précises dépendent de la compagnie aérienne : à vérifier directement auprès du transporteur avant de réserver.</p>
 
 <h3 class="p1">Comment transporter un animal depuis l'aéroport jusqu'à Filfila ?</h3>
-<p class="p2">Aucun aéroport n'existe à Skikda même. Les vols arrivent à <strong>Constantine (~100 km)</strong> ou à <strong>Annaba (~110 km)</strong>. Depuis l'un des deux, la suite du trajet se fait en voiture avec une cage de transport adaptée.</p>
+<p class="p2">Aucun aéroport n'existe à Skikda même. Les vols arrivent à <strong>Constantine (~100 km)</strong> ou à <strong>Annaba (~100 km)</strong>. Depuis l'un des deux, la suite du trajet se fait en voiture avec une cage de transport adaptée.</p>
 
 <h3 class="p1">La Résidence Oasis accepte-t-elle les animaux de compagnie ?</h3>
 <p class="p2">La politique peut varier selon la période et le logement. Le plus fiable est de poser directement la question par <strong>WhatsApp</strong> avant de réserver, en précisant le type d'animal, sa taille et la durée du séjour.</p>

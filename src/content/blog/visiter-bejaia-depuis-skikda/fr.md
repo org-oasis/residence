@@ -2,7 +2,7 @@
 title: "Vaut-il le coup de visiter Béjaïa depuis Skikda ?"
 description: "Excursion à Béjaïa depuis Skikda : trajet par Jijel, ce qu'il y a à voir, et pourquoi loger à Filfila reste pratique pour organiser la sortie."
 datePublished: "2026-10-09"
-dateModified: "2026-10-09"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -12,13 +12,13 @@ keywords:
   - que voir à béjaïa
   - excursion wilaya de skikda
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Route côtière sinueuse de l'est algérien en direction de Béjaïa, au départ de la wilaya de Skikda"
+heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Vaut-il le coup de visiter Béjaïa depuis Skikda ?"
-    a: "Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel, et la route longe une bonne partie du littoral est-algérien. Pour un séjour basé à Filfila, à 700 m de la mer, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place, plutôt qu'une sortie courte."
+    a: "Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel, et la route longe le littoral à partir de Jijel. Pour un séjour basé à Filfila, à 700 m de la mer, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place, plutôt qu'une sortie courte."
   - q: "Par où passe la route entre Skikda et Béjaïa ?"
-    a: "L'itinéraire classique longe la côte en passant par Jijel, avant de poursuivre vers Béjaïa. C'est un trajet plus long qu'une excursion vers Collo ou le cap Bougaroun, mais le paysage côtier reste l'un des attraits du voyage. Prévoir une journée complète de route aller-retour si l'objectif est de revenir dormir à Filfila le même jour."
+    a: "L'itinéraire classique passe par l'intérieur des terres jusqu'à Jijel, puis longe la côte jusqu'à Béjaïa. C'est un trajet plus long qu'une excursion vers Collo ou le cap Bougaroun, mais le paysage côtier reste l'un des attraits du voyage. Prévoir une journée complète de route aller-retour si l'objectif est de revenir dormir à Filfila le même jour."
   - q: "Que voir à Béjaïa en une journée ?"
     a: "Béjaïa est réputée pour son cadre entre mer et montagne, son vieux port et ses points de vue sur le golfe. Avec une seule journée, mieux vaut se concentrer sur le centre-ville et le front de mer plutôt que de vouloir tout voir, le trajet aller-retour depuis Skikda laissant peu de temps sur place."
   - q: "Faut-il plutôt combiner Béjaïa avec Jijel plutôt que Skikda seul ?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Une destination plus lointaine que les classiques de la wilaya</h3>
 
-<p>Contrairement à Collo ou au cap Bougaroun, qui restent dans le périmètre de la wilaya de Skikda et se prêtent à une demi-journée ou une journée depuis Filfila, Béjaïa appartient à une autre wilaya, plus loin à l'ouest sur la côte. La distance et le temps de route sont nettement supérieurs à ceux d'une excursion classique vers Jijel ou Collo, ce qui change complètement la logistique de la sortie.</p>
+<p>Contrairement à Collo ou au cap Bougaroun, qui restent dans le périmètre de la wilaya de Skikda et se prêtent à une journée depuis Filfila, Béjaïa appartient à une autre wilaya, plus loin à l'ouest sur la côte. La distance et le temps de route sont nettement supérieurs à ceux d'une excursion classique vers Jijel ou Collo, ce qui change complètement la logistique de la sortie.</p>
 
 <h3>Un panorama différent du littoral de Skikda</h3>
 
@@ -47,7 +47,7 @@ faq:
 
 <h2>L'itinéraire depuis Skikda : passer par Jijel</h2>
 
-<p>L'itinéraire le plus logique pour rejoindre <strong>Béjaïa depuis Skikda</strong> longe la côte en passant par Jijel. C'est un trajet plus long qu'une excursion directe vers Collo, et il demande d'anticiper le temps de route dans l'organisation de la journée.</p>
+<p>L'itinéraire le plus logique pour rejoindre <strong>Béjaïa depuis Skikda</strong> passe par l'intérieur des terres jusqu'à Jijel, puis longe la côte. C'est un trajet plus long qu'une excursion directe vers Collo, et il demande d'anticiper le temps de route dans l'organisation de la journée.</p>
 
 <h3>Fractionner le trajet en deux étapes</h3>
 
@@ -135,7 +135,7 @@ faq:
 <p class="p2">Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel. Pour un séjour basé à Filfila, à <strong>700 m de la mer</strong>, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place.</p>
 
 <h3 class="p1">Par où passe la route entre Skikda et Béjaïa ?</h3>
-<p class="p2">L'itinéraire classique longe la côte en passant par <strong>Jijel</strong>, avant de poursuivre vers Béjaïa. Prévoir une journée complète de route aller-retour si l'objectif est de revenir dormir à Filfila le même jour.</p>
+<p class="p2">L'itinéraire classique passe par l'intérieur des terres jusqu'à <strong>Jijel</strong>, puis longe la côte jusqu'à Béjaïa. Prévoir une journée complète de route aller-retour si l'objectif est de revenir dormir à Filfila le même jour.</p>
 
 <h3 class="p1">Que voir à Béjaïa en une journée ?</h3>
 <p class="p2">Le vieux port, le centre-ville et les points de vue sur le golfe. Avec une seule journée, mieux vaut se concentrer sur le <strong>centre-ville et le front de mer</strong> plutôt que de vouloir tout voir.</p>

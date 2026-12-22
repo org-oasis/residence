@@ -1,18 +1,18 @@
 ---
 title: "Skikda With Friends: Which Apartment to Book?"
 description: "A trip with friends to Skikda: the F3 with terrace for up to 8 guests, group activities in Filfila, budget and practical tips for organizing the stay."
-heroAlt: "F3 apartment with private terrace at Résidence Oasis, ideal for a trip with friends in Filfila"
+heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 faq:
   - q: "Which apartment should you book for a trip with friends to Skikda?"
     a: "For a group of friends in Skikda, the F3 with private terrace at Résidence Oasis remains the simplest choice: it accommodates up to 8 people at base capacity, and up to 10 with the two extra guests allowed for a surcharge. A single unit is therefore enough for most groups of friends, without needing to coordinate several separate apartments."
   - q: "How many people can the F3 with terrace accommodate?"
     a: "The F3 with private terrace has a base capacity of 8 people. Up to 2 extra guests can be added for a surcharge per person per night, bringing the maximum capacity to 10 in this same unit, terrace included for meals and shared moments."
   - q: "Do you need to book several apartments for a large group of friends?"
-    a: "It depends on the number of participants. Up to 8 or 10 people, the F3 with terrace is enough on its own. Beyond that, it becomes more comfortable to book an F3 alongside one or more F2 units, with each sub-group keeping its own privacy while sharing the F3's terrace as a common living space for meals and evenings."
+    a: "It depends on the number of participants. Up to 8 or 10 people, the F3 with terrace is enough on its own. Beyond that, it becomes more comfortable to book an F3 alongside one or more F2 units, with each sub-group keeping its own privacy. Bringing everyone together at the F3 for a meal or an evening then needs the owner's prior agreement."
   - q: "What activities can a group of friends do around Filfila?"
     a: "A typical programme combines beach time in Filfila during the day, a boat excursion from Stora to explore the rocky coves, and evenings by the sea once the heat eases. Water sports and a day trip to Collo or Cap Bougaroun round out a multi-day stay with friends nicely."
   - q: "How is payment and booking split among friends?"
-    a: "Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates. The balance is settled on arrival, in dinars or euros, and no deposit is required. The group can designate one person to centralize contact with the team, then split the shares among friends however they choose."
+    a: "Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates. The balance is settled on arrival, in dinars or euros, and no deposit is required. The group can designate one person to centralize contact with the team, then split the shares among friends however they choose."
   - q: "Is there a discount for a multi-day trip with friends?"
     a: "Yes, a 10% discount automatically applies from 7 nights onward, regardless of how many people are staying in the apartment. For a group of friends planning a full week in Skikda, this discount noticeably reduces the cost per person once the budget is split among all participants."
 ---
@@ -51,7 +51,7 @@ faq:
 
 <h2>One F3 or several apartments: how to choose</h2>
 
-<p>Up to 8 or 10 people, a single F3 with terrace is more than enough and remains the simplest option to organize. Beyond that threshold, or if the group brings together several sub-groups of friends who know each other less well, combining the F3 with one or more F2 units becomes a better option: everyone keeps their own privacy for sleeping while sharing the F3's terrace as a common living space for meals and evenings. The guide on <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">booking several apartments for a large group</a> details this setup for groups exceeding a single unit's capacity.</p>
+<p>Up to 8 or 10 people, a single F3 with terrace is more than enough and remains the simplest option to organize. Beyond that threshold, or if the group brings together several sub-groups of friends who know each other less well, combining the F3 with one or more F2 units becomes a better option: everyone keeps their own privacy for sleeping, and the group meets at the beach or in a restaurant. Bringing everyone together at the F3 for a meal or an evening needs the owner's prior agreement. The guide on <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">booking several apartments for a large group</a> details this setup for groups exceeding a single unit's capacity.</p>
 
 <h3>Comparing with a hotel for a group of friends</h3>
 
@@ -65,7 +65,7 @@ faq:
 
 <h2>Booking and splitting the budget among friends</h2>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates. The balance is settled on arrival, in dinars or euros, and no deposit is required, which simplifies the upfront outlay for a group that needs to cover costs collectively. One person from the group can centralize contact with the team via the <a href="/en/contact">contact page and directions</a>, then split the shares among friends as they see fit.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates. The balance is settled on arrival, in dinars or euros, and no deposit is required, which simplifies the upfront outlay for a group that needs to cover costs collectively. One person from the group can centralize contact with the team via the <a href="/en/contact">contact page and directions</a>, then split the shares among friends as they see fit.</p>
 
 <h3>The 7-night discount, an asset for an extended stay</h3>
 
@@ -98,13 +98,13 @@ faq:
 <p class="p2">The F3 has a base capacity of <strong>8 people</strong>. Up to {{EXTRA_PERSON_MAX}} extra guests can be added for a surcharge, bringing the maximum capacity to 10, terrace included for shared moments.</p>
 
 <h3 class="p1">Do you need to book several apartments for a large group of friends?</h3>
-<p class="p2">Up to 8 or 10 people, the F3 is enough on its own. Beyond that, it becomes more comfortable to combine the F3 with one or more F2 units: see the guide on <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">booking several apartments for a large group</a>.</p>
+<p class="p2">Up to 8 or 10 people, the F3 is enough on its own. Beyond that, it becomes more comfortable to combine the F3 with one or more F2 units: see the guide on <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">booking several apartments for a large group</a>. Bringing everyone together at the F3 for a meal or an evening then needs the owner's prior agreement.</p>
 
 <h3 class="p1">What activities can a group of friends do around Filfila?</h3>
 <p class="p2">Beach time in Filfila during the day, a <strong>boat excursion from Stora</strong>, a day trip to Collo or Cap Bougaroun, and evenings by the sea once the heat eases make up a typical programme with friends.</p>
 
 <h3 class="p1">How is payment and booking split among friends?</h3>
-<p class="p2">Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by bank transfer. The balance is settled on arrival, in dinars or euros, with no deposit required.</p>
+<p class="p2">Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer. The balance is settled on arrival, in dinars or euros, with no deposit required.</p>
 
 <h3 class="p1">Is there a discount for a multi-day trip with friends?</h3>
 <p class="p2">Yes, a <strong>10% discount applies from 7 nights onward</strong>, regardless of how many people are staying in the apartment, which lowers the cost per person once the budget is shared.</p>

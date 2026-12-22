@@ -2,7 +2,7 @@
 title: "Que mettre dans sa valise pour un séjour à Skikda ?"
 description: "Valise pour Skikda : vêtements par saison, adaptateur électrique, matériel de plage, documents et équipements déjà fournis à la Résidence Oasis."
 datePublished: "2026-09-14"
-dateModified: "2026-09-14"
+dateModified: "2026-12-22"
 cluster: "équipements"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - vêtements été skikda
   - checklist vacances filfila
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Valise et accessoires de plage prêts pour un départ vers la Résidence Oasis à Filfila, Skikda"
+heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que mettre dans sa valise pour un séjour à Skikda ?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>La valise été : juin à septembre</h3>
 
-<p>Pour un séjour entre juin et septembre, période où l'eau atteint environ <strong>26 °C en plein mois d'août</strong>, des vêtements légers en matières respirantes (coton, lin) suffisent très largement. Plusieurs maillots de bain permettent d'alterner pendant que l'autre sèche, une nécessité pratique pour qui prévoit une baignade quotidienne. Une paire de sandales de plage et une paire de chaussures fermées plus légères pour les sorties en ville ou en forêt de Filfila complètent l'essentiel.</p>
+<p>Pour un séjour entre juin et septembre, période où l'eau atteint environ <strong>26 °C en plein mois d'août</strong>, des vêtements légers en matières respirantes (coton, lin) suffisent très largement. Plusieurs maillots de bain permettent d'alterner pendant que l'autre sèche, une nécessité pratique pour qui prévoit une baignade quotidienne. Une paire de sandales de plage et une paire de chaussures fermées plus légères pour les sorties en ville complètent l'essentiel.</p>
 
 <h3>La valise hors saison : octobre à mai</h3>
 
@@ -51,7 +51,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Juin - septembre</td><td>Vêtements légers, maillots de bain</td><td>Sandales, chapeau, crème solaire</td></tr>
-    <tr><td>Octobre - novembre</td><td>Vêtements légers + une veste légère</td><td>Chaussures fermées, maillot pour l'après-midi</td></tr>
+    <tr><td>Octobre - novembre</td><td>Vêtements légers + une veste légère</td><td>Chaussures fermées, coupe-vent pour la plage</td></tr>
     <tr><td>Décembre - février</td><td>Pulls, veste imperméable</td><td>Chaussures fermées, parapluie compact</td></tr>
     <tr><td>Mars - mai</td><td>Vêtements superposables</td><td>Veste légère, chaussures de marche</td></tr>
   </tbody>

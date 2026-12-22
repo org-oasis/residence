@@ -12,7 +12,7 @@ keywords:
   - snorkeling skikda
   - excursion plongée filfila
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Côte rocheuse de Skikda propice à la plongée et au snorkeling près de Stora"
+heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire de la plongée à Skikda ?"

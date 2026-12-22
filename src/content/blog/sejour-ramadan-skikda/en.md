@@ -12,11 +12,11 @@ keywords:
   - ramadan stay filfila
   - ramadan holiday algeria
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Street and building facades in Skikda at dusk, setting for a Ramadan stay"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you visit Skikda and swim during Ramadan?"
-    a: "Yes, nothing prevents swimming during Ramadan, even for people who are fasting: seawater doesn't break the fast as long as it isn't swallowed. Skikda's swimming season runs from June to November; if Ramadan falls within that window in a given year, Filfila's beaches remain open as usual. Many families simply shift their swim time to the morning or late afternoon, away from the hottest hours."
+    a: "Yes, nothing prevents swimming during Ramadan, even for people who are fasting: seawater doesn't break the fast as long as it isn't swallowed. In Skikda the water is pleasant from June to November; if Ramadan falls within that window in a given year, Filfila's beaches remain accessible. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Many families simply shift their swim time to the morning or late afternoon, away from the hottest hours."
   - q: "Are restaurants open during the day in Skikda during Ramadan?"
     a: "Most restaurants and cafés adjust their hours: many close during the day and reopen in the late afternoon for the iftar service, the meal that breaks the fast at sunset. A few traveler-oriented and tourist-area establishments keep a light daytime service running. The simplest approach is to check on site or by phone before heading out, since hours vary from one place to another."
   - q: "Where can you have iftar in Skikda or Filfila?"
@@ -110,7 +110,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you visit Skikda and swim during Ramadan?</h3>
-<p class="p2">Yes, nothing prevents <strong>swimming during Ramadan</strong>, even for people who are fasting: seawater doesn't break the fast as long as it isn't swallowed. The swimming season runs from June to November; if Ramadan falls within that window, Filfila's beaches remain open as usual.</p>
+<p class="p2">Yes, nothing prevents <strong>swimming during Ramadan</strong>, even for people who are fasting: seawater doesn't break the fast as long as it isn't swallowed. The water is pleasant from June to November; if Ramadan falls within that window, Filfila's beaches remain accessible. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">Are restaurants open during the day in Skikda during Ramadan?</h3>
 <p class="p2">Most restaurants and cafés <strong>adjust their hours</strong>: many close during the day and reopen in the late afternoon for the iftar service. The simplest approach is to check locally before heading out, since hours vary from one place to another.</p>

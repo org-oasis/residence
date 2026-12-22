@@ -2,7 +2,7 @@
 title: "La plage de Stora vaut-elle le détour ? Guide 2026"
 description: "Plage de Stora à Skikda : ambiance de port, excursions en bateau, accès depuis Filfila et comparatif avec les autres plages de la wilaya en 2026."
 datePublished: "2026-07-25"
-dateModified: "2026-07-25"
+dateModified: "2026-12-22"
 cluster: "plages"
 funnel: "TOFU"
 keywords:
@@ -12,11 +12,11 @@ keywords:
   - port stora skikda
   - que faire à stora
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Le port de pêche et la plage de Stora à Skikda, bateaux colorés et côte rocheuse"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "La plage de Stora vaut-elle le détour depuis Filfila ?"
-    a: "Oui, pour une ambiance différente des plages de sable classiques. Stora combine un port de pêche actif, une plage plus modeste et surtout le point de départ des excursions en bateau vers les criques rocheuses. Comptez environ 20 minutes en voiture depuis Filfila, ce qui en fait une sortie facile à intégrer sur une demi-journée."
+    a: "Oui, pour une ambiance différente des plages de sable classiques. Stora combine un port de pêche actif, une plage plus modeste et surtout le point de départ des excursions en bateau vers les criques rocheuses. Comptez environ 30 minutes en voiture depuis Filfila, ce qui en fait une sortie facile à intégrer sur une demi-journée."
   - q: "Quelle est la particularité de la plage de Stora ?"
     a: "Contrairement à Larbi Ben M'hidi ou la Grande Plage, Stora associe la baignade à la vie d'un port de pêche actif. L'ambiance y est plus animée, avec des bateaux colorés, des restaurants de poisson frais à proximité immédiate, et un accès direct aux excursions en mer vers les grottes et criques du littoral rocheux."
   - q: "Peut-on faire une excursion en bateau depuis Stora ?"
@@ -35,11 +35,11 @@ faq:
 
 <h2>Qu'est-ce qui rend Stora différente des autres plages de Skikda</h2>
 
-<p>Contrairement à Filfila ou à la Grande Plage, dont l'intérêt principal reste la baignade, <strong>Stora</strong> tire sa réputation de son port de pêche actif. Les bateaux colorés amarrés le long des quais, l'activité des pêcheurs le matin et les restaurants de poisson frais donnent à Stora une identité à part sur le littoral de la wilaya.</p>
+<p>Contrairement à Filfila ou à la Grande Plage, dont l'intérêt principal reste la baignade, <strong>Stora</strong> tire sa réputation de son port de pêche actif. Les bateaux colorés amarrés le long des quais, l'activité des pêcheurs et les restaurants de poisson frais donnent à Stora une identité à part sur le littoral de la wilaya.</p>
 
 <h3>Un port de pêche encore en activité</h3>
 
-<p>Le port de Stora reste un port de pêche fonctionnel, pas seulement un décor touristique. Les bateaux rentrent avec leurs prises en fin de matinée et en début d'après-midi, ce qui anime naturellement le front de mer et alimente directement les restaurants alentour en poisson frais du jour.</p>
+<p>Le port de Stora reste un port de pêche fonctionnel, pas seulement un décor touristique. Le retour des bateaux anime le front de mer et alimente les restaurants alentour en poisson frais. L'heure dépend de la mer et de la saison : demandez-la au port.</p>
 
 <h3>Une plage plus modeste mais authentique</h3>
 
@@ -68,7 +68,7 @@ faq:
     <tr><td>Taille de la plage</td><td>Modeste</td><td>Étendue</td></tr>
     <tr><td>Activité phare</td><td>Excursion en bateau</td><td>Baignade au quotidien</td></tr>
     <tr><td>Restaurants</td><td>Poisson frais réputé</td><td>Variés, plus dispersés</td></tr>
-    <tr><td>Distance depuis Filfila</td><td>~20 minutes en voiture</td><td>À pied ou quelques minutes</td></tr>
+    <tr><td>Distance depuis Filfila</td><td>~30 minutes en voiture</td><td>À pied ou quelques minutes</td></tr>
     <tr><td>Idéal pour</td><td>Sortie d'une demi-journée</td><td>Séjour balnéaire principal</td></tr>
   </tbody>
 </table>
@@ -92,7 +92,7 @@ faq:
 <ul>
   <li>Venir à Stora en pensant y passer toute la journée à bronzer : la plage reste modeste, mieux vaut prévoir l'excursion en bateau ou la visite du port comme activité principale</li>
   <li>Réserver une excursion en bateau sans vérifier les conditions de mer du jour, surtout hors haute saison</li>
-  <li>Arriver tard en fin de matinée pour observer les bateaux de pêche : l'animation est plus forte tôt le matin</li>
+  <li>Venir voir rentrer les bateaux de pêche sans avoir demandé l'heure au port : elle dépend de la mer et de la saison</li>
   <li>Négliger de réserver une table dans les restaurants les plus réputés en pleine saison estivale</li>
   <li>Sous-estimer le temps de trajet aller-retour si Stora est combinée avec une autre visite le même jour</li>
 </ul>
@@ -103,7 +103,7 @@ faq:
 
 <h2>Où manger à Stora</h2>
 
-<p>Les restaurants de Stora comptent parmi les meilleures adresses de la wilaya pour le poisson frais, servi à quelques mètres des bateaux de pêche qui l'ont débarqué le matin même. C'est une étape recommandée que l'excursion en bateau soit au programme ou non, notamment pour un déjeuner en milieu de journée après une baignade.</p>
+<p>Les restaurants de Stora comptent parmi les meilleures adresses de la wilaya pour le poisson frais, servi à quelques mètres des bateaux de pêche. C'est une étape recommandée que l'excursion en bateau soit au programme ou non, notamment pour un déjeuner en milieu de journée après une baignade.</p>
 
 <h2>Où loger pour profiter de Stora et des plages de Filfila</h2>
 
@@ -120,7 +120,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">La plage de Stora vaut-elle le détour depuis Filfila ?</h3>
-<p class="p2">Oui, pour une ambiance différente. <strong>Stora</strong> combine un port de pêche actif, une plage plus modeste et le point de départ des excursions en bateau. Comptez environ 20 minutes en voiture depuis Filfila.</p>
+<p class="p2">Oui, pour une ambiance différente. <strong>Stora</strong> combine un port de pêche actif, une plage plus modeste et le point de départ des excursions en bateau. Comptez environ 30 minutes en voiture depuis Filfila.</p>
 
 <h3 class="p1">Quelle est la particularité de la plage de Stora ?</h3>
 <p class="p2">Contrairement à Larbi Ben M'hidi ou la Grande Plage, Stora associe la baignade à la vie d'un <strong>port de pêche actif</strong>, avec des bateaux colorés, des restaurants de poisson frais et un accès direct aux excursions en mer.</p>
@@ -129,7 +129,7 @@ faq:
 <p class="p2">Oui, Stora est le point de départ privilégié pour les <strong>excursions en bateau</strong> le long de la côte rocheuse de la wilaya. Ces sorties révèlent des criques et grottes marines inaccessibles à pied.</p>
 
 <h3 class="p1">Comment se rendre à Stora depuis Filfila ?</h3>
-<p class="p2">Stora se rejoint en voiture ou en taxi en <strong>environ 20 minutes</strong> depuis le quartier Jeanne d'Arc à Filfila. Une location de voiture pour la journée reste pratique pour combiner plusieurs sites.</p>
+<p class="p2">Stora se rejoint en voiture ou en taxi en <strong>environ 30 minutes</strong> depuis le quartier Jeanne d'Arc à Filfila. Une location de voiture pour la journée reste pratique pour combiner plusieurs sites.</p>
 
 <h3 class="p1">Y a-t-il des restaurants à Stora ?</h3>
 <p class="p2">Oui, le port de Stora est réputé pour ses <strong>restaurants de poisson frais</strong>, servis à quelques mètres des bateaux de pêche. C'est l'une des meilleures adresses de la wilaya pour un déjeuner de fruits de mer.</p>

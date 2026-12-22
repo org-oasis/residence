@@ -2,7 +2,7 @@
 title: "Y a-t-il des cafés en bord de mer à Skikda ?"
 description: "Cafés en bord de mer à Skikda : adresses à Filfila et Stora, ce qu'on y sert, horaires habituels et conseils pour une pause face à la Méditerranée."
 datePublished: "2026-08-14"
-dateModified: "2026-08-14"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - café algérois skikda
   - où boire un café à skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Café en terrasse avec vue sur la mer à Skikda, quartier Jeanne d'Arc"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des cafés en bord de mer à Skikda ?"
@@ -71,7 +71,7 @@ faq:
 
 <h2>Quand profiter d'un café face à la mer</h2>
 
-<p>Le choix du moment change beaucoup l'expérience. Tôt le matin, la lumière est douce et les terrasses encore calmes, ce qui convient bien à une pause tranquille avant la plage. En fin d'après-midi, l'ambiance devient plus animée, en particulier à Stora où le retour des bateaux de pêche anime le front de mer.</p>
+<p>Le choix du moment change beaucoup l'expérience. Tôt le matin, la lumière est douce et les terrasses encore calmes, ce qui convient bien à une pause tranquille avant la plage. En fin d'après-midi, l'ambiance devient plus animée, en particulier sur le front de mer de Stora. L'heure du retour des bateaux de pêche dépend de la mer et de la saison : demandez-la au port.</p>
 
 <h3>Haute saison contre reste de l'année</h3>
 
@@ -126,7 +126,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Y a-t-il des cafés en bord de mer à Skikda ?</h3>
-<p class="p2">Oui, surtout autour de <strong>Filfila et du port de Stora</strong>, à environ 20 minutes de route l'un de l'autre. L'offre reste concentrée sur ces deux pôles balnéaires plutôt que dispersée sur toute la côte.</p>
+<p class="p2">Oui, surtout autour de <strong>Filfila et du port de Stora</strong>, à environ 30 minutes de route l'un de l'autre. L'offre reste concentrée sur ces deux pôles balnéaires plutôt que dispersée sur toute la côte.</p>
 
 <h3 class="p1">Que sert-on typiquement dans ces cafés ?</h3>
 <p class="p2">Le <strong>café algérois et le thé à la menthe</strong> dominent la carte, accompagnés de jus de fruits frais en été et de quelques <a href="/fr/blog/desserts-traditionnels-skikda">pâtisseries orientales</a>.</p>

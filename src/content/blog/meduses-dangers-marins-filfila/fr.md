@@ -2,7 +2,7 @@
 title: "Méduses et dangers marins à Filfila : le vrai risque"
 description: "Méduses, oursins et courants à Filfila : fréquence réelle, gestes en cas de piqûre et précautions simples pour une baignade sans mauvaise surprise."
 datePublished: "2026-09-27"
-dateModified: "2026-09-27"
+dateModified: "2026-12-22"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - piqûre méduse que faire
   - baignade sécurisée filfila
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Eau claire et rochers côtiers typiques de la zone de baignade de Filfila près de Skikda"
+heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Y a-t-il des méduses à Filfila ?"
@@ -97,7 +97,7 @@ faq:
 <p>Aucune de ces précautions ne demande d'équipement particulier ni de préparation complexe ; elles relèvent surtout du bon sens et d'une vigilance raisonnable, sans transformer la baignade en source d'inquiétude permanente.</p>
 
 <ul>
-  <li>Privilégier les plages surveillées pendant la saison de baignade, de juin à novembre</li>
+  <li>Choisir une plage surveillée, aux heures des postes de secours (en 2023, du 17 juin au 30 septembre, de 9 h à 19 h)</li>
   <li>Observer l'eau quelques instants avant d'entrer, surtout en fin d'été</li>
   <li>Prévoir des chaussures d'eau légères pour les sorties sur les secteurs rocheux</li>
   <li>Garder du vinaigre ou une trousse de premiers secours basique dans le sac de plage</li>

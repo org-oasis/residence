@@ -1,7 +1,7 @@
 ---
 title: "How Does Check-In Work at an Apartment in Filfila?"
 description: "Arrival at Oasis Residence in Filfila: WhatsApp booking, CCP deposit, 24/7 reception, no deposit, free parking. The full check-in process explained."
-heroAlt: "Welcome and key handover on arrival at an apartment of Oasis Residence in Filfila, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "How does check-in work at an apartment of Oasis Residence?"
     a: "It starts with a WhatsApp exchange before the stay to choose the apartment and dates. A one-night deposit, paid by CCP transfer, confirms the booking. On the day, the team welcomes guests at the Filfila residence, hands over the keys, does a quick walk-through of the amenities and collects the balance, in dinars or euros. No deposit is asked for at any stage."
@@ -14,7 +14,7 @@ faq:
   - q: "Is the stay balance paid in euros or dinars?"
     a: "Both are accepted. The balance, meaning the total stay amount minus the deposit already paid, is settled on arrival in Algerian dinars (DZD) or euros (EUR), whichever suits the guest. This flexibility is useful for diaspora families who arrive with part of their budget already in euros."
   - q: "Is parking available on arrival?"
-    a: "Yes, the residence has free parking, available from arrival with no booking or extra charge. This is a practical point for travellers renting a car at Constantine or Annaba airport and driving straight to Filfila, or for those who go on to explore the Skikda wilaya by car."
+    a: "Yes, there is free street parking right in front of the residence, with no guard and no fence, available from arrival with no booking or extra charge. This is a practical point for travellers renting a car at Constantine or Annaba airport and driving straight to Filfila, or for those who go on to explore the Skikda wilaya by car."
 ---
 
 <p>Arrival at an apartment of <strong>Oasis Residence</strong> is set up before departure, over WhatsApp: a one-night deposit confirms the booking, the balance is settled on-site in dinars or euros, and reception stays available 24/7, 700 m from the sea, with no deposit ever asked for during the stay.</p>
@@ -50,11 +50,11 @@ faq:
 
 <h2>Arrival day in Filfila</h2>
 
-<p>On the day, it is enough to notify the team of the estimated arrival time, especially after a flight landing at Constantine airport (Mohamed Boudiaf) or Annaba airport (Rabah Bitat), the two airports closest to Skikda, located respectively about 100 km and 110 km from the residence. Expect a drive of a bit over an hour from either one, depending on traffic and route.</p>
+<p>On the day, it is enough to notify the team of the estimated arrival time, especially after a flight landing at Constantine airport (Mohamed Boudiaf) or Annaba airport (Rabah Bitat), the two airports closest to Skikda, each located about 100 km from the residence. Expect a drive of about 1 hour 30 minutes from either one, depending on traffic and route.</p>
 
 <h3>Access to the residence and parking</h3>
 
-<p>Oasis Residence is located in the Jeanne d'Arc neighborhood of Filfila, 700 m from the sea. <strong>Free parking</strong> is available from arrival, with no booking or extra charge, which makes things much easier for travellers arriving by rental car from either airport.</p>
+<p>Oasis Residence is located in the Jeanne d'Arc neighborhood of Filfila, 700 m from the sea. <strong>Free street parking</strong> is right in front, with no guard and no fence. It is available from arrival, with no booking or extra charge, which makes things much easier for travellers arriving by rental car from either airport.</p>
 
 <h3>Welcome, key handover and walk-through</h3>
 
@@ -107,7 +107,7 @@ faq:
     <tr><td>Deposit</td><td>Often required</td><td>None</td></tr>
     <tr><td>Reception hours</td><td>Often limited</td><td>24/7</td></tr>
     <tr><td>Balance payment</td><td>Usually dinars only</td><td>DZD or EUR</td></tr>
-    <tr><td>Parking</td><td>Rarely included</td><td>Free and secure</td></tr>
+    <tr><td>Parking</td><td>Rarely included</td><td>Free, on the street in front, no guard</td></tr>
   </tbody>
 </table>
 
@@ -133,7 +133,7 @@ faq:
 
 <h2>What to do once settled in</h2>
 
-<p>Once the keys are in hand, Larbi Ben M'hidi beach (formerly Jeanne d'Arc) is reached on foot from the residence, just 700 m away. For the first days, a look at the <a href="/en/blog/parking-residence-filfila">residence parking in Filfila</a> makes parking the rental car worry-free, and the <a href="/en/blog/numeros-urgence-skikda">useful phone numbers to know in Skikda</a> are worth saving on arrival, more as a precaution than a necessity.</p>
+<p>Once the keys are in hand, Larbi Ben M'hidi beach (formerly Jeanne d'Arc) is reached on foot from the residence, just 700 m away. For the first days, the article on <a href="/en/blog/parking-residence-filfila">residence parking in Filfila</a> explains where to park the rental car, and the <a href="/en/blog/numeros-urgence-skikda">useful phone numbers to know in Skikda</a> are worth saving on arrival, more as a precaution than a necessity.</p>
 
 <h2>Conclusion</h2>
 
@@ -157,4 +157,4 @@ faq:
 <p class="p2">Both are accepted. The <strong>balance</strong> is settled on arrival in Algerian dinars (DZD) or euros (EUR), whichever suits the guest.</p>
 
 <h3 class="p1">Is parking available on arrival?</h3>
-<p class="p2">Yes, the residence has <strong>free parking</strong>, available from arrival with no booking or extra charge. See details of the <a href="/en/blog/parking-residence-filfila">residence parking in Filfila</a>.</p>
+<p class="p2">Yes, there is <strong>free street parking</strong> right in front of the residence, with no guard and no fence, available from arrival with no booking or extra charge. See details of the <a href="/en/blog/parking-residence-filfila">residence parking in Filfila</a>.</p>

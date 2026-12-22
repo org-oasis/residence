@@ -1,23 +1,23 @@
 ---
 title: "When Is the Bathing Season in Skikda? 2026 Guide"
 description: "Bathing season in Skikda: ideal period, water temperature month by month, beach crowds and tips for picking the best dates in 2026."
-heroAlt: "Turquoise sea and fine sand beach in Skikda during peak bathing season"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "When is the bathing season in Skikda?"
-    a: "The bathing season in Skikda runs from June to November, a wide window compared with other Mediterranean regions. July and August remain the hottest and busiest months, while June, September and October offer sea that is still pleasant with far fewer people on the sand."
+    a: "The bathing season in Skikda runs from June to November, a wide window compared with other Mediterranean regions. July and August remain the hottest and busiest months, while June, September and October offer sea that is still pleasant with far fewer people on the sand. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021."
   - q: "What is the water temperature in Skikda in summer?"
     a: "The water peaks around 26 °C in August, after a gradual rise since June. July is also very pleasant, with water close to 25 °C. These temperatures allow for long swimming sessions without feeling cold, even late in the day."
   - q: "Can you swim in Skikda in June?"
     a: "Yes, June marks the true start of the bathing season. The water, still warming up, remains a little cooler than in high summer but is entirely swimmable for most bathers. It is also one of the least crowded months of the season."
   - q: "Is swimming still possible in October in Skikda?"
-    a: "Yes, with water that stays warm thanks to the sea's thermal inertia built up over summer. The number of swimmers drops sharply compared with September, but sunny October days still allow for pleasant sessions, especially in the early afternoon."
+    a: "Yes, but without supervision. The water stays mild thanks to the heat the sea stores over summer, and the number of swimmers drops sharply compared with September. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021."
   - q: "What is the best time to avoid crowds while still enjoying pleasant water?"
     a: "June and the second half of September offer the best balance between comfortable water temperature and reduced crowds on the beaches. The first half of September still feels close to summer, with very warm water and less crowded beaches than late July."
   - q: "Are there months to avoid for swimming in Skikda?"
     a: "From December to May, the water generally stays too cool for comfortable swimming for most visitors, even if a few cold-water enthusiasts venture in off-season. This period nonetheless remains pleasant for coastal walks and discovering the coastline without the constraint of swimming."
 ---
 
-<p>The <strong>bathing season in Skikda</strong> runs from June to November, six months during which the Mediterranean Sea stays swimmable along the whole wilaya coastline, from Filfila to Stora and on to Collo. This window, wider than in many Mediterranean regions further north, is explained by a mild climate that extends the water's warmth well beyond the summer peak.</p>
+<p>The <strong>bathing season in Skikda</strong> runs from June to November as far as water temperature goes. Supervision covers only the summer and the authorised beaches: in 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm. This window, wider than in many Mediterranean regions further north, is explained by a mild climate that extends the water's warmth well beyond the summer peak.</p>
 
 <p>To plan a stay in Filfila, knowing precisely how water temperature evolves month by month and the expected crowd levels helps balance several sometimes conflicting goals: enjoying warm water, avoiding crowds, or combining both at the best time of year. This article details the full seasonality of swimming in Skikda, observed temperatures month by month, beach crowds by period, and practical recommendations for choosing travel dates.</p>
 
@@ -39,7 +39,7 @@ faq:
 
 <h3>October and November: the end of the season</h3>
 
-<p>From October to November, swimming remains possible thanks to the sea's thermal inertia, which retains part of the heat built up over summer. The number of swimmers drops sharply, but sunny days still allow for pleasant sessions, especially in the early afternoon when the air reaches its highest temperature.</p>
+<p>From October to November, the water stays fairly mild thanks to the sea's thermal inertia, which retains part of the heat built up over summer. The number of swimmers drops sharply and the beach is no longer supervised. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h2>Water temperature in Skikda: the full grid</h2>
 
@@ -53,8 +53,8 @@ faq:
     <tr><td>August</td><td>Peak, about 26 °C</td><td>Peak</td></tr>
     <tr><td>1st half of September</td><td>Still very warm</td><td>High</td></tr>
     <tr><td>2nd half of September</td><td>Warm, slightly dropping</td><td>Moderate</td></tr>
-    <tr><td>October</td><td>Mild</td><td>Low</td></tr>
-    <tr><td>November</td><td>Cool but swimmable</td><td>Very low</td></tr>
+    <tr><td>October</td><td>Mild, not supervised</td><td>Low</td></tr>
+    <tr><td>November</td><td>Cool, not supervised</td><td>Very low</td></tr>
     <tr><td>December to May</td><td>Too cool for most</td><td>Off bathing season</td></tr>
   </tbody>
 </table>
@@ -81,7 +81,7 @@ faq:
 
 <h2>Skikda compared with other Mediterranean regions</h2>
 
-<p>The length of the <strong>bathing season in Skikda</strong> often surprises travellers used to the coasts of southern France or northern Italy, where the comfortable window is usually limited to June-September. Along the Algerian coast, a milder climate and a sea that retains its autumn warmth better allow the season to extend two extra months, up to late November for the less cold-sensitive swimmers.</p>
+<p>The length of the <strong>bathing season in Skikda</strong> often surprises travellers used to the coasts of southern France or northern Italy, where the comfortable window is usually limited to June-September. Along the Algerian coast, a milder climate and a sea that retains its autumn warmth better keep the water mild for two extra months, into November, but without supervision. No rescue post is open at that time: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3>A climate that favours off-peak stays</h3>
 
@@ -97,7 +97,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance paid on arrival in dinars or euros, with no deposit required. A 10 % discount automatically applies from 7 nights, a notable advantage for an extended stay at the height of the bathing season. The <a href="/en/contact">contact page and directions</a> makes it possible to get a precise quote for the intended dates.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no deposit required. A 10 % discount automatically applies from 7 nights, a notable advantage for an extended stay at the height of the bathing season. The <a href="/en/contact">contact page and directions</a> makes it possible to get a precise quote for the intended dates.</p>
 
 <h2>Common mistakes to avoid by season</h2>
 
@@ -106,17 +106,17 @@ faq:
   <li>Skipping sunscreen in June or October, when the habit is less automatic than in high summer</li>
   <li>Underestimating the crowds of the first half of September, still close to August's</li>
   <li>Avoiding September out of fear of cold water, when the sea stays very warm until mid-month</li>
-  <li>Swimming outside the warmest hours in October-November without checking the day's weather</li>
+  <li>Swimming alone or in a rough sea in October-November, when no rescue post is open</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>The <strong>bathing season in Skikda</strong> spans six months, from June to November, with a temperature peak around 26 °C in August and crowds that vary strongly by period. July-August suit those seeking maximum warmth, while June and September offer a remarkable balance between pleasant water and quiet on the sand. Staying in Filfila, 700 m from the sea, allows full enjoyment of this window whatever period is chosen. For a preview of the setting, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each beach and each period in more depth.</p>
+<p>The <strong>bathing season in Skikda</strong> spans six months, from June to November, with a temperature peak around 26 °C in August and crowds that vary strongly by period. July-August suit those seeking maximum warmth, while June and September offer a remarkable balance between pleasant water and quiet on the sand. Staying in Filfila, 700 m from the sea, puts the beach within walking distance, bearing in mind that the rescue posts close at the end of September. For a preview of the setting, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each beach and each period in more depth.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">When is the bathing season in Skikda?</h3>
-<p class="p2">The bathing season in Skikda runs from <strong>June to November</strong>. July and August remain the hottest and busiest months, while June, September and October offer sea that is still pleasant with far fewer people.</p>
+<p class="p2">The bathing season in Skikda runs from <strong>June to November</strong>. July and August remain the hottest and busiest months, while June, September and October offer sea that is still pleasant with far fewer people. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">What is the water temperature in Skikda in summer?</h3>
 <p class="p2">The water peaks around <strong>26 °C in August</strong>, after a gradual rise since June. July is also very pleasant, with water close to 25 °C.</p>
@@ -125,7 +125,7 @@ faq:
 <p class="p2">Yes, June marks the <strong>true start of the bathing season</strong>. The water remains a little cooler than in high summer but entirely swimmable, with beaches noticeably less crowded than in July-August.</p>
 
 <h3 class="p1">Is swimming still possible in October in Skikda?</h3>
-<p class="p2">Yes, the water stays <strong>warm</strong> thanks to the sea's thermal inertia. The number of swimmers drops sharply, but sunny days still allow for pleasant sessions in the early afternoon.</p>
+<p class="p2">Yes, but without supervision. The water stays <strong>mild</strong> thanks to the sea's thermal inertia, and the number of swimmers drops sharply. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">What is the best time to avoid crowds while still enjoying pleasant water?</h3>
 <p class="p2"><strong>June and the second half of September</strong> offer the best balance between comfortable temperature and reduced crowds. See <a href="/en/apartments">available studios and F2/F3 units</a> for these periods.</p>

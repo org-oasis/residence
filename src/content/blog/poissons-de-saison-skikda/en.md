@@ -1,14 +1,14 @@
 ---
 title: "Which Fish Are in Season in Skikda by Month?"
 description: "Sardine, bream, grouper, octopus: what local fishing brings to Skikda by season, where to find it fresh, and where to eat it in Filfila and Stora."
-heroAlt: "Colourful fishing boats at Stora harbour, Skikda wilaya, the landing point for local fish"
+heroAlt: "Sandy beach with parasols and blue sea seen from the air, Skikda province"
 faq:
   - q: "Which fish are in season in Skikda in summer?"
     a: "Summer, from June to September, is the peak season for sardines and small blue fish (anchovy, bogue) along the Skikda coast, generally the most affordable period for eating fish. Grouper and red mullet remain available but in more irregular quantities, depending on the boats going out from Stora harbour."
   - q: "Is fresh fish available year-round in Skikda?"
     a: "Yes, the Stora fishing harbour stays active year-round, but the species available vary with the season and sea conditions. Autumn and spring generally bring more bream, octopus and squid, while winter remains suited to bottom-dwelling fish whenever the sea allows."
   - q: "Where can you buy fresh fish in Skikda?"
-    a: "Stora harbour, about 30 minutes by road from Filfila, remains the reference point for buying or eating fish landed the same day. Markets in Skikda and Filfila also sell fresh fish, with a selection that depends directly on what the boats brought in the day before or that morning."
+    a: "Stora harbour, about 30 minutes by road from Filfila, remains the reference point for buying or eating fish landed the same day. Central Skikda, about 25 minutes by road, is the other option, with a selection that depends on what came in. Filfila has no market, only neighbourhood shops."
   - q: "Does the price of fish vary with the season?"
     a: "Yes, significantly. Sardines and other blue fish stay noticeably more affordable year-round than grouper, bream or seafood, whose price climbs when fishing becomes scarcer, particularly during strong winds that limit boats going out to sea."
   - q: "Can fish bought fresh be cooked in the apartment?"
@@ -23,7 +23,7 @@ faq:
 
 <h2>How local fishing works in Skikda</h2>
 
-<p>The Skikda wilaya stretches along a Mediterranean coastline where artisanal fishing remains a daily activity, largely centred on <strong>Stora harbour</strong>. The colourful boats land their catch in the late morning and early afternoon, directly supplying the restaurants and stalls at the harbour.</p>
+<p>The Skikda wilaya stretches along a Mediterranean coastline where artisanal fishing remains a daily activity, largely centred on <strong>Stora harbour</strong>. The colourful boats land their catch there, directly supplying the restaurants and stalls at the harbour. The time they return changes with the weather and the season: it is best to ask on the quay the day before.</p>
 
 <h3>Fishing that depends on sea weather</h3>
 
@@ -31,7 +31,7 @@ faq:
 
 <h3>Stora, the reference point for the day's catch</h3>
 
-<p>For fish genuinely landed that same morning rather than stored for several days, the <a href="/en/blog/poisson-frais-stora">guide to fresh fish in Stora</a> details the harbour's addresses and the best way to get there from Filfila.</p>
+<p>For fish genuinely landed that same day rather than stored for several days, the <a href="/en/blog/poisson-frais-stora">guide to fresh fish in Stora</a> details the harbour's addresses and the best way to get there from Filfila.</p>
 
 <h2>An indicative calendar of species by season</h2>
 
@@ -61,17 +61,17 @@ faq:
 
 <p>Octopus and squid regularly round out the offering at harbour restaurants, with a stronger presence in late summer and autumn. Shrimp, rarer, shows up more in spring depending on the boats' outings.</p>
 
-<h2>Where to find fresh fish in Skikda and Filfila</h2>
+<h2>Where to find fresh fish in Skikda and Stora</h2>
 
 <p>Several options allow travelers staying in Filfila to get fresh fish, whether they want to enjoy it at a restaurant or cook it themselves in the apartment.</p>
 
 <h3>Stora harbour for the day's catch</h3>
 
-<p>Stora harbour remains the reference point for buying or eating fish landed that same morning, about 20 minutes by road from Filfila. Restaurants set up just metres from the boats refresh their menu according to what came in, guaranteeing a freshness that's hard to match elsewhere in the wilaya.</p>
+<p>Stora harbour remains the reference point for buying or eating fish landed that same day, about 30 minutes by road from Filfila. Restaurants set up just metres from the boats refresh their menu according to what came in, guaranteeing a freshness that's hard to match elsewhere in the wilaya.</p>
 
-<h3>The markets of Filfila and Skikda</h3>
+<h3>Central Skikda</h3>
 
-<p>For cooking it yourself, the <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a> also sells fresh fish alongside seasonal fruit and vegetables. The selection depends directly on what the boats brought in the previous evening or that same morning, which makes every visit slightly different.</p>
+<p>For cooking it yourself, central Skikda, about 20 km and 25 minutes by road, is the other option, alongside the market's seasonal fruit and vegetables. The selection depends on what came in, which makes every visit slightly different. Filfila has no market: its <a href="/en/blog/marche-filfila-produits-frais">neighbourhood shops</a> are for everyday groceries, not fresh fish.</p>
 
 <h3>Cooking fish in the apartment</h3>
 
@@ -99,7 +99,7 @@ faq:
 
 <h3>Booking and practical arrangements</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no security deposit required. A 10% discount applies from 7 nights, making it easier to plan a stay combining several beach days with a few seafood outings without straining the overall budget.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no security deposit required. A 10% discount applies from 7 nights, making it easier to plan a stay combining several beach days with a few seafood outings without straining the overall budget.</p>
 
 <h2>Common mistakes to avoid</h2>
 
@@ -113,7 +113,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Seasonal fish in Skikda</strong> follows an indicative calendar rather than a strict rule: sardines and blue fish dominate summer, bream and octopus take over in the shoulder seasons, and bottom-dwelling fish return in winter whenever sea weather allows. Stora harbour remains the reference for finding genuinely fresh fish, complemented by the Filfila market for cooking it yourself in the apartment. To plan a stay combining the beach with local seafood, <a href="/en/apartments">all the residence's accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> cover every practical aspect of the stay.</p>
+<p><strong>Seasonal fish in Skikda</strong> follows an indicative calendar rather than a strict rule: sardines and blue fish dominate summer, bream and octopus take over in the shoulder seasons, and bottom-dwelling fish return in winter whenever sea weather allows. Stora harbour remains the reference for finding genuinely fresh fish, which you can also cook yourself in the apartment. To plan a stay combining the beach with local seafood, <a href="/en/apartments">all the residence's accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> cover every practical aspect of the stay.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -124,7 +124,7 @@ faq:
 <p class="p2">Yes, the <strong>Stora fishing harbour</strong> stays active year-round, but the species available vary with the season and sea conditions. Autumn and spring generally bring more bream, octopus and squid.</p>
 
 <h3 class="p1">Where can you buy fresh fish in Skikda?</h3>
-<p class="p2"><a href="/en/blog/poisson-frais-stora">Stora harbour</a>, about 20 minutes by road from Filfila, remains the reference point for fish landed the same day. Markets in Skikda and Filfila also sell fresh fish depending on what came in.</p>
+<p class="p2"><a href="/en/blog/poisson-frais-stora">Stora harbour</a>, about 30 minutes by road from Filfila, remains the reference point for fish landed the same day. Central Skikda is the other option, depending on what came in. Filfila only has neighbourhood shops.</p>
 
 <h3 class="p1">Does the price of fish vary with the season?</h3>
 <p class="p2">Yes, significantly. <strong>Sardines</strong> and other blue fish stay noticeably more affordable year-round than grouper, bream or seafood, whose price climbs when fishing becomes scarcer.</p>

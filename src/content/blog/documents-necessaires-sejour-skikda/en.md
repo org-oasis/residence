@@ -1,7 +1,7 @@
 ---
 title: "What Documents Do You Need for a Stay in Skikda?"
 description: "Skikda stay: ID, booking confirmation, useful phone numbers and practical documents to prepare before leaving, for diaspora and foreign travellers alike."
-heroAlt: "Suitcase and travel documents prepared before departure for Skikda, Algeria"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What documents do you need for a stay in Skikda?"
     a: "A valid ID (national ID card or passport depending on the traveller's status), the accommodation's booking confirmation, and ideally a copy of travel insurance if one was taken out. For an international flight, the trip goes through Constantine or Annaba airport, since no airport exists in Skikda itself, so the usual air-travel documents also need to be ready for that leg."
@@ -17,7 +17,7 @@ faq:
     a: "Yes, it's advisable to bring a reserve of Algerian dinars in cash for everyday spending, on top of settling the stay itself. The balance for a stay at Résidence Oasis is paid on arrival in dinars or euros, with no deposit required, which simplifies the financial preparation for the trip."
 ---
 
-<p>Preparing a <strong>stay in Skikda</strong> requires few documents, but a few oversights can complicate arrival: a valid ID, the accommodation's booking confirmation, and the paperwork tied to the flight if the trip goes through an airport. No airport exists in Skikda itself: international flights go through Constantine or Annaba, about 100 and 110 km away, adding a leg of overland travel to plan for in both documents and timing.</p>
+<p>Preparing a <strong>stay in Skikda</strong> requires few documents, but a few oversights can complicate arrival: a valid ID, the accommodation's booking confirmation, and the paperwork tied to the flight if the trip goes through an airport. No airport exists in Skikda itself: international flights go through Constantine or Annaba, each about 100 km from Filfila, adding a leg of overland travel to plan for in both documents and timing.</p>
 
 <p>For a member of the diaspora returning with family or a foreign visitor discovering the coast for the first time, the list of useful documents differs slightly depending on the traveller's status. This article details the ID documents to prepare, the paperwork tied to the booking, the numbers worth keeping handy, and a few practical precautions for arriving in Filfila without an administrative surprise.</p>
 
@@ -35,7 +35,7 @@ faq:
 
 <h2>Documents tied to the flight and onward travel</h2>
 
-<p>Since <strong>no airport exists in Skikda</strong>, international travel necessarily goes through Constantine airport (Mohamed Boudiaf), about 100 km away, or Annaba airport (Rabah Bitat), about 110 km away. The usual air-travel documents (boarding pass, flight booking) need to be ready for that leg, in addition to the road trip onward to Skikda and then Filfila.</p>
+<p>Since <strong>no airport exists in Skikda</strong>, international travel necessarily goes through Constantine airport (Mohamed Boudiaf), about 100 km away, or Annaba airport (Rabah Bitat), about 100 km away. The usual air-travel documents (boarding pass, flight booking) need to be ready for that leg, in addition to the road trip onward to Skikda and then Filfila.</p>
 
 <h3>Planning the onward trip from the airport</h3>
 
@@ -43,7 +43,7 @@ faq:
 
 <h2>Documents tied to the accommodation booking</h2>
 
-<p>For accommodation booked directly, as at Résidence Oasis, the <strong>booking confirmation</strong> is usually done via WhatsApp, with a one-night deposit paid by bank transfer. Keeping this exchange, in digital form and printed if possible, makes arrival smoother and avoids any misunderstanding over the dates or the amount already paid.</p>
+<p>For accommodation booked directly, as at Résidence Oasis, the <strong>booking confirmation</strong> is usually done via WhatsApp, with a one-night deposit paid by CCP transfer. Keeping this exchange, in digital form and printed if possible, makes arrival smoother and avoids any misunderstanding over the dates or the amount already paid.</p>
 
 <table>
   <thead>
@@ -81,7 +81,7 @@ faq:
 
 <h2>Cash and payment methods</h2>
 
-<p>Alongside ID and booking documents, it's advisable to bring a reserve of Algerian dinars in cash for everyday spending during the stay. The balance for a stay at Résidence Oasis is paid on arrival in dinars or euros, with no deposit required, which simplifies financial preparation: only the initial deposit needs a bank transfer before departure, with the rest settled on site.</p>
+<p>Alongside ID and booking documents, it's advisable to bring a reserve of Algerian dinars in cash for everyday spending during the stay. The balance for a stay at Résidence Oasis is paid on arrival in dinars or euros, with no deposit required, which simplifies financial preparation: only the initial deposit needs a CCP transfer before departure, with the rest settled on site.</p>
 
 <h2>SIM card and connectivity on arrival</h2>
 

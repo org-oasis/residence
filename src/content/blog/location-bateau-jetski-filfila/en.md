@@ -12,7 +12,7 @@ keywords:
   - water activities filfila
   - boat beach filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Calm sea off Larbi Ben M'hidi beach in Filfila, Skikda province, a swimming and water-activity area"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you rent a jet-ski in Filfila?"
@@ -132,7 +132,7 @@ faq:
 <p class="p2">Yes, <strong>local operators</strong> offer jet-ski rental on some beaches in Filfila and Skikda, mostly during peak season between July and August. The offer stays seasonal and informal, with no published official price list.</p>
 
 <h3 class="p1">Where can you find a boat rental near Filfila?</h3>
-<p class="p2"><strong>Stora's port</strong>, about a 20-minute drive from Filfila, is the most active starting point for renting a boat or organising a guided excursion. On the Filfila beaches, the offer is mostly limited to small seasonal craft.</p>
+<p class="p2"><strong>Stora's port</strong>, about a 30-minute drive from Filfila, is the most active starting point for renting a boat or organising a guided excursion. On the Filfila beaches, the offer is mostly limited to small seasonal craft.</p>
 
 <h3 class="p1">Do you need a licence to drive a jet-ski in Filfila?</h3>
 <p class="p2">Rules vary depending on the <strong>operator</strong> and the power of the craft, with no fixed official information guaranteed year to year. It is essential to ask directly on site which conditions apply before any rental.</p>

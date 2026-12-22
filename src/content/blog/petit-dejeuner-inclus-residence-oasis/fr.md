@@ -2,7 +2,7 @@
 title: "Le petit-déjeuner est-il inclus à la Résidence Oasis ?"
 description: "À Filfila, les 7 appartements de la Résidence Oasis n'incluent pas de formule petit-déjeuner mais offrent une cuisine complète pour le préparer soi-même."
 datePublished: "2026-10-12"
-dateModified: "2026-10-12"
+dateModified: "2026-12-22"
 cluster: "équipements"
 funnel: "BOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - location sans demi-pension skikda
   - préparer son petit-déjeuner skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Cuisine équipée d'un appartement de la Résidence Oasis à Filfila, idéale pour préparer son petit-déjeuner"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Le petit-déjeuner est-il inclus dans le tarif de la nuitée à la Résidence Oasis ?"
@@ -22,7 +22,7 @@ faq:
   - q: "Que contient la cuisine équipée pour préparer un petit-déjeuner ?"
     a: "Chaque appartement dispose d'une plaque de cuisson, d'un four, d'un réfrigérateur, d'un congélateur et d'une cafetière, de quoi préparer un petit-déjeuner complet : café ou thé, pain grillé, œufs, fruits ou laitages. Le F3 avec terrasse ajoute un micro-ondes et un lave-vaisselle, pratiques pour un petit-déjeuner servi à plusieurs sur plusieurs jours de suite."
   - q: "Où acheter du pain frais ou des produits pour le petit-déjeuner près de Filfila ?"
-    a: "Le quartier Jeanne d'Arc à Filfila regroupe des commerces de proximité suffisants pour les achats courants du matin (pain, laitages, fruits). Pour un choix plus large, le centre-ville de Skikda, à environ 20 km, et le marché de produits frais détaillé dans un autre article du blog élargissent les options, notamment en haute saison."
+    a: "Le quartier Jeanne d'Arc à Filfila regroupe des commerces de proximité suffisants pour les achats courants du matin (pain, laitages, fruits). Pour un choix plus large, le marché du centre-ville de Skikda, à environ 20 km, élargit les options, notamment en haute saison."
   - q: "Le F3 avec terrasse permet-il de prendre son petit-déjeuner en extérieur ?"
     a: "Oui. Le F3 avec terrasse privative dispose d'un espace extérieur suffisant pour installer une table et prendre son petit-déjeuner au calme, sans vis-à-vis. C'est l'un des formats les plus demandés par les familles qui souhaitent démarrer la journée à l'extérieur avant de rejoindre la plage, à 700 m de la résidence."
   - q: "Un séjour sans formule petit-déjeuner revient-il moins cher qu'un hôtel avec demi-pension ?"

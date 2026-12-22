@@ -1,7 +1,7 @@
 ---
 title: "Are There Playgrounds in Skikda? 2026 Guide"
 description: "Playgrounds and kids' spaces in Skikda and Filfila: suitable beaches, water park, bad-weather alternatives and practical tips."
-heroAlt: "Child playing on Filfila beach near Oasis Residence, Skikda wilaya"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Are there real equipped playgrounds in Skikda?"
     a: "The supply of equipped playgrounds (slides, fixed structures) remains limited and unevenly distributed across the Skikda wilaya. The beach is in effect the main play space for children, complemented by the pools and slides at Filfila's Marina d'Or Water Park, which fills a role close to a covered, supervised playground."

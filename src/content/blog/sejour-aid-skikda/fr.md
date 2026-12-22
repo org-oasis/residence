@@ -2,7 +2,7 @@
 title: "Comment passer l'Aïd à Skikda en famille ?"
 description: "Séjour pendant l'Aïd à Skikda : ce qui change dans les commerces, affluence sur les routes, activités possibles et conseils pour loger en famille à Filfila."
 datePublished: "2026-09-02"
-dateModified: "2026-09-02"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - séjour aïd en famille
   - vacances aïd skikda
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Rue animée de Skikda un jour de fête, familles rassemblées près de Filfila"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on passer l'Aïd à Skikda en dehors de sa famille proche ?"
@@ -22,7 +22,7 @@ faq:
   - q: "Faut-il réserver son logement plus tôt pour un séjour pendant l'Aïd ?"
     a: "Oui, c'est recommandé. Les deux Aïd sont des périodes de forts déplacements familiaux à l'intérieur de l'Algérie, ce qui tend les disponibilités sur les hébergements et les routes menant vers Skikda et Filfila. Réserver plusieurs semaines à l'avance, surtout pour un groupe familial élargi, évite les mauvaises surprises de dernière minute."
   - q: "Peut-on se baigner à Skikda pendant l'Aïd ?"
-    a: "Cela dépend surtout de la date de l'Aïd dans l'année, puisque le calendrier musulman est lunaire et se décale chaque année par rapport au calendrier solaire. Si l'Aïd tombe entre juin et novembre, la saison de baignade est ouverte et les plages de Filfila restent accessibles normalement, matin et fin d'après-midi étant les créneaux les plus confortables en pleine chaleur."
+    a: "Cela dépend surtout de la date de l'Aïd dans l'année, puisque le calendrier musulman est lunaire et se décale chaque année par rapport au calendrier solaire. Si l'Aïd tombe entre juin et novembre, l'eau est agréable et les plages de Filfila restent accessibles, matin et fin d'après-midi étant les créneaux les plus confortables en pleine chaleur. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021."
   - q: "Quelle est la différence entre l'Aïd El-Fitr et l'Aïd El-Adha pour un séjour ?"
     a: "L'Aïd El-Fitr marque la fin du Ramadan autour de visites familiales, de nouveaux vêtements pour les enfants et de pâtisseries échangées entre voisins. L'Aïd El-Adha, quelques mois plus tard, s'organise autour du sacrifice rituel et d'un grand repas familial à la maison, ce qui rend cette période plus centrée sur le logement que sur les sorties en ville."
   - q: "Quel type de logement convient le mieux pour un séjour Aïd en famille élargie ?"
@@ -82,7 +82,7 @@ faq:
 
 <h2>Affluence sur les routes et disponibilité des hébergements</h2>
 
-<p>Les deux Aïd sont des périodes de forts déplacements familiaux à l'intérieur de l'Algérie. De nombreux habitants d'autres wilayas ou de la diaspora reviennent à Skikda pour l'occasion, ce qui tend mécaniquement la disponibilité des hébergements et augmente le trafic sur les axes menant vers la ville, à environ 20 km de Filfila, ainsi que sur les routes en provenance de Constantine, à environ 100 km, et d'Annaba, à environ 110 km.</p>
+<p>Les deux Aïd sont des périodes de forts déplacements familiaux à l'intérieur de l'Algérie. De nombreux habitants d'autres wilayas ou de la diaspora reviennent à Skikda pour l'occasion, ce qui tend mécaniquement la disponibilité des hébergements et augmente le trafic sur les axes menant vers la ville, à environ 20 km de Filfila, ainsi que sur les routes en provenance de Constantine, à environ 90 km de Filfila, et d'Annaba, à environ 85 km.</p>
 
 <h3>Anticiper la réservation</h3>
 
@@ -94,7 +94,7 @@ faq:
 
 <h3>La plage, toujours accessible</h3>
 
-<p>Les plages de Filfila, dont la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), restent accessibles normalement pendant l'Aïd, quel que soit le jour de la fête. Si la date coïncide avec la saison de baignade de juin à novembre, la journée peut facilement combiner prière et visites familiales le matin, puis un moment de détente en bord de mer l'après-midi.</p>
+<p>Les plages de Filfila, dont la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), restent accessibles normalement pendant l'Aïd, quel que soit le jour de la fête. Si la date tombe en été, la journée peut facilement combiner prière et visites familiales le matin, puis un moment de détente en bord de mer l'après-midi.</p>
 
 <h3>Sorties en famille au-delà de la fête</h3>
 
@@ -147,7 +147,7 @@ faq:
 <p class="p2">Oui. Les deux Aïd entraînent de <strong>forts déplacements familiaux</strong> à l'intérieur de l'Algérie, ce qui tend les disponibilités sur les hébergements et les routes menant vers Skikda. Réserver plusieurs semaines à l'avance reste recommandé.</p>
 
 <h3 class="p1">Peut-on se baigner à Skikda pendant l'Aïd ?</h3>
-<p class="p2">Cela dépend de la date de l'Aïd dans l'année, le calendrier musulman étant lunaire. Si l'Aïd tombe entre <strong>juin et novembre</strong>, la saison de baignade est ouverte et les plages de Filfila restent accessibles normalement.</p>
+<p class="p2">Cela dépend de la date de l'Aïd dans l'année, le calendrier musulman étant lunaire. Si l'Aïd tombe entre <strong>juin et novembre</strong>, l'eau est agréable et les plages de Filfila restent accessibles. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h3 class="p1">Quelle est la différence entre l'Aïd El-Fitr et l'Aïd El-Adha pour un séjour ?</h3>
 <p class="p2">L'<strong>Aïd El-Fitr</strong> marque la fin du Ramadan autour de visites et de nouveaux vêtements pour les enfants. L'<strong>Aïd El-Adha</strong>, quelques mois plus tard, s'organise autour du sacrifice rituel et d'un grand repas familial à la maison.</p>

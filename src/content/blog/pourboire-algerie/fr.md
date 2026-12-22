@@ -12,7 +12,7 @@ keywords:
   - pourboire taxi algérie
   - étiquette algérie vacances
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Table de restaurant traditionnel à Skikda, où se pose la question du pourboire pendant un séjour en Algérie"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quel pourboire donner en Algérie pendant son séjour ?"

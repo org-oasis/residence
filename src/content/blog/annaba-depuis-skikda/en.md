@@ -1,12 +1,12 @@
 ---
 title: "What to see in Annaba, on the way from Skikda?"
 description: "Annaba from Skikda: distance, what to see (Hippo Regius, the Saint-Augustin basilica, Cours de la Révolution) and how to organize the trip."
-heroAlt: "Coastal road in eastern Algeria linking Skikda to Annaba along the Mediterranean"
+heroAlt: "Long sandy beach at the foot of green hills, eastern Algerian coast"
 faq:
   - q: "What can you see in Annaba coming from Skikda?"
     a: "The archaeological site of Hippo Regius, an ancient city linked to Saint Augustine, and the Saint-Augustin basilica overlooking the city from the heights are among the highlights. Cours de la Révolution, the central avenue lined with arcades, rounds out the visit for anyone wanting to see the lively city center as well."
   - q: "How much driving time is there between Skikda and Annaba?"
-    a: "Allow roughly one to two hours of driving for a distance of about 110 km, one of the shortest interwilaya routes on the eastern Algerian coast. This relative closeness makes Annaba a realistic day trip from Filfila without disrupting the rest of the stay."
+    a: "Allow roughly 1 hour 25 minutes of driving from Filfila for a distance of about 85 km, one of the shortest interwilaya routes on the eastern Algerian coast. This relative closeness makes Annaba a realistic day trip from Filfila without disrupting the rest of the stay."
   - q: "What is the Hippo Regius site?"
     a: "Hippo Regius is the archaeological site of the ancient city where Saint Augustine lived, one of the major figures of Christian thought. The visitable ruins bear witness to several centuries of successive occupation and form one of the best-known heritage sites in the Annaba region."
   - q: "Do you need a full day to visit Annaba?"
@@ -17,7 +17,7 @@ faq:
     a: "Yes, the relatively short drive compared to other trips in the region makes Annaba accessible to families with young children. The open-air Hippo Regius site and the walk through the city center offer a good balance between heritage discovery and freedom of movement for children."
 ---
 
-<p>From Filfila, <strong>Annaba</strong> is reached in roughly one to two hours of driving, a distance of about 110 km, one of the shortest interwilaya routes on the eastern Algerian coast. This closeness makes it a realistic day trip, with the archaeological site of Hippo Regius, the Saint-Augustin basilica and the lively city center around Cours de la Révolution on the program.</p>
+<p>From Filfila, <strong>Annaba</strong> is reached in roughly 1 hour 25 minutes of driving, a distance of about 85 km, one of the shortest interwilaya routes on the eastern Algerian coast. This closeness makes it a realistic day trip, with the archaeological site of Hippo Regius, the Saint-Augustin basilica and the lively city center around Cours de la Révolution on the program.</p>
 
 <p>For a traveler on a beach holiday in Filfila, Annaba is an alternative or a complement to Constantine for varying the program with a heritage-focused trip. This article details what to see first, how much time to allow for the visit, the best way to get there from Skikda, and how to fit this outing into a stay built around the beaches of the region.</p>
 
@@ -54,8 +54,8 @@ faq:
     <tr><th>Criterion</th><th>Annaba</th><th>Constantine</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance from Filfila</td><td>~110 km</td><td>~100 km</td></tr>
-    <tr><td>Driving time</td><td>One to two hours</td><td>One to two hours</td></tr>
+    <tr><td>Distance from Filfila</td><td>~85 km</td><td>~90 km</td></tr>
+    <tr><td>Driving time</td><td>~1 h 25</td><td>~1 h 20</td></tr>
     <tr><td>Type of heritage</td><td>Ancient and colonial, coastal city</td><td>Urban layout over a canyon, suspended bridges</td></tr>
     <tr><td>Flagship site</td><td>Hippo Regius and Saint-Augustin basilica</td><td>Rhummel gorges</td></tr>
     <tr><td>Atmosphere</td><td>Coastal city, close to the waterfront</td><td>Highland city, more continental</td></tr>
@@ -70,11 +70,11 @@ faq:
 
 <h3>Same-day round trip or overnight stay</h3>
 
-<p>With roughly one to two hours of driving each way, a same-day round trip remains entirely achievable by leaving early in the morning. This format suits a program focused on Hippo Regius and the basilica. The guide to <a href="/en/blog/excursion-une-journee-skikda">day trips from Skikda</a> helps compare this option with shorter outings like Stora, or longer ones like <a href="/en/blog/visiter-constantine-depuis-skikda">Constantine</a>.</p>
+<p>With roughly 1 hour 25 minutes of driving each way, a same-day round trip remains entirely achievable by leaving early in the morning. This format suits a program focused on Hippo Regius and the basilica. The guide to <a href="/en/blog/excursion-une-journee-skikda">day trips from Skikda</a> helps compare this option with shorter outings like Stora, or ones of similar length like <a href="/en/blog/visiter-constantine-depuis-skikda">Constantine</a>.</p>
 
 <h2>How to get to Annaba from Filfila</h2>
 
-<p>The road remains the most flexible option for this one-to-two-hour trip, with the possibility of stopping in one of the coastal towns along the way. For travelers without a personal vehicle, buses and interwilaya taxis also serve the route linking the two cities. The exact details of the trip, distance and transport options, are covered in the dedicated guide to the <a href="/en/blog/annaba-skikda-distance">distance between Annaba and Skikda</a>.</p>
+<p>The road remains the most flexible option for this trip of about 1 hour 25 minutes, with the possibility of stopping in one of the towns along the way. For travelers without a personal vehicle, buses and interwilaya taxis also serve the route linking the two cities. The exact details of the trip, distance and transport options, are covered in the dedicated guide to the <a href="/en/blog/annaba-skikda-distance">distance between Annaba and Skikda</a>.</p>
 
 <h2>When to plan this trip from Filfila</h2>
 
@@ -94,7 +94,7 @@ faq:
   <li>Trying to see everything on a rushed round trip without allowing any margin of time on site</li>
   <li>Underestimating the interest of the Hippo Regius site by thinking you'll only stick to downtown</li>
   <li>Setting off during the hottest part of a summer midday for the outdoor archaeological site visit</li>
-  <li>Not planning for coastal traffic during periods of high summer demand</li>
+  <li>Not planning for traffic during periods of high summer demand</li>
   <li>Combining Annaba with another distant trip on the same day, risking more time on the road than on site</li>
 </ul>
 
@@ -106,7 +106,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Seeing <strong>Annaba on the way from Skikda</strong> is fully justified by its ancient and historical heritage: the Hippo Regius site, the Saint-Augustin basilica and the lively city center around Cours de la Révolution, roughly one to two hours of driving from Filfila for 110 km. A full day covers the essentials, an overnight stay adds comfort for a deeper visit. To picture the starting point before the trip, the <a href="/en/gallery">residence photo gallery</a> gives a concrete preview, and <a href="/en/blog">more tips on the blog</a> cover the other trips possible from Skikda, including <a href="/en/blog/visiter-constantine-depuis-skikda">Constantine</a> and Cap Bougaroun.</p>
+<p>Seeing <strong>Annaba on the way from Skikda</strong> is fully justified by its ancient and historical heritage: the Hippo Regius site, the Saint-Augustin basilica and the lively city center around Cours de la Révolution, roughly 1 hour 25 minutes of driving from Filfila for 85 km. A full day covers the essentials, an overnight stay adds comfort for a deeper visit. To picture the starting point before the trip, the <a href="/en/gallery">residence photo gallery</a> gives a concrete preview, and <a href="/en/blog">more tips on the blog</a> cover the other trips possible from Skikda, including <a href="/en/blog/visiter-constantine-depuis-skikda">Constantine</a> and Cap Bougaroun.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -114,7 +114,7 @@ faq:
 <p class="p2">The archaeological site of <strong>Hippo Regius</strong>, an ancient city linked to Saint Augustine, and the <strong>Saint-Augustin basilica</strong> are among the highlights. Cours de la Révolution rounds out the city-center visit.</p>
 
 <h3 class="p1">How much driving time is there between Skikda and Annaba?</h3>
-<p class="p2">Allow <strong>roughly one to two hours of driving</strong> for a distance of about 110 km, one of the shortest interwilaya routes on the eastern Algerian coast.</p>
+<p class="p2">Allow <strong>roughly 1 hour 25 minutes of driving</strong> from Filfila for a distance of about 85 km, one of the shortest interwilaya routes on the eastern Algerian coast.</p>
 
 <h3 class="p1">What is the Hippo Regius site?</h3>
 <p class="p2">Hippo Regius is the <strong>archaeological site</strong> of the ancient city where Saint Augustine lived. The visitable ruins bear witness to several centuries of successive occupation.</p>

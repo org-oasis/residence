@@ -12,7 +12,7 @@ keywords:
   - filfila halal restaurant
   - food for travelers skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Traditional Algerian dish served on a terrace in Skikda"
+heroAlt: "Beach and parasols seen from above at sunset, Skikda province"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Are all restaurants halal in Skikda?"
@@ -55,7 +55,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Jeanne d'Arc neighborhood (Filfila)</td><td>On site</td><td>Local, quick dining</td><td>Yes</td></tr>
-    <tr><td>Port of Stora</td><td>~20 minutes by car</td><td>Fresh fish, seafood</td><td>Yes, no restriction</td></tr>
+    <tr><td>Port of Stora</td><td>~30 minutes by car</td><td>Fresh fish, seafood</td><td>Yes, no restriction</td></tr>
     <tr><td>Downtown Skikda</td><td>~20 km</td><td>Traditional cuisine, wide choice</td><td>Yes</td></tr>
   </tbody>
 </table>
@@ -96,7 +96,7 @@ faq:
 
 <h3>Where to buy ingredients for cooking</h3>
 
-<p>The Filfila neighborhood makes it easy to stock up on fresh produce for cooking on site, an option detailed in our article on <a href="/en/blog/marche-filfila-produits-frais">the Filfila market</a>. This option nicely complements eating out, especially for families who want to limit the number of meals taken outside over a multi-day stay.</p>
+<p>Filfila's neighborhood shops sell what you need to cook on site, an option detailed in our article on <a href="/en/blog/marche-filfila-produits-frais">fresh produce in Filfila</a>. This option nicely complements eating out, especially for families who want to limit the number of meals taken outside over a multi-day stay.</p>
 
 <h2>Common traveler mistakes on this topic</h2>
 

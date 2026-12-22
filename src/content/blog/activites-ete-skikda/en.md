@@ -1,14 +1,14 @@
 ---
 title: "What Activities to Do in Skikda in Summer? 2026 Guide"
 description: "Summer activities in Skikda: beaches, water park, boat excursion, hiking and nightlife. The complete guide to enjoying the 2026 season."
-heroAlt: "Summer atmosphere on the Filfila coastline during Skikda's peak bathing season"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "What activities are there to do in Skikda in summer?"
-    a: "Summer in Skikda is organised around the beaches (Filfila, Stora, Larbi Ben M'hidi, Grande Plage, Les Calatines), the Marina d'Or Water Park for families, boat excursions from Stora to the coves and sea caves, a short coastal hike and a simple evening scene around seafront restaurants and cafés. The bathing season runs from June to November, with a peak in July-August."
+    a: "Summer in Skikda is organised around the beaches (Filfila, Stora, Larbi Ben M'hidi, Grande Plage), the Marina d'Or Water Park for families, boat excursions from Stora to the coves and sea caves, a short coastal hike and a simple evening scene around seafront restaurants and cafés. The bathing season runs from June to November, with a peak in July-August."
   - q: "What is the best time of summer to visit Skikda?"
     a: "July and August offer the warmest sea, around 26 °C in August, but also the heaviest beach crowds and the best rates need booking well ahead. June and September remain excellent alternatives: already pleasant sea, fewer people, more accessible rates and activities still available."
   - q: "Are there activities for children in summer in Skikda?"
-    a: "Yes. The Marina d'Or Water Park in Filfila is the flagship family activity of the summer, with pools and slides suited to different ages. The area's beaches also have shallow zones suited to children, particularly around Filfila and Grande Plage, alongside occasional playgrounds depending on the neighbourhood."
+    a: "Yes. The Marina d'Or Water Park in Filfila is the flagship family activity of the summer, with pools and slides suited to different ages. The area's beaches also have shallow zones suited to children, particularly around Filfila, alongside occasional playgrounds depending on the neighbourhood."
   - q: "Can you go on sea excursions in summer in Skikda?"
     a: "Yes, and it's actually the best season for it. Boat excursions mainly leave from Stora harbour and run along the rocky coastline to coves and sea caves that are hard to reach on foot. Summer offers a calmer sea and more stable conditions than winter for this kind of outing."
   - q: "Is there a lively nightlife in summer in Skikda?"
@@ -23,7 +23,7 @@ faq:
 
 <h2>The beaches, Skikda's number-one summer activity</h2>
 
-<p>Swimming remains, unsurprisingly, the central summer activity in Skikda. The season officially runs from June to November, with water reaching around 26 °C in August, one of the destination's strong points for long summer stays.</p>
+<p>Swimming remains, unsurprisingly, the central summer activity in Skikda. The water stays pleasant from June to November and reaches around 26 °C in August, one of the destination's strong points for long summer stays. The supervised period is shorter: in 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm.</p>
 
 <h3>The area's main beaches</h3>
 
@@ -36,7 +36,6 @@ faq:
   <tbody>
     <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Lively, family-friendly</td><td>Fine sand, close to residences</td></tr>
     <tr><td>Grande Plage</td><td>Large, popular</td><td>Plenty of space even at peak summer</td></tr>
-    <tr><td>Les Calatines</td><td>More low-key</td><td>Fewer people, natural setting</td></tr>
     <tr><td>Stora</td><td>Maritime, active harbour</td><td>Starting point for excursions</td></tr>
     <tr><td>Filfila</td><td>Residential, quiet</td><td>Easy access from accommodation</td></tr>
   </tbody>
@@ -128,13 +127,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What activities are there to do in Skikda in summer?</h3>
-<p class="p2">Summer is organised around the <strong>beaches</strong> (Filfila, Stora, Larbi Ben M'hidi, Grande Plage, Les Calatines), the Marina d'Or Water Park for families, boat excursions from Stora, and a simple evening scene of restaurants and cafés. The bathing season runs from June to November, with a peak in July-August.</p>
+<p class="p2">Summer is organised around the <strong>beaches</strong> (Filfila, Stora, Larbi Ben M'hidi, Grande Plage), the Marina d'Or Water Park for families, boat excursions from Stora, and a simple evening scene of restaurants and cafés. The bathing season runs from June to November, with a peak in July-August.</p>
 
 <h3 class="p1">What is the best time of summer to visit Skikda?</h3>
 <p class="p2">July and August offer the warmest sea, around <strong>26 °C in August</strong>, but also the heaviest crowds. June and September remain excellent alternatives: already pleasant sea, fewer people and more accessible rates.</p>
 
 <h3 class="p1">Are there activities for children in summer in Skikda?</h3>
-<p class="p2">Yes. The <strong>Marina d'Or Water Park</strong> in Filfila is the flagship family activity of the summer. The area's beaches also have shallow zones suited to children, particularly around Filfila and Grande Plage.</p>
+<p class="p2">Yes. The <strong>Marina d'Or Water Park</strong> in Filfila is the flagship family activity of the summer. The area's beaches also have shallow zones suited to children, particularly around Filfila.</p>
 
 <h3 class="p1">Can you go on sea excursions in summer in Skikda?</h3>
 <p class="p2">Yes, and it's actually the best season for it. Boat excursions leave from <strong>Stora harbour</strong> and run along the rocky coastline to coves and sea caves. Summer offers a calmer sea than winter for this kind of outing.</p>

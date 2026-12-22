@@ -12,7 +12,7 @@ keywords:
   - plats traditionnels skikda
   - que manger à skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Table dressée avec plats traditionnels algériens et vue sur la mer à Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelles sont les spécialités culinaires de Skikda ?"

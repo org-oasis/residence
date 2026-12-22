@@ -1,7 +1,7 @@
 ---
 title: "What Budget Should You Plan for a Week in Skikda? 2026 Guide"
 description: "Full weekly budget for Skikda: accommodation, meals, transport and activities. A breakdown by traveller profile and tips to spend less."
-heroAlt: "Sea view from Oasis Residence in Filfila, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "What budget should you plan for a week in Skikda?"
     a: "Count four main categories: accommodation, meals, local transport and activities. A couple or small family staying in an equipped apartment and cooking part of their meals can manage on a moderate budget for the week, well below an equivalent hotel-and-restaurant stay. Accommodation is the most predictable cost, from €{{TIER_STUDIO_EUR}} to €{{TIER_F3_EUR}} per night depending on the format and season."
@@ -59,7 +59,7 @@ faq:
 
 <h3>The cooking option: the main savings lever</h3>
 
-<p>Preparing breakfast and part of your lunches or dinners yourself sharply reduces the food budget compared to eating out for every meal, while giving families with young children or dietary needs more flexibility. Local markets and shops in Filfila and central Skikda make it easy to stock up on fresh produce, notably fish, which is abundant along the coast.</p>
+<p>Preparing breakfast and part of your lunches or dinners yourself sharply reduces the food budget compared to eating out for every meal, while giving families with young children or dietary needs more flexibility. Filfila's local shops cover everyday groceries, and the market in central Skikda, about 20 km away, offers more choice. Fresh fish is sold at Stora harbour.</p>
 
 <h3>The restaurant option: a budget that stays affordable</h3>
 
@@ -80,7 +80,7 @@ faq:
 
 <h2>Activities budget: relying on free beaches</h2>
 
-<p>Skikda province offers a notable budget advantage: most of the main activities, starting with the beach, are entirely free. Filfila, Stora, Larbi Ben M'hidi and Les Calatines charge no entry fee, which lets you build a stay rich in activities without blowing the budget.</p>
+<p>Skikda province offers a notable budget advantage: most of the main activities, starting with the beach, are entirely free. Filfila, Stora and Larbi Ben M'hidi charge no entry fee, which lets you build a stay rich in activities without blowing the budget.</p>
 
 <p>Paid activities, such as a water park or a boat excursion, remain occasional additions that can be worked into the budget based on the family's wishes, without being essential to fully enjoy the coastline.</p>
 

@@ -1,23 +1,23 @@
 ---
 title: "Where to Have a Traditional Breakfast in Skikda?"
-description: "Cafés, bakers and the Filfila market: where to enjoy or prepare a real Algerian breakfast during a stay in Skikda."
-heroAlt: "Table set with a traditional Algerian breakfast, mint tea, msemen and honey in Skikda"
+description: "Cafés, bakers and Filfila's local shops: where to enjoy or prepare a real Algerian breakfast during a stay in Skikda."
+heroAlt: "Water park with its slides in front of white buildings, Skikda province"
 faq:
   - q: "Where can you have a traditional breakfast in Skikda?"
-    a: "Two main options: cafés and bakers in downtown Skikda, about 20 km from Filfila, or cafés closer by along the Filfila and Stora seafront. For stays in an equipped apartment, preparing your own breakfast with products bought at the Filfila market remains the most practical daily solution, with no dependence on an establishment's opening hours."
+    a: "Two main options: cafés and bakers in downtown Skikda, about 20 km from Filfila, or cafés closer by along the Filfila and Stora seafront. For stays in an equipped apartment, preparing your own breakfast with products bought in Filfila's neighbourhood shops remains the most practical daily solution, with no dependence on an establishment's opening hours."
   - q: "What does an Algerian breakfast consist of?"
     a: "A classic Algerian breakfast pairs traditional bread or flatbread with msemen (a layered pan-fried flatbread) and sometimes baghrir (a spongy pancake), served with honey, homemade jam or olive oil. Mint tea and Algerian coffee almost always complete the table, along with eggs or fresh cheese depending on habits."
   - q: "Can you buy the ingredients to make your own breakfast?"
-    a: "Yes, the Filfila market offers fresh local products (bread, eggs, fruit, honey, olive oil) that are enough to put together a full breakfast. Combined with an equipped kitchen in the apartment, this lets you eat whenever suits you, with no fixed schedule or morning trip needed."
+    a: "Yes, the neighbourhood shops in the Jeanne d'Arc district sell bread, eggs, fruit and everyday groceries, enough to put together a full breakfast. For honey or olive oil, the market and grocers in central Skikda, about 20 km away, offer more choice. Combined with an equipped kitchen in the apartment, this lets you eat whenever suits you, with no fixed schedule or morning trip needed."
   - q: "Do cafés in Skikda open early in the morning?"
     a: "Most cafés and bakers downtown and along the seafront open in the early hours of the morning, ahead of the strongest heat during the summer season. Exact hours vary from one place to another, so it's worth allowing a margin if an early excursion is planned."
   - q: "What's the difference between breakfast at a café and breakfast at the apartment?"
     a: "A café in town or by the sea offers a local atmosphere and no dishes to wash, but it means a trip and a fixed schedule. Preparing breakfast in the apartment, with an equipped kitchen, gives more flexibility for families with children or an early departure to the beach or an excursion."
-  - q: "Is the Filfila market a good option for multi-day stays?"
-    a: "Yes, for a stay of a week or more, shopping once or twice at the Filfila market lets you stock the apartment with fresh products for several days of breakfasts, in addition to an occasional outing to a café downtown or by the sea."
+  - q: "Are Filfila's shops enough for a stay of several days?"
+    a: "Yes, for everyday breakfasts: you can buy bread, eggs, fruit and everyday groceries there as you need them. For a stay of a week or more, a trip to the market in central Skikda, about 25 minutes by road, adds more variety, in addition to an occasional outing to a café downtown or by the sea."
 ---
 
-<p>A <strong>traditional breakfast in Skikda</strong> is either taken at a café or baker downtown, about 20 km from Filfila, or made at home in the apartment with products bought at the local market. Bread, msemen, honey, mint tea and Algerian coffee make up the most common base, before a day at the beach or on an excursion.</p>
+<p>A <strong>traditional breakfast in Skikda</strong> is either taken at a café or baker downtown, about 20 km from Filfila, or made at home in the apartment with products bought in the neighbourhood shops. Bread, msemen, honey, mint tea and Algerian coffee make up the most common base, before a day at the beach or on an excursion.</p>
 
 <p>For a traveller discovering Skikda, breakfast raises a simple practical question: is it better to go out to a café each morning, or to organize things to eat right where you're staying? Both options exist around Filfila and nearby, and the choice mostly depends on the pace of the stay, the number of people, and the desire to head out as soon as you wake up. This article details what a classic Algerian breakfast includes, where to find it around Filfila and in downtown Skikda, and how to organize a home-made breakfast for multi-day stays.</p>
 
@@ -53,9 +53,9 @@ faq:
 
 <p>For most multi-day stays, making <strong>breakfast right in the apartment</strong> stays the most flexible solution. It avoids depending on a café's opening hours and lets you eat whenever suits you, especially with young children or before an early start to the beach.</p>
 
-<h3>Shopping fresh at the Filfila market</h3>
+<h3>Shopping in Filfila's local shops</h3>
 
-<p>The <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a> lets you stock up on fresh local products (bread, eggs, fruit, honey, olive oil) right on site, with no need to travel to downtown Skikda. It's a practical address for putting together a full breakfast, to repeat once or twice over the stay depending on the number of people.</p>
+<p>Filfila has no market, but <a href="/en/blog/marche-filfila-produits-frais">Filfila's local shops</a>, in the Jeanne d'Arc district, sell bread, eggs, fruit and everyday groceries, with no need to travel to downtown Skikda. For honey, olive oil or a wider choice of fruit, the market in central Skikda, about 20 km and 25 minutes by road, is worth a trip during the week.</p>
 
 <h3>An equipped kitchen to cook without constraints</h3>
 
@@ -63,7 +63,7 @@ faq:
 
 <h2>Breakfast for a group or a large family</h2>
 
-<p>For a group of friends or an extended family spread across several apartments, organizing a shared breakfast takes a bit of planning ahead. Splitting the shopping between several people during a single trip to the Filfila market avoids repeated back-and-forth, especially when the stay brings together several generations with different food habits (children, older relatives, specific diets). A shared table set up on a terrace or common space remains the most convivial option when several apartments are booked at the same time.</p>
+<p>For a group of friends or an extended family spread across several apartments, organizing a shared breakfast takes a bit of planning ahead. Splitting the shopping between several people during a single shopping trip avoids repeated back-and-forth, especially when the stay brings together several generations with different food habits (children, older relatives, specific diets). A shared table set up on a terrace or common space remains the most convivial option when several apartments are booked at the same time.</p>
 
 <h3>Budgeting breakfast over several days</h3>
 
@@ -95,7 +95,7 @@ faq:
 
 <ul>
   <li>Planning a daily trip to downtown Skikda for breakfast, when the distance (about 20 km) makes this formula impractical day after day</li>
-  <li>Forgetting to stop at the Filfila market early in the stay to stock up on fresh products</li>
+  <li>Forgetting to stop at the shops in the Jeanne d'Arc district early in the stay to buy what you need for the first morning</li>
   <li>Underestimating the time needed for a café breakfast before an early morning excursion</li>
   <li>Not checking that the apartment has a coffee maker or a pan before buying certain products</li>
   <li>Planning too heavy a breakfast before a morning of strong heat in the middle of summer</li>
@@ -103,22 +103,22 @@ faq:
 
 <h2>Where to stay to combine café outings and home breakfasts</h2>
 
-<p>Staying in Filfila, in the Jeanne d'Arc district, lets you enjoy a home breakfast daily while still allowing for an occasional trip to a café downtown or by the sea. Résidence Oasis sits 700 m from the sea, with an equipped kitchen in each of its seven apartments, from the studio to the F3 with terrace. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by bank transfer and a 10% discount from 7 nights.</p>
+<p>Staying in Filfila, in the Jeanne d'Arc district, lets you enjoy a home breakfast daily while still allowing for an occasional trip to a café downtown or by the sea. Résidence Oasis sits 700 m from the sea, with an equipped kitchen in each of its seven apartments, from the studio to the F3 with terrace. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and a 10% discount from 7 nights.</p>
 
 <h2>Conclusion</h2>
 
-<p>Breakfast in Skikda plays out differently depending on the pace of the stay: a traditional café in town or by the sea for an occasional outing, home-made preparation for a more flexible daily routine thanks to the Filfila market and an equipped kitchen. Both formulas combine easily over a week-long stay. To see the apartments' equipped kitchens, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> detail the local food scene, from markets to the region's culinary specialities.</p>
+<p>Breakfast in Skikda plays out differently depending on the pace of the stay: a traditional café in town or by the sea for an occasional outing, home-made preparation for a more flexible daily routine thanks to Filfila's shops and an equipped kitchen. Both formulas combine easily over a week-long stay. To see the apartments' equipped kitchens, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> detail the local food scene, from markets to the region's culinary specialities.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you have a traditional breakfast in Skikda?</h3>
-<p class="p2">Two options: cafés and bakers in <strong>downtown Skikda</strong>, about 20 km from Filfila, or cafés closer by along the seafront. For a stay in an equipped apartment, preparing breakfast with products from the <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a> remains the most practical daily solution.</p>
+<p class="p2">Two options: cafés and bakers in <strong>downtown Skikda</strong>, about 20 km from Filfila, or cafés closer by along the seafront. For a stay in an equipped apartment, preparing breakfast with products from <a href="/en/blog/marche-filfila-produits-frais">Filfila's local shops</a> remains the most practical daily solution.</p>
 
 <h3 class="p1">What does an Algerian breakfast consist of?</h3>
 <p class="p2">A classic Algerian breakfast pairs traditional bread with <strong>msemen</strong> and sometimes baghrir, served with honey, homemade jam or olive oil. Mint tea and Algerian coffee almost always complete the table.</p>
 
 <h3 class="p1">Can you buy the ingredients to make your own breakfast?</h3>
-<p class="p2">Yes, the <strong>Filfila market</strong> offers fresh local products (bread, eggs, fruit, honey, olive oil) enough for a full breakfast, combined with the equipped kitchens of the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
+<p class="p2">Yes, the <strong>neighbourhood shops</strong> in the Jeanne d'Arc district sell bread, eggs, fruit and everyday groceries. For honey or olive oil, central Skikda, about 20 km away, offers more choice. Then make the most of the equipped kitchens of the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>
 
 <h3 class="p1">Do cafés in Skikda open early in the morning?</h3>
 <p class="p2">Most cafés and bakers open in the early hours of the morning, ahead of the strongest heat during the summer season. Exact hours vary from one place to another, so it's worth allowing a margin before an excursion.</p>
@@ -126,5 +126,5 @@ faq:
 <h3 class="p1">What's the difference between breakfast at a café and breakfast at the apartment?</h3>
 <p class="p2">A café offers a local atmosphere but means a trip and a fixed schedule. Preparing breakfast in the apartment, thanks to an <strong>equipped kitchen</strong>, gives more flexibility for families or an early departure to the beach.</p>
 
-<h3 class="p1">Is the Filfila market a good option for multi-day stays?</h3>
-<p class="p2">Yes, for a week or more, shopping once or twice at the <strong>Filfila market</strong> lets you stock the apartment for several days of breakfasts. See <a href="/en/contact">WhatsApp, Telegram and phone</a> to organize the stay.</p>
+<h3 class="p1">Are Filfila's shops enough for a stay of several days?</h3>
+<p class="p2">Yes, for bread, eggs, fruit and everyday groceries. For a week or more, a trip to the <strong>market in central Skikda</strong>, about 25 minutes by road, adds more variety. See <a href="/en/contact">WhatsApp, Telegram and phone</a> to organize the stay.</p>

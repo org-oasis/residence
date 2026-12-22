@@ -1,7 +1,7 @@
 ---
 title: "Where to Fish in Skikda and Filfila? Spots and Tips"
 description: "Fishing in Skikda and Filfila: rocky shoreline, Stora fishing port, best timing and practical tips for a fishing trip during your stay."
-heroAlt: "Colorful fishing boats moored at Stora port, Skikda wilaya coastline"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Where to fish in Skikda and Filfila?"
     a: "Two areas stand out. Filfila's rocky shoreline, a few minutes' walk from the residence, suits shore fishing from the rocks early and late in the day. Stora fishing port, about 30 minutes by road, offers more organized access and also serves as the starting point for boat trips along the wilaya's rocky coast."
@@ -27,11 +27,11 @@ faq:
 
 <h3>Filfila's rocky shoreline</h3>
 
-<p>A few minutes' walk from the residence, the rocky areas bordering Larbi Ben M'hidi beach and the Les Calatines sector offer simple access to shore fishing. It is the most practical option for a spontaneous trip early or late in the day, with no special organization or car trip needed.</p>
+<p>A few minutes' walk from the residence, the rocky areas bordering Larbi Ben M'hidi beach offer simple access to shore fishing. It is the most practical option for a spontaneous trip early or late in the day, with no special organization or car trip needed.</p>
 
 <h3>Stora fishing port</h3>
 
-<p>Stora fishing port remains the wilaya's reference point for everything related to fishing, professional or amateur. Boats come back in late morning and early afternoon with their catch of the day, naturally animating the quays. Amateur fishers tend to fish from the jetties and adjacent rocky areas, the port itself staying primarily a working space for professionals.</p>
+<p>Stora fishing port remains the wilaya's reference point for everything related to fishing, professional or amateur. The boats returning with their catch bring the quays to life; the time depends on the sea and the season, so ask at the port. Amateur fishers tend to fish from the jetties and adjacent rocky areas, the port itself staying primarily a working space for professionals.</p>
 
 <h2>Fishing from a boat: excursions along the coast</h2>
 
@@ -53,7 +53,7 @@ faq:
     <tr><td>Dawn</td><td>Most active window</td><td>Generally calm sea, fewer people</td></tr>
     <tr><td>Midday in summer</td><td>Reduced activity</td><td>Strong heat, better for swimming</td></tr>
     <tr><td>Dusk</td><td>Second activity peak</td><td>Good fit with a beach day</td></tr>
-    <tr><td>Boats returning to Stora</td><td>Watching, buying fresh fish</td><td>Usually late morning / early afternoon</td></tr>
+    <tr><td>Boats returning to Stora</td><td>Watching, buying fresh fish</td><td>Depends on the sea and the season, ask at the port</td></tr>
   </tbody>
 </table>
 
@@ -100,7 +100,7 @@ faq:
     <tr><th>Criterion</th><th>Filfila's rocky shoreline</th><th>Stora port</th></tr>
   </thead>
   <tbody>
-    <tr><td>Access</td><td>On foot from the residence</td><td>~20 minutes by car</td></tr>
+    <tr><td>Access</td><td>On foot from the residence</td><td>~30 minutes by car</td></tr>
     <tr><td>Type of fishing</td><td>From the rocks</td><td>Jetties, adjacent areas, boat trips</td></tr>
     <tr><td>Atmosphere</td><td>Calm, spontaneous</td><td>Active, lively fishing port</td></tr>
     <tr><td>Bonus</td><td>No travel needed</td><td>Fresh fish and restaurants on site</td></tr>
@@ -121,7 +121,7 @@ faq:
 
 <h2>Fishing and local life: a glimpse of Skikda's maritime culture</h2>
 
-<p>Beyond the activity itself, watching the rhythm of Stora port offers an authentic glimpse of the maritime culture of the Skikda wilaya. Fishing families who have lived off this activity for generations still shape part of the local economic life, between early departures, boats returning and fish sold directly on the quays. It is a dimension of the stay that usefully complements beach days, for travellers curious about local life beyond Filfila's seaside setting alone.</p>
+<p>Beyond the activity itself, watching the rhythm of Stora port offers an authentic glimpse of the maritime culture of the Skikda wilaya. Fishing families who have lived off this activity for generations still shape part of the local economic life, between departures to sea, boats returning and fish sold directly on the quays. It is a dimension of the stay that usefully complements beach days, for travellers curious about local life beyond Filfila's seaside setting alone.</p>
 
 <h2>Where to stay to fish easily from Filfila</h2>
 
@@ -134,7 +134,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where to fish in Skikda and Filfila?</h3>
-<p class="p2">Two areas stand out: <strong>Filfila's rocky shoreline</strong>, a few minutes' walk from the residence, and <strong>Stora fishing port</strong>, about 20 minutes by road, which also serves as the starting point for boat trips.</p>
+<p class="p2">Two areas stand out: <strong>Filfila's rocky shoreline</strong>, a few minutes' walk from the residence, and <strong>Stora fishing port</strong>, about 30 minutes by road, which also serves as the starting point for boat trips.</p>
 
 <h3 class="p1">Is Stora port accessible to amateur fishers?</h3>
 <p class="p2">The port remains primarily a <strong>professional fishing port</strong>. Amateur fishers tend to fish from the jetties and adjacent rocky areas, or board an organized trip. It is also the ideal spot to buy fish fresh off the boat.</p>

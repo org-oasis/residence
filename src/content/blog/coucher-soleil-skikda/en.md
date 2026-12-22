@@ -12,7 +12,7 @@ keywords:
   - best viewpoint skikda
   - filfila seafront sunset
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Orange sunset sky over the sea in Filfila, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you see the best sunset in Skikda?"
@@ -47,7 +47,7 @@ faq:
 
 <h3>Stora, between the harbour and the rocky coastline</h3>
 
-<p>The <a href="/en/blog/plage-stora">Stora fishing harbour</a> offers a different late-afternoon atmosphere: boats coming back in, lively quays, and a view over the rocky coastline stretching beyond the harbour. This is best combined with a trip already planned to Stora rather than a dedicated outing purely for the sunset.</p>
+<p>The <a href="/en/blog/plage-stora">Stora fishing harbour</a> offers a different late-afternoon atmosphere: fishing boats along the quays and a view over the rocky coastline stretching beyond the harbour. This is best combined with a trip already planned to Stora rather than a dedicated outing purely for the sunset.</p>
 
 <h2>Cap Bougaroun, for a wilder panorama</h2>
 
@@ -55,13 +55,13 @@ faq:
 
 <h3>Planning a trip to Cap Bougaroun</h3>
 
-<p>To enjoy the site before nightfall without rushing the return trip, it's best to leave in the mid-afternoon. The coastal road leading to the cape crosses landscapes worth the detour in their own right, making the drive there just as enjoyable as the destination.</p>
+<p>To enjoy the site before nightfall without rushing the return trip, it's best to leave in the mid-afternoon. The road leading to the cape crosses landscapes worth the detour in their own right, making the drive there just as enjoyable as the destination.</p>
 
 <ul>
   <li>Plan to leave in the mid-afternoon to arrive with a margin before sunset</li>
   <li>Bring water and light clothing in summer, warmer layers outside the bathing season</li>
   <li>Check the weather and road conditions before setting off, especially off-season</li>
-  <li>Plan the night-time return trip with good headlights, as the coastal road is not always lit</li>
+  <li>Plan the night-time return trip with good headlights, as the road is not always lit</li>
 </ul>
 
 <h2>Enjoying the sunset from your apartment in Filfila</h2>
@@ -72,9 +72,9 @@ faq:
 
 <p>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has the largest outdoor space in the residence, suited to an evening dinner with a view of the surroundings. The terrace allows the evening sky to be enjoyed without any timing constraint, unlike an outing that depends on the weather or traffic.</p>
 
-<h3>Balconies and upper floors</h3>
+<h3>The view from the upper floors</h3>
 
-<p>Apartments on the upper floors generally enjoy a more open view over the rooftops and surrounding greenery than ground-floor units. This is not always enough for a direct sea view, but it remains pleasant for watching the sky change colour in the evening, drink in hand on the balcony.</p>
+<p>Apartments on the second and third floors generally enjoy a more open view than those on the first floor, the lowest level with apartments. This is not always enough for a direct sea view, but it remains pleasant for watching the sky change colour in the evening, a cup of tea in hand.</p>
 
 <h2>When to go for a good sunset</h2>
 
@@ -118,7 +118,7 @@ faq:
 
 <h3>Booking and practical arrangements</h3>
 
-<p>Booking is done directly by WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. A 10 % discount applies from 7 nights, making it easier to organise a stay including several quiet evenings by the sea without stretching the budget.</p>
+<p>Booking is done directly by WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no deposit required. A 10 % discount applies from 7 nights, making it easier to organise a stay including several quiet evenings by the sea without stretching the budget.</p>
 
 <h2>Conclusion</h2>
 

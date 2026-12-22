@@ -1,7 +1,7 @@
 ---
 title: "What Family Hikes Are There Near Skikda?"
 description: "Family hikes around Skikda: trails suited to children, the best season, gear to bring, and a comparison of the Filfila and Stora routes."
-heroAlt: "Family hiking on a coastal trail near Filfila, Skikda wilaya"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What hikes suit families with children around Skikda?"
     a: "Two short outings suit families well: the Stora - Carrière trail, walkable in about thirty minutes, and the coastal trails of the Filfila massif, a few minutes from the residence. Neither requires hiking experience, but each calls for its own precautions depending on the children's age."
@@ -12,7 +12,7 @@ faq:
   - q: "What gear should be brought for a family hike in Skikda?"
     a: "Closed, non-slip shoes for every family member, enough water for the whole group, sun protection, a few snacks, and, for the youngest, a baby carrier rather than a stroller on the most uneven sections. A charged phone to reach the residence's reception if needed is a simple precaution."
   - q: "What is the best season for family hiking in Skikda?"
-    a: "Spring and autumn offer the most comfortable temperatures for walking with children, avoiding the heat that can quickly tire the youngest in high summer. During the bathing season, which runs from June to November, it is best to save the hike for early morning or late afternoon, then enjoy the beach during the hottest hours."
+    a: "Spring and autumn offer the most comfortable temperatures for walking with children, avoiding the heat that can quickly tire the youngest in high summer. During the bathing season, which runs from June to November, it is best to save the hike for early morning or late afternoon, then enjoy the beach during the hottest hours. Forest tracks, however, are closed to the public during the fire season."
   - q: "Can hiking and the beach be combined on the same day as a family?"
     a: "Yes, and it is actually the most common approach and the best suited to children. A short morning walk, before the heat rises, followed by an afternoon back at the beach, varies the programme without exhausting the youngest or sacrificing the day's swim."
 ---
@@ -43,7 +43,7 @@ faq:
 
 <h3>What suits families</h3>
 
-<p>The coastal trails closest to the shore, with limited elevation gain, suit a short family outing of about thirty minutes to an hour well. The longer forest tracks demand more stamina and suit older children or those already used to walking.</p>
+<p>The coastal trails closest to the shore, with limited elevation gain, suit a short family outing of about thirty minutes to an hour well. The longer forest tracks demand more stamina and suit older children or those already used to walking. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts).</p>
 
 <h3>Stroller, baby carrier, or walking independently?</h3>
 
@@ -60,7 +60,7 @@ faq:
     <tr><td>Terrain</td><td>Rock, narrow cliff-edge path</td><td>Coastal or forested depending on the route</td></tr>
     <tr><td>Recommended age</td><td>From about 6-7 years old</td><td>From early childhood on the short stretches</td></tr>
     <tr><td>Stroller</td><td>Not recommended</td><td>Possible on some short sections</td></tr>
-    <tr><td>Distance from Filfila</td><td>~20 minutes by car</td><td>A few minutes on foot or by car</td></tr>
+    <tr><td>Distance from Filfila</td><td>~30 minutes by car</td><td>A few minutes on foot or by car</td></tr>
     <tr><td>Combinable with the beach</td><td>Yes, with Stora's Grande Plage</td><td>Yes, with Larbi Ben M'hidi beach</td></tr>
   </tbody>
 </table>
@@ -78,7 +78,7 @@ faq:
 
 <h2>Best season for family hiking in Skikda</h2>
 
-<p>Spring and autumn offer the most comfortable temperatures for walking with children, without the heat that can quickly wear out the youngest in high summer. During the <strong>bathing season</strong>, which runs from June to November, it is best to save the hike for early morning or late afternoon, then enjoy the beach during the hottest hours of the day, a pace that suits young children particularly well.</p>
+<p>Spring and autumn offer the most comfortable temperatures for walking with children, without the heat that can quickly wear out the youngest in high summer. During the <strong>bathing season</strong>, which runs from June to November, it is best to save the hike for early morning or late afternoon, then enjoy the beach during the hottest hours of the day, a pace that suits young children particularly well. Forest tracks, however, are closed to the public during the fire season.</p>
 
 <h2>Combining a hike and the beach on the same day</h2>
 
@@ -123,7 +123,7 @@ faq:
 <p class="p2"><strong>Closed shoes</strong> for every family member, enough water, sun protection, a few snacks, and a baby carrier rather than a stroller on the uneven sections.</p>
 
 <h3 class="p1">What is the best season for family hiking in Skikda?</h3>
-<p class="p2"><strong>Spring and autumn</strong> offer the most comfortable conditions. In summer, during the June-to-November bathing season, it's best to hike early morning or late afternoon, then enjoy the beach during the hottest hours.</p>
+<p class="p2"><strong>Spring and autumn</strong> offer the most comfortable conditions. In summer, during the June-to-November bathing season, it's best to hike early morning or late afternoon, then enjoy the beach during the hottest hours. Forest tracks, however, are closed to the public during the fire season.</p>
 
 <h3 class="p1">Can hiking and the beach be combined on the same day as a family?</h3>
 <p class="p2">Yes, it's the most common approach: a short morning walk followed by an afternoon at the <strong>beach</strong>. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for larger families.</p>

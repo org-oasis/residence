@@ -1,7 +1,7 @@
 ---
 title: "Which Waterfalls to Visit in the Skikda Wilaya?"
 description: "Waterfalls in the Skikda wilaya: where to find them inland, the best time for the approach walk and tips for planning the outing."
-heroAlt: "Waterfall in the wooded hinterland of the Skikda wilaya"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Which waterfalls can you visit in the Skikda wilaya?"
     a: "Several waterfalls lie in the wooded hinterland of the wilaya, away from the coastline of Filfila and Stora. They offer a cool alternative to beach days, usually requiring an approach walk from the nearest road to reach the site."

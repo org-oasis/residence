@@ -12,7 +12,7 @@ keywords:
   - activités enfants skikda
   - parc aquatique filfila
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Enfant jouant sur la plage de Filfila près de la Résidence Oasis, wilaya de Skikda"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Existe-t-il de vraies aires de jeux équipées à Skikda ?"

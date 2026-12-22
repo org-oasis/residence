@@ -2,7 +2,7 @@
 title: "Quelle est la politique d'annulation de la Résidence Oasis ?"
 description: "Annulation ou modification d'une réservation à la Résidence Oasis à Filfila : acompte par virement CCP, solde à l'arrivée, aucune caution."
 datePublished: "2026-10-04"
-dateModified: "2026-10-04"
+dateModified: "2026-12-22"
 cluster: "réservation"
 funnel: "BOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - modifier réservation appartement skikda
   - conditions réservation résidence oasis
 heroImage: "/assets/COMMON/03.avif"
-heroAlt: "Salon lumineux d'un appartement de la Résidence Oasis à Filfila, illustrant les conditions de réservation"
+heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 ogImage: "/og/og-reglement.png"
 faq:
   - q: "Quelle est la politique d'annulation de la Résidence Oasis ?"
@@ -94,7 +94,7 @@ faq:
 
 <h3>Cas fréquent : un vol retardé ou décalé</h3>
 
-<p>Aucun aéroport ne dessert directement Skikda : les arrivées passent par Constantine (Mohamed Boudiaf), à environ 100 km, ou par Annaba (Rabah Bitat), à environ 110 km. Un décalage de vol ou un trajet plus long que prévu depuis l'un de ces deux aéroports ne remet pas en cause la réservation si la résidence est prévenue à l'avance ; voir également les conseils pratiques sur l'<a href="/fr/blog/arrivee-tardive-residence-oasis">arrivée tardive à la Résidence Oasis</a> pour organiser ce type de situation sans stress.</p>
+<p>Aucun aéroport ne dessert directement Skikda : les arrivées passent par Constantine (Mohamed Boudiaf), à environ 100 km, ou par Annaba (Rabah Bitat), à environ 100 km. Un décalage de vol ou un trajet plus long que prévu depuis l'un de ces deux aéroports ne remet pas en cause la réservation si la résidence est prévenue à l'avance ; voir également les conseils pratiques sur l'<a href="/fr/blog/arrivee-tardive-residence-oasis">arrivée tardive à la Résidence Oasis</a> pour organiser ce type de situation sans stress.</p>
 
 <h2>Réserver en limitant le risque d'annulation</h2>
 

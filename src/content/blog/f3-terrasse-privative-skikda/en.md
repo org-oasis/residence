@@ -1,7 +1,7 @@
 ---
 title: "Is There an F3 with Private Terrace in Skikda? 2026 Guide"
 description: "F3 with private terrace in Skikda: what to verify, family capacity, rates and comparison with classic balconies in Filfila before booking."
-heroAlt: "F3 apartment with private terrace at Oasis Residence, Filfila, Skikda wilaya"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Does an F3 with private terrace exist in Skikda?"
     a: "Yes. The F3 Terrace at Oasis Residence in Filfila offers a top-floor three-room apartment with a strictly private terrace, accessible only from inside the unit. In the wilaya, most listings tagged as terrace actually refer to a balcony or a rooftop shared between several apartments, which does not provide the same privacy for a family stay."
@@ -10,13 +10,13 @@ faq:
   - q: "How many people can the F3 Terrace host?"
     a: "The F3 Terrace hosts 6 people on base capacity and up to 8 with the two available extra slots (€{{EXTRA_PERSON_EUR}} per night and per person extra). The format suits a family of 4 to 6 or two couples of friends, with two separate bedrooms, a spacious living room and the terrace for outdoor meals."
   - q: "Is the F3 with terrace suitable for a family of 4?"
-    a: "Yes, it is one of the most suitable formats for a family of 4 in Skikda. The two separate bedrooms provide independent parent-child sleeping, the living room leaves room for shared time, and the private terrace serves as a safe outdoor courtyard for children. Free parking eases round-trips with stroller and gear."
+    a: "Yes, it is one of the most suitable formats for a family of 4 in Skikda. The two separate bedrooms provide independent parent-child sleeping, the living room leaves room for shared time, and the private terrace adds outdoor space, to be used with an adult. Free parking eases round-trips with stroller and gear."
   - q: "How much does a night in an F3 with terrace in Skikda cost?"
     a: "The reference high-season rate is €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DA per night for 6-person capacity, about €18 per person. Off-season, the rate drops to around €49 / 13,000 DA per night. Cost per person remains very competitive against equivalent hotel options for an extended family."
   - q: "What is the size of the F3 terrace?"
     a: "The terrace is large enough to host a dining table for 6 to 8, lounge chairs and a separate drinks corner without blocking circulation. Exposure and space allow a sunbed for naps or laundry drying away from the living rooms, which is practical for a week-long summer stay."
   - q: "Is the terrace safe for children?"
-    a: "Yes. The terrace has compliant guardrails and a flat surface with no hazardous step. It remains advisable never to leave a young child unattended on a terrace, whatever the configuration. The interior being reachable through a standard door, indoor-outdoor transit is simple and allows continuous supervision."
+    a: "Only with an adult beside them. The terrace is on the 3rd floor, surrounded by a wall of normal height: a young child must never be left there alone, and chairs and tables belong away from the edge. Keep the door closed when nobody is watching."
   - q: "Can the sea be seen from the F3 terrace?"
     a: "Yes, the F3 terrace offers an open view onto the Filfila Mediterranean coast. The view depends on the season (light, vegetation) but remains open year-round. For a photographic preview, the residence gallery provides several shots taken from the terrace at different times of day."
   - q: "What equipment is included in the F3 Terrace?"
@@ -109,7 +109,7 @@ faq:
   <li>Family of 4 to 6 on a summer stay of 7 nights or more</li>
   <li>Two couples of friends sharing a unit without sacrificing privacy</li>
   <li>Grandparents hosting their children and grandchildren over a week</li>
-  <li>Single-parent family with 3 to 5 children seeking a safe outdoor space</li>
+  <li>Single-parent family with 3 to 5 children seeking a private outdoor space</li>
   <li>Diaspora returning home with extended family for a 10 to 14-night stay</li>
 </ul>
 
@@ -199,7 +199,7 @@ faq:
 <p class="p2">The F3 Terrace hosts <strong>6 people on base capacity</strong> and up to 8 with the two extra slots (€{{EXTRA_PERSON_EUR}} per night and per person). The format suits a family of 4 to 6 or two couples of friends, with two separate bedrooms, a spacious living room and the terrace for outdoor meals.</p>
 
 <h3 class="p1">Is the F3 with terrace suitable for a family of 4?</h3>
-<p class="p2">Yes, it is one of the most suitable formats for a <strong>family of 4</strong> in Skikda. The two separate bedrooms provide independent parent-child sleeping, the living room leaves room for shared time, and the terrace serves as an outdoor courtyard for children. Also see <a href="/en/gallery">view apartment images</a>.</p>
+<p class="p2">Yes, it is one of the most suitable formats for a <strong>family of 4</strong> in Skikda. The two separate bedrooms provide independent parent-child sleeping, the living room leaves room for shared time, and the terrace adds outdoor space, to be used with an adult. Also see <a href="/en/gallery">view apartment images</a>.</p>
 
 <h3 class="p1">How much does a night in an F3 with terrace in Skikda cost?</h3>
 <p class="p2">The reference high-season rate is <strong>€{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DA</strong> per night for 6 people, about €18 per person. Off-season, the rate drops to around €49 / 13,000 DA. Cost per person remains competitive against equivalent hotel options for an extended family.</p>
@@ -208,7 +208,7 @@ faq:
 <p class="p2">The <strong>terrace</strong> is large enough to host a dining table for 6 to 8, lounge chairs and a separate drinks corner without blocking circulation. Space also allows a sunbed for naps or laundry drying away from the living rooms.</p>
 
 <h3 class="p1">Is the terrace safe for children?</h3>
-<p class="p2">Yes. The terrace has <strong>compliant guardrails</strong> and a flat surface with no hazardous step. It remains advisable never to leave a young child unattended. The interior being reachable through a standard door, indoor-outdoor transit is simple and allows continuous supervision.</p>
+<p class="p2">Only with an adult beside them. The terrace is on the 3rd floor, surrounded by a wall of normal height: a young child must never be left there alone, and chairs and tables belong away from the edge. Keep the door closed when nobody is watching.</p>
 
 <h3 class="p1">Can the sea be seen from the F3 terrace?</h3>
 <p class="p2">Yes. The F3 terrace offers an <strong>open view onto the Mediterranean coast</strong> of Filfila. The view depends on season and light but remains open year-round. For a photographic preview, <a href="/en/blog">more tips on the blog</a> link to the residence's visual galleries.</p>

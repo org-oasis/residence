@@ -11,7 +11,7 @@ keywords:
   - location appartement filfila
   - vacances bord de mer skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Vue de la côte méditerranéenne près de la Résidence Oasis à Filfila, Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quelle zone de Skikda choisir pour des vacances en bord de mer ?"

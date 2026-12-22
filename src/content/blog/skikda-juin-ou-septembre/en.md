@@ -1,7 +1,7 @@
 ---
 title: "Is It Better to Visit Skikda in June or September? 2026 Guide"
 description: "Skikda in June vs September: weather, rates, crowds and activities compared to help you pick the best low-season window for your stay."
-heroAlt: "View of the Filfila coast outside peak season from Oasis Residence, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Is it better to visit Skikda in June or September?"
     a: "Both periods are excellent and roughly equivalent. June brings longer days and a mood that builds gradually towards summer, with the sea still a bit cool early in the month. September benefits from a sea already warmed by summer and softer light, with crowds thinning progressively."
@@ -96,7 +96,7 @@ faq:
 
 <p>Availability stays noticeably wider across these two months than in July-August, leaving comfortable room to plan a stay. Booking two to three weeks ahead is generally enough, except for the most requested formats such as the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, whose extended capacity appeals to both families and pairs of couples.</p>
 
-<p>Booking is done directly via WhatsApp with the residence, with a one-night deposit paid by bank transfer to confirm the dates, then the balance settled on arrival in dinars or euros depending on the traveller's preference. This direct booking avoids third-party platform commissions, an extra saving lever on an already advantageous period rate-wise.</p>
+<p>Booking is done directly via WhatsApp with the residence, with a one-night deposit paid by CCP transfer to confirm the dates, then the balance settled on arrival in dinars or euros depending on the traveller's preference. This direct booking avoids third-party platform commissions, an extra saving lever on an already advantageous period rate-wise.</p>
 
 <h2>Conclusion</h2>
 
@@ -121,4 +121,3 @@ faq:
 
 <h3 class="p1">Do you need to book further ahead in June than in September?</h3>
 <p class="p2">No, both periods offer noticeably wider availability than July-August. Booking <strong>two to three weeks ahead</strong> is generally enough, versus four to six weeks for high season. Book via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
-</content>

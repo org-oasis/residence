@@ -1,7 +1,7 @@
 ---
 title: "Where to eat vegetarian or vegan in Skikda?"
 description: "Eating vegetarian in Skikda: the real state of restaurant options, practical alternatives, and cooking yourself in an equipped apartment in Filfila."
-heroAlt: "Fresh vegetable and produce stall typical of a local market near Skikda, for vegetarian cooking"
+heroAlt: "Algerian flag planted in the sand of a beach"
 faq:
   - q: "Are there vegetarian restaurants in Skikda?"
     a: "Restaurants that are exclusively vegetarian remain rare in Skikda. Local cuisine is traditionally centred on meat and fish. That said, many traditional dishes (vegetables, legumes, salads, pastries) are vegetarian by nature and available almost everywhere, even without a dedicated menu."
@@ -10,9 +10,9 @@ faq:
   - q: "How do you eat vegan in Skikda, beyond vegetarian?"
     a: "Strict vegan (no eggs, no dairy) requires more vigilance, as traditional pastries often use butter, honey or eggs. The most reliable solution remains cooking for yourself using fresh produce bought at the market, controlling every ingredient."
   - q: "Where to buy fresh produce for vegetarian cooking in Filfila?"
-    a: "The Filfila market offers plenty of fresh fruit and vegetables, enough to put together varied vegetarian meals throughout a stay. It's the most economical and flexible option for anyone staying in an apartment with a full kitchen."
+    a: "Filfila's neighbourhood shops sell everyday fruit and vegetables. For a wider choice, the market in central Skikda is about 20 km and 25 minutes away by road. Cooking this way is the most economical and flexible option for anyone staying in an apartment with a full kitchen."
   - q: "Do Résidence Oasis apartments make it easy to cook vegetarian?"
-    a: "Yes, each of the 7 apartments has a fully equipped kitchen (hob, oven, fridge), which makes it possible to freely prepare vegetarian or vegan meals from produce bought at local markets, without relying entirely on the restaurant scene."
+    a: "Yes, each of the 7 apartments has a fully equipped kitchen (hob, oven, fridge), which makes it possible to freely prepare vegetarian or vegan meals from produce bought in Filfila's shops or at the Skikda market, without relying entirely on the restaurant scene."
   - q: "Which traditional desserts in Skikda are vegetarian?"
     a: "Most traditional oriental pastries are vegetarian, made from semolina, honey, almonds or walnuts. They are generally not vegan, however, since butter, honey and sometimes eggs are part of the classic recipe."
 ---
@@ -59,7 +59,7 @@ faq:
   <tbody>
     <tr><td>Vegetarian</td><td>Moderate</td><td>Ask for a meat-free version of the dish</td></tr>
     <tr><td>Strict vegan</td><td>Low at restaurants</td><td>Butter, honey, eggs common in pastries</td></tr>
-    <tr><td>Home cooking</td><td>High</td><td>Requires an equipped kitchen and a nearby market</td></tr>
+    <tr><td>Home cooking</td><td>High</td><td>Requires an equipped kitchen and some shopping</td></tr>
   </tbody>
 </table>
 
@@ -71,9 +71,9 @@ faq:
 
 <p>For a vegetarian or vegan stay without constraints, cooking in an equipped apartment remains the most flexible solution. It allows full control over every ingredient, without depending on a waiter's interpretation of "meat-free".</p>
 
-<h3>The Filfila market for fresh produce</h3>
+<h3>Where to buy fresh produce</h3>
 
-<p>The <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a> offers fresh fruit and vegetables in enough quantity to put together varied meals throughout a stay. It's the most economical option for a vegetarian or vegan diet, and it's a good way to discover seasonal local produce rather than relying solely on what restaurants offer.</p>
+<p>Filfila has no market, but its <a href="/en/blog/marche-filfila-produits-frais">neighbourhood shops</a> sell everyday fruit and vegetables. For more varied meals, the market in central Skikda, about 20 km and 25 minutes by road, offers a wider choice. Cooking for yourself is the most economical option for a vegetarian or vegan diet, and it's a good way to discover seasonal local produce rather than relying solely on what restaurants offer.</p>
 
 <h3>An equipped kitchen in each of the 7 apartments</h3>
 
@@ -88,7 +88,7 @@ faq:
 
 <h2>Balancing restaurants and home cooking during the stay</h2>
 
-<p>The most comfortable approach for a vegetarian traveller is to alternate: a few outings to try the <a href="/en/blog/specialites-culinaires-skikda">culinary specialities of Skikda</a> adapted on request, and meals cooked at home on other days, using produce from the Filfila market. This avoids the frustration of constantly searching for a suitable restaurant while still enjoying local culinary discovery.</p>
+<p>The most comfortable approach for a vegetarian traveller is to alternate: a few outings to try the <a href="/en/blog/specialites-culinaires-skikda">culinary specialities of Skikda</a> adapted on request, and meals cooked at home on other days, using produce bought in Filfila or at the Skikda market. This avoids the frustration of constantly searching for a suitable restaurant while still enjoying local culinary discovery.</p>
 
 <h3>Stocking up on basics before arrival</h3>
 
@@ -105,7 +105,7 @@ faq:
   <li>Confusing the absence of a dedicated vegetarian menu with a total absence of options</li>
   <li>Treating all traditional pastries as vegan when they often contain butter or honey</li>
   <li>Booking accommodation without an equipped kitchen while planning to eat only at restaurants</li>
-  <li>Not planning a visit to the Filfila market early in the stay to stock up</li>
+  <li>Not planning a trip to the market in central Skikda early in the stay to stock up</li>
 </ul>
 
 <h2>Where to stay to cook easily in Filfila</h2>
@@ -118,7 +118,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Eating <strong>vegetarian in Skikda</strong> takes a bit of planning rather than relying on a dedicated restaurant scene, which remains very limited. Adapting your order at regular establishments works for most meals, but the most reliable solution, especially for a strict vegan diet, remains cooking for yourself using fresh produce from the Filfila market, in one of the residence's equipped kitchens. For more culinary leads in the province, <a href="/en/blog">more tips on the blog</a> cover restaurants, markets and local specialities.</p>
+<p>Eating <strong>vegetarian in Skikda</strong> takes a bit of planning rather than relying on a dedicated restaurant scene, which remains very limited. Adapting your order at regular establishments works for most meals, but the most reliable solution, especially for a strict vegan diet, remains cooking for yourself using fresh produce bought in Filfila or at the Skikda market, in one of the residence's equipped kitchens. For more culinary leads in the province, <a href="/en/blog">more tips on the blog</a> cover restaurants, markets and local specialities.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -132,7 +132,7 @@ faq:
 <p class="p2">Strict vegan requires more vigilance, as pastries often use butter or honey. The most reliable solution remains <strong>cooking for yourself</strong> using fresh produce bought at the market.</p>
 
 <h3 class="p1">Where to buy fresh produce for vegetarian cooking in Filfila?</h3>
-<p class="p2">The <a href="/en/blog/marche-filfila-produits-frais">Filfila market</a> offers fresh fruit and vegetables in quantity, the most economical option for anyone staying in an apartment with a full kitchen.</p>
+<p class="p2"><a href="/en/blog/marche-filfila-produits-frais">Filfila's neighbourhood shops</a> sell everyday fruit and vegetables. For a wider choice, the market in central Skikda is about 20 km away. It's the most economical option for anyone staying in an apartment with a full kitchen.</p>
 
 <h3 class="p1">Do Résidence Oasis apartments make it easy to cook vegetarian?</h3>
 <p class="p2">Yes, each of the <strong>7 apartments</strong> has an equipped kitchen (hob, oven, fridge), which makes it possible to freely prepare vegetarian or vegan meals from produce bought locally.</p>

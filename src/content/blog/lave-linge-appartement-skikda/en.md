@@ -12,7 +12,7 @@ keywords:
   - equipped apartment washing machine
   - long stay laundry skikda
 heroImage: "/assets/1-STUDIO/01.avif"
-heroAlt: "Equipped interior of an apartment at Résidence Oasis in Filfila, Skikda province"
+heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Do all Résidence Oasis apartments have a washing machine?"

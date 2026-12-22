@@ -7,7 +7,7 @@ keywords:
   - contact residence oasis skikda
   - seasonal rental assistance skikda
   - wifi air conditioning apartment filfila
-heroAlt: "Façade of Résidence Oasis in Filfila, Jeanne d'Arc neighbourhood, Skikda province"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "What should you do if something goes wrong during your stay at Résidence Oasis?"
     a: "Contact the team directly by WhatsApp, Telegram or phone, the three channels available to report any issue. The front desk for the 7 Filfila apartments stays reachable 24/7, which makes it possible to quickly report a malfunction, a question about an appliance, or any other concern, without going through a third-party platform."

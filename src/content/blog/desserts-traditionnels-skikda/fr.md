@@ -2,7 +2,7 @@
 title: "Quels desserts traditionnels goûter à Skikda ?"
 description: "Baklawa, makroud, kalb el louz, griouech : les desserts traditionnels à goûter à Skikda, où les trouver et comment les préparer en appartement équipé."
 datePublished: "2026-08-14"
-dateModified: "2026-08-14"
+dateModified: "2026-12-22"
 cluster: "gastronomie"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - douceurs algériennes skikda
   - où manger un dessert à skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Assortiment de pâtisseries orientales et thé à la menthe servis sur une table à Skikda"
+heroAlt: "Vue aérienne du front de mer, de la route côtière et d'un parc aquatique, wilaya de Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels sont les desserts traditionnels à goûter à Skikda ?"
@@ -75,7 +75,7 @@ faq:
   <tbody>
     <tr><td>Quartier Jeanne d'Arc (Filfila)</td><td>Sur place</td><td>Commerces de proximité, choix limité</td></tr>
     <tr><td>Centre-ville de Skikda</td><td>~20 km</td><td>Pâtisseries traditionnelles, large choix</td></tr>
-    <tr><td>Port de Stora</td><td>~20 minutes en voiture</td><td>Cafés en bord de mer avec pâtisseries</td></tr>
+    <tr><td>Port de Stora</td><td>~30 minutes en voiture</td><td>Cafés en bord de mer avec pâtisseries</td></tr>
   </tbody>
 </table>
 
@@ -143,7 +143,7 @@ faq:
 <p class="p2">Oui, beaucoup sont traditionnellement associés aux <strong>mariages, à l'Aïd ou aux repas de famille</strong> du vendredi. Pendant le ramadan, ils occupent une place particulière au moment de la rupture du jeûne.</p>
 
 <h3 class="p1">Peut-on préparer ces desserts soi-même pendant le séjour ?</h3>
-<p class="p2">Oui, avec une <strong>cuisine équipée avec four</strong>. Les appartements de la Résidence Oasis à Filfila comprennent tous une cuisine complète, ce qui permet d'acheter semoule, miel et fruits secs sur place, notamment via le <a href="/fr/blog/marche-filfila-produits-frais">marché de Filfila</a>.</p>
+<p class="p2">Oui, avec une <strong>cuisine équipée avec four</strong>. Les appartements de la Résidence Oasis à Filfila comprennent tous une cuisine complète, ce qui permet d'acheter semoule, miel et fruits secs dans les <a href="/fr/blog/marche-filfila-produits-frais">commerces de proximité de Filfila</a> pour l'essentiel, ou au marché du centre de Skikda, à environ 20 km, pour un choix plus large.</p>
 
 <h3 class="p1">Ces desserts conviennent-ils aux enfants ?</h3>
 <p class="p2">Globalement oui, en particulier le <strong>kalb el louz et le griouech</strong>, servis en petites bouchées faciles à partager. Le baklawa et le makroud restent très sucrés, ce qui invite à surveiller les portions des plus jeunes.</p>

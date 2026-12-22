@@ -1,7 +1,7 @@
 ---
 title: "Where to Watch Birds Near Skikda, at Guerbès-Senhadja?"
 description: "Guerbès-Senhadja wetland near Skikda: birdwatching, best season, access from Filfila and practical tips for the visit."
-heroAlt: "Coastal wetland of Guerbès-Senhadja, a stopover for migratory birds east of the Skikda region"
+heroAlt: "Sandy beach and waves in front of wooded mountains"
 faq:
   - q: "Where is the Guerbès-Senhadja wetland located?"
     a: "In the east of Skikda province, on the same road axis as Chetaïbi. From Filfila, which already lies east of the town, the road heads straight east: about 23 km and half an hour to the Guerbès area, without going back through Skikda."
@@ -12,9 +12,9 @@ faq:
   - q: "Do you need a guide to visit the wetland?"
     a: "It's not required, but a local guide familiar with the site helps spot the best observation points and keep a respectful distance from the wildlife. Without a guide, bringing binoculars and sticking to existing paths remains the best approach for a first visit."
   - q: "Can this visit be combined with Chetaïbi?"
-    a: "Yes, the reserve sits on the same axis as the trip to Chetaïbi, allowing a morning of birdwatching and an afternoon on the fishing village's coves, or the reverse, for travellers with a full day available."
+    a: "Yes, the site sits on the same axis as the trip to Chetaïbi, allowing a morning of birdwatching and an afternoon on the fishing village's coves, or the reverse, for travellers with a full day available."
   - q: "Is the visit suitable for children?"
-    a: "It suits children already familiar with nature and able to stay calm and quiet near the observation areas, a necessary condition for spotting birds without scaring them off. For a shorter and more accessible nature outing with the family, the Filfila nature reserve, much closer to the residence, remains a simpler alternative."
+    a: "It suits children already familiar with nature and able to stay calm and quiet near the observation areas, a necessary condition for spotting birds without scaring them off. For a shorter and simpler family outing, a walk on Larbi Ben M'hidi beach, in Filfila, remains a good alternative."
 ---
 
 <p>The <strong>Guerbès-Senhadja wetland</strong>, east of the Skikda region, ranks among the sites least known to passing visitors yet among the most interesting for birdwatching in the area. From Filfila, the road heads east, on the same axis as Chetaïbi: about 23 km and half an hour to the surroundings of this protected wetland.</p>
@@ -27,11 +27,11 @@ faq:
 
 <h3>Location relative to Skikda and Chetaïbi</h3>
 
-<p>The wetland lies inland, east of Skikda town centre, on an axis close to the one serving Chetaïbi further along the coast. The Filfila nature reserve is directly accessible from the Jeanne d'Arc district. Guerbès-Senhadja takes about half an hour by car heading east, without going through Skikda: a half-day outing.</p>
+<p>The wetland lies inland, east of Skikda town centre, on an axis close to the one serving Chetaïbi further along the coast. From the Jeanne d'Arc district, Guerbès-Senhadja takes about half an hour by car heading east, without going through Skikda: a half-day outing.</p>
 
 <h3>A different ecosystem from Filfila's</h3>
 
-<p>Where the Filfila reserve combines cork oak forest, dunes and wetland on a single coastal massif, Guerbès-Senhadja is dominated by more open bodies of water and marshes, a habitat that particularly favours waterbirds over forest wildlife.</p>
+<p>Where Filfila combines wooded hills and a long sandy beach, Guerbès-Senhadja is dominated by more open bodies of water and marshes, a habitat that particularly favours waterbirds over forest wildlife.</p>
 
 <h2>What birds to watch at Guerbès-Senhadja</h2>
 
@@ -71,26 +71,26 @@ faq:
 
 <p>Unlike Filfila's beaches or Stora harbour, Guerbès-Senhadja receives few visitors outside birdwatching enthusiasts and local residents. This low footfall directly benefits the wildlife, less disturbed than it would be at a more publicised site. Occasional visitors do well to adopt the same habits as regulars: staying discreet, keeping noise down and avoiding straying off existing paths so as not to damage the marsh vegetation.</p>
 
-<h2>Guerbès-Senhadja compared to the Filfila nature reserve</h2>
+<h2>Guerbès-Senhadja compared to the Filfila forest</h2>
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Guerbès-Senhadja</th><th>Filfila nature reserve</th></tr>
+    <tr><th>Criterion</th><th>Guerbès-Senhadja</th><th>Filfila forest</th></tr>
   </thead>
   <tbody>
     <tr><td>Distance from Filfila</td><td>About 23 km, to the east</td><td>On site, Filfila massif</td></tr>
-    <tr><td>Dominant ecosystem</td><td>Water bodies and marshes</td><td>Cork oak forest, dunes, wetland</td></tr>
-    <tr><td>Main activity</td><td>Birdwatching</td><td>Nature walk, varied wildlife</td></tr>
-    <tr><td>Access</td><td>Car essential</td><td>Nearby, easy access</td></tr>
-    <tr><td>Best for</td><td>Birdwatching enthusiasts</td><td>Family nature outing</td></tr>
+    <tr><td>Dominant ecosystem</td><td>Water bodies and marshes</td><td>Wooded hills, cork oak and maquis</td></tr>
+    <tr><td>Main activity</td><td>Birdwatching</td><td>Walking, outside the fire season</td></tr>
+    <tr><td>Access</td><td>Car essential</td><td>Nearby, closed to the public during the fire season</td></tr>
+    <tr><td>Best for</td><td>Birdwatching enthusiasts</td><td>Short walk in autumn or winter</td></tr>
   </tbody>
 </table>
 
-<p>For a first taste of the region's nature without a long drive, the <a href="/en/blog/reserve-naturelle-filfila">Filfila nature reserve</a> remains the simplest outing from the residence. Guerbès-Senhadja appeals more to travellers already familiar with the area or specifically interested in birdwatching.</p>
+<p>The <a href="/en/blog/reserve-naturelle-filfila">Filfila forest</a> is the closest to the residence, but it is not open all year round. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). Guerbès-Senhadja remains the better outing for anyone interested in birds.</p>
 
 <h2>Combining with Chetaïbi and the rest of the region's east</h2>
 
-<p>The wetland sits on the same axis as the trip to <a href="/en/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, allowing a morning of birdwatching followed by an afternoon on the fishing village's coves. For a more ambitious programme, the whole outing can also fit into a trip toward <a href="/en/blog/annaba-depuis-skikda">Annaba</a>, further along the same coastal road. Travellers looking for other hiking or nature-outing ideas in the region can also check the article on the <a href="/en/blog/meilleures-randonnees-wilaya-skikda">best hikes in the Skikda region</a>.</p>
+<p>The wetland sits on the same axis as the trip to <a href="/en/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, allowing a morning of birdwatching followed by an afternoon on the fishing village's coves. For a more ambitious programme, the whole outing can also fit into a trip toward <a href="/en/blog/annaba-depuis-skikda">Annaba</a>, further east. Travellers looking for other hiking or nature-outing ideas in the region can also check the article on the <a href="/en/blog/meilleures-randonnees-wilaya-skikda">best hikes in the Skikda region</a>.</p>
 
 <h2>Common mistakes to avoid</h2>
 
@@ -112,7 +112,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, making it easy to plan a stay combining Filfila's beaches with nature trips toward the region's east. For any question before booking, the <a href="/en/contact">contact page and directions</a> brings together all direct channels.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, making it easy to plan a stay combining Filfila's beaches with nature trips toward the region's east. For any question before booking, the <a href="/en/contact">contact page and directions</a> brings together all direct channels.</p>
 
 <h2>Conclusion</h2>
 
@@ -133,7 +133,7 @@ faq:
 <p class="p2">It's not required, but a <strong>local guide</strong> helps spot the best observation points. Without a guide, bring binoculars and stick to existing paths.</p>
 
 <h3 class="p1">Can this visit be combined with Chetaïbi?</h3>
-<p class="p2">Yes, the reserve sits on the same axis as the trip to <a href="/en/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, allowing a morning of birdwatching and an afternoon on the coves.</p>
+<p class="p2">Yes, the site sits on the same axis as the trip to <a href="/en/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, allowing a morning of birdwatching and an afternoon on the coves.</p>
 
 <h3 class="p1">Is the visit suitable for children?</h3>
-<p class="p2">It suits children able to stay calm near the observation areas. For a simpler nature outing, the <a href="/en/blog/reserve-naturelle-filfila">Filfila nature reserve</a>, much closer to the residence, remains a more accessible alternative.</p>
+<p class="p2">It suits children able to stay calm near the observation areas. For a simpler outing, a walk on <strong>Larbi Ben M'hidi beach</strong>, in Filfila, remains a good alternative.</p>

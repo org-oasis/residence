@@ -1,23 +1,23 @@
 ---
 title: "Where to Take a Boat Excursion in Skikda? 2026 Guide"
-description: "Boat excursions in Skikda: departures from Stora, accessible coves, sea caves, indicative rates and tips for choosing the right trip."
-heroAlt: "Pleasure boat cruising the rocky coastline of Skikda near Stora"
+description: "Boat excursions in Skikda: departures from Stora, accessible coves, Collo's sea caves, indicative rates and tips for choosing the right trip."
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Where do boat excursions in Skikda depart from?"
-    a: "Most sea trips depart from the port of Stora, west of Skikda, where converted fishing boats and a handful of small pleasure craft offer on-demand tours. It is the most convenient and busiest starting point for reaching nearby coves and sea caves."
+    a: "Most sea trips depart from the port of Stora, west of Skikda, where converted fishing boats and a handful of small pleasure craft offer on-demand tours. It is the most convenient and busiest starting point for reaching nearby coves."
   - q: "What is the average duration of a boat excursion?"
     a: "Expect generally between 1.5 and 3 hours for a classic trip along the rocky coast, including one or two swim stops in isolated coves. Some full-day trips exist in high season, with a lunch break on a beach only reachable by sea."
   - q: "Should you book in advance in summer?"
     a: "Yes, strongly recommended in July-August. Demand is high and the number of available boats stays limited. Booking 2 to 3 days ahead, or the evening before for a morning slot, avoids disappointment. Off-season, it is often possible to negotiate a trip on the spot at the port."
   - q: "Can you see sea caves from the boat?"
-    a: "Yes, the rocky coastline between Stora and Filfila includes several cavities and fissures accessible by shallow-draft boat, especially in calm seas. The pilot adapts the route to the day's conditions; some caves are only visitable when the sea is flat, typically early morning."
+    a: "The best-known sea caves of the province are in Collo, about 85 km from Filfila, and are seen by boat in calm seas. Near Stora, no cave visit is guaranteed: ask the pilot at the harbour before boarding."
   - q: "What budget should be planned for a boat trip in Skikda?"
     a: "Rates vary considerably depending on duration, number of passengers and season. A short group trip works out significantly cheaper per person than a private charter. It is recommended to negotiate directly with the pilot at the port and clarify the total price before departure, fuel and stops included."
   - q: "Are boat excursions suitable for children?"
     a: "Yes for most calm coastal trips, provided life jackets are available for each child and their availability is checked before boarding. Swim stops in coves are generally popular with families, but caution is needed regarding depth and submerged rocks."
 ---
 
-<p>Taking a <strong>boat excursion in Skikda</strong> reveals a coastline the road almost never shows: isolated coves, steep cliffs, translucent water and sometimes small sea caves inaccessible on foot. The most practical starting point remains the port of Stora, a few kilometres from the town centre, where fishermen and small operators offer trips on demand, especially during the summer season.</p>
+<p>Taking a <strong>boat excursion in Skikda</strong> reveals a coastline the road almost never shows: isolated coves, steep cliffs and translucent water. The most practical starting point remains the port of Stora, a few kilometres from the town centre, where fishermen and small operators offer trips on demand, especially during the summer season.</p>
 
 <p>Unlike other Mediterranean destinations where sea excursions are highly organised with online ticketing, fixed schedules and a dedicated fleet, the offering in Skikda stays artisanal. That means more flexibility and negotiable rates, but also fewer formal guarantees: knowing where to ask, when to book and what to check before boarding matters. This article details the possible departure points, the areas worth exploring, the best period and the precautions to take to fully enjoy a sea trip from the Filfila area.</p>
 
@@ -35,19 +35,19 @@ faq:
 
 <h2>What to see during a boat excursion from Skikda</h2>
 
-<p>The <strong>rocky coastline between Stora and Filfila</strong> is the main draw of sea trips. The rugged relief, shaped by the region's ancient volcanic activity, forms deep coves, spectacular cliffs and rock formations unique along the Algerian coast.</p>
+<p>The <strong>rocky coastline around Stora</strong> is the main draw of sea trips. Its rugged relief forms coves and cliffs that are hard to see from the road.</p>
 
 <h3>Isolated coves and translucent water</h3>
 
 <p>Several coves are only reachable by sea, with no practicable trail from the road. The water there is generally clearer than at busy beaches, since these areas receive far fewer visitors. One or two swim stops in these coves are often the highlight of the trip.</p>
 
-<h3>Sea caves and rock fissures</h3>
+<h3>Sea caves: mainly around Collo</h3>
 
-<p>The geological formation of the Skikda coastline includes several natural cavities accessible by boat, particularly when the sea is flat. Some pilots know narrow passages leading to small caves where light crosses the water spectacularly early in the morning. These visits depend entirely on the day's conditions and the local pilot's know-how.</p>
+<p>The best-known sea caves of the province open at the foot of the cliffs of <a href="/en/blog/visiter-collo-depuis-skikda">Collo</a>, about 85 km from Filfila. They are seen by boat, leaving from Collo in calm seas. Near Stora, ask at the harbour what can be approached on the day: it all depends on the sea and the pilot.</p>
 
 <h3>Coastal views from the open sea</h3>
 
-<p>Even without a particular stop, cruising along the coast offers a fresh perspective on the relief of Filfila and its surroundings, on Filfila national park as seen from the sea, and on the entire bay of Skikda. It's a different way of grasping the local geography compared to a simple beach day.</p>
+<p>Even without a particular stop, cruising along the coast offers a fresh perspective on the wooded hills of Filfila and its surroundings, and on the entire bay of Skikda. It's a different way of grasping the local geography compared to a simple beach day.</p>
 
 <h2>When to take a boat excursion in Skikda</h2>
 
@@ -66,14 +66,14 @@ faq:
 
 <h3>Morning, the preferred time</h3>
 
-<p>The sea is usually calmer early in the morning, before the thermal wind picks up around midday. It's also when the low-angle light flatters the cliffs and eases access to the narrowest caves. Booking a morning trip remains the safest choice for a comfortable outing.</p>
+<p>The sea is usually calmer early in the morning, before the thermal wind picks up around midday. It's also when the low-angle light flatters the cliffs. Booking a morning trip remains the safest choice for a comfortable outing.</p>
 
 <h2>How to organise your boat trip</h2>
 
 <p>Unlike a standardised online booking, organising a <strong>boat excursion in Skikda</strong> requires a more direct, local approach.</p>
 
 <ul>
-  <li>Head to the port of Stora in late morning or early afternoon to check availability</li>
+  <li>Head to the port of Stora to check availability</li>
   <li>Ask local shops and cafés around the port, often well informed about active operators</li>
   <li>Negotiate the total rate before boarding (duration, number of passengers, planned stops)</li>
   <li>Check that life jackets are available for all passengers, especially children</li>
@@ -116,12 +116,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>boat excursion in Skikda</strong> remains an artisanal yet authentic experience: departure from the port of Stora, isolated coves, possible sea caves and a unique view of the Filfila coastline. The best period runs from June to September, with a preference for morning trips and advance booking in high season. To organise a full stay around this activity, the <a href="/en/apartments">available studios and F2/F3 units</a> at Oasis Residence provide a practical base a few minutes from the port, and <a href="/en/blog">more tips on the blog</a> detail other water activities and excursions in the region.</p>
+<p>A <strong>boat excursion in Skikda</strong> remains an artisanal yet authentic experience: departure from the port of Stora, isolated coves and a view of the Filfila coastline. The best period runs from June to September, with a preference for morning trips and advance booking in high season. To organise a full stay around this activity, the <a href="/en/apartments">available studios and F2/F3 units</a> at Oasis Residence provide a practical base just under 30 minutes from Stora harbour, and <a href="/en/blog">more tips on the blog</a> detail other water activities and excursions in the region.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where do boat excursions in Skikda depart from?</h3>
-<p class="p2">Most sea trips depart from the <strong>port of Stora</strong>, west of Skikda, where converted fishing boats and a handful of small pleasure craft offer on-demand tours. It is the most convenient starting point for reaching nearby coves and sea caves.</p>
+<p class="p2">Most sea trips depart from the <strong>port of Stora</strong>, west of Skikda, where converted fishing boats and a handful of small pleasure craft offer on-demand tours. It is the most convenient starting point for reaching nearby coves.</p>
 
 <h3 class="p1">What is the average duration of a boat excursion?</h3>
 <p class="p2">Expect generally between <strong>1.5 and 3 hours</strong> for a classic trip along the rocky coast, including one or two swim stops in isolated coves. Some full-day trips exist in high season, with a lunch break on a beach only reachable by sea.</p>
@@ -130,11 +130,10 @@ faq:
 <p class="p2">Yes, strongly recommended in <strong>July-August</strong>. Demand is high and the number of available boats stays limited. Booking 2 to 3 days ahead avoids disappointment. Off-season, it is often possible to negotiate a trip on the spot at the port.</p>
 
 <h3 class="p1">Can you see sea caves from the boat?</h3>
-<p class="p2">Yes, the rocky coastline between Stora and Filfila includes several cavities and fissures accessible by boat, especially in <strong>calm seas</strong>. The pilot adapts the route to the day's conditions; some caves are only visitable early in the morning.</p>
+<p class="p2">The best-known sea caves of the province are in <strong>Collo</strong>, about 85 km from Filfila, and are seen by boat in calm seas. Near Stora, no cave visit is guaranteed: ask the pilot before boarding.</p>
 
 <h3 class="p1">What budget should be planned for a boat trip in Skikda?</h3>
 <p class="p2">Rates vary considerably depending on duration, number of passengers and season. A <strong>group trip</strong> works out significantly cheaper per person than a private charter. Always negotiate the total price before departure, fuel and stops included.</p>
 
 <h3 class="p1">Are boat excursions suitable for children?</h3>
 <p class="p2">Yes for most calm coastal trips, provided <strong>life jackets</strong> are available for each child and their availability is checked before boarding. Swim stops in coves are generally popular with families.</p>
-</content>

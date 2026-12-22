@@ -1,10 +1,10 @@
 ---
 title: "Can You Paddleboard and Kayak in Filfila?"
-description: "Paddleboarding and kayaking in Filfila, Skikda: sheltered spots, gear rental, family safety and the best time for a session in 2026."
-heroAlt: "Calm early-morning water suited to paddleboarding and kayaking along the Filfila coast, Skikda region"
+description: "Paddleboarding and kayaking in Filfila, Skikda: where to go, gear rental, family safety and the best time for a session in 2026."
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Can you paddleboard and kayak in Filfila?"
-    a: "Yes. Filfila's beaches, 700 m from Résidence Oasis, generally offer sheltered water well suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November, leaving a wide window to practise, from a first calm-water try to a longer trip toward Stora."
+    a: "Yes. Filfila's beaches, 700 m from Résidence Oasis, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing."
   - q: "What's the difference between paddleboarding and kayaking for a beginner?"
     a: "Paddleboarding is practised standing on a board and mainly works your balance; it suits a short outing, often solo. Kayaking is practised seated, gives more stability from the first strokes, and lets you cover a longer distance without excessive fatigue, including two-up on a tandem kayak."
   - q: "Where can you rent paddleboard or kayak gear in Filfila?"
@@ -12,12 +12,12 @@ faq:
   - q: "Are paddleboarding and kayaking suitable for children?"
     a: "A tandem kayak suits a child accompanied by an adult in a sheltered area, with a life jacket sized to fit. Standing paddleboarding demands more balance and suits an older child better, under constant supervision. In both cases, staying within the usual swimming area remains the basic precaution."
   - q: "What's the best time to paddleboard in Filfila?"
-    a: "Early morning, when the sea is flattest, remains the most comfortable time, especially outside high season. June, September and early October offer still-pleasant water with a calmer sea than in the height of summer, while staying within the June-to-November bathing season."
+    a: "Early morning, when the sea is flattest, remains the most comfortable time, especially outside high season. June, September and early October offer still-pleasant water with a calmer sea than in the height of summer. In October no rescue post is open: you go out at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021."
   - q: "Can you combine paddleboarding or kayaking with a boat excursion to Stora?"
     a: "Yes, it's a good way to vary an active stay. A morning paddleboard or kayak session near Filfila pairs well with an afternoon boat excursion from Stora harbour, about 30 minutes by car, to discover the rocky coast's coves otherwise unreachable."
 ---
 
-<p>Yes, <strong>paddleboarding and kayaking</strong> are easy to practise along Filfila's beaches, 700 m from Résidence Oasis, in water that is generally sheltered and reaches around 26°C in August. The bathing season runs from June to November, leaving a wide window to get started or practise more regularly on this stretch of the Skikda coastline.</p>
+<p>Yes, <strong>paddleboarding and kayaking</strong> are easy to practise along Filfila's beaches, 700 m from Résidence Oasis, in water that is often calm early in the morning and reaches around 26°C in August. The bathing season runs from June to November, leaving a wide window to get started or practise more regularly on this stretch of the Skikda coastline.</p>
 
 <p>For a traveller planning an active stay in Filfila, paddleboarding and kayaking often remain a last-minute discovery rather than a reason to travel in themselves, alongside classic swimming. This article details what these two activities actually offer on the Skikda coast, the practical differences between them, where and how to rent gear, precautions to know as a family, and the best way to combine them with the rest of a programme built around Filfila.</p>
 
@@ -25,9 +25,9 @@ faq:
 
 <p>Unlike jet-skiing or scuba diving, <strong>paddleboarding</strong> and <strong>kayaking</strong> require no certification or mandatory supervision for a first outing in calm water. It's one of the simplest water activities to fit into a classic beach day in Filfila, with no organisation needed beyond renting gear on site.</p>
 
-<h3>Sheltered water ideal for beginners</h3>
+<h3>Calm morning water for beginners</h3>
 
-<p>The beaches of the Jeanne d'Arc district and the nearby coves of Filfila offer areas relatively sheltered from the prevailing wind, favouring flat water suited to a first paddleboard or kayak attempt. This setup noticeably lowers the difficulty for a beginner compared with an outing on more open sea, where chop makes balance more demanding.</p>
+<p>The beach of the Jeanne d'Arc district faces the open sea. Early in the morning, before the breeze picks up, the water is often flat, which suits a first paddleboard or kayak attempt. As soon as chop builds up, balance becomes harder: a beginner stays close to shore and heads back in.</p>
 
 <h2>Paddleboard or kayak: which to choose depending on level</h2>
 
@@ -43,15 +43,15 @@ faq:
 
 <h2>Where to paddleboard and kayak around Filfila</h2>
 
-<p>Two options stand out depending on the time available and the wish to explore further than the usual beach.</p>
+<p>The rule is simple: stay in front of the beach, within reach of the shore, and do not aim for Stora with a paddle.</p>
 
-<h3>The sheltered beaches of the Jeanne d'Arc district</h3>
+<h3>The beach of the Jeanne d'Arc district</h3>
 
 <p>For a first outing or a short session, the beaches near the residence are largely enough. They let you practise without a long trip, return easily to the starting point if tired, and keep an eye on the rest of the group left on the sand.</p>
 
-<h3>Toward Stora, for a longer outing</h3>
+<h3>Stora, too far on a rented paddleboard or kayak</h3>
 
-<p>For more confident practitioners, following the coast toward <a href="/en/blog/plage-stora">Stora beach</a> offers a different setting, between rocky coves and the approach to the fishing harbour. This stretch of coastline demands more experience and favourable sea conditions; it suits a kayak better than a paddleboard given the distance involved.</p>
+<p>Between Filfila and <a href="/en/blog/plage-stora">Stora beach</a> there are more than 10 km of open sea, one way only, with no shelter if the wind picks up. This is not a leisure outing, on a rented paddleboard or in a rented kayak. To see Stora, take the road, about 22 km, then a boat excursion. For a longer paddle, follow the beach close to shore, in calm seas, with a life jacket, and never set off in an offshore wind. In an emergency at sea, call the coast guard on 1054.</p>
 
 <h2>Renting gear on site</h2>
 
@@ -67,7 +67,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Paddleboard</td><td>Beginner, balance needed</td><td>Moderate</td><td>Short outing, solo or as a couple</td></tr>
-    <tr><td>Kayak (tandem)</td><td>Beginner</td><td>Steady, shared</td><td>Family, longer outing</td></tr>
+    <tr><td>Kayak (tandem)</td><td>Beginner</td><td>Steady, shared</td><td>Family, slightly longer outing close to shore</td></tr>
     <tr><td>Jet-ski</td><td>None, supervised</td><td>Low physically</td><td>Thrills</td></tr>
     <tr><td>Boat excursion</td><td>None</td><td>None</td><td>Discovering the coves</td></tr>
   </tbody>
@@ -89,11 +89,11 @@ faq:
 
 <h2>When to paddleboard and kayak: the best time</h2>
 
-<p>Early morning generally remains the most comfortable time, the sea often being flatter before the wind picks up during the day. The bathing season officially runs from June to November in Skikda, with water reaching around 26°C in August. July and August bring the highest beach turnout and therefore the widest gear supply, but also the longest waits to rent. June, September and early October offer a good compromise, with a calmer sea and more availability from rental operators.</p>
+<p>Early morning generally remains the most comfortable time, the sea often being flatter before the wind picks up during the day. In Skikda, the water stays pleasant from June to November and reaches around 26°C in August. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm. July and August bring the highest beach turnout and therefore the widest gear supply, but also the longest waits to rent. June, September and early October offer a good compromise, with a calmer sea and more availability from rental operators. In October no rescue post is open: you go out at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h2>Combining paddleboarding, kayaking and the rest of an active stay</h2>
 
-<p>A morning paddleboard or kayak session combines easily with other activities in the region. On days when the sea is rougher, a <a href="/en/blog/excursion-bateau-skikda">boat excursion</a> from Stora harbour still lets you discover the rocky coast's coves. Marine wildlife enthusiasts can also check the article on <a href="/en/blog/plongee-skikda">diving and snorkelling in Skikda</a>, a complementary activity in the same sheltered areas.</p>
+<p>A morning paddleboard or kayak session combines easily with other activities in the region. On days when the sea is rougher, a <a href="/en/blog/excursion-bateau-skikda">boat excursion</a> from Stora harbour still lets you discover the rocky coast's coves. Marine wildlife enthusiasts can also check the article on <a href="/en/blog/plongee-skikda">diving and snorkelling in Skikda</a>, a complementary activity, also best kept for calm days.</p>
 
 <h2>Common mistakes to avoid</h2>
 
@@ -115,7 +115,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. To organise a stay combining beach and water activities, the <a href="/en/contact">contact page and directions</a> centralises all available contact channels.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. To organise a stay combining beach and water activities, the <a href="/en/contact">contact page and directions</a> centralises all available contact channels.</p>
 
 <h2>Conclusion</h2>
 
@@ -124,7 +124,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you paddleboard and kayak in Filfila?</h3>
-<p class="p2">Yes. Filfila's beaches, <strong>700 m from Résidence Oasis</strong>, generally offer sheltered water well suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November.</p>
+<p class="p2">Yes. Filfila's beaches, <strong>700 m from Résidence Oasis</strong>, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing.</p>
 
 <h3 class="p1">What's the difference between paddleboarding and kayaking for a beginner?</h3>
 <p class="p2"><strong>Paddleboarding</strong> is practised standing and mainly works your balance, for a short outing. <strong>Kayaking</strong> is practised seated, gives more stability and lets you cover a longer distance, including two-up on a tandem model.</p>
@@ -136,7 +136,7 @@ faq:
 <p class="p2">A <strong>tandem kayak</strong> suits a child accompanied by an adult in a sheltered area, with a properly fitted life jacket. Standing paddleboarding demands more balance and suits an older child better, under constant supervision.</p>
 
 <h3 class="p1">What's the best time to paddleboard in Filfila?</h3>
-<p class="p2">Early morning, when the sea is flattest, remains the most comfortable time. <strong>June, September and early October</strong> offer still-pleasant water with a calmer sea than in the height of summer.</p>
+<p class="p2">Early morning, when the sea is flattest, remains the most comfortable time. <strong>June, September and early October</strong> offer still-pleasant water with a calmer sea than in the height of summer. In October no rescue post is open: you go out at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">Can you combine paddleboarding or kayaking with a boat excursion to Stora?</h3>
 <p class="p2">Yes. A morning session near Filfila pairs well with an afternoon <a href="/en/blog/excursion-bateau-skikda">boat excursion</a> from Stora harbour, about 30 minutes by car, to discover the rocky coast's coves.</p>

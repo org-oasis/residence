@@ -12,7 +12,7 @@ keywords:
   - beach rackets skikda
   - group activities beach filfila
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Stretch of sand on Larbi Ben M'hidi beach in Filfila, suited to group beach games"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you play beach volleyball in Filfila?"

@@ -12,7 +12,7 @@ keywords:
   - long stay residence oasis
   - digital nomad algeria
 heroImage: "/assets/1-STUDIO/01.avif"
-heroAlt: "Quiet, bright Studio Deluxe at Résidence Oasis, suited to remote work, Filfila, Skikda province"
+heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you work remotely from Résidence Oasis?"
@@ -20,7 +20,7 @@ faq:
   - q: "Is Wi-Fi included in every unit?"
     a: "Yes, Wi-Fi is part of the amenities shared across every unit at the residence, alongside air conditioning, TV, fridge and washing machine. No extra fee is charged for the internet connection."
   - q: "Which format should a solo remote worker choose?"
-    a: "The Studio Deluxe, on the ground floor with no stairs, fits a solo remote worker: a sleeping area, an equipped kitchen and a bathroom across 23 m², with a base capacity of 3 people."
+    a: "The Studio Deluxe, on the first floor, fits a solo remote worker: a sleeping area, an equipped kitchen and a bathroom across 23 m², with a base capacity of 3 people."
   - q: "Can you stay several weeks for a remote-work trip?"
     a: "Yes, the residence welcomes long stays. A 10% discount applies automatically from 7 nights, which lowers the cost of a month-long or longer stay combining work and vacation."
   - q: "Is there a time-zone gap to manage with Europe?"
@@ -51,11 +51,11 @@ faq:
 
 <h3>Studio Deluxe for a solo remote worker</h3>
 
-<p>The <a href="/en/apartments/studio-deluxe-1">ground-floor deluxe studio</a> suits someone traveling alone to work remotely. Across 23 m², it combines a sleeping area, an equipped kitchen and a bathroom, with a base capacity of 3 people. On the ground floor with no stairs, it also makes daily trips with equipment or groceries easier. A dedicated article covers <a href="/en/blog/appartement-solo-skikda">choosing an apartment for a solo stay</a> in more detail.</p>
+<p>The <a href="/en/apartments/studio-deluxe-1">first-floor deluxe studio</a> suits someone traveling alone to work remotely. Across 23 m², it combines a sleeping area, an equipped kitchen and a bathroom, with a base capacity of 3 people. There is only one floor to climb, by the stairs, with equipment or groceries. A dedicated article covers <a href="/en/blog/appartement-solo-skikda">choosing an apartment for a solo stay</a> in more detail.</p>
 
 <h3>F2 for a couple who both work remotely</h3>
 
-<p>For two people working remotely in parallel, a classic or modern F2 offers a living room separate from the bedroom, allowing an improvised desk space to be set apart from the rest of the unit. Base capacity is 4 people, with up to 2 extra guests possible for a surcharge if the stay includes occasional visitors.</p>
+<p>For two people working remotely in parallel, a classic or modern F2 offers a living room separate from the bedroom, allowing an improvised desk space to be set apart from the rest of the unit. Base capacity is 4 people, with up to 2 extra guests possible for a surcharge if other people sleep on site, to be declared when booking.</p>
 
 <h3>F3 with terrace for an extended remote-work family stay</h3>
 
@@ -112,7 +112,7 @@ faq:
 <p class="p2">Yes, Wi-Fi is part of the <strong>shared amenities</strong> across every unit at the residence, alongside air conditioning, TV and washing machine. No extra fee is charged for the internet connection.</p>
 
 <h3 class="p1">Which format should a solo remote worker choose?</h3>
-<p class="p2">The <a href="/en/apartments/studio-deluxe-1">ground-floor deluxe studio</a>, with no stairs, fits a solo remote worker: sleeping area, equipped kitchen and bathroom across 23 m², with a base capacity of 3 people.</p>
+<p class="p2">The <a href="/en/apartments/studio-deluxe-1">first-floor deluxe studio</a> fits a solo remote worker: sleeping area, equipped kitchen and bathroom across 23 m², with a base capacity of 3 people.</p>
 
 <h3 class="p1">Can you stay several weeks for a remote-work trip?</h3>
 <p class="p2">Yes, the residence welcomes long stays. A <strong>10% discount applies from 7 nights</strong>, lowering the cost of a month-long or longer stay combining work and vacation.</p>

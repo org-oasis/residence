@@ -1,7 +1,7 @@
 ---
 title: "Do Apartments Have Air Conditioning in Skikda? 2026 Guide"
 description: "Air conditioning in Skikda rentals: reversible summer/winter operation, equipment by format, best practices and hotel comparison."
-heroAlt: "Air-conditioned bedroom in an Oasis Residence apartment in Filfila, Skikda"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Do apartments have air conditioning in Skikda?"
     a: "Yes, reversible air conditioning equips all seven units of Oasis Residence in Filfila, in the bedroom and living room. It's an almost essential amenity during the hot months of July-August, and it also runs in heating mode in winter. Air conditioning is included in the nightly rate, with no surcharge linked to electricity consumption."

@@ -7,7 +7,7 @@ keywords:
   - kayak rental filfila
   - beach equipment skikda
   - swimming gear filfila
-heroAlt: "Summer atmosphere on Filfila beach with parasols and sunloungers, Skikda"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "Can you rent beach gear directly in Filfila?"
     a: "Yes. On Filfila's supervised beaches, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), seasonal vendors set up parasol and sunlounger stands throughout the swimming season, from June to November. The supply is densest in July-August and thins out outside high season, when it's better to bring your own lightweight gear."
@@ -53,7 +53,7 @@ faq:
 
 <h3>Stora and the region's other beaches</h3>
 
-<p>In Stora, the fishing-port atmosphere takes precedence over classic rental supply, even if a few vendors offer equipment there in high season. On more distant beaches like Les Calatines or Grande Plage, rental supply exists but is generally less dense than in Filfila. It's therefore worth checking on site on arrival rather than assuming the same supply everywhere.</p>
+<p>In Stora, the fishing-port atmosphere takes precedence over classic rental supply, even if a few vendors offer equipment there in high season. On a more distant beach like Grande Plage, rental supply exists but is generally less dense than in Filfila. It's therefore worth checking on site on arrival rather than assuming the same supply everywhere.</p>
 
 <h3>Comparison table by area</h3>
 
@@ -63,9 +63,8 @@ faq:
   </thead>
   <tbody>
     <tr><td>Larbi Ben M'hidi beach (Filfila)</td><td>Densest supply</td><td>Varies by season</td><td>About 700 m, walkable</td></tr>
-    <tr><td>Les Calatines</td><td>Moderate supply in high season</td><td>Occasional</td><td>A few kilometres, by car</td></tr>
-    <tr><td>Stora</td><td>Limited supply</td><td>Occasional, tied to excursions</td><td>About 20 minutes by car</td></tr>
-    <tr><td>Grande Plage / downtown Skikda</td><td>Variable supply</td><td>Occasional</td><td>About 20 km</td></tr>
+    <tr><td>Stora</td><td>Limited supply</td><td>Occasional, tied to excursions</td><td>About 30 minutes by car</td></tr>
+    <tr><td>Grande Plage (Aïn Zouit) / downtown Skikda</td><td>Variable supply</td><td>Occasional</td><td>About 33 km / about 20 km</td></tr>
   </tbody>
 </table>
 

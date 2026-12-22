@@ -12,7 +12,7 @@ keywords:
   - visiter skikda hiver
   - sortie intérieure skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Ruelle du centre-ville de Skikda un jour de ciel couvert"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Que faire à Skikda un jour de pluie ?"

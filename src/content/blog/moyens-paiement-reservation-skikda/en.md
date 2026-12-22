@@ -1,14 +1,14 @@
 ---
 title: "What Payment Methods Work for Skikda Bookings?"
-description: "WhatsApp contact, a one-night deposit by bank transfer, balance in dinars or euros on arrival: how payment works for booking an apartment in Filfila, Skikda."
-heroAlt: "View of the Filfila coastline from Résidence Oasis, Skikda region"
+description: "WhatsApp contact, a one-night deposit by CCP transfer, balance in dinars or euros on arrival: how payment works for booking an apartment in Filfila, Skikda."
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "What payment methods are accepted to book at Résidence Oasis?"
-    a: "Two steps: a one-night deposit paid by bank transfer to confirm the dates, then the balance paid directly on arrival, in either Algerian dinars (DZD) or euros (EUR). Contact and payment coordination happen via WhatsApp, which remains the central channel for any booking."
+    a: "Two steps: a one-night deposit paid by CCP transfer to confirm the dates, then the balance paid directly on arrival, in either Algerian dinars (DZD) or euros (EUR). Contact and payment coordination happen via WhatsApp, which remains the central channel for any booking."
   - q: "Can you pay with an international bank card?"
     a: "No, Résidence Oasis does not have an international card payment terminal. The system relies on a bank-transfer deposit and a cash balance on arrival, a common arrangement for short-term rentals in Algeria. Bringing cash in dinars or euros for the balance avoids any complication on arrival day."
   - q: "How does the bank-transfer deposit work?"
-    a: "The deposit corresponds to one night's rate and is paid by bank transfer once the dates are confirmed via WhatsApp. This payment officially locks in the apartment for the requested period. A receipt or transfer screenshot is usually exchanged to confirm the transaction on both sides before arrival."
+    a: "The deposit corresponds to one night's rate and is paid by CCP transfer once the dates are confirmed via WhatsApp. This payment officially locks in the apartment for the requested period. A receipt or transfer screenshot is usually exchanged to confirm the transaction on both sides before arrival."
   - q: "Is the balance paid in dinars or in euros?"
     a: "Both options are possible: the balance can be settled in Algerian dinars (DZD) or in euros (EUR) on arrival, whichever suits the traveller best. This flexibility is useful for diaspora members and European travellers who don't always have the chance to exchange euros before departure."
   - q: "Is a security deposit required when booking?"
@@ -17,9 +17,9 @@ faq:
     a: "Yes, a 10% discount applies automatically from 7 consecutive nights onward, regardless of the apartment format booked. This discount applies to the rate for the relevant period and reduces the balance due on arrival accordingly."
 ---
 
-<p>Booking an apartment at <strong>Résidence Oasis</strong> follows three simple steps: direct contact via WhatsApp, a one-night deposit paid by bank transfer, then a balance paid on arrival in dinars or euros. No international bank card is needed, and no security deposit is ever requested — a different setup from international platforms, worth knowing before booking.</p>
+<p>Booking an apartment at <strong>Résidence Oasis</strong> follows three simple steps: direct contact via WhatsApp, a one-night deposit paid by CCP transfer, then a balance paid on arrival in dinars or euros. No international bank card is needed, and no security deposit is ever requested — a different setup from international platforms, worth knowing before booking.</p>
 
-<p>For a traveller used to secure online card payments, this arrangement can be surprising at first. It reflects, however, the standard practice for short-term rentals in Algeria, where bank transfers and cash payment on arrival remain the norm. This article details each payment step, the logic behind the deposit, the accepted currencies, the deposit and discount policy, and the mistakes to avoid so the booking goes smoothly.</p>
+<p>For a traveller used to secure online card payments, this arrangement can be surprising at first. It reflects, however, the standard practice for short-term rentals in Algeria, where CCP transfers and cash payment on arrival remain the norm. This article details each payment step, the logic behind the deposit, the accepted currencies, the deposit and discount policy, and the mistakes to avoid so the booking goes smoothly.</p>
 
 <h2>The payment channels available at Résidence Oasis</h2>
 
@@ -31,7 +31,7 @@ faq:
 
 <h3>The bank-transfer deposit</h3>
 
-<p>Once the dates are confirmed, a deposit equal to one night's rate is paid by bank transfer. This payment officially locks in the apartment for the requested period and prevents it from being offered to another traveller in the meantime. Bank transfer is a widely used payment method in Algeria, simple to carry out from a postal account, including for diaspora members who still hold an account in the country.</p>
+<p>Once the dates are confirmed, a deposit equal to one night's rate is paid by CCP transfer. This payment officially locks in the apartment for the requested period and prevents it from being offered to another traveller in the meantime. CCP transfer is a widely used payment method in Algeria, simple to carry out from a postal account, including for diaspora members who still hold an account in the country.</p>
 
 <h3>The balance on arrival, in dinars or euros</h3>
 
@@ -39,7 +39,7 @@ faq:
 
 <h2>Why no international bank card payment</h2>
 
-<p>Short-term rentals in Skikda, as in most of Algeria, still largely operate outside international card payment networks. Résidence Oasis follows this practice: neither the deposit nor the balance can be paid with a foreign Visa or Mastercard. This arrangement, common across the local market, explains why bank transfer and cash remain the two pillars of payment, whether for a studio, a classic F2, or an F3 with terrace.</p>
+<p>Short-term rentals in Skikda, as in most of Algeria, still largely operate outside international card payment networks. Résidence Oasis follows this practice: neither the deposit nor the balance can be paid with a foreign Visa or Mastercard. This arrangement, common across the local market, explains why CCP transfer and cash remain the two pillars of payment, whether for a studio, a classic F2, or an F3 with terrace.</p>
 
 <p>For a traveller coming from Europe, the best preparation is to plan part of the stay's budget in cash (euros or already-exchanged dinars) before departure, on top of the deposit already paid by transfer.</p>
 
@@ -74,7 +74,7 @@ faq:
     <tr><th>Criterion</th><th>Direct booking (WhatsApp)</th><th>Third-party platform</th></tr>
   </thead>
   <tbody>
-    <tr><td>Deposit payment</td><td>Bank transfer, one night</td><td>Card, online</td></tr>
+    <tr><td>Deposit payment</td><td>CCP transfer, one night</td><td>Card, online</td></tr>
     <tr><td>Balance payment</td><td>Cash (DZD or EUR) on arrival</td><td>Often charged online</td></tr>
     <tr><td>Security deposit</td><td>None</td><td>Varies by listing</td></tr>
     <tr><td>Long-stay discount</td><td>-10% from 7 nights</td><td>Rarely automatic</td></tr>
@@ -87,7 +87,7 @@ faq:
 <ol>
   <li>Contact the residence via <a href="/en/contact">WhatsApp, Telegram and phone</a> and state the desired dates</li>
   <li>Receive availability confirmation and the rate applicable to the chosen period</li>
-  <li>Pay the one-night deposit by bank transfer to lock in the dates</li>
+  <li>Pay the one-night deposit by CCP transfer to lock in the dates</li>
   <li>Keep the transfer proof and share it via WhatsApp if requested</li>
   <li>Prepare the balance in cash (DZD or EUR) for payment on arrival</li>
   <li>Settle the balance directly at the apartment during <a href="/en/blog/check-in-arrivee-residence-oasis">check-in and arrival at the residence</a></li>
@@ -99,7 +99,7 @@ faq:
 
 <h3>Example for a week-long stay in an F2</h3>
 
-<p>For a classic F2 booked for 7 nights at the base rate, the calculation runs as follows: one night at {{TIER_F2_EUR}} € paid as a deposit by bank transfer, then the remaining 6 nights settled on arrival, with the 10% discount applied across the whole stay. {{PRICING_TABLE}} details the rate for each format; {{EXTRA_PERSON_NOTE}}</p>
+<p>For a classic F2 booked for 7 nights at the base rate, the calculation runs as follows: one night at {{TIER_F2_EUR}} € paid as a deposit by CCP transfer, then the remaining 6 nights settled on arrival, with the 10% discount applied across the whole stay. {{PRICING_TABLE}} details the rate for each format; {{EXTRA_PERSON_NOTE}}</p>
 
 <h3>Special case: diaspora travellers and Algerian postal accounts</h3>
 
@@ -121,18 +121,18 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Booking and paying for a stay at Résidence Oasis follows a simple, transparent process: WhatsApp contact, a one-night deposit by bank transfer, a balance in dinars or euros on arrival, with no international bank card and no security deposit. The 10% discount from 7 nights onward eases the budget for longer stays. For any question before booking, the <a href="/en/contact">contact page and directions</a> allows for a direct exchange, and <a href="/en/blog">more tips on the blog</a> cover the documents to prepare and the arrival steps.</p>
+<p>Booking and paying for a stay at Résidence Oasis follows a simple, transparent process: WhatsApp contact, a one-night deposit by CCP transfer, a balance in dinars or euros on arrival, with no international bank card and no security deposit. The 10% discount from 7 nights onward eases the budget for longer stays. For any question before booking, the <a href="/en/contact">contact page and directions</a> allows for a direct exchange, and <a href="/en/blog">more tips on the blog</a> cover the documents to prepare and the arrival steps.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What payment methods are accepted to book at Résidence Oasis?</h3>
-<p class="p2">Two steps: a <strong>one-night deposit</strong> paid by bank transfer to confirm the dates, then the balance paid on arrival, in Algerian dinars (DZD) or euros (EUR). Contact is made via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p class="p2">Two steps: a <strong>one-night deposit</strong> paid by CCP transfer to confirm the dates, then the balance paid on arrival, in Algerian dinars (DZD) or euros (EUR). Contact is made via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <h3 class="p1">Can you pay with an international bank card?</h3>
 <p class="p2">No, there is no international card payment terminal. The system relies on a <strong>bank-transfer deposit</strong> and a cash balance on arrival, a common arrangement for short-term rentals in Algeria.</p>
 
 <h3 class="p1">How does the bank-transfer deposit work?</h3>
-<p class="p2">The deposit corresponds to <strong>one night's rate</strong> and is paid by bank transfer once the dates are confirmed via WhatsApp. This payment locks in the apartment for the requested period.</p>
+<p class="p2">The deposit corresponds to <strong>one night's rate</strong> and is paid by CCP transfer once the dates are confirmed via WhatsApp. This payment locks in the apartment for the requested period.</p>
 
 <h3 class="p1">Is the balance paid in dinars or in euros?</h3>
 <p class="p2">Both options are possible: the balance can be settled in <strong>Algerian dinars or euros</strong> on arrival, whichever suits the traveller best.</p>

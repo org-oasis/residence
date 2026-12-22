@@ -12,7 +12,7 @@ keywords:
   - skikda swimming hours
   - avoid heat filfila beach
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Filfila beach at sunrise near Skikda, fine sand and calm sea"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What's the best time of day to enjoy the beach in Filfila?"

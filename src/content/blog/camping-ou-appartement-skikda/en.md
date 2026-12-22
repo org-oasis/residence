@@ -12,7 +12,7 @@ keywords:
   - where to stay skikda
   - furnished apartment filfila
 heroImage: "/assets/COMMON/02-background.avif"
-heroAlt: "Filfila coastline in Skikda, between the beach and holiday accommodation"
+heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Is it better to camp or rent an apartment in Skikda?"
@@ -26,7 +26,7 @@ faq:
   - q: "Is camping suitable for a family with children?"
     a: "It depends heavily on the children's age and the family's camping experience. An apartment with separate rooms, a private bathroom and an equipped kitchen is generally more predictable for young children, especially for naps, fixed mealtimes and access to a hot shower at any time of day."
   - q: "Can you book an apartment in Skikda as easily as a camping spot?"
-    a: "Yes, and often more easily. Booking directly via WhatsApp confirms the dates with a one-night deposit paid by bank transfer, balance settled on arrival in dinars or euros, with no deposit required. This visibility on availability avoids the uncertainty typical of the busiest camping sites in high season."
+    a: "Yes, and often more easily. Booking directly via WhatsApp confirms the dates with a one-night deposit paid by CCP transfer, balance settled on arrival in dinars or euros, with no deposit required. This visibility on availability avoids the uncertainty typical of the busiest camping sites in high season."
 ---
 
 <p><strong>Camping or apartment in Skikda</strong>: for a stay of several nights, a furnished apartment generally wins on comfort, security and predictability, with rates starting at {{TIER_STUDIO_EUR}} € a night in the off-season, all charges included. Camping still makes sense on a minimal budget or for an occasional bivouac urge, but leaves you more exposed to the weather and with fewer guarantees on site. The choice mostly comes down to the length of the stay and the level of comfort you're after.</p>
@@ -71,7 +71,7 @@ faq:
 
 <h3>What an apartment at Résidence Oasis includes</h3>
 
-<p>The nightly rate for an apartment in Filfila is net of charges: water, electricity, high-speed Wi-Fi, air conditioning, an equipped kitchen and free parking are all included, with no extra to plan for. The <a href="/en/apartments/studio-deluxe-1">ground-floor deluxe studio</a> suits a tight budget while keeping all of these guarantees, unlike a basic camping spot.</p>
+<p>The nightly rate for an apartment in Filfila is net of charges: water, electricity, high-speed Wi-Fi, air conditioning, an equipped kitchen and free parking are all included, with no extra to plan for. The <a href="/en/apartments/studio-deluxe-1">first-floor deluxe studio</a> suits a tight budget while keeping all of these guarantees, unlike a basic camping spot.</p>
 
 {{PRICING_TABLE}}
 
@@ -141,7 +141,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no deposit required. This visibility on availability avoids the uncertainty typical of some busy camping sites in high season. For any question about availability, the team can be reached via the <a href="/en/contact">contact page and directions</a>.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no deposit required. This visibility on availability avoids the uncertainty typical of some busy camping sites in high season. For any question about availability, the team can be reached via the <a href="/en/contact">contact page and directions</a>.</p>
 
 <h2>Conclusion</h2>
 
@@ -165,4 +165,4 @@ faq:
 <p class="p2">It depends on the children's age and the family's experience. An <a href="/en/apartments/f2-classique-2">F2 family-friendly apartment</a> with separate rooms and a private bathroom is generally more predictable for young children.</p>
 
 <h3 class="p1">Can you book an apartment in Skikda as easily as a camping spot?</h3>
-<p class="p2">Yes, and often more easily. Booking directly via <a href="/en/contact">WhatsApp, Telegram and phone</a> confirms the dates with a one-night deposit paid by bank transfer, balance settled on arrival, with no deposit required.</p>
+<p class="p2">Yes, and often more easily. Booking directly via <a href="/en/contact">WhatsApp, Telegram and phone</a> confirms the dates with a one-night deposit paid by CCP transfer, balance settled on arrival, with no deposit required.</p>

@@ -7,7 +7,7 @@ keywords:
   - equipped kitchen breakfast filfila
   - self-catering rental skikda
   - make your own breakfast skikda
-heroAlt: "Equipped kitchen in an apartment at Résidence Oasis in Filfila, ideal for making breakfast"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Is breakfast included in the nightly rate at Résidence Oasis?"
     a: "No. Résidence Oasis operates as a furnished, equipped rental, not as a hotel with half-board. The listed rate covers the apartment, water, electricity, Wi-Fi, air conditioning and upkeep, but no meal is served or billed separately. All 7 apartments have a full kitchen so guests can make breakfast themselves, like any other meal of the day."
@@ -16,7 +16,7 @@ faq:
   - q: "What does the equipped kitchen include for making breakfast?"
     a: "Every apartment has a cooktop, an oven, a refrigerator, a freezer and a coffee maker — enough for a full breakfast: coffee or tea, toasted bread, eggs, fruit or dairy. The F3 with private terrace adds a microwave and a dishwasher, useful for breakfast served to several people on several consecutive mornings."
   - q: "Where can I buy bread or breakfast items near Filfila?"
-    a: "The Jeanne d'Arc neighbourhood in Filfila has enough local shops for everyday morning purchases (bread, dairy, fruit). For a wider choice, Skikda city centre, about 20 km away, and the fresh produce market covered in another blog article widen the options, especially in high season."
+    a: "The Jeanne d'Arc neighbourhood in Filfila has enough local shops for everyday morning purchases (bread, dairy, fruit). For a wider choice, the market in Skikda city centre, about 20 km away, widens the options, especially in high season."
   - q: "Can you have breakfast outdoors at the F3 with terrace?"
     a: "Yes. The F3 with private terrace has enough outdoor space to set up a table and enjoy breakfast calmly, with no overlooking neighbours. It's one of the formats most requested by families who want to start the day outdoors before heading to the beach, 700 m from the residence."
   - q: "Is a stay without a breakfast plan cheaper than a hotel with half-board?"

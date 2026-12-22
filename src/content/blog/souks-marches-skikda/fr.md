@@ -12,7 +12,7 @@ keywords:
   - artisanat skikda
   - visiter marché skikda
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Étal coloré d'un marché traditionnel algérien, ambiance typique du centre-ville de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quels marchés traditionnels visiter à Skikda ?"
@@ -94,7 +94,7 @@ faq:
 
 <h2>Organiser une sortie marché depuis Filfila</h2>
 
-<p>Depuis le quartier Jeanne d'Arc, le centre-ville de Skikda se rejoint en voiture ou en taxi en une vingtaine de minutes, sur une route qui longe en partie le littoral. Une fois garé en périphérie du centre, l'essentiel du marché et des rues commerçantes environnantes se parcourt facilement à pied, sans avoir besoin de reprendre le véhicule entre chaque étape.</p>
+<p>Depuis le quartier Jeanne d'Arc, le centre-ville de Skikda se rejoint en voiture ou en taxi en 25 minutes environ, sur une route qui longe en partie le littoral. Une fois garé en périphérie du centre, l'essentiel du marché et des rues commerçantes environnantes se parcourt facilement à pied, sans avoir besoin de reprendre le véhicule entre chaque étape.</p>
 
 <h3>Combiner marché, patrimoine et port en une demi-journée</h3>
 

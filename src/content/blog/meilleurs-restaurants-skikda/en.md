@@ -1,12 +1,12 @@
 ---
 title: "The Best Restaurants in Skikda in 2026"
 description: "Where to eat well in Skikda: fresh fish at Stora, traditional cuisine downtown, addresses near Filfila and budget by meal type."
-heroAlt: "Table set on a seaside terrace in Skikda with local dishes"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What are the best restaurants in Skikda?"
     a: "Three areas hold the best addresses: Stora harbour for fresh fish served a few metres from the fishing boats, downtown Skikda for traditional Algerian cuisine and the larger tables, and the area around Filfila for practical options close to the beach stay. The choice mostly depends on the day's craving: seafood, a slow-cooked dish, or a quick beachside meal."
   - q: "Where can you eat fresh fish in Skikda?"
-    a: "Stora harbour remains the reference for fresh fish in Skikda, with restaurants set up a few metres from the fishing boats that land their catch in late morning. It's the most reliable spot in the region for a truly same-day seafood lunch or dinner."
+    a: "Stora harbour remains the reference for fresh fish in Skikda, with restaurants set up a few metres from the fishing boats. The time the boats return depends on the sea and the season: ask at the harbour. It's the most reliable spot in the region for a truly same-day seafood lunch or dinner."
   - q: "What traditional dishes should you try in Skikda?"
     a: "Chorba soup, couscous with vegetables or fish, méchoui roasted meat, and grilled sardines are among the local must-tries. Traditional pastries made with honey and almonds round out a meal well, especially for family occasions or at the end of a stay."
   - q: "Is eating out expensive in Skikda?"
@@ -17,7 +17,7 @@ faq:
     a: "The two options complement each other well during a stay. Cooking in the apartment keeps the daily budget under control, especially for families with children, while restaurant outings remain ideal for discovering Stora's fresh fish or downtown's traditional cuisine without missing out."
 ---
 
-<p>The <strong>best restaurants in Skikda</strong> fall into three distinct areas: Stora harbour for fresh fish, downtown for traditional Algerian cuisine, and the area around Filfila for its immediate closeness to seaside accommodation. Within 20 minutes of each other by road, these three hubs cover most of what a stay calls for, from a quick post-beach meal to a proper evening table.</p>
+<p>The <strong>best restaurants in Skikda</strong> fall into three distinct areas: Stora harbour for fresh fish, downtown for traditional Algerian cuisine, and the area around Filfila for its immediate closeness to seaside accommodation. Within 30 minutes of each other by road, these three hubs cover most of what a stay calls for, from a quick post-beach meal to a proper evening table.</p>
 
 <p>For a traveller preparing a stay in Filfila, the question comes up quickly: where to eat, at what budget, and should downtown, the harbour, or nearby addresses take priority? This guide details the three areas worth knowing, the traditional dishes to try, budget benchmarks, and the best way to combine restaurant outings with cooking in the apartment during the stay.</p>
 
@@ -27,7 +27,7 @@ faq:
 
 <h3>Stora, the reference for fresh fish</h3>
 
-<p>The <strong>harbour of Stora</strong> holds the best fresh-fish addresses in the whole region. Its restaurants sit a few metres from the docks, supplied directly by fishing boats returning in late morning and early afternoon. Our article on <a href="/en/blog/plage-stora">Stora beach</a> details the harbour's overall atmosphere, a good complement to a beach stay in Filfila.</p>
+<p>The <strong>harbour of Stora</strong> holds the best fresh-fish addresses in the whole region. Its restaurants sit a few metres from the docks, supplied directly by the fishing boats, whose return time depends on the sea and the season. Our article on <a href="/en/blog/plage-stora">Stora beach</a> details the harbour's overall atmosphere, a good complement to a beach stay in Filfila.</p>
 
 <h3>Downtown, for traditional cuisine and the widest choice</h3>
 
@@ -104,7 +104,7 @@ faq:
 <p class="p2">Three areas hold the best addresses: <strong>Stora harbour</strong> for fresh fish, downtown for traditional Algerian cuisine, and the Filfila area for practical proximity during a beach stay.</p>
 
 <h3 class="p1">Where can you eat fresh fish in Skikda?</h3>
-<p class="p2"><strong>Stora harbour</strong> remains the reference, with restaurants set up a few metres from the fishing boats landing their catch in late morning. See our article on <a href="/en/blog/plage-stora">Stora beach</a> for more detail.</p>
+<p class="p2"><strong>Stora harbour</strong> remains the reference, with restaurants set up a few metres from the fishing boats. The time the boats return depends on the sea and the season: ask at the harbour. See our article on <a href="/en/blog/plage-stora">Stora beach</a> for more detail.</p>
 
 <h3 class="p1">What traditional dishes should you try in Skikda?</h3>
 <p class="p2"><strong>Chorba</strong>, couscous with vegetables or fish, méchoui and grilled sardines are among the must-tries, rounded out by traditional pastries made with honey and almonds.</p>

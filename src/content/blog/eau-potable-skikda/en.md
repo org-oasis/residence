@@ -1,7 +1,7 @@
 ---
 title: "Is Tap Water Safe to Drink in Skikda? 2026 Guide"
 description: "Tap water in Skikda: general quality, recommended precautions, bottled-water alternatives and good habits for a worry-free stay."
-heroAlt: "Jug and glasses of water on a table facing the sea at Filfila, Skikda"
+heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Is tap water safe to drink in Skikda?"
     a: "Tap water on Skikda's public network is treated and distributed under Algeria's sanitary standards, as everywhere in the country. As a precaution, especially for a short tourist stay, most travellers and a large share of residents prefer bottled water for direct drinking, while using tap water without issue for washing or cooking."

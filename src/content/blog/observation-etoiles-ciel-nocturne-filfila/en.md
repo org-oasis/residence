@@ -12,24 +12,24 @@ keywords:
   - milky way filfila
   - light pollution skikda
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Starry sky above the wooded massif of Filfila, Skikda province"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you stargaze at night in Filfila?"
-    a: "Yes. Filfila sits about 20 km from downtown Skikda, far from the city's main light pollution, with a wooded massif and a nature reserve that keep artificial lighting confined to the immediate surroundings of housing. On clear nights, especially away from the full moon, the sky is noticeably easier to read than in an urban area, and no special equipment is needed to start enjoying it."
+    a: "Yes. Filfila sits about 20 km from downtown Skikda, far from the city's main light pollution, with a wooded massif that keeps artificial lighting confined to the immediate surroundings of housing. On clear nights, especially away from the full moon, the sky is noticeably easier to read than in an urban area, and no special equipment is needed to start enjoying it."
   - q: "What is the best time to watch the night sky in Skikda?"
     a: "Summer, from June to September, offers the most stable sky: the region's climate stays dry and largely cloud-free throughout this window, with very little rainfall. The trade-off is a short night, since the sky only turns truly dark after 10 pm at the height of summer. Spring and early autumn, with longer nights and often clearer air after rain, are a good alternative for a more comfortable session."
   - q: "Do you need equipment to stargaze in Filfila?"
     a: "No, the essentials are visible to the naked eye: the Milky Way on a moonless night, the main constellations and the brightest planets such as Venus or Jupiter. A regular pair of binoculars already reveals more detail, especially in star clusters. A small telescope is a nice bonus for enthusiasts but is in no way necessary for a first, satisfying night of observation."
   - q: "Where can you stargaze from Résidence Oasis?"
-    a: "A F3's private terrace offers the simplest comfort, without leaving the apartment, just 700 m from the sea. Larbi Ben M'hidi beach in the early evening, once swimmers have left, opens up a wide, unobstructed horizon over the sea. For a more immersive experience, the edges of the Filfila massif offer an even darker sky, but only during the day or in an accompanied group for this less-lit natural area at night."
+    a: "A F3's private terrace offers the simplest comfort, without leaving the apartment, just 700 m from the sea. Larbi Ben M'hidi beach in the early evening, once swimmers have left, opens up a wide, unobstructed horizon over the sea. The edges of the Filfila massif are darker still, but the forest is closed to the public during the fire season: it is better to stay on the beach or the terrace."
   - q: "Is it safe to go stargazing at night in Filfila?"
-    a: "On the beach or the terrace, yes, with no particular precaution beyond ordinary evening common sense. To venture into the wooded massif or the nature reserve after dark, it is best to stay in a group, carry a torch and avoid unmarked trails: these areas are primarily meant to be explored during the day, with night observation more simply done from the beach or the apartment."
+    a: "On the beach or the terrace, yes, with no particular precaution beyond ordinary evening common sense. The wooded massif, on the other hand, is best avoided after dark. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). Stargazing is simpler from the beach or the apartment."
   - q: "Can you see the Milky Way from Filfila?"
     a: "Yes, on a clear, moonless night, especially between July and September when the sky stays dry and clear. The milky band of our galaxy appears best once your eyes have adjusted to the darkness for about ten minutes, away from any direct light source such as a phone screen or a nearby streetlamp."
 ---
 
-<p>Yes, it is possible to stargaze at night in Filfila: this seaside district of Skikda province sits about 20 km from downtown, away from its main light pollution, bordered by a wooded massif and a nature reserve that keep artificial lighting confined to the edges of housing. On a clear, moonless night, away from direct lights, the sky becomes noticeably easier to read than in an urban area, and no special equipment is needed to get started.</p>
+<p>Yes, it is possible to stargaze at night in Filfila: this seaside district of Skikda province sits about 20 km from downtown, away from its main light pollution, bordered by a wooded massif that keeps artificial lighting confined to the edges of housing. On a clear, moonless night, away from direct lights, the sky becomes noticeably easier to read than in an urban area, and no special equipment is needed to get started.</p>
 
 <p>For a traveller preparing a stay at Résidence Oasis, stargazing remains a little-known activity, overshadowed by the beach and daytime excursions. Yet it deserves a place in the itinerary, especially on summer evenings once the heat has dropped after sunset. This article explains why Filfila's sky lends itself to the exercise, the best time of year, the spots accessible from the apartment, what you can observe with or without equipment, and the precautions worth knowing for a successful night out.</p>
 
@@ -41,9 +41,9 @@ faq:
 
 <p>The layout of the Jeanne d'Arc district, where Résidence Oasis is located, adds to this natural advantage: low-rise buildings, lower density than a city centre, and a coastal strip still largely spared from intensive urbanisation. The result is a noticeably more contrasted night sky than a large city's, noticeable within the first few minutes spent outside once your eyes adjust to the dark.</p>
 
-<h3>The role of the wooded massif and the nature reserve</h3>
+<h3>The role of the wooded massif</h3>
 
-<p>The <a href="/en/blog/reserve-naturelle-filfila">Filfila Nature Reserve</a>, which combines a wetland, a cork oak forest and coastal dunes, covers a significant part of the massif bordering the district. This protected area, free of artificial lighting, acts as a natural buffer that further limits light spilling into the sky. The same massif, documented in the article on <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a>, is best explored on foot during the day; at night, it mainly helps preserve the area's darkness rather than serving as an observation ground itself.</p>
+<p>The <a href="/en/blog/reserve-naturelle-filfila">Filfila forest</a> covers part of the hills bordering the district. With little lighting, it limits the light spilling into the sky. The same massif, documented in the article on <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a>, is explored on foot during the day, outside the fire season; at night, it mainly helps preserve the area's darkness rather than serving as an observation ground itself.</p>
 
 <h2>What is the best time to stargaze in Filfila?</h2>
 
@@ -72,14 +72,14 @@ faq:
   <tbody>
     <tr><td>F3 private terrace</td><td>Total comfort, no travel, 700 m from the sea</td><td>Nothing special</td></tr>
     <tr><td>Larbi Ben M'hidi beach at dusk</td><td>Open horizon over the sea, darkness sets in fast after sunset</td><td>A mat or blanket, a torch for the walk</td></tr>
-    <tr><td>Edges of the Filfila massif</td><td>Even darker sky, away from the rare residential lights</td><td>Go in a group, bring a torch, known trails only</td></tr>
+    <tr><td>Edges of the Filfila massif</td><td>Even darker sky, away from the rare residential lights</td><td>Forest closed to the public during the fire season; beach or terrace simpler</td></tr>
     <tr><td>Heights near Cap Bougaroun</td><td>Wide panorama and greater isolation</td><td>Plan the trip during the day, return early</td></tr>
   </tbody>
 </table>
 
 <h3>From a F3's private terrace</h3>
 
-<p>The simplest option remains the <a href="/en/apartments/f3-terrasse-7">F3's private terrace</a>: no travel needed, a secure outdoor space, and an unobstructed view of the sky once the indoor lights are off. It is the best-suited format for a family wanting to enjoy a night of stargazing without organising a specific outing, dinner included on site.</p>
+<p>The simplest option remains the <a href="/en/apartments/f3-terrasse-7">F3's private terrace</a>: no travel needed, a private outdoor space, and an unobstructed view of the sky once the indoor lights are off. It is the best-suited format for a family wanting to enjoy a night of stargazing without organising a specific outing, dinner included on site.</p>
 
 <h3>From the beach in the early evening</h3>
 
@@ -107,7 +107,7 @@ faq:
 <ul>
   <li>Favour the apartment's terrace or the beach for a first outing, with no need to go further</li>
   <li>Bring a torch even for a short, familiar route, since street lighting stays limited in Filfila at night</li>
-  <li>Avoid venturing alone into the wooded massif or the nature reserve after dark, as these areas are best explored during the day</li>
+  <li>Avoid the wooded massif after dark, and do not enter it during the fire season</li>
   <li>Pack warmer clothing than expected, since the temperature drops noticeably after sunset even in summer</li>
   <li>Give your eyes about ten minutes to adjust to the dark before judging the quality of the sky</li>
   <li>Avoid lit phone screens during observation, as white light noticeably reduces the eye's sensitivity to darkness</li>
@@ -115,13 +115,13 @@ faq:
 
 <h2>Combining stargazing with other activities during your stay</h2>
 
-<p>Stargazing fits naturally at the end of a day already built around another activity. A hike in the <a href="/en/blog/randonnee-foret-filfila">Filfila massif</a> in the late afternoon, finished in time to come back down before dark, sets up nicely for an evening of observation from the beach or the terrace. A trip to <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a>, more isolated and further from any residual light, can also be extended until dusk for travellers with a car who plan their return in advance.</p>
+<p>Stargazing fits naturally at the end of a day already built around another activity. Outside the fire season, a hike in the <a href="/en/blog/randonnee-foret-filfila">Filfila massif</a> in the late afternoon, finished in time to come back down before dark, sets up nicely for an evening of observation from the beach or the terrace. A trip to <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a>, more isolated and further from any residual light, can also be extended until dusk for travellers with a car who plan their return in advance.</p>
 
 <h2>Common mistakes to avoid</h2>
 
 <ul>
   <li>Unknowingly waiting for a full moon night, which sharply reduces contrast and the visibility of fainter stars</li>
-  <li>Venturing into the wooded massif or the nature reserve at night without a torch or knowledge of the terrain</li>
+  <li>Venturing into the wooded massif at night, or entering it while it is closed to the public</li>
   <li>Going out in summer without warm clothing, underestimating the temperature drop after sunset</li>
   <li>Keeping a phone screen lit throughout the session, which prevents your eyes from fully adjusting to the dark</li>
   <li>Planning a dedicated outing without checking the evening's weather beforehand, since a hazy sky makes the exercise disappointing</li>
@@ -141,12 +141,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Stargazing at night in Filfila is a simple, free activity that most travellers, focused on the beach and daytime excursions, tend to overlook. The area benefits from a favourable environment, between a wooded massif, a nature reserve and low urban density, with the most stable sky between June and September. Neither costly equipment nor a complicated expedition is required: a private terrace or a quiet beach in the evening is enough to get started. To keep exploring the region and plan the rest of your stay, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover the other activities available around Filfila.</p>
+<p>Stargazing at night in Filfila is a simple, free activity that most travellers, focused on the beach and daytime excursions, tend to overlook. The area benefits from a favourable environment, between a wooded massif and low urban density, with the most stable sky between June and September. Neither costly equipment nor a complicated expedition is required: a private terrace or a quiet beach in the evening is enough to get started. To keep exploring the region and plan the rest of your stay, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> cover the other activities available around Filfila.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you stargaze at night in Filfila?</h3>
-<p class="p2">Yes. Filfila sits <strong>about 20 km from downtown Skikda</strong>, away from its main light pollution, with a wooded massif and a nature reserve that limit artificial lighting. On clear, moonless nights, the sky is noticeably easier to read than in an urban area.</p>
+<p class="p2">Yes. Filfila sits <strong>about 20 km from downtown Skikda</strong>, away from its main light pollution, with a wooded massif that limits artificial lighting. On clear, moonless nights, the sky is noticeably easier to read than in an urban area.</p>
 
 <h3 class="p1">What is the best time to watch the night sky in Skikda?</h3>
 <p class="p2">Summer, from <strong>June to September</strong>, offers the most stable sky thanks to dry, largely cloud-free weather. Spring and early autumn, with longer nights, are a good alternative for a more comfortable session.</p>
@@ -158,7 +158,7 @@ faq:
 <p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3's private terrace</a> offers the simplest comfort, <strong>700 m from the sea</strong>. Larbi Ben M'hidi beach in the early evening also opens up a wide horizon once swimmers have left.</p>
 
 <h3 class="p1">Is it safe to go stargazing at night in Filfila?</h3>
-<p class="p2">On the beach or the terrace, yes, with no particular precaution. For the <strong>wooded massif or the nature reserve</strong>, it is best to stay in a group with a torch: these areas are best explored by day, see the <a href="/en/blog/randonnee-foret-filfila">hike in the Filfila massif</a>.</p>
+<p class="p2">On the beach or the terrace, yes, with no particular precaution. The <strong>wooded massif</strong> is best avoided at night, and closed to the public during the fire season (in 2026, from 1 May to the end of October). For a daytime outing, see the <a href="/en/blog/randonnee-foret-filfila">hike in the Filfila massif</a>.</p>
 
 <h3 class="p1">Can you see the Milky Way from Filfila?</h3>
 <p class="p2">Yes, on a clear, moonless night, especially between <strong>July and September</strong>. The milky band of our galaxy appears best after about ten minutes of your eyes adjusting to the dark, away from any direct light.</p>

@@ -12,7 +12,7 @@ keywords:
   - vtt skikda
   - vélo bord de mer algérie
 heroImage: "/assets/COMMON/01-background.avif"
-heroAlt: "Route côtière entre Filfila et Stora, propice à une sortie à vélo près de Skikda"
+heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire du vélo autour de Filfila et Stora ?"
@@ -24,7 +24,7 @@ faq:
   - q: "Quelle est la meilleure période pour faire du vélo à Skikda ?"
     a: "Le printemps et l'automne offrent les conditions les plus confortables, avec des températures modérées et moins de trafic touristique que juillet-août. La saison de baignade s'étend de juin à novembre, mais les sorties à vélo restent plus agréables en dehors des heures chaudes de la mi-journée en plein été."
   - q: "Le massif de Filfila convient-il au VTT ?"
-    a: "Oui, ses pistes forestières offrent un profil plus accidenté que la route côtière, adapté à un VTT plutôt qu'à un vélo de route. Le terrain alterne montées courtes et passages plus techniques, à explorer de préférence en fin de matinée ou en fin d'après-midi pour éviter la chaleur."
+    a: "Oui, hors saison des incendies. Ses pistes forestières offrent un profil plus accidenté que la route côtière, adapté à un VTT plutôt qu'à un vélo de route. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts."
   - q: "Peut-on combiner vélo et plage dans la même journée à Filfila ?"
     a: "Facilement. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi une fois la chaleur installée. C'est une organisation courante pour les voyageurs actifs qui séjournent à Filfila plusieurs jours."
 ---
@@ -51,11 +51,11 @@ faq:
 
 <h3>La route côtière vers Stora</h3>
 
-<p>Le trajet Filfila-Stora reste l'itinéraire le plus évident pour une sortie à vélo depuis le quartier Jeanne d'Arc. Il suit globalement le même axe que la route utilisée en voiture ou en taxi, praticable en environ 20 minutes de trajet motorisé, donc plus long à vélo selon le rythme et les arrêts. L'arrivée au port de Stora, avec ses bateaux de pêche et ses restaurants, constitue une récompense naturelle à mi-parcours ou en fin de sortie.</p>
+<p>Le trajet Filfila-Stora reste l'itinéraire le plus évident pour une sortie à vélo depuis le quartier Jeanne d'Arc. Il suit globalement le même axe que la route utilisée en voiture ou en taxi, praticable en environ 30 minutes de trajet motorisé, donc plus long à vélo selon le rythme et les arrêts. L'arrivée au port de Stora, avec ses bateaux de pêche et ses restaurants, constitue une récompense naturelle à mi-parcours ou en fin de sortie.</p>
 
 <h3>Les pistes du massif de Filfila</h3>
 
-<p>Pour les cyclistes qui recherchent un terrain plus varié, le massif boisé de Filfila, décrit en détail dans l'article consacré à la <a href="/fr/blog/randonnee-foret-filfila">randonnée dans le massif de Filfila</a>, offre des pistes forestières partiellement praticables en VTT. Le terrain y est plus technique que sur la route côtière, avec des passages en sous-bois qui demandent une bonne maîtrise du vélo tout-terrain.</p>
+<p>Pour les cyclistes qui recherchent un terrain plus varié, le massif boisé de Filfila, décrit en détail dans l'article consacré à la <a href="/fr/blog/randonnee-foret-filfila">randonnée dans le massif de Filfila</a>, offre des pistes forestières partiellement praticables en VTT. Le terrain y est plus technique que sur la route côtière, avec des passages en sous-bois qui demandent une bonne maîtrise du vélo tout-terrain. Ces pistes ne sont pas ouvertes toute l'année. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts.</p>
 
 <h2>Vélo de route ou VTT : quel choix pour la région de Skikda</h2>
 
@@ -67,7 +67,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Route côtière Filfila-Stora</td><td>Vélo de route ou hybride</td><td>Intermédiaire</td></tr>
-    <tr><td>Pistes du massif de Filfila</td><td>VTT</td><td>Confirmé</td></tr>
+    <tr><td>Pistes du massif de Filfila (hors saison des incendies)</td><td>VTT</td><td>Confirmé</td></tr>
     <tr><td>Rues du quartier Jeanne d'Arc</td><td>Tout type de vélo</td><td>Débutant</td></tr>
     <tr><td>Axe vers le centre-ville de Skikda</td><td>Vélo de route</td><td>Intermédiaire, trafic à anticiper</td></tr>
   </tbody>
@@ -94,7 +94,7 @@ faq:
 
 <h2>Quand faire du vélo à Skikda : la meilleure période</h2>
 
-<p>La saison de baignade s'étend de juin à novembre à Skikda, mais elle ne coïncide pas nécessairement avec les meilleures conditions pour le vélo. Le cœur de l'été, en juillet et août, apporte une chaleur qui limite les sorties à vélo aux heures matinales. Le printemps et le début de l'automne, avec des températures plus modérées, offrent un confort supérieur pour une pratique sportive prolongée, tout en restant dans la période où la mer reste agréable pour une baignade après l'effort.</p>
+<p>La saison de baignade s'étend de juin à novembre à Skikda, mais elle ne coïncide pas nécessairement avec les meilleures conditions pour le vélo. Le cœur de l'été, en juillet et août, apporte une chaleur qui limite les sorties à vélo aux heures matinales. Le printemps et le début de l'automne, avec des températures plus modérées, offrent un confort supérieur pour une pratique sportive prolongée, avec une mer encore agréable en septembre et en octobre. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h2>Combiner vélo et autres activités autour de Filfila</h2>
 
@@ -147,7 +147,7 @@ faq:
 <p class="p2">Le printemps et l'automne offrent les conditions les plus confortables. La <strong>saison de baignade</strong> s'étend de juin à novembre, mais les sorties à vélo restent plus agréables en dehors des heures chaudes de la mi-journée en plein été.</p>
 
 <h3 class="p1">Le massif de Filfila convient-il au VTT ?</h3>
-<p class="p2">Oui, ses pistes forestières offrent un profil plus accidenté que la route côtière, adapté à un <strong>VTT</strong> plutôt qu'à un vélo de route. Voir la <a href="/fr/blog/randonnee-foret-filfila">randonnée dans le massif de Filfila</a> pour le détail des sentiers.</p>
+<p class="p2">Oui, hors saison des incendies : en 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre. Le profil y est plus accidenté que sur la route côtière, adapté à un <strong>VTT</strong> plutôt qu'à un vélo de route. Voir la <a href="/fr/blog/randonnee-foret-filfila">randonnée dans le massif de Filfila</a> pour le détail des sentiers.</p>
 
 <h3 class="p1">Peut-on combiner vélo et plage dans la même journée à Filfila ?</h3>
 <p class="p2">Facilement. La Résidence Oasis se situe à <strong>700 m de la mer</strong>, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi. Voir les <a href="/fr/apartments">studios et F2/F3 disponibles</a> pour organiser le séjour.</p>

@@ -12,7 +12,7 @@ keywords:
   - nature walk skikda
   - filfila stora hiking
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Coastal hiking trail in Skikda province, between forest and rocky shoreline"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What are the best hikes near Skikda?"
@@ -22,7 +22,7 @@ faq:
   - q: "Do you need a car to hike in Skikda province?"
     a: "Not always. The Filfila massif trails and the Stora-Carrière trailhead are easy to reach from accommodation in Filfila or Stora. The backcountry waterfalls, on the other hand, require a vehicle, since no regular public transport serves those areas."
   - q: "What is the best season for hiking in Skikda?"
-    a: "Spring and autumn offer the most comfortable conditions, with moderate temperatures on all the trails. In summer, during the swimming season that runs from June to November, it is best to hike early morning or late afternoon and save the hottest hours for the beach."
+    a: "Spring and autumn offer the most comfortable conditions, with moderate temperatures on all the trails. Forests, however, close to the public during the fire season: in 2026, from 1 May to the end of October. In summer, seaside walks remain, early in the morning or in the late afternoon."
   - q: "Can you combine hiking and swimming on the same day?"
     a: "Yes, it is the most common formula in Skikda. A morning walk on one of the coastal trails, followed by an afternoon at the beach, makes it easy to vary the program without giving up a day of swimming, especially from accommodation close to the sea in Filfila."
   - q: "What gear should you bring for hiking in Skikda province?"
@@ -44,7 +44,7 @@ faq:
   <tbody>
     <tr><td>Filfila coastal trails</td><td>30 min to 2 h depending on the route</td><td>Easy</td><td>Short outing, paired with the beach</td></tr>
     <tr><td>Stora - Carrière</td><td>~30 min (45 min to 1 h round trip)</td><td>Easy</td><td>Couples, families, late afternoon</td></tr>
-    <tr><td>Filfila cork oak forest</td><td>Variable, 1 h and up</td><td>Easy to moderate</td><td>Nature-curious walkers</td></tr>
+    <tr><td>Filfila forest (outside the fire season)</td><td>Variable, 1 h and up</td><td>Easy to moderate</td><td>Nature-curious walkers</td></tr>
     <tr><td>Backcountry waterfalls</td><td>Half a day</td><td>Moderate</td><td>Full outing, cool air</td></tr>
   </tbody>
 </table>
@@ -55,7 +55,7 @@ faq:
 
 <h3>What sets these trails apart</h3>
 
-<p>Immediate proximity to the beach is the main draw of this area: a morning walk in the massif, before the heat builds up, pairs naturally with an afternoon back at Larbi Ben M'hidi beach. The terrain, mostly shaded, stays walkable even in summer if the outing starts early. For anyone interested in nature observation, the <a href="/en/blog/reserve-naturelle-filfila">Filfila nature reserve</a>, which borders part of the massif, adds another layer with its wetland and migratory birds depending on the season.</p>
+<p>Immediate proximity to the beach is the main draw of this area: a morning walk in the massif, before the heat builds up, pairs naturally with an afternoon back at Larbi Ben M'hidi beach. The forest part is not open all year round, though. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). For anyone interested in nature observation, the <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja wetland</a>, about 23 km east of Filfila, hosts waterbirds and migratory species depending on the season.</p>
 
 <h3>Family-friendly</h3>
 
@@ -88,13 +88,13 @@ faq:
 <ul>
   <li><strong>Couple in the late afternoon:</strong> the Stora - Carrière trail, short and easy to fit in before sunset</li>
   <li><strong>Family with young children:</strong> the coastal trails closest to Filfila, with gentle elevation and easy to combine with the beach</li>
-  <li><strong>Nature and birdwatching enthusiast:</strong> the Filfila nature reserve and its cork oak forest, for a more contemplative outing</li>
+  <li><strong>Nature and birdwatching enthusiast:</strong> the Guerbès-Senhadja wetland, about 23 km from Filfila, for a more contemplative outing</li>
   <li><strong>Traveler with a full day available:</strong> the backcountry waterfalls, for an excursion that truly steps away from the beach routine</li>
 </ul>
 
 <h2>When to hike in Skikda province</h2>
 
-<p>Spring and autumn offer the most comfortable hiking conditions across the province's trails, with moderate temperatures and pleasant light for photos. In summer, during the swimming season that runs from June to November, it is best to hike early morning or late afternoon to avoid the heat, then save the hottest hours for the beach. Winter remains walkable on the coastal trails of Filfila and Stora, with a quieter atmosphere and fewer people on the routes that get busier in season.</p>
+<p>Spring and autumn offer the most comfortable hiking conditions across the province's trails, with moderate temperatures and pleasant light for photos. In summer, forests are closed to the public because of the fire risk (in 2026, from 1 May to the end of October): it is best to keep to seaside walks, early in the morning or in the late afternoon, then save the hottest hours for the beach. Winter remains walkable on the coastal trails of Filfila and Stora, with a quieter atmosphere and fewer people on the routes that get busier in season.</p>
 
 <h2>Gear and precautions common to every trail</h2>
 
@@ -104,7 +104,7 @@ faq:
   <li>Hat and sun protection, including early morning in summer</li>
   <li>An early start for the longer outings, to avoid the heat and catch the best light</li>
   <li>A charged phone to reach the accommodation's front desk if needed</li>
-  <li>Check locally on the state of the access points, especially for the nature reserve and the waterfalls, which vary by season</li>
+  <li>Check locally on the state of the access points, especially for the forest and the waterfalls, which vary by season</li>
 </ul>
 
 <h2>Common mistakes to avoid</h2>
@@ -116,7 +116,7 @@ faq:
   <li>Wearing beach sandals on rocky or uneven ground, especially on the Stora - Carrière route</li>
   <li>Underestimating the drive time needed to reach the backcountry waterfalls</li>
   <li>Planning a long hike with very young children without testing a shorter outing first</li>
-  <li>Not checking on the current state of access, particularly around the Filfila nature reserve</li>
+  <li>Not checking on the current state of access, particularly in the Filfila forest, closed to the public during the fire season</li>
 </ul>
 
 <h2>Where to stay to combine hiking and the beach in Skikda</h2>
@@ -125,7 +125,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies automatically from 7 nights, which suits a stay combining several beach days with one or two hiking outings across the province. For any question about current access to the trails, the team can be reached via the <a href="/en/contact">contact page and directions</a>.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies automatically from 7 nights, which suits a stay combining several beach days with one or two hiking outings across the province. For any question about current access to the trails, the team can be reached via the <a href="/en/contact">contact page and directions</a>.</p>
 
 <h2>Conclusion</h2>
 
@@ -143,7 +143,7 @@ faq:
 <p class="p2">Not always. The Filfila massif trails and the Stora-Carrière trailhead are easy to reach from accommodation in Filfila. The <strong>backcountry waterfalls</strong>, on the other hand, require a vehicle, since no regular public transport serves those areas.</p>
 
 <h3 class="p1">What is the best season for hiking in Skikda?</h3>
-<p class="p2"><strong>Spring and autumn</strong> offer the most comfortable conditions. In summer, during the swimming season that runs from June to November, it is best to hike early morning or late afternoon and save the hottest hours for the beach.</p>
+<p class="p2"><strong>Spring and autumn</strong> offer the most comfortable conditions. Forests, however, close to the public during the fire season: in 2026, from 1 May to the end of October. In summer, seaside walks remain, early in the morning or in the late afternoon.</p>
 
 <h3 class="p1">Can you combine hiking and swimming on the same day?</h3>
 <p class="p2">Yes, it is the most common formula in Skikda. A morning walk on one of the coastal trails, followed by an afternoon at the beach, makes it easy to vary the program without giving up a day of swimming, especially from accommodation close to the sea in Filfila.</p>

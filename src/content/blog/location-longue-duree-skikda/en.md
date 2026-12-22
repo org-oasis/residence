@@ -12,7 +12,7 @@ keywords:
   - long-stay discount skikda
   - renting a month in skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "View of the Filfila coastline from Résidence Oasis, ideal for an extended stay in Skikda"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you rent an apartment in Skikda for an extended stay?"
@@ -94,7 +94,7 @@ faq:
 
 <h3>Shopping and daily life</h3>
 
-<p>The equipped kitchen in each apartment (hob, oven, refrigerator, coffee maker) makes it possible to cook daily rather than depend exclusively on restaurants, an important point over time to control the budget. Filfila and Skikda, 20 km away, provide regular access to markets and local shops for everyday errands.</p>
+<p>The equipped kitchen in each apartment (hob, oven, refrigerator, coffee maker) makes it possible to cook daily rather than depend exclusively on restaurants, an important point over time to control the budget. Filfila's local shops cover everyday errands, and the market in central Skikda, about 20 km away, offers more choice.</p>
 
 <h3>Internet connection and remote work</h3>
 
@@ -106,7 +106,7 @@ faq:
 
 <h2>Who chooses an extended stay in Skikda</h2>
 
-<p>Several traveler profiles favor an extended stay over a simple weekend. The Algerian diaspora on a summer family visit remains the most common profile, often arriving by flight via Constantine airport or Annaba airport, the two airports closest to Skikda province, roughly 100 and 110 km from Filfila. Families who want to make the most of the swimming season, from June to November, with the sea reaching about 26°C in August, make up another common profile, as do remote workers looking for a calm seaside setting for several weeks.</p>
+<p>Several traveler profiles favor an extended stay over a simple weekend. The Algerian diaspora on a summer family visit remains the most common profile, often arriving by flight via Constantine airport or Annaba airport, the two airports closest to Skikda province, each roughly 100 km from Filfila. Families who want to make the most of the swimming season, from June to November, with the sea reaching about 26°C in August, make up another common profile, as do remote workers looking for a calm seaside setting for several weeks.</p>
 
 <h2>Conclusion</h2>
 

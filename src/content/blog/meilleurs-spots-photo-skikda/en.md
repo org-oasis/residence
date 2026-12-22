@@ -12,7 +12,7 @@ keywords:
   - skikda sunset photo
   - stora harbour photo
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Filfila coastline and Larbi Ben M'hidi beach, one of the best photo spots in Skikda province"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "What are the best photo spots in Skikda?"
@@ -20,11 +20,11 @@ faq:
   - q: "Where can you photograph the sunset in Filfila?"
     a: "The seafront of Larbi Ben M'hidi beach and the rocky heights around Filfila offer the best views over the bay at the end of the day. A simple stroll along the seafront in late afternoon is enough for a good sunset shot, with no special travel needed from a stay in the area."
   - q: "Is Stora harbour a good photo spot?"
-    a: "Yes, it is one of the liveliest scenes in the province: colourful fishing boats, activity as fishermen return late morning, and a genuine maritime village atmosphere. Stora is about a 30-minute drive from Filfila, making it easy to combine a morning of photos with a fresh-fish lunch."
+    a: "Yes, it is one of the liveliest scenes in the province: colourful fishing boats, fishermen at work, and a genuine maritime village atmosphere. Stora is about a 30-minute drive from Filfila, making it easy to combine a morning of photos with a fresh-fish lunch."
   - q: "Can you get good photos of Skikda's heritage sites?"
     a: "Yes, Skikda's town centre, about 20 km from Filfila, combines a colonial-era street grid, a still-active historic harbour, and the ancient Rusicade ruins scattered around the port. These three elements can be covered in half a day and offer a sharp contrast with the coastal spots."
   - q: "Are Cap Bougaroun and Collo worth the trip for a photographer?"
-    a: "For a landscape-minded photographer, yes. Both sites require more than an hour's drive from Filfila along a winding coastal road, but reward the trip with far less developed panoramas than the family beaches: cliffs, coves and an unspoiled coastline."
+    a: "For a landscape-minded photographer, yes. From Filfila, allow about 1 hour 35 minutes of driving to Collo and 2 hours to the cape, winding at the end, but both sites reward the trip with far less developed panoramas than the family beaches: cliffs, coves and an unspoiled coastline."
   - q: "What is the best season to photograph the Skikda coast?"
     a: "Swimming season runs from June to November, with water reaching around 26°C in August, the period with the steadiest light but also the busiest beaches. June and September offer a good balance between pleasant light and quieter locations for a cleaner frame."
 ---
@@ -55,9 +55,9 @@ faq:
 
 <h2>Stora fishing harbour, a lively scene</h2>
 
-<p><strong>Stora harbour</strong>, about a 20-minute drive from Filfila, contrasts sharply with the beach areas of the Jeanne d'Arc neighbourhood. Colourful fishing boats moored along the quay, fishermen's activity in late morning, and a genuine maritime village feel make it one of the province's liveliest and most photogenic settings, quite different from a plain beach shot.</p>
+<p><strong>Stora harbour</strong>, about a 30-minute drive from Filfila, contrasts sharply with the beach areas of the Jeanne d'Arc neighbourhood. Colourful fishing boats moored along the quay, fishermen at work, and a genuine maritime village feel make it one of the province's liveliest and most photogenic settings, quite different from a plain beach shot.</p>
 
-<p>A trip to Stora pairs easily with a fresh-fish lunch, served a few metres from the boats. Full details of this outing, including the best times to watch the boats come in, are covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>, while the best places to eat are listed in <a href="/en/blog/poisson-frais-stora">where to eat fresh fish in Stora</a>.</p>
+<p>A trip to Stora pairs easily with a fresh-fish lunch, served a few metres from the boats. The time the boats return depends on the sea and the season: ask at the harbour. Full details of this outing are covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>, while the best places to eat are listed in <a href="/en/blog/poisson-frais-stora">where to eat fresh fish in Stora</a>.</p>
 
 <h2>Heritage and town centre: a useful contrast</h2>
 
@@ -69,7 +69,7 @@ faq:
 
 <h3>Cap Bougaroun</h3>
 
-<p><strong>Cap Bougaroun</strong> is reached via a winding coastal road that passes through Collo, for a drive of more than an hour from Filfila. The view over the headland and surrounding cliffs is far wilder than the developed beaches nearby, making it a favourite with landscape photographers. Access details are covered in <a href="/en/blog/cap-bougaroun-depuis-filfila">how to reach Cap Bougaroun from Filfila</a>.</p>
+<p><strong>Cap Bougaroun</strong> is reached via Collo, then on a narrow, winding road, for a drive of about 2 hours from Filfila. The view over the headland and surrounding cliffs is far wilder than the developed beaches nearby, making it a favourite with landscape photographers. Access details are covered in <a href="/en/blog/cap-bougaroun-depuis-filfila">how to reach Cap Bougaroun from Filfila</a>.</p>
 
 <h3>Collo and its less developed coastline</h3>
 
@@ -84,10 +84,10 @@ faq:
   <tbody>
     <tr><td>Larbi Ben M'hidi beach</td><td>Direct access from the neighbourhood</td><td>Early morning or sunset</td><td>Beach, raking light</td></tr>
     <tr><td>Filfila coastal trail</td><td>Direct access from the neighbourhood</td><td>Late afternoon</td><td>Panorama, coastal relief</td></tr>
-    <tr><td>Stora harbour</td><td>~20-minute drive</td><td>Late morning (boats returning)</td><td>Harbour life, colour</td></tr>
+    <tr><td>Stora harbour</td><td>~30-minute drive</td><td>When the boats return (ask the time at the harbour)</td><td>Harbour life, colour</td></tr>
     <tr><td>Town centre and Rusicade</td><td>~20 km</td><td>Morning</td><td>Heritage, architecture</td></tr>
-    <tr><td>Cap Bougaroun</td><td>More than an hour's drive</td><td>Full day</td><td>Wild landscape</td></tr>
-    <tr><td>Collo</td><td>More than an hour's drive</td><td>Full day</td><td>Coastline, fishing village</td></tr>
+    <tr><td>Cap Bougaroun</td><td>~2 h drive</td><td>Full day</td><td>Wild landscape</td></tr>
+    <tr><td>Collo</td><td>~1 h 35 drive</td><td>Full day</td><td>Coastline, fishing village</td></tr>
   </tbody>
 </table>
 
@@ -103,7 +103,7 @@ faq:
   <li>Bring water and sun protection for any morning or midday outing, as heat builds quickly in summer</li>
   <li>Check local rules before using a drone, especially near harbour or heritage areas</li>
   <li>Rent a car to combine several distant spots (Stora, town centre, Collo) in one trip</li>
-  <li>Arrive early at Stora to photograph the fishing boats coming in, the harbour's liveliest moment</li>
+  <li>Ask at Stora harbour what time the fishing boats return before coming to photograph them: it depends on the sea and the season</li>
   <li>Be respectful of the residents and fishermen you photograph, especially in Stora harbour, where the activity remains professional rather than staged for visitors</li>
 </ul>
 
@@ -115,7 +115,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>best photo spots in Skikda</strong> are found both a short walk from a stay in Filfila (the beach, the coastal trail, the sunset) and a short drive away (Stora, about 30 minutes), or further afield for anyone drawn to wilder landscapes (Cap Bougaroun, Collo, more than an hour's drive). Spreading these outings across the stay and aiming for the softer light hours lets a visitor build a complete picture of the province. For a visual preview before travelling, the <a href="/en/gallery">residence photo gallery</a> already shows several of these settings, and <a href="/en/blog">more tips on the blog</a> cover each excursion in detail.</p>
+<p>The <strong>best photo spots in Skikda</strong> are found both a short walk from a stay in Filfila (the beach, the coastal trail, the sunset) and a short drive away (Stora, about 30 minutes), or further afield for anyone drawn to wilder landscapes (Collo about 1 h 35 away, Cap Bougaroun about 2 h). Spreading these outings across the stay and aiming for the softer light hours lets a visitor build a complete picture of the province. For a visual preview before travelling, the <a href="/en/gallery">residence photo gallery</a> already shows several of these settings, and <a href="/en/blog">more tips on the blog</a> cover each excursion in detail.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -126,13 +126,13 @@ faq:
 <p class="p2">The seafront of Larbi Ben M'hidi beach and the <strong>rocky heights</strong> around Filfila offer the best views at the end of the day. See <a href="/en/blog/coucher-soleil-skikda">where to watch the sunset in Skikda and Filfila</a> for details.</p>
 
 <h3 class="p1">Is Stora harbour a good photo spot?</h3>
-<p class="p2">Yes, one of the liveliest scenes in the province: <strong>colourful fishing boats</strong> and activity in late morning. Stora is about a 30-minute drive from Filfila, covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>.</p>
+<p class="p2">Yes, one of the liveliest scenes in the province: <strong>colourful fishing boats</strong> and fishermen at work. Stora is about a 30-minute drive from Filfila, covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>.</p>
 
 <h3 class="p1">Can you get good photos of Skikda's heritage sites?</h3>
 <p class="p2">Yes, the town centre, about 20 km from Filfila, combines a <strong>colonial street grid</strong>, a historic harbour and the ancient Rusicade ruins. See <a href="/en/blog/patrimoine-skikda">Skikda's heritage sites</a>.</p>
 
 <h3 class="p1">Are Cap Bougaroun and Collo worth the trip for a photographer?</h3>
-<p class="p2">For a landscape photographer, yes. Both sites require <strong>more than an hour's drive</strong> from Filfila but reward the trip with far less developed panoramas than the family beaches.</p>
+<p class="p2">For a landscape photographer, yes. From Filfila, allow <strong>about 1 hour 35 minutes of driving</strong> to Collo and 2 hours to the cape, but both sites reward the trip with far less developed panoramas than the family beaches.</p>
 
 <h3 class="p1">What is the best season to photograph the Skikda coast?</h3>
 <p class="p2">Swimming season runs from <strong>June to November</strong>, with water around 26°C in August. June and September offer a good balance of pleasant light and quieter locations.</p>

@@ -12,7 +12,7 @@ keywords:
   - residence oasis off season
   - jacuzzi winter skikda
 heroImage: "/assets/COMMON/03-background.avif"
-heroAlt: "Filfila coastline under a mild winter sky for a New Year's stay, Skikda province"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Can you swim in Skikda for New Year's?"
@@ -51,7 +51,7 @@ faq:
 
 <h3>Day excursions</h3>
 
-<p>Late December remains a good time for a day trip inland, especially to Constantine, about 100 km away, whose altitude brings a cooler, drier climate. Annaba, about 110 km away, offers a coastal alternative for a full-day outing.</p>
+<p>Late December remains a good time for a day trip inland, especially to Constantine, about 90 km from Filfila, whose altitude brings a cooler, drier climate. Annaba, about 85 km away, offers a coastal alternative for a full-day outing.</p>
 
 <h3>Relaxing at the apartment</h3>
 

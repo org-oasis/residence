@@ -1,7 +1,7 @@
 ---
 title: "Is Skikda Accessible for Women Travelling Alone? 2026 Guide"
 description: "Travelling alone in Skikda: general atmosphere, practical precautions, secure accommodation, dress codes, and tips for a worry-free solo stay."
-heroAlt: "Quiet seafront walk in Filfila, Skikda province"
+heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Is Skikda accessible for women travelling alone?"
     a: "Yes, many women visit Skikda alone without particular difficulty, keeping the usual precautions for any trip to a city that isn't their own. The atmosphere stays generally peaceful and family-friendly, especially in seaside areas like Filfila, where the constant presence of other holidaymakers and families reinforces a sense of safety."

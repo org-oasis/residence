@@ -1,7 +1,7 @@
 ---
 title: "Power Cuts in Skikda: Should You Worry?"
 description: "Power cuts in Skikda and Filfila: how often they really happen, higher-risk periods, impact on an apartment stay and the right reflexes."
-heroAlt: "Electrical outlet and appliances in an apartment at Oasis Residence, Filfila, Skikda wilaya"
+heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
 faq:
   - q: "Are power cuts frequent in Skikda?"
     a: "No, they remain generally rare on Algeria's national grid. Brief, occasional cuts can happen, more often during the summer heat peaks of July and August when air conditioning puts heavy demand on the grid, or during a storm in autumn or winter. This is not a defining constraint for a stay in Filfila."

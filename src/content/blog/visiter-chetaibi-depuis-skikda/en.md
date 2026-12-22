@@ -1,7 +1,7 @@
 ---
 title: "How to Visit Chetaïbi from Skikda? 2026 Guide"
 description: "Visiting Chetaïbi from Skikda: route from Filfila, coves and fishing harbour to discover, best season and tips for planning the trip."
-heroAlt: "Rocky coastline and coves of the fishing village of Chetaïbi, in Annaba province, east of Filfila"
+heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "How do you visit Chetaïbi from Skikda?"
     a: "By car, heading east. From Skikda town centre, allow about 70 km and 1 h 20 of driving. From Filfila, which already lies east of the town, the trip drops to about 55 km, a little over an hour, without going back through Skikda. No direct, regular public transport line serves Chetaïbi, making a personal or rented vehicle practically essential."
@@ -10,11 +10,11 @@ faq:
   - q: "What makes Chetaïbi different from Filfila's beaches?"
     a: "Chetaïbi remains a fishing village with little mass-tourism development, with rocky coves and small sheltered bays rather than one long sandy beach. The atmosphere is more authentic and quieter than Filfila's family beaches, but tourist infrastructure (restaurants, equipment rental) is considerably less developed."
   - q: "Can you swim in Chetaïbi?"
-    a: "Yes, in the sheltered coves, during the bathing season that runs from June to November along this whole coastline. The water there is generally clearer than in busier beach areas, which attracts snorkelling enthusiasts, but it's best to bring your own gear, as on-site rental options remain limited."
+    a: "Yes, in the sheltered coves, when the sea is calm; the water is pleasant from June to November along this whole coastline. In a cove, do not count on any rescue post, even less so in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. The water there is generally clearer than in busier beach areas, which attracts snorkelling enthusiasts, but it's best to bring your own gear, as on-site rental options remain limited."
   - q: "Is Chetaïbi suitable for a family outing with young children?"
     a: "It suits families with children already used to long car journeys better. For a shorter and simpler outing with young children, Stora, about 30 minutes from Filfila, or Filfila's own beaches remain more practical day-to-day options."
   - q: "Can you combine Chetaïbi with another visit on the same day?"
-    a: "Yes, Chetaïbi combines well with a stop in Annaba, further along the same coastal road east, for travellers with two days available. For a shorter outing, the Guerbès-Senhadja reserve, on the way, allows a nature break before or after the coves."
+    a: "Yes, Chetaïbi combines well with a stop in Annaba, further east, for travellers with two days available. For a shorter outing, the Guerbès-Senhadja reserve, on the way, allows a nature break before or after the coves."
 ---
 
 <p>Visiting <strong>Chetaïbi from Skikda</strong> requires a car and a bit of planning: about 70 km and 1 h 20 of driving from the town centre, or 55 km and a little over an hour from Filfila, to reach this fishing village in Annaba province that has largely stayed off the mass-tourism map. No regular public transport line serves Chetaïbi directly, making a personal or rented vehicle the obligatory starting point for the trip.</p>
@@ -51,7 +51,7 @@ faq:
 
 <h3>Coves and small sheltered bays</h3>
 
-<p>The rocky coves dotting the coast around Chetaïbi generally offer calmer, clearer water than busier beach areas, well suited to swimming and snorkelling during the season that runs from June to November. Some are reachable only on foot from the nearest stopping points, which naturally limits crowds even in the height of summer.</p>
+<p>The rocky coves dotting the coast around Chetaïbi generally offer calmer, clearer water than busier beach areas, well suited to swimming and snorkelling in summer, when the sea is calm. In a cove, do not count on any rescue post, even less so in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Some are reachable only on foot from the nearest stopping points, which naturally limits crowds even in the height of summer.</p>
 
 <h3>The fishing harbour and village</h3>
 
@@ -108,7 +108,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, making it easy to fit a day trip to Chetaïbi into a longer stay without stretching the budget. For questions before booking, the <a href="/en/contact">contact page and directions</a> brings together all direct channels.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, making it easy to fit a day trip to Chetaïbi into a longer stay without stretching the budget. For questions before booking, the <a href="/en/contact">contact page and directions</a> brings together all direct channels.</p>
 
 <h2>Conclusion</h2>
 
@@ -126,7 +126,7 @@ faq:
 <p class="p2">Chetaïbi remains a <strong>fishing village</strong> with little mass-tourism development, with rocky coves rather than one long sandy beach. Tourist infrastructure there is considerably less developed than in Filfila.</p>
 
 <h3 class="p1">Can you swim in Chetaïbi?</h3>
-<p class="p2">Yes, in the sheltered coves, during the <strong>bathing season from June to November</strong>. The water there is generally clearer than in busier beach areas, but it's best to bring your own snorkelling gear.</p>
+<p class="p2">Yes, in the sheltered coves, when the sea is calm; <strong>the water is pleasant from June to November</strong>. In a cove, do not count on any rescue post, even less so in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. The water there is generally clearer than in busier beach areas, but it's best to bring your own snorkelling gear.</p>
 
 <h3 class="p1">Is Chetaïbi suitable for a family outing with young children?</h3>
 <p class="p2">It suits families used to long car journeys better. For a shorter outing, <strong>Stora, about 30 minutes from Filfila</strong>, or Filfila's own beaches remain more practical day-to-day.</p>

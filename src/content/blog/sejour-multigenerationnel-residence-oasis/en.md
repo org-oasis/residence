@@ -1,6 +1,6 @@
 ---
 title: "How to Organise a Multi-Generational Stay at Oasis"
-description: "Multi-generational stay at Résidence Oasis: F3 with terrace capacity, pairing it with a ground-floor studio, and budgeting for the whole family."
+description: "Multi-generational stay at Résidence Oasis: F3 with terrace capacity, pairing it with a first-floor studio, and budgeting for the whole family."
 datePublished: "2026-10-01"
 dateModified: "2026-10-01"
 cluster: "où loger"
@@ -12,19 +12,19 @@ keywords:
   - large family accommodation skikda
   - residence oasis several generations
 heroImage: "/assets/7-F3/01.avif"
-heroAlt: "F3 with private terrace at Résidence Oasis, suited to a multi-generational stay in Filfila"
+heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Which unit should we choose for a multi-generational stay at Résidence Oasis?"
-    a: "The F3 with private terrace is the best suited format: it sleeps 8 as base capacity, with two separate bedrooms that let generations split up at night while sharing the terrace for meals together. For a larger group, pairing it with a ground-floor studio is the most practical solution."
+    a: "The F3 with private terrace is the best suited format: it sleeps 8 as base capacity, with two separate bedrooms that let generations split up at night while sharing the terrace for meals together. For a larger group, pairing it with the first-floor studio is the most practical solution."
   - q: "How many people can the F3 with terrace accommodate?"
     a: "The F3 with private terrace has a base capacity of 8 people. Up to 2 extra guests can be added for a surcharge per person per night, bringing the maximum capacity to 10 in the same unit."
   - q: "Is the F3 suitable for grandparents with reduced mobility?"
-    a: "The F3 with terrace is on the top floor of the residence. For a grandparent who would rather avoid stairs, the ground-floor studio offers a step-free alternative while staying within the same residence so the group remains together day to day."
+    a: "Not really: the F3 with terrace is on the third floor, by the stairs. The studio, on the first floor, cuts the climb to a single floor in the same residence, but it is not step-free. For a grandparent who cannot climb stairs, it is better to look for another place to stay."
   - q: "How should the budget be split across several generations sharing a stay?"
     a: "Rates start from {{TIER_F3_DZD}} DA a night for the F3, outside peak season, which works out to a very low per-person cost once split across 8 occupants. A 10% discount applies automatically from 7 nights, further easing the budget of an extended family stay."
   - q: "Do we need to book an extra unit if the group is bigger than 10?"
-    a: "Yes, beyond the F3's maximum capacity it becomes more comfortable to book a second apartment, an F2 for example, to house part of the group while keeping the F3 and its terrace as the shared gathering space for meals and family evenings."
+    a: "Yes, beyond the F3's maximum capacity it becomes more comfortable to book a second apartment, an F2 for example, to house part of the group. Bringing the whole family together at the F3 for a meal then needs the owner's prior agreement."
   - q: "How do we book for the whole family in one go?"
     a: "Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates. The balance is paid on arrival, in dinars or euros, with no security deposit required, and one person can handle all communication with the team on the group's behalf."
 ---
@@ -49,11 +49,11 @@ faq:
 
 <h2>What to do if the group is bigger than the F3's capacity</h2>
 
-<p>Beyond 10 people, a single unit is no longer comfortable enough. The most practical solution is to book a second apartment in the residence, an F2 for example, to house part of the group while keeping the F3 and its terrace as the gathering point for meals and shared moments. This approach, covered in <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">this article on renting several apartments as a group</a>, lets each sub-group keep its privacy at night without scattering the family across several different addresses in town.</p>
+<p>Beyond 10 people, a single unit is no longer comfortable enough. The most practical solution is to book a second apartment in the residence, an F2 for example, to house part of the group. Bringing the whole family together at the F3 for a meal then needs the owner's prior agreement, with the number of people and the hours. This approach, covered in <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">this article on renting several apartments as a group</a>, lets each sub-group keep its privacy at night without scattering the family across several different addresses in town.</p>
 
 <h2>Grandparents with reduced mobility</h2>
 
-<p>The F3 with terrace sits on the top floor of the residence, which can be a constraint for a grandparent who would rather avoid daily stairs. In that case, booking the <a href="/en/apartments/studio-deluxe-1">furnished studio for two</a> on the ground floor alongside it lets that family member enjoy step-free access while staying in the same residence as the rest of the group, just a few metres from the F3 and its terrace.</p>
+<p>The F3 with terrace sits on the third floor, the top floor of the residence, which can be a constraint for a grandparent who would rather avoid daily stairs. In that case, booking the <a href="/en/apartments/studio-deluxe-1">furnished studio for two</a> on the first floor alongside it cuts the climb to a single floor while keeping that family member in the same residence as the rest of the group. No unit is step-free and there is no lift; the staircase has a handrail. For a person who cannot climb stairs, it is better to look for another place to stay. Ask for the number of steps by phone or WhatsApp before booking.</p>
 
 <h2>Budgeting for a multi-generational stay</h2>
 
@@ -66,7 +66,7 @@ faq:
   <tbody>
     <tr><td>8 people, 2 generations</td><td>F3 with terrace alone</td><td>8</td></tr>
     <tr><td>9 to 10 people</td><td>F3 with terrace + extra guests</td><td>10</td></tr>
-    <tr><td>Grandparent with reduced mobility</td><td>F3 with terrace + ground-floor studio</td><td>8 + 3</td></tr>
+    <tr><td>Grandparent who can climb one floor</td><td>F3 with terrace + first-floor studio</td><td>8 + 3</td></tr>
     <tr><td>More than 10 people</td><td>F3 with terrace + F2</td><td>8 + 4 (+ extra guests)</td></tr>
   </tbody>
 </table>
@@ -81,7 +81,7 @@ faq:
 
 <h3>June, September and October for more comfort</h3>
 
-<p>For a grandparent sensitive to heat, planning the stay in June or September-October offers sea water that is still pleasant without the peak temperatures of July-August, along with lower rates and a generally quieter residence. This timing also leaves more flexibility to secure the F3 with terrace at short notice, unlike the height of summer when bookings are often made weeks in advance.</p>
+<p>For a grandparent sensitive to heat, planning the stay in June or September-October offers sea water that is still pleasant without the peak temperatures of July-August, along with lower rates and a generally quieter residence. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. This timing also leaves more flexibility to secure the F3 with terrace at short notice, unlike the height of summer when bookings are often made weeks in advance.</p>
 
 <h3>July-August when the whole family must align schedules</h3>
 
@@ -112,7 +112,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>successful multi-generational stay at Résidence Oasis</strong> rests on realistic sizing of the accommodation: the F3 with private terrace covers most extended families up to 8, or even 10 with a surcharge, and can be paired with a step-free studio for a less mobile grandparent or an F2 for an even larger group. The private terrace serves as the daily gathering point, while separate bedrooms preserve everyone's rest. To see the full range of formats, <a href="/en/apartments">all the residence's accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> give a complete view, and <a href="/en/blog">more tips on the blog</a> go further into organising an extended-family stay.</p>
+<p>A <strong>successful multi-generational stay at Résidence Oasis</strong> rests on realistic sizing of the accommodation: the F3 with private terrace covers most extended families up to 8, or even 10 with a surcharge, and can be paired with the first-floor studio for a grandparent who prefers fewer stairs or an F2 for an even larger group. The private terrace serves as the daily gathering point, while separate bedrooms preserve everyone's rest. To see the full range of formats, <a href="/en/apartments">all the residence's accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> give a complete view, and <a href="/en/blog">more tips on the blog</a> go further into organising an extended-family stay.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -123,13 +123,13 @@ faq:
 <p class="p2">The F3 with private terrace has a <strong>base capacity of 8 people</strong>. Up to 2 extra guests can be added for a surcharge per person per night, bringing the maximum capacity to 10.</p>
 
 <h3 class="p1">Is the F3 suitable for grandparents with reduced mobility?</h3>
-<p class="p2">The F3 sits on the <strong>top floor</strong> of the residence. For a grandparent who would rather avoid stairs, the <a href="/en/apartments/studio-deluxe-1">furnished studio for two</a> on the ground floor offers a step-free alternative in the same residence.</p>
+<p class="p2">Not really: the F3 sits on the <strong>third floor</strong>, by the stairs. The <a href="/en/apartments/studio-deluxe-1">furnished studio for two</a>, on the first floor, cuts the climb to a single floor, but it is not step-free. For a grandparent who cannot climb stairs, it is better to look for another place to stay.</p>
 
 <h3 class="p1">How should the budget be split across several generations sharing a stay?</h3>
 <p class="p2">Rates start from <strong>{{TIER_F3_DZD}} DA</strong> a night for the F3, outside peak season, a reduced per-person cost once split across 8 occupants. A <strong>10% discount</strong> applies from 7 nights.</p>
 
 <h3 class="p1">Do we need to book an extra unit if the group is bigger than 10?</h3>
-<p class="p2">Yes, beyond the F3's maximum capacity it becomes more comfortable to book a second apartment to house part of the group, while keeping the F3 and its terrace as the shared gathering space.</p>
+<p class="p2">Yes, beyond the F3's maximum capacity it becomes more comfortable to book a second apartment to house part of the group. Bringing the whole family together at the F3 for a meal then needs the owner's prior agreement.</p>
 
 <h3 class="p1">How do we book for the whole family in one go?</h3>
 <p class="p2">Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit paid by CCP bank transfer. The balance is paid on arrival, in dinars or euros, with <strong>no security deposit</strong> required.</p>

@@ -1,7 +1,7 @@
 ---
 title: "How Much Should You Tip in Algeria?"
 description: "Tipping in Algeria: customs at restaurants, taxis, the hammam and rentals in Skikda, so you get it right during a stay in Filfila."
-heroAlt: "A traditional restaurant table in Skikda, where the question of tipping comes up during a stay in Algeria"
+heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "How much should you tip in Algeria during your stay?"
     a: "Tipping is never mandatory in Algeria, unlike some other Mediterranean destinations. At a restaurant, rounding up the bill or leaving the equivalent of a few hundred dinars is appreciated but remains an optional gesture. For a taxi or a one-off service (help with luggage, general assistance), rounding up to the next amount is more than enough. There is no strict scale: a tip stays a mark of satisfaction, never a contractual obligation."
@@ -99,7 +99,7 @@ faq:
 
 <h2>Tipping and accommodation in Filfila</h2>
 
-<p>With a seasonal rental such as the <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis, no tip is expected or requested. The nightly rate covers all services (water, electricity, Wi-Fi, air conditioning, parking, upkeep), and direct booking via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by bank transfer and the balance paid on arrival, involves no hidden fee or extra service line.</p>
+<p>With a seasonal rental such as the <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis, no tip is expected or requested. The nightly rate covers all services (water, electricity, Wi-Fi, air conditioning, parking, upkeep), and direct booking via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and the balance paid on arrival, involves no hidden fee or extra service line.</p>
 
 <h3>A gesture always possible, never imposed</h3>
 

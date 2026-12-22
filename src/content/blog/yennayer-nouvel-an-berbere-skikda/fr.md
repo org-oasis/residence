@@ -1,8 +1,8 @@
 ---
 title: "Comment fêter Yennayer à Skikda ?"
-description: "Yennayer, le Nouvel An berbère du 12 janvier : origine, repas de fête et séjour hors saison à Filfila, wilaya de Skikda, à 100 km de Constantine."
+description: "Yennayer, le Nouvel An berbère du 12 janvier : origine, repas de fête et séjour hors saison à Filfila, wilaya de Skikda, à 90 km de Constantine."
 datePublished: "2026-09-30"
-dateModified: "2026-09-30"
+dateModified: "2026-12-22"
 cluster: "culture"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - calendrier agraire berbère
   - séjour hiver skikda
 heroImage: "/assets/COMMON/01.avif"
-heroAlt: "Table de fête préparée pour Yennayer, le Nouvel An berbère, ambiance hivernale près de Filfila, wilaya de Skikda"
+heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que Yennayer et quand est-il fêté ?"

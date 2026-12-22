@@ -12,7 +12,7 @@ keywords:
   - location filfila août
   - calendrier réservation skikda
 heroImage: "/assets/COMMON/00-background.avif"
-heroAlt: "Vue de la Résidence Oasis à Filfila en haute saison estivale, wilaya de Skikda"
+heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Quand faut-il commencer à chercher un appartement à Skikda pour août ?"

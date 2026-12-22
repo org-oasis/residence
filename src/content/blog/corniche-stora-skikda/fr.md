@@ -12,11 +12,11 @@ keywords:
   - excursion stora filfila
   - littoral skikda voiture
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Vue sur la route côtière de la corniche de Stora et les falaises rocheuses près de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Qu'est-ce que la corniche de Stora ?"
-    a: "La corniche de Stora désigne la route côtière qui longe le littoral rocheux entre Skikda et le port de Stora, offrant plusieurs points de vue sur la mer et les falaises. Comptez environ 20 minutes de trajet depuis le quartier Jeanne d'Arc à Filfila, avec plusieurs arrêts possibles en chemin pour profiter du panorama."
+    a: "La corniche de Stora désigne la route côtière qui longe le littoral rocheux entre Skikda et le port de Stora, offrant plusieurs points de vue sur la mer et les falaises. Comptez environ 30 minutes de trajet depuis le quartier Jeanne d'Arc à Filfila, avec plusieurs arrêts possibles en chemin pour profiter du panorama."
   - q: "Peut-on parcourir la corniche de Stora à pied ?"
     a: "Certaines portions se prêtent à la marche, notamment près du port, mais l'ensemble de la route reste surtout pensé pour une découverte en voiture ou en taxi, avec des arrêts ponctuels aux points de vue. Les visiteurs qui souhaitent marcher davantage peuvent combiner la corniche avec une randonnée sur le sentier de la carrière de Stora."
   - q: "Quels arrêts prévoir le long de la corniche de Stora ?"
@@ -108,7 +108,7 @@ faq:
 
 <h2>Où loger pour une sortie facile vers la corniche de Stora</h2>
 
-<p>Pour combiner les journées de plage à Filfila avec une sortie ponctuelle sur la corniche de Stora, loger dans le quartier Jeanne d'Arc reste pratique. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de profiter des plages au quotidien tout en restant à une distance raisonnable du départ de la corniche, à environ 20 minutes de route.</p>
+<p>Pour combiner les journées de plage à Filfila avec une sortie ponctuelle sur la corniche de Stora, loger dans le quartier Jeanne d'Arc reste pratique. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de profiter des plages au quotidien tout en restant à une distance raisonnable du départ de la corniche, à environ 30 minutes de route.</p>
 
 <p>Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo à la famille élargie qui souhaite organiser une sortie commune vers Stora et sa corniche.</p>
 
@@ -120,12 +120,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>corniche de Stora</strong> offre l'une des plus belles routes côtières de la wilaya de Skikda, à environ 20 minutes de Filfila, avec plusieurs points de vue sur les falaises et une arrivée naturelle au port de pêche de Stora. Une demi-journée suffit pour en profiter pleinement, en complément d'un séjour balnéaire principal à Filfila. Pour comparer l'ensemble des sites de la région et préparer la suite du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque excursion en profondeur.</p>
+<p>La <strong>corniche de Stora</strong> offre l'une des plus belles routes côtières de la wilaya de Skikda, à environ 30 minutes de Filfila, avec plusieurs points de vue sur les falaises et une arrivée naturelle au port de pêche de Stora. Une demi-journée suffit pour en profiter pleinement, en complément d'un séjour balnéaire principal à Filfila. Pour comparer l'ensemble des sites de la région et préparer la suite du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque excursion en profondeur.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Qu'est-ce que la corniche de Stora ?</h3>
-<p class="p2">La <strong>corniche de Stora</strong> désigne la route côtière qui longe le littoral rocheux entre Skikda et le <a href="/fr/blog/plage-stora">port de Stora</a>, offrant plusieurs points de vue sur la mer et les falaises. Comptez environ 20 minutes de trajet depuis Filfila.</p>
+<p class="p2">La <strong>corniche de Stora</strong> désigne la route côtière qui longe le littoral rocheux entre Skikda et le <a href="/fr/blog/plage-stora">port de Stora</a>, offrant plusieurs points de vue sur la mer et les falaises. Comptez environ 30 minutes de trajet depuis Filfila.</p>
 
 <h3 class="p1">Peut-on parcourir la corniche de Stora à pied ?</h3>
 <p class="p2">Certaines portions se prêtent à la marche, notamment près du port, mais l'ensemble reste surtout pensé pour une découverte en voiture. Les visiteurs peuvent combiner la corniche avec la <a href="/fr/blog/randonnee-stora-carriere">randonnée de la carrière de Stora</a>.</p>

@@ -1,7 +1,7 @@
 ---
 title: "Can You Barbecue at Résidence Oasis?"
 description: "Barbecuing at Résidence Oasis, Filfila: shared-building fire-safety rules, outdoor cooking alternatives, and practical tips."
-heroAlt: "Private F3 terrace at Résidence Oasis, suited to an outdoor meal in Filfila, Skikda province"
+heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Can you use a charcoal or gas barbecue at Résidence Oasis?"
     a: "No. As in most furnished multi-unit buildings in Filfila, open flames on balconies or terraces are not allowed for fire-safety reasons. The residence's 7 apartments instead have a fully equipped kitchen for preparing grilled dishes indoors, for example in the oven or on the stovetop."
@@ -19,7 +19,7 @@ faq:
 
 <p><strong>No</strong>: Résidence Oasis does not provide a charcoal or gas barbecue, as open flames are banned on the balconies and terraces of Filfila's multi-unit buildings for fire-safety reasons. The <strong>7 apartments</strong> instead have a fully equipped kitchen, and the F3's private terrace remains ideal for an outdoor meal.</p>
 
-<p>The question comes up often among travellers picturing a seaside stay with open-air grilling, especially in summer or during a stay with friends or an extended family. In Filfila, as in most furnished residences on the Algerian coast, the reality is more regulated than the image of grilling on the beach. This article explains why a classic barbecue is not offered, what alternatives exist on site for an outdoor meal, and how to still organise a convivial evening around local cooking.</p>
+<p>The question comes up often among travellers picturing a seaside stay with open-air grilling, especially in summer or during a stay with friends or an extended family. In Filfila, as in most furnished residences on the Algerian coast, the reality is more regulated than the image of grilling on the beach. This article explains why a classic barbecue is not offered, what alternatives exist on site for an outdoor meal, and how to still organise a convivial meal around local cooking.</p>
 
 <h2>Why barbecuing is regulated in Filfila's furnished residences</h2>
 
@@ -66,7 +66,7 @@ faq:
 
 <h3>Grilling fresh fish bought locally</h3>
 
-<p>Fresh fish, bought in the morning at <a href="/en/blog/poisson-frais-stora">Stora</a> harbour about twenty minutes from Filfila or from the convenience shops in the Jeanne d'Arc district, is very easy to prepare in the apartment's oven or on the stovetop. Grilled sardines, sea bream, or red mullet are then enjoyed at the table on the F3's terrace, with an open view of the surroundings.</p>
+<p>Fresh fish, bought at <a href="/en/blog/poisson-frais-stora">Stora</a> harbour about thirty minutes from Filfila or from the convenience shops in the Jeanne d'Arc district, is very easy to prepare in the apartment's oven or on the stovetop. Grilled sardines, sea bream, or red mullet are then enjoyed at the table on the F3's terrace, with an open view of the surroundings.</p>
 
 <h3>Marinating meat and vegetables before cooking</h3>
 
@@ -74,7 +74,7 @@ faq:
 
 <h2>Having a real barbecue elsewhere in Skikda: precautions to know</h2>
 
-<p>For travellers set on an open-flame barbecue, the question then shifts to the province's outdoor spaces rather than the residence itself. Caution still applies: natural areas such as the Filfila reserve or wooded surroundings are sensitive to fire risk, particularly during the hottest and driest summer months. It's worth checking locally before lighting any outdoor fire, avoiding open flames in strong wind, and favouring designated areas where they exist rather than an improvised fire.</p>
+<p>For travellers set on an open-flame barbecue, the question then shifts to the province's outdoor spaces rather than the residence itself. Caution still applies: the Filfila forest and its surroundings are sensitive to fire risk, particularly during the hottest and driest summer months. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). It's worth checking locally before lighting any outdoor fire, avoiding open flames in strong wind, and favouring designated areas where they exist rather than an improvised fire.</p>
 
 <h2>Capacities and formats suited to groups</h2>
 
@@ -120,4 +120,4 @@ faq:
 <p class="p2">The base rate (outside peak season) starts from <strong>{{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DZD</strong> a night for 8 people. A <strong>10%</strong> discount applies from 7 nights. Details from the residence via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <h3 class="p1">Can you grill fresh fish bought in Stora inside the apartment?</h3>
-<p class="p2">Yes. Fresh fish bought at <a href="/en/blog/poisson-frais-stora">Stora harbour</a>, about twenty minutes from Filfila, is easy to prepare in the equipped kitchen and then enjoy at the table on the F3's terrace, with no need for an open-flame barbecue.</p>
+<p class="p2">Yes. Fresh fish bought at <a href="/en/blog/poisson-frais-stora">Stora harbour</a>, about thirty minutes from Filfila, is easy to prepare in the equipped kitchen and then enjoy at the table on the F3's terrace, with no need for an open-flame barbecue.</p>

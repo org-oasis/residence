@@ -1,7 +1,7 @@
 ---
 title: "How to Reach Larbi Ben M'hidi Beach (Formerly Jeanne d'Arc)? 2026 Guide"
 description: "Larbi Ben M'hidi beach in Filfila: route, distances, access on foot or by car, amenities and practical tips for a great day out."
-heroAlt: "Stretch of fine sand at Larbi Ben M'hidi beach, formerly Jeanne d'Arc, in Filfila, Skikda wilaya"
+heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "How do you get to Larbi Ben M'hidi beach from Filfila?"
     a: "From Oasis Residence, in the Jeanne d'Arc district of Filfila, Larbi Ben M'hidi beach is a walk away: 700 m, or 8 to 10 minutes on foot. By car or taxi the trip takes two to three minutes, mostly useful with bulky gear or young children. From Skikda town centre, allow about 20 km by road."
@@ -97,7 +97,7 @@ faq:
 
 <h3>Booking and practical terms</h3>
 
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, useful for a stay combining several days at this beach with excursions to Stora or the town centre. The <a href="/en/contact">contact page and directions</a> details the precise route from the wilaya's main entry points.</p>
+<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. A 10% discount applies from 7 nights onward, useful for a stay combining several days at this beach with excursions to Stora or the town centre. The <a href="/en/contact">contact page and directions</a> details the precise route from the wilaya's main entry points.</p>
 
 <h2>Conclusion</h2>
 

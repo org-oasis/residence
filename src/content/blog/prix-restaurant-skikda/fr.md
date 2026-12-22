@@ -12,7 +12,7 @@ keywords:
   - manger a skikda budget
   - coût vie skikda vacances
 heroImage: "/assets/COMMON/04.avif"
-heroAlt: "Terrasse de café en bord de mer à Skikda, wilaya de Skikda"
+heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Combien coûte un repas au restaurant à Skikda ?"

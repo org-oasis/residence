@@ -2,7 +2,7 @@
 title: "Où faire du snorkeling à Filfila ?"
 description: "Snorkeling à Filfila : meilleurs spots rocheux, équipement nécessaire, saison idéale et conseils de sécurité près de la Résidence Oasis, à Skikda."
 datePublished: "2026-10-07"
-dateModified: "2026-10-07"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -12,7 +12,7 @@ keywords:
   - PMT filfila skikda
   - faune marine filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Zone rocheuse propice au snorkeling près de la plage Larbi Ben M'hidi à Filfila, wilaya de Skikda"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où faire du snorkeling à Filfila ?"
@@ -29,7 +29,7 @@ faq:
     a: "Non, ce sont deux activités complémentaires. Le snorkeling reste accessible sans formation ni matériel lourd et se pratique en surface, alors que la plongée bouteille permet d'explorer des fonds plus profonds avec un encadrement professionnel. Pour un séjour complet, beaucoup de visiteurs combinent une session de snorkeling libre avec une sortie encadrée en plongée."
 ---
 
-<p>Oui, le <strong>snorkeling se pratique bien à Filfila</strong>, à moins de 1 km de la Résidence Oasis : les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi abritent oursins, petits poissons et crabes visibles dès 1 à 2 m de profondeur. La saison la plus favorable court de juin à novembre, avec une eau autour de 26 °C en août, idéale pour une première session sans combinaison.</p>
+<p>Oui, le <strong>snorkeling se pratique bien à Filfila</strong>, à moins de 1 km de la Résidence Oasis : les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi abritent oursins, petits poissons et crabes visibles dès 1 à 2 m de profondeur. La saison la plus favorable est l'été, avec une eau autour de 26 °C en août, idéale pour une première session sans combinaison.</p>
 
 <p>Contrairement à la plongée bouteille qui demande une formation et un encadrement professionnel, le <strong>snorkeling (ou plongée libre)</strong> reste accessible à toute la famille avec un équipement léger : masque, tuba, palmes. Encore faut-il savoir où aller sur la côte de Skikda pour profiter d'une eau claire et d'un fond rocheux intéressant plutôt que d'une simple étendue de sable sans relief. Cet article détaille les meilleurs spots autour de Filfila, l'équipement à prévoir, la période idéale et les précautions à connaître avant de s'y mettre.</p>
 
@@ -73,7 +73,7 @@ faq:
 
 <h2>Quand faire du snorkeling à Skikda</h2>
 
-<p>La <strong>saison de baignade</strong> à Skikda s'étend globalement de juin à novembre. Chaque période présente des avantages différents pour le snorkeling, entre température de l'eau, visibilité et affluence sur les meilleurs spots rocheux.</p>
+<p>La <strong>saison de baignade</strong> à Skikda s'étend globalement de juin à novembre. Chaque période présente des avantages différents pour le snorkeling, entre température de l'eau, visibilité et affluence sur les meilleurs spots rocheux. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <table>
   <thead>
@@ -148,7 +148,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le <strong>snorkeling à Filfila</strong> se pratique facilement sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi, à moins d'un kilomètre de la Résidence Oasis, ainsi que sur les criques plus sauvages en direction de Stora. Un équipement léger (masque, tuba, palmes, chaussons d'eau) suffit, à condition de respecter quelques règles de sécurité élémentaires et de choisir une période adaptée entre juin et novembre. Pour visualiser les environs et comparer les formats d'hébergement, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour.</p>
+<p>Le <strong>snorkeling à Filfila</strong> se pratique facilement sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi, à moins d'un kilomètre de la Résidence Oasis, ainsi que sur les criques plus sauvages en direction de Stora. Un équipement léger (masque, tuba, palmes, chaussons d'eau) suffit, à condition de respecter quelques règles de sécurité élémentaires et de choisir un jour de mer calme, en été de préférence. Pour visualiser les environs et comparer les formats d'hébergement, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour.</p>
 
 <h2 class="p3">FAQ</h2>
 

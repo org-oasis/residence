@@ -1,7 +1,7 @@
 ---
 title: "Can You Extend Your Stay at Oasis Residence?"
 description: "Extending a stay in Filfila: WhatsApp process, availability by season, rate from the current price grid and a 10% discount from 7 nights."
-heroAlt: "Extended stay in an apartment of Oasis Residence in Filfila, Skikda wilaya, 700 m from the sea"
+heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "Can a stay at Oasis Residence be extended once already on-site?"
     a: "Yes, within the limits of the availability of the apartment currently occupied or an equivalent format. The request goes through WhatsApp, ideally a few days before the originally planned departure date rather than on the morning itself. All 7 apartments of the residence can potentially be extended if the calendar allows it."
