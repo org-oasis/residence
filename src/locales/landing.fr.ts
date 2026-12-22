@@ -80,13 +80,6 @@ export const landingFr: typeof landingEn = {
   where: {
     title: "Filfila, entre Skikda et la mer",
     lead: "Un quartier résidentiel calme et sécurisé, au bord de la Méditerranée.",
-    stops: [
-      { distance: "0\u00a0m", label: "Résidence Oasis" },
-      { distance: "700\u00a0m", label: "La plage, 10 minutes à pied" },
-      { distance: "20\u00a0km", label: "Skikda" },
-      { distance: "100\u00a0km", label: "Constantine" },
-    ],
-    rulerLabel: "Distances depuis la résidence",
     arrival: "Arrivée dès 14\u00a0h",
     departure: "Départ avant midi",
     address: "Adresse",

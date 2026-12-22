@@ -3,11 +3,11 @@ import { Link, useLoaderData, useParams } from "react-router";
 import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import {
   ArrowLeft,
+  ArrowRight,
   Building,
   Check,
   CookingPot,
   Expand,
-  MapPin,
   Phone,
   Shield,
   Snowflake,
@@ -29,6 +29,8 @@ import FaqList from "@/components/kit/FaqList";
 import GuideRail from "@/components/kit/GuideRail";
 import Ticker from "@/components/kit/Ticker";
 import { TIER_GUIDES } from "@/data/guides";
+import { nearestBeaches } from "@/data/beaches";
+import { formatKm } from "@/components/beaches/km";
 import { loadGuides } from "@/lib/blog.server";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
 import { nameOf, thumbOf } from "@/components/kit/apartment";
@@ -303,7 +305,7 @@ export default function ApartmentDetail() {
         <section className="kit-section band-tint" aria-labelledby="apt-beach">
           <div className="container split split--flip">
             <figure className="split__media rv-photo">
-              <img src={BEACH_PHOTO} srcSet={`/assets/COMMON/02-768w.avif 768w, ${BEACH_PHOTO} 1000w`} sizes="(max-width: 56rem) 100vw, 55vw" alt={t.landing.chapters.items[0].alt} width={1000} height={563} loading="lazy" decoding="async" />
+              <img src={BEACH_PHOTO} srcSet={`/assets/COMMON/02-768w.avif 768w, ${BEACH_PHOTO} 1000w`} sizes="(max-width: 56rem) 100vw, 55vw" alt={t.landing.chapters.items[2].alt} width={1000} height={563} loading="lazy" decoding="async" />
               <p className="split__stat glass">
                 <strong>{d.beachStat}</strong>
                 <span>{d.beachStatLabel}</span>
@@ -315,16 +317,22 @@ export default function ApartmentDetail() {
               </h2>
               <p className="lead">{d.beachText}</p>
               <ul className="split__points">
-                {t.landing.where.stops.slice(2).map((stop, i) => (
-                  <li key={stop.label}>
-                    <IconBadge icon={<MapPin />} deco={i === 0 ? "rings" : "dots"} size="sm" />
+                {nearestBeaches().map((beach, i) => (
+                  <li key={beach.id}>
+                    <IconBadge icon={<Waves />} deco={i === 0 ? "rings" : "dots"} size="sm" />
                     <div>
-                      <h3>{stop.distance}</h3>
-                      <p>{stop.label}</p>
+                      <h3>{t.beaches.items[beach.id]}</h3>
+                      <p>
+                        {formatKm(language, beach.km, t.beaches.km)} {t.beaches.byRoad}
+                      </p>
                     </div>
                   </li>
                 ))}
               </ul>
+              <Link viewTransition to={loc("/beaches")} className="text-link draw-underline split__more">
+                {t.beaches.nearest}
+                <ArrowRight aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </section>

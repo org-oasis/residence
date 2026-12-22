@@ -79,13 +79,6 @@ export const landingAr: typeof landingEn = {
   where: {
     title: "فلفلة، بين سكيكدة والبحر",
     lead: "حي سكني هادئ وآمن على ساحل البحر الأبيض المتوسط.",
-    stops: [
-      { distance: "0 م", label: "إقامة الواحة" },
-      { distance: "700 م", label: "الشاطئ، 10 دقائق مشيًا" },
-      { distance: "20 كم", label: "سكيكدة" },
-      { distance: "100 كم", label: "قسنطينة" },
-    ],
-    rulerLabel: "المسافات من الإقامة",
     arrival: "الوصول ابتداءً من الساعة 14:00",
     departure: "المغادرة قبل منتصف النهار",
     address: "العنوان",

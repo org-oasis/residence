@@ -101,26 +101,6 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 @keyframes vt-out { to { opacity: 0; } }
 @keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
 
-/* ---------- 4. Distance ruler ---------- */
-
-@media (prefers-reduced-motion: no-preference) {
-  .ruler[data-draw] { --ruler-duration: 1600ms; --ruler-shift: -0.5rem; }
-  [dir="rtl"] .ruler[data-draw] { --ruler-shift: 0.5rem; }
-  .ruler[data-draw] .ruler__line {
-    stroke-dasharray: 1;
-    animation: ruler-line var(--ruler-duration) linear both;
-  }
-  .ruler[data-draw] .ruler__dot,
-  .ruler[data-draw] .ruler__stop {
-    animation: ruler-point 320ms var(--ease-out-soft) both;
-    animation-delay: calc(var(--p) * var(--ruler-duration));
-  }
-  .ruler[data-draw] .ruler__stop { animation-name: ruler-label; }
-}
-@keyframes ruler-line { from { stroke-dashoffset: 1; } }
-@keyframes ruler-point { from { opacity: 0; scale: 0.6; } }
-@keyframes ruler-label { from { opacity: 0; translate: var(--ruler-shift); } }
-
 /* ---------- 5. Number ticker ---------- */
 
 .nt { direction: ltr; unicode-bidi: isolate; position: relative; display: inline-flex; line-height: 1.15; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: clip; }

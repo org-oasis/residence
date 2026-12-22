@@ -378,30 +378,78 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 .review__where { color: hsl(var(--muted-foreground)); }
 @media (min-width: 64rem) { .reviews__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-/* ---------- Where (the distance ruler) ---------- */
+/* ---------- Where: the address, and the beaches within reach ---------- */
 
 .where__grid { display: grid; gap: clamp(3rem, 6vw, 5rem); grid-template-columns: minmax(0, 1fr); }
 .where__facts { display: grid; gap: 1.25rem; margin-top: 2rem; }
 .where__fact { display: flex; gap: 0.75rem; align-items: flex-start; }
 .where__fact svg { width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; color: hsl(var(--primary)); flex: none; }
 .where__fact address { font-style: normal; }
-.ruler { position: relative; height: 26rem; }
-.ruler svg { position: absolute; inset-block: 0; inset-inline-start: 0; width: 1.5rem; height: 26rem; overflow: visible; }
-.ruler__line { stroke: var(--color-lagoon); stroke-width: 2; fill: none; stroke-linecap: round; }
-.ruler__dot { fill: var(--color-sun); stroke: var(--color-palm); stroke-width: 2; transform-box: fill-box; transform-origin: center; }
-.ruler__dot--home { fill: var(--color-palm); }
-.ruler__stop {
-  position: absolute;
-  inset-inline-start: 2.75rem;
-  inset-inline-end: 0;
-  top: calc(var(--p) * 100%);
-  transform: translateY(-50%);
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
+/* The twelve beaches, on a palm panel: the sun sinks into the sea and the
+   waves slide as the page scrolls past, and rest otherwise. */
+.tide {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  /* Room under the action for the sun to set in, clear of the button. */
+  padding-bottom: calc(clamp(2.5rem, 6vw, 4.5rem) + 3.75rem);
+  border-radius: 2rem;
+  color: var(--color-shell);
+  background: var(--color-palm);
 }
-.ruler__dist { min-width: 5.5ch; font-family: var(--font-display); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); line-height: 1; color: hsl(var(--primary)); }
-.ruler__label { color: hsl(var(--muted-foreground)); }
+.tide__sun {
+  position: absolute;
+  z-index: -1;
+  inset-inline-end: clamp(1.5rem, 6vw, 3.5rem);
+  bottom: clamp(0.75rem, 2vw, 1.5rem);
+  width: clamp(4.5rem, 10vw, 8rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--color-sun);
+  box-shadow: 0 0 0 1.1rem color-mix(in oklab, var(--color-sun) 22%, transparent), 0 0 0 2.4rem color-mix(in oklab, var(--color-sun) 10%, transparent);
+}
+.tide__title { max-width: 20ch; font-family: var(--font-display); font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); font-weight: 600; line-height: 1.2; color: var(--color-shell); }
+.tide__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.tide__stats li { display: grid; gap: 0.2rem; align-content: start; }
+.tide__stats strong { font-family: var(--font-display); font-size: clamp(3rem, 2.2rem + 3vw, 4.5rem); font-weight: 600; line-height: 1; color: var(--color-sun); }
+:lang(ar) .tide__stats strong { line-height: 1.3; }
+.tide__stats span { font-weight: 600; }
+.tide__stats small { font-size: 0.9375rem; color: color-mix(in oklab, var(--color-shell) 82%, transparent); }
+.tide__link { justify-self: start; }
+/* Doubled class: immersive.css (loaded later) sets .waves in flow. */
+.tide .tide__waves {
+  position: absolute;
+  z-index: -1;
+  inset-inline: 0;
+  bottom: -1px;
+  --wave-back: color-mix(in oklab, var(--color-lagoon) 80%, transparent);
+  --wave-mid: var(--color-lagoon-light);
+  --wave-front: color-mix(in oklab, var(--color-lagoon-light) 55%, var(--color-shell));
+}
+.tide__waves .waves__layer--back { --slide: -14%; }
+.tide__waves .waves__layer--mid { --slide: -26%; }
+.tide__waves .waves__layer--front { --slide: -40%; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .tide { view-timeline: --tide block; }
+    .tide__waves .waves__layer {
+      animation: tide-slide linear both;
+      animation-timeline: --tide;
+      animation-range: cover 0% cover 100%;
+    }
+    .tide__sun {
+      animation: tide-sun linear both;
+      animation-timeline: --tide;
+      animation-range: cover 15% cover 85%;
+    }
+  }
+}
+@keyframes tide-slide { to { transform: translateX(var(--slide)); } }
+@keyframes tide-sun { from { translate: 0 -20%; } to { translate: 0 35%; } }
 @media (min-width: 64rem) { .where__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; } }
 
 /* ---------- Close (booking band) ---------- */

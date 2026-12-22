@@ -78,13 +78,6 @@ export const landingEn = {
   where: {
     title: "Filfila, between Skikda and the sea",
     lead: "A quiet, secure residential district on the Mediterranean coast.",
-    stops: [
-      { distance: "0 m", label: "Résidence Oasis" },
-      { distance: "700 m", label: "The beach, 10 minutes on foot" },
-      { distance: "20 km", label: "Skikda" },
-      { distance: "100 km", label: "Constantine" },
-    ],
-    rulerLabel: "Distances from the residence",
     arrival: "Arrival from 2 pm",
     departure: "Departure before noon",
     address: "Address",
