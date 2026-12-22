@@ -112,6 +112,8 @@ export default function BlogIndex() {
                         <img
                           src={a.heroImage}
                           alt={a.heroAlt || a.title}
+                          width={640}
+                          height={360}
                           loading="lazy"
                           decoding="async"
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"

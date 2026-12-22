@@ -36,10 +36,36 @@ describe("fitTitle", () => {
     }
   });
 
+  test("every page and article fits the space a result page gives it", () => {
+    const pages = LOCALES.flatMap((lang) => {
+      const { seo } = dictFor(lang);
+      const { home, apartments, gallery, contact, attractions, reglement, blog } = seo;
+      return [home, apartments, gallery, contact, attractions, reglement, blog, ...Object.values(seo.legal)].map(
+        ({ title, description }) => ({ id: `${lang}: ${title}`, title, description }),
+      );
+    });
+    const articles = BLOG_ARTICLES.map((article) => {
+      const { seo } = dictFor(article.lang);
+      return {
+        id: `${article.lang}/${article.slug}`,
+        title: articleTitle(article.title, [seo.blogArticleSuffix, seo.brandSuffix]),
+        description: article.description,
+      };
+    });
+    const all = [...pages, ...articles];
+    expect(all.filter(({ title }) => title.length > TITLE_BUDGET).map(({ id, title }) => `${id} (${title.length})`)).toEqual([]);
+    expect(
+      all.filter(({ description }) => description.length < 70 || description.length > 160).map(({ id, description }) => `${id} (${description.length})`),
+    ).toEqual([]);
+  });
+
   test("a year tail gives way before the question does", () => {
     const long = "Quels sont les sites touristiques incontournables de la wilaya de Skikda ? Guide 2026";
     expect(articleTitle(long, ["| Résidence Oasis"])).toBe("Quels sont les sites touristiques incontournables de la wilaya de Skikda ?");
     expect(articleTitle("Plage ? Guide 2026", ["| Résidence Oasis"])).toBe("Plage ? Guide 2026 | Résidence Oasis");
+    expect(articleTitle("How Much Does a Night in a Skikda Apartment Cost? 2026 Pricing Guide", ["| Oasis Residence"])).toBe(
+      "How Much Does a Night in a Skikda Apartment Cost?",
+    );
   });
 });
 

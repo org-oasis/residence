@@ -20,7 +20,7 @@ const APT_PATHS = allApartments.map((a) => `/apartments/${a.slug}`);
 const PAGE_SOURCES = {
   "": ["src/pages/Index.tsx", "src/data/appData.ts", "src/data/pricing.ts", "src/lib/jsonld.ts"],
   "/apartments": ["src/pages/Apartments.tsx", "src/data/appData.ts", "src/data/pricing.ts"],
-  "/attractions": ["src/pages/Beaches.tsx", "src/data/beaches.ts", "src/components/beaches/BeachCard.tsx", "src/components/beaches/CoastMap.tsx"],
+  "/attractions": ["src/pages/Attractions.tsx", "src/data/beaches.ts", "src/components/beaches/BeachCard.tsx", "src/components/beaches/CoastMap.tsx"],
   "/gallery": ["src/pages/Gallery.tsx", "src/data/appData.ts"],
   "/contact": ["src/pages/Contact.tsx", "src/data/appData.ts"],
   "/reglement": ["src/pages/Reglement.tsx"],

@@ -6,8 +6,10 @@ import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { allApartments, contactInfo, siteConfig } from "../src/data/appData.ts";
+import { BEACHES } from "../src/data/beaches.ts";
 import { BLOG_ARTICLES } from "../src/lib/blog-data.generated.ts";
 import { SITE_URL as SITE } from "../src/lib/site-url.ts";
+import { beachesFr } from "../src/locales/beaches.fr.ts";
 import {
   EXTRA_PERSON_FEE,
   SEASON_DISPLAY_ORDER,
@@ -38,15 +40,24 @@ const TIER_LABELS = {
   f3: "F3 terrasse privative",
 };
 
+const formatDistance = ({ km, travel }) =>
+  travel === "foot"
+    ? `${km < 1 ? `${km * 1000} m` : `${km} km`} à pied`
+    : `${km.toLocaleString("fr-FR")} km par la route`;
+
+const wildKm = BEACHES.filter(({ kind }) => kind === "wild").map(({ km }) => km);
+
 /**
- * Distances from the residence. Collo and Cap Bougaroun are covered by dozens
- * of articles but were missing here, so an agent had no way to place them.
+ * Distances from the residence. The beaches come from the site's own list, so
+ * an agent reads the same figures as a guest. Collo and Cap Bougaroun are
+ * covered by dozens of articles, which only helps once they are placed.
  */
 const NEARBY_PLACES = [
-  ["Mer / plage la plus proche", "700 m, accessible à pied"],
-  ["Plages de Filfila", "environ 2 km"],
-  ["Complexes Rusica Park, Royal Tulip et Marina d'Or Water Park", "secteur immédiat"],
-  ["Plage Larbi Ben M'hidi (ex-Jeanne d'Arc)", "environ 7 km"],
+  ...BEACHES.filter(({ kind }) => kind !== "wild").map((beach) => [
+    beachesFr.items[beach.id],
+    formatDistance(beach),
+  ]),
+  [`${wildKm.length} plages sauvages à l'est et à l'ouest`, `de ${Math.min(...wildKm)} à ${Math.max(...wildKm)} km par la route`],
   ["Centre-ville de Skikda", "environ 20 km"],
   ["Port et village de Stora", "environ 20 minutes en voiture"],
   ["Sentier de randonnée Stora – La Carrière", "environ 30 minutes de marche"],
@@ -84,7 +95,7 @@ Capacités disponibles : ${capacities.join(", ")} personnes par appartement (+ j
 - [Accueil](${SITE}/fr/) : présentation de la résidence, carte du site
 - [Liste des appartements](${SITE}/fr/apartments/) : ${allApartments.length} logements meublés — filtres par type, étage et prix
 - [Plages et attractions autour de Filfila](${SITE}/fr/attractions/) : la plage publique Jeanne d'Arc à 700 m à pied, 4 plages privées, 8 plages sauvages et 2 complexes (Rusica Park, hôtel et parc aquatique ; Marina d'Or, hôtel Royal Tulip), avec leur distance depuis la résidence, à pied pour les plus proches et par la route pour les autres
-- [Galerie photos](${SITE}/fr/gallery/) : images des appartements, extérieurs, plages
+- [Galerie photos](${SITE}/fr/gallery/) : images des appartements, de la terrasse, du jacuzzi et des plages proches
 - [Blog](${SITE}/fr/blog/) : guides pratiques sur Skikda, réservation, tarifs, règles de vie
 - [Règlement intérieur](${SITE}/fr/reglement/) : horaires, tabac, animaux, calme, documents requis
 - [Contact](${SITE}/fr/contact/) : adresse, WhatsApp, Telegram, téléphone, plan d'accès
