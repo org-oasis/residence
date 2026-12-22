@@ -1,33 +1,55 @@
 ---
 title: "Wedding Reception at Résidence Oasis, Filfila?"
-description: "Organizing a wedding reception or family celebration in Filfila: which apartment to pick, capacity, terrace, catering and booking in 2026."
-heroAlt: "Private terrace of the Résidence Oasis F3 apartment in Filfila, suited to a family wedding reception"
+description: "Wedding reception at Résidence Oasis in Filfila: possible only with the owner's prior agreement. How to ask, the rules, housing relatives and the budget."
+heroAlt: "Living room of the F3 at Résidence Oasis in Filfila, with bench seats and a French window"
 faq:
   - q: "Can a wedding reception be organized at Résidence Oasis?"
-    a: "Yes. The F3 with private terrace, which sleeps up to 8 guests at base capacity, suits a wedding reception bringing together close family: a spacious living area for the meal and ceremony, and an outdoor terrace for photos and the evening. Booking follows the same process as a regular stay, with no special paperwork."
+    a: "Only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed. The request is made by phone, WhatsApp or Telegram, before any payment. The general rule is set out in the house rules."
   - q: "Which apartment should be booked for a wedding with several families?"
-    a: "The F3 with private terrace remains the reference choice for the main reception. To house relatives coming from another city or abroad, several of the residence's seven apartments can be booked in parallel, avoiding splitting the family across distant accommodations."
+    a: "For the reception, if the owner accepts it, the F3 with private terrace, designed for 8 guests. To house relatives coming from far away, several of the seven apartments can be booked in parallel, with no special agreement."
   - q: "How many people can be hosted for a wedding?"
-    a: "The F3 sleeps 8 guests at base capacity, with up to {{EXTRA_PERSON_MAX}} extra guests possible for a surcharge of {{EXTRA_PERSON_EUR}} € per night and per person. For a larger wedding, combining several apartments at the residence houses the whole family on the same site without exceeding a single unit's capacity."
+    a: "The F3 sleeps 8 guests at base capacity, and up to {{EXTRA_PERSON_MAX}} more for {{EXTRA_PERSON_EUR}} € per night and per person. This capacity is never exceeded. Guests who come without sleeping on site must be mentioned in the request: the owner decides."
   - q: "How should the meal and decoration be organized?"
-    a: "Both options work: the equipped kitchen (hob, oven, fridge) allows part of the traditional meal to be prepared on site, and it is just as easy to have a caterer deliver the main meal. The F3's private terrace lends itself well to simple decoration for the occasion, best planned ahead since the residence provides the space but no dedicated decoration service."
+    a: "After the owner's agreement, not before. The equipped kitchen allows part of the meal to be prepared, and a caterer can deliver if mentioned in the request. The F3 is on the 3rd floor with no lift. The decoration is for the family to arrange."
   - q: "Can the stay be extended for a honeymoon after the celebration?"
-    a: "Yes, this is a common combination. After the reception held in the F3, newlyweds often extend their stay in the more intimate F2 with private jacuzzi for a few extra nights before or after the guests head home."
+    a: "Yes. A stay as a couple follows the usual booking process. The more intimate F2 with private jacuzzi works well for a few nights, whether the reception takes place here or in an event hall."
   - q: "How do I book a wedding celebration in Filfila?"
-    a: "Booking is done directly via WhatsApp, specifying the wedding dates and expected number of guests, to check availability for the F3 or several apartments at once. A one-night deposit by bank transfer confirms the booking, with the balance settled on arrival in dinars or euros, with no deposit required."
+    a: "Ask for the agreement first by phone, WhatsApp or Telegram, with the date, the hours, the number of guests, the music and the caterer. After the written answer, a one-night deposit by CCP transfer confirms the booking, with no security deposit. A paid booking is not an agreement."
 ---
 
-<p>Organizing a <strong>wedding reception at Résidence Oasis</strong> is possible with no special paperwork: the F3 with private terrace, which sleeps up to 8 guests at base capacity, combines a spacious living area for the meal and ceremony with an outdoor terrace for the evening and photos. Seven independent apartments also allow the extended family to stay on the same site.</p>
+<p>A <strong>wedding reception at Résidence Oasis</strong> is possible only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed. The request is made by phone, WhatsApp or Telegram, before paying for the deposit, the caterer or the invitations. Housing relatives for a wedding held elsewhere, on the other hand, follows the usual booking process, in seven apartments 700 m from the sea.</p>
 
-<p>An Algerian wedding traditionally spans several days and often brings together relatives who have traveled far, which complicates lodging logistics around the ceremony itself. In Filfila, 700 m from the sea, Résidence Oasis offers a practical alternative to classic event halls: a private setting for the reception, the option to house several families on the same site, and direct access to the coastline for the couple's photos. This article covers which apartment to choose depending on the wedding's size, how to organize the meal and decoration, the budget to plan for, and the practical points to keep the day running smoothly.</p>
+<p>An Algerian wedding traditionally spans several days and often brings together relatives who have traveled far. Two questions then come up, and it is better to keep them apart: where to hold the reception, and where to house the family. This article explains how to ask for the owner's agreement, what still applies even with that agreement, which apartment to choose, what budget to plan and what to do if the answer is no.</p>
 
-<h2>Why an apartment rather than an event hall</h2>
+<h2>Ask for the owner's agreement first</h2>
 
-<p>A wedding reception usually spans several days: welcoming the families, the ceremony, the meal, then informal moments that often stretch late into the evening. An apartment booked for the occasion stays for the family's exclusive use throughout the stay, with no imposed departure time and no space shared with another event.</p>
+<p>A paid booking is not an agreement. The order of the steps therefore matters as much as the date:</p>
 
-<h3>A private setting for several days of celebration</h3>
+<ol>
+  <li>Call, or write on WhatsApp or Telegram, from the <a href="/en/contact">contact page</a></li>
+  <li>Give the date, the hours, the number of guests (those who sleep on site and those who only come for the reception), the music and the caterer planned</li>
+  <li>Wait for the owner's answer and ask for a written agreement, by message</li>
+  <li>Only then pay the one-night deposit by CCP transfer, book the caterer and send the invitations</li>
+</ol>
 
-<p>Unlike an event hall rented by the hour or the day, an apartment in Filfila remains available from check-in to check-out, leaving enough time for every stage of the wedding — preparations, ceremony, meal and evening — without an external schedule to manage on top of the family's own organization.</p>
+<p>The <a href="/en/reglement">house rules</a> set the general rule: no parties, evening events or gatherings. The owner's agreement is the only exception, and a written message avoids any misunderstanding on the day.</p>
+
+<h2>What does not change, even with an agreement</h2>
+
+<ul>
+  <li><strong>Quiet from 10:00 PM to 7:00 AM</strong>: no music or noise during these hours, terrace included</li>
+  <li><strong>Declared capacity</strong>: the number of occupants never exceeds the capacity stated in the booking</li>
+  <li><strong>No lift</strong>: the F3 is on the 3rd floor. The staircase has a handrail, but the climb matters for grandparents as well as for the caterer</li>
+  <li><strong>Parking</strong>: free in the street, not guarded</li>
+</ul>
+
+<h2>Apartment or event hall: which one to choose?</h2>
+
+<p>For a large wedding with a band and a late evening, an event hall remains the right choice: the quiet required from 10:00 PM leaves no room for a night of celebration in a residence where other guests are sleeping. The apartment is better suited to a daytime family meal, if the owner accepts it, and to housing relatives.</p>
+
+<h3>A private setting for the family</h3>
+
+<p>A booked apartment stays for the family's exclusive use throughout the stay, from check-in (from 2:00 PM) to check-out (before 12:00 PM, noon). This leaves time to get ready, dress and rest between two stages of the wedding, including when the reception takes place in an event hall.</p>
 
 <h3>The sea nearby for the couple's photos</h3>
 
@@ -39,35 +61,39 @@ faq:
 
 <h3>The F3 with terrace, the main format</h3>
 
-<p>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> remains the best-suited choice for the main reception. Its spacious living area hosts the ceremony and the meal indoors, while the private terrace extends the celebration outdoors for the evening and photos. With a base capacity of 8, it suits a close family core extended to the nearest relatives.</p>
+<p>With the owner's agreement, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is the best-suited format for a small wedding meal. The meal takes place in the living room, and the terrace is used for photos and coffee during the day. The apartment measures 132 m² in total and its base capacity is 8 guests. It is on the 3rd floor with no lift, a point to check with older relatives before choosing.</p>
 
 <h3>Combining several apartments for the extended family</h3>
 
-<p>When the number of guests exceeds a single unit's capacity, especially if relatives are coming from another city or abroad for the occasion, booking several of the residence's seven apartments in parallel houses everyone on the same site. Each family keeps its own space for the night while staying a few steps from each other for meals and the ceremony, without relying on a hotel far from the reception venue. The <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">guide on renting several apartments for a group</a> details how to split families across the site.</p>
+<p>When relatives come from another city or from abroad, booking several of the seven apartments houses everyone on the same site. Each family keeps its own space for the night, a few steps from the others. Housing the family needs no special agreement; bringing everyone together for a celebration meal does. The <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">guide on renting several apartments for a group</a> details how to split families across the site.</p>
 
 <h3>The F2 with jacuzzi to extend the stay as a couple</h3>
 
-<p>After the reception, many newlyweds choose to extend their stay in the more intimate <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> for a few extra nights before the guests return home. It's a frequent combination: the F3 for the reception day, another format for the couple in the days that follow.</p>
+<p>Whether the reception takes place here or in an event hall, the newlyweds can spend a few nights in the more intimate <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>. A stay as a couple follows the usual booking process; the family booklet or marriage certificate must be shown on arrival.</p>
 
-<h2>Organizing the day and the decoration</h2>
+<h2>Organizing the day once the agreement is given</h2>
 
-<p>Once the apartment or apartments are chosen, several practical points are worth planning ahead so the day runs smoothly, especially if it brings together a large number of guests.</p>
+<p>The following points are booked after the owner's written answer, not before. They are also part of the information to give in the request.</p>
 
 <h3>Decorating the terrace and living area</h3>
 
-<p>The F3's private terrace lends itself well to simple decoration for the occasion: tablecloths, flowers, an arch or string lights depending on the style wanted. It is best to plan the decoration in advance, as the residence provides the space but no dedicated decoration service for the event.</p>
+<p>The F3's private terrace lends itself to simple decoration: tablecloths, flowers or string lights depending on the style wanted. The residence offers no decoration service: everything is for the family to arrange.</p>
 
 <h3>Catering or home cooking</h3>
 
-<p>The equipped kitchen (hob, oven, fridge, coffee maker) allows some dishes and traditional pastries to be prepared on site, often the day before or the morning of the ceremony. For the main meal serving a large number of guests, calling in an outside caterer remains a frequent and entirely possible solution: nothing prevents a delivery straight to the apartment, with the living area and terrace then serving as the reception space.</p>
+<p>The equipped kitchen (hob, oven, fridge, coffee maker) allows some dishes and traditional pastries to be prepared the day before or in the morning. An outside caterer must be mentioned in the request and is booked only after the answer. The caterer also needs to know about access: three floors by the stairs, no lift, and free parking in the street.</p>
 
 <h3>Key moments and photos</h3>
 
 <p>The nearby Larbi Ben M'hidi beach makes it easy to fit a couple's photo session by the sea into the program, alongside photos taken on the terrace during the reception. Planning this moment early or late in the day, depending on the light wanted, avoids disrupting the rest of the ceremony's schedule.</p>
 
+<h2>If the answer is no</h2>
+
+<p>A refusal does not mean canceling everything. The reception can be held in an event hall or a restaurant, and the family sleeps at the residence, each household in its own apartment. This option also suits large weddings and evenings that go on after 10:00 PM.</p>
+
 <h2>Budget and booking</h2>
 
-<p>The budget for a wedding reception organized in an apartment stays far more flexible than that of a classic hall, since it is essentially limited to the rate of the nights booked, with no separate hall rental fee.</p>
+<p>For the accommodation, the budget is limited to the rate of the nights booked. The caterer, the decoration and, if the reception is held elsewhere, the hall come on top. It is better not to commit any of these expenses before the owner's written agreement.</p>
 
 <h3>Rates and extra guests</h3>
 
@@ -77,7 +103,7 @@ faq:
 
 <h3>Booking, deposit and no security deposit</h3>
 
-<p>Booking is done directly via WhatsApp, specifying the wedding dates and expected number of guests, to check availability for the F3 or several apartments at once. A one-night deposit by bank transfer confirms the booking, with the balance settled on arrival in dinars or euros. No security deposit is required, even for a stay organized around a family event. A 10% discount applies from 7 nights, useful for a wedding that spans several days of preparations and reception.</p>
+<p>Once the agreement is given, a one-night deposit by CCP transfer confirms the booking of the F3 or of several apartments. The balance is settled on arrival, in dinars or euros, with no security deposit. For simple family accommodation, with no reception, it is enough to give the dates and the number of people by WhatsApp, Telegram or phone. A 10% discount applies from 7 nights, useful for a wedding that spans several days.</p>
 
 <h2>Wedding, engagement or birthday: practical differences</h2>
 
@@ -86,47 +112,48 @@ faq:
     <tr><th>Criteria</th><th>Wedding reception</th><th>Engagement (khotba)</th><th>Birthday</th></tr>
   </thead>
   <tbody>
+    <tr><td>Owner's prior agreement</td><td>Required</td><td>Required</td><td>Required</td></tr>
     <tr><td>Typical duration</td><td>Often several days</td><td>Usually one day</td><td>One to two nights</td></tr>
-    <tr><td>Number of guests</td><td>Extended family, sometimes 2 families</td><td>Extended family, sometimes 2 families</td><td>Small group</td></tr>
-    <tr><td>Recommended apartment</td><td>F3, often combined with other units</td><td>F3 with terrace</td><td>F3 or F2 jacuzzi</td></tr>
-    <tr><td>Terrace use</td><td>Reception, photos, evening</td><td>Reception, gift exchange</td><td>Outdoor meal, evening</td></tr>
+    <tr><td>Recommended apartment</td><td>F3, and other units for relatives</td><td>F3 with terrace</td><td>F3 or F2 jacuzzi</td></tr>
+    <tr><td>Terrace use with the agreement</td><td>Photos and coffee during the day</td><td>Gift exchange, tea</td><td>Outdoor meal</td></tr>
+    <tr><td>Quiet hours</td><td>10:00 PM to 7:00 AM</td><td>10:00 PM to 7:00 AM</td><td>10:00 PM to 7:00 AM</td></tr>
     <tr><td>Possible follow-up</td><td>Honeymoon in F2 jacuzzi</td><td>Not systematic</td><td>Not systematic</td></tr>
   </tbody>
 </table>
 
-<p>For a more intimate engagement ceremony before the wedding, the <a href="/en/blog/fete-fiancailles-residence-oasis">guide on organizing a khotba at the residence</a> presents comparable options on a smaller scale, and the <a href="/en/blog/fete-anniversaire-residence-oasis">guide on organizing a birthday</a> suits a simpler family celebration. Couples looking to extend their stay after the celebration will find further ideas in the <a href="/en/blog/sejour-romantique-skikda">romantic getaway guide to Skikda</a>.</p>
+<p>Smaller celebrations follow the same rule: the <a href="/en/blog/fete-fiancailles-residence-oasis">guide on a khotba at the residence</a> and the <a href="/en/blog/fete-anniversaire-residence-oasis">guide on birthdays</a> explain what to include in the request. Couples who want a stay for two after the celebration will find ideas in the <a href="/en/blog/sejour-romantique-skikda">romantic getaway guide to Skikda</a>.</p>
 
 <h2>Common mistakes to avoid</h2>
 
 <ul>
-  <li>Underestimating the actual number of guests and booking a format that's too small for the reception</li>
-  <li>Not informing the residence in advance that the stay is for a wedding, which helps staff prepare the welcome</li>
-  <li>Forgetting to check the exact capacity before inviting extra relatives at the last minute</li>
-  <li>Waiting until the last minute to book several apartments in high season, when availability shrinks faster</li>
-  <li>Neglecting catering logistics (access, delivery times) by not communicating them to the residence team</li>
-  <li>Forgetting to plan a slot for the seaside photo session within the day's overall schedule</li>
+  <li>Paying the deposit, the caterer or the invitations before having the owner's agreement</li>
+  <li>Taking a confirmed booking for an agreement, or not asking for a written answer</li>
+  <li>Announcing only the people who sleep on site and forgetting the day guests</li>
+  <li>Planning music or a meal that goes on after 10:00 PM</li>
+  <li>Forgetting the stairs up to the 3rd floor, for older relatives as well as for the caterer</li>
+  <li>Waiting until the last minute to house relatives in high season, when availability shrinks faster</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>Organizing a <strong>wedding reception at Résidence Oasis</strong> stays simple and flexible: the F3 with private terrace serves as the main setting for the reception, with the option to book several apartments to house the whole extended family on the same site. The nearby sea adds a couple's photo option hard to find from a classic reception hall, and the stay can naturally extend into a honeymoon in a more intimate format. To compare all the formats and arrange a tailored stay, <a href="/en/apartments">all the residence's accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and the <a href="/en/contact">contact page and directions</a> let you speak directly with the team to prepare the day.</p>
+<p>A <strong>wedding reception at Résidence Oasis</strong> starts with a question to the owner: without prior agreement, no reception is allowed. With it, the F3 and its terrace suit a daytime family meal, with quiet kept from 10:00 PM and the declared capacity respected. In every case, the seven apartments can house relatives near the sea. <a href="/en/apartments">All the residence's accommodations</a> and the <a href="/en/gallery">photo gallery</a> help with the choice, and the <a href="/en/contact">contact page and directions</a> are the place to ask the question.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can a wedding reception be organized at Résidence Oasis?</h3>
-<p class="p2">Yes. The <strong>F3 with private terrace</strong>, which sleeps up to 8 guests at base capacity, suits a wedding reception bringing together close family: a spacious living area for the meal, an outdoor terrace for photos and the evening. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>.</p>
+<p class="p2">Only with the <strong>owner's prior agreement</strong>. Without it, parties, evening events and gatherings are not allowed. The request is made by phone, WhatsApp or Telegram, before any payment. The general rule is set out in the <a href="/en/reglement">house rules</a>.</p>
 
 <h3 class="p1">Which apartment should be booked for a wedding with several families?</h3>
-<p class="p2">The <strong>F3 with private terrace</strong> remains the reference choice for the main reception. To house relatives coming from far away, several of the residence's seven apartments can be booked in parallel.</p>
+<p class="p2">For the reception, if the owner accepts it, the <strong>F3 with private terrace</strong>, designed for 8 guests. To house relatives coming from far away, several of the seven apartments can be booked in parallel, with no special agreement.</p>
 
 <h3 class="p1">How many people can be hosted for a wedding?</h3>
-<p class="p2">The F3 sleeps <strong>8 guests at base capacity</strong>, with up to {{EXTRA_PERSON_MAX}} extra guests possible for {{EXTRA_PERSON_EUR}} € per night and per person. For a larger wedding, combining several apartments houses the whole family.</p>
+<p class="p2">The F3 sleeps <strong>8 guests at base capacity</strong>, and up to {{EXTRA_PERSON_MAX}} more for {{EXTRA_PERSON_EUR}} € per night and per person. This capacity is never exceeded. Guests who come without sleeping on site must be mentioned in the request: the owner decides.</p>
 
 <h3 class="p1">How should the meal and decoration be organized?</h3>
-<p class="p2">Both options work: the <strong>equipped kitchen</strong> allows part of the meal to be prepared on site, and it is just as easy to have a caterer deliver it. The terrace lends itself well to simple decoration, best planned ahead.</p>
+<p class="p2">After the owner's agreement, not before. The <strong>equipped kitchen</strong> allows part of the meal to be prepared, and a caterer can deliver if mentioned in the request. The F3 is on the 3rd floor with no lift. The decoration is for the family to arrange.</p>
 
 <h3 class="p1">Can the stay be extended for a honeymoon after the celebration?</h3>
-<p class="p2">Yes, this is a common combination. After the reception in the F3, newlyweds often extend their stay in the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, more intimate, for a few extra nights.</p>
+<p class="p2">Yes. A stay as a couple follows the usual booking process. The more intimate <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> works well for a few nights, whether the reception takes place here or in an event hall.</p>
 
 <h3 class="p1">How do I book a wedding celebration in Filfila?</h3>
-<p class="p2">Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, specifying the dates and number of guests. A one-night deposit by bank transfer confirms the booking, with <strong>no security deposit</strong> required.</p>
+<p class="p2">Ask for the agreement first by <a href="/en/contact">phone, WhatsApp or Telegram</a>, with the date, the hours, the number of guests, the music and the caterer. After the written answer, a one-night deposit by CCP transfer confirms the booking, with <strong>no security deposit</strong>. A paid booking is not an agreement.</p>

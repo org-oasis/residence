@@ -97,7 +97,7 @@ export const fr = {
       },
       events: {
         title: "Événements et fêtes",
-        body: "Les fêtes, soirées et rassemblements ne sont pas autorisés. Le nombre d'occupants ne doit jamais dépasser la capacité indiquée à la réservation."
+        body: "Les fêtes, soirées et rassemblements ne sont pas autorisés. Une réception familiale (mariage, fiançailles, aqiqa, anniversaire) n'est possible qu'avec l'accord préalable du propriétaire, à demander avant de réserver. Le nombre d'occupants ne doit jamais dépasser la capacité indiquée à la réservation."
       },
       documents: {
         title: "Livret de famille pour les couples",

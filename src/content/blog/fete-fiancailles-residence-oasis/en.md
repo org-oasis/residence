@@ -1,33 +1,54 @@
 ---
 title: "Hosting an Engagement Party (Khotba) at Oasis?"
-description: "Hosting an engagement party or khotba at Filfila: which apartment to pick, capacity, terrace, catering and booking in practice."
-heroAlt: "Private terrace of the F3 apartment at Residence Oasis in Filfila, suited to an engagement party or family khotba"
+description: "Engagement party or khotba at Residence Oasis in Filfila: possible only with the owner's prior agreement. The request, the rules, the apartment and the budget."
+heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 faq:
   - q: "Can you host an engagement party (khotba) at Residence Oasis?"
-    a: "Yes. The F3 with private terrace, which holds up to 8 guests at base capacity, works well for a family khotba: a spacious living area for the ceremony and meal, plus an outdoor terrace for photos and the reception. No special arrangement is needed; booking follows the same process as a regular stay."
+    a: "Only with the owner's prior agreement, requested by phone, WhatsApp or Telegram. Without it, parties, evening events and gatherings are not allowed, as stated in the house rules."
   - q: "Which apartment should you choose for an engagement party or khotba?"
-    a: "The F3 with private terrace remains the reference format for hosting the extended family around the ceremony. For a couple wishing to extend the evening in a more intimate setting after the reception, the F2 with private jacuzzi offers a complementary option. For a very large family, several apartments in the residence can be booked together."
+    a: "If the owner accepts the ceremony, the F3 with private terrace, designed for 8 guests, on the 3rd floor with no lift. The other units, including the F2 with private jacuzzi, serve to house relatives."
   - q: "How many people can attend an engagement party on site?"
-    a: "The F3 holds 8 guests at base capacity, with up to {{EXTRA_PERSON_MAX}} extra guests possible for a surcharge of {{EXTRA_PERSON_EUR}} €/night per person. For a larger khotba, booking several apartments in the residence at once lets you house the whole family without exceeding a single unit's capacity."
+    a: "The F3 sleeps 8 guests at base capacity, and up to {{EXTRA_PERSON_MAX}} more for {{EXTRA_PERSON_EUR}} €/night per person. For guests who do not sleep on site, their number must be given in the request: the owner accepts or refuses."
   - q: "Can several apartments be booked at the same time for the extended family?"
-    a: "Yes, the residence's seven independent units can be booked simultaneously, which lets parents, grandparents and relatives attending the khotba stay on the same site, each keeping their own space for the night."
+    a: "Yes, the seven independent units of the residence can be booked at the same time, with no special agreement, to house relatives. It is bringing everyone together for the ceremony that needs the owner's agreement."
   - q: "Should you book a caterer or can you cook on site?"
-    a: "Both options work. The fully equipped kitchen (stove, oven, fridge) lets you prepare part of the traditional meal on site, pastries included. It's just as possible to have a caterer deliver the main meal for the khotba, with the living room and terrace serving as the reception space."
+    a: "The fully equipped kitchen lets you prepare part of the meal. A caterer is possible if mentioned in the request and accepted by the owner. Pay for it only after the written answer; delivery is by the stairs."
   - q: "How do you book for an engagement party at Filfila?"
-    a: "Booking is done directly via WhatsApp, specifying the dates and expected number of guests. A one-night deposit by bank transfer confirms the booking, with the balance paid on arrival in dinars or euros. No security deposit is required, including for a stay built around a family celebration."
+    a: "First ask for the agreement by phone, WhatsApp or Telegram, with the date, the hours, the number of guests, the music and the caterer. After the written agreement, a one-night deposit by CCP transfer confirms the booking, with no security deposit."
 ---
 
-<p>Hosting an <strong>engagement party (khotba)</strong> at Residence Oasis requires no special arrangement: the F3 with private terrace, which holds up to 8 guests at base capacity, combines a spacious living area for the ceremony and traditional meal with an outdoor terrace for the reception and photos. Booking follows the same process as a regular stay, through WhatsApp and a one-night deposit.</p>
+<p>An <strong>engagement party (khotba)</strong> at Residence Oasis is possible only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed, even for a few hours. The question must therefore be asked by phone, WhatsApp or Telegram before setting the day with both families, and before paying for anything.</p>
 
-<p>The khotba, the central moment of Algerian engagements where both families gather for the exchange of gifts and the couple's blessing, needs a setting that is both intimate and spacious enough to properly host relatives who sometimes travel from afar. In Filfila, 700 m from the sea, Residence Oasis offers an alternative to a classic rented hall: a private setting, a nearby shoreline for couple photos, and several apartment formats depending on the size of the gathered family. This article covers which unit to choose, how to organize the reception on site, the budget to expect, and the practical points to plan for so the day runs smoothly.</p>
+<p>The khotba, when both families gather for the exchange of gifts and the couple's blessing, often fits into a single day. It is smaller than a wedding, but it is still a gathering: the rule is the same. This article covers the request to make, the conditions that still apply with the agreement, the apartment to choose, the budget, and how to house the family if the ceremony is held elsewhere.</p>
 
-<h2>Why choose an apartment over a rented hall</h2>
+<h2>The request to the owner, step by step</h2>
 
-<p>The khotba remains first and foremost a family ceremony, often more intimate than a wedding, which makes a spacious apartment relevant as an alternative to a hall rented for the occasion. Many families prefer this format for the scheduling flexibility and private setting it offers.</p>
+<ol>
+  <li>Call, or write on WhatsApp or Telegram, from the <a href="/en/contact">contact page</a></li>
+  <li>State the date, the start and end times, the number of people who sleep on site and the number who only come for the khotba</li>
+  <li>Say whether there will be music and a caterer</li>
+  <li>Wait for the agreement, and ask for it in writing</li>
+  <li>Only then pay the one-night deposit by CCP transfer, order the caterer and invite the families</li>
+</ol>
 
-<h3>A private setting for a family ceremony</h3>
+<p>Paying for a booking does not replace the agreement. A stay booked without mentioning the khotba remains an ordinary stay, with no reception, under the <a href="/en/reglement">house rules</a>.</p>
 
-<p>Unlike a hall shared with other events the same day, an apartment booked for the khotba stays for the family's exclusive use throughout the stay. There's no imposed departure time or shared spaces with another group, which leaves the time needed for each step of the ceremony: welcoming both families, the gift exchange, the meal, then the informal moments that often carry on into the evening.</p>
+<h2>The conditions that still apply with the agreement</h2>
+
+<ul>
+  <li>Quiet from 10:00 PM to 7:00 AM, in the apartment and on the terrace</li>
+  <li>A number of occupants that never exceeds the capacity declared in the booking</li>
+  <li>Access by the stairs: no lift, a handrail, and the F3 on the 3rd floor</li>
+  <li>Free parking in the street, not guarded</li>
+</ul>
+
+<h2>Apartment or hall: how to decide</h2>
+
+<p>The khotba remains first and foremost a family ceremony, often more intimate than a wedding. An apartment can suit two small families, during the day, if the owner gives the agreement. For two large families, music or a late evening, a hall or a restaurant is a better fit, and the residence serves to house relatives.</p>
+
+<h3>An apartment kept for the family</h3>
+
+<p>A booked apartment stays for the family's exclusive use throughout the stay, from check-in (from 2:00 PM) to check-out (before 12:00 PM, noon). For a khotba planned in the morning or at midday, the family must therefore arrive the day before. The residence has other guests in the neighboring units, which is why quiet is required.</p>
 
 <h3>The nearby sea for the couple's photos</h3>
 
@@ -35,31 +56,31 @@ faq:
 
 <h2>Which apartment to choose for a khotba</h2>
 
-<p>The choice of unit depends on the number of expected guests and the layout wanted for the day: an indoor-focused reception, or a combined indoor-terrace use.</p>
+<p>The choice of unit depends on the number of people who sleep on site and, if the ceremony is accepted, on the space needed to receive both families.</p>
 
 <h3>The F3 with terrace, the reference format</h3>
 
-<p>The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> remains the best-suited choice for hosting the extended family around a khotba. Its spacious living room covers the ceremony and meal indoors, while the private terrace lets the reception extend outdoors, for photos or a moment of tea and pastries after the main meal. With a base capacity of 8, it suits a close family core extended to the nearest relatives.</p>
+<p>With the owner's agreement, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is the best-suited unit for a khotba. The gift exchange and the meal take place in the living room, and the terrace is used for photos or tea with pastries. Its base capacity is 8 guests. As it is on the 3rd floor with no lift, it is best to warn grandparents and allow time for the climb.</p>
 
-<h3>The F2 with jacuzzi for a more intimate moment</h3>
+<h3>The F2 with jacuzzi, for a few quiet days</h3>
 
-<p>For the engaged couple who wish to extend the stay after the khotba in a more intimate setting, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> offers a complementary option, alongside the main unit booked for the family ceremony. It's a common combination: the F3 for the reception day, another format for the couple in the following days.</p>
+<p>The <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, on the 1st floor, sleeps 4 and suits parents or relatives who stay a few days. A couple must show a family booklet or marriage certificate on arrival: an engaged couple who are not yet married therefore cannot book an apartment for two.</p>
 
 <h3>Combining several apartments for a large family</h3>
 
-<p>When the number of guests exceeds a single unit's capacity, especially if relatives travel from another city or abroad for the occasion, booking several of the residence's seven apartments in parallel houses everyone on the same site. Each family keeps its own space for the night, while staying a few meters from each other for meals and the ceremony itself, without relying on a hotel away from the reception venue.</p>
+<p>When relatives travel from another city or from abroad, booking several of the seven apartments houses everyone on the same site. Each family keeps its own space, a few meters from the others. This group accommodation follows the usual booking process and needs no special agreement, whether the khotba takes place here or in a hall.</p>
 
-<h2>Organizing the khotba day</h2>
+<h2>Preparing the day after the agreement</h2>
 
-<p>Once the unit or units are chosen, several practical points are worth planning ahead so the day runs smoothly, especially if it gathers a large number of guests in a single day.</p>
+<p>Once the written answer has arrived, the following points can be booked. Any significant change, such as extra guests or an added caterer, should be reported to the owner before the day.</p>
 
 <h3>Decoration and preparing the terrace</h3>
 
-<p>The F3's private terrace lends itself well to simple decoration for the occasion: a tablecloth, flowers, trays of traditional pastries laid out for the gift exchange. It's recommended to plan the decoration in advance, as the residence provides the space but no dedicated event decoration service.</p>
+<p>The F3's private terrace lends itself to simple decoration: a tablecloth, flowers, trays of traditional pastries laid out for the gift exchange. The residence offers no decoration service: the family brings what it needs.</p>
 
 <h3>Meal, pastries and catering</h3>
 
-<p>The fully equipped kitchen (stove, oven, fridge, coffee maker) lets you prepare some traditional dishes and pastries directly on site, notably the day before or the morning of the ceremony. For the main meal serving a large number of guests, hiring an outside caterer remains a common and entirely workable solution: nothing prevents a delivery straight to the apartment, with the living room and terrace serving as the reception space.</p>
+<p>The fully equipped kitchen (stove, oven, fridge, coffee maker) lets the family prepare some traditional dishes and pastries the day before or the morning of the ceremony. An outside caterer is possible if mentioned in the request and accepted. The caterer needs to know that there is no lift and that parking is in the street, to plan the delivery up to the 3rd floor.</p>
 
 <h3>Photos and key moments of the day</h3>
 
@@ -67,7 +88,7 @@ faq:
 
 <h2>Budget and booking</h2>
 
-<p>The budget for a khotba organized in an apartment stays notably more flexible than that of a classic reception hall, since it's essentially limited to the rate of the night or nights booked, with no separate hall rental fee.</p>
+<p>The accommodation budget is limited to the rate of the night or nights booked. The caterer, the decoration and, if the khotba is held elsewhere, the hall or restaurant come on top. Waiting for the written agreement before committing these expenses avoids losing an advance payment.</p>
 
 <h3>Rates and extra guests</h3>
 
@@ -77,7 +98,7 @@ faq:
 
 <h3>Booking, deposit and no security deposit</h3>
 
-<p>Booking is done directly via WhatsApp, specifying the khotba dates and the expected number of guests, to check availability for the F3 or several apartments at once. A one-night deposit by bank transfer confirms the booking, with the balance paid on arrival in dinars or euros. No security deposit is required, including for a stay built around a family event.</p>
+<p>After the owner's agreement, a one-night deposit by CCP transfer confirms the booking, with the balance paid on arrival in dinars or euros. No security deposit is required. To house only the family, with no reception on site, it is enough to give the dates and the number of people by WhatsApp, Telegram or phone.</p>
 
 <h2>Engagement party or birthday: practical differences</h2>
 
@@ -86,46 +107,47 @@ faq:
     <tr><th>Criteria</th><th>Engagement party (khotba)</th><th>Birthday</th></tr>
   </thead>
   <tbody>
-    <tr><td>Typical guest count</td><td>Extended family, sometimes two families</td><td>Smaller group, close friends or family</td></tr>
-    <tr><td>Recommended apartment</td><td>F3 with terrace, often combined with other units</td><td>F3 with terrace or F2 jacuzzi depending on size</td></tr>
-    <tr><td>Meal</td><td>Often catered, traditional dishes</td><td>Caterer, delivery or home cooking</td></tr>
-    <tr><td>Associated stay length</td><td>Sometimes extended to host relatives from afar</td><td>Usually one to two nights</td></tr>
-    <tr><td>Terrace use</td><td>Reception, photos, gift exchange</td><td>Outdoor meal, evening</td></tr>
+    <tr><td>Owner's prior agreement</td><td>Required</td><td>Required</td></tr>
+    <tr><td>Recommended apartment</td><td>F3 with terrace, and other units for relatives</td><td>F3 with terrace or F2 jacuzzi depending on size</td></tr>
+    <tr><td>Meal</td><td>Often catered, traditional dishes, to mention in the request</td><td>Caterer, cake or home cooking, to mention as well</td></tr>
+    <tr><td>Associated stay length</td><td>Sometimes extended for relatives from afar</td><td>Usually one to two nights</td></tr>
+    <tr><td>Quiet hours</td><td>10:00 PM to 7:00 AM</td><td>10:00 PM to 7:00 AM</td></tr>
   </tbody>
 </table>
 
-<p>For a longer family program combining the khotba with a <a href="/en/blog/sejour-multigenerationnel-residence-oasis">multigenerational stay</a> bringing several generations together over several days, the <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">guide on booking several apartments for a group</a> details how to split families across the site. For a simpler celebration, such as a birthday or gathering among relatives, the <a href="/en/blog/fete-anniversaire-residence-oasis">guide on hosting a birthday at the residence</a> presents comparable options on a smaller scale.</p>
+<p>For a longer program with a <a href="/en/blog/sejour-multigenerationnel-residence-oasis">multigenerational stay</a>, the <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">guide on booking several apartments for a group</a> details how to split families across the site. A birthday needs the same agreement: the <a href="/en/blog/fete-anniversaire-residence-oasis">guide on birthdays at the residence</a> explains how to present it.</p>
 
 <h2>Common mistakes to avoid</h2>
 
 <ul>
-  <li>Underestimating the actual number of guests and booking a format too small for the ceremony</li>
-  <li>Not mentioning in advance that the stay is tied to a family event, which helps the residence prepare the welcome</li>
-  <li>Forgetting to check the exact capacity before inviting extra relatives at the last minute</li>
-  <li>Waiting until the last minute to book several apartments during high season, when availability shrinks faster</li>
-  <li>Neglecting catering logistics (access, delivery times) by not communicating them to the residence's team</li>
+  <li>Setting the date with both families before having the owner's agreement</li>
+  <li>Believing that a paid deposit is a permission</li>
+  <li>Not saying that the stay is tied to a khotba, or announcing fewer guests than planned</li>
+  <li>Planning the ceremony on arrival day before 2:00 PM</li>
+  <li>Forgetting to tell the caterer about the stairs up to the 3rd floor</li>
+  <li>Waiting until the last minute to book several apartments in high season</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>Hosting an <strong>engagement party or khotba at Residence Oasis</strong> remains simple and flexible: the F3 with private terrace serves as the main setting for the ceremony and reception, with the option of booking several apartments to house the whole extended family on the same site. The nearby sea adds a couple's photo option hard to get in a classic reception hall. To compare all available formats and plan a tailored stay, <a href="/en/apartments">all residence accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> give a complete view of the offer, and the <a href="/en/contact">contact page and directions</a> let you talk directly with the team to prepare the day.</p>
+<p>An <strong>engagement party or khotba at Residence Oasis</strong> first needs the owner's prior agreement, obtained in writing. With it, the F3 and its terrace suit two small families during the day. If the answer is no, the ceremony is held in a hall or a restaurant, and relatives sleep in the residence's apartments, 700 m from the sea. <a href="/en/apartments">All residence accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> help with the choice, and the <a href="/en/contact">contact page and directions</a> are the place to send the request.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you host an engagement party (khotba) at Residence Oasis?</h3>
-<p class="p2">Yes. The <strong>F3 with private terrace</strong>, holding up to 8 guests at base capacity, works well for a family khotba: a spacious living area for the ceremony and meal, plus an outdoor terrace for photos. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>.</p>
+<p class="p2">Only with the <strong>owner's prior agreement</strong>, requested by phone, WhatsApp or Telegram. Without it, parties, evening events and gatherings are not allowed, as stated in the <a href="/en/reglement">house rules</a>.</p>
 
 <h3 class="p1">Which apartment should you choose for an engagement party or khotba?</h3>
-<p class="p2">The <strong>F3 with private terrace</strong> remains the reference format. For a couple wishing to extend the evening in a more intimate setting, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> offers a complementary option. For a very large family, several apartments can be booked together.</p>
+<p class="p2">If the owner accepts the ceremony, the <strong>F3 with private terrace</strong>, designed for 8 guests, on the 3rd floor with no lift. The other units, including the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a>, serve to house relatives.</p>
 
 <h3 class="p1">How many people can attend an engagement party on site?</h3>
-<p class="p2">The F3 holds <strong>8 guests at base capacity</strong>, with up to {{EXTRA_PERSON_MAX}} extra guests possible for {{EXTRA_PERSON_EUR}} €/night per person. For a larger khotba, booking several apartments lets you house the whole family.</p>
+<p class="p2">The F3 sleeps <strong>8 guests at base capacity</strong>, and up to {{EXTRA_PERSON_MAX}} more for {{EXTRA_PERSON_EUR}} €/night per person. For guests who do not sleep on site, their number must be given in the request: the owner accepts or refuses.</p>
 
 <h3 class="p1">Can several apartments be booked at the same time for the extended family?</h3>
-<p class="p2">Yes, the <strong>seven independent units</strong> of the residence can be booked simultaneously, letting relatives attending the khotba stay on the same site, each keeping their own space.</p>
+<p class="p2">Yes, the <strong>seven independent units</strong> of the residence can be booked at the same time, with no special agreement, to house relatives. It is bringing everyone together for the ceremony that needs the owner's agreement.</p>
 
 <h3 class="p1">Should you book a caterer or can you cook on site?</h3>
-<p class="p2">Both options work. The <strong>fully equipped kitchen</strong> lets you prepare part of the traditional meal on site, and it's just as possible to have a caterer deliver the main meal.</p>
+<p class="p2">The <strong>fully equipped kitchen</strong> lets you prepare part of the meal. A caterer is possible if mentioned in the request and accepted by the owner. Pay for it only after the written answer; delivery is by the stairs.</p>
 
 <h3 class="p1">How do you book for an engagement party at Filfila?</h3>
-<p class="p2">Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, specifying the dates and number of guests. A one-night deposit by bank transfer confirms the booking, and <strong>no security deposit</strong> is required.</p>
+<p class="p2">First ask for the agreement by <a href="/en/contact">phone, WhatsApp or Telegram</a>, with the date, the hours, the number of guests, the music and the caterer. After the written agreement, a one-night deposit by CCP transfer confirms the booking, with <strong>no security deposit</strong>.</p>

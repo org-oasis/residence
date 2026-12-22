@@ -1,8 +1,8 @@
 ---
 title: "Organiser un séminaire d'entreprise à la Résidence Oasis ?"
-description: "Séminaire ou team building à Skikda : capacités des 7 logements, terrasse de 132 m², Wi-Fi et organisation pratique à la Résidence Oasis, Filfila."
+description: "Séminaire d'entreprise à Filfila : 7 logements pour 31 personnes, Wi-Fi, travail en petit groupe. Un événement de groupe demande l'accord du propriétaire."
 datePublished: "2026-10-22"
-dateModified: "2026-10-22"
+dateModified: "2026-12-22"
 cluster: "équipements"
 funnel: "BOFU"
 keywords:
@@ -12,30 +12,48 @@ keywords:
   - séjour professionnel groupe skikda
   - salle de réunion appartement skikda
 heroImage: "/assets/7-F3/01.avif"
-heroAlt: "Terrasse privative de 132 m² du F3 de la Résidence Oasis à Filfila, adaptée à un séminaire ou un team building d'entreprise"
+heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
 ogImage: "/og/og-apartments.png"
 faq:
   - q: "Peut-on organiser un séminaire d'entreprise à la Résidence Oasis ?"
-    a: "Oui. La résidence compte 7 appartements (un studio, quatre F2 dont un avec jacuzzi, et un F3 de 132 m² avec terrasse privative), ce qui permet de loger une équipe de 15 à 25 personnes en réservant plusieurs logements simultanément. Le F3 avec terrasse sert de point de ralliement pour les sessions de groupe, les repas communs et les moments de détente entre les temps de travail."
+    a: "Un événement de groupe (plénière, atelier, repas commun, soirée) n'est possible qu'avec l'accord préalable du propriétaire. Loger l'équipe ne demande pas d'accord : la résidence compte 7 appartements, un studio, cinq F2 dont un avec jacuzzi, et un F3 de 132 m² avec terrasse privative."
   - q: "Combien de personnes peut accueillir la résidence au total ?"
-    a: "En additionnant les capacités de base des 7 logements (studio 3, quatre F2 à 4 chacun, F3 à 8), la résidence peut loger jusqu'à environ 27 personnes en occupation standard, et davantage avec les suppléments de personnes autorisés par appartement. Pour une équipe plus large, mieux vaut confirmer les dates tôt afin de bloquer l'ensemble des 7 logements."
+    a: "En additionnant les capacités de base des 7 logements (studio 3, cinq F2 à 4 chacun, F3 à 8), la résidence peut loger 31 personnes en occupation standard, et davantage avec les suppléments de personnes autorisés par appartement. Le nombre d'occupants ne dépasse jamais la capacité déclarée à la réservation."
   - q: "Y a-t-il un espace adapté aux réunions de groupe ?"
-    a: "Il n'existe pas de salle de conférence dédiée, mais le F3 de 132 m² avec sa terrasse privative offre un espace suffisamment grand pour un atelier, un débrief d'équipe ou un repas de groupe. Pour une présentation formelle avec écran et matériel audiovisuel, il faut prévoir son propre équipement portable, la résidence n'en fournissant pas."
+    a: "Il n'existe pas de salle de conférence. Le F3 avec terrasse privative, 132 m² au total, peut servir à un atelier ou à un débrief en petit comité si le propriétaire donne son accord. Pour une présentation formelle, il faut prévoir son propre matériel audiovisuel."
   - q: "Le Wi-Fi est-il assez fiable pour du travail à distance pendant le séminaire ?"
     a: "Oui, chaque appartement dispose d'un Wi-Fi haut débit inclus dans le tarif, suffisant pour des visioconférences et l'envoi de documents volumineux. Pour les équipes combinant séminaire et sessions de télétravail, le niveau de connexion reste un critère central du choix de l'hébergement."
   - q: "Comment réserver plusieurs appartements pour une équipe ?"
-    a: "La réservation se fait directement par WhatsApp, avec un acompte d'une nuit par virement CCP pour chaque logement bloqué et un solde réglé à l'arrivée en dinars ou en euros, sans caution. Pour un groupe de plusieurs appartements, il est recommandé de centraliser la demande auprès d'un seul interlocuteur côté entreprise afin de simplifier la coordination des dates et des étages."
+    a: "Un seul interlocuteur côté entreprise contacte la résidence par téléphone, WhatsApp ou Telegram avec les dates et le nombre de personnes. Si le groupe veut se réunir sur place, il demande l'accord du propriétaire avant de payer. Un acompte d'une nuit par virement CCP bloque chaque logement, le solde se règle à l'arrivée, sans caution."
   - q: "Une remise est-elle possible pour un séminaire de plusieurs jours ?"
     a: "La remise standard de 10 % s'applique à partir de 7 nuits par logement réservé, comme pour tout séjour à la résidence. Pour un séminaire plus court (2 à 4 nuits), ce palier n'est pas atteint, mais le tarif de base hors haute saison reste déjà avantageux comparé à un hôtel équivalent en centre-ville de Skikda."
 ---
 
-<p>Organiser un <strong>séminaire d'entreprise à Filfila</strong> est tout à fait possible à la Résidence Oasis : ses 7 appartements, dont un F3 de 132 m² avec terrasse privative, permettent de loger une équipe complète à 700 m de la mer tout en disposant d'un espace commun pour les sessions de groupe. Cet article détaille les capacités réelles, l'organisation logistique et les limites à connaître avant de réserver pour une équipe.</p>
+<p>Un <strong>séminaire d'entreprise à Filfila</strong> qui réunit tout le groupe à la Résidence Oasis, pour une plénière, un repas commun ou une soirée, n'est possible qu'avec l'accord préalable du propriétaire. Loger l'équipe suit en revanche la réservation habituelle : 7 appartements, 31 personnes en capacité de base, à 700 m de la mer. Cet article détaille cette demande, les capacités réelles, l'organisation et les limites à connaître.</p>
 
 <p>Entre les salles de conférence standardisées des hôtels d'affaires et le cadre figé d'un centre de séminaire classique, de plus en plus d'entreprises cherchent un format hybride : un hébergement confortable, un espace extérieur pour les pauses et les ateliers informels, et une ambiance qui sort du cadre habituel sans sacrifier le travail effectif. La côte de Filfila, dans la wilaya de Skikda, répond à ce besoin pour les équipes qui acceptent de troquer un peu de logistique contre un cadre de bord de mer. Cet article détaille ce que propose concrètement la Résidence Oasis pour ce type de séjour, ses limites, et comment organiser la réservation pour un groupe.</p>
 
+<h2>Ce qui demande l'accord du propriétaire</h2>
+
+<table>
+  <thead>
+    <tr><th>Projet</th><th>Accord préalable ?</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Loger l'équipe dans plusieurs appartements</td><td>Non, réservation habituelle</td></tr>
+    <tr><td>Travailler à quelques-uns dans l'appartement où l'on dort</td><td>Non</td></tr>
+    <tr><td>Réunir tout le groupe dans le F3 : plénière, atelier, repas commun</td><td>Oui</td></tr>
+    <tr><td>Soirée d'équipe, traiteur, musique ou intervenants extérieurs</td><td>Oui</td></tr>
+  </tbody>
+</table>
+
+<p>Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés, comme le précise le <a href="/fr/reglement">règlement intérieur</a>. Une réservation payée ne vaut pas accord. La demande se fait par téléphone, WhatsApp ou Telegram, avec la date, les horaires, le nombre de participants (ceux qui dorment sur place et ceux qui viennent seulement pour la journée), la musique et le traiteur éventuels. Il faut attendre la réponse et la demander par écrit.</p>
+
+<p>Même avec l'accord, le calme reste demandé de 22 h à 7 h, le nombre d'occupants ne dépasse jamais la capacité déclarée, et l'accès se fait par l'escalier : pas d'ascenseur, une rampe, et le F3 au 3e étage. Le stationnement est gratuit dans la rue, sans surveillance.</p>
+
 <h2>Pourquoi un appartement plutôt qu'un hôtel d'affaires pour un séminaire</h2>
 
-<p>Un <strong>séminaire d'entreprise</strong> réussi dépend autant du contenu des sessions que du cadre dans lequel elles se déroulent. Un hôtel d'affaires standard offre une salle de réunion fonctionnelle mais un environnement souvent impersonnel, peu propice à la cohésion d'équipe recherchée dans un team building. Un ensemble d'appartements meublés permet à l'inverse de recréer une dynamique de maison partagée : chacun dispose de son espace privé le soir, tout en se retrouvant dans un lieu commun en journée.</p>
+<p>Un <strong>séminaire d'entreprise</strong> réussi dépend autant du contenu des sessions que du cadre dans lequel elles se déroulent. Un hôtel d'affaires standard offre une salle de réunion fonctionnelle mais un environnement souvent impersonnel. Un ensemble d'appartements meublés recrée une dynamique de maison partagée : chacun dispose de son espace privé le soir, et l'équipe se retrouve en journée à la plage, dans une salle louée ou, avec l'accord du propriétaire, dans le F3.</p>
 
 <h3>Le format appartement favorise la cohésion</h3>
 
@@ -51,7 +69,7 @@ faq:
 
 <h2>Capacité réelle de la résidence pour un groupe professionnel</h2>
 
-<p>La Résidence Oasis compte <strong>7 logements</strong> au total : un studio (3 personnes), quatre F2 dont un avec jacuzzi et sauna privatifs (4 personnes chacun), et un F3 avec terrasse privative (8 personnes). En réservant l'ensemble des 7 logements, une équipe peut être logée en occupation standard sans dépasser les capacités de base de chaque appartement.</p>
+<p>La Résidence Oasis compte <strong>7 logements</strong> au total : un studio (3 personnes), cinq F2 dont un avec jacuzzi et sauna privatifs (4 personnes chacun), et un F3 avec terrasse privative (8 personnes), soit <strong>31 personnes</strong> en capacité de base. En réservant l'ensemble des 7 logements, une équipe peut être logée en occupation standard sans dépasser les capacités de base de chaque appartement.</p>
 
 <h3>Répartition conseillée selon le profil de l'équipe</h3>
 
@@ -62,14 +80,14 @@ faq:
   <tbody>
     <tr><td>Direction / cadres seniors</td><td><a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a></td><td>Confort renforcé pour un nombre limité de personnes</td></tr>
     <tr><td>Équipe projet (8 à 12 pers.)</td><td>Deux à trois F2 classiques</td><td>Chambres doubles, cuisine équipée individuelle</td></tr>
-    <tr><td>Session plénière, repas, débrief</td><td><a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a></td><td>Point de ralliement du groupe, terrasse de 132 m²</td></tr>
+    <tr><td>Session plénière, repas, débrief</td><td><a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a></td><td>132 m² au total ; avec l'accord préalable du propriétaire</td></tr>
     <tr><td>Collaborateur isolé / solo</td><td>Studio Deluxe</td><td>Espace calme pour un travail individuel</td></tr>
   </tbody>
 </table>
 
-<h3>Le F3 comme espace de session de groupe</h3>
+<h3>Le F3 pour les sessions de groupe, avec accord</h3>
 
-<p>Le F3 avec terrasse privative, d'une surface de 132 m², fait office de point central pour les moments collectifs : atelier en cercle, débrief de fin de journée, ou simplement repas partagé après une session de travail. Il ne remplace pas une salle de conférence équipée (pas d'écran ni de système de sonorisation fournis), mais convient très bien à un format de travail participatif en petit comité, limité à l'espace disponible sur place.</p>
+<p>Le F3 mesure 132 m² pour l'ensemble du logement, et non pour sa seule terrasse. Si le propriétaire l'accepte, il sert de point central pour un atelier en cercle, un débrief de fin de journée ou un repas partagé. Il ne remplace pas une salle de conférence équipée (pas d'écran ni de système de sonorisation fournis) et convient à un petit comité. Pour réunir les 31 personnes d'un groupe complet, une salle louée à Skikda est plus adaptée.</p>
 
 <h2>Organiser le volet travail du séminaire</h2>
 
@@ -85,16 +103,16 @@ faq:
 
 <h2>Le volet team building et détente</h2>
 
-<p>La proximité immédiate de la mer, à <strong>700 m</strong> de la résidence, et des sites naturels de Filfila constitue l'atout principal pour le volet cohésion d'équipe d'un séminaire. Entre les sessions de travail, une marche jusqu'à la plage, un repas collectif sur la terrasse du F3 ou une sortie pêche à proximité suffisent souvent à casser la routine d'un séminaire classique en salle fermée.</p>
+<p>La proximité immédiate de la mer, à <strong>700 m</strong> de la résidence, et des sites naturels de Filfila constitue l'atout principal pour le volet cohésion d'équipe d'un séminaire. Entre les sessions de travail, une marche jusqu'à la plage ou une sortie pêche à proximité suffit souvent à casser la routine d'un séminaire classique en salle fermée. Ces sorties se font hors de la résidence et ne demandent pas d'accord.</p>
 
 <h3>Activités de groupe à proximité</h3>
 
 <ul>
   <li>Marche ou footing matinal jusqu'à la plage Larbi Ben M'hidi (ex-Jeanne d'Arc)</li>
-  <li>Repas de groupe en extérieur sur la terrasse du F3, <a href="/fr/blog/barbecue-grillades-residence-oasis">grillades</a> ou plat commun préparé en cuisine équipée</li>
-  <li>Sortie à la Réserve Naturelle de Filfila pour une marche en forêt en équipe</li>
-  <li>Détente en fin de journée dans le <a href="/fr/blog/piscine-residence-oasis">jacuzzi privatif du F2 Suite</a>, en alternative à une piscine commune</li>
+  <li>Sortie nature en équipe à la zone humide de <a href="/fr/blog/reserve-guerbes-senhadja">Guerbès-Senhadja</a>, à environ 23 km</li>
   <li>Excursion d'une demi-journée vers Stora ou la Grande Plage pour casser le rythme sur un séminaire de plusieurs jours</li>
+  <li>Détente en fin de journée dans le <a href="/fr/blog/piscine-residence-oasis">jacuzzi privatif du F2 Suite</a>, pour les personnes qui y logent</li>
+  <li>Avec l'accord du propriétaire : repas de groupe sur la terrasse du F3, préparé en cuisine. Le barbecue à flamme nue n'est pas permis, comme l'explique l'article sur les <a href="/fr/blog/barbecue-grillades-residence-oasis">grillades</a></li>
 </ul>
 
 <h2>Organiser la réservation pour un groupe professionnel</h2>
@@ -106,7 +124,8 @@ faq:
 <ol>
   <li>Déterminer le nombre de participants et la répartition souhaitée par type de logement</li>
   <li>Contacter la résidence via la <a href="/fr/contact">page contact et plan d'accès</a> pour vérifier la disponibilité simultanée des 7 logements sur les dates visées</li>
-  <li>Verser un acompte d'une nuit par virement CCP pour chaque appartement bloqué</li>
+  <li>Si le groupe doit se réunir sur place, demander en même temps l'accord du propriétaire et attendre sa réponse écrite</li>
+  <li>Ensuite seulement, verser un acompte d'une nuit par virement CCP pour chaque appartement bloqué, puis réserver le traiteur ou les intervenants</li>
   <li>Régler le solde à l'arrivée, en dinars ou en euros, sans caution demandée</li>
   <li>Prévoir l'arrivée groupée ou échelonnée selon les vols via les aéroports de Constantine ou d'Annaba</li>
 </ol>
@@ -120,33 +139,34 @@ faq:
 <p>Quelques points méritent d'être anticipés pour éviter les mauvaises surprises côté organisation d'un séminaire d'entreprise dans ce format.</p>
 
 <ul>
+  <li>Aucun événement de groupe sans l'accord préalable du propriétaire, même quand tous les logements sont réservés par la même entreprise</li>
   <li>Absence de salle de conférence équipée : prévoir son propre matériel de présentation</li>
   <li>Aucun service de restauration collective sur place : les repas se préparent en cuisine équipée ou se commandent à l'extérieur</li>
-  <li>Capacité totale limitée aux 7 logements : au-delà d'environ 27 personnes, un hébergement complémentaire est nécessaire</li>
-  <li>Aucun aéroport à Skikda : l'arrivée du groupe passe par Constantine (≈ 100 km) ou Annaba (≈ 110 km), à anticiper dans le planning de transfert</li>
+  <li>Capacité de base de 31 personnes pour les 7 logements, un peu plus avec les personnes en supplément : au-delà, un hébergement complémentaire est nécessaire</li>
+  <li>Aucun aéroport à Skikda : l'arrivée du groupe passe par Constantine (≈ 100 km) ou Annaba (≈ 100 km), à anticiper dans le planning de transfert</li>
   <li>Réservation de plusieurs logements à coordonner tôt en haute saison (juillet-août), la disponibilité simultanée des 7 appartements étant plus limitée à cette période</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>La <strong>Résidence Oasis</strong> constitue une option réaliste pour un séminaire d'entreprise ou un team building de taille moyenne, grâce à ses 7 logements, sa terrasse de 132 m² et sa proximité immédiate de la mer. Le format convient mieux à un séminaire combinant travail en petit comité et moments de cohésion d'équipe qu'à une conférence formelle nécessitant un équipement audiovisuel lourd. Pour visualiser les espaces disponibles avant de réserver pour un groupe, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation logistique.</p>
+<p>La <strong>Résidence Oasis</strong> constitue une option réaliste pour loger l'équipe d'un séminaire de taille moyenne, grâce à ses 7 logements pour 31 personnes et à sa proximité immédiate de la mer. Une plénière, un repas commun ou une soirée sur place demande l'accord préalable du propriétaire, à obtenir par écrit avant de payer. Pour une conférence formelle ou un grand groupe, une salle louée reste plus adaptée. La <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation logistique.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on organiser un séminaire d'entreprise à la Résidence Oasis ?</h3>
-<p class="p2">Oui. La résidence compte <strong>7 appartements</strong> (un studio, quatre F2 dont un avec jacuzzi, et un F3 de 132 m² avec terrasse privative), ce qui permet de loger une équipe de 15 à 25 personnes en réservant plusieurs logements simultanément. Le F3 sert de point de ralliement pour les sessions de groupe et les repas communs.</p>
+<p class="p2">Un événement de groupe (plénière, atelier, repas commun, soirée) n'est possible qu'avec l'<strong>accord préalable du propriétaire</strong>. Loger l'équipe ne demande pas d'accord : la résidence compte 7 appartements, un studio, cinq F2 dont un avec jacuzzi, et un F3 de 132 m² avec terrasse privative.</p>
 
 <h3 class="p1">Combien de personnes peut accueillir la résidence au total ?</h3>
-<p class="p2">En additionnant les capacités de base des 7 logements (studio 3, quatre F2 à 4 chacun, F3 à 8), la résidence peut loger jusqu'à environ <strong>27 personnes</strong> en occupation standard, et davantage avec les suppléments de personnes autorisés par appartement.</p>
+<p class="p2">En additionnant les capacités de base des 7 logements (studio 3, cinq F2 à 4 chacun, F3 à 8), la résidence peut loger <strong>31 personnes</strong> en occupation standard, et davantage avec les suppléments de personnes autorisés par appartement. Le nombre d'occupants ne dépasse jamais la capacité déclarée à la réservation.</p>
 
 <h3 class="p1">Y a-t-il un espace adapté aux réunions de groupe ?</h3>
-<p class="p2">Il n'existe pas de salle de conférence dédiée, mais le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> de 132 m² offre un espace suffisant pour un atelier ou un débrief d'équipe. Pour une présentation formelle, il faut prévoir son propre matériel audiovisuel.</p>
+<p class="p2">Il n'existe pas de salle de conférence. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>, 132 m² au total, peut servir à un atelier ou à un débrief en petit comité si le propriétaire donne son accord. Pour une présentation formelle, il faut prévoir son propre matériel audiovisuel.</p>
 
 <h3 class="p1">Le Wi-Fi est-il assez fiable pour du travail à distance pendant le séminaire ?</h3>
 <p class="p2">Oui, chaque appartement dispose d'un <strong>Wi-Fi haut débit</strong> inclus dans le tarif, suffisant pour des visioconférences et l'envoi de documents volumineux, comme détaillé dans l'article sur le <a href="/fr/blog/teletravail-residence-oasis">télétravail depuis la résidence</a>.</p>
 
 <h3 class="p1">Comment réserver plusieurs appartements pour une équipe ?</h3>
-<p class="p2">La réservation se fait directement via la <a href="/fr/contact">page contact et plan d'accès</a>, avec un acompte d'une nuit par virement CCP pour chaque logement bloqué et un solde réglé à l'arrivée, sans caution. Mieux vaut centraliser la demande auprès d'un seul interlocuteur côté entreprise.</p>
+<p class="p2">Un seul interlocuteur côté entreprise contacte la résidence par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a> avec les dates et le nombre de personnes. Si le groupe veut se réunir sur place, il demande l'accord du propriétaire avant de payer. Un acompte d'une nuit par virement CCP bloque chaque logement, le solde se règle à l'arrivée, sans caution.</p>
 
 <h3 class="p1">Une remise est-elle possible pour un séminaire de plusieurs jours ?</h3>
 <p class="p2">La remise standard de <strong>−10 % à partir de 7 nuits</strong> s'applique par logement réservé. Pour un séminaire plus court, ce palier n'est pas atteint, mais le tarif de base hors haute saison reste déjà avantageux comparé à un hôtel équivalent en centre-ville de Skikda.</p>

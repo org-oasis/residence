@@ -97,7 +97,7 @@ export const en = {
       },
       events: {
         title: "Events and parties",
-        body: "Parties, evening events and gatherings are not allowed. The number of occupants must never exceed the capacity declared at booking."
+        body: "Parties, evening events and gatherings are not allowed. A family reception (wedding, engagement, aqiqa, birthday) is possible only with the owner's prior agreement, to be requested before booking. The number of occupants must never exceed the capacity declared at booking."
       },
       documents: {
         title: "Family record book for couples",
