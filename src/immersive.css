@@ -72,7 +72,6 @@
 }
 .ib__core svg { width: 46%; height: 46%; }
 .ib--sm { --ib: 3.5rem; }
-.ib--lg { --ib: 6.5rem; }
 .ib--on-dark { color: var(--color-shell); }
 .ib--on-dark .ib__deco { color: var(--color-sun); }
 .ib--on-dark .ib__core {
@@ -97,32 +96,41 @@
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .rv {
-      animation: rv-rise linear both;
+      animation: rv-rise linear backwards;
       animation-timeline: view();
       animation-range: entry 0% entry 65%;
     }
     .rv-photo {
-      animation: rv-photo linear both;
+      animation: rv-photo linear backwards;
       animation-timeline: view();
       animation-range: entry 0% cover 35%;
     }
     .rv-stagger > * {
-      animation: rv-rise linear both;
+      animation: rv-rise linear backwards;
       animation-timeline: view();
       animation-range: entry calc(var(--i, 0) * 6%) entry calc(55% + var(--i, 0) * 6%);
     }
     /* An article's landmarks rise as they arrive; its paragraphs stay put. */
-    .article-body .prose-oasis > :is(h2, h3, figure, img, blockquote, table) {
-      animation: rv-rise linear both;
+    .article-body .prose-oasis > :is(h2, h3, figure, img, blockquote, .table-scroll) {
+      animation: rv-rise linear backwards;
       animation-timeline: view();
       animation-range: entry 0% entry 65%;
     }
   }
 }
 /* Rises out of a horizon: the top shows first as the block moves up. Clip and
-   transform only, never opacity, so text caught mid-reveal keeps its contrast. */
-@keyframes rv-rise { from { transform: translateY(32px); clip-path: inset(0 0 100% 0); } }
-@keyframes rv-photo { from { clip-path: inset(10% 5% 0 5% round 1.5rem); transform: scale(1.06); } }
+   transform only, never opacity, so text caught mid-reveal keeps its contrast.
+   Both ends of the clip are written out: from a shape to `none` it would jump
+   halfway instead of opening. The last frame leaves room for a card's shadow,
+   and with `backwards` a finished reveal holds nothing, so hover can move it. */
+@keyframes rv-rise {
+  from { transform: translateY(32px); clip-path: inset(-3rem -3rem 100% -3rem); }
+  to { clip-path: inset(-3rem); }
+}
+@keyframes rv-photo {
+  from { clip-path: inset(10% 5% 0 5% round 1.75rem); transform: scale(1.06); }
+  to { clip-path: inset(0 round 1.75rem); }
+}
 
 /* ---------- Section grounds ---------- */
 
@@ -131,14 +139,6 @@
 .band-palm { background: var(--color-palm); color: var(--color-shell); }
 .band-palm .h-section { color: var(--color-shell); }
 .band-palm .lead { color: color-mix(in oklab, var(--color-shell) 82%, transparent); }
-.kicker {
-  display: block;
-  margin-bottom: 0.9rem;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--color-lagoon);
-}
-.band-palm .kicker { color: var(--color-sun); }
 .section-head { max-width: 44rem; }
 .section-head--center { margin-inline: auto; text-align: center; }
 .section-head--center .lead { margin-inline: auto; }
@@ -160,7 +160,7 @@
 }
 .btn-split:hover { background: color-mix(in oklab, var(--color-sun) 82%, white); transform: translateY(-1px); }
 .btn-split:active { transform: translateY(1px) scale(0.99); }
-.btn-split:focus-visible { outline: 2px solid var(--color-palm); outline-offset: 3px; }
+.btn-split:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .btn-split__do { display: inline-flex; align-items: center; gap: 0.6rem; padding-inline: 1.6rem 1.25rem; }
 .btn-split__do svg { width: 1.3rem; height: 1.3rem; }
 .btn-split__price {
@@ -277,7 +277,8 @@
 .pdp-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.85rem, 1.25rem + 2vw, 3rem); line-height: 1.12; letter-spacing: -0.02em; color: hsl(var(--foreground)); overflow-wrap: break-word; text-wrap: balance; }
 :lang(ar) .pdp-title { line-height: 1.4; letter-spacing: 0; font-weight: 700; }
 .pdp-tagline { font-size: 1rem; line-height: 1.6; color: hsl(var(--muted-foreground)); max-width: 55ch; text-wrap: pretty; }
-.pdp-rating { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; color: hsl(var(--foreground)); width: fit-content; }
+.pdp-rating { position: relative; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; color: hsl(var(--foreground)); width: fit-content; }
+.pdp-rating::after { content: ""; position: absolute; inset: -0.6rem 0; }
 .pdp-rating__stars { display: inline-flex; gap: 0.15rem; color: var(--color-sun); }
 .pdp-rating__stars svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
 .pdp-rating:hover span:last-child { text-decoration: underline; text-underline-offset: 3px; }
@@ -299,7 +300,7 @@
 .swatch img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
 .swatch:hover { transform: translateY(-2px); border-color: color-mix(in oklab, var(--color-palm) 35%, transparent); }
 .swatch[aria-current="page"] { border-color: var(--color-palm); }
-.swatch:focus-visible { outline: 2px solid var(--color-lagoon); outline-offset: 2px; }
+.swatch:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .pdp-actions { display: flex; flex-direction: column; gap: 0.9rem; align-items: flex-start; }
 @media (max-width: 64rem) {
   .pdp-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
@@ -404,6 +405,8 @@
 .split__media { position: relative; border-radius: 1.75rem; overflow: clip; aspect-ratio: 5 / 4; }
 .split__media img { width: 100%; height: 100%; object-fit: cover; }
 .split__stat { position: absolute; inset-inline-end: 1.25rem; top: 1.25rem; padding: 1.25rem 1.4rem; max-width: 17rem; }
+/* Over a photograph the panel is nearly solid: its words read on any picture. */
+.split__stat.glass { background: color-mix(in oklab, var(--color-palm) 84%, transparent); }
 .split__stat strong { display: block; font-family: var(--font-display); font-size: clamp(2.4rem, 1.8rem + 2vw, 3.4rem); line-height: 1; color: var(--color-sun); }
 :lang(ar) .split__stat strong { line-height: 1.45; }
 .split__stat span { display: block; margin-top: 0.5rem; font-size: 0.9375rem; line-height: 1.45; }
@@ -467,7 +470,7 @@
 .faq details[open] { border-color: color-mix(in oklab, var(--color-palm) 40%, transparent); }
 .faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.15rem 1.4rem; font-weight: 600; cursor: pointer; list-style: none; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary:focus-visible { outline: 2px solid var(--color-lagoon); outline-offset: 2px; border-radius: 1.25rem; }
+.faq summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 1.25rem; }
 .faq__icon { flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: hsl(var(--muted)); color: var(--color-palm); transition: transform var(--dur-short) var(--ease-out-soft); }
 .faq__icon svg { width: 0.95rem; height: 0.95rem; }
 .faq details[open] .faq__icon { transform: rotate(45deg); }
@@ -524,8 +527,6 @@ header[data-on-photo] {
   }
 }
 @keyframes read-progress { to { transform: scaleX(1); } }
-/* An article's title: the display face at reading scale, on the cream ground. */
-.article-title { color: hsl(var(--foreground)); font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.4rem); line-height: 1.1; }
 
 /* ---------- Highlights band (kit/Ticker) ---------- */
 /* Two copies of the list run end to end; moving the track by half its width
@@ -569,9 +570,14 @@ header[data-on-photo] {
   background: var(--color-sun);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .ticker__track { animation: ticker-run 52s linear infinite; }
+  .ticker__track { animation: ticker-run 52s linear infinite paused; }
   [dir="rtl"] .ticker__track { animation-name: ticker-run-rtl; }
-  .ticker__viewport:hover .ticker__track { animation-play-state: paused; }
+  .ticker[data-live] .ticker__track { animation-play-state: running; }
+  .ticker .ticker__viewport:hover .ticker__track { animation-play-state: paused; }
+}
+/* No script, no data-live: the band runs, or its end would never be seen. */
+@media (scripting: none) and (prefers-reduced-motion: no-preference) {
+  .ticker__track { animation-play-state: running; }
 }
 @keyframes ticker-run { to { transform: translateX(-50%); } }
 @keyframes ticker-run-rtl { to { transform: translateX(50%); } }
@@ -606,7 +612,7 @@ header[data-on-photo] {
   background: hsl(var(--card));
   border: 1px solid hsl(var(--border));
 }
-.guide:focus-visible { outline: 2px solid var(--color-lagoon); outline-offset: 3px; }
+.guide:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 /* The frame sets the height: a portrait photograph is cropped to it instead of
    stretching its card (the img sits out of flow, so its own height never counts). */
 .guide__photo { position: relative; display: block; aspect-ratio: 4 / 3; overflow: clip; background: hsl(var(--muted)); }
@@ -650,7 +656,6 @@ header[data-on-photo] {
    by half its width loops without a seam. Layers sit on physical left in
    both scripts: the sea has no reading direction. */
 .waves { position: relative; height: clamp(2.5rem, 6vw, 4.5rem); overflow: clip; pointer-events: none; }
-.waves--flip { scale: 1 -1; }
 .waves__layer {
   position: absolute;
   top: 0;
@@ -664,14 +669,14 @@ header[data-on-photo] {
 .waves__layer--mid { --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 64C80 52 160 52 240 64S400 76 480 64C560 52 640 52 720 64S880 76 960 64C1040 52 1120 52 1200 64S1360 76 1440 64V120H0Z'/%3E%3C/svg%3E"); background: var(--wave-mid, color-mix(in oklab, var(--color-lagoon-light) 55%, transparent)); }
 .waves__layer--front { --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 84C60 75 120 75 180 84S300 93 360 84C420 75 480 75 540 84S660 93 720 84C780 75 840 75 900 84S1020 93 1080 84C1140 75 1200 75 1260 84S1380 93 1440 84V120H0Z'/%3E%3C/svg%3E"); background: var(--wave-front, hsl(var(--background))); }
 
-/* Ambient loops rest on their first frame, a finished picture, until their
-   scene is on screen (data-live, set by useSea in src/lib/sea.ts). Reduced
-   motion never starts them. */
+/* Ambient loops rest on their first frame, a finished picture, until the
+   drawing they belong to is on screen (data-live, set by useSea in
+   src/lib/sea.ts). The drawing, not the section around it: a long list of
+   beaches moves one card at a time. Reduced motion never starts them. */
 .sea-anim,
 .sea-anim > * { animation-play-state: paused; }
-[data-live] .sea-anim,
-[data-live] .sea-anim > *,
-.sea-anim[data-live] { animation-play-state: running; }
+[data-sea][data-live] .sea-anim,
+[data-sea][data-live] .sea-anim > * { animation-play-state: running; }
 .split__more { margin-top: 1.5rem; }
 
 /* ---------- Shorelines: where the ground changes, the next block rises as a wave ----------
@@ -797,16 +802,14 @@ main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 +
 [dir="rtl"] .pdp-hero__scrim { --pdp-shade: 270deg; }
 @media (max-width: 64rem) { .pdp-hero__scrim { --pdp-shade: 0deg; } [dir="rtl"] .pdp-hero__scrim { --pdp-shade: 0deg; } }
 .pdp-hero__body { position: relative; z-index: 1; }
-.pdp-hero::after { left: auto; right: 8%; top: 4%; }
-[dir="rtl"] .pdp-hero::after { right: auto; left: 8%; }
+/* Doubled class: the shared sun above is placed with a heavier selector. */
+.pdp-hero.pdp-hero::after { inset-inline: auto 8%; top: 4%; }
 .pdp-hero .chip { color: var(--color-shell); border-color: color-mix(in oklab, var(--color-shell) 38%, transparent); background: color-mix(in oklab, var(--color-palm) 40%, transparent); }
 .pdp-hero :is(.trust, .pdp-facts) svg { color: var(--color-lagoon-light); }
-.pdp-hero .btn-split:focus-visible,
 .pdp-hero .text-link:focus-visible,
-.pdp-hero .pdp-rating:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 3px; }
+.pdp-hero .pdp-rating:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .pdp-hero .swatch:hover { border-color: color-mix(in oklab, var(--color-shell) 55%, transparent); }
 .pdp-hero .swatch[aria-current="page"] { border-color: var(--color-sun); }
-.pdp-hero .swatch:focus-visible { outline-color: var(--color-sun); }
 .pdp-hero .stage { box-shadow: 0 1.5rem 3rem -1.5rem rgb(0 0 0 / 0.55); }
 @media (max-width: 64rem) { .pdp-hero { padding-top: 5.5rem; } }
 /* The strip still lifts over the hero, but its block starts where the hero

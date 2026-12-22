@@ -1,13 +1,13 @@
 import { useMemo, useState } from "react";
-import { galleryImages } from "@/data/appData";
+import { galleryImages, type GalleryPhoto } from "@/data/appData";
 
-export type GalleryImage = (typeof galleryImages)[number];
+export type GalleryCategory = "all" | GalleryPhoto["category"];
 
 export interface GalleryFilters {
-  activeCategory: string;
+  activeCategory: GalleryCategory;
   activeApartment: string | null;
-  filteredImages: GalleryImage[];
-  setCategory: (category: string) => void;
+  filteredImages: readonly GalleryPhoto[];
+  setCategory: (category: GalleryCategory) => void;
   setApartment: (apartmentId: string) => void;
 }
 
@@ -16,10 +16,10 @@ export interface GalleryFilters {
  * Pure derived state via `useMemo` — no useEffect, no setState chains.
  */
 export function useGalleryFilters(): GalleryFilters {
-  const [activeCategory, setActiveCategory] = useState("all");
+  const [activeCategory, setActiveCategory] = useState<GalleryCategory>("all");
   const [activeApartment, setActiveApartment] = useState<string | null>(null);
 
-  const filteredImages = useMemo<GalleryImage[]>(() => {
+  const filteredImages = useMemo<readonly GalleryPhoto[]>(() => {
     if (activeCategory === "all") return galleryImages;
     if (activeCategory !== "apartments") {
       return galleryImages.filter((img) => img.category === activeCategory);

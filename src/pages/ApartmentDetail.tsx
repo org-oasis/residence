@@ -15,7 +15,6 @@ import {
   Telegram,
   Users,
   Waves,
-  Whatsapp,
   Wifi,
   Airbnb,
 } from "@/components/icons";
@@ -35,7 +34,8 @@ import { formatKm } from "@/components/beaches/km";
 import { loadGuides } from "@/lib/blog.server";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
 import { nameOf, thumbOf } from "@/components/kit/apartment";
-import { whatsappHref } from "@/components/kit/whatsapp";
+import BookingCta from "@/components/kit/BookingCta";
+import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { getFeatureIcon } from "@/lib/iconUtils";
@@ -144,8 +144,8 @@ export default function ApartmentDetail() {
   const price = `${formatNumber(language, apartment.pricedz)} ${unit}`;
   const rating = formatNumber(language, googleRating, { minimumFractionDigits: 1 });
   const floor = t.floors[String(apartment.floor) as keyof typeof t.floors] || String(apartment.floor);
-  const book = whatsappHref(t.contact.messagePrefix, { name, id: apartment.id, phone: apartment.contactPhone });
-  const telegram = `https://t.me/residence_oasis?text=${encodeURIComponent(`${t.contact.messagePrefix} "${name}" [N°${apartment.id}]`)}`;
+  const subject = { name, id: apartment.id, phone: apartment.contactPhone };
+  const book = whatsappHref(t.contact.messagePrefix, subject);
   const amenities = t.home.amenities.features;
   const steps = [1, 2, 3, 4].map((n) => ({
     n,
@@ -173,7 +173,7 @@ export default function ApartmentDetail() {
           <span className="pdp-hero__scrim" aria-hidden="true" />
           <div className="container pdp-hero__body">
             <Link viewTransition to={loc("/apartments")} className="text-link pdp-back inline-flex items-center gap-1.5 text-sm">
-              <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               {t.nav.apartments}
             </Link>
             <div className="pdp-hero__grid">
@@ -182,16 +182,7 @@ export default function ApartmentDetail() {
                   {name}
                 </h1>
                 <div className="pdp-actions">
-                  <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
-                    <span className="btn-split__do">
-                      <Whatsapp aria-hidden="true" />
-                      <span className="lbl-long">{t.kit.bar.bookOn}</span>
-                      <span className="lbl-short">{t.kit.bar.book}</span>
-                    </span>
-                    <span className="btn-split__price">
-                      <small>{t.kit.bar.from}</small> {price} <small>{t.kit.bar.perNight}</small>
-                    </span>
-                  </a>
+                  <BookingCta href={book} price={price} />
                   <p className="trust">
                     <span>
                       <Shield aria-hidden="true" />
@@ -410,17 +401,8 @@ export default function ApartmentDetail() {
               ))}
             </ol>
             <div className="mt-12 flex flex-wrap justify-center gap-3">
-              <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
-                <span className="btn-split__do">
-                  <Whatsapp aria-hidden="true" />
-                  <span className="lbl-long">{t.kit.bar.bookOn}</span>
-                  <span className="lbl-short">{t.kit.bar.book}</span>
-                </span>
-                <span className="btn-split__price">
-                  <small>{t.kit.bar.from}</small> {price} <small>{t.kit.bar.perNight}</small>
-                </span>
-              </a>
-              <a className="btn btn--glass press" href={telegram} target="_blank" rel="noopener noreferrer">
+              <BookingCta href={book} price={price} />
+              <a className="btn btn--glass press" href={telegramHref(t.contact.messagePrefix, subject)} target="_blank" rel="noopener noreferrer">
                 <Telegram className="h-5 w-5" aria-hidden="true" />
                 Telegram
               </a>
@@ -428,7 +410,7 @@ export default function ApartmentDetail() {
                 <Airbnb className="h-5 w-5" aria-hidden="true" />
                 Airbnb
               </a>
-              <a className="btn btn--glass press" href={`tel:+${apartment.contactPhone || "213561472990"}`}>
+              <a className="btn btn--glass press" href={phoneHref(apartment.contactPhone)}>
                 <Phone className="h-5 w-5" aria-hidden="true" />
                 {t.contact.phone}
               </a>

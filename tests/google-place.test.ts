@@ -1,5 +1,5 @@
-import { describe, expect, test } from "bun:test";
-import { googlePlaceUrl, parseGooglePlace } from "../src/lib/google-place";
+import { afterEach, beforeEach, describe, expect, spyOn, test } from "bun:test";
+import { createPlaceStore, googlePlaceUrl, parseGooglePlace } from "../src/lib/google-place";
 
 const review = (rating: number, extra: Record<string, unknown> = {}) => ({
   name: `places/fixture/reviews/${rating}-${Math.random()}`,
@@ -61,5 +61,66 @@ describe("Google place reader", () => {
     expect(url.searchParams.get("fields")).toBe("rating,userRatingCount,reviews");
     expect(url.searchParams.get("languageCode")).toBe("fr");
     expect(url.searchParams.get("key")).toBe("AIzaFixture");
+  });
+});
+
+describe("Google place store", () => {
+  let warn: ReturnType<typeof spyOn>;
+  beforeEach(() => {
+    warn = spyOn(console, "warn").mockImplementation(() => {});
+  });
+  afterEach(() => {
+    warn.mockRestore();
+  });
+
+  const listing = { rating: 4.8, userRatingCount: 40, reviews: [review(5)] };
+
+  test("asks once per wording and gives each language its own", async () => {
+    const asked: string[] = [];
+    const store = createPlaceStore(async (code) => {
+      asked.push(code);
+      return listing;
+    });
+    await Promise.all([store.load("fr"), store.load("ar"), store.load("fr")]);
+    expect(asked).toEqual(["fr"]);
+    expect(store.read("ar")?.reviews[0]?.text).toBe("Séjour parfait, appartement nickel");
+    expect(store.read("en")).toBeNull();
+
+    await store.load("en");
+    expect(asked).toEqual(["fr", "en"]);
+    expect(store.read("en")?.reviews[0]?.text).toBe("Great stay, spotless flat");
+    expect(store.read("fr")?.reviews[0]?.text).toBe("Séjour parfait, appartement nickel");
+  });
+
+  test("the rating of any wording serves every page, and listeners hear about it", async () => {
+    const store = createPlaceStore(async () => listing);
+    let calls = 0;
+    const stop = store.subscribe(() => {
+      calls += 1;
+    });
+    expect(store.rating()).toBeNull();
+    await store.load("en");
+    expect(store.rating()).toBe(4.8);
+    expect(calls).toBe(1);
+    stop();
+    await store.load("fr");
+    expect(calls).toBe(1);
+  });
+
+  test("a failed or unusable answer keeps the page's own reviews and can be retried", async () => {
+    const answers: Array<() => unknown> = [
+      () => {
+        throw new Error("offline");
+      },
+      () => ({ rating: "nope" }),
+      () => listing,
+    ];
+    const store = createPlaceStore(async () => answers.shift()?.());
+    await store.load("fr");
+    await store.load("fr");
+    expect(store.read("fr")).toBeNull();
+    expect(warn).toHaveBeenCalledTimes(2);
+    await store.load("fr");
+    expect(store.read("fr")?.rating).toBe(4.8);
   });
 });

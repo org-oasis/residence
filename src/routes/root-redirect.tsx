@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import type { MetaFunction } from "react-router";
 import { buildMeta } from "@/lib/seo";
-import { DEFAULT_LANG, isLang } from "@/lib/i18n";
+import { DEFAULT_LANG, isLang, storedLanguage } from "@/lib/i18n";
 import {
   buildLodgingBusiness,
   buildOrganization,
@@ -47,19 +47,8 @@ const LANG_LINKS = [
 
 export default function RootRedirect() {
   useEffect(() => {
-    if (typeof window === "undefined") return;
-    let target: string = DEFAULT_LANG;
-    try {
-      const stored = window.localStorage.getItem("language");
-      if (stored && isLang(stored)) {
-        target = stored;
-      } else {
-        const nav = (navigator.language || "fr").slice(0, 2).toLowerCase();
-        if (isLang(nav)) target = nav;
-      }
-    } catch {
-      // localStorage unavailable (private mode, sandboxed iframe) → default lang.
-    }
+    const browserLanguage = (navigator.language || DEFAULT_LANG).slice(0, 2).toLowerCase();
+    const target = storedLanguage() ?? (isLang(browserLanguage) ? browserLanguage : DEFAULT_LANG);
     window.location.replace(`/${target}/`);
   }, []);
 
@@ -101,7 +90,7 @@ export default function RootRedirect() {
           href={googleReviews.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-amber-400/40 bg-amber-50 text-amber-900 hover:bg-amber-100"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-dune bg-dune/30 hover:bg-dune/50"
           aria-label={`Note Google ${googleReviews.rating} sur 5`}
         >
           <span aria-hidden="true">★</span>
@@ -164,7 +153,7 @@ export default function RootRedirect() {
       </nav>
 
       <section
-        className="grid gap-8 md:grid-cols-3 text-left text-sm"
+        className="grid gap-8 md:grid-cols-3 text-start text-sm"
         aria-label="Présentation"
       >
         <article lang="fr">

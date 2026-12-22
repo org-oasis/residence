@@ -27,16 +27,16 @@ export default function Footer() {
             <p className="text-muted-foreground mb-4">
               {t.footer.description}
             </p>
-            <div className="flex gap-4">
-              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.facebook} className="text-muted-foreground hover:text-primary transition-colors">
+            <div className="-ms-3 flex">
+              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.facebook} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
                 <Facebook size={20} />
                 <span className="sr-only">Facebook</span>
               </a>
-              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.whatsapp} className="text-muted-foreground hover:text-primary transition-colors">
+              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.whatsapp} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
                 <MessageCircle size={20} />
                 <span className="sr-only">WhatsApp</span>
               </a>
-              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.telegram} className="text-muted-foreground hover:text-primary transition-colors">
+              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.telegram} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
                 <Send size={20} />
                 <span className="sr-only">Telegram</span>
               </a>
@@ -45,7 +45,7 @@ export default function Footer() {
 
           <div>
             <h2 className="text-xl font-bold mb-4">{t.footer.quickLinks}</h2>
-            <ul className="space-y-2">
+            <ul className="space-y-2 pointer-coarse:space-y-0">
               {[
                 { name: t.nav.home, path: loc("/") },
                 { name: t.nav.apartments, path: loc("/apartments") },
@@ -58,7 +58,7 @@ export default function Footer() {
                 <li key={link.name}>
                   <Link viewTransition
                     to={link.path}
-                    className="text-muted-foreground hover:text-primary transition-colors"
+                    className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
                   >
                     {link.name}
                   </Link>
@@ -69,7 +69,7 @@ export default function Footer() {
 
           <div>
             <h2 className="text-xl font-bold mb-4">{t.footer.contact}</h2>
-            <ul className="space-y-3">
+            <ul className="space-y-3 pointer-coarse:space-y-1">
               <li className="flex items-start">
                 <MapPin className="w-6 h-6 me-2 mt-0.5 text-primary" />
                 <a
@@ -88,7 +88,7 @@ export default function Footer() {
                 <a
                   href={`tel:${contactInfo.phone.primary.replace(/[^+\d]/g, "")}`}
                   dir="ltr"
-                  className="text-muted-foreground hover:text-primary transition-colors"
+                  className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
                   {contactInfo.phone.primary}
                 </a>
@@ -99,7 +99,7 @@ export default function Footer() {
                   href={contactInfo.social.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-muted-foreground hover:text-primary transition-colors"
+                  className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
                   WhatsApp
                 </a>
@@ -110,29 +110,23 @@ export default function Footer() {
                   href={contactInfo.social.telegram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-muted-foreground hover:text-primary transition-colors"
+                  className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
                   @residence_oasis
                 </a>
               </li>
-{/*
-              <li className="flex items-center">
-                <Mail className="w-6 h-6 me-2 text-primary" />
-                <span className="text-muted-foreground">info@residenceoasis.com</span>
-              </li>
-*/}
             </ul>
           </div>
         </div>
 
         <div className="border-t border-border pt-8 mt-8 text-center text-muted-foreground space-y-3">
           <nav aria-label={t.legal.label}>
-            <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm">
+            <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm pointer-coarse:gap-y-0">
               <li>
                 <Link
                   viewTransition
                   to={loc("/legal/mentions-legales")}
-                  className="hover:text-primary transition-colors"
+                  className="inline-flex items-center hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
                   {t.legal.mentionsLegales.title}
                 </Link>
@@ -141,7 +135,7 @@ export default function Footer() {
                 <Link
                   viewTransition
                   to={loc("/legal/confidentialite")}
-                  className="hover:text-primary transition-colors"
+                  className="inline-flex items-center hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
                   {t.legal.confidentialite.title}
                 </Link>
@@ -150,7 +144,7 @@ export default function Footer() {
                 <Link
                   viewTransition
                   to={loc("/legal/conditions")}
-                  className="hover:text-primary transition-colors"
+                  className="inline-flex items-center hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
                   {t.legal.conditions.title}
                 </Link>

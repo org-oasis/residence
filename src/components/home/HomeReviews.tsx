@@ -34,13 +34,14 @@ interface ReviewCard {
  * starts to run; when the section comes near, Google's five-star reviews and
  * live rating replace it (lib/google-place), credited to their authors and to
  * Google Maps as Google's terms require. Hover and keyboard focus stop the
- * band, and under reduced motion it stays a row.
+ * band (the band itself takes focus), and under reduced motion it stays a row
+ * to scroll.
  */
 export default function HomeReviews() {
   const { t, language } = useLanguage();
   const r = t.landing.reviews;
   const looping = useSyncExternalStore(noSubscription, inBrowser, onServer);
-  const live = useGooglePlace();
+  const live = useGooglePlace(language);
   const section = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -141,7 +142,15 @@ export default function HomeReviews() {
         </div>
       </div>
 
-      <div className="reviews__viewport" data-loop={looping ? "" : undefined}>
+      <div
+        className="reviews__viewport"
+        data-loop={looping ? "" : undefined}
+        // A strip that scrolls sideways has to be reachable from the keyboard.
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
+        tabIndex={0}
+        role="group"
+        aria-labelledby="reviews-title"
+      >
         <div className="reviews__track" style={looping ? ({ "--n": cards.length * repeats } as CSSProperties) : undefined}>
           <ul className="reviews__list">{cards.map((review) => card(review, review.key))}</ul>
           {/* Copies that only close the loop: hidden from assistive technology and out of tab order. */}

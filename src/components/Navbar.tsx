@@ -96,8 +96,8 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
 
   return <header
     className={cn(
-      "fixed top-0 left-0 right-0 z-50 transition-[background-color,box-shadow,padding,transform,color] duration-300 ease-out",
-      scrolled || mobileMenuOpen ? "bg-background/85 backdrop-blur-lg py-3 shadow-sm" : "bg-transparent py-5",
+      "fixed inset-x-0 top-0 z-50 py-3 transition-[background-color,box-shadow,translate,color] duration-300 ease-out md:py-4",
+      scrolled || mobileMenuOpen ? "bg-background/85 backdrop-blur-lg shadow-sm" : "bg-transparent",
       onPhoto ? "text-shell" : "text-foreground",
       hidden && !mobileMenuOpen ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0",
     )}
@@ -142,7 +142,7 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
               variant="ghost"
               size="icon"
               onClick={() => setMobileMenuOpen((open) => !open)}
-              className="rounded-full"
+              className="size-11 rounded-full"
               aria-label={mobileMenuOpen ? menuAriaLabels[language].close : menuAriaLabels[language].open}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-navigation"
@@ -151,19 +151,17 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
             </Button>
           </div>
         </div>
-      </nav>
 
-      {/* Mobile Menu */}
-      <div id="mobile-navigation" hidden={!mobileMenuOpen}
-        className="absolute top-full left-0 right-0 z-40 bg-card shadow-lg border-t border-border md:hidden"
-        dir={language === "ar" ? "rtl" : "ltr"}>
-        <div className="container py-4">
-          <ul className="space-y-4">
+        {/* Phone menu: in the same landmark as the bar, and scrolling on its
+            own when a short (landscape) screen cannot hold every link. */}
+        <div id="mobile-navigation" hidden={!mobileMenuOpen}
+          className="absolute inset-x-0 top-full z-40 max-h-[calc(100svh-4.5rem)] overflow-y-auto overscroll-contain border-t border-border bg-card text-card-foreground shadow-lg md:hidden">
+          <ul className="container space-y-2 py-4">
             {navLinks.map(link => (
               <li key={link.name}>
                 <Link viewTransition
                   to={link.path}
-                  className="block text-lg font-medium transition-colors hover:text-oasis-teal py-2"
+                  className="block py-2 text-lg font-medium transition-colors hover:text-primary"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {link.name}
@@ -172,6 +170,6 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
             ))}
           </ul>
         </div>
-      </div>
+      </nav>
     </header>;
 }

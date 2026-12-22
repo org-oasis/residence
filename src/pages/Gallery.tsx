@@ -4,12 +4,12 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { allApartments, galleryImages } from "@/data/appData";
+import { allApartments, galleryImages, type GalleryPhoto } from "@/data/appData";
 import PageHero from "@/components/kit/PageHero";
 import DeferredImageViewer from "@/components/kit/DeferredImageViewer";
 import ResponsivePhoto from "@/components/kit/ResponsivePhoto";
 import { fill, formatNumber } from "@/components/home/format";
-import { useGalleryFilters, type GalleryImage } from "@/hooks/useGalleryFilters";
+import { useGalleryFilters, type GalleryCategory } from "@/hooks/useGalleryFilters";
 import { nameOf } from "@/components/kit/apartment";
 import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
@@ -34,7 +34,7 @@ export const meta: MetaFunction = ({ params }) => {
   });
 };
 
-const CATEGORIES = ["all", "exterior", "apartments", "proximity"] as const;
+const CATEGORIES: readonly GalleryCategory[] = ["all", "apartments", "proximity"];
 /** Jeanne d'Arc beach at sunset, as the gallery files it. */
 const HERO_PHOTO = "/assets/COMMON/02-background.avif";
 
@@ -45,26 +45,22 @@ export default function Gallery() {
     useGalleryFilters();
   const [lightbox, setLightbox] = useState<{ index: number; opener: HTMLButtonElement } | null>(null);
 
-  // Apartment photographs carry no alt text in the data: name them after
-  // their apartment and their place in the list, so every button says what it opens.
-  const labelOf = (image: GalleryImage, index: number): string => {
-    if (image.alt) return image.alt;
-    const photo = fill(t.kit.detail.photo, {
+  /** What the photograph shows, after its apartment's name when it has one. */
+  const captionOf = (image: GalleryPhoto): string => {
+    const subject = t.gallery.subjects[image.subject];
+    const apartment = allApartments.find((a) => a.id === image.apartment);
+    return apartment ? `${nameOf(t, apartment)}, ${subject}` : subject;
+  };
+
+  // Several photographs share a caption: their place in the list tells them
+  // apart, so every button says what it opens.
+  const labelOf = (image: GalleryPhoto, index: number): string =>
+    `${captionOf(image)}, ${fill(t.kit.detail.photo, {
       i: formatNumber(language, index + 1),
       n: formatNumber(language, filteredImages.length),
-    });
-    const apartment = "apartment" in image ? allApartments.find((a) => a.id === image.apartment) : undefined;
-    return apartment ? `${nameOf(t, apartment)}, ${photo}` : photo;
-  };
+    })}`;
 
-  const categoryLabel = (key: string): string => {
-    if (key === "all") return t.gallery.filters.all;
-    if (key === "exterior") return t.gallery.filters.exterior;
-    if (key === "apartments") return t.gallery.filters.apartments;
-    return t.gallery.filters.proximity;
-  };
-
-  const selectCategory = (category: string) => {
+  const selectCategory = (category: GalleryCategory) => {
     setLightbox(null);
     setCategory(category);
   };
@@ -101,31 +97,31 @@ export default function Gallery() {
                   onClick={() => selectCategory(category)}
                   aria-pressed={activeCategory === category}
                   className={cn(
-                    "px-6 py-2 rounded-full transition-all border",
+                    "min-h-11 px-6 rounded-full transition-colors border",
                     activeCategory === category
                       ? "bg-primary text-primary-foreground shadow-lg border-primary"
                       : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
                   )}
                 >
-                  {categoryLabel(category)}
+                  {t.gallery.filters[category]}
                 </button>
               ))}
             </div>
 
             {activeCategory === "apartments" && (
-              <div className="flex flex-wrap justify-center gap-2 mb-8 animate-fade-in">
+              <div className="flex flex-wrap justify-center gap-2 mb-8">
                 <button
                   type="button"
                   onClick={() => selectApartment("all")}
                   aria-pressed={activeApartment === null || activeApartment === "all"}
                   className={cn(
-                    "px-4 py-2 rounded-full transition-all text-sm border",
+                    "min-h-11 px-4 rounded-full transition-colors text-sm border",
                     activeApartment === null || activeApartment === "all"
                       ? "bg-primary text-primary-foreground shadow-lg border-primary"
                       : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
                   )}
                 >
-                  {t.gallery.filters.allApartments || "All Apartments"}
+                  {t.gallery.filters.allApartments}
                 </button>
                 {allApartments.map((apartment) => (
                   <button
@@ -134,7 +130,7 @@ export default function Gallery() {
                     onClick={() => selectApartment(apartment.id)}
                     aria-pressed={activeApartment === apartment.id}
                     className={cn(
-                      "px-4 py-2 rounded-full transition-all text-sm border",
+                      "min-h-11 px-4 rounded-full transition-colors text-sm border",
                       activeApartment === apartment.id
                         ? "bg-primary text-primary-foreground shadow-lg border-primary"
                         : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
@@ -167,7 +163,7 @@ export default function Gallery() {
                       aria-hidden="true"
                       className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 flex items-end p-4"
                     >
-                      <p className="text-white">{image.alt}</p>
+                      <p className="text-white">{captionOf(image)}</p>
                     </div>
                   </button>
                 </li>

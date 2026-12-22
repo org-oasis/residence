@@ -50,7 +50,9 @@
   text-decoration: none;
 }
 .btn svg { width: 1.15rem; height: 1.15rem; flex: none; }
-.btn:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 3px; }
+:root { --focus: var(--color-palm); }
+:where(.hero, .phero, .pdp-hero, .band-palm, .close-band, .tide, .chapters) { --focus: var(--color-sun); }
+.btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .btn--sun { background: var(--color-sun); color: var(--color-palm); }
 .btn--sun:hover { background: color-mix(in oklab, var(--color-sun) 82%, white); }
 .btn--glass { color: var(--color-shell); border-color: color-mix(in oklab, var(--color-shell) 55%, transparent); background: color-mix(in oklab, var(--color-shell) 8%, transparent); backdrop-filter: blur(6px); }
@@ -398,7 +400,7 @@ a.review__name:hover { text-decoration-color: currentColor; }
 .where__fact { display: flex; gap: 0.75rem; align-items: flex-start; }
 .where__fact svg { width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; color: hsl(var(--primary)); flex: none; }
 .where__fact address { font-style: normal; }
-/* The twelve beaches, on a palm panel: the sun sinks into the sea and the
+/* The coast in figures, on a palm panel: the sun sinks into the sea and the
    waves slide as the page scrolls past, and rest otherwise. */
 .tide {
   position: relative;
@@ -471,7 +473,6 @@ a.review__name:hover { text-decoration-color: currentColor; }
 .close-band .h-section { color: var(--color-shell); max-width: 20ch; }
 .close-band__lead { margin-top: 1.25rem; max-width: 38rem; font-size: 1.125rem; line-height: 1.6; color: color-mix(in oklab, var(--color-shell) 84%, transparent); }
 .close-band__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
-.close-band__phone { color: var(--color-shell); }
 @media (max-width: 40rem) { .close-band__actions .btn { flex: 1 1 100%; } }
 
 /* ---------- Reviews on a running band ----------
@@ -484,9 +485,11 @@ a.review__name:hover { text-decoration-color: currentColor; }
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-padding-inline: 1rem;
-  scrollbar-width: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-lagoon) transparent;
 }
-.reviews__viewport::-webkit-scrollbar { display: none; }
+/* Inside the edge: the running band fades its sides with a mask that would hide an outer ring. */
+.reviews__viewport:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
 .reviews__track { display: flex; width: max-content; padding-inline: 1rem; }
 .reviews__list { display: flex; margin: 0; padding: 0; list-style: none; }
 .reviews__list .review {
@@ -527,9 +530,11 @@ a.review__name:hover { text-decoration-color: currentColor; }
     overflow: hidden;
     mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   }
-  .reviews__viewport[data-loop] .reviews__track { padding-inline: 0; animation: reviews-run calc(var(--n) * 7s) linear infinite; }
+  .reviews__viewport[data-loop] .reviews__track { padding-inline: 0; animation: reviews-run calc(var(--n) * 7s) linear infinite paused; }
   [dir="rtl"] .reviews__viewport[data-loop] .reviews__track { animation-name: reviews-run-rtl; }
-  .reviews__viewport[data-loop]:is(:hover, :focus-within) .reviews__track { animation-play-state: paused; }
+  /* Runs while the section is on screen, and stops under a pointer or the keyboard. */
+  .reviews[data-live] .reviews__viewport[data-loop] .reviews__track { animation-play-state: running; }
+  .reviews[data-live] .reviews__viewport[data-loop]:is(:hover, :focus-visible, :focus-within) .reviews__track { animation-play-state: paused; }
 }
 @keyframes reviews-run { to { transform: translateX(-50%); } }
 @keyframes reviews-run-rtl { to { transform: translateX(50%); } }

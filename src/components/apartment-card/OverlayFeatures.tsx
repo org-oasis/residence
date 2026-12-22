@@ -1,5 +1,5 @@
 import type { ReactElement } from "react";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { TooltipButton } from "@/components/ui/tooltip";
 import {
   Balcony,
   Blinds,
@@ -58,16 +58,14 @@ export default function OverlayFeatures({ features }: Props) {
       {groups.map((group, i) => {
         const label = group.labels.join(" · ");
         return (
-          <Tooltip key={i}>
-            <TooltipTrigger
-              type="button"
-              className="inline-flex items-center justify-center h-12 w-12 rounded-full bg-black/35 text-white backdrop-blur-sm border border-white/25 cursor-help shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
-              aria-label={label}
-            >
-              <group.Icon className="h-6 w-6" aria-hidden="true" />
-            </TooltipTrigger>
-            <TooltipContent className="text-xs">{label}</TooltipContent>
-          </Tooltip>
+          <TooltipButton
+            key={i}
+            content={label}
+            className="inline-flex items-center justify-center h-12 w-12 rounded-full bg-black/35 text-white backdrop-blur-sm border border-white/25 cursor-help shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+            aria-label={label}
+          >
+            <group.Icon className="h-6 w-6" aria-hidden="true" />
+          </TooltipButton>
         );
       })}
     </div>

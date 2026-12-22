@@ -9,7 +9,7 @@ import { useApartmentFilters } from "@/hooks/useApartmentFilters";
 import { useCatalogMotion } from "@/hooks/useCatalogMotion";
 import { allApartments, PRICE_EUR_MIN, PRICE_EUR_MAX, PRICE_DZD_MIN, COMMON_FEATURES } from "@/data/appData";
 import { getFeatureIcon } from "@/lib/iconUtils";
-import { ArrowRight, ChevronDown, Filter, Parking } from "@/components/icons";
+import { ChevronDown, Filter, Parking } from "@/components/icons";
 import CompareTable from "@/components/kit/CompareTable";
 import Ticker from "@/components/kit/Ticker";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
@@ -86,7 +86,7 @@ export default function Apartments() {
               </a>
               <a className="btn btn--glass press" href="#compare">
                 {copy.compare}
-                <ArrowRight aria-hidden="true" />
+                <ChevronDown aria-hidden="true" />
               </a>
             </>
           }

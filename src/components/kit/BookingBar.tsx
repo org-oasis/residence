@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router";
-import { ChevronLeft, ChevronRight, Shield, Star, Whatsapp } from "@/components/icons";
+import { ChevronLeft, ChevronRight, Shield, Star } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { nameOf, thumbOf } from "./apartment";
-import { whatsappHref } from "./whatsapp";
+import BookingCta from "./BookingCta";
+import { whatsappHref } from "./contact-links";
 import { useGoogleRating } from "@/lib/google-place";
 
 /** The bar rises once the reader is this far down the first screen. */
@@ -67,17 +68,7 @@ export default function BookingBar() {
           {t.kit.bar.lines[0]}
         </p>
 
-        <a className="btn-split bbar__cta" href={href} target="_blank" rel="noopener noreferrer">
-          <span className="btn-split__do">
-            <Whatsapp aria-hidden="true" />
-            <span className="lbl-long">{t.kit.bar.bookOn}</span>
-            <span className="lbl-short">{t.kit.bar.book}</span>
-          </span>
-          <span className="btn-split__price">
-            <small>{t.kit.bar.from}</small>
-            {priceText} <small>{t.kit.bar.perNight}</small>
-          </span>
-        </a>
+        <BookingCta className="bbar__cta" href={href} price={priceText} />
       </div>
     </aside>
   );

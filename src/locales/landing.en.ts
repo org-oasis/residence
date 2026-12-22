@@ -72,7 +72,6 @@ export const landingEn = {
   reviews: {
     title: "In our guests’ words",
     rating: "{rating} out of 5 on Google",
-    readAll: "Read the reviews on Google",
     translated: "Translated from French",
     googleTranslated: "Translated by Google",
     source: "Reviews from",

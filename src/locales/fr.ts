@@ -9,16 +9,16 @@ export const fr = {
   beaches: beachesFr,
   seo: {
     home: {
-      title: "Location appartement Filfila Skikda, 700 m de la mer | Résidence Oasis",
-      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, à 10 min à pied de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
+      title: "Location appartement Filfila, Skikda | Résidence Oasis",
+      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, à 700 m de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
     },
     apartments: {
       title: "Appartements & studios meublés en bord de mer | Résidence Oasis",
       description: `Découvrez nos studios, F2 et F3 modernes à Skikda. Filtres par type, étage et prix. À partir de ${PRICE_EUR_MIN} € par nuit.`
     },
     gallery: {
-      title: "Galerie photos de la résidence et des appartements | Résidence Oasis",
-      description: "Explorez en images la Résidence Oasis : extérieurs, appartements meublés et plages à proximité de Skikda."
+      title: "Galerie photos des appartements | Résidence Oasis",
+      description: "Explorez en images la Résidence Oasis : appartements meublés, terrasse, jacuzzi et plages à proximité de Skikda."
     },
     contact: {
       title: "Contact, accès et FAQ | Résidence Oasis Skikda",
@@ -61,7 +61,8 @@ export const fr = {
     }
   },
   a11y: {
-    skipToContent: "Aller au contenu principal"
+    skipToContent: "Aller au contenu principal",
+    close: "Fermer",
   },
   nav: {
     home: "Accueil",
@@ -119,7 +120,6 @@ export const fr = {
     readingTime: "de lecture"
   },
   apartmentNumber: {
-    prefix: "Appartement",
     numero: "N°",
     appartement: "Appartement",
     "1": "Appartement N°1",
@@ -131,56 +131,16 @@ export const fr = {
     "7": "Appartement N°7"
   },
   hero: {
-    subtitle: "VOTRE APPARTEMENT À FILFILA, SKIKDA",
-    title: "À 700m de la mer",
-    description: "Entre Rusica Park 4★ et Royal Tulip 5★, la moderne Résidence Oasis propose plusieurs appartements disponibles (Studio, F2, F3), située au quartier Jeanne d'Arc à Skikda : secteur résidentiel calme et sécurisé.",
-    exploreGallery: "Regarder la Galerie",
-    exploreApartments: "Explorer les Appartements",
-    scrollDown: "Défiler Vers le Bas",
-    imageAlt: "Vue de la côte méditerranéenne depuis la Résidence Oasis à Filfila, Skikda",
-    trustLine: "Réservation rapide · Solde à l'arrivée · Aucune caution",
-    welcomeImage1Alt: "Vue sur la mer depuis la résidence",
-    welcomeImage2Alt: "Plage Jeanne D'Arc à proximité",
-    welcomeImage3Alt: "Littoral algérien de Skikda",
-    reviews: {
-      basedOn: "Basé sur {count} avis",
-      viewOnGoogle: "Voir sur Google",
-    },
     features: {
-      ownerAvailable: "Propriétaire disponible",
-      beachByCar: "Plage à 2 min",
-      wifiFibre: "Wi-Fi fibre optique",
-      airConditioning: "Climatisation",
       freeParking: "Parking gratuit",
-      whatsappDirect: "WhatsApp",
       callDirect: "Appeler",
-    },
-    trustItems: {
-      fastBooking: "Réservation rapide",
-      payOnArrival: "Solde à l'arrivée",
-      noDeposit: "Aucune caution",
     },
   },
   footer: {
     description: "Appartements modernes équipés proches des plages, offrant le parfait mélange de confort et d'élégance pour des vacances de rêve.",
     quickLinks: "Liens Rapides",
     contact: "Contact",
-    yourEmail: "Votre adresse e-mail",
     allRights: "Tous droits réservés."
-  },
-  testimonials: {
-    title: "Ce Que Disent Nos Clients",
-    description: "Découvrez pourquoi nos clients reviennent toujours à la Résidence Oasis pour leurs escapades en bord de mer.",
-    testimonial1: {
-      name: "Zakaria",
-      location: "Saint-Priest, France",
-      content: "Parfait tout l'appartement nickel, l'hôte très sympa merci"
-    },
-    testimonial2: {
-      name: "Ranya",
-      location: "Monaco, France",
-      content: "Le logement était impeccable, très propre et conforme à la description ainsi qu'aux photos. On s'y sent tout de suite bien. L'hôtel est très agréable, bien situé et parfaitement entretenu. Merci pour ce super séjour !"
-    }
   },
   notFound: {
     title: "Page Non Trouvée",
@@ -188,23 +148,7 @@ export const fr = {
     returnHome: "Retour à l'Accueil"
   },
   home: {
-    welcome: {
-      subtitle: "Bienvenue à la Résidence Oasis",
-      title: "Hébergements modernes proches des plages de Skikda",
-      description1: "Située sur la côte méditerranéenne de Filfila, à 20 km de Skikda et 100 km de Constantine, la Résidence Oasis regroupe des appartements modernes pour familles, couples et groupes d'amis. Climatisation neuve, parking de rue, plage à 700 mètres.",
-      description2: "Studio, F2, F2 avec jacuzzi privatif ou F3 avec terrasse : nos sept logements accueillent de 2 à 8 personnes. Résidence récente au ménage soigné, propriétaire disponible et à l'écoute. Climatisation neuve, Wi-Fi fibre 240 Mbps, cuisine entièrement équipée, lave-vaisselle. Réservation directe par WhatsApp, acompte CCP d'une nuit, solde en DA ou € à l'arrivée.",
-      learnMore: "En Savoir Plus"
-    },
-    featuredApartments: {
-      subtitle: "Nos Hébergements",
-      title: "★ Top Appartements ★",
-      description: "Du studio cosy au F3 familial avec terrasse, découvrez les logements les plus demandés de Filfila. Réservation rapide par WhatsApp, acompte CCP d'une nuit, solde à l'arrivée.",
-      viewAll: "Voir Tous les Appartements"
-    },
     amenities: {
-      subtitle: "Services de la Résidence",
-      title: "Tout ce qui compte sur place",
-      description: "Mer à 700 mètres, parking de rue, Wi-Fi fibre 240 Mbps : votre séjour à Filfila est équipé pour la famille comme pour le télétravail.",
       features: {
         beachfront: {
           title: "Emplacement proche de la Mer",
@@ -235,15 +179,7 @@ export const fr = {
   },
   apartments: {
     title: "Nos appartements",
-    or: "ou",
-    subtitle: "Découvrez notre sélection d'hébergements qui répondent à toutes les préférences",
-    conditionsText: "Conditions d'utilisation",
-    conditions: ["Interdiction de fumer à l'intérieur", "Animaux de compagnie interdits", "Pas d'événements ou de fêtes", "Pas de bruit entre 22h et 7h", "Respect du règlement intérieur", "Présentation du livret de famille (couples)"],
-    pricing: "Prix",
-    pricingPerNight: "Prix par nuit",
     seasonalPricing: "Tarifs Saisonniers",
-    priceFrom: "À partir de",
-    currentPeriod: "En ce moment",
     weeklyDiscount: "−10 % dès 7 nuits",
     seasons: {
       base: "Reste de l'année",
@@ -257,15 +193,9 @@ export const fr = {
     filters: {
       guests: "Invités",
       size: "Taille",
-      anyGuests: "Tout nombre d'invités",
-      onePlus: "1+ invités",
-      twoPlus: "2+ invités",
-      threePlus: "3+ invités",
-      fourPlus: "4+ invités",
       floor: "Étage",
       allFloors: "Tous les étages",
       priceRange: "Gamme de Prix",
-      showing: "Affichage",
       of: "de",
       accommodations: "hébergements",
       resetFilters: "Réinitialiser les Filtres",
@@ -273,22 +203,18 @@ export const fr = {
       hideFilters: "Masquer les Filtres",
       noMatch: "Aucun appartement ne correspond à vos filtres",
       adjustFilters: "Essayez d'ajuster vos critères de filtre pour voir plus d'options.",
-      viewDetails: "Détails",
       features: "caractéristiques",
       more: "plus",
-      allTypes: "Tous les types",
       minCapacity: "Capacité minimum",
       allCapacities: "Toute capacité"
     },
     commonFeaturesTitle: "Tous nos logements contiennent",
     availability: "Disponibilités",
-    available: "Disponible",
     unavailable: "Indisponible",
     loadingCalendar: "Chargement du calendrier",
     showCalendar: "Afficher les disponibilités",
     calendarLoadError: "Contactez-nous pour connaître les disponibilités.",
     loadingData: "Chargement des disponibilité...",
-    saving: "Enregistrement...",
     calendar: {
       manageCalendar: "Gérer le calendrier",
       email: "Adresse e-mail",
@@ -297,9 +223,11 @@ export const fr = {
       signIn: "Se connecter",
       signOut: "Se déconnecter",
       codeSent: "Si cette adresse est autorisée, consultez vos e-mails pour obtenir un code de connexion.",
+      codeNotSent: "Envoi du code impossible pour le moment. Réessayez plus tard.",
       signInFailed: "Connexion impossible. Vérifiez le code et réessayez.",
       signOutFailed: "Impossible de se déconnecter. Réessayez.",
       accessDenied: "Ce compte ne peut pas gérer le calendrier.",
+      accessCheckFailed: "Impossible de vérifier vos droits pour le moment. Vérifiez la connexion et réessayez.",
       saveFailed: "Impossible d’enregistrer cette réservation. Actualisez les disponibilités et réessayez.",
       deleteFailed: "Impossible de supprimer cette réservation. Actualisez les disponibilités et réessayez.",
       retry: "Réessayer",
@@ -319,19 +247,7 @@ export const fr = {
       selectedCount: "{n} date(s) sélectionnée(s)",
     },
     bookOnAirbnb: "Réserver sur Airbnb",
-    bookOnWhatsapp: "Réserver sur WhatsApp",
-    bookNow: "Réserver maintenant",
-    seeAlsoOnAirbnb: "Voir aussi sur Airbnb ↗",
     perPerson: "par personne",
-    trust: {
-      noDeposit: "Réservation directe",
-      noSecurity: "Sans caution",
-      payOnArrival: "Paiement à l'arrivée",
-      fastResponse: "Réponse rapide",
-      gatedResidence: "Climatisation",
-      freeParking: "Parking",
-      fastWifi: "Wi-Fi",
-    },
     bookingSteps: {
       title: "Réservez en 4 étapes",
       step1Title: "WhatsApp",
@@ -361,7 +277,6 @@ export const fr = {
     capacityPolicy: {
       note: "Capacité recommandée · +2 personnes acceptées moyennant 1 000 DA / 5 € par personne et par nuit.",
       tooltip: "+2 personnes possibles · 1 000 DA / 5 € par personne et par nuit",
-      ariaLabel: "Politique de capacité",
     },
   },
   gallery: {
@@ -369,42 +284,34 @@ export const fr = {
     subtitle: "Explorez notre résidence proche de la mer à travers des images captivantes",
     filters: {
       all: "Tout",
-      exterior: "Extérieur",
       apartments: "Appartements",
       proximity: "À proximité",
       allApartments: "Tous les Appartements",
-    }
-  },
-  booking: {
-    summary: {
-      night: "nuit",
-      nights: "nuits",
-    }
+    },
+    subjects: {
+      living: "Séjour",
+      kitchen: "Cuisine",
+      bedroom: "Chambre",
+      bathroom: "Salle de bain",
+      toilet: "Toilettes",
+      jacuzzi: "Jacuzzi",
+      terrace: "Terrasse",
+      rusicaPark: "Rusica Park",
+      aquapark: "Rusica Park, le parc aquatique",
+      jeanneDarc: "Plage Jeanne d'Arc",
+    },
   },
   contact: {
     title: "Nous Contacter",
     subtitle: "Nous sommes là pour rendre votre séjour inoubliable",
     address: "Adresse",
     phone: "Téléphone",
-    email: "E-mail",
     receptionHours: "Heures de Réception",
     receptionDays: "Lundi - Dimanche",
     checkInTime: "Arrivée : Après 14h00",
     checkOutTime: "Départ : Avant 12h00 (midi)",
-    sendMessage: "Envoyez-nous un Message",
-    fullName: "Nom Complet",
-    phoneNumber: "Numéro de Téléphone",
-    subject: "Sujet",
-    message: "Message",
-    howCanWeHelp: "Comment pouvons-nous vous aider ?",
-    send: "Envoyer le Message",
-    messageSent: "Message Envoyé !",
-    subjectHelp: "Sujet de votre demande",
-    thankYou: "Merci de nous avoir contactés. Nous répondrons à votre message dès que possible.",
     faq: "Questions Fréquemment Posées",
     faqSubtitle: "Trouvez des réponses rapides aux questions couramment posées sur nos hébergements et services.",
-    whatsapp: "WhatsApp",
-    telegram: "Telegram",
     messagePrefix: "Salem alaykoum / Bonjour, je suis intéressé par l'appartement",
     questions: {
       checkInOut: {
@@ -534,7 +441,7 @@ export const fr = {
     confidentialite: {
       title: "Politique de confidentialité",
       subtitle: "Données collectées, finalités, conservation et droits.",
-      lastUpdated: "10 mai 2026",
+      lastUpdated: "22 décembre 2026",
       sections: [
         {
           heading: "Données collectées",
@@ -546,7 +453,7 @@ export const fr = {
         },
         {
           heading: "Cookies et traceurs",
-          body: "Le site n'utilise aucun cookie tiers (pas de Google Analytics, Meta Pixel, ou outil de tracking). Le seul stockage local est la préférence de langue (français/anglais/arabe), conservée dans le localStorage du navigateur."
+          body: "Le site ne pose aucun cookie publicitaire et n'utilise aucun outil de mesure d'audience (ni Google Analytics, ni Meta Pixel). La langue que vous choisissez est conservée dans le localStorage de votre navigateur. La carte de la page Contact et les avis affichés sur l'accueil viennent de Google : quand ils se chargent, votre navigateur contacte Google, qui reçoit votre adresse IP et peut déposer ses propres cookies. Le calendrier de disponibilités est lu chez notre hébergeur de données, Supabase."
         },
         {
           heading: "Durée de conservation",
@@ -601,7 +508,6 @@ export const fr = {
     "F3": "F3"
   },
   labels: {
-    type: "Type",
-    description: "Description"
+    type: "Type"
   }
 };

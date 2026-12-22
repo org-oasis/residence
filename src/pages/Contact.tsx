@@ -5,7 +5,7 @@ import type { ComponentType, ReactNode } from "react";
 import { type IconProps, MapPin, Phone, Clock, Whatsapp, Telegram } from "@/components/icons";
 import PageHero from "@/components/kit/PageHero";
 import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
-import { whatsappHref } from "@/components/kit/whatsapp";
+import { phoneHref, whatsappHref } from "@/components/kit/contact-links";
 import FaqList from "@/components/kit/FaqList";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { contactInfo, googleMapsUrl } from "@/data/appData";
@@ -55,7 +55,6 @@ interface Channel {
 
 export default function Contact() {
   const { t } = useLanguage();
-  const phoneHref = `tel:${contactInfo.phone.primary.replace(/[^+\d]/g, "")}`;
   const linkClass = "text-muted-foreground transition-colors hover:text-[var(--color-palm)]";
 
   const channels: Channel[] = [
@@ -76,7 +75,7 @@ export default function Contact() {
       deco: "dots",
       title: t.contact.phone,
       lines: (
-        <a href={phoneHref} className={linkClass} dir="ltr">
+        <a href={phoneHref()} className={linkClass} dir="ltr">
           {contactInfo.phone.primary}
         </a>
       ),
@@ -145,7 +144,7 @@ export default function Contact() {
                 <Telegram className="h-5 w-5" aria-hidden="true" />
                 Telegram
               </a>
-              <a className="btn btn--glass press" href={phoneHref}>
+              <a className="btn btn--glass press" href={phoneHref()}>
                 <Phone className="h-5 w-5" aria-hidden="true" />
                 {t.hero.features.callDirect}
               </a>

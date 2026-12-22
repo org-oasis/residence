@@ -7,7 +7,7 @@ import GuideRail from "@/components/kit/GuideRail";
 import IconBadge from "@/components/kit/IconBadge";
 import BookingClose from "@/components/home/BookingClose";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
-import { ArrowRight, Car, Waves as WavesIcon } from "@/components/icons";
+import { ArrowRight, Car, ChevronDown, Waves as WavesIcon } from "@/components/icons";
 import { fill, formatNumber } from "@/components/home/format";
 import BeachCard from "@/components/beaches/BeachCard";
 import ResortCard from "@/components/beaches/ResortCard";
@@ -87,7 +87,7 @@ export default function Attractions() {
           actions={
             <a href="#coast-title" className="btn btn--sun press">
               {b.toCoast}
-              <ArrowRight aria-hidden="true" />
+              <ChevronDown aria-hidden="true" />
             </a>
           }
         />

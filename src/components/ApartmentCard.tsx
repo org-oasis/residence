@@ -3,7 +3,7 @@ import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { useLocalizedHref } from "@/lib/i18n";
 import { COMMON_FEATURES } from "@/data/appData";
 import { Button } from "@/components/ui/button";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { TooltipButton } from "@/components/ui/tooltip";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
@@ -94,18 +94,11 @@ export default function ApartmentCard({
 
       <div className="catalog-card__body">
         <div className="catalog-card__meta">
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <button type="button">
-                <Users aria-hidden="true" />
-                <span>{fill(t.kit.detail.guests, { n: formatNumber(language, apartment.capacity) })}</span>
-                <Info aria-hidden="true" className="catalog-card__info" />
-              </button>
-            </TooltipTrigger>
-            <TooltipContent className="max-w-[240px] text-xs leading-snug">
-              {t.apartments.capacityPolicy.tooltip}
-            </TooltipContent>
-          </Tooltip>
+          <TooltipButton content={t.apartments.capacityPolicy.tooltip} contentClassName="max-w-[240px] leading-snug">
+            <Users aria-hidden="true" />
+            <span>{fill(t.kit.detail.guests, { n: formatNumber(language, apartment.capacity) })}</span>
+            <Info aria-hidden="true" className="catalog-card__info" />
+          </TooltipButton>
           <span>
             <Expand aria-hidden="true" />
             {fill(t.landing.board.size, { n: formatNumber(language, apartment.size) })}
@@ -139,6 +132,7 @@ export default function ApartmentCard({
           <DialogContent
             className="max-h-[90svh] w-[calc(100vw-1rem)] max-w-[420px] overflow-y-auto p-0 sm:w-fit sm:max-w-[95vw]"
             aria-describedby={undefined}
+            closeLabel={t.a11y.close}
           >
             <DialogHeader className="px-12 py-3">
               <DialogTitle className="text-center">{t.apartments.availability}</DialogTitle>

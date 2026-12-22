@@ -3,40 +3,56 @@ import * as TooltipPrimitive from "@radix-ui/react-tooltip"
 
 import { cn } from "@/lib/utils"
 
-const TooltipProvider = TooltipPrimitive.Provider
+interface TooltipButtonProps extends Omit<React.ComponentPropsWithoutRef<"button">, "content" | "type"> {
+  /** The words the button reveals. */
+  content: React.ReactNode
+  contentClassName?: string
+}
 
 /**
- * Self-providing tooltip. Radix needs a Provider ancestor, and mounting one at
- * the app root pulled the 17 KB tooltip bundle into all 232 pages — including
- * the 186 blog pages, which render no tooltip at all. Providing here keeps the
- * cost in the chunks that actually use it. The only thing lost is delay
- * skipping between neighbouring tooltips, which no screen here depends on.
+ * A button that explains itself on hover, on keyboard focus and on tap. Radix
+ * leaves touch out of its tooltips, so a phone would never show the words: here
+ * a click toggles them.
+ *
+ * It brings its own provider. Mounting one at the app root pulled the tooltip
+ * code into every page, including the blog, which shows no tooltip at all.
  */
-const Tooltip = ({
-  children,
-  ...props
-}: React.ComponentPropsWithoutRef<typeof TooltipPrimitive.Root>) => (
-  <TooltipPrimitive.Provider>
-    <TooltipPrimitive.Root {...props}>{children}</TooltipPrimitive.Root>
-  </TooltipPrimitive.Provider>
-)
+export function TooltipButton({ content, contentClassName, children, onClick, onPointerDown, ...button }: TooltipButtonProps) {
+  const [open, setOpen] = React.useState(false)
+  // Read when the press starts: focus and Radix both change `open` before the click.
+  const wasOpen = React.useRef(false)
 
-const TooltipTrigger = TooltipPrimitive.Trigger
-
-const TooltipContent = React.forwardRef<
-  React.ElementRef<typeof TooltipPrimitive.Content>,
-  React.ComponentPropsWithoutRef<typeof TooltipPrimitive.Content>
->(({ className, sideOffset = 4, ...props }, ref) => (
-  <TooltipPrimitive.Content
-    ref={ref}
-    sideOffset={sideOffset}
-    className={cn(
-      "z-50 overflow-hidden rounded-md border bg-popover px-3 py-1.5 text-sm text-popover-foreground shadow-md animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2",
-      className
-    )}
-    {...props}
-  />
-))
-TooltipContent.displayName = TooltipPrimitive.Content.displayName
-
-export { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider }
+  return (
+    <TooltipPrimitive.Provider>
+      <TooltipPrimitive.Root open={open} onOpenChange={setOpen}>
+        <TooltipPrimitive.Trigger
+          type="button"
+          onPointerDown={(event) => {
+            wasOpen.current = open
+            onPointerDown?.(event)
+          }}
+          onClick={(event) => {
+            onClick?.(event)
+            // Radix closes its tooltip on click: this button decides instead.
+            event.preventDefault()
+            const isKeyboard = event.detail === 0
+            setOpen(isKeyboard ? !open : !wasOpen.current)
+          }}
+          {...button}
+        >
+          {children}
+        </TooltipPrimitive.Trigger>
+        <TooltipPrimitive.Content
+          sideOffset={4}
+          collisionPadding={8}
+          className={cn(
+            "z-50 overflow-hidden rounded-md border bg-popover px-3 py-1.5 text-xs text-popover-foreground shadow-md animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95",
+            contentClassName
+          )}
+        >
+          {content}
+        </TooltipPrimitive.Content>
+      </TooltipPrimitive.Root>
+    </TooltipPrimitive.Provider>
+  )
+}

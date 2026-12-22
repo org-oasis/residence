@@ -70,7 +70,7 @@ export default function Legal() {
 
         <section className="kit-section">
           <div className="container max-w-3xl">
-            <article className="prose prose-slate max-w-none">
+            <article>
               {block.sections.map((s, i) => (
                 <section key={i} className="mb-8 rv">
                   <h2 className="text-xl font-semibold mb-3">{s.heading}</h2>

@@ -18,7 +18,6 @@ export const kitFr: typeof kitEn = {
   },
   detail: {
     chipBeach: "700 m de la mer",
-    chipDirect: "Réservation directe",
     rating: "{rating} sur Google",
     guests: "Jusqu'à {n} personnes",
     size: "{n} m² rien que pour vous",
@@ -34,7 +33,6 @@ export const kitFr: typeof kitEn = {
     trustDeposit: "Une nuit d'acompte",
     trustArrival: "Le reste à l'arrivée",
     essentials: "L'essentiel",
-    beachEyebrow: "Filfila, à pied",
     beachTitle: "La plage est à dix minutes.",
     beachText: "Laissez la voiture où elle est. La plage Jeanne d’Arc est à 700 m de la porte, et les restaurants du front de mer se rejoignent à pied eux aussi.",
     beachStat: "700 m",
@@ -95,7 +93,6 @@ export const kitFr: typeof kitEn = {
     ],
   },
   count: {
-    apartments: "{n} appartements",
     photos: "{n} photos",
   },
 };

@@ -1,7 +1,6 @@
 import { Airbnb, Phone, Telegram, Whatsapp } from "@/components/icons";
+import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
 import { useLanguage } from "@/contexts/LanguageContext";
-
-const DEFAULT_PHONE = "213561472990";
 
 interface Props {
   apartmentId: string;
@@ -17,15 +16,13 @@ export default function ContactButtons({
   contactPhone,
 }: Props) {
   const { t } = useLanguage();
-  const phone = contactPhone || DEFAULT_PHONE;
-  const intent = encodeURIComponent(
-    `${t.contact.messagePrefix} "${apartmentName}" [N°${apartmentId}]`,
-  );
+  const prefix = t.contact.messagePrefix;
+  const subject = { name: apartmentName, id: apartmentId, phone: contactPhone };
 
   const links = [
-    { href: `https://wa.me/${phone}?text=${intent}`, Icon: Whatsapp, label: "WhatsApp" },
-    { href: `https://t.me/residence_oasis?text=${intent}`, Icon: Telegram, label: "Telegram" },
-    { href: `tel:+${phone}`, Icon: Phone, label: t.contact.phone },
+    { href: whatsappHref(prefix, subject), Icon: Whatsapp, label: "WhatsApp" },
+    { href: telegramHref(prefix, subject), Icon: Telegram, label: "Telegram" },
+    { href: phoneHref(contactPhone), Icon: Phone, label: t.contact.phone },
   ];
   const channels = airbnbLink ? [...links, { href: airbnbLink, Icon: Airbnb, label: t.apartments.bookOnAirbnb }] : links;
 

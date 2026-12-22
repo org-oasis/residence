@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from "react";
 import { Link, useLocation } from "react-router";
 import { useLanguage } from "@/contexts/LanguageContext";
-import type { Lang } from "@/lib/i18n";
+import { rememberLanguage, type Lang } from "@/lib/i18n";
 
 interface Language {
   code: Lang;
@@ -38,6 +38,7 @@ export default function LanguageSelector() {
           hrefLang={lang.code}
           aria-label={`${lang.label} — ${lang.name}`}
           aria-current={language === lang.code ? "page" : undefined}
+          onClick={() => rememberLanguage(lang.code)}
         >
           {lang.label}
         </Link>

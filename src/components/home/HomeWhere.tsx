@@ -81,9 +81,9 @@ export default function HomeWhere() {
           </ul>
           <Link viewTransition to={loc("/attractions")} className="btn btn--sun press tide__link">
             {h.link}
-            <ArrowRight aria-hidden="true" />
+            <ArrowRight className="rtl:-scale-x-100" aria-hidden="true" />
           </Link>
-          <Waves className="tide__waves" mode="scroll" />
+          <Waves className="tide__waves" />
         </aside>
       </div>
     </section>

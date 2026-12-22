@@ -9,8 +9,8 @@ export const en = {
   beaches: beachesEn,
   seo: {
     home: {
-      title: "Apartments in Filfila, Skikda, 700 m from the Sea | Résidence Oasis",
-      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, a 10-minute walk from the beach. Fibre Wi-Fi, AC, parking. Book on WhatsApp from €${PRICE_EUR_MIN} a night.`
+      title: "Apartments in Filfila, Skikda, by the Sea | Résidence Oasis",
+      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 700 m from the beach. Fibre Wi-Fi, AC, parking. Book on WhatsApp from €${PRICE_EUR_MIN} a night.`
     },
     apartments: {
       title: "Beachfront Furnished Apartments & Studios | Oasis Residence",
@@ -18,7 +18,7 @@ export const en = {
     },
     gallery: {
       title: "Residence and Apartment Photo Gallery | Oasis Residence",
-      description: "Explore Oasis Residence in pictures: exteriors, furnished apartments and nearby beaches in Skikda."
+      description: "Explore Oasis Residence in pictures: furnished apartments, terrace, jacuzzi and the nearby beaches in Skikda."
     },
     contact: {
       title: "Contact, Directions and FAQ | Oasis Residence Skikda",
@@ -61,7 +61,8 @@ export const en = {
     }
   },
   a11y: {
-    skipToContent: "Skip to main content"
+    skipToContent: "Skip to main content",
+    close: "Close",
   },
   nav: {
     home: "Home",
@@ -119,7 +120,6 @@ export const en = {
     readingTime: "read"
   },
   apartmentNumber: {
-    prefix: "Apartment",
     numero: "N°",
     appartement: "Apartment",
     "1": "Apartment N°1",
@@ -131,56 +131,16 @@ export const en = {
     "7": "Apartment N°7"
   },
   hero: {
-    subtitle: "YOUR APARTMENT IN FILFILA, SKIKDA",
-    title: "700m from the sea",
-    description: "Between Rusica Park 4★ and Royal Tulip 5★, the modern Résidence Oasis offers several available apartments (Studio, F2, F3), located in the Jeanne d'Arc district of Skikda: a quiet and secure residential area.",
-    exploreGallery: "View Gallery",
-    exploreApartments: "Explore Apartments",
-    scrollDown: "Scroll Down",
-    imageAlt: "View of the Mediterranean coast from Oasis Residence in Filfila, Skikda",
-    trustLine: "Fast booking · Balance on arrival · No security hold",
-    welcomeImage1Alt: "Sea view from the residence",
-    welcomeImage2Alt: "Jeanne D'Arc beach nearby",
-    welcomeImage3Alt: "Algerian coastline of Skikda",
-    reviews: {
-      basedOn: "Based on {count} reviews",
-      viewOnGoogle: "View on Google",
-    },
     features: {
-      ownerAvailable: "Owner on call",
-      beachByCar: "Beach in 2 min",
-      wifiFibre: "Fibre optic Wi-Fi",
-      airConditioning: "Air conditioning",
       freeParking: "Free parking",
-      whatsappDirect: "WhatsApp",
       callDirect: "Call",
-    },
-    trustItems: {
-      fastBooking: "Fast booking",
-      payOnArrival: "Pay on arrival",
-      noDeposit: "No deposit",
     },
   },
   footer: {
     description: "Modern equipped apartments near the beaches, offering the perfect blend of comfort and elegance for dream vacations.",
     quickLinks: "Quick Links",
     contact: "Contact",
-    yourEmail: "Your email address",
     allRights: "All rights reserved."
-  },
-  testimonials: {
-    title: "What Our Clients Say",
-    description: "Discover why our clients always return to Oasis Residence for their seaside getaways.",
-    testimonial1: {
-      name: "Zakaria",
-      location: "Saint-Priest, France",
-      content: "Perfect, the apartment was spotless, the host was very nice, thank you"
-    },
-    testimonial2: {
-      name: "Ranya",
-      location: "Monaco, France",
-      content: "The accommodation was impeccable, very clean and in line with the description and photos. You feel at home right away. The hotel is very pleasant, well located and perfectly maintained. Thank you for this great stay!"
-    }
   },
   notFound: {
     title: "Page Not Found",
@@ -188,23 +148,7 @@ export const en = {
     returnHome: "Return Home"
   },
   home: {
-    welcome: {
-      subtitle: "Welcome to Oasis Residence",
-      title: "Modern Accommodations Near Skikda Beaches",
-      description1: "Located on the Mediterranean coast of Filfila, 20 km from Skikda and 100 km from Constantine, Oasis Residence brings together modern apartments for families, couples and groups of friends. New air conditioning, free street parking, beach at 700 metres.",
-      description2: "Studio, F2, F2 with private jacuzzi or F3 with terrace: our seven units host from 2 to 8 guests. A recent residence with meticulous housekeeping and a responsive, reachable owner. New air conditioning, 240 Mbps fibre Wi-Fi, fully fitted kitchen, dishwasher. Direct booking by WhatsApp, 1-night CCP deposit, balance in DA or € on arrival.",
-      learnMore: "Learn More"
-    },
-    featuredApartments: {
-      subtitle: "Our Accommodations",
-      title: "★ Top Apartments ★",
-      description: "From cosy studio to family F3 with terrace, discover the most requested units in Filfila. Fast WhatsApp booking, 1-night CCP deposit, balance on arrival.",
-      viewAll: "View All Apartments"
-    },
     amenities: {
-      subtitle: "Residence Services",
-      title: "Everything that matters on site",
-      description: "Sea at 700 metres, street parking, 240 Mbps fibre Wi-Fi: your stay in Filfila is equipped for family time as well as remote work.",
       features: {
         beachfront: {
           title: "Location Near the Sea",
@@ -235,15 +179,7 @@ export const en = {
   },
   apartments: {
     title: "Our apartments",
-    or: "or",
-    subtitle: "Discover our selection of accommodations that meet all preferences",
-    conditionsText: "Terms of Use",
-    conditions: ["No smoking indoors", "Pets not allowed", "No events or parties", "No noise between 10 PM and 7 AM", "Respect for internal regulations", "Presentation of family record book (couples)"],
-    pricing: "Pricing",
-    pricingPerNight: "Rate per night",
     seasonalPricing: "Seasonal Pricing",
-    priceFrom: "From",
-    currentPeriod: "Now",
     weeklyDiscount: "−10% from 7 nights",
     seasons: {
       base: "Rest of the year",
@@ -257,15 +193,9 @@ export const en = {
     filters: {
       guests: "Guests",
       size: "Size",
-      anyGuests: "Any number of guests",
-      onePlus: "1+ guests",
-      twoPlus: "2+ guests",
-      threePlus: "3+ guests",
-      fourPlus: "4+ guests",
       floor: "Floor",
       allFloors: "All floors",
       priceRange: "Price Range",
-      showing: "Showing",
       of: "of",
       accommodations: "accommodations",
       resetFilters: "Reset Filters",
@@ -273,22 +203,18 @@ export const en = {
       hideFilters: "Hide Filters",
       noMatch: "No apartments match your filters",
       adjustFilters: "Try adjusting your filter criteria to see more options.",
-      viewDetails: "Details",
       features: "features",
       more: "more",
-      allTypes: "All types",
       minCapacity: "Minimum capacity",
       allCapacities: "Any capacity"
     },
     commonFeaturesTitle: "Every apartment includes",
     availability: "Availability",
-    available: "Available",
     unavailable: "Unavailable",
     loadingCalendar: "Loading Calendar",
     showCalendar: "Show availability",
     calendarLoadError: "Contact us to check availability.",
     loadingData: "Loading availabilities...",
-    saving: "Saving...",
     calendar: {
       manageCalendar: "Manage calendar",
       email: "Email address",
@@ -297,9 +223,11 @@ export const en = {
       signIn: "Sign in",
       signOut: "Sign out",
       codeSent: "If this address is authorized, check your inbox for a sign-in code.",
+      codeNotSent: "We could not send a code right now. Try again later.",
       signInFailed: "Sign-in failed. Check your code and try again.",
       signOutFailed: "Could not sign out. Try again.",
       accessDenied: "This account cannot manage the calendar.",
+      accessCheckFailed: "We could not check your access right now. Check your connection and try again.",
       saveFailed: "Could not save this booking. Refresh availability and try again.",
       deleteFailed: "Could not delete this booking. Refresh availability and try again.",
       retry: "Retry",
@@ -319,19 +247,7 @@ export const en = {
       selectedCount: "{n} date(s) selected",
     },
     bookOnAirbnb: "Book on Airbnb",
-    bookOnWhatsapp: "Book on WhatsApp",
-    bookNow: "Book now",
-    seeAlsoOnAirbnb: "Also on Airbnb ↗",
     perPerson: "per person",
-    trust: {
-      noDeposit: "Direct booking",
-      noSecurity: "No security hold",
-      payOnArrival: "Pay on arrival",
-      fastResponse: "Fast response",
-      gatedResidence: "Air Conditioning",
-      freeParking: "Parking",
-      fastWifi: "Wi-Fi",
-    },
     bookingSteps: {
       title: "Book in 4 steps",
       step1Title: "WhatsApp",
@@ -361,7 +277,6 @@ export const en = {
     capacityPolicy: {
       note: "Recommended capacity · Up to 2 extra guests accepted at 1,000 DA / €5 per person per night.",
       tooltip: "+2 extra guests allowed · 1,000 DA / €5 per person per night",
-      ariaLabel: "Capacity policy",
     },
   },
   gallery: {
@@ -369,42 +284,34 @@ export const en = {
     subtitle: "Explore our seaside residence through captivating images",
     filters: {
       all: "All",
-      exterior: "Exterior",
       apartments: "Apartments",
       proximity: "Nearby",
       allApartments: "All Apartments",
-    }
-  },
-  booking: {
-    summary: {
-      night: "night",
-      nights: "nights",
-    }
+    },
+    subjects: {
+      living: "Living area",
+      kitchen: "Kitchen",
+      bedroom: "Bedroom",
+      bathroom: "Bathroom",
+      toilet: "Toilet",
+      jacuzzi: "Jacuzzi",
+      terrace: "Terrace",
+      rusicaPark: "Rusica Park",
+      aquapark: "Rusica Park, the water park",
+      jeanneDarc: "Jeanne d'Arc beach",
+    },
   },
   contact: {
     title: "Contact Us",
     subtitle: "We're here to make your stay unforgettable",
     address: "Address",
     phone: "Phone",
-    email: "Email",
     receptionHours: "Reception Hours",
     receptionDays: "Monday - Sunday",
     checkInTime: "Check-in: After 2:00 PM",
     checkOutTime: "Check-out: Before 12:00 PM (noon)",
-    sendMessage: "Send Us a Message",
-    fullName: "Full Name",
-    phoneNumber: "Phone Number",
-    subject: "Subject",
-    message: "Message",
-    howCanWeHelp: "How can we help you?",
-    send: "Send Message",
-    messageSent: "Message Sent!",
-    subjectHelp: "Request subject",
-    thankYou: "Thank you for reaching out. We'll respond to your message as soon as possible.",
     faq: "Frequently Asked Questions",
     faqSubtitle: "Find quick answers to commonly asked questions about our accommodations and services.",
-    whatsapp: "WhatsApp",
-    telegram: "Telegram",
     messagePrefix: "Salem alaykoum / Hello, I'm interested in the apartment",
     questions: {
       checkInOut: {
@@ -534,7 +441,7 @@ export const en = {
     confidentialite: {
       title: "Privacy Policy",
       subtitle: "Data collected, purposes, retention and your rights.",
-      lastUpdated: "May 10, 2026",
+      lastUpdated: "December 22, 2026",
       sections: [
         {
           heading: "Data Collected",
@@ -546,7 +453,7 @@ export const en = {
         },
         {
           heading: "Cookies and Trackers",
-          body: "The site uses no third-party cookies (no Google Analytics, Meta Pixel or tracking tools). The only local storage is the language preference (French/English/Arabic), kept in browser localStorage."
+          body: "The site sets no advertising cookies and uses no audience measurement tool (no Google Analytics, no Meta Pixel). The language you choose is kept in your browser's localStorage. The map on the Contact page and the reviews shown on the home page come from Google: when they load, your browser contacts Google, which receives your IP address and may set its own cookies. The availability calendar is read from our data host, Supabase."
         },
         {
           heading: "Retention Period",
@@ -602,6 +509,5 @@ export const en = {
   },
   labels: {
     type: "Type",
-    description: "Description"
   }
 };

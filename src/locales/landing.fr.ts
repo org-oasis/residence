@@ -74,14 +74,13 @@ export const landingFr: typeof landingEn = {
   reviews: {
     title: "Nos clients en parlent",
     rating: "{rating} sur 5 sur Google",
-    readAll: "Lire les avis sur Google",
     translated: "Traduit du français",
     googleTranslated: "Traduit par Google",
     source: "Avis publiés sur",
   },
   where: {
     title: "Filfila, entre Skikda et la mer",
-    lead: "Un quartier résidentiel calme et sécurisé, au bord de la Méditerranée.",
+    lead: "Un quartier résidentiel calme et sûr, au bord de la Méditerranée.",
     arrival: "Arrivée dès 14\u00a0h",
     departure: "Départ avant midi",
     address: "Adresse",

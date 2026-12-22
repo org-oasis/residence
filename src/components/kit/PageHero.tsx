@@ -22,9 +22,9 @@ const step = (i: number) => ({ "--i": i }) as CSSProperties;
  * The first screen of an inner page: the place full-bleed (or the palm band),
  * the page's h1 set large, one sentence and its actions. It enters once in
  * CSS, so it plays from the prerendered HTML. Over a photograph a low sun
- * breathes, the next block rises into its foot as a wave (immersive.css,
- * Shorelines), and a control stills the sea for the whole site. Pages using it pass
- * `<Navbar overlay />`, as the bar sits on a dark ground here.
+ * breathes and the next block rises into its foot as a wave (immersive.css,
+ * Shorelines). Pages using it pass `<Navbar overlay />`, as the bar sits on a
+ * dark ground here.
  */
 export default function PageHero({ title, lead, image, imageAlt = "", compact = false, chips, actions, id = "page-title" }: PageHeroProps) {
   return (

@@ -108,53 +108,72 @@ export function googlePlaceUrl(placeId: string, key: string, languageCode: strin
 
 export const googlePlaceEnabled = Boolean(API_KEY && PLACE_ID);
 
-let place: GooglePlace | null = null;
-let requested = false;
-const listeners = new Set<() => void>();
-
-const subscribe = (listener: () => void) => {
-  listeners.add(listener);
-  return () => {
-    listeners.delete(listener);
-  };
-};
-const snapshot = () => place;
-const serverSnapshot = () => null;
+/** The English pages read Google's translation; the others quote reviews as they were written. */
+type Wording = "translated" | "original";
+const wordingFor = (language: string): Wording => (language === "en" ? "translated" : "original");
 
 /**
- * Asks Google once per page load. The English page reads Google's translation;
- * the French and Arabic pages quote reviews as they were written. A failure
- * leaves the page's own reviews and rating in place.
+ * Keeps one answer per wording, for the life of the page: a visitor who
+ * switches language gets that language's reviews, and each is asked for once.
+ * A failed request leaves the page's own reviews in place and may be tried
+ * again on the next visit to the section.
  */
-export function loadGooglePlace(language: string): void {
-  if (!googlePlaceEnabled || requested) return;
-  requested = true;
-  const preferOriginal = language !== "en";
-  fetch(googlePlaceUrl(PLACE_ID, API_KEY, language === "en" ? "en" : "fr"), {
+export function createPlaceStore(request: (languageCode: string) => Promise<unknown>) {
+  const places = new Map<Wording, GooglePlace>();
+  const requested = new Set<Wording>();
+  const listeners = new Set<() => void>();
+
+  return {
+    subscribe: (listener: () => void) => {
+      listeners.add(listener);
+      return () => {
+        listeners.delete(listener);
+      };
+    },
+    /** The listing in the wording this language reads, null until Google has answered. */
+    read: (language: string): GooglePlace | null => places.get(wordingFor(language)) ?? null,
+    /** The rating is the same in every wording: the first answer gives it. */
+    rating: (): number | null => places.values().next().value?.rating ?? null,
+    load: async (language: string): Promise<void> => {
+      const wording = wordingFor(language);
+      if (requested.has(wording)) return;
+      requested.add(wording);
+      try {
+        const parsed = parseGooglePlace(await request(wording === "translated" ? "en" : "fr"), wording === "original");
+        if (!parsed) throw new Error("Places API returned no usable rating");
+        places.set(wording, parsed);
+        for (const listener of listeners) listener();
+      } catch (error) {
+        requested.delete(wording);
+        // The page already shows its own reviews; say why the live ones are missing.
+        console.warn("Google reviews unavailable:", error instanceof Error ? error.message : error);
+      }
+    },
+  };
+}
+
+const store = createPlaceStore(async (languageCode) => {
+  const response = await fetch(googlePlaceUrl(PLACE_ID, API_KEY, languageCode), {
     signal: AbortSignal.timeout(TIMEOUT_MS),
     referrerPolicy: "strict-origin-when-cross-origin",
-  })
-    .then((response) =>
-      response.ok ? response.json() : Promise.reject(new Error(`Places API answered ${response.status}`)),
-    )
-    .then((body: unknown) => {
-      const parsed = parseGooglePlace(body, preferOriginal);
-      if (!parsed) throw new Error("Places API returned no usable rating");
-      place = parsed;
-      for (const listener of listeners) listener();
-    })
-    .catch((error: unknown) => {
-      // The page already shows its own reviews; say why the live ones are missing.
-      console.warn("Google reviews unavailable:", error instanceof Error ? error.message : error);
-    });
+  });
+  if (!response.ok) throw new Error(`Places API answered ${response.status}`);
+  return response.json();
+});
+
+const nothingYet = () => null;
+
+/** Asks Google for the listing in this language's wording, once. */
+export function loadGooglePlace(language: string): void {
+  if (googlePlaceEnabled) void store.load(language);
 }
 
 /** The live listing once Google has answered, null before (and on the server). */
-export function useGooglePlace(): GooglePlace | null {
-  return useSyncExternalStore(subscribe, snapshot, serverSnapshot);
+export function useGooglePlace(language: string): GooglePlace | null {
+  return useSyncExternalStore(store.subscribe, () => store.read(language), nothingYet);
 }
 
 /** The live Google rating once known, else the fixed one the page was built with. */
 export function useGoogleRating(fallback: number): number {
-  return useGooglePlace()?.rating ?? fallback;
+  return useSyncExternalStore(store.subscribe, store.rating, nothingYet) ?? fallback;
 }

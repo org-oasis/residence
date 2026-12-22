@@ -73,7 +73,6 @@ export const landingAr: typeof landingEn = {
   reviews: {
     title: "ضيوفنا يتحدثون",
     rating: "{rating} من 5 على Google",
-    readAll: "اقرأ التقييمات على Google",
     translated: "مترجم من الفرنسية",
     googleTranslated: "ترجمة Google",
     source: "التقييمات من",

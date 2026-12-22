@@ -18,7 +18,6 @@ export const kitAr: typeof kitEn = {
   },
   detail: {
     chipBeach: "700 م من البحر",
-    chipDirect: "حجز مباشر",
     rating: "{rating} على Google",
     guests: "حتى {n} أشخاص",
     size: "{n} م² لكم وحدكم",
@@ -34,7 +33,6 @@ export const kitAr: typeof kitEn = {
     trustDeposit: "عربون ليلة واحدة",
     trustArrival: "والباقي عند الوصول",
     essentials: "الأساسيات",
-    beachEyebrow: "فلفلة مشيًا",
     beachTitle: "الشاطئ على بعد عشر دقائق.",
     beachText: "اتركوا السيارة في مكانها. شاطئ جان دارك على بعد 700 م من الباب، ومطاعم الواجهة البحرية قريبة مشيًا هي أيضًا.",
     beachStat: "700 م",
@@ -95,7 +93,6 @@ export const kitAr: typeof kitEn = {
     ],
   },
   count: {
-    apartments: "{n} شقق",
     photos: "{n} صورة",
   },
 };

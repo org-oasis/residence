@@ -23,7 +23,6 @@ export const kitEn = {
   },
   detail: {
     chipBeach: "700 m from the sea",
-    chipDirect: "Booked direct",
     rating: "{rating} on Google",
     guests: "Up to {n} guests",
     size: "{n} m² to yourselves",
@@ -39,7 +38,6 @@ export const kitEn = {
     trustDeposit: "One night's deposit",
     trustArrival: "The rest on arrival",
     essentials: "The essentials",
-    beachEyebrow: "Filfila, on foot",
     beachTitle: "The beach is ten minutes away.",
     beachText: "Leave the car where it is. Jeanne d’Arc beach is 700 m from the door, and the waterfront restaurants are a walk away too.",
     beachStat: "700 m",
@@ -100,7 +98,6 @@ export const kitEn = {
     ],
   },
   count: {
-    apartments: "{n} apartments",
     photos: "{n} photos",
   },
 };

@@ -39,7 +39,7 @@ export default function GuideRail({ id, title, lead, guides, tint = false }: Gui
           </div>
           <Link viewTransition to={loc("/blog")} className="text-link draw-underline guides-all">
             {t.kit.guides.all}
-            <ArrowRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
         <ul className="guides rv-stagger" data-count={guides.length}>

@@ -6,7 +6,7 @@ interface IconBadgeProps {
   icon: ReactNode;
   /** The ornament that breathes around the icon. */
   deco?: BadgeDeco;
-  size?: "sm" | "md" | "lg";
+  size?: "sm" | "md";
   /** On a palm band: shell icon, sun ornament. */
   onDark?: boolean;
   className?: string;

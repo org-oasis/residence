@@ -6,17 +6,6 @@
 @import './home.css';
 @import './immersive.css';
 
-/* Inter-route animations powered by the browser View Transitions API.
-   Activated per <Link viewTransition> in Navbar / Footer / cards.
-   Default browser crossfade is fine; this rule only smooths timing. */
-@media (prefers-reduced-motion: no-preference) {
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
-    animation-duration: 220ms;
-    animation-timing-function: ease-out;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*),
   ::view-transition-old(*),
@@ -84,7 +73,8 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   margin-bottom: 1rem;
 }
 .prose-oasis ul, .prose-oasis ol {
-  margin: 1rem 0 1.5rem 1.5rem;
+  margin-block: 1rem 1.5rem;
+  margin-inline-start: 1.5rem;
 }
 .prose-oasis ul { list-style: disc; }
 .prose-oasis ol { list-style: decimal; }
@@ -96,25 +86,30 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
 }
 .prose-oasis a:hover { opacity: 0.8; }
 .prose-oasis strong { font-weight: 700; }
+/* A wide table scrolls inside its own frame, never the page (scripts/blog-html.mjs). */
+.table-scroll { margin: 1.5rem 0; overflow-x: auto; overscroll-behavior-x: contain; }
 .prose-oasis table {
   width: 100%;
-  margin: 1.5rem 0;
   border-collapse: collapse;
   font-size: 0.95rem;
 }
 .prose-oasis th, .prose-oasis td {
   border: 1px solid hsl(var(--border));
   padding: 0.6rem 0.9rem;
-  text-align: left;
+  text-align: start;
   vertical-align: top;
+}
+@media (max-width: 40rem) {
+  .prose-oasis table { font-size: 0.875rem; }
+  .prose-oasis th, .prose-oasis td { padding: 0.5rem 0.6rem; }
 }
 .prose-oasis th {
   background: hsl(var(--muted));
   font-weight: 600;
 }
 .prose-oasis blockquote {
-  border-left: 4px solid hsl(var(--primary));
-  padding-left: 1rem;
+  border-inline-start: 4px solid hsl(var(--primary));
+  padding-inline-start: 1rem;
   font-style: italic;
   color: hsl(var(--muted-foreground));
   margin: 1.5rem 0;
@@ -124,22 +119,6 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   padding: 0.15rem 0.4rem;
   border-radius: 0.25rem;
   font-size: 0.9em;
-}
-.prose-oasis-rtl {
-  direction: rtl;
-  text-align: right;
-}
-.prose-oasis-rtl ul, .prose-oasis-rtl ol {
-  margin: 1rem 1.5rem 1.5rem 0;
-}
-.prose-oasis-rtl th, .prose-oasis-rtl td {
-  text-align: right;
-}
-.prose-oasis-rtl blockquote {
-  border-left: none;
-  border-right: 4px solid hsl(var(--primary));
-  padding-left: 0;
-  padding-right: 1rem;
 }
 
 @utility container {
@@ -192,141 +171,9 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   --font-display: "Lora", "Amiri", ui-serif, Georgia, serif;
   --font-body: "Readex Pro", ui-sans-serif, system-ui, sans-serif;
 
-  --color-sea-light: hsl(185, 45%, 85%);
-  --color-sea: hsl(185, 60%, 30%);
-  --color-sea-dark: hsl(185, 80%, 20%);
-
-  --color-sand-light: hsl(40, 30%, 95%);
-  --color-sand: hsl(40, 45%, 80%);
-  --color-sand-dark: hsl(40, 35%, 70%);
-
-  --color-oasis-teal: hsl(185, 60%, 30%);
-  --color-oasis-teal-light: hsl(185, 45%, 45%);
-  --color-oasis-teal-dark: hsl(185, 80%, 20%);
-  --color-oasis-gold: hsl(42, 85%, 65%);
-  --color-oasis-gold-light: hsl(42, 70%, 75%);
-  --color-oasis-gold-dark: hsl(42, 95%, 55%);
-  --color-oasis-cream: hsl(40, 20%, 96%);
-  --color-oasis-cream-dark: hsl(40, 25%, 88%);
-
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
   --radius-sm: calc(var(--radius) - 4px);
-
-  --animate-accordion-down: accordion-down 0.2s ease-out;
-  --animate-accordion-up: accordion-up 0.2s ease-out;
-  --animate-fade-in: fade-in 0.6s ease-out;
-  --animate-fade-in-right: fade-in-right 0.6s ease-out;
-  --animate-fade-in-left: fade-in-left 0.6s ease-out;
-  --animate-slide-up: slide-up 0.6s ease-out;
-  --animate-slide-down: slide-down 0.6s ease-out;
-  --animate-float: float 6s ease-in-out infinite;
-  --animate-pulse-slow: pulse-slow 4s ease-in-out infinite;
-  --animate-wave: wave 12s -2s linear infinite;
-  --animate-button-glow: button-glow 3s ease-in-out infinite;
-
-  @keyframes accordion-down {
-    from {
-      height: 0;
-    }
-    to {
-      height: var(--radix-accordion-content-height);
-    }
-  }
-  @keyframes accordion-up {
-    from {
-      height: var(--radix-accordion-content-height);
-    }
-    to {
-      height: 0;
-    }
-  }
-  @keyframes fade-in {
-    0% {
-      opacity: 0;
-      transform: translateY(10px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  @keyframes fade-in-right {
-    0% {
-      opacity: 0;
-      transform: translateX(20px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  @keyframes fade-in-left {
-    0% {
-      opacity: 0;
-      transform: translateX(-20px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  @keyframes slide-up {
-    0% {
-      transform: translateY(100%);
-    }
-    100% {
-      transform: translateY(0);
-    }
-  }
-  @keyframes slide-down {
-    0% {
-      transform: translateY(-100%);
-    }
-    100% {
-      transform: translateY(0);
-    }
-  }
-  @keyframes float {
-    0%,
-    100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-10px);
-    }
-  }
-  @keyframes pulse-slow {
-    0%,
-    100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.8;
-    }
-  }
-  @keyframes wave {
-    0% {
-      transform: translateX(0) translateZ(0) scaleY(1);
-    }
-    50% {
-      transform: translateX(-25%) translateZ(0) scaleY(0.8);
-    }
-    100% {
-      transform: translateX(-50%) translateZ(0) scaleY(1);
-    }
-  }
-  @keyframes button-glow {
-    0% {
-      box-shadow: 0 0 5px hsl(185, 60%, 30%, 0.5);
-    }
-    50% {
-      box-shadow: 0 0 20px hsl(185, 60%, 30%, 0.8);
-    }
-    100% {
-      box-shadow: 0 0 5px hsl(185, 60%, 30%, 0.5);
-    }
-  }
 }
 
 /*
@@ -349,88 +196,6 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
 
 @utility container {
   @apply px-4 md:px-6 lg:px-8 mx-auto;
-}
-
-@utility btn-primary {
-  @apply bg-primary text-primary-foreground rounded-full px-6 py-2.5 font-medium transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98];
-}
-
-@utility section {
-  @apply py-12 md:py-16 lg:py-24;
-}
-
-@utility glass-card {
-  @apply bg-white/70 backdrop-blur-lg border border-white/20 rounded-xl shadow-lg;
-}
-
-@utility wave-animation {
-  animation: wave 12s linear infinite;
-  animation-delay: -2s;
-  transform-origin: center bottom;
-}
-
-@utility page-transition-enter {
-  opacity: 0;
-  transform: translateY(10px);
-}
-
-@utility page-transition-enter-active {
-  opacity: 1;
-  transform: translateY(0);
-  transition:
-    opacity 400ms,
-    transform 400ms;
-}
-
-@utility page-transition-exit {
-  opacity: 1;
-}
-
-@utility page-transition-exit-active {
-  opacity: 0;
-  transition: opacity 300ms;
-}
-
-@utility custom-scrollbar {
-  /* Custom Scrollbar Styles */
-  scrollbar-width: thin;
-  scrollbar-color: hsl(var(--primary) / 0.3) transparent;
-  &::-webkit-scrollbar {
-    width: 8px;
-  }
-  &::-webkit-scrollbar-track {
-    background: transparent;
-    border-radius: 4px;
-  }
-  &::-webkit-scrollbar-thumb {
-    background: linear-gradient(
-      180deg,
-      hsl(var(--primary) / 0.6) 0%,
-      hsl(var(--primary) / 0.4) 100%
-    );
-    border-radius: 4px;
-    border: 1px solid hsl(var(--primary) / 0.2);
-    transition: all 0.3s ease;
-  }
-  &::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(
-      180deg,
-      hsl(var(--primary) / 0.8) 0%,
-      hsl(var(--primary) / 0.6) 100%
-    );
-    transform: scaleX(1.2);
-  }
-  &::-webkit-scrollbar-thumb:active {
-    background: linear-gradient(
-      180deg,
-      hsl(var(--primary)) 0%,
-      hsl(var(--primary) / 0.8) 100%
-    );
-  }
-  /* Hide scrollbar buttons (up/down arrows) */
-  &::-webkit-scrollbar-button {
-    display: none;
-  }
 }
 
 @layer base {
@@ -476,30 +241,6 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   html, body { overflow-x: clip; }
 }
 
-/* Seasonal pricing — typography driven by the site theme tokens (lagoon/sand) */
-.seasonal-pricing-title {
-  font-weight: 600;
-  font-size: 0.875rem;
-  color: hsl(var(--primary));
-  line-height: 1.5;
-}
-
-.seasonal-pricing-date {
-  font-weight: 400;
-  font-size: 13px;
-  color: hsl(var(--muted-foreground));
-  line-height: 1.4;
-  letter-spacing: 0.02em;
-}
-
-.seasonal-pricing-price {
-  font-weight: 600;
-  font-size: 15px;
-  color: hsl(var(--foreground));
-  line-height: 1.4;
-  font-variant-numeric: tabular-nums;
-}
-
 /* ========== Booking calendar (react-day-picker v9) ========== */
 /* Default library theme kept — only booking visualization & note label styled. */
 
@@ -508,10 +249,13 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   max-width: 100%;
 }
 
-/* Past days stay legible (4.5:1 on the tinted band); the library default of
-   0.5, set on .rdp-root itself, left them below contrast. */
+/* The library sets its variables on .rdp-root itself, so they are answered
+   there. Past days stay legible (4.5:1 on the tinted band); its default of 0.5
+   left them below contrast. Its blue accent gives way to the palm. */
 .rdp-shell .rdp-root {
   --rdp-disabled-opacity: 0.8;
+  --rdp-accent-color: var(--color-palm);
+  --rdp-accent-background-color: color-mix(in oklab, var(--color-lagoon-light) 30%, var(--color-shell));
 }
 
 /* Keep 3 months on a single row on desktop */
@@ -519,27 +263,27 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   flex-wrap: nowrap;
 }
 
-/* Mobile and small tablets: shrink RDP cells so a single month fits within
-   the dialog (which is `100vw - 1rem` capped at 420px on small screens). */
+/* Phones: seven days share the width left inside the dialog and its padding,
+   so the narrowest screens still show a whole week; 44px once there is room. */
 @media (max-width: 640px) {
-  .rdp-shell {
-    --rdp-day-width: 38px;
-    --rdp-day-height: 38px;
+  .rdp-shell .rdp-root {
+    --rdp-day-width: min(44px, calc((100vw - 5rem) / 7));
+    --rdp-day_button-width: calc(var(--rdp-day-width) - 2px);
   }
 }
 
 /* Booked days — public view */
 .rdp-shell .rdp-booked-public {
-  background-color: rgb(254 226 226);
-  color: rgb(239 68 68);
+  background-color: color-mix(in oklab, var(--color-dune) 62%, var(--color-shell));
+  color: hsl(var(--foreground));
   text-decoration: line-through;
   font-weight: 500;
 }
 
 /* Booked days — admin view */
 .rdp-shell .rdp-booked-admin {
-  background-color: rgb(17 24 39);
-  color: rgb(255 255 255);
+  background-color: var(--color-palm);
+  color: var(--color-shell);
   font-weight: 500;
 }
 
@@ -582,7 +326,7 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   line-height: 1;
   font-weight: 600;
   text-transform: uppercase;
-  color: rgb(255 255 255);
+  color: var(--color-shell);
   padding: 0 4px;
   z-index: 20;
 }

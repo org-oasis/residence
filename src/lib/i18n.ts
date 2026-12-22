@@ -1,4 +1,4 @@
-import { useLocation, useNavigate, useParams } from "react-router";
+import { useParams } from "react-router";
 import { en } from "@/locales/en";
 import { fr } from "@/locales/fr";
 import { ar } from "@/locales/ar";
@@ -47,12 +47,23 @@ export function useLocalizedHref() {
   return (path: string) => localizedHref(lang, path);
 }
 
-export function useSwitchLanguage() {
-  const navigate = useNavigate();
-  const location = useLocation();
-  return (next: Lang) => {
-    const stripped = location.pathname.replace(/^\/(fr|en|ar)(\/|$)/, "/");
-    const path = stripped === "/" ? `/${next}/` : `/${next}${stripped}`;
-    navigate(path + location.search + location.hash);
-  };
+const LANGUAGE_KEY = "language";
+
+/** The language this visitor last chose, null when none or when storage is closed to us. */
+export function storedLanguage(): Lang | null {
+  try {
+    const stored = window.localStorage.getItem(LANGUAGE_KEY);
+    return isLang(stored) ? stored : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Remembers an explicit choice, so the root address opens in it next time. */
+export function rememberLanguage(lang: Lang): void {
+  try {
+    window.localStorage.setItem(LANGUAGE_KEY, lang);
+  } catch {
+    // Private mode or blocked storage: the choice lasts for this visit only.
+  }
 }
