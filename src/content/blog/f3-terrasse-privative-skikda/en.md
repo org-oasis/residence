@@ -20,7 +20,7 @@ faq:
   - q: "Can the sea be seen from the F3 terrace?"
     a: "Yes, the F3 terrace offers an open view onto the Filfila Mediterranean coast. The view depends on the season (light, vegetation) but remains open year-round. For a photographic preview, the residence gallery provides several shots taken from the terrace at different times of day."
   - q: "What equipment is included in the F3 Terrace?"
-    a: "The F3 includes high-speed Wi-Fi, reversible air conditioning in both bedrooms and the living room, fully fitted kitchen (hob, oven, microwave, dishwasher, fridge, freezer), washing machine, TV, bathroom and free street parking. For a table and chairs on the terrace, ask before booking. No standard utility is billed as extra, and no deposit is required on arrival."
+    a: "The F3 includes high-speed Wi-Fi, reversible air conditioning in both bedrooms and the living room, fully fitted kitchen (hob, oven, microwave, dishwasher, fridge, freezer), washing machine, TV, bathroom and free street parking. The terrace has a table and chairs. No standard utility is billed as extra, and no deposit is required on arrival."
   - q: "How to book the F3 with terrace for summer?"
     a: "For July-August, book at least 6 weeks ahead. Availability tightens fast on this format due to its capacity and terrace, particularly in demand with families. Direct booking via WhatsApp, Telegram or phone confirms quickly and issues a detailed quote without platform commission added."
 ---
@@ -88,7 +88,7 @@ faq:
     <tr><th>Item</th><th>Inclusion</th><th>Detail</th></tr>
   </thead>
   <tbody>
-    <tr><td>Private terrace</td><td>Yes</td><td>Direct access from living room, ask about furniture before booking</td></tr>
+    <tr><td>Private terrace</td><td>Yes</td><td>Direct access from living room, table and chairs provided</td></tr>
     <tr><td>Bedrooms</td><td>2 separate rooms</td><td>New bedding, reversible air conditioning</td></tr>
     <tr><td>Kitchen</td><td>Fully fitted</td><td>Hob, oven, microwave, dishwasher, fridge-freezer</td></tr>
     <tr><td>Washing machine</td><td>Yes</td><td>Included for long stays</td></tr>
@@ -214,7 +214,7 @@ faq:
 <p class="p2">Yes. The F3 terrace offers an <strong>open view onto the Mediterranean coast</strong> of Filfila. The view depends on season and light but remains open year-round. For a photographic preview, <a href="/en/blog">more tips on the blog</a> link to the residence's visual galleries.</p>
 
 <h3 class="p1">What equipment is included in the F3 Terrace?</h3>
-<p class="p2">High-speed Wi-Fi, <strong>reversible air conditioning</strong>, fully fitted kitchen (hob, oven, microwave, dishwasher, fridge-freezer), washing machine, TV, bathroom, free street parking. For a table and chairs on the terrace, ask before booking. No standard utility is billed extra, no deposit is required.</p>
+<p class="p2">High-speed Wi-Fi, <strong>reversible air conditioning</strong>, fully fitted kitchen (hob, oven, microwave, dishwasher, fridge-freezer), washing machine, TV, bathroom, free street parking. The terrace has a table and chairs. No standard utility is billed extra, no deposit is required.</p>
 
 <h3 class="p1">How to book the F3 with terrace for summer?</h3>
 <p class="p2">For July-August, book <strong>6 weeks ahead</strong> minimum. Availability tightens fast on this format, particularly in demand with families. Direct booking via <a href="/en/contact">WhatsApp, Telegram and phone</a> confirms quickly and issues a detailed quote without platform commission added.</p>

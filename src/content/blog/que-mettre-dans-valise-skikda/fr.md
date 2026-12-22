@@ -73,7 +73,7 @@ faq:
   <li>Climatisation réversible dans chaque appartement, détaillée dans <a href="/fr/blog/climatisation-location-skikda">notre article sur la climatisation des locations à Skikda</a></li>
   <li>Cuisine équipée complète (plaque, four, réfrigérateur, cafetière), décrite dans <a href="/fr/blog/equipements-appartements-skikda">le guide des équipements fournis</a></li>
   <li>Wi-Fi haut débit inclus dans tous les logements, voir <a href="/fr/blog/wifi-haut-debit-location-skikda">notre article sur le Wi-Fi dans les locations à Skikda</a></li>
-  <li>Linge de lit et serviettes de bain fournis et renouvelés en milieu de séjour pour une location de 7 nuits et plus</li>
+  <li>Linge de lit et serviettes de bain fournis à l'arrivée (pas de changement pendant le séjour, lave-linge à disposition)</li>
   <li>Lave-linge disponible dans l'appartement, utile pour un séjour prolongé sans surcharger la valise en vêtements</li>
 </ul>
 

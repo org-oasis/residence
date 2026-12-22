@@ -120,7 +120,7 @@ faq:
 
 <p>The equipped kitchen allows preparing bottles and small meals for travellers with a baby, even though specific equipment (bottle warmer, high chair) is not systematically provided as standard and should be flagged in advance. For a specific diet (gluten-free, lactose-free, vegetarian), cooking for yourself remains the most reliable solution, without depending on a hotel buffet's composition.</p>
 
-<p>For a stay of 7 nights or more, bedding and towels are refreshed midway through the stay, which includes items used around breakfast time on-site (tea towels, table linen where applicable). A stay of this length also benefits from the 10% discount mentioned further below, which further eases the grocery and breakfast budget over the stay.</p>
+<p>A stay of 7 nights or more benefits from the 10% discount mentioned further below, which further eases the grocery and breakfast budget over the stay.</p>
 
 <h2>Budget and booking</h2>
 

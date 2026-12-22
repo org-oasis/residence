@@ -61,7 +61,7 @@ faq:
   <li>Reversible air conditioning in every apartment, detailed in <a href="/en/blog/climatisation-location-skikda">our article on air conditioning in Skikda rentals</a></li>
   <li>A fully equipped kitchen (hob, oven, refrigerator, coffee maker), described in <a href="/en/blog/equipements-appartements-skikda">the guide to provided equipment</a></li>
   <li>High-speed Wi-Fi included in every apartment, see <a href="/en/blog/wifi-haut-debit-location-skikda">our article on Wi-Fi in Skikda rentals</a></li>
-  <li>Bed linen and bath towels provided and refreshed mid-stay for bookings of 7 nights or more</li>
+  <li>Bed linen and bath towels provided on arrival (not changed during the stay, washing machine available)</li>
   <li>A washing machine available in the apartment, useful for an extended stay without overloading the suitcase with clothes</li>
 </ul>
 

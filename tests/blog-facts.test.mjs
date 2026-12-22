@@ -349,3 +349,29 @@ describe("every apartment is upstairs", () => {
     expect(offenders).toEqual([]);
   });
 });
+
+describe("linen is provided once and is not changed during the stay", () => {
+  // The owner confirmed it: no change, even for a week or more.
+  const CLAIM = {
+    fr: /(?:linge|literie|draps|serviettes)[^.!?]{0,80}(?:renouvel|chang[ée]e?s? (?:une fois|en milieu|à mi))|mi-séjour à partir de 7|serviettes dédiées/iu,
+    en: /(?:linen|bedding|sheets|towels)[^.!?]{0,80}(?:renewed|refreshed|changed (?:once|mid))|mid-stay from 7|wellness towel/iu,
+    ar: /(?:تُجدَّد|تُجدد|يُجدَّد|يُجدد|يُستبدل|متجددة)[^.!?]{0,60}(?:منتصف|وسط)|مناشف (?:مخصصة للعافية|عافية)|تجديد المفروشات في منتصف/u,
+  };
+  const promises = (text, lang) => text.replace(/<[^>]+>/g, "").split(/(?<=[.!?؟])\s|\n/u).filter((s) => CLAIM[lang].test(s));
+
+  test("the patterns catch the claims they are for, and let the real rule through", () => {
+    expect(promises("La literie et les serviettes sont renouvelées en milieu de séjour.", "fr")).toHaveLength(1);
+    expect(promises("Bed linen and towels are renewed once, mid-stay.", "en")).toHaveLength(1);
+    expect(promises("تُجدَّد المفروشات والمناشف مرة واحدة في منتصف الإقامة.", "ar")).toHaveLength(1);
+    expect(promises("Le linge n'est pas changé pendant le séjour.", "fr")).toEqual([]);
+    expect(promises("Linen is not changed during the stay.", "en")).toEqual([]);
+    expect(promises("لا تُغيَّر المفروشات خلال الإقامة.", "ar")).toEqual([]);
+  });
+
+  test("no article promises a change of linen or a set of spa towels", () => {
+    const offenders = ARTICLES.flatMap(({ id, text }) =>
+      promises(text, id.split("/")[1].replace(".md", "")).map((s) => `${id}: ${s.trim().slice(0, 160)}`),
+    );
+    expect(offenders).toEqual([]);
+  });
+});

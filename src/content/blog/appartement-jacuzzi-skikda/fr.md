@@ -26,7 +26,7 @@ faq:
   - q: "Le F2 jacuzzi convient-il pour une famille avec enfants ?"
     a: "Il convient pour un couple avec un ou deux jeunes enfants, mais n'est pas optimal pour une famille de 5 personnes ou plus. Pour un séjour familial élargi, un F3 avec terrasse privative est mieux dimensionné. La cuve du jacuzzi requiert une surveillance parentale constante si des enfants l'utilisent, et la température doit être abaissée à 32 °C pour eux."
   - q: "Faut-il prévoir des serviettes pour le jacuzzi et le sauna ?"
-    a: "Non. Un jeu de serviettes dédiées au bien-être est fourni à l'arrivée, en plus des serviettes de bain classiques. La literie et les serviettes sont renouvelées en milieu de séjour pour une location de 7 nuits et plus. Prévoir uniquement ses maillots de bain personnels et un tapis antidérapant si besoin pour les enfants."
+    a: "Non. Les serviettes de bain sont fournies à l'arrivée, et des serviettes supplémentaires pour le jacuzzi et le sauna peuvent l'être sur demande. Le linge n'est pas changé pendant le séjour : un lave-linge est à disposition. Prévoir uniquement ses maillots de bain personnels et un tapis antidérapant si besoin pour les enfants."
   - q: "Peut-on utiliser le jacuzzi et le sauna en hiver ?"
     a: "Oui, c'est même la période où ces équipements prennent tout leur sens. Le climat méditerranéen doux et pluvieux de Skikda en hiver rend la combinaison jacuzzi-sauna particulièrement agréable après une promenade côtière. Le chauffage du jacuzzi atteint sa température de consigne en 45 à 60 minutes. Le sauna monte à 75 °C en environ 30 minutes."
   - q: "Une caution est-elle demandée pour un F2 avec jacuzzi ?"
@@ -63,7 +63,7 @@ faq:
 
 <h2>Ce qui caractérise un vrai F2 avec jacuzzi privatif</h2>
 
-<p>Un <strong>F2 avec jacuzzi privatif</strong> digne de ce nom combine plusieurs exigences techniques et pratiques. L'équipement ne se limite pas à la cuve : il inclut la place dédiée dans le logement, la ventilation du volume, la robinetterie, la chauffe rapide et un jeu de serviettes propres au format.</p>
+<p>Un <strong>F2 avec jacuzzi privatif</strong> digne de ce nom combine plusieurs exigences techniques et pratiques. L'équipement ne se limite pas à la cuve : il inclut la place dédiée dans le logement, la ventilation du volume, la robinetterie et la chauffe rapide.</p>
 
 <h3>Taille, matériaux et jets</h3>
 
@@ -82,7 +82,7 @@ faq:
   <li>Cuisine équipée (plaque, four, réfrigérateur, cafetière)</li>
   <li>Wi-Fi haut débit à au moins 100 Mbps réels</li>
   <li>Lave-linge et sèche-serviettes</li>
-  <li>Literie et serviettes à double jeu pour un séjour d'une semaine</li>
+  <li>Draps et serviettes de bain fournis à l'arrivée</li>
   <li>TV et prises USB près du lit</li>
 </ul>
 
@@ -201,7 +201,7 @@ faq:
 <p class="p2">Il convient pour un couple avec un ou deux jeunes enfants, mais n'est pas optimal pour une famille de 5 personnes ou plus. Pour un séjour familial élargi, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> est mieux dimensionné. La cuve du <strong>jacuzzi requiert une surveillance parentale constante</strong> si des enfants l'utilisent.</p>
 
 <h3 class="p1">Faut-il prévoir des serviettes pour le jacuzzi et le sauna ?</h3>
-<p class="p2">Non. Un <strong>jeu de serviettes dédiées au bien-être</strong> est fourni à l'arrivée, en plus des serviettes de bain classiques. La literie et les serviettes sont renouvelées en milieu de séjour pour une location de 7 nuits et plus. Prévoir uniquement ses maillots de bain personnels.</p>
+<p class="p2">Non. Les serviettes de bain sont fournies à l'arrivée, et des serviettes supplémentaires pour le jacuzzi et le sauna peuvent l'être sur demande. Le linge n'est pas changé pendant le séjour : un lave-linge est à disposition. Prévoir uniquement ses maillots de bain personnels.</p>
 
 <h3 class="p1">Peut-on utiliser le jacuzzi et le sauna en hiver ?</h3>
 <p class="p2">Oui, c'est même la période où ces équipements prennent tout leur sens. Le <strong>climat méditerranéen doux et pluvieux</strong> de Skikda en hiver rend la combinaison jacuzzi-sauna particulièrement agréable après une marche côtière. Le chauffage du jacuzzi atteint sa température de consigne en 45 à 60 minutes.</p>

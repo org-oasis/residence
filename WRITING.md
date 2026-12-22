@@ -41,14 +41,15 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 - Seven apartments in the Jeanne d'Arc district of Filfila, wilaya of Skikda, 700 m from the sea. Sizes, floors, capacities and equipment are in `src/data/appData.ts`. Only name equipment that is listed there for that apartment.
 - The apartments are on floors 1 to 3. None is on the ground floor. There is no lift. The staircase has a handrail. The number of steps, the door widths and the bathroom layout are not known: tell guests to ask.
 - Only the F3 (3rd floor) has a private terrace. Its wall is of normal height. Never call it safe for children, and never write "compliant".
-- Bed sheets and bath towels are provided. Nothing else is confirmed about linen: do not promise a change during the stay, bathrobes, special towels for the jacuzzi or beach towels.
+- Bed sheets and bath towels are provided on arrival and are not changed during the stay, whatever its length. Every apartment has a washing machine. Extra towels for the jacuzzi and sauna: on request only. Do not promise bathrobes or beach towels.
+- The air conditioning also heats (reversible).
 - No pool and no restaurant. The residence offers accommodation only: do not promise breakfast, a shuttle, babysitting, baby or beach equipment, or daily cleaning.
 - Parking: free, in the street opposite. No guard and no fence.
 - Contact: phone, WhatsApp or Telegram. Never email.
 - Booking: one night in advance by CCP transfer, the balance on arrival in dinars or euros, no security deposit. 10 % off from 7 nights, no other discount.
 - Up to 2 extra people per apartment, paid, agreed when booking.
 - How early to book: "as soon as the dates are known". No figure is confirmed for how fast the apartments fill up.
-- No furniture on the terrace is confirmed: tell guests to ask.
+- The F3 terrace has a table and chairs. No parasol, sunbed or other furniture is confirmed.
 
 ### House rules (owner)
 

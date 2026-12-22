@@ -18,7 +18,7 @@ faq:
   - q: "Quels équipements sont fournis dans les appartements à Skikda ?"
     a: "Le socle commun comprend cuisine équipée (plaque, four, réfrigérateur, cafetière), climatisation réversible, Wi-Fi haut débit, literie complète, salle de bain avec eau chaude, TV et parking gratuit. Les formats supérieurs comme le F2 avec jacuzzi ou le F3 avec terrasse ajoutent des équipements spécifiques : jacuzzi privatif, sauna norvégien ou espace extérieur privé."
   - q: "Le linge de lit et les serviettes sont-ils fournis ?"
-    a: "Oui. Chaque réservation inclut un jeu complet de literie et de serviettes de bain, changé en milieu de séjour pour les locations de 7 nuits et plus. Aucun linge personnel n'est à apporter, hormis les serviettes de plage et les maillots de bain."
+    a: "Oui. Chaque réservation inclut un jeu complet de literie et de serviettes de bain, fourni à l'arrivée et non changé pendant le séjour. Aucun linge personnel n'est à apporter, hormis les serviettes de plage et les maillots de bain."
   - q: "Le Wi-Fi est-il inclus dans tous les appartements ?"
     a: "Oui, le Wi-Fi haut débit est inclus sans supplément dans les sept logements de la résidence, avec une connexion suffisante pour le télétravail, le streaming ou les appels vidéo en simultané sur plusieurs appareils."
   - q: "Y a-t-il un lave-linge dans les appartements ?"
@@ -51,7 +51,7 @@ faq:
 
 <h3>Literie et linge de maison</h3>
 
-<p>Un jeu complet de literie et de serviettes de bain est fourni à l'arrivée, renouvelé en milieu de séjour pour les locations de 7 nuits et plus. Aucun linge personnel n'est nécessaire, hormis les affaires de plage.</p>
+<p>Un jeu complet de literie et de serviettes de bain est fourni à l'arrivée et n'est pas changé pendant le séjour ; le lave-linge permet de le laver sur place. Aucun linge personnel n'est nécessaire, hormis les affaires de plage.</p>
 
 <h3>Salle de bain et eau chaude</h3>
 
@@ -167,7 +167,7 @@ faq:
 <p class="p2">Le socle commun comprend <strong>cuisine équipée</strong> (plaque, four, réfrigérateur, cafetière), climatisation réversible, Wi-Fi haut débit, literie complète, salle de bain avec eau chaude, TV et parking gratuit. Les formats supérieurs comme la <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> ou le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> ajoutent des équipements spécifiques.</p>
 
 <h3 class="p1">Le linge de lit et les serviettes sont-ils fournis ?</h3>
-<p class="p2">Oui. Chaque réservation inclut un <strong>jeu complet de literie et de serviettes de bain</strong>, changé en milieu de séjour pour les locations de 7 nuits et plus. Aucun linge personnel n'est à apporter, hormis les serviettes de plage.</p>
+<p class="p2">Oui. Chaque réservation inclut un <strong>jeu complet de literie et de serviettes de bain</strong>, fourni à l'arrivée et non changé pendant le séjour. Aucun linge personnel n'est à apporter, hormis les serviettes de plage.</p>
 
 <h3 class="p1">Le Wi-Fi est-il inclus dans tous les appartements ?</h3>
 <p class="p2">Oui, le <strong>Wi-Fi haut débit</strong> est inclus sans supplément dans les sept logements de la résidence, avec une connexion suffisante pour le télétravail, le streaming ou les appels vidéo en simultané.</p>

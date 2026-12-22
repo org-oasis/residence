@@ -6,7 +6,7 @@ faq:
   - q: "What equipment is provided in Skikda apartments?"
     a: "The common base includes an equipped kitchen (hob, oven, fridge, coffee maker), reversible air conditioning, high-speed Wi-Fi, full bedding, a bathroom with hot water, TV and free parking. Higher formats such as the F2 with jacuzzi or the F3 with terrace add specific equipment: private jacuzzi, Norwegian sauna or a private outdoor space."
   - q: "Are bed linen and towels provided?"
-    a: "Yes. Every booking includes a full set of bedding and bath towels, changed midway through stays of 7 nights or more. No personal linen is needed, apart from beach towels and swimwear."
+    a: "Yes. Every booking includes a full set of bedding and bath towels, provided on arrival and not changed during the stay. No personal linen is needed, apart from beach towels and swimwear."
   - q: "Is Wi-Fi included in all apartments?"
     a: "Yes, high-speed Wi-Fi is included at no extra cost in all seven units of the residence, with a connection sufficient for remote work, streaming or video calls across several devices at once."
   - q: "Is there a washing machine in the apartments?"
@@ -39,7 +39,7 @@ faq:
 
 <h3>Bedding and linen</h3>
 
-<p>A full set of bedding and bath towels is provided on arrival, renewed midway through stays of 7 nights or more. No personal linen is needed, apart from beach items.</p>
+<p>A full set of bedding and bath towels is provided on arrival and is not changed during the stay; the washing machine lets you wash it on site. No personal linen is needed, apart from beach items.</p>
 
 <h3>Bathroom and hot water</h3>
 
@@ -155,7 +155,7 @@ faq:
 <p class="p2">The common base includes an <strong>equipped kitchen</strong> (hob, oven, fridge, coffee maker), reversible air conditioning, high-speed Wi-Fi, full bedding, a bathroom with hot water, TV and free parking. Higher formats such as the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> or the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> add specific equipment.</p>
 
 <h3 class="p1">Are bed linen and towels provided?</h3>
-<p class="p2">Yes. Every booking includes a <strong>full set of bedding and bath towels</strong>, changed midway through stays of 7 nights or more. No personal linen is needed, apart from beach towels.</p>
+<p class="p2">Yes. Every booking includes a <strong>full set of bedding and bath towels</strong>, provided on arrival and not changed during the stay. No personal linen is needed, apart from beach towels.</p>
 
 <h3 class="p1">Is Wi-Fi included in all apartments?</h3>
 <p class="p2">Yes, <strong>high-speed Wi-Fi</strong> is included at no extra cost across all seven units of the residence, with a connection sufficient for remote work, streaming or video calls at once.</p>

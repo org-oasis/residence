@@ -126,7 +126,7 @@ faq:
 
 <p>La cuisine équipée permet de préparer biberons et petits plats pour les voyageurs en famille avec un bébé, même si le matériel spécifique (chauffe-biberon, chaise haute) n'est pas systématiquement fourni en standard et doit être signalé à l'avance. Pour un régime alimentaire particulier (sans gluten, sans lactose, végétarien), cuisiner soi-même reste la solution la plus fiable, sans dépendre de la composition d'un buffet d'hôtel.</p>
 
-<p>Pour un séjour de 7 nuits ou plus, la literie et les serviettes sont renouvelées en milieu de séjour, ce qui inclut les éléments utilisés au moment des petits-déjeuners pris sur place (torchons, serviettes de table le cas échéant). Cette durée de séjour bénéficie également de la remise de 10 % évoquée plus loin, ce qui allège d'autant le budget courses et petits-déjeuners sur la durée.</p>
+<p>Un séjour de 7 nuits ou plus bénéficie de la remise de 10 % évoquée plus loin, ce qui allège d'autant le budget courses et petits-déjeuners sur la durée.</p>
 
 <h2>Budget et réservation</h2>
 

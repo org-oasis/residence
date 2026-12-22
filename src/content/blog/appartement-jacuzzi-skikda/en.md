@@ -14,7 +14,7 @@ faq:
   - q: "Is the jacuzzi F2 suitable for a family with children?"
     a: "It suits a couple with one or two young children but is not optimal for a family of five or more. For a larger family trip, an F3 with private terrace is better sized. The jacuzzi basin requires constant parental supervision when children use it, and temperature should be lowered to 32 °C for them."
   - q: "Do towels for the jacuzzi and sauna need to be brought?"
-    a: "No. A dedicated wellness towel set is provided on arrival, in addition to standard bath towels. Linen and towels are renewed mid-stay for bookings of 7 nights or more. Only personal swimwear and, if needed, a non-slip mat for children should be brought."
+    a: "No. Bath towels are provided on arrival, and extra towels for the jacuzzi and sauna can be provided on request. Linen is not changed during the stay: a washing machine is available. Only personal swimwear and, if needed, a non-slip mat for children should be brought."
   - q: "Can the jacuzzi and sauna be used in winter?"
     a: "Yes, and that is the season when they make the most sense. Skikda's mild, rainy Mediterranean climate in winter makes the jacuzzi-sauna combination particularly pleasant after a coastal walk. The jacuzzi reaches its set temperature in 45 to 60 minutes. The sauna rises to 75 °C in about 30 minutes."
   - q: "Is a deposit required for an F2 with jacuzzi?"
@@ -51,7 +51,7 @@ faq:
 
 <h2>What defines a real F2 with private jacuzzi</h2>
 
-<p>An <strong>F2 with private jacuzzi</strong> worthy of the name combines several technical and practical requirements. The equipment is not limited to the basin: it includes dedicated space in the unit, volume ventilation, fixtures, fast heating and a dedicated set of clean towels for the format.</p>
+<p>An <strong>F2 with private jacuzzi</strong> worthy of the name combines several technical and practical requirements. The equipment is not limited to the basin: it includes dedicated space in the unit, volume ventilation, fixtures and fast heating.</p>
 
 <h3>Size, materials and jets</h3>
 
@@ -70,7 +70,7 @@ faq:
   <li>Fully fitted kitchen (hob, oven, fridge, coffee maker)</li>
   <li>High-speed Wi-Fi at least 100 Mbps real</li>
   <li>Washing machine and heated towel rail</li>
-  <li>Double set of linen and towels for a week's stay</li>
+  <li>Sheets and bath towels provided on arrival</li>
   <li>TV and USB sockets near the bed</li>
 </ul>
 
@@ -189,7 +189,7 @@ faq:
 <p class="p2">It suits a couple with one or two young children but is not optimal for a family of five or more. For a larger family trip, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is better sized. The <strong>jacuzzi basin requires constant parental supervision</strong> when children use it.</p>
 
 <h3 class="p1">Do towels for the jacuzzi and sauna need to be brought?</h3>
-<p class="p2">No. A <strong>dedicated wellness towel set</strong> is provided on arrival, in addition to standard bath towels. Linen and towels are renewed mid-stay for bookings of 7 nights or more. Only personal swimwear needs to be brought.</p>
+<p class="p2">No. Bath towels are provided on arrival, and extra towels for the jacuzzi and sauna can be provided on request. Linen is not changed during the stay: a washing machine is available. Only personal swimwear needs to be brought.</p>
 
 <h3 class="p1">Can the jacuzzi and sauna be used in winter?</h3>
 <p class="p2">Yes, and that is the season when they make the most sense. Skikda's <strong>mild, rainy Mediterranean climate</strong> in winter makes the jacuzzi-sauna combination particularly pleasant after a coastal walk. The jacuzzi reaches its set temperature in 45 to 60 minutes.</p>
