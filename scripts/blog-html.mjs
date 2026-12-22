@@ -9,11 +9,20 @@ import { SITE_URL } from "../src/lib/site-url.ts";
 // {{TIER_STUDIO_EUR}}, {{EXTRA_PERSON_EUR}}, etc.
 // ---------------------------------------------------------------
 
-const fmtDzd = (n) => n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g, " ");
+const fmtDzd = (n) => joinThousands(n.toLocaleString("fr-FR").replace(/\u202f/g, " "));
+
+/**
+ * Holds "13 000" together with no-break spaces. A plain space lets the number
+ * wrap, and in Arabic text it splits it in two: the reader sees "000 13".
+ */
+export function joinThousands(text) {
+  return text.replace(/(?<!\d)\d{1,3}(?: \d{3})+(?!\d)/g, (number) => number.replaceAll(" ", "\u00a0"));
+}
 
 const I18N = {
   fr: {
     tableReference: "le tableau ci-dessous",
+    tableLabel: "Tableau, défile sur le côté",
     headers: ["Format", "Capacité", "Tarif € / nuit", "Tarif DA / nuit"],
     persons: "pers.",
     rows: [
@@ -26,6 +35,7 @@ const I18N = {
   },
   en: {
     tableReference: "the table below",
+    tableLabel: "Table, scrolls sideways",
     headers: ["Format", "Capacity", "Rate € / night", "Rate DA / night"],
     persons: "pax",
     rows: [
@@ -38,6 +48,7 @@ const I18N = {
   },
   ar: {
     tableReference: "الجدول أدناه",
+    tableLabel: "جدول يُمرَّر أفقيًا",
     headers: ["الصيغة", "السعة", "السعر € / ليلة", "السعر DA / ليلة"],
     persons: "أشخاص",
     rows: [
@@ -80,7 +91,7 @@ export function applyPriceTokens(text) {
   for (const [token, value] of Object.entries(subs)) {
     out = out.split(token).join(value);
   }
-  return out;
+  return joinThousands(out);
 }
 
 // ---------------------------------------------------------------
@@ -145,8 +156,19 @@ function expandPricingTables(source, lang) {
     );
 }
 
+/**
+ * Gives each table its own scroll frame, so four columns on a phone scroll
+ * inside the article instead of running off the screen. The frame takes
+ * keyboard focus, as a scroller without a link inside has to. Runs after the
+ * sanitizer, which would strip it, on markup the sanitizer has balanced.
+ */
+function frameTables(html, lang) {
+  const open = `<div class="table-scroll" role="group" tabindex="0" aria-label="${I18N[lang].tableLabel}">`;
+  return html.replace(/<table>[\s\S]*?<\/table>/g, (table) => `${open}${table}</div>`);
+}
+
 export function renderBlogBody(source, lang) {
   const markdown = expandPricingTables(applyPriceTokens(source), lang)
     .replaceAll("{{EXTRA_PERSON_NOTE}}", I18N[lang].extraPersonNote);
-  return sanitizeHtml(marked.parse(markdown, { async: false }), editorialHtml);
+  return frameTables(sanitizeHtml(marked.parse(markdown, { async: false }), editorialHtml), lang);
 }

@@ -96,9 +96,7 @@ export default function BlogArticle() {
         <section className="kit-section article-body">
           <article className="container max-w-3xl">
             <div
-              className={
-                language === "ar" ? "prose-oasis prose-oasis-rtl" : "prose-oasis"
-              }
+              className="prose-oasis"
               dangerouslySetInnerHTML={{ __html: bodyHtml }}
             />
           </article>
