@@ -18,9 +18,12 @@ export default defineConfig(({ mode }) => {
     // The prerendered pages and the browser bundle agree on the copyright year
     // they were built with; the footer then moves to the visitor's year.
     define: { "import.meta.env.VITE_BUILD_YEAR": JSON.stringify(String(new Date().getFullYear())) },
+    // Listen on every interface so a phone on the same Wi-Fi can open the
+    // site at http://<laptop IP>:5173 (Vite prints it as "Network").
     server: {
-      host: "127.0.0.1",
+      host: true,
       port: 5173,
+      strictPort: true,
       watch: { ignored: [path.resolve(import.meta.dirname, "build")] },
     },
     // Discovering the deferred calendar dependencies on first use reloads the
