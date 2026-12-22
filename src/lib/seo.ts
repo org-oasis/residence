@@ -26,6 +26,19 @@ export function fitTitle(title: string, suffixes: readonly string[]): string {
   return title;
 }
 
+/** "Guide 2026", "2026 Guide", "دليل 2026" closing a question title. */
+const YEAR_TAIL = /\s*(?:Guide 2026|2026 Guide|دليل(?: شامل)? 2026)$/u;
+
+/**
+ * An article's document title. The year tail is a freshness hint worth
+ * keeping when it fits; past the budget the question itself matters more.
+ */
+export function articleTitle(title: string, suffixes: readonly string[]): string {
+  const fitted = fitTitle(title, suffixes);
+  if (fitted.length <= TITLE_BUDGET) return fitted;
+  return fitTitle(title.replace(YEAR_TAIL, ""), suffixes);
+}
+
 export function apartmentShareImage(slug: string): string {
   return `/og/apartment-${slug}.jpg`;
 }

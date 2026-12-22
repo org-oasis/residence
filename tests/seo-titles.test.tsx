@@ -3,7 +3,7 @@ import { describe, expect, test } from "bun:test";
 import { allApartments } from "../src/data/appData.ts";
 import { BLOG_ARTICLES } from "../src/lib/blog-data.generated.ts";
 import { LOCALES, dictFor } from "../src/lib/i18n.ts";
-import { fitTitle, TITLE_BUDGET } from "../src/lib/seo.ts";
+import { articleTitle, fitTitle, TITLE_BUDGET } from "../src/lib/seo.ts";
 import { meta as apartmentMeta } from "../src/pages/ApartmentDetail.tsx";
 
 type Descriptor = { title?: string; name?: string; content?: string };
@@ -31,9 +31,15 @@ describe("fitTitle", () => {
   test("no blog title grows past the budget because of a suffix", () => {
     for (const article of BLOG_ARTICLES) {
       const t = dictFor(article.lang);
-      const title = fitTitle(article.title, [t.seo.blogArticleSuffix, t.seo.brandSuffix]);
+      const title = articleTitle(article.title, [t.seo.blogArticleSuffix, t.seo.brandSuffix]);
       expect(title.length).toBeLessThanOrEqual(Math.max(TITLE_BUDGET, article.title.length));
     }
+  });
+
+  test("a year tail gives way before the question does", () => {
+    const long = "Quels sont les sites touristiques incontournables de la wilaya de Skikda ? Guide 2026";
+    expect(articleTitle(long, ["| Résidence Oasis"])).toBe("Quels sont les sites touristiques incontournables de la wilaya de Skikda ?");
+    expect(articleTitle("Plage ? Guide 2026", ["| Résidence Oasis"])).toBe("Plage ? Guide 2026 | Résidence Oasis");
   });
 });
 

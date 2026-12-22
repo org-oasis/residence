@@ -12,7 +12,7 @@ import {
   useLocalizedHref,
   type Lang,
 } from "@/lib/i18n";
-import { buildMeta, fitTitle, SITE_URL } from "@/lib/seo";
+import { articleTitle, buildMeta, SITE_URL } from "@/lib/seo";
 import {
   buildArticleSchema,
   buildBreadcrumbList,
@@ -57,7 +57,7 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
   return buildMeta({
     lang,
     pathname: `/blog/${article.slug}`,
-    title: fitTitle(article.title, [t.seo.blogArticleSuffix, t.seo.brandSuffix]),
+    title: articleTitle(article.title, [t.seo.blogArticleSuffix, t.seo.brandSuffix]),
     description: article.description,
     image: article.ogImage || "/og/og-home.png",
     type: "article",
