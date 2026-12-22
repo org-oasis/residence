@@ -181,10 +181,10 @@ export const en = {
     weeklyDiscount: "−10% from 7 nights",
     seasons: {
       base: "Rest of the year",
-      juneEarly: "June 1 – 15",
+      juneEarly: "June 1 – 14",
       juneLate: "June 15 – 30",
       summer: "July – August",
-      septEarly: "September 1 – 15",
+      septEarly: "September 1 – 14",
       septLate: "September 15 – 30",
     },
     featuresAndAmenities: "Features & Amenities",
@@ -272,7 +272,7 @@ export const en = {
     },
   },
   contact: {
-    title: "Contact Us",
+    title: "Contact Résidence Oasis",
     subtitle: "Send us your dates and the number of people.",
     address: "Address",
     phone: "Phone",
@@ -298,6 +298,14 @@ export const en = {
       parking: {
         question: "Is parking available at the property?",
         answer: "Free street parking right in front of the residence. It is simple kerbside parking, no guard and no fence."
+      },
+      road: {
+        question: "Is the road to the residence paved?",
+        answer: "Not all the way. The last 200 to 300 metres are an unpaved track in a street of houses. The free parking is right in front of the residence."
+      },
+      abroad: {
+        question: "How do I pay the deposit from abroad, without a CCP account?",
+        answer: "The one-night deposit is paid by CCP transfer. If you have no CCP account, message us before you book and we will tell you what is possible. Every apartment is also on Airbnb, where the payment goes through the platform."
       },
       pets: {
         question: "Are pets allowed in the apartments?",

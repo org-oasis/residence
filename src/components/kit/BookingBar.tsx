@@ -5,7 +5,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
-import { nameOf, thumbOf } from "./apartment";
+import { fullNameOf, nameOf, thumbOf } from "./apartment";
 import BookingCta from "./BookingCta";
 import { whatsappHref } from "./contact-links";
 import { useGoogleRating } from "@/lib/google-place";
@@ -54,7 +54,7 @@ export default function BookingBar() {
     <aside className="bbar" aria-label={t.kit.bar.label} data-shown={shown ? "" : undefined} inert={!shown}>
       <div className="container bbar__inner">
         {apartment && name ? (
-          <ApartmentStepper index={index} name={name} image={apartment.image} loc={loc} prev={t.kit.bar.prev} next={t.kit.bar.next} />
+          <ApartmentStepper index={index} name={fullNameOf(t, apartment)} image={apartment.image} loc={loc} prev={t.kit.bar.prev} next={t.kit.bar.next} />
         ) : (
           <p className="bbar__from">
             <small>{siteConfig.name}</small>

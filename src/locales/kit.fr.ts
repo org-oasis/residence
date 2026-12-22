@@ -38,6 +38,15 @@ export const kitFr: typeof kitEn = {
     airbnbRating: "{rating} sur 5, {count} avis sur Airbnb en décembre 2026",
     datesTitle: "Vos dates sont libres ?",
     datesSend: "Envoyer mes dates sur WhatsApp",
+    /** Above the calendar: what a guest must know before asking for dates. Amounts and sizes come from src/data. */
+    stay: "Le {name} de la Résidence Oasis accueille {guests} personnes sur {size} m², avec {rooms}. Il est au {floor}, sans ascenseur.",
+    rooms: {
+      studio: "une pièce et {beds} lits",
+      f2: "une chambre séparée et {beds} lits",
+      f3: "deux chambres et {beds} lits",
+    },
+    howToBook: "Le calendrier montre les nuits déjà réservées. Envoyez-nous vos dates sur WhatsApp : nous bloquons l'appartement 24 heures, et une nuit payée par virement CCP confirme la réservation, soit de {low} à {high} selon la saison. Le reste se règle à l'arrivée, en dinars ou en euros.",
+    beforeComing: "Avant de venir : les 200 à 300 derniers mètres de route ne sont pas goudronnés. Les couples présentent leur livret de famille ou un acte de mariage.",
     essentials: "L'essentiel",
     beachTitle: "La plage est à dix minutes.",
     beachText: "Laissez la voiture où elle est. La plage Larbi Ben M’hidi, anciennement Jeanne d’Arc, est à 700 m de la porte et s’étend sur 7 km.",
@@ -68,7 +77,7 @@ export const kitFr: typeof kitEn = {
     see: "Voir",
   },
   catalog: {
-    lead: "Un studio pour quelques jours, une chambre séparée ou une terrasse en famille. Trouvez votre pied-à-terre à Filfila.",
+    lead: "À la Résidence Oasis : un studio pour quelques jours, une chambre séparée ou une terrasse en famille. Trouvez votre pied-à-terre à Filfila.",
     browse: "Voir les logements",
     compare: "Comparer",
     fromPrice: "{from} {price} {currency} {perNight}",
@@ -79,7 +88,7 @@ export const kitFr: typeof kitEn = {
   },
   guides: {
     homeTitle: "Préparez votre séjour à Filfila",
-    homeLead: "La plage, les tables de poisson, le trajet depuis l'aéroport et les sorties avec les enfants : l'essentiel avant de partir.",
+    homeLead: "La plage, où manger, le trajet depuis l'aéroport et les sorties avec les enfants : l'essentiel avant de partir.",
     detailTitle: "À lire avant votre séjour",
     detailLead: "Trois guides choisis pour ce type d'appartement.",
     all: "Tous les guides",

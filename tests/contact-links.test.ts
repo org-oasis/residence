@@ -48,4 +48,12 @@ describe("every button of the localized pages carries the message", () => {
     );
     expect(bare).toEqual([]);
   });
+
+  test("only the link helper and the site data write a chat address", () => {
+    const allowed = new Set(["components/kit/contact-links.ts", "data/appData.ts"]);
+    const typed = files("").filter(
+      (path) => !allowed.has(path) && /https:\/\/(?:wa\.me|t\.me)\//.test(readFileSync(join(SRC, path), "utf8")),
+    );
+    expect(typed).toEqual([]);
+  });
 });

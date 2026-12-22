@@ -31,7 +31,7 @@ export const HOME_FAQ: HomeFaqItem[] = [
   {
     question: "Où se trouve la Résidence Oasis exactement ?",
     answer:
-      "La résidence est située à Filfila, à 20 km à l'est de Skikda et à 90 km de Constantine. La plage Larbi Ben M'hidi, anciennement Jeanne d'Arc, est à 700 m, Rusica Park à 600 m et le Royal Tulip à 1 km.",
+      "La résidence est située à Filfila, à 20 km à l'est de Skikda et à 90 km de Constantine. La plage Larbi Ben M'hidi, anciennement Jeanne d'Arc, est à 700 m, Rusica Park à 600 m et le Royal Tulip à 1 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
   },
   {
     question: "Quels types d'appartements proposez-vous à Filfila ?",
@@ -39,7 +39,7 @@ export const HOME_FAQ: HomeFaqItem[] = [
   },
   {
     question: "Comment réserver depuis l'étranger ?",
-    answer: `Réservation directe par WhatsApp (${contactInfo.phone.primary}) ou Telegram (@${telegramHandle}). Acompte d'une nuit par virement CCP dans les 24 h, solde à l'arrivée en dinars algériens (DA) ou en euros (€). Aucune caution, aucun frais caché.`,
+    answer: `Réservation directe par WhatsApp (${contactInfo.phone.primary}) ou Telegram (@${telegramHandle}). Acompte d'une nuit par virement CCP dans les 24 h, solde à l'arrivée en dinars algériens (DA) ou en euros (€). Aucune caution, aucun frais caché. Sans compte CCP, écrivez-nous avant de réserver pour savoir ce qui est possible.`,
   },
   {
     question: "Quels sont les tarifs ?",

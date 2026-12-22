@@ -1,4 +1,6 @@
 import { describe, expect, test } from "bun:test";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 import { allApartments, PRICE_EUR_MAX, PRICE_EUR_MIN } from "../src/data/appData.ts";
 import {
@@ -181,5 +183,24 @@ describe("commercial constants", () => {
     // as 5 €), so only guard against a real drift, not against that 1 € rounding.
     expect(Math.abs(EXTRA_PERSON_FEE.eur - eurFrom(EXTRA_PERSON_FEE.dzd))).toBeLessThanOrEqual(1);
     expect(EXTRA_PERSON_FEE.maxExtra).toBeGreaterThan(0);
+  });
+});
+
+describe("season names", () => {
+  const DAY_MS = 86_400_000;
+  /** Every file that writes the dates of a season for people to read. */
+  const FILES = ["src/locales/fr.ts", "src/locales/en.ts", "src/locales/ar.ts", "scripts/blog-html.mjs", "scripts/generate-llms.mjs"];
+  const lastDay = (to) => new Date(Date.parse(`2026-${to}T00:00:00Z`) - DAY_MS).getUTCDate();
+
+  test.each(FILES)("%s: the days written are the days charged, and none is in two seasons", (file) => {
+    const source = readFileSync(join(import.meta.dir, "..", file), "utf8");
+    for (const { key, from, to } of SEASON_WINDOWS) {
+      if (key === "summer") continue;
+      const labels = [...source.matchAll(new RegExp(`\\b${key}: "([^"]+)"`, "g"))].map(([, label]) => label);
+      expect(labels.length).toBeGreaterThan(0);
+      for (const label of labels) {
+        expect({ key, days: label.match(/\d+/g).map(Number) }).toEqual({ key, days: [Number(from.slice(3)), lastDay(to)] });
+      }
+    }
   });
 });

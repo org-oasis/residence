@@ -21,13 +21,13 @@ export type SeasonKey =
 export const SEASON_RATES_DZD: Record<SeasonKey, Record<TierKey, number>> = {
   // Tout le reste de l'année
   base: { studio: 4500, f2: 5000, f2jacuzzi: 13000, f3: 10000 },
-  // 1 – 15 juin
+  // 1 – 14 juin
   juneEarly: { studio: 6000, f2: 7500, f2jacuzzi: 15000, f3: 15000 },
   // 15 – 30 juin
   juneLate: { studio: 7500, f2: 10000, f2jacuzzi: 17000, f3: 20000 },
   // Juillet – Août
   summer: { studio: 10000, f2: 12000, f2jacuzzi: 20000, f3: 30000 },
-  // 1 – 15 septembre
+  // 1 – 14 septembre
   septEarly: { studio: 7500, f2: 10000, f2jacuzzi: 17000, f3: 20000 },
   // 15 – 30 septembre
   septLate: { studio: 6000, f2: 7500, f2jacuzzi: 15000, f3: 15000 },

@@ -135,6 +135,31 @@ function htmlToMarkdown(main, textOf) {
   return blocks;
 }
 
+const VOID_TAGS = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"]);
+
+/** Length of the element that opens at the start of `html`, its own nested tags of that name included. */
+function elementLength(html, openTag, name) {
+  if (VOID_TAGS.has(name) || openTag.endsWith("/>")) return openTag.length;
+  let depth = 0;
+  for (const tag of html.matchAll(new RegExp(`<(/?)${name}\\b[^>]*>`, "gi"))) {
+    depth += tag[1] ? -1 : 1;
+    if (depth === 0) return tag.index + tag[0].length;
+  }
+  return html.length;
+}
+
+/** The page without its decoration: what screen readers skip is no use to a reader of plain text either. */
+function withoutHidden(html) {
+  const kept = [];
+  let rest = html;
+  for (let tag; (tag = /<([a-z][\w-]*)\b[^>]*\saria-hidden="true"[^>]*>/i.exec(rest)); ) {
+    kept.push(rest.slice(0, tag.index));
+    rest = rest.slice(tag.index);
+    rest = rest.slice(elementLength(rest, tag[0], tag[1].toLowerCase()));
+  }
+  return [...kept, rest].join("");
+}
+
 function metaOf(html, key, attr = "name") {
   const re = new RegExp(`<meta[^>]*${attr}="${key}"[^>]*content="([^"]*)"`, "i");
   const alt = new RegExp(`<meta[^>]*content="([^"]*)"[^>]*${attr}="${key}"`, "i");
@@ -143,7 +168,7 @@ function metaOf(html, key, attr = "name") {
 }
 
 export function pageToMarkdown(html, urlPath, pagePaths) {
-  const main = html.match(/<main[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "";
+  const main = withoutHidden(html.match(/<main[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "");
   const canonicalTag = html.match(/<link\b(?=[^>]*\brel="canonical")[^>]*>/i)?.[0] ?? "";
   const canonical = decode(canonicalTag.match(/\bhref="([^"]+)"/i)?.[1] ?? `${SITE}${urlPath}`);
   const textOf = (fragment) => inline(fragment, (href) => markdownLink(href, canonical, pagePaths));
@@ -154,7 +179,11 @@ export function pageToMarkdown(html, urlPath, pagePaths) {
     decode(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? "").split("|")[0].trim();
   const description = metaOf(html, "description");
 
-  const head = [`# ${title}`, DIRECTIVE];
+  // Read on its own, the copy must still say whose page it is.
+  const siteName = metaOf(html, "og:site_name", "property");
+  const heading = !siteName || title.includes(siteName) ? title : `${title} | ${siteName}`;
+
+  const head = [`# ${heading}`, DIRECTIVE];
   if (description) head.push(`*${description}*`);
   head.push(`Canonical HTML version: ${canonical}`);
 

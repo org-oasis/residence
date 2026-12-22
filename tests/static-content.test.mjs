@@ -13,6 +13,8 @@ import LangLayout from "../src/routes/lang-layout";
 import { allApartments, galleryImages } from "../src/data/appData";
 import { BEACHES, RESORTS } from "../src/data/beaches";
 import { beachCopy } from "../src/components/beaches/useBeachCopy";
+import { formatNumber } from "../src/components/home/format";
+import { peakRateDzd, rateDzd, tierForType } from "../src/data/pricing";
 import { dictFor } from "../src/lib/i18n";
 import { LOCALES } from "../src/lib/locales";
 import { SITE_URL } from "../src/lib/site-url";
@@ -80,8 +82,48 @@ test("public pages resolve localized, self-canonical metadata for valid requests
   }
 });
 
+/** The residence as each language writes it. */
+const RESIDENCE = { fr: "Résidence Oasis", en: "Résidence Oasis", ar: "إقامة الواحة" };
+
 for (const lang of LOCALES) {
   const t = dictFor(lang);
+
+  test(`${lang}: the pages that sell name the residence in their own text`, async () => {
+    const pages = [
+      await renderPage(lang, "apartments", "apartments", Apartments),
+      await renderPage(lang, "contact", "contact", Contact),
+    ];
+    for (const { mainText } of pages) expect(mainText).toContain(RESIDENCE[lang]);
+  });
+
+  test(`${lang}: each apartment has a heading of its own`, async () => {
+    const headings = [];
+    for (const { slug } of allApartments) {
+      headings.push((await renderPage(lang, `apartments/${slug}`, "apartments/:slug", ApartmentDetail)).headings[0]);
+    }
+    expect(new Set(headings).size).toBe(allApartments.length);
+  });
+
+  test(`${lang}: an apartment says what a guest must know before asking for dates`, async () => {
+    for (const apartment of allApartments) {
+      const { mainText } = await renderPage(lang, `apartments/${apartment.slug}`, "apartments/:slug", ApartmentDetail);
+      const passage = mainText.slice(mainText.indexOf(t.apartments.availability), mainText.indexOf(t.kit.detail.datesTitle));
+      const tier = tierForType(apartment.type);
+      const facts = [
+        RESIDENCE[lang],
+        formatNumber(lang, apartment.capacity),
+        formatNumber(lang, apartment.size),
+        t.floors[apartment.floor],
+        formatNumber(lang, rateDzd(tier, "base")),
+        formatNumber(lang, peakRateDzd(tier)),
+        "CCP",
+      ];
+      for (const fact of facts) expect(passage).toContain(fact);
+      expect(passage).toMatch(/goudronn|paved|معبّد/u);
+      expect(passage).toMatch(/ascenseur|lift|مصعد/u);
+      expect(passage).toMatch(/livret de famille|family record book|دفتر العائلة/u);
+    }
+  });
 
   test(`${lang}: the listing provides direct links to every apartment without JavaScript`, async () => {
     const page = await renderPage(lang, "apartments", "apartments", Apartments);
@@ -93,7 +135,7 @@ for (const lang of LOCALES) {
   test(`${lang}: an apartment publishes its photo, rates and booking contact before hydration`, async () => {
     const apartment = allApartments.find(({ slug }) => slug === "f2-jacuzzi-3");
     const page = await renderPage(lang, `apartments/${apartment.slug}`, "apartments/:slug", ApartmentDetail);
-    expect(page.headings[0].replaceAll("&amp;", "&")).toBe(t.apartmentNames[apartment.name]);
+    expect(page.headings[0].replaceAll("&amp;", "&")).toBe(`${t.apartmentNames[apartment.name]} ${t.apartmentNumber.number.replace("{id}", apartment.id)}`);
     expect(page.photos.some(({ src, alt }) => src === apartment.images[0] && alt?.trim())).toBe(true);
     expect(page.mainText.replaceAll("&amp;", "&")).toContain(t.apartments.featuresAndAmenities);
     expect(page.mainText).toContain(t.apartments.seasons.summer);

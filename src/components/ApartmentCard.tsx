@@ -19,7 +19,7 @@ import SeasonalPricing from "./apartment-card/SeasonalPricing";
 import { eurFrom, peakRateDzd, tierForType } from "@/data/pricing";
 import ContactButtons from "./apartment-card/ContactButtons";
 import { DZD_UNIT, fill, formatEuro, formatNumber } from "./home/format";
-import { labelOf } from "./kit/apartment";
+import { fullNameOf, labelOf } from "./kit/apartment";
 import ResponsivePhoto from "./kit/ResponsivePhoto";
 import DeferredCalendar from "./calendar/DeferredCalendar";
 import SendDates from "./kit/SendDates";
@@ -33,6 +33,8 @@ export interface ApartmentProps {
   priceeur: number;
   pricedz: number;
   capacity: number;
+  /** Beds of any size, sofas made up as beds included, as the Airbnb listing counts them. */
+  beds: number;
   size: number;
   image: string;
   images: string[];
@@ -94,7 +96,7 @@ export default function ApartmentCard({
         </div>
         <h3 className="catalog-card__title">
           <Link viewTransition to={detailHref}>
-            {translatedName}
+            {fullNameOf(t, apartment)}
             <ArrowRight className="catalog-card__arrow" aria-hidden="true" />
           </Link>
         </h3>

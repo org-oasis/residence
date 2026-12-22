@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { allApartments, galleryImages } from "../src/data/appData";
 import { dictFor, LOCALES } from "../src/lib/i18n";
@@ -18,6 +18,22 @@ describe("gallery photographs", () => {
     for (const { src, category, apartment } of galleryImages) {
       expect({ src, known: category === "apartments" ? ids.has(apartment ?? "") : apartment === undefined }).toEqual({ src, known: true });
     }
+  });
+
+  test("no apartment shows the photograph of another one", () => {
+    const owners = new Map<string, string>();
+    for (const { slug, images } of allApartments) {
+      for (const src of images) {
+        const picture = String(Bun.hash(readFileSync(join(PUBLIC, src))));
+        expect({ src, sameAs: owners.get(picture) }).toEqual({ src, sameAs: undefined });
+        owners.set(picture, `${slug} ${src}`);
+      }
+    }
+  });
+
+  test("every apartment photograph is in the gallery", () => {
+    const shown = new Set(galleryImages.map(({ src }) => src));
+    expect(allApartments.flatMap(({ images }) => images).filter((src) => !shown.has(src))).toEqual([]);
   });
 
   for (const lang of LOCALES) {

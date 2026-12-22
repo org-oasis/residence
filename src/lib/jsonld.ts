@@ -1,4 +1,5 @@
 import type { ApartmentProps } from "@/components/ApartmentCard";
+import { fullNameOf } from "@/components/kit/apartment";
 import {
   allApartments,
   contactInfo,
@@ -86,15 +87,6 @@ function buildAggregateOffer(tier: TierKey, url: string): JsonLd {
   };
 }
 
-/** `apt.name` is a translation key in appData — resolve it before publishing. */
-function apartmentName(apartment: ApartmentProps, lang: Lang): string {
-  const t = dictFor(lang);
-  return (
-    t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] ||
-    apartment.name
-  );
-}
-
 export function buildWebSite(): JsonLd {
   return {
     "@context": "https://schema.org",
@@ -160,7 +152,7 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
         itemOffered: {
           "@type": "Apartment",
           "@id": url,
-          name: apartmentName(apt, lang),
+          name: fullNameOf(dictFor(lang), apt),
           accommodationCategory: apt.type,
           floorSize: {
             "@type": "QuantitativeValue",
@@ -347,6 +339,8 @@ export function buildApartmentSchema({
       maxValue: apartment.capacity,
     },
     accommodationCategory: apartment.type,
+    bed: { "@type": "BedDetails", numberOfBeds: apartment.beds },
+    sameAs: apartment.airbnbLink,
     amenityFeature: apartment.features.map((f) => ({
       "@type": "LocationFeatureSpecification",
       name: f,

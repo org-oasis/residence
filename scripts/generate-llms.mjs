@@ -25,10 +25,10 @@ const OUT = join(ROOT, "public", "llms.txt");
 
 /** French labels for the pricing periods declared in pricing.ts. */
 const SEASON_LABELS = {
-  juneEarly: "1 – 15 juin",
+  juneEarly: "1 – 14 juin",
   juneLate: "15 – 30 juin",
   summer: "juillet – août (haute saison)",
-  septEarly: "1 – 15 septembre",
+  septEarly: "1 – 14 septembre",
   septLate: "15 – 30 septembre",
   base: "reste de l'année",
 };
@@ -107,7 +107,7 @@ Capacités disponibles : ${capacities.join(", ")} personnes par appartement (+ j
 ${allApartments
   .map(
     (a) =>
-      `- [${a.type} - ${a.slug}](${SITE}/fr/apartments/${a.slug}/) : ${a.size} m², ${a.capacity} personnes, à partir de ${a.priceeur} €/nuit (à partir de ${formatDzd(a.pricedz)} DA)`,
+      `- [${a.type} - ${a.slug}](${SITE}/fr/apartments/${a.slug}/) : ${a.size} m², ${a.capacity} personnes, ${a.beds} lits, étage ${a.floor}, à partir de ${a.priceeur} €/nuit (à partir de ${formatDzd(a.pricedz)} DA)`,
   )
   .join("\n")}
 
@@ -121,7 +121,9 @@ ${rateRows}
 
 - Séjour de ${WEEKLY_DISCOUNT_MIN_NIGHTS} nuits ou plus : −${WEEKLY_DISCOUNT_PCT} %
 - Personne supplémentaire au-delà de la capacité annoncée : ${formatDzd(EXTRA_PERSON_FEE.dzd)} DA (~${EXTRA_PERSON_FEE.eur} €) par nuit, ${EXTRA_PERSON_FEE.maxExtra} maximum
-- Disponibilités en temps réel : calendrier de chaque fiche appartement sur le site
+- Réservation : une nuit d'avance par virement CCP sous 24 h, le reste à l'arrivée en dinars ou en euros, sans caution. Annulation gratuite jusqu'à 7 jours avant l'arrivée
+- Disponibilités : le calendrier de chaque fiche appartement montre les nuits réservées ; envoyer ses dates par WhatsApp pour confirmer
+- Accès : les 200 à 300 derniers mètres de route ne sont pas goudronnés. Pas d'ascenseur, appartements du 1er au 3e étage
 
 ## Lieux et points d'intérêt
 

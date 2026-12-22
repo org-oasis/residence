@@ -33,7 +33,7 @@ import { nearestBeaches } from "@/data/beaches";
 import { formatKm } from "@/components/beaches/km";
 import { loadGuides } from "@/lib/blog.server";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
-import { labelOf, nameOf, numberOf, thumbOf } from "@/components/kit/apartment";
+import { fullNameOf, labelOf, nameOf, thumbOf } from "@/components/kit/apartment";
 import BookingCta from "@/components/kit/BookingCta";
 import SendDates from "@/components/kit/SendDates";
 import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
@@ -73,7 +73,8 @@ export const meta: MetaFunction = ({ params }) => {
   const slug = (params.slug ?? "") as string;
   const apt = getApartmentBySlug(slug);
   if (!apt) return routeFailureMeta(lang);
-  const name = t.apartmentNames[apt.name as keyof typeof t.apartmentNames] || apt.name;
+  const name = nameOf(t, apt);
+  const fullName = fullNameOf(t, apt);
   const summary =
     t.apartmentDescriptionsShort[apt.description as keyof typeof t.apartmentDescriptionsShort] || apt.description;
   const label = labelOf(t, apt);
@@ -100,9 +101,9 @@ export const meta: MetaFunction = ({ params }) => {
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
         { name: t.nav.apartments, url: `/${lang}/apartments` },
-        { name, url: `/${lang}${pathname}` },
+        { name: fullName, url: `/${lang}${pathname}` },
       ]),
-      buildApartmentSchema({ apartment: apt, pathname: `/${lang}${pathname}`, name, description: summary }),
+      buildApartmentSchema({ apartment: apt, pathname: `/${lang}${pathname}`, name: fullName, description: summary }),
     ],
   });
 };
@@ -130,12 +131,12 @@ export default function ApartmentDetail() {
 
   const d = t.kit.detail;
   const name = nameOf(t, apartment);
+  const fullName = fullNameOf(t, apartment);
   const tagline =
     t.apartmentDescriptions[apartment.id as keyof typeof t.apartmentDescriptions]?.description ?? "";
   const longDescription =
     t.apartmentDescriptionsShort[apartment.description as keyof typeof t.apartmentDescriptionsShort] ||
     apartment.description;
-  const label = labelOf(t, apartment);
   const tier = tierForType(apartment.type);
   const extra = tier === "f2jacuzzi" || tier === "f3" ? t.kit.compare.extras[tier] : null;
   const unit = DZD_UNIT[language];
@@ -145,6 +146,13 @@ export default function ApartmentDetail() {
   const topic = { apartment: { name, id: apartment.id, phone: apartment.contactPhone } };
   const book = whatsappHref(t.contact.message, topic);
   const summerPrice = `${formatNumber(language, peakRateDzd(tier))} ${unit}`;
+  const stay = fill(d.stay, {
+    name: fullName,
+    guests: formatNumber(language, apartment.capacity),
+    size: formatNumber(language, apartment.size),
+    rooms: fill(d.rooms[tier === "f2jacuzzi" ? "f2" : tier], { beds: formatNumber(language, apartment.beds) }),
+    floor,
+  });
   const amenities = t.home.amenities.features;
   const steps = [1, 2, 3, 4].map((n) => ({
     n,
@@ -178,7 +186,7 @@ export default function ApartmentDetail() {
             <div className="pdp-hero__grid">
               <div className="pdp-panel">
                 <h1 id="apt-title" className="pdp-title">
-                  {name}
+                  {fullName}
                 </h1>
                 <div className="pdp-actions">
                   <BookingCta href={book} price={price} />
@@ -199,7 +207,6 @@ export default function ApartmentDetail() {
                   </p>
                 </div>
                 <ul className="chips">
-                  <li className="chip">{label}</li>
                   <li className="chip">
                     <Waves aria-hidden="true" />
                     {d.chipBeach}
@@ -248,7 +255,7 @@ export default function ApartmentDetail() {
                   <p className="pdp-pick__label">{d.pick}</p>
                   <ul className="swatches">
                     {allApartments.map((a) => {
-                      const aName = nameOf(t, a);
+                      const aName = fullNameOf(t, a);
                       const current = a.slug === apartment.slug;
                       return (
                         <li key={a.slug}>
@@ -257,9 +264,9 @@ export default function ApartmentDetail() {
                             to={loc(`/apartments/${a.slug}`)}
                             className="swatch"
                             aria-current={current ? "page" : undefined}
-                            title={`${aName} ${numberOf(t, a)}`}
+                            title={aName}
                           >
-                            <img src={thumbOf(a.image)} alt={`${aName} ${numberOf(t, a)}`} width={40} height={40} loading="lazy" decoding="async" />
+                            <img src={thumbOf(a.image)} alt={aName} width={40} height={40} loading="lazy" decoding="async" />
                           </Link>
                         </li>
                       );
@@ -271,7 +278,7 @@ export default function ApartmentDetail() {
               <div className="pdp-stage">
                 <PhotoStage
                   images={apartment.images}
-                  alt={name}
+                  alt={fullName}
                   transitionName={APARTMENT_PHOTO_TRANSITION}
                   labels={{ photo: d.photo, prev: d.prevPhoto, next: d.nextPhoto, fullscreen: d.fullscreen }}
                 />
@@ -390,10 +397,19 @@ export default function ApartmentDetail() {
         {/* ---------- Availability ---------- */}
         <section className="kit-section band-tint" aria-labelledby="apt-calendar">
           <div className="container">
-            <h2 id="apt-calendar" className="h-section rv mb-10">
-              {t.apartments.availability}
-            </h2>
-            <DeferredCalendar key={apartment.id} apartmentId={apartment.id} apartmentName={name} />
+            <div className="pdp-before rv">
+              <div className="section-head">
+                <h2 id="apt-calendar" className="h-section">
+                  {t.apartments.availability}
+                </h2>
+                <p className="lead">{stay}</p>
+              </div>
+              <div className="pdp-before__terms">
+                <p>{fill(d.howToBook, { low: price, high: summerPrice })}</p>
+                <p>{d.beforeComing}</p>
+              </div>
+            </div>
+            <DeferredCalendar key={apartment.id} apartmentId={apartment.id} apartmentName={fullName} />
             <SendDates href={book} />
           </div>
         </section>
@@ -454,10 +470,13 @@ export default function ApartmentDetail() {
               {t.apartments.faq.title}
             </h2>
             <FaqList
-              items={([1, 2, 3, 4, 5, 6] as const).map((i) => ({
-                question: t.apartments.faq[`q${i}`],
-                answer: t.apartments.faq[`a${i}`],
-              }))}
+              items={[
+                ...([1, 2, 3, 4, 5, 6] as const).map((i) => ({
+                  question: t.apartments.faq[`q${i}`],
+                  answer: t.apartments.faq[`a${i}`],
+                })),
+                t.contact.questions.abroad,
+              ]}
             />
           </div>
         </section>

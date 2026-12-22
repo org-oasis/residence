@@ -18,3 +18,19 @@ test("markdown cards retain readable labels and only existing twins receive mark
   expect(md).toContain('[Photo](https://residence-oasis.com/assets/photo.avif)');
   expect(md).toContain('[Map](https://residence-oasis.com/en/blog/guide/#map)');
 });
+
+test("a page says whose it is, once", () => {
+  const page = (title) => `<meta property="og:site_name" content="Résidence Oasis"/><main><h1>${title}</h1><p>Filfila</p></main>`;
+  expect(pageToMarkdown(page("F2 Double Classique N°4"), "/", new Set())).toStartWith("# F2 Double Classique N°4 | Résidence Oasis\n");
+  expect(pageToMarkdown(page("Contacter la Résidence Oasis"), "/", new Set())).toStartWith("# Contacter la Résidence Oasis\n");
+});
+
+test("what assistive technology skips is left out of the copy", () => {
+  const html = '<main><h1>Oasis</h1><ul><li>Wi-Fi</li></ul><ul class="echo" aria-hidden="true"><li>Wi-Fi <ul><li>again</li></ul></li></ul>' +
+    '<p><span aria-hidden="true">decor <span>nested</span></span>Kept</p><p><img aria-hidden="true" src="/a.avif">Also kept</p></main>';
+  const md = pageToMarkdown(html, "/", new Set());
+  expect(md.match(/Wi-Fi/g)).toHaveLength(1);
+  expect(md).not.toMatch(/again|decor|nested/);
+  expect(md).toContain("Kept");
+  expect(md).toContain("Also kept");
+});

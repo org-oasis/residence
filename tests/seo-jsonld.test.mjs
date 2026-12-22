@@ -146,6 +146,23 @@ describe("JSON-LD builders", () => {
     expect(schema.occupancy.maxValue).toBe(apartment.capacity);
   });
 
+  test("an apartment gives its beds and its own Airbnb listing", () => {
+    for (const apt of allApartments) {
+      const schema = buildApartmentSchema({ apartment: apt, pathname: `/fr/apartments/${apt.slug}`, name: apt.name, description: apt.description });
+      expect(schema.sameAs).toBe(apt.airbnbLink);
+      expect(schema.bed).toEqual({ "@type": "BedDetails", numberOfBeds: apt.beds });
+    }
+    // Read on the owner's Airbnb listings in December 2026.
+    expect(allApartments.map(({ beds }) => beds)).toEqual([2, 3, 3, 3, 3, 3, 6]);
+  });
+
+  test("no two apartments are offered under one name", () => {
+    for (const lang of LOCALES) {
+      const names = buildLodgingBusiness(lang).makesOffer.map(({ itemOffered }) => itemOffered.name);
+      expect(new Set(names).size).toBe(allApartments.length);
+    }
+  });
+
   test("no raw i18n key leaks into the apartment or article schemas", () => {
     for (const label of ["Apartment", "Article", "Blog", "WebSite"]) {
       for (const [path, value] of leaves(schemas[label])) {

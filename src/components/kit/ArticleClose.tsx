@@ -5,7 +5,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { apartmentsForArticle } from "@/data/article-apartments";
 import { peakRateDzd, tierForType } from "@/data/pricing";
 import { useLocalizedHref } from "@/lib/i18n";
-import { nameOf, numberOf, thumbOf } from "./apartment";
+import { fullNameOf, thumbOf } from "./apartment";
 import { whatsappHref } from "./contact-links";
 
 interface ArticleCloseProps {
@@ -53,7 +53,7 @@ export default function ArticleClose({ slug, title }: ArticleCloseProps) {
                   <img src={thumbOf(apartment.image)} alt="" width={96} height={96} loading="lazy" decoding="async" />
                   <span>
                     <strong>
-                      {nameOf(t, apartment)} {numberOf(t, apartment)}
+                      {fullNameOf(t, apartment)}
                     </strong>
                     <span>{fill(t.landing.board.guests, { n: apartment.capacity })}</span>
                     <span>{fill(t.kit.bar.offSeason, { price: inDinars(apartment.pricedz) })}</span>

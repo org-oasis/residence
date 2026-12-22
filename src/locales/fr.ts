@@ -181,10 +181,10 @@ export const fr = {
     weeklyDiscount: "−10 % dès 7 nuits",
     seasons: {
       base: "Reste de l'année",
-      juneEarly: "1er – 15 juin",
+      juneEarly: "1er – 14 juin",
       juneLate: "15 – 30 juin",
       summer: "Juillet – Août",
-      septEarly: "1er – 15 septembre",
+      septEarly: "1er – 14 septembre",
       septLate: "15 – 30 septembre",
     },
     featuresAndAmenities: "Caractéristiques et commodités",
@@ -272,7 +272,7 @@ export const fr = {
     },
   },
   contact: {
-    title: "Nous Contacter",
+    title: "Contacter la Résidence Oasis",
     subtitle: "Écrivez-nous vos dates et le nombre de personnes.",
     address: "Adresse",
     phone: "Téléphone",
@@ -298,6 +298,14 @@ export const fr = {
       parking: {
         question: "Y a-t-il un parking disponible à l'établissement ?",
         answer: "Parking de rue gratuit, disponible juste en face de la résidence. Il s'agit d'un stationnement simple, sans gardien ni clôture."
+      },
+      road: {
+        question: "La route jusqu'à la résidence est-elle goudronnée ?",
+        answer: "Pas jusqu'au bout. Les 200 à 300 derniers mètres sont un chemin non goudronné, dans un quartier de maisons. Le parking gratuit se trouve juste en face de la résidence."
+      },
+      abroad: {
+        question: "Comment payer l'avance depuis l'étranger, sans compte CCP ?",
+        answer: "L'avance d'une nuit se paie par virement CCP. Si vous n'avez pas de compte CCP, écrivez-nous avant de réserver et nous vous dirons ce qui est possible. Chaque appartement est aussi sur Airbnb, où le paiement passe par la plateforme."
       },
       pets: {
         question: "Les animaux de compagnie sont-ils autorisés dans les appartements ?",

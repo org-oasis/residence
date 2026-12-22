@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 import type { MetaFunction } from "react-router";
 import { buildMeta } from "@/lib/seo";
-import { DEFAULT_LANG, isLang, storedLanguage } from "@/lib/i18n";
+import { DEFAULT_LANG, dictFor, isLang, storedLanguage } from "@/lib/i18n";
+import { whatsappHref } from "@/components/kit/contact-links";
 import {
   buildLodgingBusiness,
   buildWebSite,
@@ -59,7 +60,6 @@ export default function RootRedirect() {
   ]
     .filter(Boolean)
     .join(", ");
-  const phoneDigits = contactInfo.phone.primary.replace(/[^+\d]/g, "");
 
   return (
     <main id="main-content" tabIndex={-1} className="min-h-screen flex flex-col items-center justify-center px-6 py-12 max-w-4xl mx-auto text-center">
@@ -283,7 +283,7 @@ export default function RootRedirect() {
       <footer className="mt-8 text-xs text-muted-foreground">
         <p>
           {addressLine} · WhatsApp{" "}
-          <a href={`https://wa.me/${phoneDigits.replace("+", "")}`}>
+          <a href={whatsappHref(dictFor(DEFAULT_LANG).contact.message)}>
             {contactInfo.phone.primary}
           </a>
         </p>

@@ -19,6 +19,11 @@ export function numberOf(t: Dict, apartment: Pick<ApartmentProps, "id">): string
   return fill(t.apartmentNumber.number, { id: apartment.id });
 }
 
+/** "F2 Double Classique N°4": three apartments share a name, so headings carry the number too. */
+export function fullNameOf(t: Dict, apartment: ApartmentProps): string {
+  return `${nameOf(t, apartment)} ${numberOf(t, apartment)}`;
+}
+
 /** The centered square variant generated for each apartment cover. */
 export function thumbOf(src: string): string {
   return src.replace(/\.avif$/, "-square-288w.avif");

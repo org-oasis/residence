@@ -44,6 +44,15 @@ export const kitEn = {
     airbnbRating: "{rating} out of 5, {count} reviews on Airbnb in December 2026",
     datesTitle: "Are your dates free?",
     datesSend: "Send my dates on WhatsApp",
+    /** Above the calendar: what a guest must know before asking for dates. Amounts and sizes come from src/data. */
+    stay: "The {name} at Résidence Oasis sleeps {guests} in {size} m², with {rooms}. It is on the {floor}, and there is no lift.",
+    rooms: {
+      studio: "one room and {beds} beds",
+      f2: "a separate bedroom and {beds} beds",
+      f3: "two bedrooms and {beds} beds",
+    },
+    howToBook: "The calendar shows the nights already booked. Send us your dates on WhatsApp: we hold the apartment for 24 hours, and one night paid by CCP transfer confirms the booking, from {low} to {high} depending on the season. You pay the rest on arrival, in dinars or euros.",
+    beforeComing: "Before you come: the last 200 to 300 metres of road are not paved. Couples show their family record book or a marriage certificate.",
     essentials: "The essentials",
     beachTitle: "The beach is ten minutes away.",
     beachText: "Leave the car where it is. Larbi Ben M’hidi beach, formerly Jeanne d’Arc, is 700 m from the door and 7 km long.",
@@ -74,7 +83,7 @@ export const kitEn = {
     see: "See",
   },
   catalog: {
-    lead: "A studio for a short break, a separate bedroom, or a terrace for the whole family. Find your place in Filfila.",
+    lead: "At Résidence Oasis: a studio for a short break, a separate bedroom, or a terrace for the whole family. Find your place in Filfila.",
     browse: "See apartments",
     compare: "Compare",
     fromPrice: "{from} {price} {currency} {perNight}",
@@ -85,7 +94,7 @@ export const kitEn = {
   },
   guides: {
     homeTitle: "Plan your stay in Filfila",
-    homeLead: "The beach, seafood tables, the airport run and days out with children: the essentials before you travel.",
+    homeLead: "The beach, where to eat, the airport run and days out with children: the essentials before you travel.",
     detailTitle: "Read before your stay",
     detailLead: "Three guides picked for this type of apartment.",
     all: "All guides",

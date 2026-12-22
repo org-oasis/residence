@@ -20,6 +20,8 @@ const HERO_PHOTO = "/assets/COMMON/04.avif";
 const FAQ_KEYS = [
   "checkInOut",
   "parking",
+  "road",
+  "abroad",
   "pets",
   "restaurant",
   "capacity",

@@ -30,6 +30,7 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.studio.eur,
     pricedz: TIERS.studio.dzd,
     capacity: TIERS.studio.capacity,
+    beds: 2,
     size: 23,
     image: "/assets/1-STUDIO/01.avif",
     images: [
@@ -53,6 +54,7 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.f2.eur,
     pricedz: TIERS.f2.dzd,
     capacity: TIERS.f2.capacity,
+    beds: 3,
     size: 33,
     image: "/assets/2-F2/01.avif",
     images: [
@@ -76,6 +78,7 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.f2jacuzzi.eur,
     pricedz: TIERS.f2jacuzzi.dzd,
     capacity: TIERS.f2jacuzzi.capacity,
+    beds: 3,
     size: 44,
     image: "/assets/3-F2/01.avif",
     images: [
@@ -101,15 +104,17 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.f2.eur,
     pricedz: TIERS.f2.dzd,
     capacity: TIERS.f2.capacity,
+    beds: 3,
     size: 33,
     image: "/assets/4-F2/01.avif",
     images: [
       "/assets/4-F2/01.avif",
-      "/assets/4-F2/02.avif",
-      "/assets/4-F2/03.avif",
-      "/assets/4-F2/04.avif",
-      "/assets/4-F2/05.avif",
-      "/assets/4-F2/06.avif",
+      "/assets/4-F2/07.avif",
+      "/assets/4-F2/08.avif",
+      "/assets/4-F2/09.avif",
+      "/assets/4-F2/10.avif",
+      "/assets/4-F2/11.avif",
+      "/assets/4-F2/12.avif",
     ],
     floor: 2,
     type: "F2",
@@ -126,16 +131,18 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.f2.eur,
     pricedz: TIERS.f2.dzd,
     capacity: TIERS.f2.capacity,
+    beds: 3,
     size: 33,
-    image: "/assets/5-F2/01.avif",
+    // The bedspread in 01 and 03 carries a brand name: they come last until the bedroom is photographed again.
+    image: "/assets/5-F2/06.avif",
     images: [
-      "/assets/5-F2/01.avif",
+      "/assets/5-F2/06.avif",
       "/assets/5-F2/02.avif",
-      "/assets/5-F2/03.avif",
       "/assets/5-F2/04.avif",
       "/assets/5-F2/05.avif",
-      "/assets/5-F2/06.avif",
-      "/assets/5-F2/07.avif"
+      "/assets/5-F2/07.avif",
+      "/assets/5-F2/01.avif",
+      "/assets/5-F2/03.avif"
     ],
     floor: 2,
     type: "F2",
@@ -152,6 +159,7 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.f2.eur,
     pricedz: TIERS.f2.dzd,
     capacity: TIERS.f2.capacity,
+    beds: 3,
     size: 36,
     image: "/assets/6-F2/01.avif",
     images: [
@@ -177,6 +185,7 @@ export const allApartments: ApartmentProps[] = [
     priceeur: TIERS.f3.eur,
     pricedz: TIERS.f3.dzd,
     capacity: TIERS.f3.capacity,
+    beds: 6,
     size: 132,
     image: "/assets/7-F3/01.avif",
     images: [
@@ -251,6 +260,12 @@ export const galleryImages: readonly GalleryPhoto[] = [
 
   // F2 Double Classique images (Apartment 4)
   { id: 51, src: '/assets/4-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '4' },
+  { id: 52, src: '/assets/4-F2/07.avif', category: 'apartments', subject: 'living', apartment: '4' },
+  { id: 53, src: '/assets/4-F2/08.avif', category: 'apartments', subject: 'kitchen', apartment: '4' },
+  { id: 54, src: '/assets/4-F2/09.avif', category: 'apartments', subject: 'kitchen', apartment: '4' },
+  { id: 55, src: '/assets/4-F2/10.avif', category: 'apartments', subject: 'bedroom', apartment: '4' },
+  { id: 56, src: '/assets/4-F2/11.avif', category: 'apartments', subject: 'bathroom', apartment: '4' },
+  { id: 57, src: '/assets/4-F2/12.avif', category: 'apartments', subject: 'bathroom', apartment: '4' },
 
   // F2 Deluxe Double images (Apartment 6)
   { id: 61, src: '/assets/6-F2/01.avif', category: 'apartments', subject: 'kitchen', apartment: '6' },
@@ -337,9 +352,10 @@ export const contactInfo = {
     whatsapp: "https://wa.me/213561472990",
     telegram: "https://t.me/residence_oasis"
   },
+  /** The pin of the residence on Google Maps, not the centre of the embedded map. */
   geo: {
-    latitude: 36.8941843,
-    longitude: 7.024806,
+    latitude: 36.8943125,
+    longitude: 7.0256875,
   },
   map: {
     embedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1213.5907643681207!2d7.024805984390581!3d36.894184300337336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f1cd7a86daeb77%3A0xbfbebfabf4bdedec!2sR%C3%A9sidence%20Oasis!5e0!3m2!1sen!2sdz!4v1752252755553!5m2!1sen!2sdz"

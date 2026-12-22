@@ -39,6 +39,8 @@ describe("the site makes no claim that the owner did not confirm", () => {
     ["nobody has measured the water or the view", /cristallin|crystal clear|imprenable|stunning|المياه الصافية|إطلالة رائعة/iu, "eaux cristallines"],
     ["safety is not a promise", /calme et sûr|quiet, secure|هادئ وآمن|aucun souci signalé|no issue has been reported|لم تُسجَّل/iu, "Un quartier calme et sûr"],
     ["guests also book on Airbnb", /aucune plateforme|no platform|لا منصّة/iu, "Aucune plateforme entre nous"],
+    ["no fish restaurant is confirmed", /tables de poisson|seafood tables|fish restaurants|مطاعم السمك/iu, "les tables de poisson"],
+    ["the calendar follows Airbnb with a delay", /temps réel|real[- ]time|الوقت الحقيقي/iu, "Disponibilités en temps réel"],
     ["no reply time is confirmed", /moins d'une heure|confirmées sous 24 h|within an hour|confirmed within 24|في غضون ساعة|تأكيد التوفر خلال/iu, "Réponse en moins d'une heure"],
   ];
 
@@ -77,6 +79,24 @@ describe("texts that help a guest", () => {
       expect(new Set(Object.values(apartmentDescriptionsShort)).size).toBe(7);
       expect(new Set(Object.values(apartmentDescriptions).map((entry) => entry.description)).size).toBeGreaterThanOrEqual(6);
     }
+  });
+
+  test.each([...LOCALES])("%s: the road and the deposit from abroad are answered before the journey", (lang) => {
+    const { road, abroad } = dictFor(lang).contact.questions;
+    expect(road.answer).toMatch(/200.*300/u);
+    expect(abroad.question).toMatch(/étranger|abroad|الخارج/u);
+    expect(abroad.answer).toContain("CCP");
+    expect(abroad.answer).toContain("Airbnb");
+  });
+
+  test("the map point is the pin of the residence, not the centre of a map", () => {
+    expect(contactInfo.geo).toEqual({ latitude: 36.8943125, longitude: 7.0256875 });
+  });
+
+  test("humans.txt gives the same Facebook page as the site", () => {
+    const humans = readFileSync(join(import.meta.dir, "../public/humans.txt"), "utf8");
+    expect(humans).toContain(contactInfo.social.facebook);
+    expect(humans).not.toContain("profile.php");
   });
 
   test("the rating is the one Google shows, and a guest's town is spelt right", () => {
