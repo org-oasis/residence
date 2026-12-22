@@ -1,8 +1,11 @@
 import type { BlogArticle } from "@/lib/blog-data.generated";
 import type { TierKey } from "./pricing";
 
-/** What a guide card needs: no body, no keywords, nothing else serialized. */
-export type GuideCard = Pick<BlogArticle, "slug" | "title" | "description" | "heroImage" | "heroAlt" | "readingMinutes" | "cluster">;
+/**
+ * What a guide card shows, and nothing more: the loader serializes every field
+ * into the prerendered page, whose first round trip has no bytes to spare.
+ */
+export type GuideCard = Pick<BlogArticle, "slug" | "title" | "heroImage" | "readingMinutes" | "cluster">;
 
 /**
  * Blog guides surfaced outside the blog. Every slug exists in fr, en and ar

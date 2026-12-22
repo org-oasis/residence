@@ -24,7 +24,7 @@ export function loadGuides(lang: Lang, slugs: readonly string[]): GuideCard[] {
   return slugs.flatMap((slug) => {
     const article = BLOG_ARTICLES.find((entry) => entry.slug === slug && entry.lang === lang);
     if (!article) return [];
-    const { title, description, heroImage, heroAlt, readingMinutes, cluster } = article;
-    return [{ slug, title, description, heroImage, heroAlt, readingMinutes, cluster }];
+    const { title, heroImage, readingMinutes, cluster } = article;
+    return [{ slug, title, heroImage, readingMinutes, cluster }];
   });
 }

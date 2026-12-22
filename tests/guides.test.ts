@@ -21,7 +21,7 @@ describe("guides surfaced outside the blog", () => {
   test("a card carries only what it shows", () => {
     const [card] = loadGuides("fr", [HOME_GUIDES[0]]);
     expect(Object.keys(card).sort()).toEqual(
-      ["cluster", "description", "heroAlt", "heroImage", "readingMinutes", "slug", "title"],
+      ["cluster", "heroImage", "readingMinutes", "slug", "title"],
     );
   });
 

@@ -49,7 +49,9 @@ export default function GuideRail({ id, title, lead, guides, tint = false }: Gui
                 <span className="guide__photo hover-zoom">
                   <ResponsiveImage
                     src={guide.heroImage}
-                    alt={guide.heroAlt || guide.title}
+                    // Decorative here: the guide's title names the link, and the
+                    // photo keeps its full description on the article itself.
+                    alt=""
                     sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 45vw, 80vw"
                   />
                 </span>

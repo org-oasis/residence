@@ -11,6 +11,7 @@ import { allApartments, PRICE_EUR_MIN, PRICE_EUR_MAX, PRICE_DZD_MIN, COMMON_FEAT
 import { getFeatureIcon } from "@/lib/iconUtils";
 import { ArrowRight, ChevronDown, Filter, Parking } from "@/components/icons";
 import CompareTable from "@/components/kit/CompareTable";
+import Ticker from "@/components/kit/Ticker";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
@@ -222,6 +223,8 @@ export default function Apartments() {
             ))}
           </ul>
         </section>
+
+        <Ticker />
 
         <section id="compare" className="kit-section band-tint catalog-comparison" aria-labelledby="list-compare">
           <div className="container">
