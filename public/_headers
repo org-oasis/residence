@@ -1,53 +1,25 @@
-# Cache static assets for 1 year
-/assets/*
-  Cache-Control: public, max-age=31536000, immutable
-
-# Cache images for 1 year
-*.avif
-*.webp
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-  Cache-Control: public, max-age=31536000, immutable
-
-# Cache CSS and JS files for 1 year
-*.css
-*.js
-  Cache-Control: public, max-age=31536000, immutable
-
-# Cache fonts for 1 year
-*.woff
-*.woff2
-*.ttf
-*.eot
-  Cache-Control: public, max-age=31536000, immutable
-
-# HTML files - cache for 1 hour
-*.html
-  Cache-Control: public, max-age=3600
-
-# Default cache + security headers for other files.
+# Reference copy of the response headers used in production.
 #
-# NOTE: GitHub Pages (current host) does NOT process this file. Nothing below
-# is served today — treat it as the reference configuration for a future
-# migration to Netlify / Cloudflare Pages (both honor `_headers`) or as the
-# spec to replicate on an edge/CDN. Until then the site ships with no security
-# headers at all; do not count on this file for protection.
+# GitHub Pages (the host) ignores this file. The headers are added by Cloudflare,
+# in the rules "Security headers" and "Hashed JS and CSS: browser cache 1 year".
+# Changing this file changes nothing online: change the rule too, and keep both
+# in step. Netlify and Cloudflare Pages would read this file directly.
 #
-# CSP notes, should it ever be applied:
-#   - 'unsafe-inline' on style-src is required by Tailwind/React inline styles.
-#   - connect-src covers Supabase (REST + realtime over wss) and Places API
-#     (New) for the live Google reviews; img-src covers their authors' avatars.
-#   - frame-src covers the Google Maps embed on the contact page.
-#   - Every other font, image and script is self-hosted, hence 'self' elsewhere.
-#   Verify against the console after any change: a wrong CSP breaks the site
-#   silently for visitors.
+# The Content-Security-Policy has no script-src or default-src on purpose. Every
+# prerendered page starts React from inline scripts, so `script-src 'self'` stops
+# the whole site from running. Cloudflare also injects its Web Analytics script
+# from static.cloudflareinsights.com. Test any stricter policy in a browser first.
 /*
-  Cache-Control: public, max-age=86400
   X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
-  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
-  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://lh3.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://places.googleapis.com; frame-src https://www.google.com; manifest-src 'self'; upgrade-insecure-requests
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; upgrade-insecure-requests
+
+# The file name changes with the content, so browsers can keep these for a year.
+# Image names do not change with the content: never mark them immutable.
+/assets/*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.css
+  Cache-Control: public, max-age=31536000, immutable

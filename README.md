@@ -61,7 +61,17 @@ Actions are pinned to commits, with the release in a comment. Update both togeth
 
 After deployment, verify the production homepage, an apartment's availability, a blog link, and the sitemap. To roll back a release, revert the site change on `main` and let the deployment workflow publish again. Check the deployed commit and the same public pages after the rollback.
 
-The Cloudflare [Markdown worker](infra/cloudflare-markdown-worker.js) is deployed separately through `infra/wrangler.toml`. Direct `.md` URLs are available on GitHub Pages. GitHub Pages does not apply `public/_headers`; configure any production header or cache changes at the serving layer and verify the actual response.
+The Cloudflare [Markdown worker](infra/cloudflare-markdown-worker.js) is deployed separately through `infra/wrangler.toml`. Direct `.md` URLs are available on GitHub Pages.
+
+### Cloudflare
+
+GitHub Pages does not apply `public/_headers`. Cloudflare adds the headers and caches the files, so change these settings in its dashboard and then check the real response:
+
+- **Transform Rules:** security headers on the main domain, and a one-year browser cache for JS and CSS in `/assets/`. `public/_headers` is the reference copy.
+- **Cache Rules:** Cloudflare keeps images in `/assets/` for 1 day and JS and CSS for 30 days. A photo replaced under the same name can take about a day to appear; purge the Cloudflare cache to speed it up.
+- **Redirect Rules:** `www` goes to the main domain with a 301. Its DNS record is a placeholder (`192.0.2.1`) and must stay proxied.
+- **SSL/TLS:** the mode must stay on **Full**. **Full (strict)** takes the site offline, because the GitHub Pages certificate does not cover the domain. HTTPS is forced, the minimum version is TLS 1.2, and HSTS lasts 30 days without subdomains.
+- **Web Analytics:** enabled, and named in the privacy policy. Update the policy if you turn it off.
 
 ## License
 
