@@ -45,6 +45,8 @@ The root page leads to `/fr/`. The `/fr/`, `/en/`, and `/ar/` sites each include
 - Edit rates and capacities in `src/data/pricing.ts`. The apartment pages, price filters, structured data and generated blog tables use that data.
 - `src/lib/seo.ts` and `src/lib/jsonld.ts` contain shared metadata and structured data. `scripts/generate-sitemap.mjs` and `scripts/generate-markdown.mjs` handle the corresponding static files.
 
+The homepage photo itinerary uses native radio controls, with a finite `motion/mini` transition after selection. Apartment filtering uses the same timing tokens in `src/lib/motion-tokens.ts`. Keep content visible in the prerendered page, preserve native navigation, and remove spatial effects when reduced motion is requested.
+
 ## Availability and Airbnb sync
 
 Each apartment calendar displays the current month, future availability, and the previous three complete calendar months of saved reservations. Use **Manage calendar** to request a sign-in code for the authorized owner account. Supabase verifies the code, and its booking policies check owner access through `calendar_is_admin()`. The public calendar uses a separate read-only connection.

@@ -62,6 +62,17 @@ export const kitAr: typeof kitEn = {
     },
     see: "عرض",
   },
+  catalog: {
+    lead: "ستوديو لإقامة قصيرة، أو شقة بغرفة نوم مستقلة، أو تراس تجتمع فيه العائلة. اختر مكان إقامتك في فلفلة.",
+    browse: "عرض الشقق",
+    compare: "مقارنة",
+    fromPrice: "{from} {price} {currency} {perNight}",
+    heroAlt: "المطبخ المفتوح وركن الطعام في شقة إف 3 بإقامة الواحة",
+    all: "كل الشقق",
+    allShort: "الكل",
+    moreFilters: "المزيد من خيارات التصفية",
+    results: "عدد الشقق المعروضة: {count} من {total}",
+  },
   count: {
     apartments: "{n} شقق",
     photos: "{n} صورة",

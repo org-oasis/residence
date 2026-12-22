@@ -5,7 +5,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
-import { nameOf, nightlyDzd, thumbOf } from "./apartment";
+import { nameOf, thumbOf } from "./apartment";
 import { whatsappHref } from "./whatsapp";
 
 /** The bar rises once the reader is this far down the first screen. */
@@ -37,7 +37,7 @@ export default function BookingBar() {
     return () => window.removeEventListener("scroll", update);
   }, [pathname]);
 
-  const price = apartment ? nightlyDzd(apartment) : PRICE_DZD_MIN;
+  const price = apartment?.pricedz ?? PRICE_DZD_MIN;
   const priceText = `${formatNumber(language, price)} ${DZD_UNIT[language]}`;
   const name = apartment ? nameOf(t, apartment) : undefined;
   const href = whatsappHref(
@@ -72,7 +72,7 @@ export default function BookingBar() {
             <span className="lbl-short">{t.kit.bar.book}</span>
           </span>
           <span className="btn-split__price">
-            {!apartment && <small>{t.kit.bar.from} </small>}
+            <small>{t.kit.bar.from}</small>
             {priceText} <small>{t.kit.bar.perNight}</small>
           </span>
         </a>

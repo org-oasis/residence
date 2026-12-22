@@ -12,6 +12,7 @@
 /* ---------- Shared ---------- */
 
 .home-section { padding-block: clamp(5rem, 10vw, 8.5rem); }
+.home .home-section { padding-block: clamp(3.5rem, 7.5vw, 6.25rem); }
 
 .h-section {
   font-family: var(--font-display);
@@ -30,6 +31,8 @@
   color: hsl(var(--muted-foreground));
   max-width: 38rem;
 }
+.home .h-section { font-size: clamp(1.8rem, 1.45rem + 1.18vw, 2.65rem); text-wrap: balance; }
+.home .lead { font-size: 1rem; text-wrap: pretty; }
 
 .btn {
   display: inline-flex;
@@ -73,7 +76,7 @@
 .hero {
   position: relative;
   isolation: isolate;
-  min-height: max(100svh, 38rem);
+  min-height: max(41rem, min(90svh, 56rem));
   display: flex;
   align-items: flex-end;
   color: var(--color-shell);
@@ -81,63 +84,90 @@
   overflow: clip;
 }
 .hero__media { position: absolute; inset: 0; z-index: -2; }
-.hero__img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.hero__img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+@media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
+  .hero__img { animation: hero-photo-arrive 650ms var(--ease-settle) both; }
+}
+@keyframes hero-photo-arrive { from { transform: scale(1.025); } }
 .hero__scrim {
   position: absolute;
   inset: 0;
   z-index: -1;
-  /* The heading and lead wrap over the sky on phones. Keep a minimum scrim
-     across the photograph instead of leaving its brightest area uncovered. */
-  background: linear-gradient(180deg,
-    color-mix(in oklab, var(--home-ink) 65%, transparent) 0%,
-    color-mix(in oklab, var(--home-ink) 70%, transparent) 50%,
-    color-mix(in oklab, var(--home-ink) 93%, transparent) 100%);
+  --hero-shade-direction: 90deg;
+  --hero-shade-mid: 0.60;
+  background:
+    linear-gradient(180deg, rgb(10 29 32 / 0.65), transparent 25%, transparent 63%, rgb(10 29 32 / 0.91)),
+    linear-gradient(var(--hero-shade-direction), rgb(10 29 32 / 0.82) 4%, rgb(10 29 32 / var(--hero-shade-mid)) 42%, transparent 92%);
 }
-.hero__content { width: 100%; padding-block: 7rem clamp(2rem, 5vh, 4rem); }
+[dir="rtl"] .hero__scrim { --hero-shade-direction: 270deg; }
+@media (40rem < width < 64rem) {
+  .hero__scrim { --hero-shade-mid: 0.76; }
+}
+.hero__content { width: 100%; padding-block: 8rem clamp(1.75rem, 4vh, 2.75rem); }
 .hero__title {
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(2.5rem, 1.2rem + 5.2vw, 6.25rem);
-  line-height: 1.02;
-  letter-spacing: -0.018em;
+  font-size: clamp(2rem, 1.32rem + 2.45vw, 3.625rem);
+  line-height: 1.06;
+  letter-spacing: -0.023em;
   overflow-wrap: break-word;
   min-width: 0;
 }
-:lang(ar) .hero__title { line-height: 1.45; letter-spacing: 0; }
-.hero__lead { margin-top: 1.5rem; max-width: 36rem; font-size: clamp(1.05rem, 0.98rem + 0.3vw, 1.25rem); line-height: 1.55; color: color-mix(in oklab, var(--color-shell) 90%, transparent); }
-.hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.hero__title span { display: block; text-wrap: balance; width: fit-content; }
+:lang(ar) .hero__title { line-height: 1.36; letter-spacing: 0; }
+.hero__lead { margin-top: 1rem; max-width: 54ch; font-size: 1rem; line-height: 1.6; color: var(--color-shell); text-wrap: pretty; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.4rem; }
 .hero__facts {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.25rem clamp(2rem, 5vw, 4rem);
-  margin-top: clamp(2rem, 5vh, 3rem);
-  padding-top: 1.5rem;
-  border-top: 1px solid color-mix(in oklab, var(--color-shell) 28%, transparent);
+  gap: 0.9rem clamp(1.5rem, 4vw, 3.5rem);
+  width: fit-content;
+  max-width: 100%;
+  margin-top: clamp(1.45rem, 4vh, 2.2rem);
+  padding-top: 1rem;
+  border-top: 1px solid color-mix(in oklab, var(--color-shell) 45%, transparent);
 }
-.fact { display: flex; flex-direction: column; gap: 0.4rem; color: inherit; }
-.fact__value { display: flex; align-items: baseline; gap: 0.4rem; font-family: var(--font-display); font-size: clamp(1.6rem, 1.2rem + 1.3vw, 2.35rem); line-height: 1; }
-.fact__pre { font-family: var(--font-body); font-size: 0.95rem; }
-.fact__star { width: 1.15rem; height: 1.15rem; color: var(--color-sun); fill: currentColor; align-self: center; }
-.fact__label { font-size: 0.9rem; color: color-mix(in oklab, var(--color-shell) 85%, transparent); }
+.fact { display: flex; flex-direction: column; gap: 0.25rem; color: inherit; }
+.fact__value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem; font-size: clamp(1rem, .85rem + .67vw, 1.2rem); font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.fact__pre { font-size: 0.78rem; font-weight: 400; }
+.fact__star { width: 0.9rem; height: 0.9rem; color: var(--color-sun); fill: currentColor; align-self: center; }
+.fact__label { font-size: 0.82rem; color: var(--color-shell); }
 a.fact:hover .fact__label { text-decoration: underline; text-underline-offset: 3px; }
+a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px; }
 
 @media (max-width: 40rem) {
-  .hero__content { padding-top: 6rem; }
-  .hero__actions .btn { flex: 1 1 100%; }
+  .hero { min-height: max(38rem, min(92svh, 47rem)); }
+  .hero__img { object-position: 54% center; }
+  .hero__scrim {
+    background: linear-gradient(180deg,
+      rgb(10 29 32 / 0.63), rgb(10 29 32 / 0.12) 28%,
+      rgb(10 29 32 / 0.75) 53%, rgb(10 29 32 / 0.95) 100%);
+  }
+  .hero__content { padding-block-start: 7rem; }
+  .hero__actions .btn { min-height: 2.75rem; padding-inline: 0.95rem; font-size: 0.875rem; }
+  .hero__facts { gap: 0.75rem 1.1rem; }
 }
 
-/* ---------- Statement (word highlight) ---------- */
+/* ---------- Statement ---------- */
 
-.statement { padding-block: clamp(6rem, 20svh, 12rem); }
-.statement__text {
+.statement { background: color-mix(in oklab, var(--color-shell) 94%, var(--color-sun)); }
+.statement__body {
+  display: grid;
+  gap: .8rem clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  padding-block: clamp(2.5rem, 5vw, 4.25rem);
+}
+.statement__title {
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(1.85rem, 1rem + 3.5vw, 4.1rem);
-  line-height: 1.16;
+  font-size: clamp(1.55rem, 1.3rem + .95vw, 2rem);
+  line-height: 1.14;
   letter-spacing: -0.012em;
-  max-width: 58rem;
+  text-wrap: balance;
 }
-:lang(ar) .statement__text { line-height: 1.6; letter-spacing: 0; }
+.statement__text { max-width: 62ch; color: var(--home-ink); font-size: 1rem; line-height: 1.65; text-wrap: pretty; }
+:lang(ar) .statement__title { line-height: 1.4; letter-spacing: 0; }
+@media (min-width: 48rem) { .statement__body { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
 
 /* ---------- Apartment board ---------- */
 
@@ -238,13 +268,83 @@ a.fact:hover .fact__label { text-decoration: underline; text-underline-offset: 3
   .board__price { justify-content: flex-end; text-align: end; }
 }
 
-/* ---------- Photo chapters (frame dressing; the moment is in motion.css) ---------- */
+/* ---------- Photo chapters ---------- */
 
-.chapters__head { display: grid; gap: 0.75rem; margin-bottom: clamp(1.25rem, 3vh, 2rem); }
-.chapters__panel { background: hsl(var(--background)); color: hsl(var(--foreground)); border-radius: 1rem; padding: 1.25rem 1.5rem; }
-.chapters__num { display: block; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: hsl(var(--primary)); }
-.chapters__title { margin-top: 0.35rem; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.35rem, 1.15rem + 0.6vw, 1.7rem); line-height: 1.2; }
-.chapters__text { margin-top: 0.5rem; color: hsl(var(--muted-foreground)); line-height: 1.55; }
+.chapters {
+  padding-block: clamp(3rem, 7.5vw, 6rem);
+  background: color-mix(in oklab, var(--color-palm) 63%, black);
+  color: var(--color-shell);
+}
+.chapters__head { display: grid; gap: 0.55rem; margin-block-end: clamp(1.25rem, 3vw, 2.25rem); }
+.chapters__head .lead, .chapters__text { color: color-mix(in oklab, var(--color-shell) 86%, var(--color-palm)); }
+.chapters__layout {
+  min-inline-size: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(.25rem, 1.5vw, 1rem);
+}
+.chapters__choice {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 2.75rem;
+  padding: .5rem .15rem;
+  border-bottom: 1px solid color-mix(in oklab, var(--color-shell) 35%, transparent);
+  color: color-mix(in oklab, var(--color-shell) 83%, var(--color-palm));
+  font-size: clamp(.76rem, .73rem + .35vw, .95rem);
+  text-align: center;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.chapters__choice::after {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -1px;
+  content: "";
+  height: 2px;
+  background: var(--color-sun);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+/* Selection is immediate; only the photograph carries the scene transition. */
+@media (prefers-reduced-motion: reduce) {
+  .chapters__layout *, .chapters__choice::after { transition-property: none; }
+}
+[dir="rtl"] .chapters__choice::after { transform-origin: right center; }
+.chapters__choice:hover { color: var(--color-shell); }
+.chapters__input:checked + .chapters__choice { color: var(--color-sun); font-weight: 600; }
+.chapters__input:checked + .chapters__choice::after { transform: scaleX(1); }
+.chapters__input:focus-visible + .chapters__choice { outline: 2px solid var(--color-sun); outline-offset: 3px; }
+.chapters__scene {
+  grid-area: 2 / 1 / auto / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1rem, 3.5vw, 3.25rem);
+  margin-block-start: .9rem;
+  visibility: hidden;
+}
+.chapters__input:checked + .chapters__choice + .chapters__scene { visibility: visible; }
+.chapters__scene:not(:is(.chapters__input:checked + .chapters__choice + *)) .chapters__frame img { display: none; }
+.chapters__frame {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 16 / 10;
+  overflow: clip;
+  border-radius: 1rem;
+  background: color-mix(in oklab, var(--color-palm) 70%, black);
+  align-self: start;
+}
+.chapters__frame img, .chapters__outgoing { position: absolute; inset: 0; width: 100%; height: 100%; }
+.chapters__frame img { object-fit: cover; }
+.chapters__outgoing { pointer-events: none; background-position: center; background-size: cover; }
+.chapters__unavailable { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; text-align: center; }
+.chapters__caption { align-self: center; }
+.chapters__title { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.35rem, 1.1rem + 1.25vw, 2.25rem); line-height: 1.14; text-wrap: balance; }
+:lang(ar) .chapters__title { line-height: 1.4; }
+.chapters__text { margin-block-start: .6rem; max-width: 42ch; line-height: 1.6; text-wrap: pretty; }
+@media (min-width: 48rem) {
+  .chapters__scene { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); margin-block-start: 1.2rem; }
+}
 
 /* ---------- Amenities ---------- */
 

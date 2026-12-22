@@ -1,21 +1,17 @@
-import type { CSSProperties } from "react";
+import { Fragment } from "react";
 import { Link } from "react-router";
 import { Star, Whatsapp } from "@/components/icons";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
-import { contactInfo, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
+import { contactInfo, googleReviews, PRICE_DZD_MIN } from "@/data/appData";
 import { DZD_UNIT, formatNumber } from "./format";
 
-const step = (i: number) => ({ "--i": i }) as CSSProperties;
+const HERO_PHOTO = "/assets/COMMON/05.avif";
+// Object-fit covers a tall frame with a 1000 × 563 photo. Account for the
+// height as well as the viewport width when choosing its encoded size.
+const HERO_SIZES = "(max-width: 40rem) max(100vw, 67.5rem, min(163.4svh, 83.5rem)), max(100vw, 72.8rem, min(159.8svh, 99.5rem))";
 
-/**
- * The first screen: the Filfila shore full-bleed, what is sold and where in
- * the h1, the booking action, and three hard facts. It enters once, in CSS,
- * so it plays from the prerendered HTML; the photograph is painted at once
- * (React preloads the eager image) and only settles from a slight
- * zoom.
- */
 export default function HomeHero() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
@@ -25,12 +21,12 @@ export default function HomeHero() {
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero__media">
         <ResponsiveImage
-          src={siteConfig.heroImage}
-          sizes="100vw"
+          src={HERO_PHOTO}
+          sizes={HERO_SIZES}
           alt={h.imageAlt}
           loading="eager"
           fetchPriority="high"
-          className="hero__img enter-settle"
+          className="hero__img"
         />
       </div>
       <div className="hero__scrim" aria-hidden="true" />
@@ -38,16 +34,17 @@ export default function HomeHero() {
       <div className="container hero__content">
         <h1 id="hero-title" className="hero__title">
           {h.titleLines.map((line, i) => (
-            <span key={line} className="line-mask enter-line" style={step(i)}>
+            <Fragment key={line}>
+              {i > 0 && " "}
               <span>{line}</span>
-            </span>
+            </Fragment>
           ))}
         </h1>
-        <p className="hero__lead enter-rise" style={step(0)}>
+        <p className="hero__lead">
           {h.lead}
         </p>
 
-        <div className="hero__actions enter-rise" style={step(1)}>
+        <div className="hero__actions">
           <a
             href={contactInfo.social.whatsapp}
             target="_blank"
@@ -62,9 +59,9 @@ export default function HomeHero() {
           </Link>
         </div>
 
-        <ul className="hero__facts enter-rise" style={step(2)}>
+        <ul className="hero__facts">
           <li className="fact">
-            <span className="fact__value">{h.beachValue}</span>
+            <span className="fact__value"><bdi>{h.beachValue}</bdi></span>
             <span className="fact__label">{h.beachLabel}</span>
           </li>
           <li>
@@ -76,7 +73,7 @@ export default function HomeHero() {
             >
               <span className="fact__value">
                 <Star className="fact__star" aria-hidden="true" />
-                {formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 })}
+                <bdi>{formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 })}</bdi>
               </span>
               <span className="fact__label">{h.ratingLabel}</span>
             </a>
@@ -84,7 +81,7 @@ export default function HomeHero() {
           <li className="fact">
             <span className="fact__value">
               <span className="fact__pre">{t.landing.board.from}</span>
-              {formatNumber(language, PRICE_DZD_MIN)} {DZD_UNIT[language]}
+              <bdi>{formatNumber(language, PRICE_DZD_MIN)} {DZD_UNIT[language]}</bdi>
             </span>
             <span className="fact__label">{h.fromLabel}</span>
           </li>

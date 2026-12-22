@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import { useSyncExternalStore, type CSSProperties } from "react";
 import { Link, useParams } from "react-router";
 import type { MetaFunction } from "react-router";
 import {
@@ -27,7 +27,7 @@ import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePag
 import CompareTable from "@/components/kit/CompareTable";
 import FaqList from "@/components/kit/FaqList";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
-import { nameOf, nightlyDzd, thumbOf } from "@/components/kit/apartment";
+import { nameOf, thumbOf } from "@/components/kit/apartment";
 import { whatsappHref } from "@/components/kit/whatsapp";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
@@ -48,6 +48,8 @@ const STRIP = [
   { key: "beachfront", Icon: Waves, deco: "rings" },
 ] as const satisfies ReadonlyArray<{ key: string; Icon: unknown; deco: BadgeDeco }>;
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
+const subscribeSeason = () => () => {};
+const getPrerenderedSeason = () => null;
 
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
@@ -92,6 +94,9 @@ export default function ApartmentDetail() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const apartment = getApartmentBySlug(slug);
+  // The active-season badge describes the visitor's date, which need not be
+  // the date this static page was built. Keep the rate table itself crawlable.
+  const season = useSyncExternalStore(subscribeSeason, currentSeasonKey, getPrerenderedSeason);
 
   if (!apartment) {
     return <RouteFailurePage language={language} />;
@@ -110,12 +115,11 @@ export default function ApartmentDetail() {
   const tier = tierForType(apartment.type);
   const extra = tier === "f2jacuzzi" || tier === "f3" ? t.kit.compare.extras[tier] : null;
   const unit = DZD_UNIT[language];
-  const price = `${formatNumber(language, nightlyDzd(apartment))} ${unit}`;
+  const price = `${formatNumber(language, apartment.pricedz)} ${unit}`;
   const rating = formatNumber(language, googleReviews.rating, { minimumFractionDigits: 1 });
   const floor = t.floors[String(apartment.floor) as keyof typeof t.floors] || String(apartment.floor);
   const book = whatsappHref(t.contact.messagePrefix, { name, id: apartment.id, phone: apartment.contactPhone });
   const telegram = `https://t.me/residence_oasis?text=${encodeURIComponent(`${t.contact.messagePrefix} "${name}" [N°${apartment.id}]`)}`;
-  const season = currentSeasonKey();
   const amenities = t.home.amenities.features;
   const steps = [1, 2, 3, 4].map((n) => ({
     n,
@@ -137,8 +141,7 @@ export default function ApartmentDetail() {
             </Link>
             <div className="pdp-hero__grid">
               <div className="pdp-panel">
-
-                <h1 id="apt-title" className="pdp-title enter-lift" style={step(1)}>
+                <h1 id="apt-title" className="pdp-title">
                   {name}
                 </h1>
                 <div className="pdp-actions">
@@ -149,7 +152,7 @@ export default function ApartmentDetail() {
                       <span className="lbl-short">{t.kit.bar.book}</span>
                     </span>
                     <span className="btn-split__price">
-                      {price} <small>{t.kit.bar.perNight}</small>
+                      <small>{t.kit.bar.from}</small> {price} <small>{t.kit.bar.perNight}</small>
                     </span>
                   </a>
                   <p className="trust">
@@ -172,11 +175,11 @@ export default function ApartmentDetail() {
                   {extra && <li className="chip">{extra}</li>}
                 </ul>
                 {tagline && (
-                  <p className="pdp-tagline enter-rise" style={step(2)}>
+                  <p className="pdp-tagline">
                     {tagline}
                   </p>
                 )}
-                <a className="pdp-rating enter-rise" style={step(2)} href={googleReviews.url} target="_blank" rel="noopener noreferrer">
+                <a className="pdp-rating" href={googleReviews.url} target="_blank" rel="noopener noreferrer">
                   <span className="pdp-rating__stars" aria-hidden="true">
                     {[0, 1, 2, 3, 4].map((i) => (
                       <Star key={i} />
@@ -184,7 +187,7 @@ export default function ApartmentDetail() {
                   </span>
                   <span>{fill(d.rating, { rating })}</span>
                 </a>
-                <ul className="pdp-facts enter-rise" style={step(3)}>
+                <ul className="pdp-facts">
                   <li>
                     <Users aria-hidden="true" />
                     {fill(d.guests, { n: apartment.capacity })}
@@ -198,11 +201,8 @@ export default function ApartmentDetail() {
                     {floor}
                   </li>
                 </ul>
-                <nav className="pdp-pick enter-rise" style={step(4)} aria-label={d.pick}>
-                  <p className="pdp-pick__label">
-                    <span>{d.pick}</span>
-                    <strong>{name}</strong>
-                  </p>
+                <nav className="pdp-pick" aria-label={d.pick}>
+                  <p className="pdp-pick__label">{d.pick}</p>
                   <ul className="swatches">
                     {allApartments.map((a) => {
                       const aName = nameOf(t, a);
@@ -223,7 +223,6 @@ export default function ApartmentDetail() {
                     })}
                   </ul>
                 </nav>
-
               </div>
 
               <div className="pdp-stage">
@@ -348,7 +347,7 @@ export default function ApartmentDetail() {
         </section>
 
         {/* ---------- Four steps, then the other ways to reach us ---------- */}
-        <section className="kit-section band-palm" aria-labelledby="apt-steps">
+        <section className="kit-section band-palm pdp-reservation" aria-labelledby="apt-steps">
           <div className="container">
             <div className="section-head section-head--center rv">
               <h2 id="apt-steps" className="h-section">
@@ -369,10 +368,11 @@ export default function ApartmentDetail() {
               <a className="btn-split" href={book} target="_blank" rel="noopener noreferrer">
                 <span className="btn-split__do">
                   <Whatsapp aria-hidden="true" />
-                  {t.kit.bar.bookOn}
+                  <span className="lbl-long">{t.kit.bar.bookOn}</span>
+                  <span className="lbl-short">{t.kit.bar.book}</span>
                 </span>
                 <span className="btn-split__price">
-                  {price} <small>{t.kit.bar.perNight}</small>
+                  <small>{t.kit.bar.from}</small> {price} <small>{t.kit.bar.perNight}</small>
                 </span>
               </a>
               <a className="btn btn--glass press" href={telegram} target="_blank" rel="noopener noreferrer">

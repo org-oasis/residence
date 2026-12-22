@@ -35,21 +35,19 @@ export const meta: MetaFunction = ({ params }) => {
 };
 
 /**
- * The home page, in the order a guest decides: where it is and what it costs
- * (hero), why here (statement), which apartment (board), what a day looks
- * like (chapters), what is included, what guests said, how far things are,
- * and how to book. The wrapper clips sideways overflow with overflow-x: clip,
- * never hidden, so the pinned chapters keep their sticky frame.
+ * Let guests see the coast and explore a day in Filfila before comparing
+ * apartments. The wrapper clips sideways overflow without creating a second
+ * scrolling container for the sticky apartment preview.
  */
 export default function Index() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <Navbar overlay />
-      <main id="main-content" tabIndex={-1} className="flex-1">
+      <main id="main-content" tabIndex={-1} className="home flex-1">
         <HomeHero />
         <Statement />
-        <ApartmentBoard />
         <PhotoChapters />
+        <ApartmentBoard />
         <HomeAmenities />
         <HomeReviews />
         <HomeWhere />

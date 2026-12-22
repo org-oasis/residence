@@ -224,7 +224,7 @@ export const en = {
     }
   },
   apartments: {
-    title: "Our Apartments",
+    title: "Our apartments",
     or: "or",
     subtitle: "Discover our selection of accommodations that meet all preferences",
     conditionsText: "Terms of Use",
@@ -434,7 +434,7 @@ export const en = {
     },
     "3": {
       name: "F2 Suite Jacuzzi & Sauna",
-      description: "Modern elegant apartment with contemporary design and premium jacuzzi."
+      description: "A private Jacuzzi and sauna, with an equipped kitchen and a living room for evenings in."
     },
     "4": {
       name: "F2 Double Classic",
@@ -450,7 +450,7 @@ export const en = {
     },
     "7": {
       name: "F3 Private Terrace",
-      description: "Luxury apartment with premium finishes, private terrace, equipped and deluxe kitchen, separate bathroom and toilet."
+      description: "A private terrace for time together, an equipped kitchen, and a toilet separate from the bathroom."
     }
   },
   apartmentNames: {

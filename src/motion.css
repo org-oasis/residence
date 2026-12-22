@@ -101,108 +101,7 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 @keyframes vt-out { to { opacity: 0; } }
 @keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
 
-/* ---------- 4. Statement ---------- */
-
-/* The text stays in full ink if the browser lacks view timelines. */
-.wh-word--strong { color: hsl(var(--primary)); }
-@supports (animation-timeline: view()) and (view-timeline-name: --statement) and (animation-range: cover 0% cover 100%) {
-  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-    .statement__text {
-      view-timeline-name: --statement;
-      view-timeline-inset: 50% 22%;
-    }
-    .wh-word {
-      animation: word-ink auto linear both;
-      animation-timeline: --statement;
-      animation-range: cover var(--word-start) cover var(--word-end);
-    }
-    .wh-word--strong { --word-unread: 0.68; }
-  }
-}
-@keyframes word-ink {
-  from { opacity: var(--word-unread, 0.52); }
-  to { opacity: 1; }
-}
-
-/* ---------- 5. Photo chapters ---------- */
-
-/* The baseline is a readable stack, with no hidden chapters. */
-.chapters { padding-block: clamp(5rem, 10vw, 8.5rem); }
-.chapters__list { display: grid; gap: 3rem; }
-.chapters__frame { position: relative; aspect-ratio: 16 / 10; border-radius: 1.25rem; overflow: clip; background: hsl(var(--muted)); }
-.chapters__frame img { width: 100%; height: 100%; object-fit: cover; }
-.chapters__panel { margin-block-start: 1.25rem; }
-
-/* The contain range starts when the tall section's top meets the viewport
-   top and ends when its bottom meets the viewport bottom. */
-@supports (animation-timeline: view()) and (view-timeline-name: --chapters) and (animation-range: contain 0% contain 100%) {
-  @media (scripting: enabled) and (prefers-reduced-motion: no-preference)
-    and (min-width: 48rem) and (min-height: 600px) {
-    .chapters {
-      --chapter-step: calc(100% / max(1, var(--chapter-transitions)));
-      height: calc(var(--chapter-transitions) * 70svh + 100svh);
-      padding-block: 0;
-      view-timeline-name: --chapters;
-      view-timeline-inset: 0;
-    }
-    .chapters__sticky { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; padding-block: 5.5rem 1.5rem; }
-    .chapters__stage { flex: 1; min-height: 0; display: flex; }
-    .chapters__list { position: relative; flex: 1; display: block; }
-    .chapters__item {
-      --chapter-enter: calc((var(--chapter-index) - 1) * var(--chapter-step));
-      --chapter-full: calc(var(--chapter-enter) + 0.8 * var(--chapter-step));
-      --chapter-caption: calc(var(--chapter-enter) + 0.6 * var(--chapter-step));
-      --chapter-leave: calc(var(--chapter-index) * var(--chapter-step));
-      --chapter-gone: calc(var(--chapter-leave) + 0.2 * var(--chapter-step));
-      position: absolute;
-      inset: 0;
-    }
-    .chapters__frame { position: absolute; inset: 0; aspect-ratio: auto; }
-    .chapters__item:not(:first-child) .chapters__frame {
-      animation: chapter-uncover auto linear both;
-      animation-timeline: --chapters;
-      animation-range: contain var(--chapter-enter) contain var(--chapter-full);
-    }
-    .chapters__panel {
-      position: absolute;
-      inset-block-end: clamp(1rem, 3vw, 2.5rem);
-      inset-inline-start: clamp(1rem, 3vw, 2.5rem);
-      max-width: min(27rem, calc(100% - 2rem));
-      margin: 0;
-    }
-    .chapters__item:first-child:not(:last-child) .chapters__panel {
-      animation: chapter-leave auto linear forwards;
-      animation-timeline: --chapters;
-      animation-range: contain var(--chapter-leave) contain var(--chapter-gone);
-    }
-    .chapters__item:not(:first-child):not(:last-child) .chapters__panel {
-      animation: chapter-enter auto linear both, chapter-leave auto linear forwards;
-      animation-timeline: --chapters, --chapters;
-      animation-range:
-        contain var(--chapter-caption) contain var(--chapter-full),
-        contain var(--chapter-leave) contain var(--chapter-gone);
-    }
-    .chapters__item:last-child:not(:first-child) .chapters__panel {
-      animation: chapter-enter auto linear both;
-      animation-timeline: --chapters;
-      animation-range: contain var(--chapter-caption) contain var(--chapter-full);
-    }
-  }
-}
-@keyframes chapter-uncover {
-  from { clip-path: inset(100% 0 0); }
-  to { clip-path: inset(0); }
-}
-@keyframes chapter-enter {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: none; }
-}
-@keyframes chapter-leave {
-  from { opacity: 1; }
-  to { opacity: 0; }
-}
-
-/* ---------- 6. Distance ruler ---------- */
+/* ---------- 4. Distance ruler ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
   .ruler[data-draw] { --ruler-duration: 1600ms; --ruler-shift: -0.5rem; }
@@ -222,7 +121,7 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 @keyframes ruler-point { from { opacity: 0; scale: 0.6; } }
 @keyframes ruler-label { from { opacity: 0; translate: var(--ruler-shift); } }
 
-/* ---------- 7. Number ticker ---------- */
+/* ---------- 5. Number ticker ---------- */
 
 .nt { direction: ltr; unicode-bidi: isolate; position: relative; display: inline-flex; line-height: 1.15; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: clip; }
 .nt__track { position: relative; display: block; }
@@ -233,7 +132,7 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
   inset-block-start: var(--nt-previous-offset);
 }
 
-/* ---------- 8. Reduced motion ---------- */
+/* ---------- 6. Reduced motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {
   .hover-lift:hover,

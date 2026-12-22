@@ -62,6 +62,17 @@ export const kitFr: typeof kitEn = {
     },
     see: "Voir",
   },
+  catalog: {
+    lead: "Un studio pour quelques jours, une chambre séparée ou une terrasse en famille. Trouvez votre pied-à-terre à Filfila.",
+    browse: "Voir les logements",
+    compare: "Comparer",
+    fromPrice: "{from} {price} {currency} {perNight}",
+    heroAlt: "Cuisine ouverte et coin repas de l’appartement F3 à la Résidence Oasis",
+    all: "Tous les logements",
+    allShort: "Tous",
+    moreFilters: "Plus de filtres",
+    results: "{count} logements sur {total}",
+  },
   count: {
     apartments: "{n} appartements",
     photos: "{n} photos",

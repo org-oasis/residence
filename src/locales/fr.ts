@@ -224,7 +224,7 @@ export const fr = {
     }
   },
   apartments: {
-    title: "Nos Appartements",
+    title: "Nos appartements",
     or: "ou",
     subtitle: "Découvrez notre sélection d'hébergements qui répondent à toutes les préférences",
     conditionsText: "Conditions d'utilisation",
@@ -434,7 +434,7 @@ export const fr = {
     },
     "3": {
       name: "F2 Jacuzzi & Sauna",
-      description: "Appartement moderne élégant, design moderne et spacieux avec un magnifique jacuzzi premium pour une détente optimale."
+      description: "Un jacuzzi et un sauna rien qu’à vous, avec une cuisine équipée et un salon pour les soirées à la résidence."
     },
     "4": {
       name: "F2 Double Classique",
@@ -450,7 +450,7 @@ export const fr = {
     },
     "7": {
       name: "F3 Terrasse Privée",
-      description: "Appartement luxe, finition premium, terrasse privative, cuisine équipée et deluxe, salle de bain et toilettes séparées."
+      description: "Une terrasse privée pour se retrouver, une cuisine équipée et des toilettes séparées de la salle de bain."
     }
   },
   apartmentNames: {
