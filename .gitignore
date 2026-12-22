@@ -75,7 +75,8 @@ test-results/
 # ============================================================
 # Agent / tooling session state (private, never public)
 # ============================================================
-.claude/
+.claude/*
+!.claude/settings.json
 .omc/
 .tokensave/
 .cursor/
