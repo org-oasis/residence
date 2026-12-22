@@ -164,4 +164,9 @@ for (const lang of LOCALES) {
     expect(page.mainText).toContain(policy.sections[0].heading);
     expect(page.mainText).toContain(policy.lastUpdated);
   });
+
+  test(`${lang}: the privacy policy names the visit statistics Cloudflare runs`, async () => {
+    const page = await renderPage(lang, "legal/confidentialite", "legal/:slug", Legal);
+    expect(page.mainText).toContain("Cloudflare Web Analytics");
+  });
 }

@@ -453,7 +453,7 @@ export const fr = {
         },
         {
           heading: "Cookies et traceurs",
-          body: "Le site ne pose aucun cookie publicitaire et n'utilise aucun outil de mesure d'audience (ni Google Analytics, ni Meta Pixel). La langue que vous choisissez est conservée dans le localStorage de votre navigateur. La carte de la page Contact et les avis affichés sur l'accueil viennent de Google : quand ils se chargent, votre navigateur contacte Google, qui reçoit votre adresse IP et peut déposer ses propres cookies. Le calendrier de disponibilités est lu chez notre hébergeur de données, Supabase."
+          body: "Le site ne pose aucun cookie publicitaire et n'utilise ni Google Analytics, ni Meta Pixel. La fréquentation est mesurée avec Cloudflare Web Analytics : un petit script de Cloudflare compte les pages vues et mesure leur vitesse d'affichage. Selon Cloudflare, il n'utilise ni cookie ni localStorage, et ne cherche pas à reconnaître les visiteurs par leur adresse IP ou leur navigateur. La langue que vous choisissez est conservée dans le localStorage de votre navigateur. La carte de la page Contact et les avis affichés sur l'accueil viennent de Google : quand ils se chargent, votre navigateur contacte Google, qui reçoit votre adresse IP et peut déposer ses propres cookies. Le calendrier de disponibilités est lu chez notre hébergeur de données, Supabase."
         },
         {
           heading: "Durée de conservation",

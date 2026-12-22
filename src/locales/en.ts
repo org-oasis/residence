@@ -453,7 +453,7 @@ export const en = {
         },
         {
           heading: "Cookies and Trackers",
-          body: "The site sets no advertising cookies and uses no audience measurement tool (no Google Analytics, no Meta Pixel). The language you choose is kept in your browser's localStorage. The map on the Contact page and the reviews shown on the home page come from Google: when they load, your browser contacts Google, which receives your IP address and may set its own cookies. The availability calendar is read from our data host, Supabase."
+          body: "The site sets no advertising cookies and uses neither Google Analytics nor Meta Pixel. Visits are measured with Cloudflare Web Analytics: a small Cloudflare script counts page views and measures how fast pages load. According to Cloudflare, it uses no cookies or localStorage, and does not try to recognise visitors by their IP address or browser. The language you choose is kept in your browser's localStorage. The map on the Contact page and the reviews shown on the home page come from Google: when they load, your browser contacts Google, which receives your IP address and may set its own cookies. The availability calendar is read from our data host, Supabase."
         },
         {
           heading: "Retention Period",
