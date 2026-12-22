@@ -12,7 +12,7 @@ cp .env.example .env.local
 bun run dev
 ```
 
-The dev server listens on `http://127.0.0.1:5173`. To enable availability, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` to the public project URL and publishable key. Both can stay empty to browse the site without a calendar connection. A `VITE_` variable is part of the browser build, so keep service credentials in the sync workflow's secrets.
+The dev server listens on port 5173 on every network interface: open `http://localhost:5173` here, or the `Network` address it prints from a phone on the same Wi-Fi. Use it on networks you trust. To enable availability, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` to the public project URL and publishable key. Both can stay empty to browse the site without a calendar connection. A `VITE_` variable is part of the browser build, so keep service credentials in the sync workflow's secrets.
 
 | Command | What it does |
 |---|---|
@@ -55,7 +55,9 @@ The [Airbnb sync workflow](.github/workflows/sync-airbnb.yml) uses server-side c
 
 ## Deployment and rollback
 
-The [pull request workflow](.github/workflows/quality.yml) installs locked dependencies, audits them, generates the build inputs once, and runs type checking, lint, test coverage and Chromium checks. It uses synthetic calendar settings. The [deployment workflow](.github/workflows/deploy.yml) runs the same checks on `main` with the public production calendar settings and uploads the tested `build/client/` directory to GitHub Pages. Configure the existing `github-pages` environment with `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
+The [pull request workflow](.github/workflows/quality.yml) installs locked dependencies, audits them, generates the build inputs once, and runs type checking, lint, test coverage and Chromium checks. It uses synthetic calendar settings. The [deployment workflow](.github/workflows/deploy.yml) runs the same checks on `main` with the public production calendar settings and uploads the tested `build/client/` directory to GitHub Pages. Its build job can only read; a second job publishes the tested artifact. It needs the repository secrets `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. Two more are optional and turn on the live Google rating and reviews: `VITE_GOOGLE_MAPS_API_KEY` (a browser key restricted to the site's domains and to Places API (New)) and `VITE_GOOGLE_PLACE_ID`.
+
+Actions are pinned to commits, with the release in a comment. Update both together.
 
 After deployment, verify the production homepage, an apartment's availability, a blog link, and the sitemap. To roll back a release, revert the site change on `main` and let the deployment workflow publish again. Check the deployed commit and the same public pages after the rollback.
 

@@ -30,11 +30,8 @@ public/og/apartment-*.jpg
 # Environment & secrets (NEVER commit)
 # ============================================================
 .env
-.env.local
-.env.*.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
+!.env.example
 # .env.example IS tracked on purpose (template for new contributors)
 
 # ============================================================
