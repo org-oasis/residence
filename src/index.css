@@ -272,10 +272,11 @@ html { scroll-padding-top: 6rem; scroll-padding-bottom: 6rem; }
   }
 }
 
-/* Booked days */
+/* Booked days: red, at the owner's request. The dark red text stays readable
+   (4.7:1) once the disabled opacity above is applied. */
 .rdp-shell .rdp-booked-public {
-  background-color: color-mix(in oklab, var(--color-dune) 62%, var(--color-shell));
-  color: hsl(var(--foreground));
+  background-color: rgb(254 226 226);
+  color: rgb(153 27 27);
   text-decoration: line-through;
   font-weight: 500;
 }

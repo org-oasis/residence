@@ -53,7 +53,7 @@ test("availability loads on scroll and exposes three full months of read-only bo
   const blocked = page.locator(`[data-day="${historicalBooking.start_date}"].rdp-booked-public`);
   await expect(blocked).toHaveAttribute("data-disabled", "true");
   await expect(blocked).toHaveCSS("text-decoration-line", "line-through");
-  await expect(blocked).not.toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+  await expect(blocked).toHaveCSS("background-color", "rgb(254, 226, 226)");
   await expect(previous).toBeDisabled();
 });
 
