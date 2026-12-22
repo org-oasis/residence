@@ -116,7 +116,7 @@ For a place that is not listed, give no distance and no time.
 
 ### Claims that were published by mistake
 
-Never write them again: a "Filfila nature reserve", a market in Filfila, Stora 20 minutes away, Grande Plage in the town centre, a ground-floor apartment, a lift, guarded or closed parking, fixed times for the return of the boats at Stora, swimming allowed everywhere, a reception "without any formality", a bank transfer, a commission of 15 to 20 % saved by booking direct, a direct price lower than Airbnb, a residence on the seafront (it is 700 m from the beach), a sea view, a 24-hour reception (guests reach the owner by phone or WhatsApp), pets accepted, a terrace of 132 m² (that is the whole F3), an occupancy rate, a number of weeks to book ahead, a loyalty discount, a sofa bed, new bedding.
+Never write them again: waterfalls in the wilaya (none could be confirmed; only `cascades-wilaya-skikda` speaks of them, to say so), a "Filfila nature reserve", a market in Filfila, Stora 20 minutes away, Grande Plage in the town centre, a ground-floor apartment, a lift, guarded or closed parking, fixed times for the return of the boats at Stora, swimming allowed everywhere, a reception "without any formality", a bank transfer, a commission of 15 to 20 % saved by booking direct, a direct price lower than Airbnb, a residence on the seafront (it is 700 m from the beach), a sea view, a 24-hour reception (guests reach the owner by phone or WhatsApp), pets accepted, a terrace of 132 m² (that is the whole F3), an occupancy rate, a number of weeks to book ahead, a loyalty discount, a sofa bed, new bedding.
 
 ## Form
 

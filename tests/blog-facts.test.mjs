@@ -4,7 +4,7 @@ import { join } from "node:path";
 
 import { allApartments } from "../src/data/appData.ts";
 import { WEEKLY_DISCOUNT_PCT } from "../src/data/pricing.ts";
-import { ARTICLES, BLOG_DIR } from "./helpers/blog-corpus.mjs";
+import { ARTICLES, BLOG_DIR, sentences } from "./helpers/blog-corpus.mjs";
 
 /** Fold accents so "aéroport" and "aeroport" are the same needle. */
 const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -345,5 +345,52 @@ describe("linen is provided once and is not changed during the stay", () => {
       promises(text, id.split("/")[1].replace(".md", "")).map((s) => `${id}: ${s.trim().slice(0, 160)}`),
     );
     expect(offenders).toEqual([]);
+  });
+});
+
+describe("no waterfall in the wilaya is confirmed", () => {
+  // `cascades-wilaya-skikda` says that nobody could confirm one, so no other
+  // article may offer waterfalls as an outing. A sentence that says so is fine.
+  const WATERFALL = /\bcascades?\b|waterfall|شلال/iu;
+  const DENIED = /confirm|مؤكد|تأكيد|Guelma|قالمة/iu;
+  const promisesWaterfall = (text) => sentences(text).some((line) => WATERFALL.test(line) && !DENIED.test(line));
+
+  test("the pattern catches the claim and lets the honest sentence pass", () => {
+    expect(promisesWaterfall("Une voiture est utile pour Collo ou les cascades de l'arrière-pays.")).toBe(true);
+    expect(promisesWaterfall("The wilaya's waterfalls take half a day.")).toBe(true);
+    expect(promisesWaterfall("تستغرق شلالات الولاية نصف يوم.")).toBe(true);
+    expect(promisesWaterfall("Aucune cascade n'a pu être confirmée dans la wilaya.")).toBe(false);
+  });
+
+  test("no other article offers one", () => {
+    const offers = ARTICLES.filter(({ slug, text }) => slug !== "cascades-wilaya-skikda" && promisesWaterfall(text));
+    expect(offers.map(({ id }) => id)).toEqual([]);
+  });
+});
+
+test("Arabic articles write the name of the residence one way", () => {
+  const transcribed = /ريزيد[وا]?نس|ريزدانس|أوازيس|أواسيس/u;
+  expect(ARTICLES.filter(({ lang, text }) => lang === "ar" && transcribed.test(text)).map(({ id }) => id)).toEqual([]);
+});
+
+describe("the residence has no reception desk", () => {
+  // Guests reach the owner by phone, WhatsApp or Telegram. Hotels do have a
+  // desk, and "réception" is also a party, so only desk wordings are refused.
+  const DESK = [
+    /réception (?:de la résidence|de son hébergement|reste joignable)|dispose d'une réception|prévenir la réception/iu,
+    /(?:residence|accommodation)['’]s (?:reception|front desk)|front desk remains|residence has a reception/iu,
+    /استقبال الإقامة(?!\p{L})|الاستقبال متاح/u,
+  ];
+  const hasDesk = (text) => DESK.some((pattern) => pattern.test(text));
+
+  test("the patterns catch a desk and let a party or a hotel pass", () => {
+    expect(hasDesk("La réception reste joignable par WhatsApp.")).toBe(true);
+    expect(hasDesk("Ask at the residence's front desk.")).toBe(true);
+    expect(hasDesk("الاستفسار لدى استقبال الإقامة قبل الانطلاق")).toBe(true);
+    expect(hasDesk("Une réception familiale demande l'accord du propriétaire. Un hôtel a une réception.")).toBe(false);
+  });
+
+  test("no article sends guests to one", () => {
+    expect(ARTICLES.filter(({ text }) => hasDesk(text)).map(({ id }) => id)).toEqual([]);
   });
 });

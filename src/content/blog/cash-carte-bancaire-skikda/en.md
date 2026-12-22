@@ -20,7 +20,7 @@ faq:
   - q: "How much cash should I plan for a week in Skikda?"
     a: "It depends on the pace of the stay, but it's better to plan generously than run short of cash along the way, especially at weekends when some exchange offices close. The budget mostly depends on restaurant meals, excursions and shopping, on top of the accommodation balance paid on arrival."
   - q: "Is there a risk to traveling with a lot of cash in Algeria?"
-    a: "The main risk is loss or forgetfulness rather than day-to-day insecurity. It is recommended to split cash between several bags, keep a photo of important banknotes and avoid displaying large sums in public, as in any destination. The residence has a reception you can reach for any logistical question on arrival."
+    a: "The main risk is loss or forgetfulness rather than day-to-day insecurity. It is recommended to split cash between several bags, keep a photo of important banknotes and avoid displaying large sums in public, as in any destination. You can reach the owner by phone, WhatsApp or Telegram with any question about your arrival."
 ---
 
 <p>In Skikda, it's best to arrive with <strong>cash in Algerian dinars (DZD)</strong>: the vast majority of shops do not accept international Visa and Mastercard bank cards. For withdrawals at a cash machine, ask your bank before travelling whether your card works in Algeria. Preparing cash before departure avoids any unpleasant surprise once on site.</p>
@@ -146,4 +146,4 @@ faq:
 <p class="p2">It depends on the pace of the stay, but it's better to <strong>plan generously</strong> than run short of cash along the way, especially at weekends when some exchange offices close. The budget mostly depends on meals, excursions and shopping, on top of the accommodation balance paid on arrival.</p>
 
 <h3 class="p1">Is there a risk to traveling with a lot of cash in Algeria?</h3>
-<p class="p2">The main risk is <strong>loss or forgetfulness</strong> rather than day-to-day insecurity. It is recommended to split cash between several bags and avoid displaying large sums in public, as in any destination. The residence's reception remains reachable for any logistical question on arrival.</p>
+<p class="p2">The main risk is <strong>loss or forgetfulness</strong> rather than day-to-day insecurity. It is recommended to split cash between several bags and avoid displaying large sums in public, as in any destination. You can reach the owner by phone, WhatsApp or Telegram with any question about your arrival.</p>

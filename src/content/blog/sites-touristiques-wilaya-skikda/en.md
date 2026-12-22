@@ -1,151 +1,132 @@
 ---
 title: "Must-See Tourist Sites in the Skikda Region: 2026 Guide"
-description: "Beaches, heritage, waterfalls and excursions: an overview of the must-see tourist sites in the Skikda region to plan your 2026 stay."
+description: "Beaches, Stora harbour, a Roman theatre, the Guerbès wetland, Collo and Cap Bougaroun: the sites of the Skikda region, with distances and driving times."
 heroAlt: "Long sandy beach lined with palm trees and buildings, with mountains behind"
 faq:
   - q: "What are the must-see tourist sites in the Skikda region?"
-    a: "The must-sees fall into four groups: beaches (Filfila, Stora, Grande Plage), natural sites (Cap Bougaroun, inland waterfalls, the Stora-Carrière hike), heritage (historical remains, mosques, museum, souks) and family activities (Marina d'Or Water Park, boat excursions from Stora). A week on site lets you combine several of these categories without rushing."
+    a: "Larbi Ben M'hidi beach in Filfila, the centre of Skikda and its Roman theatre, Stora harbour, Grande Plage in Aïn Zouit, the Guerbès wetland, Collo and Cap Bougaroun."
   - q: "How many days does it take to visit the Skikda region?"
-    a: "Three to four days cover the essentials: the Filfila beaches, Stora harbour with a sea excursion, a heritage site in the town centre, and an excursion towards Collo or Cap Bougaroun. A full week allows adding the inland waterfalls and a further trip to Constantine or Annaba."
+    a: "Three days let you see the beach in Filfila, Stora with the centre of Skikda, then Guerbès or Grande Plage. Add a day for Collo, a drive of 1 h 35, and another for Cap Bougaroun, 2 hours away."
   - q: "What is the most beautiful beach in the Skikda region?"
-    a: "There is no single answer: Larbi Ben M'hidi (formerly Jeanne d'Arc) appeals for its fine sand and proximity to Filfila, Grande Plage impresses with its size, and Stora combines a beach with a lively harbour atmosphere. The choice mainly depends on the vibe you're after."
+    a: "It is a matter of taste. Larbi Ben M'hidi is public, free, 7 km long and 700 m on foot from the residence. Grande Plage, in Aïn Zouit, is 33 km away. To the east, Sophia beach and Guerbaz beach no. 1 are wild beaches."
   - q: "What heritage sites can be visited in the Skikda region?"
-    a: "Skikda town centre retains traces of its colonial and ancient past, with several remains and historical buildings scattered around the harbour. The region also has notable mosques, a museum dedicated to local history and lively traditional markets. These sites are easily visited in half a day from Filfila."
+    a: "Skikda stands on the site of ancient Rusicade, and the remains of its Roman theatre are in the town centre. The opening days of the theatre and of the museum are not confirmed: ask on site."
   - q: "Do you need a car to visit the region's tourist sites?"
-    a: "A car greatly eases trips to Collo, Cap Bougaroun or the inland waterfalls, which are further from the coast. For the Filfila beaches, Stora and the town centre, taxis and short distances are largely enough. Renting a vehicle for two or three days remains the most practical solution for a full tour of the region."
+    a: "Not for Larbi Ben M'hidi beach, 700 m on foot from the residence. For Stora, Guerbès, Collo or Cap Bougaroun, a car is useful. With a taxi, agree on the price and the time of return before you set off."
   - q: "Where to stay to easily visit the whole Skikda region?"
-    a: "Filfila, 700 m from the sea, makes a practical base: the neighbourhood's beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within a reasonable driving distance. This location avoids having to change accommodation repeatedly during a discovery trip."
+    a: "In Filfila, the beach is within walking distance, the centre of Skikda is a 25-minute drive and Stora just under 30 minutes. Collo and Cap Bougaroun take a day. Résidence Oasis rents seven apartments there for 3 to 8 people."
 ---
 
-<p>The <strong>Skikda region</strong> packs a rarely matched diversity of tourist sites into a small area on Algeria's eastern coast: fine-sand beaches, rocky coves, a wild cape, inland waterfalls, urban heritage and family activities. Answering "what to see in the Skikda region" comes down to four broad families of sites: the coastline, nature, heritage and water-based leisure, each worth at least half a day of exploring.</p>
+<p>The main <strong>tourist sites in the Skikda region</strong> are Larbi Ben M'hidi beach in Filfila, the centre of Skikda and its Roman theatre, Stora harbour, Grande Plage in Aïn Zouit, the Guerbès wetland, the town of Collo and Cap Bougaroun. From Filfila, they range from 700 m on foot to a 2-hour drive.</p>
 
-<p>For a traveller planning a first stay, the difficulty isn't a lack of options but the opposite: too many sites scattered between Filfila, Stora, Collo and the inland areas for a trip often limited to a few days. This article draws up a full overview of the region's must-sees, offers a clear ranking between sites reachable in a few minutes and those requiring a dedicated excursion, and suggests a realistic itinerary so nothing essential is missed.</p>
+<p>This article sorts these places by distance, suggests a three-day plan and says what to check before you leave.</p>
 
-<h2>The region's iconic beaches</h2>
+<h2>The sites and their distance from Filfila</h2>
 
-<p>The coastline remains the most natural entry point for discovering the <strong>Skikda region</strong>. The variety of beaches, from Filfila to Collo, allows alternating between family-friendly settings, secluded coves and harbour life depending on the day's mood.</p>
-
-<h3>Filfila and its beaches near the residence</h3>
-
-<p>Filfila concentrates several beaches reachable within a few minutes from the serviced residences in the Jeanne d'Arc district. Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the local reference point, with fine sand and easy access. Grande Plage, larger, suits big families well, but it is in Aïn Zouit, west of Stora, about 33 km from Filfila. For a quieter setting, coming early in the morning or late in the day is often enough.</p>
-
-<h3>Stora, between harbour and beach</h3>
-
-<p>Stora, west of Skikda, combines an active fishing harbour with an atmosphere different from the rest of the coastline. It is the most practical starting point for a boat excursion to the coves and sea caves of the rocky coast, an activity that breaks up the classic beach routine.</p>
-
-<h3>Collo, the region's wildest coast</h3>
-
-<p>Further west still, Collo offers a wilder, less crowded coastline than Filfila or Stora. The road leading there runs along spectacular coastal scenery, making it an excursion in its own right as much as a beach destination for travellers with an extra day.</p>
-
-<h2>The must-see natural sites and excursions</h2>
-
-<p>Beyond the beaches, the <strong>Skikda region</strong> holds natural sites that justify a trip on their own, often inland or on the rocky capes framing the coast.</p>
-
-<h3>Cap Bougaroun, the coast's furthest point</h3>
-
-<p>Cap Bougaroun marks one of the northernmost points of the Algerian coastline. Its rugged terrain and views over the Mediterranean make it a popular excursion from Filfila, usually planned as a full day given the distance and winding roads leading there.</p>
-
-<h3>Inland waterfalls</h3>
-
-<p>The Skikda region has several waterfalls tucked into the forested inland massifs, a refreshing alternative to the beaches during the hottest summer days. These sites generally require a vehicle and an approach walk, but reward the effort with a preserved natural setting far from the coastal crowds.</p>
-
-<h3>The Stora-Carrière hike</h3>
-
-<p>For a shorter outing, the Stora-Carrière hike takes about thirty minutes and offers open views over the rocky coast. It's the ideal option for combining light physical activity with a panorama without devoting a whole day to the excursion.</p>
-
-<h2>Heritage and culture of the Skikda region</h2>
-
-<p>The region's heritage gets less attention than its beaches, yet it deserves its place in a full tour of <strong>Skikda's tourist sites</strong>.</p>
-
-<h3>Historical remains and archaeological sites</h3>
-
-<p>Skikda's town centre and surroundings retain traces of several historical periods, from ancient remains to colonial-era buildings, especially around the harbour and the urban centre. These sites are easily visited in half a day, alongside a walk through the town centre.</p>
-
-<h3>Mosques and places of worship</h3>
-
-<p>Several mosques in the region hold architectural or historical interest, reflecting the local religious and cultural fabric. A respectful visit, mindful of timings and customs, allows appreciating this heritage without disturbing worshippers.</p>
-
-<h3>Museum and traditional markets</h3>
-
-<p>A museum dedicated to regional history usefully rounds off the heritage discovery, while the region's traditional markets (souks) offer a lively glimpse of local crafts and produce, often more authentic than a simple visit to a listed site.</p>
-
-<h2>Family and water activities</h2>
-
-<p>The Skikda region isn't limited to sightseeing: several family activities punctuate the stay, especially for travellers with children.</p>
-
-<h3>Marina d'Or Water Park in Filfila</h3>
-
-<p>The <strong>Marina d'Or Water Park</strong> in Filfila is a welcome alternative to the classic beach day, with slides and pools that keep children occupied for several hours. It's often a must-do stop on a family trip in the area.</p>
-
-<h3>Boat excursions from Stora</h3>
-
-<p>A <strong>boat excursion</strong> from Stora lets you follow the rocky coast and discover coves and sea caves inaccessible on foot. It's the most recommended activity for stepping outside a beach-only programme and seeing the region from another angle.</p>
-
-<h2>Overview of must-see sites by category</h2>
+<p>Distances start from Résidence Oasis, by road and without traffic. Allow more time in summer.</p>
 
 <table>
   <thead>
-    <tr><th>Category</th><th>Main sites</th><th>Time to plan</th></tr>
+    <tr><th>Place</th><th>Distance</th><th>Time</th><th>Good to know</th></tr>
   </thead>
   <tbody>
-    <tr><td>Beaches</td><td>Filfila, Larbi Ben M'hidi, Grande Plage, Stora, Collo</td><td>Half a day to a full day per site</td></tr>
-    <tr><td>Nature</td><td>Cap Bougaroun, inland waterfalls, Stora-Carrière hike</td><td>Half a day to a full day</td></tr>
-    <tr><td>Heritage</td><td>Historical remains, mosques, museum, souks</td><td>Half a day</td></tr>
-    <tr><td>Family</td><td>Marina d'Or Water Park, boat excursion</td><td>Half a day each</td></tr>
+    <tr><td>Rusica Park</td><td>600 m</td><td>On foot</td><td>Water park and private beach, paid entry</td></tr>
+    <tr><td>Larbi Ben M'hidi beach</td><td>700 m</td><td>About 10 min on foot</td><td>Public and free, 7 km long</td></tr>
+    <tr><td>Centre of Skikda</td><td>20 km</td><td>25 min</td><td>Town built on ancient Rusicade</td></tr>
+    <tr><td>Stora</td><td>22 km</td><td>Just under 30 min</td><td>Fishing harbour, west of Skikda</td></tr>
+    <tr><td>Guerbès</td><td>23 km</td><td>30 min</td><td>Wetland, to the east</td></tr>
+    <tr><td>Grande Plage</td><td>33 km</td><td>40 to 45 min</td><td>In Aïn Zouit, west of Skikda</td></tr>
+    <tr><td>Collo</td><td>85 km</td><td>1 h 35</td><td>Port town, to the west</td></tr>
+    <tr><td>Cap Bougaroun</td><td>105 km</td><td>2 h</td><td>Northernmost point of Algeria</td></tr>
   </tbody>
 </table>
 
-<h2>When to visit the region's tourist sites</h2>
+<h2>The beaches of the region</h2>
 
-<p>Summer allows combining beaches and nature excursions, with the water reaching around 26 °C in August. For swimming, keep in mind the rescue posts, staffed from 17 June to 30 September in 2023. For heritage sites and inland waterfalls, visiting remains pleasant year-round, including in the off-season when the beaches are less crowded.</p>
+<h3>Larbi Ben M'hidi, in Filfila</h3>
 
-<h2>Where to stay to explore the whole region</h2>
+<p>This is the former Jeanne d'Arc beach. Access is free and the sand runs for 7 km. The <a href="/en/blog/plage-larbi-ben-mhidi">guide to Larbi Ben M'hidi beach</a> helps you plan the day.</p>
 
-<p>Filfila, 700 m from the sea, makes a practical base for exploring the whole region: the neighbourhood's beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within driving distance the same day. Checking the <a href="/en/gallery">residence photo gallery</a> gives a concrete look at the stay, and <a href="/en/apartments">our apartments in Filfila</a> make it easy to compare available formats depending on group size.</p>
+<h3>Grande Plage, in Aïn Zouit</h3>
 
-<h3>Suggested three-day itinerary</h3>
+<p>Despite its name, which means "big beach", it is not in the town centre. It lies west of Skikda, 33 km from Filfila. The article on <a href="/en/blog/grande-plage-skikda">Skikda's Grande Plage</a> describes the road.</p>
 
-<table>
-  <thead>
-    <tr><th>Day</th><th>Programme</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Day 1</td><td>Filfila beaches (Larbi Ben M'hidi), Marina d'Or Water Park with the family</td></tr>
-    <tr><td>Day 2</td><td>Stora: harbour, boat excursion, then Skikda town centre for heritage</td></tr>
-    <tr><td>Day 3</td><td>Excursion to Collo or Cap Bougaroun, return in the late afternoon</td></tr>
-  </tbody>
-</table>
+<h3>The wild beaches, to the east</h3>
 
-<h2>Common mistakes to avoid</h2>
+<p>Sophia beach is 19 km away on a very winding road, and Guerbaz beach no. 1 is 21 km away on a paved road. The page on <a href="/en/attractions">the beaches around the residence</a> gives the other distances.</p>
+
+<h3>Where swimming is allowed</h3>
+
+<p>Each summer, an order of the wali, the head of the province, sets the authorised and banned beaches. In 2023, the latest list confirmed, swimming was banned at Cap Bougaroun, among other places. Read <a href="/en/blog/restrictions-baignade-skikda">the swimming restrictions</a> before you leave. That same year, lifeguards were on duty from 17 June to 30 September, from 9:00 to 19:00.</p>
+
+<h2>The centre of Skikda and Stora</h2>
+
+<h3>Rusicade, the ancient town</h3>
+
+<p>Skikda stands on the site of Rusicade, a port of the Roman period. The town had a theatre, and its remains are in the centre of today's Skikda. We could not confirm the opening days of the theatre or of the museum: ask on site. The article on <a href="/en/blog/patrimoine-skikda">Skikda's heritage</a> presents other places.</p>
+
+<h3>Stora harbour</h3>
+
+<p>Stora is west of Skikda and Filfila is to the east. You can therefore see the harbour first, then stop in the centre on the way back. If a boat trip interests you, ask at the harbour whether there is one that day, its price and the time of return.</p>
+
+<h2>The natural sites</h2>
+
+<h3>The Guerbès wetland</h3>
+
+<p>The road heads east, without going through Skikda. Take binoculars and keep your distance from the birds.</p>
+
+<h3>Collo</h3>
+
+<p>Collo is a port town at the end of a bay, with a sandy beach. In Antiquity it was called Chullu. With a drive of 1 h 35 each way, keep a full day for it. See <a href="/en/blog/visiter-collo-depuis-skikda">how to visit Collo</a>.</p>
+
+<h3>Cap Bougaroun</h3>
+
+<p>This cape closes the gulf of Skikda to the west. People go there for the landscape, not for a swim. Allow 4 hours of driving there and back, and leave early so that you drive in daylight.</p>
+
+<h3>The forest</h3>
+
+<p>In 2026, the forests were closed to the public from 1 May to the end of October, because of fires. Ask the town hall whether access is allowed before you plan a walk. No waterfall could be confirmed in the wilaya: see <a href="/en/blog/cascades-wilaya-skikda">what we checked</a>.</p>
+
+<h2>With children</h2>
+
+<p>Rusica Park is 600 m from the residence. Entry is paid: ask for prices and opening hours on site. The private beach of the Royal Tulip and Marina d'Or, 1 km away, is paid too. We could not confirm that the Marina d'Or water park is open. Check before you tell the children about it.</p>
+
+<h2>A three-day plan</h2>
 
 <ul>
-  <li>Trying to combine Collo, Cap Bougaroun and the waterfalls in a single day: the distances and winding roads take time</li>
-  <li>Neglecting Skikda town centre in favour of the beaches alone, when the heritage deserves at least half a day</li>
-  <li>Underestimating the crowds at Grande Plage and Larbi Ben M'hidi in July-August</li>
-  <li>Heading inland without a suitable vehicle or enough travel time</li>
-  <li>Not checking sea conditions before a boat excursion, which depends on the weather</li>
+  <li><strong>Day 1:</strong> Larbi Ben M'hidi beach, on foot</li>
+  <li><strong>Day 2:</strong> Stora in the morning, then the centre of Skikda on the way back</li>
+  <li><strong>Day 3:</strong> Guerbès to the east, or Grande Plage to the west</li>
 </ul>
+
+<p>With more time, add a day for Collo and another for Cap Bougaroun. Constantine, 90 km and 1 h 20 away, and Annaba, 85 km and 1 h 25 away, are outside the wilaya and take a day each.</p>
+
+<h2>Getting around and where to stay</h2>
+
+<p>A car is useful as soon as you leave Filfila. With a taxi, agree on the price and the time of return before you set off. Parking is free in the street, in front of the residence.</p>
+
+<p>Résidence Oasis rents seven apartments in Filfila, 700 m from the beach: studios for 3 people, F2s (one bedroom) for 4 and one F3 (two bedrooms) for 8. You speak directly with the owner <a href="/en/contact">by WhatsApp, Telegram or phone</a>.</p>
 
 <h2>Conclusion</h2>
 
-<p>The <strong>Skikda region</strong> gathers, within a compact territory, varied beaches, striking natural sites like Cap Bougaroun and the inland waterfalls, accessible urban heritage and family activities such as the Marina d'Or Water Park. Three to four days cover the essentials, a full week allows exploring each category without rushing. To plan this overview, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/apartments">all residence accommodations</a> provide a concrete base, and <a href="/en/blog">more tips on the blog</a> detail each excursion in depth.</p>
+<p>Start with the beach on foot, then Stora and the centre of Skikda on the same day. Keep the third day for Guerbès or Grande Plage, and a full day for Collo or Cap Bougaroun. Before each trip, check the list of authorised beaches and whether the places are open.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What are the must-see tourist sites in the Skikda region?</h3>
-<p class="p2">The must-sees fall into four groups: <strong>beaches</strong> (Filfila, Stora, Grande Plage), natural sites (Cap Bougaroun, waterfalls, the Stora-Carrière hike), heritage (historical remains, mosques, museum, souks) and family activities (Marina d'Or Water Park, boat excursions). A week lets you combine several of these categories.</p>
+<p class="p2">Larbi Ben M'hidi beach in Filfila, the centre of Skikda and its Roman theatre, Stora harbour, Grande Plage in Aïn Zouit, the Guerbès wetland, Collo and Cap Bougaroun.</p>
 
 <h3 class="p1">How many days does it take to visit the Skikda region?</h3>
-<p class="p2">Three to four days cover the essentials: the Filfila beaches, Stora harbour with a sea excursion, a heritage site in the town centre, and an excursion towards Collo or Cap Bougaroun. A full week allows adding the <strong>inland waterfalls</strong> and a trip to Constantine or Annaba.</p>
+<p class="p2">Three days let you see the beach in Filfila, Stora with the centre of Skikda, then Guerbès or Grande Plage. Add a day for Collo, a drive of 1 h 35, and another for Cap Bougaroun, 2 hours away.</p>
 
 <h3 class="p1">What is the most beautiful beach in the Skikda region?</h3>
-<p class="p2">There is no single answer: <strong>Larbi Ben M'hidi</strong> (formerly Jeanne d'Arc) appeals for its fine sand and proximity to Filfila, Grande Plage impresses with its size, and Stora combines a beach with harbour life. The choice depends on the vibe sought.</p>
+<p class="p2">It is a matter of taste. Larbi Ben M'hidi is public, free, 7 km long and 700 m on foot from the residence. Grande Plage, in Aïn Zouit, is 33 km away. To the east, Sophia beach and Guerbaz beach no. 1 are wild beaches.</p>
 
 <h3 class="p1">What heritage sites can be visited in the Skikda region?</h3>
-<p class="p2">Skikda town centre retains <strong>historical remains</strong> around the harbour, notable mosques, a museum dedicated to local history and lively traditional markets. These sites are easily visited in half a day from Filfila.</p>
+<p class="p2">Skikda stands on the site of ancient Rusicade, and the remains of its Roman theatre are in the town centre. The opening days of the theatre and of the museum are not confirmed: ask on site.</p>
 
 <h3 class="p1">Do you need a car to visit the region's tourist sites?</h3>
-<p class="p2">A car eases trips to Collo, <strong>Cap Bougaroun</strong> or the inland waterfalls. For the Filfila beaches, Stora and the town centre, taxis and short distances are largely enough. Renting a vehicle for two or three days remains the most practical solution.</p>
+<p class="p2">Not for Larbi Ben M'hidi beach, 700 m on foot from the residence. For Stora, Guerbès, Collo or Cap Bougaroun, a car is useful. With a taxi, agree on the price and the time of return before you set off.</p>
 
 <h3 class="p1">Where to stay to easily visit the whole Skikda region?</h3>
-<p class="p2">Filfila, <strong>700 m from the sea</strong>, makes a practical base: the beaches are reachable on foot, while Stora, the town centre, Collo and Cap Bougaroun stay within a reasonable driving distance. See <a href="/en/apartments">our apartments in Filfila</a>.</p>
+<p class="p2">In Filfila, the beach is within walking distance, the centre of Skikda is a 25-minute drive and Stora just under 30 minutes. Collo and Cap Bougaroun take a day. Résidence Oasis rents seven apartments there for 3 to 8 people.</p>

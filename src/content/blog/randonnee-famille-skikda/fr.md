@@ -2,7 +2,7 @@
 title: "Quelles randonnées faire en famille près de Skikda ?"
 description: "Randonnées en famille autour de Skikda : sentiers adaptés aux enfants, meilleure saison, matériel à prévoir et comparatif des parcours de Filfila et Stora."
 datePublished: "2026-08-30"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 cluster: "famille"
 funnel: "MOFU"
 keywords:
@@ -21,7 +21,7 @@ faq:
   - q: "Peut-on randonner dans le massif de Filfila avec une poussette ?"
     a: "Sur les sentiers côtiers les plus proches du littoral, au dénivelé limité, une poussette tout-terrain peut passer sur certaines portions, mais le terrain reste irrégulier par endroits. Pour un bébé ou un très jeune enfant, un porte-bébé reste plus fiable qu'une poussette sur ce type de sentier."
   - q: "Quel équipement prévoir pour une randonnée en famille à Skikda ?"
-    a: "Des chaussures fermées à semelle antidérapante pour chaque membre de la famille, de l'eau en quantité suffisante, une protection solaire, quelques en-cas et, pour les plus petits, un porte-bébé plutôt qu'une poussette sur les portions les plus irrégulières. Un téléphone chargé pour prévenir la réception en cas de besoin reste une précaution simple."
+    a: "Des chaussures fermées à semelle antidérapante pour chaque membre de la famille, de l'eau en quantité suffisante, une protection solaire, quelques en-cas et, pour les plus petits, un porte-bébé plutôt qu'une poussette sur les portions les plus irrégulières. Un téléphone chargé pour appeler les secours (14 ou 1021) en cas de besoin reste une précaution simple."
   - q: "Quelle est la meilleure saison pour randonner en famille à Skikda ?"
     a: "Le printemps et l'automne offrent les conditions les plus confortables pour marcher avec des enfants, grâce à des températures modérées. En été, pendant la saison de baignade qui s'étend de juin à novembre, mieux vaut randonner tôt le matin ou en fin de journée pour éviter la chaleur, puis profiter de la plage aux heures les plus chaudes. Les pistes en forêt, elles, sont fermées au public pendant la saison des incendies."
   - q: "Peut-on combiner randonnée et plage le même jour en famille ?"
@@ -84,7 +84,7 @@ faq:
   <li>Chapeau et protection solaire, la majeure partie du trajet se faisant en extérieur sans ombre continue</li>
   <li>Quelques en-cas pour éviter les baisses d'énergie chez les plus jeunes</li>
   <li>Porte-bébé plutôt que poussette pour les tout-petits sur les portions les plus irrégulières</li>
-  <li>Téléphone chargé, utile pour prévenir la réception de la résidence en cas de besoin</li>
+  <li>Téléphone chargé, utile pour appeler les secours (14 ou 1021) en cas de besoin</li>
 </ul>
 
 <h2>Meilleure saison pour randonner en famille à Skikda</h2>

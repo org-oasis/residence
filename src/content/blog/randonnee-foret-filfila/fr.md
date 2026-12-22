@@ -2,7 +2,7 @@
 title: "Peut-on randonner dans le massif de Filfila ?"
 description: "Randonnée dans le massif boisé de Filfila : forêt interdite d'accès en période de feux, sentiers côtiers, meilleure saison et conseils pratiques."
 datePublished: "2026-08-23"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -17,7 +17,7 @@ faq:
   - q: "Peut-on randonner dans le massif de Filfila ?"
     a: "Oui, hors période d'interdiction. Le massif boisé qui borde le littoral de Filfila offre plusieurs possibilités de marche, entre sentiers côtiers et pistes plus forestières, à quelques minutes seulement de la résidence, à 700 m de la mer. En 2026, un décret a interdit toute présence en forêt du 1er mai à la fin octobre à cause du risque d'incendie : vérifier la règle en cours auprès de la commune ou de la gendarmerie avant de partir."
   - q: "Faut-il un guide pour randonner à Filfila ?"
-    a: "Ce n'est pas indispensable pour une marche courte sur les sentiers les plus proches du littoral, mais un guide ou un habitant recommandé sur place reste utile pour une sortie plus longue en forêt, où le balisage n'est pas toujours systématique. Se renseigner à la réception de la résidence avant de partir est la meilleure approche."
+    a: "Ce n'est pas indispensable pour une marche courte sur les sentiers les plus proches du littoral, mais un guide ou un habitant recommandé sur place reste utile pour une sortie plus longue en forêt, où le balisage n'est pas toujours systématique. Se renseigner auprès de la commune avant de partir est la meilleure approche."
   - q: "Quelle est la meilleure saison pour randonner autour de Filfila ?"
     a: "Mars et avril offrent les températures les plus confortables pour la marche, comme l'automne une fois l'interdiction levée. L'été est à éviter : en 2026, l'accès à la forêt était interdit du 1er mai à la fin octobre à cause du risque d'incendie. La règle de l'année se vérifie auprès de la commune ou de la gendarmerie (1055)."
   - q: "La randonnée à Filfila convient-elle aux familles avec enfants ?"
@@ -64,7 +64,7 @@ faq:
 
 <p>La première vérification concerne l'accès à la forêt. En 2026, un décret y a interdit toute présence du 1er mai à la fin octobre, à pied, à vélo ou en voiture, ainsi que les pique-niques et les barbecues. La règle de l'année se vérifie auprès de la commune, de la gendarmerie (1055) ou de la Conservation des forêts.</p>
 
-<p>Le balisage des sentiers n'est pas toujours systématique en dehors des portions les plus fréquentées près du littoral. Se renseigner à la réception de la résidence ou auprès d'un habitant recommandé sur place avant une sortie plus longue reste la meilleure façon d'éviter de se perdre ou de sous-estimer la durée du parcours.</p>
+<p>Le balisage des sentiers n'est pas toujours systématique en dehors des portions les plus fréquentées près du littoral. Se renseigner auprès de la commune ou d'un habitant recommandé sur place avant une sortie plus longue reste la meilleure façon d'éviter de se perdre ou de sous-estimer la durée du parcours.</p>
 
 <h3>Ce qu'il faut prévoir</h3>
 
@@ -87,13 +87,13 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Critère</th><th>Massif de Filfila</th><th><a href="/fr/blog/cascades-wilaya-skikda">Cascades de l'arrière-pays</a></th><th><a href="/fr/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a></th></tr>
+    <tr><th>Critère</th><th>Massif de Filfila</th><th><a href="/fr/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a></th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance depuis la résidence</td><td>Quelques minutes</td><td>Route + marche d'approche</td><td>Environ 2 h de route</td></tr>
-    <tr><td>Ambiance</td><td>Côtière et boisée</td><td>Nature, fraîcheur</td><td>Panorama côtier sauvage</td></tr>
-    <tr><td>Effort</td><td>Variable selon le sentier</td><td>Marche, terrain irrégulier</td><td>Principalement en voiture</td></tr>
-    <tr><td>Idéal pour</td><td>Sortie courte, hors période d'interdiction</td><td>Pause fraîcheur, hors période d'interdiction</td><td>Excursion à la journée</td></tr>
+    <tr><td>Distance depuis la résidence</td><td>Quelques minutes</td><td>Environ 2 h de route</td></tr>
+    <tr><td>Ambiance</td><td>Côtière et boisée</td><td>Panorama côtier sauvage</td></tr>
+    <tr><td>Effort</td><td>Variable selon le sentier</td><td>Principalement en voiture</td></tr>
+    <tr><td>Idéal pour</td><td>Sortie courte, hors période d'interdiction</td><td>Excursion à la journée</td></tr>
   </tbody>
 </table>
 
@@ -123,7 +123,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le <strong>massif boisé de Filfila</strong> offre une possibilité de randonnée rare pour une zone balnéaire, à quelques minutes seulement de la Résidence Oasis et de la mer. Sentiers côtiers, points de vue et fraîcheur du couvert végétal en font un complément naturel à un séjour organisé autour de la plage, de préférence en mars et avril, car l'accès à la forêt peut être interdit ensuite, jusqu'en octobre. Pour prolonger la découverte des sorties nature de la wilaya, les <a href="/fr/blog/cascades-wilaya-skikda">cascades de l'arrière-pays</a> et l'excursion vers le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a> détaillent d'autres options, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des activités possibles depuis la résidence.</p>
+<p>Le <strong>massif boisé de Filfila</strong> offre une possibilité de randonnée rare pour une zone balnéaire, à quelques minutes seulement de la Résidence Oasis et de la mer. Sentiers côtiers, points de vue et fraîcheur du couvert végétal en font un complément naturel à un séjour organisé autour de la plage, de préférence en mars et avril, car l'accès à la forêt peut être interdit ensuite, jusqu'en octobre. L'article sur le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a> décrit une autre sortie nature de la wilaya, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des activités possibles depuis la résidence.</p>
 
 <h2 class="p3">FAQ</h2>
 

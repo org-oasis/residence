@@ -2,7 +2,7 @@
 title: "Guided Tours Around Skikda: How to Arrange One"
 description: "Guided tours vs. self-organized trips around Skikda: local agencies, car rental, combinations worth trying, and mistakes to avoid."
 datePublished: "2026-09-27"
-dateModified: "2026-09-27"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -38,7 +38,7 @@ faq:
 
 <h3>Small local agencies</h3>
 
-<p>A few travel agencies based in Skikda and Constantine offer on-demand excursions to the most requested sites in the region: Collo, Cap Bougaroun, the province's waterfalls, or the hot springs. These services are generally arranged by phone or messaging app, with a price that depends on the number of participants and the distance covered.</p>
+<p>A few travel agencies based in Skikda and Constantine offer on-demand excursions to the most requested sites in the region: Collo, Cap Bougaroun or the hot springs of the neighbouring provinces. These services are generally arranged by phone or messaging app, with a price that depends on the number of participants and the distance covered.</p>
 
 <h3>Independent driver-guides</h3>
 
@@ -71,7 +71,7 @@ faq:
 
 <h3>When a guide or driver becomes useful</h3>
 
-<p>For a denser circuit combining Collo, Cap Bougaroun, and the province's inland waterfalls over several days, a local driver clearly simplifies the organization, particularly on unfamiliar mountain roads and stretches with little signage. The article <a href="/en/blog/cap-bougaroun-depuis-filfila">how to reach Cap Bougaroun from Filfila</a> details this specific route and its points of caution.</p>
+<p>For a denser circuit combining Collo and Cap Bougaroun over several days, a local driver clearly simplifies the organization, particularly on unfamiliar mountain roads and stretches with little signage. The article <a href="/en/blog/cap-bougaroun-depuis-filfila">how to reach Cap Bougaroun from Filfila</a> details this specific route and its points of caution.</p>
 
 <h2>Combining several excursions over one stay</h2>
 

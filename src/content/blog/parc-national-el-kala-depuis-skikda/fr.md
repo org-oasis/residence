@@ -2,7 +2,7 @@
 title: "Le Parc National d'El Kala vaut-il le détour depuis Skikda ?"
 description: "Parc National d'El Kala depuis Skikda : lacs, forêts de chênes-lièges, distance réelle au-delà d'Annaba et conseils pour organiser l'excursion."
 datePublished: "2026-10-24"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -78,7 +78,7 @@ faq:
     <tr><td>Distance depuis Filfila</td><td>~175 km, environ 2 h 20</td><td>Généralement moins d'une heure</td></tr>
     <tr><td>Durée nécessaire</td><td>Journée complète</td><td>Demi-journée le plus souvent</td></tr>
     <tr><td>Type de milieu</td><td>Lacs d'eau douce et forêt de chênes-lièges</td><td>Maquis, massif forestier, zone humide côtière</td></tr>
-    <tr><td>Exemples</td><td>Lacs d'El Kala, forêt protégée</td><td>Zone humide de Guerbès-Senhadja, <a href="/fr/blog/cascades-wilaya-skikda">cascades de la wilaya</a></td></tr>
+    <tr><td>Exemples</td><td>Lacs d'El Kala, forêt protégée</td><td>Zone humide de Guerbès-Senhadja</td></tr>
     <tr><td>Adapté aux jeunes enfants</td><td>Plutôt non, trajet long</td><td>Oui pour la plupart des sites</td></tr>
     <tr><td>Fréquentation touristique</td><td>Faible, site peu connu des voyageurs étrangers</td><td>Variable selon la saison</td></tr>
   </tbody>
@@ -106,7 +106,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le <strong>Parc National d'El Kala</strong> vaut le détour pour les voyageurs curieux de nature et disposant d'une journée complète, mais ce n'est pas une excursion à improviser au dernier moment depuis Filfila : la distance, bien au-delà des 100 km qui séparent déjà Skikda d'Annaba, en fait une sortie à part, à réserver aux séjours assez longs pour l'absorber sans sacrifier les journées de plage. Pour des sorties nature plus courtes et plus accessibles depuis la résidence, la zone humide de Guerbès-Senhadja ou les cascades de la wilaya de Skikda restent des alternatives plus réalistes. <a href="/fr/blog">D'autres conseils sur le blog</a> détaillent l'ensemble des excursions possibles autour de Skikda.</p>
+<p>Le <strong>Parc National d'El Kala</strong> vaut le détour pour les voyageurs curieux de nature et disposant d'une journée complète, mais ce n'est pas une excursion à improviser au dernier moment depuis Filfila : la distance, bien au-delà des 100 km qui séparent déjà Skikda d'Annaba, en fait une sortie à part, à réserver aux séjours assez longs pour l'absorber sans sacrifier les journées de plage. Pour des sorties nature plus courtes et plus accessibles depuis la résidence, la zone humide de Guerbès-Senhadja reste une alternative plus réaliste. <a href="/fr/blog">D'autres conseils sur le blog</a> détaillent l'ensemble des excursions possibles autour de Skikda.</p>
 
 <h2 class="p3">FAQ</h2>
 

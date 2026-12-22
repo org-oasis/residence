@@ -2,7 +2,7 @@
 title: "Liquide ou carte bancaire pour un séjour à Skikda ?"
 description: "Cartes bancaires internationales, dinar algérien, retraits et change à Skikda : ce qu'il faut prévoir avant de partir et comment régler votre séjour."
 datePublished: "2026-09-17"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 cluster: "budget"
 funnel: "MOFU"
 keywords:
@@ -25,7 +25,7 @@ faq:
   - q: "Combien de liquide prévoir pour une semaine à Skikda ?"
     a: "Cela dépend du rythme du séjour, mais il vaut mieux prévoir large plutôt que manquer d'espèces en cours de route, notamment le week-end lorsque certains bureaux de change ferment. Le budget dépend surtout des repas au restaurant, des excursions et des achats, en plus du solde du logement réglé à l'arrivée."
   - q: "Y a-t-il un risque à voyager avec beaucoup de liquide en Algérie ?"
-    a: "Le risque principal reste la perte ou l'oubli plutôt que l'insécurité au quotidien. Il est recommandé de répartir les espèces entre plusieurs bagages, de garder une photo des billets de banque importants et de ne pas afficher de grosses sommes en public, comme dans n'importe quelle destination. La résidence dispose d'une réception joignable pour toute question logistique à l'arrivée."
+    a: "Le risque principal reste la perte ou l'oubli plutôt que l'insécurité au quotidien. Il est recommandé de répartir les espèces entre plusieurs bagages, de garder une photo des billets de banque importants et de ne pas afficher de grosses sommes en public, comme dans n'importe quelle destination. Le propriétaire est joignable par téléphone, WhatsApp ou Telegram pour toute question sur l'arrivée."
 ---
 
 <p>À Skikda, mieux vaut arriver avec du <strong>liquide en dinars algériens (DZD)</strong> : la grande majorité des commerces n'acceptent pas les cartes bancaires internationales Visa et Mastercard. Pour les retraits dans un distributeur, demandez à votre banque avant le départ si votre carte fonctionne en Algérie. Prévoir des espèces avant le départ évite donc toute mauvaise surprise une fois sur place.</p>
@@ -151,4 +151,4 @@ faq:
 <p class="p2">Cela dépend du rythme du séjour, mais il vaut mieux <strong>prévoir large</strong> plutôt que manquer d'espèces en cours de route, notamment le week-end lorsque certains bureaux de change ferment. Le budget dépend surtout des repas, des excursions et des achats, en plus du solde du logement réglé à l'arrivée.</p>
 
 <h3 class="p1">Y a-t-il un risque à voyager avec beaucoup de liquide en Algérie ?</h3>
-<p class="p2">Le risque principal reste la <strong>perte ou l'oubli</strong> plutôt que l'insécurité au quotidien. Il est recommandé de répartir les espèces entre plusieurs bagages et de ne pas afficher de grosses sommes en public, comme dans n'importe quelle destination. La réception de la résidence reste joignable pour toute question logistique à l'arrivée.</p>
+<p class="p2">Le risque principal reste la <strong>perte ou l'oubli</strong> plutôt que l'insécurité au quotidien. Il est recommandé de répartir les espèces entre plusieurs bagages et de ne pas afficher de grosses sommes en public, comme dans n'importe quelle destination. Le propriétaire est joignable par téléphone, WhatsApp ou Telegram pour toute question sur l'arrivée.</p>

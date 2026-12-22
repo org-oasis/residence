@@ -67,7 +67,7 @@ faq:
     <tr><td>Distance from Filfila</td><td>~175 km, about 2 h 20</td><td>Usually under an hour</td></tr>
     <tr><td>Time needed</td><td>Full day</td><td>Usually a half-day</td></tr>
     <tr><td>Type of habitat</td><td>Freshwater lakes and cork oak forest</td><td>Scrubland, forest massif, coastal wetland</td></tr>
-    <tr><td>Examples</td><td>El Kala lakes, protected forest</td><td>Guerbès-Senhadja wetland, <a href="/en/blog/cascades-wilaya-skikda">region's waterfalls</a></td></tr>
+    <tr><td>Examples</td><td>El Kala lakes, protected forest</td><td>Guerbès-Senhadja wetland</td></tr>
     <tr><td>Suitable for young children</td><td>Not ideal, long drive</td><td>Yes for most sites</td></tr>
     <tr><td>Tourist footfall</td><td>Low, little known to foreign visitors</td><td>Variable by season</td></tr>
   </tbody>
@@ -95,7 +95,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>El Kala National Park</strong> is worth the trip for nature-curious travellers with a full day to spare, but it's not an excursion to improvise at the last minute from Filfila: the distance, well beyond the 100 km already separating Skikda from Annaba, makes it a trip apart, best reserved for stays long enough to absorb it without sacrificing beach days. For shorter, more accessible nature trips from the residence, the Guerbès-Senhadja wetland or the Skikda region's waterfalls remain more realistic alternatives. <a href="/en/blog">More tips on the blog</a> cover the full range of excursions around Skikda.</p>
+<p><strong>El Kala National Park</strong> is worth the trip for nature-curious travellers with a full day to spare, but it's not an excursion to improvise at the last minute from Filfila: the distance, well beyond the 100 km already separating Skikda from Annaba, makes it a trip apart, best reserved for stays long enough to absorb it without sacrificing beach days. For shorter, more accessible nature trips from the residence, the Guerbès-Senhadja wetland is a more realistic alternative. <a href="/en/blog">More tips on the blog</a> cover the full range of excursions around Skikda.</p>
 
 <h2 class="p3">FAQ</h2>
 

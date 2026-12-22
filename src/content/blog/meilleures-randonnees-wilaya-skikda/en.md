@@ -1,8 +1,8 @@
 ---
 title: "What are the best hikes near Skikda?"
-description: "Overview of the best hikes in Skikda province: Filfila forest, Stora-Carrière trail, backcountry waterfalls, seasons and practical tips."
+description: "Hiking in Skikda: a 7 km beach to walk along, forests closed from May to October 2026, and the questions to ask before you take a trail."
 datePublished: "2026-09-29"
-dateModified: "2026-09-29"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -10,142 +10,105 @@ keywords:
   - hiking skikda province
   - skikda trails
   - nature walk skikda
-  - filfila stora hiking
 heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What are the best hikes near Skikda?"
-    a: "Three outings come up most often: the coastal and forest trails of the Filfila massif, a few minutes from the beach, the Stora-Carrière hike (about 30 minutes), and the backcountry waterfalls for a longer outing. Each one combines easily with a beach day in Filfila, 700 m from the sea."
-  - q: "Which hike is best for a short family outing?"
-    a: "The Stora-Carrière trail and the coastal paths closest to the Filfila shoreline suit a short family outing best, with no significant elevation gain. The backcountry waterfalls require a longer approach walk and more uneven terrain, better suited to children already used to walking."
-  - q: "Do you need a car to hike in Skikda province?"
-    a: "Not always. The Filfila massif trails and the Stora-Carrière trailhead are easy to reach from accommodation in Filfila or Stora. The backcountry waterfalls, on the other hand, require a vehicle, since no regular public transport serves those areas."
-  - q: "What is the best season for hiking in Skikda?"
-    a: "Spring and autumn offer the most comfortable conditions, with moderate temperatures on all the trails. Forests, however, close to the public during the fire season: in 2026, from 1 May to the end of October. In summer, seaside walks remain, early in the morning or in the late afternoon."
-  - q: "Can you combine hiking and swimming on the same day?"
-    a: "Yes, it is the most common formula in Skikda. A morning walk on one of the coastal trails, followed by an afternoon at the beach, makes it easy to vary the program without giving up a day of swimming, especially from accommodation close to the sea in Filfila."
-  - q: "What gear should you bring for hiking in Skikda province?"
-    a: "Closed shoes with non-slip soles, enough water, sun protection, and, for the backcountry waterfalls, a full tank of fuel before leaving Filfila. A charged phone to reach the accommodation's front desk if needed is a simple precaution on every route."
+    a: "The confirmed walk is Larbi Ben M'hidi beach, which is 7 km long and 700 m from the residence. No marked trail could be confirmed in the wilaya: ask on the spot."
+  - q: "Can you walk in the forest around Skikda?"
+    a: "Not all year round. In 2026, the forests were closed to the public from 1 May to the end of October because of fires. Check the rule of the current year with the town hall or the gendarmerie (1055)."
+  - q: "How long does the walk between Stora and La Carrière take?"
+    a: "No duration could be confirmed, nor the starting point or the condition of the path. Ask in Stora itself before you set out."
+  - q: "Which walk is best with children?"
+    a: "Larbi Ben M'hidi beach, about 10 minutes on foot from the residence. You can turn back whenever you like. Children must stay close to an adult at the water's edge."
+  - q: "Do you need a car for these outings?"
+    a: "Not for the beach, 700 m away on foot. You need one for Stora (22 km), Guerbès (23 km) or Collo (85 km)."
 ---
 
-<p>The <strong>best hikes in Skikda province</strong> are spread across three complementary areas: the wooded Filfila massif a few minutes from the beach, the coastal Stora-Carrière trail, walkable in about 30 minutes, and the backcountry waterfalls for a longer outing away from the coast. None of these three options require serious hiking experience, and all of them combine easily with a day of swimming on the coast, 700 m from the sea in Filfila.</p>
+<p>For a <strong>hike near Skikda</strong>, the confirmed walk is Larbi Ben M'hidi beach, which is 7 km long and starts 700 m from Résidence Oasis. No marked trail could be confirmed in the wilaya. In 2026, the forests were closed to the public from 1 May to the end of October.</p>
 
-<p>For a traveler on a beach holiday in Skikda, hiking often ends up being a last-minute discovery rather than a reason to travel in the first place. Yet it is one of the best complements to a week at the beach: a change of pace, shade in the middle of the day, and viewpoints a car simply cannot reach. This article gives an overview of the most accessible trails in the province, compares their duration, difficulty and appeal for different types of travelers, and explains how to organize them from accommodation in Filfila.</p>
+<h2>What is confirmed, and what is not</h2>
 
-<h2>Overview of the hikes available in Skikda province</h2>
-
-<p>Skikda province packs an unusual variety of terrain into a fairly small area: rocky coastline, cork oak forest, a protected wetland, and a mountainous hinterland hiding several waterfalls. This variety makes it easy to match the outing to the time available, the age of the group and the mood of the day, from a short 30-minute walk to a full-day excursion.</p>
+<p>To rank trails, you need to know their route, their length and their condition. No official source or press article found for this page gives this information for Skikda. Walkers share routes in apps, but their condition has not been checked. This page therefore gives no trail times and no difficulty levels.</p>
 
 <table>
   <thead>
-    <tr><th>Hike</th><th>Duration</th><th>Difficulty</th><th>Best for</th></tr>
+    <tr><th>Place</th><th>From the residence</th><th>What is known for walkers</th></tr>
   </thead>
   <tbody>
-    <tr><td>Filfila coastal trails</td><td>30 min to 2 h depending on the route</td><td>Easy</td><td>Short outing, paired with the beach</td></tr>
-    <tr><td>Stora - Carrière</td><td>~30 min (45 min to 1 h round trip)</td><td>Easy</td><td>Couples, families, late afternoon</td></tr>
-    <tr><td>Filfila forest (outside the fire season)</td><td>Variable, 1 h and up</td><td>Easy to moderate</td><td>Nature-curious walkers</td></tr>
-    <tr><td>Backcountry waterfalls</td><td>Half a day</td><td>Moderate</td><td>Full outing, cool air</td></tr>
+    <tr><td>Larbi Ben M'hidi beach</td><td>700 m, about 10 min on foot</td><td>Sandy beach, 7 km long</td></tr>
+    <tr><td>Stora</td><td>22 km, just under 30 min by car</td><td>Path to La Carrière not confirmed</td></tr>
+    <tr><td>Guerbès</td><td>23 km, 30 min by car</td><td>No confirmed trail</td></tr>
+    <tr><td>Collo</td><td>85 km, 1 h 35 by car</td><td>No confirmed trail</td></tr>
   </tbody>
 </table>
 
-<h2>The coastal and forest trails of the Filfila massif</h2>
+<p>Driving times are measured by road, without traffic.</p>
 
-<p>The <a href="/en/blog/randonnee-foret-filfila">wooded Filfila massif</a> is the most accessible hike from accommodation in the Jeanne d'Arc district, a few minutes away on foot or by car. It combines coastal trails with limited elevation gain and more forested tracks heading inland, under the cover of a cork oak forest typical of the Algerian coast.</p>
+<h2>Walking on Larbi Ben M'hidi beach</h2>
 
-<h3>What sets these trails apart</h3>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, formerly Jeanne d'Arc beach, can be reached on foot from the residence. You choose the distance: just turn back when you like. Walking 2 km one way and then returning makes 4 km on sand.</p>
 
-<p>Immediate proximity to the beach is the main draw of this area: a morning walk in the massif, before the heat builds up, pairs naturally with an afternoon back at Larbi Ben M'hidi beach. The forest part is not open all year round, though. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). For anyone interested in nature observation, the <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja wetland</a>, about 23 km east of Filfila, hosts waterbirds and migratory species depending on the season.</p>
+<p>There are private beaches with an entry fee on the same coast, such as those of Rusica Park, 600 m from the residence, and the Royal Tulip, 1 km away. Ask on the spot whether you can walk through.</p>
 
-<h3>Family-friendly</h3>
+<h3>A walk and a swim on the same day</h3>
 
-<p>The sections closest to the shoreline, with gentle elevation, suit a short family outing well. For a longer walk in the forest, it is worth gauging the children's stamina beforehand and bringing enough water, since the massif offers few supply points once away from the main road.</p>
+<p>The sea is warm enough for a swim from June to November, at about 26 °C in August. In 2023, lifeguards were on duty from 17 June to 30 September, from 9:00 to 19:00. Outside those dates and hours, nobody was on duty. Swimming is banned on some beaches of the wilaya: read the <a href="/en/blog/restrictions-baignade-skikda">list and the rules</a> before you go.</p>
 
-<h2>The Stora - Carrière hike, the shortest in the province</h2>
+<h2>In the forest: check this year's rule</h2>
 
-<p>West of Skikda, the <a href="/en/blog/randonnee-stora-carriere">Stora - Carrière hike</a> is probably the simplest nature outing to fit into a stay, taking about 30 minutes at a relaxed pace, or 45 minutes to an hour round trip with photo stops. The trail follows the rocky coast from the Stora fishing port toward the area locally known as the Carrière, with open sea views along the way.</p>
+<p>In 2026, the forests were closed to the public from 1 May to the end of October because of fires. Check the rule of the current year with the town hall or the gendarmerie (1055) before every outing. This also applies to the Filfila forest.</p>
 
-<h3>Uneven ground, no technical difficulty</h3>
+<p>When access is allowed, you still need to know which path to take. No marked trail could be confirmed in the Filfila forest: ask the town hall or someone who knows the area. Never light a fire in the forest. If you see smoke, move away and call civil protection on 14 or 1021. The article on <a href="/en/blog/risque-incendies-forets-ete-skikda">forest fires</a> explains what to do.</p>
 
-<p>The path alternates between packed earth, rock and occasionally damp patches near the shoreline, which calls for closed shoes with non-slip soles rather than beach sandals. There is no significant elevation gain or technical section, but some stretches overlooking the rocky coast, without guardrails along most of the route, call for ordinary vigilance, especially with young children.</p>
+<h2>Stora, Guerbès and Collo: ask on the spot</h2>
 
-<h3>An easy outing to combine</h3>
+<h3>Stora and La Carrière</h3>
 
-<p>This trail pairs well with a morning in <a href="/en/blog/poisson-frais-stora">Stora and its fresh fish restaurants</a>, or with a swim at Stora's main beach right after the walk. It is a useful fallback option whenever the time available for a nature outing is limited to half a day.</p>
+<p>A walk between Stora and the place called La Carrière is sometimes suggested to visitors. Its starting point, its length, its duration and the condition of the path could not be confirmed. Ask in Stora itself, and give up the idea if nobody can answer.</p>
 
-<h2>The backcountry waterfalls, for a longer outing</h2>
+<h3>Guerbès and Collo</h3>
 
-<p>For travelers with a full day available and a wish to move further away from the coast, the <a href="/en/blog/cascades-wilaya-skikda">waterfalls of Skikda province</a> offer a cool alternative, away from Filfila and Stora. Water flow is highest in late winter and spring after the rains; in the middle of summer the flow can be lower, but the coolness of the site is still welcome in the middle of the day.</p>
+<p>Guerbès is east of Filfila: the road does not go through the town of Skikda. <a href="/en/blog/visiter-collo-depuis-skikda">Collo</a> takes more than three hours of driving there and back, so it is better to set aside the whole day. No trail is confirmed for either destination. No <a href="/en/blog/cascades-wilaya-skikda">waterfall</a> could be confirmed in the wilaya either.</p>
 
-<h3>What to plan for</h3>
-
-<p>Unlike the trails in Filfila or Stora, a vehicle is essential to reach the backcountry, since no regular public transport serves those areas. The road usually ends with an approach walk of variable length depending on the waterfall, over ground that is rougher than the coastal trails. Filling up with fuel before leaving Filfila is a useful precaution, since shops become scarce once inland.</p>
-
-<h2>Which hike to choose depending on the traveler's profile</h2>
-
-<p>The choice between these options mostly depends on the time available, whether children are along, and how much distance from the coast feels appealing for the day.</p>
+<h2>Questions to ask before you take a trail</h2>
 
 <ul>
-  <li><strong>Couple in the late afternoon:</strong> the Stora - Carrière trail, short and easy to fit in before sunset</li>
-  <li><strong>Family with young children:</strong> the coastal trails closest to Filfila, with gentle elevation and easy to combine with the beach</li>
-  <li><strong>Nature and birdwatching enthusiast:</strong> the Guerbès-Senhadja wetland, about 23 km from Filfila, for a more contemplative outing</li>
-  <li><strong>Traveler with a full day available:</strong> the backcountry waterfalls, for an excursion that truly steps away from the beach routine</li>
+  <li><strong>Is access allowed on this date?</strong></li>
+  <li><strong>Where does the path start, and where does it end?</strong></li>
+  <li><strong>How long is it</strong>, and how much time does the return take?</li>
+  <li><strong>Is there a dangerous section</strong>, above all with children?</li>
+  <li><strong>Is there a phone signal</strong> all along the path?</li>
 </ul>
 
-<h2>When to hike in Skikda province</h2>
-
-<p>Spring and autumn offer the most comfortable hiking conditions across the province's trails, with moderate temperatures and pleasant light for photos. In summer, forests are closed to the public because of the fire risk (in 2026, from 1 May to the end of October): it is best to keep to seaside walks, early in the morning or in the late afternoon, then save the hottest hours for the beach. Winter remains walkable on the coastal trails of Filfila and Stora, with a quieter atmosphere and fewer people on the routes that get busier in season.</p>
-
-<h2>Gear and precautions common to every trail</h2>
+<h2>What to take with you</h2>
 
 <ul>
-  <li>Closed shoes with non-slip soles, essential even on the shortest routes</li>
-  <li>Enough water, since the backcountry trails offer few supply points</li>
-  <li>Hat and sun protection, including early morning in summer</li>
-  <li>An early start for the longer outings, to avoid the heat and catch the best light</li>
-  <li>A charged phone to reach the accommodation's front desk if needed</li>
-  <li>Check locally on the state of the access points, especially for the forest and the waterfalls, which vary by season</li>
+  <li>Water for the whole outing</li>
+  <li>Closed shoes, even for a short path</li>
+  <li>A hat and sun protection</li>
+  <li>A charged phone, with the numbers 14 and 1021 (civil protection) and 1055 (gendarmerie)</li>
 </ul>
 
-<h2>Common mistakes to avoid</h2>
+<p>Before you leave, tell someone close to you where you are going and when you expect to be back. It is better not to walk alone on a path you do not know. In summer, the early morning and the end of the day avoid the hottest hours.</p>
 
-<p>A few mistakes come up regularly among travelers who discover the province's trails without preparation, and needlessly spoil the outing.</p>
+<h2>Staying 700 m from the beach</h2>
 
-<ul>
-  <li>Setting out in the height of summer heat, assuming a short trail means water or sun protection can be skipped</li>
-  <li>Wearing beach sandals on rocky or uneven ground, especially on the Stora - Carrière route</li>
-  <li>Underestimating the drive time needed to reach the backcountry waterfalls</li>
-  <li>Planning a long hike with very young children without testing a shorter outing first</li>
-  <li>Not checking on the current state of access, particularly in the Filfila forest, closed to the public during the fire season</li>
-</ul>
-
-<h2>Where to stay to combine hiking and the beach in Skikda</h2>
-
-<p>Staying in the Jeanne d'Arc district in Filfila, 700 m from the sea, makes it easy to reach the massif's coastal trails, the Stora - Carrière trailhead and Larbi Ben M'hidi beach without a long daily drive. The <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis suit both a couple wanting an active late-afternoon outing and a family alternating between the beach and a short walk. The <a href="/en/gallery">residence photo gallery</a> gives a full view of the apartments and their immediate surroundings.</p>
-
-<h3>Booking and practical terms</h3>
-
-<p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies automatically from 7 nights, which suits a stay combining several beach days with one or two hiking outings across the province. For any question about current access to the trails, the team can be reached via the <a href="/en/contact">contact page and directions</a>.</p>
-
-<h2>Conclusion</h2>
-
-<p>The <strong>best hikes in Skikda province</strong> require neither serious hiking experience nor specialized gear: the Filfila massif and the Stora - Carrière trail take less than an hour, while the backcountry waterfalls offer a fuller outing for travelers with a day to spare. All of them combine easily with a beach day from accommodation close to the sea. To plan other excursions in the province, <a href="/en/blog">more tips on the blog</a> cover the rest of the region's nature and heritage offering.</p>
+<p>The <a href="/en/apartments">seven apartments of Résidence Oasis</a> all have a kitchen, which is handy for preparing a meal to take with you. Parking is free in the street opposite. To book, you pay one night in advance by CCP transfer, then the balance on arrival in dinars or euros, with no security deposit. A 10 % discount applies from 7 nights. Ask your questions by phone, WhatsApp or Telegram from the <a href="/en/contact">contact page</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What are the best hikes near Skikda?</h3>
-<p class="p2">Three outings come up most often: the coastal and forest trails of the <a href="/en/blog/randonnee-foret-filfila">Filfila massif</a>, a few minutes from the beach, the <a href="/en/blog/randonnee-stora-carriere">Stora-Carrière hike</a> (about 30 minutes), and the <a href="/en/blog/cascades-wilaya-skikda">backcountry waterfalls</a> for a longer outing. Each one combines easily with a beach day in Filfila, 700 m from the sea.</p>
+<p class="p2">The confirmed walk is <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, which is 7 km long and 700 m from the residence. No marked trail could be confirmed in the wilaya: ask on the spot.</p>
 
-<h3 class="p1">Which hike is best for a short family outing?</h3>
-<p class="p2">The <strong>Stora-Carrière</strong> trail and the coastal paths closest to the Filfila shoreline suit a short family outing best, with no significant elevation gain. The backcountry waterfalls require a longer approach walk and more uneven terrain.</p>
+<h3 class="p1">Can you walk in the forest around Skikda?</h3>
+<p class="p2">Not all year round. In 2026, the forests were closed to the public from 1 May to the end of October because of fires. Check the rule of the current year with the town hall or the gendarmerie (1055).</p>
 
-<h3 class="p1">Do you need a car to hike in Skikda province?</h3>
-<p class="p2">Not always. The Filfila massif trails and the Stora-Carrière trailhead are easy to reach from accommodation in Filfila. The <strong>backcountry waterfalls</strong>, on the other hand, require a vehicle, since no regular public transport serves those areas.</p>
+<h3 class="p1">How long does the walk between Stora and La Carrière take?</h3>
+<p class="p2">No duration could be confirmed, nor the starting point or the condition of the path. Ask in Stora itself before you set out.</p>
 
-<h3 class="p1">What is the best season for hiking in Skikda?</h3>
-<p class="p2"><strong>Spring and autumn</strong> offer the most comfortable conditions. Forests, however, close to the public during the fire season: in 2026, from 1 May to the end of October. In summer, seaside walks remain, early in the morning or in the late afternoon.</p>
+<h3 class="p1">Which walk is best with children?</h3>
+<p class="p2">Larbi Ben M'hidi beach, about 10 minutes on foot from the residence. You can turn back whenever you like. Children must stay close to an adult at the water's edge.</p>
 
-<h3 class="p1">Can you combine hiking and swimming on the same day?</h3>
-<p class="p2">Yes, it is the most common formula in Skikda. A morning walk on one of the coastal trails, followed by an afternoon at the beach, makes it easy to vary the program without giving up a day of swimming, especially from accommodation close to the sea in Filfila.</p>
-
-<h3 class="p1">What gear should you bring for hiking in Skikda province?</h3>
-<p class="p2"><strong>Closed shoes with non-slip soles</strong>, enough water, sun protection and, for the waterfalls, a full tank of fuel before leaving Filfila. See <a href="/en/contact">WhatsApp, Telegram and phone</a> to arrange the stay.</p>
+<h3 class="p1">Do you need a car for these outings?</h3>
+<p class="p2">Not for the beach, 700 m away on foot. You need one for Stora (22 km), Guerbès (23 km) or Collo (85 km).</p>

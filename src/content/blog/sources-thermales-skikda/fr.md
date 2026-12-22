@@ -2,7 +2,7 @@
 title: "Sources thermales près de Skikda : que faut-il savoir ?"
 description: "Existe-t-il des sources thermales à Skikda ? Ce que propose vraiment la région, où chercher plus loin, et les alternatives bien-être depuis Filfila."
 datePublished: "2026-08-20"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -19,7 +19,7 @@ faq:
   - q: "Où se trouvent les sources thermales les plus connues de l'est algérien ?"
     a: "Les sites thermaux les plus réputés de l'est du pays se trouvent dans les wilayas voisines, notamment du côté de Guelma, à environ 89 km et 1 heure 35 de route de Filfila. L'aller-retour dans la journée est possible, comme vers Constantine (environ 90 km, 1 heure 20) ou Annaba (environ 85 km, 1 heure 25)."
   - q: "Peut-on combiner une visite de sources thermales avec un séjour à Filfila ?"
-    a: "Oui. Guelma est à environ 1 heure 35 de route de Filfila, ce qui permet une excursion à la journée en partant le matin. Vérifiez d'abord les horaires, l'accès et les tarifs auprès du site choisi. Le reste du séjour peut aller à la plage, aux cascades de la wilaya, à Collo ou au cap Bougaroun."
+    a: "Oui. Guelma est à environ 1 heure 35 de route de Filfila, ce qui permet une excursion à la journée en partant le matin. Vérifiez d'abord les horaires, l'accès et les tarifs auprès du site choisi. Le reste du séjour peut aller à la plage, à Collo ou au cap Bougaroun."
   - q: "Existe-t-il une alternative bien-être directement à la résidence ?"
     a: "Oui. L'appartement F2 avec jacuzzi privatif de la Résidence Oasis offre un moment détente sans sortir de Filfila, une option pratique pour qui cherche un équivalent de bien-être sans faire la route jusqu'à une source thermale."
   - q: "Faut-il vérifier les conditions d'accès avant de partir vers une source thermale ?"
@@ -34,7 +34,7 @@ faq:
 
 <h2>Ce qu'il faut savoir avant de chercher des sources thermales à Skikda</h2>
 
-<p>Contrairement à d'autres régions d'Algérie où le thermalisme constitue une véritable filière touristique, la wilaya de Skikda n'est pas structurée autour de ce type d'offre. Son identité touristique repose sur la façade maritime : plages de la baie de Stora et de Filfila, panoramas du cap Bougaroun, dont les criques se regardent mais ne se prêtent pas à la baignade, et excursions vers l'intérieur des terres comme Collo ou les cascades de la wilaya.</p>
+<p>Contrairement à d'autres régions d'Algérie où le thermalisme constitue une véritable filière touristique, la wilaya de Skikda n'est pas structurée autour de ce type d'offre. Son identité touristique repose sur la façade maritime : plages de la baie de Stora et de Filfila, panoramas du cap Bougaroun, dont les criques se regardent mais ne se prêtent pas à la baignade, et excursions vers l'intérieur des terres comme Constantine.</p>
 
 <h3>Aucune station thermale sur le littoral de Filfila ou de Skikda</h3>
 
@@ -50,7 +50,7 @@ faq:
 
 <h2>Ce que la région propose à la place</h2>
 
-<p>Plutôt que du thermalisme, la wilaya de Skikda mise sur une combinaison de plages et de nature qui reste accessible en excursion à la journée depuis Filfila. Les <a href="/fr/blog/cascades-wilaya-skikda">cascades de la wilaya de Skikda</a> offrent une alternative naturelle et rafraîchissante, avec des points d'eau douce dans un cadre forestier différent du littoral. Pour une sortie plus longue vers l'intérieur, <a href="/fr/blog/visiter-collo-depuis-skikda">Collo</a> combine plages sauvages et petites criques préservées.</p>
+<p>Plutôt que du thermalisme, la wilaya de Skikda mise sur une combinaison de plages et de nature qui reste accessible en excursion à la journée depuis Filfila. Pour une sortie plus longue, <a href="/fr/blog/visiter-collo-depuis-skikda">Collo</a> combine plages sauvages et petites criques préservées.</p>
 
 <h3>Les excursions courtes autour de Filfila</h3>
 
@@ -63,7 +63,6 @@ faq:
     <tr><th>Destination</th><th>Type de sortie</th><th>Temps sur place recommandé</th></tr>
   </thead>
   <tbody>
-    <tr><td>Cascades de la wilaya</td><td>Nature, eau douce</td><td>Demi-journée</td></tr>
     <tr><td>Collo</td><td>Plages et criques</td><td>Journée complète</td></tr>
     <tr><td>Cap Bougaroun</td><td>Côte et phare</td><td>Journée complète</td></tr>
     <tr><td>Constantine (≈90 km)</td><td>Patrimoine urbain</td><td>Journée complète, nuitée conseillée</td></tr>
@@ -102,7 +101,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Il n'existe pas de source thermale à Skikda ni à Filfila : la région mise sur son littoral et sa nature environnante plutôt que sur le thermalisme, et les sites thermaux réputés de l'est algérien se trouvent dans des wilayas voisines. Guelma est à environ 89 km et 1 heure 35 de route de Filfila : l'excursion se fait dans la journée, comme vers Constantine ou Annaba, après avoir vérifié les horaires, l'accès et les tarifs auprès du site. Pour un moment bien-être sans quitter la résidence, le F2 avec jacuzzi reste l'option la plus simple. Pour visualiser le cadre avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres excursions accessibles depuis Filfila, dont les <a href="/fr/blog/cascades-wilaya-skikda">cascades de la wilaya</a> et le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a>.</p>
+<p>Il n'existe pas de source thermale à Skikda ni à Filfila : la région mise sur son littoral et sa nature environnante plutôt que sur le thermalisme, et les sites thermaux réputés de l'est algérien se trouvent dans des wilayas voisines. Guelma est à environ 89 km et 1 heure 35 de route de Filfila : l'excursion se fait dans la journée, comme vers Constantine ou Annaba, après avoir vérifié les horaires, l'accès et les tarifs auprès du site. Pour un moment bien-être sans quitter la résidence, le F2 avec jacuzzi reste l'option la plus simple. Pour visualiser le cadre avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres excursions accessibles depuis Filfila, dont le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

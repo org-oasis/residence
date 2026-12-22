@@ -2,7 +2,7 @@
 title: "Comment accéder au cap Bougaroun depuis Filfila ?"
 description: "Rejoindre le cap Bougaroun depuis Filfila : route, temps de trajet, ce qu'il y a à voir au phare et conseils pour organiser l'excursion."
 datePublished: "2026-08-16"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -95,7 +95,7 @@ faq:
 
 <p>Le cap Bougaroun se distingue des autres sorties possibles depuis Filfila par son caractère plus exigeant : route plus longue et plus sinueuse que celle de Collo, peu d'infrastructures sur place, et un intérêt tourné vers le paysage plutôt que vers la baignade ou la gastronomie. C'est précisément ce caractère brut qui attire les voyageurs en quête d'un panorama que l'on ne retrouve pas sur le reste du littoral aménagé de la wilaya. Le guide sur les <a href="/fr/blog/excursion-une-journee-skikda">excursions d'une journée depuis Skikda</a> replace le cap Bougaroun parmi l'ensemble des options disponibles, du littoral sauvage au patrimoine urbain de Constantine ou d'Annaba.</p>
 
-<p>Pour les voyageurs qui recherchent plutôt de la fraîcheur que du panorama côtier, les <a href="/fr/blog/cascades-wilaya-skikda">cascades de l'arrière-pays de la wilaya de Skikda</a> constituent une alternative très différente : moins de route sinueuse en bord de falaise, davantage de marche à l'ombre des arbres. Les deux excursions se complètent bien sur un séjour d'une semaine, l'une tournée vers la mer et le grand large, l'autre vers l'intérieur des terres et la verdure.</p>
+<p>Pour une sortie nature plus proche, la <a href="/fr/blog/reserve-guerbes-senhadja">zone humide de Guerbès</a> est à 23 km de Filfila, soit environ 30 minutes de route.</p>
 
 <h2>Budget et durée à prévoir pour cette excursion</h2>
 
@@ -107,7 +107,7 @@ faq:
 
 <h2>Organiser la journée depuis la Résidence Oasis</h2>
 
-<p>Depuis <a href="/fr/apartments">nos appartements</a> à Filfila, un départ matinal vers le cap Bougaroun profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les précautions à prendre selon la saison, la réception reste joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>Depuis <a href="/fr/apartments">nos appartements</a> à Filfila, un départ matinal vers le cap Bougaroun profite du stationnement gratuit en face de la résidence, sans contrainte de stationnement au retour en fin de journée. Pour toute question pratique sur la route, la location de voiture ou les précautions à prendre selon la saison, le propriétaire est joignable par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
 <p>Pour se projeter avant de partir, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plages de Filfila et route vers le cap Bougaroun.</p>
 

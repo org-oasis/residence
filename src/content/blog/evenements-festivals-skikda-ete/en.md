@@ -14,7 +14,7 @@ faq:
   - q: "Are national holidays celebrated in Skikda?"
     a: "Yes. Summer's national dates, notably July 5th (Independence Day), often bring gatherings, illuminations and local entertainment to coastal cities, Skikda included. The atmosphere is particularly festive along the seafront on that day."
   - q: "How do you stay informed about events during a stay in Skikda?"
-    a: "The most effective approach is to ask directly once you've arrived: municipal notices, hotel front desks, local shopkeepers and regional community pages generally relay the week's entertainment. The residence team can also point travellers toward current activities."
+    a: "The most effective approach is to ask directly once you've arrived: municipal notices, hotel front desks, local shopkeepers and regional community pages generally relay the week's entertainment. You can also ask the owner of the residence."
 ---
 
 <p><strong>Skikda offers a lively summer scene</strong>, without relying on a single major internationally publicised festival. The energy is spread instead across local celebrations, evenings organised by some establishments, entertainment at tourist complexes and celebrations tied to national dates that fall in the middle of summer. For a traveller wondering "what's happening in Skikda in summer", the answer is nuanced: festive life exists and is mostly lived day to day, along the seafront, rather than around a single calendar event to book far in advance.</p>
@@ -60,7 +60,7 @@ faq:
 <p>To make the most of the week's entertainment, a few simple habits remain the most reliable, since official online information is often incomplete or outdated for this kind of local event.</p>
 
 <ul>
-  <li>Ask at your accommodation's front desk or the residence team upon arrival about known entertainment for the week</li>
+  <li>Ask the town hall or the owner of your accommodation upon arrival about known entertainment for the week</li>
   <li>Watch municipal notices and downtown shops, often the most direct relay for local events</li>
   <li>Follow regional and local community pages, generally more responsive than institutional websites</li>
   <li>Ask shopkeepers and restaurant owners in Stora or downtown directly, who are usually well informed about upcoming evenings</li>
@@ -111,4 +111,4 @@ faq:
 <p class="p2">Yes. Summer's national dates, notably <strong>July 5th</strong> (Independence Day), bring gatherings, illuminations and local entertainment to coastal cities, Skikda included.</p>
 
 <h3 class="p1">How do you stay informed about events during a stay in Skikda?</h3>
-<p class="p2">The most effective approach is to ask directly once you've arrived: municipal notices, accommodation front desks and local shopkeepers generally relay the week's entertainment. The residence team can also point travellers toward current activities.</p>
+<p class="p2">The most effective approach is to ask directly once you've arrived: municipal notices, accommodation front desks and local shopkeepers generally relay the week's entertainment. You can also ask the owner of the residence.</p>

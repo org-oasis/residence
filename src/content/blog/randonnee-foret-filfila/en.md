@@ -2,7 +2,7 @@
 title: "Can you go hiking in the Filfila massif?"
 description: "Hiking in the wooded Filfila massif: forest closed to the public in fire season, coastal trails, best time of year and practical tips."
 datePublished: "2026-08-23"
-dateModified: "2026-08-23"
+dateModified: "2026-12-23"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -17,7 +17,7 @@ faq:
   - q: "Can you go hiking in the Filfila massif?"
     a: "Yes, outside the closure period. The wooded massif bordering the Filfila coastline offers several walking options, between coastal trails and more forested tracks, just minutes from the residence, 700 m from the sea. In 2026 a decree banned all presence in forests from 1 May to the end of October because of the fire risk: check the current rule with the town hall or the gendarmerie before setting out."
   - q: "Do you need a guide to hike in Filfila?"
-    a: "Not essential for a short walk on the trails closest to the coast, but a guide or a locally recommended resident is useful for a longer forest outing, where waymarking isn't always consistent. Checking in at the residence's front desk before setting out is the best approach."
+    a: "Not essential for a short walk on the trails closest to the coast, but a guide or a locally recommended resident is useful for a longer forest outing, where waymarking isn't always consistent. Asking the local town hall before setting out is the best approach."
   - q: "What is the best season for hiking around Filfila?"
     a: "March and April offer the most comfortable temperatures for walking, as does autumn once the ban is lifted. Avoid summer: in 2026 forest access was banned from 1 May to the end of October because of the fire risk. Check the rule for the year with the town hall or the gendarmerie (1055)."
   - q: "Is hiking in Filfila suitable for families with children?"
@@ -64,7 +64,7 @@ faq:
 
 <p>The first thing to check is forest access. In 2026 a decree banned all presence there from 1 May to the end of October, on foot, by bike or by car, along with picnics and barbecues. Check the rule for the year with the town hall, the gendarmerie (1055) or the forest service (Conservation des forêts).</p>
 
-<p>Trail waymarking isn't always consistent outside the most frequented sections near the coast. Checking in at the residence's front desk or with a locally recommended resident before a longer outing remains the best way to avoid getting lost or underestimating how long the route will take.</p>
+<p>Trail waymarking isn't always consistent outside the most frequented sections near the coast. Asking the local town hall or a locally recommended resident before a longer outing remains the best way to avoid getting lost or underestimating how long the route will take.</p>
 
 <h3>What to bring</h3>
 
@@ -87,13 +87,13 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Criteria</th><th>Filfila massif</th><th><a href="/en/blog/cascades-wilaya-skikda">Backcountry waterfalls</a></th><th><a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a></th></tr>
+    <tr><th>Criteria</th><th>Filfila massif</th><th><a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a></th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance from the residence</td><td>A few minutes</td><td>Drive + approach walk</td><td>About a 2-hour drive</td></tr>
-    <tr><td>Atmosphere</td><td>Coastal and wooded</td><td>Nature, coolness</td><td>Wild coastal panorama</td></tr>
-    <tr><td>Effort</td><td>Varies by trail</td><td>Walking, uneven terrain</td><td>Mostly by car</td></tr>
-    <tr><td>Best for</td><td>Short outing, outside the closure period</td><td>Cool break, outside the closure period</td><td>Full-day excursion</td></tr>
+    <tr><td>Distance from the residence</td><td>A few minutes</td><td>About a 2-hour drive</td></tr>
+    <tr><td>Atmosphere</td><td>Coastal and wooded</td><td>Wild coastal panorama</td></tr>
+    <tr><td>Effort</td><td>Varies by trail</td><td>Mostly by car</td></tr>
+    <tr><td>Best for</td><td>Short outing, outside the closure period</td><td>Full-day excursion</td></tr>
   </tbody>
 </table>
 
@@ -123,7 +123,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>wooded Filfila massif</strong> offers a rare hiking opportunity for a beach destination, just minutes from Résidence Oasis and the sea. Coastal trails, viewpoints and the coolness of the tree cover make it a natural complement to a beach-centered stay, ideally in March and April, since forest access can be banned after that, until October. To keep exploring the wilaya's nature outings, the <a href="/en/blog/cascades-wilaya-skikda">backcountry waterfalls</a> and the excursion to <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a> detail other options, and <a href="/en/blog">more tips on the blog</a> cover the rest of what's possible from the residence.</p>
+<p>The <strong>wooded Filfila massif</strong> offers a rare hiking opportunity for a beach destination, just minutes from Résidence Oasis and the sea. Coastal trails, viewpoints and the coolness of the tree cover make it a natural complement to a beach-centered stay, ideally in March and April, since forest access can be banned after that, until October. The article about <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a> describes another nature outing in the wilaya, and <a href="/en/blog">more tips on the blog</a> cover the rest of what's possible from the residence.</p>
 
 <h2 class="p3">FAQ</h2>
 

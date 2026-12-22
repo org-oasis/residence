@@ -8,7 +8,7 @@ faq:
   - q: "Where are the best-known hot springs in eastern Algeria?"
     a: "The most famous thermal sites in eastern Algeria are in neighboring provinces, particularly around Guelma, about 89 km and 1 hour 35 minutes' drive from Filfila. A same-day round trip is possible, as with Constantine (about 90 km, 1 hour 20 minutes) or Annaba (about 85 km, 1 hour 25 minutes)."
   - q: "Can a hot springs visit be combined with a stay in Filfila?"
-    a: "Yes. Guelma is about 1 hour 35 minutes' drive from Filfila, which allows a day trip if you leave in the morning. First check the opening hours, access and rates with the site you choose. The rest of the stay can go to the beach, the wilaya's waterfalls, Collo or Cap Bougaroun."
+    a: "Yes. Guelma is about 1 hour 35 minutes' drive from Filfila, which allows a day trip if you leave in the morning. First check the opening hours, access and rates with the site you choose. The rest of the stay can go to the beach, Collo or Cap Bougaroun."
   - q: "Is there a wellness alternative at the residence itself?"
     a: "Yes. The F2 apartment with a private jacuzzi at Résidence Oasis offers a relaxing moment without leaving Filfila, a practical option for anyone looking for a similar sense of relaxation without the drive to a hot spring."
   - q: "Should access conditions be checked before heading to a hot spring?"
@@ -23,7 +23,7 @@ faq:
 
 <h2>What to know before looking for hot springs in Skikda</h2>
 
-<p>Unlike other regions of Algeria where thermal tourism is a genuine industry, the Skikda region isn't built around this kind of offering. Its tourist identity rests on the coastline: the beaches of Stora bay and Filfila, the views of Cap Bougaroun, whose coves are for looking at and not for swimming, and inland trips such as Collo or the wilaya's waterfalls.</p>
+<p>Unlike other regions of Algeria where thermal tourism is a genuine industry, the Skikda region isn't built around this kind of offering. Its tourist identity rests on the coastline: the beaches of Stora bay and Filfila, the views of Cap Bougaroun, whose coves are for looking at and not for swimming, and inland trips such as Constantine.</p>
 
 <h3>No thermal resort on the Filfila or Skikda coast</h3>
 
@@ -39,7 +39,7 @@ faq:
 
 <h2>What the region offers instead</h2>
 
-<p>Rather than thermal tourism, the Skikda region relies on a combination of beaches and nature that remains accessible as a day trip from Filfila. The <a href="/en/blog/cascades-wilaya-skikda">waterfalls of the Skikda region</a> offer a refreshing natural alternative, with freshwater spots in a forested setting different from the coast. For a longer trip inland, <a href="/en/blog/visiter-collo-depuis-skikda">Collo</a> combines wild beaches and small unspoiled coves.</p>
+<p>Rather than thermal tourism, the Skikda region relies on a combination of beaches and nature that remains accessible as a day trip from Filfila. For a longer trip, <a href="/en/blog/visiter-collo-depuis-skikda">Collo</a> combines wild beaches and small unspoiled coves.</p>
 
 <h3>Short excursions around Filfila</h3>
 
@@ -52,7 +52,6 @@ faq:
     <tr><th>Destination</th><th>Type of trip</th><th>Recommended time on site</th></tr>
   </thead>
   <tbody>
-    <tr><td>Waterfalls of the wilaya</td><td>Nature, freshwater</td><td>Half a day</td></tr>
     <tr><td>Collo</td><td>Beaches and coves</td><td>Full day</td></tr>
     <tr><td>Cap Bougaroun</td><td>Coast and lighthouse</td><td>Full day</td></tr>
     <tr><td>Constantine (≈90 km)</td><td>Urban heritage</td><td>Full day, overnight recommended</td></tr>
@@ -91,7 +90,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>There is no hot spring in Skikda or Filfila: the region relies on its coastline and surrounding nature rather than thermal tourism, and the reputed thermal sites of eastern Algeria lie in neighboring provinces. Guelma is about 89 km and 1 hour 35 minutes' drive from Filfila: it can be done as a day trip, like Constantine or Annaba, once you have checked the opening hours, access and rates with the site. For a wellness moment without leaving the residence, the F2 with jacuzzi remains the simplest option. To picture the setting before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete preview, and <a href="/en/blog">more tips on the blog</a> cover the other excursions accessible from Filfila, including the <a href="/en/blog/cascades-wilaya-skikda">waterfalls of the wilaya</a> and <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a>.</p>
+<p>There is no hot spring in Skikda or Filfila: the region relies on its coastline and surrounding nature rather than thermal tourism, and the reputed thermal sites of eastern Algeria lie in neighboring provinces. Guelma is about 89 km and 1 hour 35 minutes' drive from Filfila: it can be done as a day trip, like Constantine or Annaba, once you have checked the opening hours, access and rates with the site. For a wellness moment without leaving the residence, the F2 with jacuzzi remains the simplest option. To picture the setting before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete preview, and <a href="/en/blog">more tips on the blog</a> cover the other excursions accessible from Filfila, including <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

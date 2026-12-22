@@ -84,7 +84,7 @@ faq:
 
 <p>Cap Bougaroun stands apart from other trips possible from Filfila through its more demanding character: a longer, more winding road than Collo's, few facilities on site, and an appeal centred on scenery rather than swimming or dining. It's precisely this raw character that draws travellers seeking a panorama not found elsewhere on the wilaya's developed coastline. The guide on <a href="/en/blog/excursion-une-journee-skikda">day trips from Skikda</a> places Cap Bougaroun among all the options available, from the wild coastline to the urban heritage of Constantine or Annaba.</p>
 
-<p>For travellers seeking freshness rather than a coastal panorama, the <a href="/en/blog/cascades-wilaya-skikda">waterfalls of the Skikda wilaya's hinterland</a> offer a very different alternative: less winding, cliffside driving, more walking in the shade of trees. The two excursions complement each other well over a week-long stay, one facing the sea and open water, the other turned toward the inland hills and greenery.</p>
+<p>For a nature outing closer to Filfila, the <a href="/en/blog/reserve-guerbes-senhadja">Guerbès wetland</a> is 23 km away, about 30 minutes by road.</p>
 
 <h2>Budget and duration to plan for this trip</h2>
 
@@ -96,7 +96,7 @@ faq:
 
 <h2>Organising the day from Résidence Oasis</h2>
 
-<p>From <a href="/en/apartments">our apartments</a> in Filfila, an early start toward Cap Bougaroun benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or precautions to take depending on the season, the front desk remains reachable by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p>From <a href="/en/apartments">our apartments</a> in Filfila, an early start toward Cap Bougaroun benefits from the free parking opposite the residence, with no need to worry about parking on returning later in the day. For any practical question about the road, car rental or precautions to take depending on the season, you can reach the owner by <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <p>To picture the setting before setting off, the <a href="/en/gallery">residence photo gallery</a> gives an overview of the starting point, between the beaches of Filfila and the road to Cap Bougaroun.</p>
 

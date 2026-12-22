@@ -10,7 +10,7 @@ faq:
   - q: "Can you hike the Filfila massif with a stroller?"
     a: "On the coastal trails closest to the shore, with limited elevation gain, an all-terrain stroller can manage certain sections, but the ground remains uneven in places. For a baby or very young child, a baby carrier remains more reliable than a stroller on this type of trail."
   - q: "What gear should be brought for a family hike in Skikda?"
-    a: "Closed, non-slip shoes for every family member, enough water for the whole group, sun protection, a few snacks, and, for the youngest, a baby carrier rather than a stroller on the most uneven sections. A charged phone to reach the residence's reception if needed is a simple precaution."
+    a: "Closed, non-slip shoes for every family member, enough water for the whole group, sun protection, a few snacks, and, for the youngest, a baby carrier rather than a stroller on the most uneven sections. A charged phone to call the emergency services (14 or 1021) if needed is a simple precaution."
   - q: "What is the best season for family hiking in Skikda?"
     a: "Spring and autumn offer the most comfortable temperatures for walking with children, avoiding the heat that can quickly tire the youngest in high summer. During the bathing season, which runs from June to November, it is best to save the hike for early morning or late afternoon, then enjoy the beach during the hottest hours. Forest tracks, however, are closed to the public during the fire season."
   - q: "Can hiking and the beach be combined on the same day as a family?"
@@ -73,7 +73,7 @@ faq:
   <li>A hat and sun protection, most of the route being outdoors without continuous shade</li>
   <li>A few snacks to avoid energy dips in the youngest walkers</li>
   <li>A baby carrier rather than a stroller for toddlers on the most uneven sections</li>
-  <li>A charged phone, useful for reaching the residence's reception if needed</li>
+  <li>A charged phone, useful for calling the emergency services (14 or 1021) if needed</li>
 </ul>
 
 <h2>Best season for family hiking in Skikda</h2>
