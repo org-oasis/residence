@@ -63,7 +63,7 @@ Actions are pinned to commits, with the release in a comment. Update both togeth
 
 After deployment, verify the production homepage, an apartment's availability, a blog link, and the sitemap. To roll back a release, revert the site change on `main` and let the deployment workflow publish again. Check the deployed commit and the same public pages after the rollback.
 
-The Cloudflare [Markdown worker](infra/cloudflare-markdown-worker.js) is deployed separately through `infra/wrangler.toml`. Direct `.md` URLs are available on GitHub Pages.
+Every page has a Markdown copy at its own address with `.md` at the end, published on GitHub Pages. The Cloudflare [Markdown worker](infra/cloudflare-markdown-worker.js), which would also answer `Accept: text/markdown` on the normal address, is not running: a request on 22 December 2026 still received HTML. Deploy it through `infra/wrangler.toml` if you want that.
 
 ### Cloudflare
 

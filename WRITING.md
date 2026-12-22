@@ -47,9 +47,11 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 - The air conditioning also heats (reversible).
 - No pool and no restaurant. The residence offers accommodation only: do not promise breakfast, a shuttle, babysitting, baby or beach equipment, or daily cleaning.
 - Parking: free, in the street opposite. No guard and no fence.
+- The last 200 to 300 metres of the road are not paved (owner's Airbnb listings, read in December 2026). Do not say what it is like after rain: nobody confirmed it.
+- Beds: 2 in the studio, 3 in each F2, 6 in the F3. The studio has one room, an F2 has one bedroom, the F3 has two.
 - Contact: phone, WhatsApp or Telegram. Never email. There is no reception desk.
 - Arrival in the evening or at night: guests agree the time with the owner by phone or WhatsApp before the journey. Do not promise that someone waits at any hour.
-- Booking: one night in advance by CCP transfer within 24 hours, the balance on arrival in dinars or euros, no security deposit. 10 % off from 7 nights, no other discount.
+- Booking: one night in advance by CCP transfer within 24 hours, the balance on arrival in dinars or euros, no security deposit. A guest abroad without a CCP account writes before booking to learn what is possible: promise no other way to pay. 10 % off from 7 nights, no other discount.
 - Cancellation: free until 7 days before arrival, and the advance is returned. Between 7 days and 48 hours, the advance is kept. Less than 48 hours or no show: the first night is due.
 - Up to 2 extra people per apartment, paid, agreed when booking.
 - How early to book: "as soon as the dates are known". No figure is confirmed for how fast the apartments fill up.
