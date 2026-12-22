@@ -160,11 +160,6 @@ export default function Footer() {
           <p>&copy; {currentYear} {siteConfig.name}. {t.footer.allRights}</p>
         </div>
       </div>
-      {/* Decorative: the name is drawn by CSS from data-mark, so it is neither
-          read aloud twice nor measured as body text. */}
-      <div className="footer-mark" aria-hidden="true">
-        <span data-mark={siteConfig.name} />
-      </div>
     </footer>
   );
 }

@@ -433,7 +433,8 @@
 
 .steps { display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 1.25rem; margin-top: 3rem; }
 .step { display: flex; flex-direction: column; gap: 0.9rem; padding: 1.75rem 1.5rem; border-radius: 1.5rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
-.band-palm .step { background: color-mix(in oklab, var(--color-shell) 7%, transparent); border-color: color-mix(in oklab, var(--color-shell) 16%, transparent); }
+/* Opaque, so the line joining the steps runs between the cards, never through their numbers. */
+.band-palm .step { background: color-mix(in oklab, var(--color-shell) 7%, var(--color-palm)); border-color: color-mix(in oklab, var(--color-shell) 16%, var(--color-palm)); }
 .step__n { font-family: var(--font-display); font-size: 1.25rem; color: var(--color-lagoon); font-variant-numeric: tabular-nums; }
 .band-palm .step__n { color: var(--color-shell); }
 .step h3 { font-weight: 600; font-size: 1.1875rem; }
@@ -622,8 +623,10 @@ header[data-on-photo] {
   border: 1px solid hsl(var(--border));
 }
 .guide:focus-visible { outline: 2px solid var(--color-lagoon); outline-offset: 3px; }
-.guide__photo { display: block; aspect-ratio: 4 / 3; background: hsl(var(--muted)); }
-.guide__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* The frame sets the height: a portrait photograph is cropped to it instead of
+   stretching its card (the img sits out of flow, so its own height never counts). */
+.guide__photo { position: relative; display: block; aspect-ratio: 4 / 3; overflow: clip; background: hsl(var(--muted)); }
+.guide__photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .guide__body { display: flex; flex: 1; flex-direction: column; gap: 0.65rem; padding: 1.25rem 1.35rem 1.4rem; }
 .guide__tag {
   align-self: flex-start;
@@ -657,25 +660,6 @@ header[data-on-photo] {
   .guides::-webkit-scrollbar { display: none; }
   .guides > li { flex: 0 0 82%; scroll-snap-align: start; }
 }
-
-/* ---------- The name, set large, closing every page ---------- */
-
-.footer-mark {
-  margin: clamp(2rem, 5vw, 3.5rem) 0 0;
-  padding-inline: 1rem;
-  overflow: clip;
-  font-family: var(--font-display);
-  font-size: clamp(3rem, 11.5vw, 11rem);
-  font-weight: 600;
-  line-height: 0.95;
-  letter-spacing: -0.035em;
-  text-align: center;
-  white-space: nowrap;
-  color: color-mix(in oklab, var(--color-palm) 9%, hsl(var(--card)));
-  user-select: none;
-}
-.footer-mark > span { display: block; }
-.footer-mark > span::before { content: attr(data-mark); }
 
 /* ---------- The sea: wave bands and ambient loops ---------- */
 /* A wave band is three layers, each twice the band's width, so sliding one
