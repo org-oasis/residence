@@ -14,7 +14,7 @@ faq:
   - q: "What's the best time to paddleboard in Filfila?"
     a: "Early morning, when the sea is flattest, remains the most comfortable time, especially outside high season. June, September and early October offer still-pleasant water with a calmer sea than in the height of summer, while staying within the June-to-November bathing season."
   - q: "Can you combine paddleboarding or kayaking with a boat excursion to Stora?"
-    a: "Yes, it's a good way to vary an active stay. A morning paddleboard or kayak session near Filfila pairs well with an afternoon boat excursion from Stora harbour, about 20 minutes by car, to discover the rocky coast's coves otherwise unreachable."
+    a: "Yes, it's a good way to vary an active stay. A morning paddleboard or kayak session near Filfila pairs well with an afternoon boat excursion from Stora harbour, about 30 minutes by car, to discover the rocky coast's coves otherwise unreachable."
 ---
 
 <p>Yes, <strong>paddleboarding and kayaking</strong> are easy to practise along Filfila's beaches, 700 m from Résidence Oasis, in water that is generally sheltered and reaches around 26°C in August. The bathing season runs from June to November, leaving a wide window to get started or practise more regularly on this stretch of the Skikda coastline.</p>
@@ -139,4 +139,4 @@ faq:
 <p class="p2">Early morning, when the sea is flattest, remains the most comfortable time. <strong>June, September and early October</strong> offer still-pleasant water with a calmer sea than in the height of summer.</p>
 
 <h3 class="p1">Can you combine paddleboarding or kayaking with a boat excursion to Stora?</h3>
-<p class="p2">Yes. A morning session near Filfila pairs well with an afternoon <a href="/en/blog/excursion-bateau-skikda">boat excursion</a> from Stora harbour, about 20 minutes by car, to discover the rocky coast's coves.</p>
+<p class="p2">Yes. A morning session near Filfila pairs well with an afternoon <a href="/en/blog/excursion-bateau-skikda">boat excursion</a> from Stora harbour, about 30 minutes by car, to discover the rocky coast's coves.</p>

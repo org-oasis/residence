@@ -20,7 +20,7 @@ faq:
   - q: "Par quoi commencer la journée pour découvrir la cuisine locale ?"
     a: "Le marché de Filfila, tôt le matin, reste le meilleur point de départ : fruits, légumes de saison, herbes fraîches et parfois du poisson tout juste débarqué s'y trouvent avant que la chaleur ne monte. C'est aussi l'occasion d'observer les habitudes d'achat locales et de préparer, le cas échéant, un repas simple dans la cuisine équipée de l'appartement."
   - q: "Où manger le meilleur poisson frais à midi ?"
-    a: "Le port de Stora, à environ 20 minutes de Filfila, concentre les meilleures adresses de poisson frais de la wilaya, servi à quelques mètres des bateaux de pêche rentrés en fin de matinée. C'est l'étape centrale d'une journée gastronomique, idéalement calée entre 12h et 14h pour profiter du poisson du jour."
+    a: "Le port de Stora, à environ 30 minutes de Filfila, concentre les meilleures adresses de poisson frais de la wilaya, servi à quelques mètres des bateaux de pêche rentrés en fin de matinée. C'est l'étape centrale d'une journée gastronomique, idéalement calée entre 12h et 14h pour profiter du poisson du jour."
   - q: "Quelle spécialité sucrée goûter en fin de journée ?"
     a: "Les desserts traditionnels à base de miel, d'amandes et de pâte filo, proches de ceux que l'on trouve dans le reste du Maghreb avec des variantes locales, se dégustent idéalement en fin d'après-midi accompagnés d'un café ou d'un thé à la menthe, souvent dans un café donnant sur la mer."
   - q: "Faut-il réserver les restaurants à l'avance en été ?"
@@ -87,7 +87,7 @@ faq:
 
 <h2>Où loger pour organiser facilement cette journée</h2>
 
-<p>Loger à Filfila, quartier Jeanne d'Arc, simplifie l'organisation de cette journée : le marché matinal se trouve à proximité immédiate, et Stora comme le centre-ville de Skikda restent à une vingtaine de minutes de route. La Résidence Oasis, à 700 m de la mer, propose des <a href="/fr/apartments">studios et F2/F3 disponibles</a> avec cuisine équipée, utile pour prolonger la journée avec les produits rapportés du marché. La <a href="/fr/contact">page contact et plan d'accès</a> permet d'organiser directement son séjour par WhatsApp.</p>
+<p>Loger à Filfila, quartier Jeanne d'Arc, simplifie l'organisation de cette journée : le marché matinal se trouve à proximité immédiate, et Stora comme le centre-ville de Skikda restent à une demi-heure de route. La Résidence Oasis, à 700 m de la mer, propose des <a href="/fr/apartments">studios et F2/F3 disponibles</a> avec cuisine équipée, utile pour prolonger la journée avec les produits rapportés du marché. La <a href="/fr/contact">page contact et plan d'accès</a> permet d'organiser directement son séjour par WhatsApp.</p>
 
 <h2>Adapter la journée hors saison</h2>
 

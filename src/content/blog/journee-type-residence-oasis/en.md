@@ -69,7 +69,7 @@ faq:
 
 <h3>An excursion for a change of scenery</h3>
 
-<p>Once or twice a week, many guests devote the afternoon or the whole day to a wider excursion: Stora harbour about a 20-minute drive away, Skikda's heritage town centre about 20 km away, or a longer trip to Cap Bougaroun or Collo for stays of more than a week.</p>
+<p>Once or twice a week, many guests devote the afternoon or the whole day to a wider excursion: Stora harbour about a 30-minute drive away, Skikda's heritage town centre about 20 km away, or a longer trip to Cap Bougaroun or Collo for stays of more than a week.</p>
 
 <h2>A variant for families with children</h2>
 

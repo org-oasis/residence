@@ -29,7 +29,7 @@ faq:
     a: "Oui, la cuisine équipée d'un appartement loué à Filfila permet de préparer facilement un pique-nique avant de rejoindre la plage ou la forêt à proximité. La plupart des logements de la résidence se trouvent à quelques minutes à pied de la mer, ce qui simplifie le transport de la glacière et du matériel sans dépendre d'un long trajet en voiture."
 ---
 
-<p>Pique-niquer en famille autour de Skikda est facile et gratuit : les plages de Filfila, la forêt du même nom et les abords du sentier Stora - Carrière offrent chacun une ambiance différente, à moins de 20 minutes de trajet depuis le quartier Jeanne d'Arc. Aucune réservation n'est nécessaire, seul le choix du moment de la journée compte vraiment en pleine chaleur estivale.</p>
+<p>Pique-niquer en famille autour de Skikda est facile et gratuit : les plages de Filfila, la forêt du même nom et les abords du sentier Stora - Carrière offrent chacun une ambiance différente, à moins de 30 minutes de trajet depuis le quartier Jeanne d'Arc. Aucune réservation n'est nécessaire, seul le choix du moment de la journée compte vraiment en pleine chaleur estivale.</p>
 
 <p>Pour une famille en séjour à Filfila, le pique-nique reste l'une des sorties les plus simples à organiser entre deux baignades : peu de matériel, aucun coût d'entrée et plusieurs cadres possibles selon l'envie du jour. Cet article détaille les meilleurs lieux pour pique-niquer autour de Skikda, les précautions à prendre selon la saison, le matériel à prévoir et comment intégrer facilement cette activité à un séjour balnéaire.</p>
 

@@ -16,7 +16,7 @@ heroAlt: "Plateau de fruits de mer frais, calamars et crevettes servis près du 
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où déguster des fruits de mer frais à Skikda ?"
-    a: "Le port de Stora, à environ 20 minutes de Filfila, reste l'adresse la plus fiable pour les fruits de mer frais, avec des restaurants installés à quelques mètres des bateaux de pêche. Le port de Collo, plus loin sur la côte, et quelques restaurants du centre-ville de Skikda proposent aussi des assiettes de fruits de mer selon la pêche du jour."
+    a: "Le port de Stora, à environ 30 minutes de Filfila, reste l'adresse la plus fiable pour les fruits de mer frais, avec des restaurants installés à quelques mètres des bateaux de pêche. Le port de Collo, plus loin sur la côte, et quelques restaurants du centre-ville de Skikda proposent aussi des assiettes de fruits de mer selon la pêche du jour."
   - q: "Quelle est la différence entre poisson et fruits de mer dans la cuisine locale ?"
     a: "Le poisson désigne les espèces à chair comme le loup, la dorade ou la sardine, tandis que les fruits de mer regroupent les calamars, crevettes, poulpes et coquillages comme les moules. Les deux catégories arrivent souvent ensemble sur les bateaux de pêche, mais se préparent et se dégustent différemment : friture ou grillade pour les fruits de mer, poêlée ou four pour le poisson."
   - q: "Quels fruits de mer trouve-t-on le plus souvent à Skikda ?"
@@ -29,7 +29,7 @@ faq:
     a: "La pêche se poursuit toute l'année, mais l'offre et la fraîcheur varient selon la saison et les conditions de mer. L'été, période de forte fréquentation touristique de juin à novembre, concentre la plus grande variété dans les restaurants, tandis que l'hiver reste davantage réservé à une clientèle locale avec une offre plus resserrée."
 ---
 
-<p>Les <strong>fruits de mer frais à Skikda</strong> se dégustent avant tout au port de Stora, à environ 20 minutes de Filfila, où les restaurants servent calamars, crevettes et poulpe à quelques mètres des bateaux de pêche. Le port de Collo et quelques adresses du centre-ville complètent l'offre selon la pêche du jour, pour un repas de mer qui change des plats à base de poisson seul.</p>
+<p>Les <strong>fruits de mer frais à Skikda</strong> se dégustent avant tout au port de Stora, à environ 30 minutes de Filfila, où les restaurants servent calamars, crevettes et poulpe à quelques mètres des bateaux de pêche. Le port de Collo et quelques adresses du centre-ville complètent l'offre selon la pêche du jour, pour un repas de mer qui change des plats à base de poisson seul.</p>
 
 <p>Pour un voyageur en séjour à Filfila, la question des fruits de mer revient souvent après celle du poisson : où en manger, quelle différence avec les plats à base de poisson, et comment organiser un repas de mer sans mauvaise surprise. Cet article détaille les meilleures adresses pour les fruits de mer autour de Skikda, ce qui compose une assiette typique, comment les préparer soi-même en appartement et les erreurs à éviter pour profiter pleinement d'un repas de fruits de mer pendant le séjour.</p>
 

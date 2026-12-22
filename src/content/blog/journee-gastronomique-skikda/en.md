@@ -8,7 +8,7 @@ faq:
   - q: "What's the best way to start the day to discover local cuisine?"
     a: "The Filfila market, early in the morning, remains the best starting point: seasonal fruit and vegetables, fresh herbs and, some days, fish freshly landed, all before the heat sets in. It's also the best time to observe local shopping habits and, where relevant, pick up what's needed to cook a simple meal later in the stay."
   - q: "Where can you eat the best fresh fish at midday?"
-    a: "Stora harbour, about 20 minutes from Filfila, concentrates the region's best fresh fish addresses, served just metres from the fishing boats back in by late morning. It's the central step of a foodie day, ideally scheduled between noon and 2pm to enjoy the day's catch."
+    a: "Stora harbour, about 30 minutes from Filfila, concentrates the region's best fresh fish addresses, served just metres from the fishing boats back in by late morning. It's the central step of a foodie day, ideally scheduled between noon and 2pm to enjoy the day's catch."
   - q: "What sweet speciality should you try at the end of the day?"
     a: "Traditional desserts made with honey, almonds and filo pastry, close to those found across the Maghreb with local variations, are best enjoyed in the late afternoon with a coffee or mint tea, often at a café overlooking the sea."
   - q: "Do restaurants need to be booked ahead in summer?"
@@ -75,7 +75,7 @@ faq:
 
 <h2>Where to stay to plan this day easily</h2>
 
-<p>Staying in Filfila, Jeanne d'Arc district, simplifies planning this day: the morning market is right nearby, and both Stora and central Skikda remain about twenty minutes' drive away. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> with equipped kitchens, useful for extending the day with produce brought back from the market. The <a href="/en/contact">contact page and directions</a> lets you organise your stay directly via WhatsApp.</p>
+<p>Staying in Filfila, Jeanne d'Arc district, simplifies planning this day: the morning market is right nearby, and both Stora and central Skikda remain about thirty minutes' drive away. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> with equipped kitchens, useful for extending the day with produce brought back from the market. The <a href="/en/contact">contact page and directions</a> lets you organise your stay directly via WhatsApp.</p>
 
 <h2>Adapting the day off-season</h2>
 

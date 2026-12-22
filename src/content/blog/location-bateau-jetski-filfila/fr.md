@@ -18,7 +18,7 @@ faq:
   - q: "Peut-on louer un jet-ski à Filfila ?"
     a: "Oui, des prestataires locaux proposent la location de jet-ski sur certaines plages de Filfila et de Skikda, surtout en haute saison entre juillet et août. L'offre reste saisonnière et informelle, sans grille tarifaire officielle publiée : il faut négocier sur place et vérifier le matériel et les équipements de sécurité avant de s'engager."
   - q: "Où trouver une location de bateau près de Filfila ?"
-    a: "Le port de Stora, à environ 20 minutes de route de Filfila, est le point de départ le plus actif pour louer un bateau ou organiser une excursion encadrée le long de la côte rocheuse. Sur les plages de Filfila elles-mêmes, l'offre se limite surtout à de petites embarcations saisonnières proposées par des prestataires locaux."
+    a: "Le port de Stora, à environ 30 minutes de route de Filfila, est le point de départ le plus actif pour louer un bateau ou organiser une excursion encadrée le long de la côte rocheuse. Sur les plages de Filfila elles-mêmes, l'offre se limite surtout à de petites embarcations saisonnières proposées par des prestataires locaux."
   - q: "Faut-il un permis pour conduire un jet-ski à Filfila ?"
     a: "Les règles varient selon le prestataire et la puissance de l'engin, et aucune information officielle fixe n'est garantie d'une année sur l'autre. Il est indispensable de demander directement sur place quelles conditions s'appliquent (permis, âge minimum, accompagnateur) avant toute location, plutôt que de se fier à une pratique observée ailleurs."
   - q: "La location de bateau et de jet-ski est-elle sécurisée à Filfila ?"
@@ -55,7 +55,7 @@ faq:
 
 <h2>Louer un bateau : Filfila et le port de Stora</h2>
 
-<p>Pour la location de <strong>bateau</strong>, deux logiques coexistent sur la côte de Skikda. D'un côté, de petites embarcations saisonnières proposées directement sur certaines plages de Filfila ; de l'autre, une offre plus structurée au port de pêche de Stora, à environ 20 minutes de route de Filfila.</p>
+<p>Pour la location de <strong>bateau</strong>, deux logiques coexistent sur la côte de Skikda. D'un côté, de petites embarcations saisonnières proposées directement sur certaines plages de Filfila ; de l'autre, une offre plus structurée au port de pêche de Stora, à environ 30 minutes de route de Filfila.</p>
 
 <h3>Stora, le point de départ le plus actif</h3>
 

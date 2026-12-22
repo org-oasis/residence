@@ -4,7 +4,7 @@ description: "Squid, shrimp, octopus and mussels: where to find good fresh seafo
 heroAlt: "Platter of fresh seafood, squid and shrimp served near Stora harbour in Skikda"
 faq:
   - q: "Where can you eat fresh seafood in Skikda?"
-    a: "Stora harbour, about 20 minutes from Filfila, remains the most reliable address for fresh seafood, with restaurants set up just a few metres from the fishing boats. Collo harbour, further along the coast, and a few restaurants in downtown Skikda also serve seafood plates depending on the day's catch."
+    a: "Stora harbour, about 30 minutes from Filfila, remains the most reliable address for fresh seafood, with restaurants set up just a few metres from the fishing boats. Collo harbour, further along the coast, and a few restaurants in downtown Skikda also serve seafood plates depending on the day's catch."
   - q: "What's the difference between fish and seafood in local cuisine?"
     a: "Fish refers to species such as sea bass, sea bream or sardine, while seafood covers squid, shrimp, octopus and shellfish such as mussels. The two categories often arrive together on the fishing boats, but are prepared and eaten differently: fried or grilled for seafood, pan-fried or oven-baked for fish."
   - q: "Which seafood is most commonly found in Skikda?"
@@ -17,7 +17,7 @@ faq:
     a: "Fishing continues all year, but supply and freshness vary with the season and sea conditions. Summer, the high tourist season from June to November, offers the widest variety in restaurants, while winter tends to serve a more local clientele with a narrower offering."
 ---
 
-<p><strong>Fresh seafood in Skikda</strong> is best enjoyed at Stora harbour, about 20 minutes from Filfila, where restaurants serve squid, shrimp and octopus just a few metres from the fishing boats. Collo harbour and a few addresses downtown round out the offering depending on the day's catch, for a seafood meal that changes things up from fish-only dishes.</p>
+<p><strong>Fresh seafood in Skikda</strong> is best enjoyed at Stora harbour, about 30 minutes from Filfila, where restaurants serve squid, shrimp and octopus just a few metres from the fishing boats. Collo harbour and a few addresses downtown round out the offering depending on the day's catch, for a seafood meal that changes things up from fish-only dishes.</p>
 
 <p>For a traveller staying in Filfila, the seafood question often comes up right after the fish one: where to eat it, how it differs from fish dishes, and how to organize a seafood meal with no surprises. This article details the best addresses for seafood around Skikda, what makes up a typical plate, how to prepare it yourself in the apartment, and the mistakes to avoid to make the most of a seafood meal during the stay.</p>
 

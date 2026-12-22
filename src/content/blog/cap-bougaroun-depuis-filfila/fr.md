@@ -24,7 +24,7 @@ faq:
   - q: "Faut-il un véhicule tout-terrain pour rejoindre le cap Bougaroun ?"
     a: "Un véhicule classique suffit sur la route principale, mais une conduite prudente s'impose sur les derniers kilomètres sinueux. Une voiture de location fiable et un plein de carburant avant de quitter Filfila restent les seules vraies précautions à prendre."
   - q: "Le cap Bougaroun convient-il à une sortie en famille ?"
-    a: "Il convient mieux aux voyageurs à l'aise avec une longue route en voiture qu'aux familles avec de très jeunes enfants. Pour une excursion plus courte et plus simple avec de jeunes enfants, Stora, à environ 20 minutes de Filfila, reste une alternative plus pratique."
+    a: "Il convient mieux aux voyageurs à l'aise avec une longue route en voiture qu'aux familles avec de très jeunes enfants. Pour une excursion plus courte et plus simple avec de jeunes enfants, Stora, à environ 30 minutes de Filfila, reste une alternative plus pratique."
   - q: "Peut-on combiner le cap Bougaroun avec Collo le même jour ?"
     a: "C'est possible en théorie puisque la route vers le cap traverse Collo, mais cela allonge encore la journée déjà chargée par la route sinueuse. Pour profiter pleinement des deux sans se presser, mieux vaut leur consacrer deux journées distinctes du séjour."
 ---
@@ -69,7 +69,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Ambiance</td><td>Panorama sauvage, phare</td><td>Village de pêcheurs</td><td>Balnéaire aménagé</td></tr>
-    <tr><td>Route</td><td>Sinueuse sur les derniers km</td><td>Corniche, plus d'une heure</td><td>Sur place / ~20 min pour Stora</td></tr>
+    <tr><td>Route</td><td>Sinueuse sur les derniers km</td><td>Corniche, plus d'une heure</td><td>Sur place / ~30 min pour Stora</td></tr>
     <tr><td>Durée conseillée</td><td>Journée complète</td><td>Journée complète</td><td>Demi-journée à sur place</td></tr>
     <tr><td>Idéal pour</td><td>Randonneurs, photographes</td><td>Excursion côtière</td><td>Séjour balnéaire au quotidien</td></tr>
     <tr><td>Transport en commun</td><td>Pas de ligne régulière</td><td>Pas de ligne directe régulière</td><td>Taxis courants</td></tr>
@@ -141,7 +141,7 @@ faq:
 <p class="p2">Un véhicule classique suffit, mais une <strong>conduite prudente</strong> s'impose sur les derniers kilomètres sinueux. Un plein de carburant avant de quitter Filfila reste recommandé.</p>
 
 <h3 class="p1">Le cap Bougaroun convient-il à une sortie en famille ?</h3>
-<p class="p2">Il convient mieux aux voyageurs à l'aise avec une longue route qu'aux familles avec de très jeunes enfants. Pour une sortie plus courte, <strong>Stora, à environ 20 minutes de Filfila</strong>, reste une alternative plus pratique.</p>
+<p class="p2">Il convient mieux aux voyageurs à l'aise avec une longue route qu'aux familles avec de très jeunes enfants. Pour une sortie plus courte, <strong>Stora, à environ 30 minutes de Filfila</strong>, reste une alternative plus pratique.</p>
 
 <h3 class="p1">Peut-on combiner le cap Bougaroun avec Collo le même jour ?</h3>
 <p class="p2">C'est possible puisque la route traverse Collo, mais cela allonge encore la journée. Mieux vaut consacrer <strong>deux journées distinctes</strong> à ces deux excursions voisines, comme le détaille le guide pour <a href="/fr/blog/visiter-collo-depuis-skikda">visiter Collo depuis Skikda</a>.</p>

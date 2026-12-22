@@ -16,7 +16,7 @@ heroAlt: "Étal de fruits et légumes frais typique d'un marché algérien près
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où acheter des produits frais à Filfila ?"
-    a: "Le quartier Jeanne d'Arc à Filfila dispose de commerces de proximité (fruits, légumes, épicerie) pratiques pour les courses du quotidien. Pour un choix plus large de fruits et légumes ou une ambiance de marché traditionnel, le centre-ville de Skikda, à environ 20 km, reste la référence. Pour le poisson frais, le port de Stora, à une vingtaine de minutes, est l'adresse la plus fiable de la wilaya."
+    a: "Le quartier Jeanne d'Arc à Filfila dispose de commerces de proximité (fruits, légumes, épicerie) pratiques pour les courses du quotidien. Pour un choix plus large de fruits et légumes ou une ambiance de marché traditionnel, le centre-ville de Skikda, à environ 20 km, reste la référence. Pour le poisson frais, le port de Stora, à une demi-heure, est l'adresse la plus fiable de la wilaya."
   - q: "Peut-on acheter du poisson frais directement à Stora ?"
     a: "Oui, le port de Stora permet d'acheter du poisson frais directement, en complément des restaurants installés sur place. Les bateaux de pêche rentrent en fin de matinée et en début d'après-midi, ce qui garantit une fraîcheur difficile à égaler ailleurs sur le littoral de la wilaya de Skikda."
   - q: "Faut-il aller jusqu'au centre-ville de Skikda pour bien faire ses courses ?"
@@ -118,7 +118,7 @@ faq:
 
 <h2>Où loger pour faciliter les courses de produits frais</h2>
 
-<p>Loger dans le quartier Jeanne d'Arc à Filfila permet de combiner facilement les commerces de proximité au quotidien, une sortie poisson frais à Stora à une vingtaine de minutes, et une excursion courses vers le centre-ville de Skikda pour un séjour plus long. La Résidence Oasis se situe à 700 m de la mer, avec <a href="/fr/apartments">nos appartements en bord de mer</a> tous équipés d'une cuisine complète pour cuisiner facilement les produits achetés localement.</p>
+<p>Loger dans le quartier Jeanne d'Arc à Filfila permet de combiner facilement les commerces de proximité au quotidien, une sortie poisson frais à Stora à une demi-heure, et une excursion courses vers le centre-ville de Skikda pour un séjour plus long. La Résidence Oasis se situe à 700 m de la mer, avec <a href="/fr/apartments">nos appartements en bord de mer</a> tous équipés d'une cuisine complète pour cuisiner facilement les produits achetés localement.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

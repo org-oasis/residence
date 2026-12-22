@@ -26,7 +26,7 @@ faq:
   - q: "Combien coûte une nuit en F3 avec terrasse à la Résidence Oasis ?"
     a: "Le tarif de base (hors haute saison) démarre à partir de {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA la nuit pour la capacité de 8 personnes. Les tarifs varient ensuite selon la période de l'année, avec une grille saisonnière complète disponible auprès de la résidence, et une remise de 10 % s'applique à partir de 7 nuits."
   - q: "Peut-on griller du poisson frais acheté à Stora dans l'appartement ?"
-    a: "Oui. Le poisson acheté frais au port de Stora, à une vingtaine de minutes de Filfila, se prépare facilement dans la cuisine équipée de l'appartement (four, plaque de cuisson) puis se déguste à table sur la terrasse du F3 ou le balcon des autres formats, sans avoir besoin d'un barbecue à flamme nue."
+    a: "Oui. Le poisson acheté frais au port de Stora, à une demi-heure de Filfila, se prépare facilement dans la cuisine équipée de l'appartement (four, plaque de cuisson) puis se déguste à table sur la terrasse du F3 ou le balcon des autres formats, sans avoir besoin d'un barbecue à flamme nue."
 ---
 
 <p><strong>Non</strong> : la Résidence Oasis ne fournit pas de barbecue à charbon ou au gaz, l'usage d'une flamme nue étant proscrit sur les balcons et terrasses des résidences collectives de Filfila pour des raisons de sécurité incendie. Les <strong>7 appartements</strong> disposent en contrepartie d'une cuisine entièrement équipée, et la terrasse privative du F3 reste idéale pour un repas en extérieur.</p>

@@ -8,7 +8,7 @@ faq:
   - q: "What is there to do in the evening in Skikda?"
     a: "Evenings in Skikda revolve mainly around seaside cafés and restaurants, particularly in Stora, and strolls along the seafront once the heat drops. These are not nightlife outings in the sense of a club or bar scene, but rather a calm, family-oriented seaside-resort atmosphere that livens up in the early evening."
   - q: "Is Stora livelier than Filfila in the evening?"
-    a: "Yes, clearly. Stora, with its fishing harbour and seaside-resort tradition, concentrates most of the restaurants and cafés active in the evening. Filfila remains a quieter residential area, making it a good base for rest while staying about twenty minutes by car from Stora's atmosphere."
+    a: "Yes, clearly. Stora, with its fishing harbour and seaside-resort tradition, concentrates most of the restaurants and cafés active in the evening. Filfila remains a quieter residential area, making it a good base for rest while staying about thirty minutes by car from Stora's atmosphere."
   - q: "Do restaurants stay open late in summer?"
     a: "During high season (July-August), several seafront establishments, particularly in Stora, extend their service into the evening to make the most of tourist footfall. Off-season, hours narrow considerably and it is better to dine earlier, especially outside the town centre."
   - q: "Are there events or evening activities in summer?"
@@ -60,7 +60,7 @@ faq:
 
 <h2>Filfila, a calmer atmosphere in the evening</h2>
 
-<p>By contrast, <strong>Filfila</strong> keeps a quiet residential profile, including in the evening. This is an advantage for travellers seeking rest above all after a full day, while staying about twenty minutes by car from Stora's atmosphere for those wanting to vary their evenings.</p>
+<p>By contrast, <strong>Filfila</strong> keeps a quiet residential profile, including in the evening. This is an advantage for travellers seeking rest above all after a full day, while staying about thirty minutes by car from Stora's atmosphere for those wanting to vary their evenings.</p>
 
 <table>
   <thead>
@@ -115,7 +115,7 @@ faq:
 <p class="p2">Evenings revolve mainly around <strong>seaside cafés and restaurants</strong>, particularly in Stora, and strolls along the seafront once the heat drops. It is a calm, family-oriented seaside-resort atmosphere rather than a bar or club scene.</p>
 
 <h3 class="p1">Is Stora livelier than Filfila in the evening?</h3>
-<p class="p2">Yes, clearly. <strong>Stora</strong>, with its fishing harbour and seaside-resort tradition, concentrates most of the restaurants and cafés active in the evening. Filfila remains a quieter residential area, about twenty minutes by car from Stora's atmosphere.</p>
+<p class="p2">Yes, clearly. <strong>Stora</strong>, with its fishing harbour and seaside-resort tradition, concentrates most of the restaurants and cafés active in the evening. Filfila remains a quieter residential area, about thirty minutes by car from Stora's atmosphere.</p>
 
 <h3 class="p1">Do restaurants stay open late in summer?</h3>
 <p class="p2">During <strong>high season (July-August)</strong>, several seafront establishments, particularly in Stora, extend their service into the evening. Off-season, hours narrow considerably and it is better to dine earlier.</p>

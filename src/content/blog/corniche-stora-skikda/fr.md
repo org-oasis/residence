@@ -27,7 +27,7 @@ faq:
     a: "Une voiture ou un taxi facilite grandement la découverte, notamment pour s'arrêter librement aux points de vue sans contrainte d'horaire. Un circuit organisé ou une location de voiture à la journée reste recommandé pour les visiteurs qui souhaitent combiner la corniche avec d'autres sites de la wilaya le même jour."
 ---
 
-<p>La <strong>corniche de Stora</strong> est la route côtière qui relie le centre de Skikda au port de Stora en longeant un littoral rocheux accidenté, à environ 20 minutes de route depuis le quartier Jeanne d'Arc à Filfila. Elle offre plusieurs points de vue sur la mer et les falaises, et se parcourt aussi bien en voiture qu'en combinant quelques portions à pied près du port.</p>
+<p>La <strong>corniche de Stora</strong> est la route côtière qui relie le centre de Skikda au port de Stora en longeant un littoral rocheux accidenté, à environ 30 minutes de route depuis le quartier Jeanne d'Arc à Filfila. Elle offre plusieurs points de vue sur la mer et les falaises, et se parcourt aussi bien en voiture qu'en combinant quelques portions à pied près du port.</p>
 
 <p>Pour un voyageur basé à Filfila qui cherche une sortie d'une demi-journée sans s'éloigner trop loin de la Résidence Oasis, la corniche de Stora répond souvent mieux aux attentes qu'une longue excursion. Elle combine panoramas sur la côte rocheuse de la wilaya de Skikda, arrêts photo, et une arrivée naturelle au port de pêche pour un déjeuner de poisson frais. Cet article détaille l'itinéraire, les meilleurs arrêts, la façon de s'y rendre et comment la combiner avec d'autres visites de la région.</p>
 
@@ -65,7 +65,7 @@ faq:
 
 <h2>Comment se rendre sur la corniche de Stora depuis Filfila</h2>
 
-<p>Depuis le quartier Jeanne d'Arc à Filfila, rejoindre le début de la corniche de Stora prend environ 20 minutes en voiture ou en taxi. La route traverse une partie du centre de Skikda avant de rejoindre le littoral, ce qui permet de combiner la sortie avec une courte halte en ville si besoin.</p>
+<p>Depuis le quartier Jeanne d'Arc à Filfila, rejoindre le début de la corniche de Stora prend environ 30 minutes en voiture ou en taxi. La route traverse une partie du centre de Skikda avant de rejoindre le littoral, ce qui permet de combiner la sortie avec une courte halte en ville si besoin.</p>
 
 <h3>Voiture, taxi ou circuit organisé</h3>
 

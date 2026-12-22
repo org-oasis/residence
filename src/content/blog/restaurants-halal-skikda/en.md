@@ -112,7 +112,7 @@ faq:
 
 <h2>Where to stay to enjoy local dining with peace of mind</h2>
 
-<p>Staying in Filfila makes it easy to combine everyday local dining, a fresh-fish outing to Stora about twenty minutes away, and a downtown dinner for variety on a longer stay. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc neighborhood, with <a href="/en/apartments">our beachfront apartments</a> all equipped with a full kitchen for switching between dining out and home-cooked meals as you please.</p>
+<p>Staying in Filfila makes it easy to combine everyday local dining, a fresh-fish outing to Stora about thirty minutes away, and a downtown dinner for variety on a longer stay. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc neighborhood, with <a href="/en/apartments">our beachfront apartments</a> all equipped with a full kitchen for switching between dining out and home-cooked meals as you please.</p>
 
 <h3>Booking and practical terms</h3>
 

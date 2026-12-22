@@ -69,7 +69,7 @@ faq:
 
 <h3>Une excursion pour changer de décor</h3>
 
-<p>Une à deux fois par semaine, beaucoup de voyageurs consacrent l'après-midi ou la journée à une excursion plus large : le port de Stora à environ 20 minutes de route, le centre-ville patrimonial de Skikda à environ 20 km, ou une sortie plus longue vers le cap Bougaroun ou Collo pour les séjours de plus d'une semaine.</p>
+<p>Une à deux fois par semaine, beaucoup de voyageurs consacrent l'après-midi ou la journée à une excursion plus large : le port de Stora à environ 30 minutes de route, le centre-ville patrimonial de Skikda à environ 20 km, ou une sortie plus longue vers le cap Bougaroun ou Collo pour les séjours de plus d'une semaine.</p>
 
 <h2>Une variante pour les familles avec enfants</h2>
 

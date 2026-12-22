@@ -17,7 +17,7 @@ faq:
     a: "The front desk, reachable by WhatsApp, points guests toward local providers (car rental, boat excursions) and gives recommended departure times. The free parking opposite the residence makes an early morning start easy, with no need to worry about parking in town before returning."
 ---
 
-<p>From Filfila, the most common day trips range from Stora, about 20 minutes away, to Constantine, roughly a hundred kilometres and nearly two hours of driving. In between, Collo, Cap Bougaroun or the inland waterfalls cover very different types of outings, from wild coastline to the cool air of the hills.</p>
+<p>From Filfila, the most common day trips range from Stora, about 30 minutes away, to Constantine, roughly a hundred kilometres and nearly two hours of driving. In between, Collo, Cap Bougaroun or the inland waterfalls cover very different types of outings, from wild coastline to the cool air of the hills.</p>
 
 <p>The Skikda wilaya offers no shortage of options for stepping away from the beach-and-apartment routine for a few hours. The real challenge is choosing: some excursions fit comfortably into half a day, while others call for an early start and several hours of driving each way. This article reviews the most realistic destinations from Skikda and Filfila, the travel time to expect, what there is to see on site, and a few pointers for planning the outing without losing an entire day in the car.</p>
 

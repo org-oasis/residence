@@ -18,7 +18,7 @@ faq:
   - q: "Vaut-il mieux loger à Filfila ou à Stora pour des vacances à Skikda ?"
     a: "Pour un séjour balnéaire au quotidien, Filfila est nettement plus adapté : c'est un quartier résidentiel et touristique organisé autour de la plage, avec des hébergements situés à quelques centaines de mètres de la mer. Stora reste avant tout un port de pêche actif, intéressant pour une excursion d'une demi-journée, pas pour y baser tout un séjour."
   - q: "Quelle est la distance entre Filfila et Stora ?"
-    a: "Comptez environ 20 minutes de route entre le quartier Jeanne d'Arc à Filfila et le port de Stora. La route longe une partie du littoral, ce qui rend le trajet agréable, que ce soit pour une sortie ponctuelle en voiture, en taxi ou dans le cadre d'une excursion organisée."
+    a: "Comptez environ 30 minutes de route entre le quartier Jeanne d'Arc à Filfila et le port de Stora. La route longe une partie du littoral, ce qui rend le trajet agréable, que ce soit pour une sortie ponctuelle en voiture, en taxi ou dans le cadre d'une excursion organisée."
   - q: "Trouve-t-on des appartements de vacances à Stora ?"
     a: "L'offre d'hébergement touristique y est beaucoup plus limitée qu'à Filfila. Stora reste structurée autour de son activité de pêche et de ses restaurants, pas autour de résidences meublées pour vacanciers. Filfila concentre la majorité des studios, F2 et F3 destinés à la location saisonnière dans la wilaya de Skikda."
   - q: "Peut-on se baigner à Stora comme à Filfila ?"
@@ -29,7 +29,7 @@ faq:
     a: "Les tarifs d'hébergement se comparent surtout à Filfila, où l'offre meublée est structurée par format : studio, F2, F2 avec jacuzzi ou F3 avec terrasse. {{PRICING_TABLE}} {{EXTRA_PERSON_NOTE}} Une remise de 10 % s'applique à partir de 7 nuits, quel que soit le format choisi."
 ---
 
-<p>Entre <strong>Stora et Filfila</strong>, le choix se tranche vite une fois les usages clarifiés : Filfila est le secteur résidentiel et balnéaire de la wilaya de Skikda, à 700 m de la mer, pensé pour un séjour au quotidien ; Stora est un port de pêche actif, à environ 20 minutes de route, pensé pour une sortie d'une demi-journée. Les deux se complètent, mais ne jouent pas le même rôle dans un séjour.</p>
+<p>Entre <strong>Stora et Filfila</strong>, le choix se tranche vite une fois les usages clarifiés : Filfila est le secteur résidentiel et balnéaire de la wilaya de Skikda, à 700 m de la mer, pensé pour un séjour au quotidien ; Stora est un port de pêche actif, à environ 30 minutes de route, pensé pour une sortie d'une demi-journée. Les deux se complètent, mais ne jouent pas le même rôle dans un séjour.</p>
 
 <p>Pour un voyageur qui prépare ses vacances à Skikda, la question « où loger » revient souvent sous cette forme précise : Filfila ou Stora ? Cet article compare les deux secteurs sur les critères qui comptent réellement — ambiance, distance à la mer, offre d'hébergement, restaurants et budget — pour aider à choisir sans se fier uniquement aux photos d'une annonce.</p>
 

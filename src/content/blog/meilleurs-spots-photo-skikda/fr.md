@@ -20,7 +20,7 @@ faq:
   - q: "Où photographier le coucher de soleil à Filfila ?"
     a: "Le front de mer de la plage Larbi Ben M'hidi et les hauteurs rocheuses autour de Filfila offrent les meilleurs points de vue sur la baie en fin de journée. Une simple balade sur la corniche en fin d'après-midi suffit pour un coucher de soleil réussi, sans déplacement particulier depuis un logement du quartier."
   - q: "Le port de Stora est-il un bon spot photo ?"
-    a: "Oui, c'est l'un des décors les plus vivants de la wilaya : bateaux de pêche colorés, activité des pêcheurs en fin de matinée et ambiance de village maritime. Stora se rejoint en environ 20 minutes de route depuis Filfila, ce qui en fait une sortie facile à combiner avec une matinée photo suivie d'un déjeuner de poisson frais."
+    a: "Oui, c'est l'un des décors les plus vivants de la wilaya : bateaux de pêche colorés, activité des pêcheurs en fin de matinée et ambiance de village maritime. Stora se rejoint en environ 30 minutes de route depuis Filfila, ce qui en fait une sortie facile à combiner avec une matinée photo suivie d'un déjeuner de poisson frais."
   - q: "Peut-on prendre de belles photos du patrimoine de Skikda ?"
     a: "Oui, le centre-ville de Skikda, à environ 20 km de Filfila, concentre une trame urbaine héritée de la période coloniale, un port historique toujours actif et des vestiges antiques de Rusicade disséminés autour du port. Ces trois éléments se visitent en une demi-journée et offrent un contraste net avec les spots balnéaires du littoral."
   - q: "Cap Bougaroun et Collo valent-ils le déplacement pour un photographe ?"
@@ -126,7 +126,7 @@ faq:
 <p class="p2">Le front de mer de la plage Larbi Ben M'hidi et les <strong>hauteurs rocheuses</strong> autour de Filfila offrent les meilleurs points de vue en fin de journée. Voir <a href="/fr/blog/coucher-soleil-skikda">où voir le coucher de soleil à Skikda et Filfila</a> pour le détail.</p>
 
 <h3 class="p1">Le port de Stora est-il un bon spot photo ?</h3>
-<p class="p2">Oui, l'un des décors les plus vivants de la wilaya : <strong>bateaux de pêche colorés</strong> et activité en fin de matinée. Stora se rejoint en environ 20 minutes depuis Filfila, détaillé dans l'article sur <a href="/fr/blog/plage-stora">la plage de Stora</a>.</p>
+<p class="p2">Oui, l'un des décors les plus vivants de la wilaya : <strong>bateaux de pêche colorés</strong> et activité en fin de matinée. Stora se rejoint en environ 30 minutes depuis Filfila, détaillé dans l'article sur <a href="/fr/blog/plage-stora">la plage de Stora</a>.</p>
 
 <h3 class="p1">Peut-on prendre de belles photos du patrimoine de Skikda ?</h3>
 <p class="p2">Oui, le centre-ville, à environ 20 km de Filfila, concentre une <strong>trame urbaine coloniale</strong>, un port historique et les vestiges antiques de Rusicade. Voir <a href="/fr/blog/patrimoine-skikda">le patrimoine de Skikda à visiter</a>.</p>

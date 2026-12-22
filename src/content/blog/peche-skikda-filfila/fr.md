@@ -16,7 +16,7 @@ heroAlt: "Bateaux de pêche colorés amarrés au port de Stora, littoral de la w
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où pêcher à Skikda et Filfila ?"
-    a: "Deux zones se distinguent. Le rivage rocheux de Filfila, à quelques minutes à pied de la résidence, convient à la pêche depuis les rochers en début et fin de journée. Le port de pêche de Stora, à environ 20 minutes de route, offre un accès plus organisé et sert aussi de point de départ pour des sorties en bateau le long de la côte rocheuse de la wilaya."
+    a: "Deux zones se distinguent. Le rivage rocheux de Filfila, à quelques minutes à pied de la résidence, convient à la pêche depuis les rochers en début et fin de journée. Le port de pêche de Stora, à environ 30 minutes de route, offre un accès plus organisé et sert aussi de point de départ pour des sorties en bateau le long de la côte rocheuse de la wilaya."
   - q: "Le port de Stora est-il accessible aux pêcheurs amateurs ?"
     a: "Le port lui-même reste avant tout un port de pêche professionnel, avec ses quais et ses bateaux actifs. Les pêcheurs amateurs pratiquent plutôt depuis les jetées et les zones rocheuses aux abords du port, ou embarquent pour une sortie organisée le long du littoral. C'est aussi l'un des meilleurs endroits pour observer le retour des bateaux et acheter du poisson frais du jour."
   - q: "Quelle est la meilleure période pour pêcher à Skikda ?"
@@ -29,7 +29,7 @@ faq:
     a: "Le littoral méditerranéen de la wilaya de Skikda abrite une pêche côtière classique de la région : poissons de roche, sparidés et espèces de surface selon la saison, en plus des prises ramenées quotidiennement par les bateaux professionnels de Stora. Les quantités et espèces varient fortement selon le jour, l'endroit et les conditions de mer."
 ---
 
-<p>Pêcher à Skikda et Filfila est possible sur plusieurs points du littoral : le rivage rocheux à quelques minutes à pied de la résidence, et le port de pêche actif de Stora, à environ 20 minutes de route. La période la plus favorable suit la saison de baignade, de juin à novembre.</p>
+<p>Pêcher à Skikda et Filfila est possible sur plusieurs points du littoral : le rivage rocheux à quelques minutes à pied de la résidence, et le port de pêche actif de Stora, à environ 30 minutes de route. La période la plus favorable suit la saison de baignade, de juin à novembre.</p>
 
 <p>Pour un voyageur qui prépare un séjour à Filfila avec l'envie de glisser une sortie pêche entre deux baignades, la question se pose vite : où aller, à quel moment, et faut-il des démarches particulières ? Cet article détaille les spots accessibles autour de Filfila et de Stora, les meilleures périodes, ce qu'on peut espérer trouver dans les filets ou au bout de la ligne, et comment organiser une sortie sans mauvaise surprise.</p>
 
@@ -141,7 +141,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Pêcher à Skikda et Filfila reste une activité accessible et complémentaire d'un séjour balnéaire, entre le rivage rocheux à quelques pas de la résidence et le port de pêche actif de Stora, à une vingtaine de minutes. La meilleure période suit la saison de baignade, de juin à novembre, avec le lever et la tombée du jour comme créneaux les plus favorables. Pour préparer le reste du séjour, <a href="/fr/blog/excursion-bateau-skikda">excursion en bateau depuis Skikda</a> et <a href="/fr/blog/observation-dauphins-skikda">observation des dauphins à Skikda</a> complètent bien une sortie en mer, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres activités du littoral.</p>
+<p>Pêcher à Skikda et Filfila reste une activité accessible et complémentaire d'un séjour balnéaire, entre le rivage rocheux à quelques pas de la résidence et le port de pêche actif de Stora, à une demi-heure. La meilleure période suit la saison de baignade, de juin à novembre, avec le lever et la tombée du jour comme créneaux les plus favorables. Pour préparer le reste du séjour, <a href="/fr/blog/excursion-bateau-skikda">excursion en bateau depuis Skikda</a> et <a href="/fr/blog/observation-dauphins-skikda">observation des dauphins à Skikda</a> complètent bien une sortie en mer, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les autres activités du littoral.</p>
 
 <h2 class="p3">FAQ</h2>
 

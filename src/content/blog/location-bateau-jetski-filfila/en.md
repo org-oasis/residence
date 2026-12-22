@@ -18,7 +18,7 @@ faq:
   - q: "Can you rent a jet-ski in Filfila?"
     a: "Yes, local operators offer jet-ski rental on some beaches in Filfila and Skikda, mostly during peak season between July and August. The offer stays seasonal and informal, with no published official price list: you need to negotiate on site and check the equipment and safety gear before committing."
   - q: "Where can you find a boat rental near Filfila?"
-    a: "Stora's port, about a 20-minute drive from Filfila, is the most active starting point for renting a boat or organising a guided excursion along the rocky coastline. On the Filfila beaches themselves, the offer is mostly limited to small seasonal craft offered by local operators."
+    a: "Stora's port, about a 30-minute drive from Filfila, is the most active starting point for renting a boat or organising a guided excursion along the rocky coastline. On the Filfila beaches themselves, the offer is mostly limited to small seasonal craft offered by local operators."
   - q: "Do you need a licence to drive a jet-ski in Filfila?"
     a: "Rules vary depending on the operator and the power of the craft, and no fixed official information is guaranteed from one year to the next. It is essential to ask directly on site which conditions apply (licence, minimum age, supervisor) before any rental, rather than relying on a practice observed elsewhere."
   - q: "Is boat and jet-ski rental safe in Filfila?"
@@ -55,7 +55,7 @@ faq:
 
 <h2>Renting a boat: Filfila and Stora's port</h2>
 
-<p>For <strong>boat</strong> rental, two logics coexist on the Skikda coast. On one side, small seasonal craft offered directly on some Filfila beaches; on the other, a more structured offer at the Stora fishing port, about a 20-minute drive from Filfila.</p>
+<p>For <strong>boat</strong> rental, two logics coexist on the Skikda coast. On one side, small seasonal craft offered directly on some Filfila beaches; on the other, a more structured offer at the Stora fishing port, about a 30-minute drive from Filfila.</p>
 
 <h3>Stora, the most active starting point</h3>
 

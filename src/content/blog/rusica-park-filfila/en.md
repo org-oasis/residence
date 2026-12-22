@@ -1,18 +1,18 @@
 ---
 title: "Rusica Park in Filfila: What to Know Before You Go"
-description: "Rusica Park in Filfila: this 4-star complex offers leisure areas, dining and seaside walks, compared here with the nearby Marina d'Or Water Park."
+description: "Rusica Park in Filfila: 4-star hotel, water park, pools and private beach, a 600 m walk from Résidence Oasis. Access, landmarks and practical tips."
 heroAlt: "The Rusica Park complex in Filfila, Skikda province, close to Résidence Oasis"
 faq:
   - q: "What is Rusica Park in Filfila?"
-    a: "Rusica Park is a hotel complex rated 4 stars, located in Filfila's tourist hub, a few minutes from the area's furnished apartments. It offers leisure areas, on-site dining, playgrounds for children and seaside walks, making it a useful landmark for orientation in the district rather than just an accommodation address."
+    a: "Rusica Park is a hotel complex rated 4 stars, located in Filfila's tourist hub, a few minutes from the area's furnished apartments. Opened in July 2023, it combines a hotel, a water park, pools, on-site dining and a paid private beach."
   - q: "Is Rusica Park a water park?"
-    a: "No, that is not its main purpose. Rusica Park is a hotel complex with leisure areas and dining, while the Marina d'Or Water Park, located in the same Filfila hub, is the area's reference water park with pools and slides. The two addresses complement each other rather than being interchangeable."
+    a: "Yes, in part. Rusica Park is a hotel complex with its own water park, pools and slides included. The Marina d'Or Water Park, next to the Royal Tulip, is a second, separate water park about 1 km from Résidence Oasis. Both charge admission: check opening days and prices with each of them."
   - q: "Can you visit Rusica Park without staying there?"
-    a: "It depends on the services the establishment offers at the time of your stay: dining, leisure areas or themed evenings in high season are sometimes open to non-residents. The most reliable way to know what is accessible is to check directly with the hotel, as conditions can vary by period."
+    a: "The water park and the private beach are open to visitors for a fee, depending on the season and the complex's conditions. Other services depend on the establishment at the time of your stay. The most reliable way to know what is accessible is to check directly with the hotel, as conditions can vary by period."
   - q: "Is Rusica Park suitable for a family stay with children?"
-    a: "The complex offers playgrounds and outdoor spaces suited to a family break, particularly as a meal stop or a seaside walk. For a full beach stay with children, it pairs well with a morning of swimming at Larbi Ben M'hidi beach and a visit to the nearby Marina d'Or Water Park."
+    a: "The complex offers a water park, pools and a private beach, well suited to a family day out. For a full beach stay with children, it pairs well with a morning of swimming at Larbi Ben M'hidi beach and a visit to the nearby Marina d'Or Water Park."
   - q: "How far is Rusica Park from Résidence Oasis?"
-    a: "Rusica Park is located in the same Filfila tourist hub as Résidence Oasis, a few minutes away. This proximity makes it easy to combine the beach, the hotel complex and the water park in a single day without multiplying trips to Skikda city centre, 20 km away."
+    a: "Rusica Park is a 600 m walk from Résidence Oasis, in the same Filfila tourist hub. This proximity makes it easy to combine the beach, the hotel complex and the water park in a single day without multiplying trips to Skikda city centre, 20 km away."
   - q: "Is it better to stay at Rusica Park or in an apartment in Filfila?"
     a: "It depends on the type of stay. A hotel like Rusica Park suits a short stopover or a business trip with included services. For a longer beach stay, as a family or group, a furnished apartment such as those at Résidence Oasis offers more space, an equipped kitchen and rates starting from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night off-peak, with no deposit."
 ---
@@ -27,34 +27,34 @@ faq:
 
 <h3>A complex focused on leisure and dining</h3>
 
-<p>The complex offers leisure areas, on-site dining and playgrounds for children, as well as opportunities for seaside walks thanks to Filfila's coastal setting. It functions primarily as a standard hotel establishment, with the services associated with that kind of structure: reception, dining, shared spaces.</p>
+<p>The complex, opened in July 2023, combines a hotel, a water park, several pools, on-site dining and a paid private beach on the Filfila seafront. It works as a resort hotel, with the services that come with it: reception, dining, shared spaces.</p>
 
 <h3>A landmark for orientation in the area</h3>
 
 <p>Beyond its role as a hotel, Rusica Park serves as a practical landmark for travellers discovering Filfila. Located in the same tourist hub as the Marina d'Or Water Park and the Royal Tulip, it makes it easy to locate yourself on the district's map, even for those staying elsewhere, such as in a furnished apartment.</p>
 
-<h2>Rusica Park and Marina d'Or Water Park: two different addresses</h2>
+<h2>Rusica Park and Marina d'Or Water Park: two different water parks</h2>
 
-<p>The most common confusion is mistaking <strong>Rusica Park</strong> for the area's water park. They are, however, two distinct establishments, located in the same tourist hub but with different purposes.</p>
+<p>The most common confusion is mistaking one for the other. <strong>Rusica Park</strong> and Marina d'Or are two separate establishments in the same tourist hub, and each has its own paid water park.</p>
 
 <table>
   <thead>
     <tr><th>Criterion</th><th>Rusica Park</th><th>Marina d'Or Water Park</th></tr>
   </thead>
   <tbody>
-    <tr><td>Main purpose</td><td>4-star hotel complex</td><td>Water park (pools, slides)</td></tr>
-    <tr><td>What you'll find</td><td>Leisure areas, dining, playgrounds</td><td>Pools and water attractions</td></tr>
-    <tr><td>Target audience</td><td>Hotel guests, short stays</td><td>Families seeking a water-based activity</td></tr>
-    <tr><td>Access for non-residents</td><td>Varies by service and season</td><td>Paid, open for the day</td></tr>
-    <tr><td>Location</td><td>Filfila tourist hub</td><td>Filfila tourist hub</td></tr>
+    <tr><td>Main purpose</td><td>4-star hotel complex with a water park</td><td>Water park next to the Royal Tulip</td></tr>
+    <tr><td>What you'll find</td><td>Pools, slides, dining, private beach</td><td>Pools and water attractions</td></tr>
+    <tr><td>Target audience</td><td>Hotel guests and day visitors</td><td>Families seeking a water-based activity</td></tr>
+    <tr><td>Access for non-residents</td><td>Paid, depending on the season</td><td>Paid, depending on the season</td></tr>
+    <tr><td>Walking distance from Résidence Oasis</td><td>600 m</td><td>1 km</td></tr>
   </tbody>
 </table>
 
-<p>For a day focused on water activities with young children, the <a href="/en/blog/marina-dor-water-park-filfila">Marina d'Or Water Park in Filfila</a> remains the area's reference. Rusica Park is better positioned as a landmark and an occasional dining or hotel-stay option.</p>
+<p>For a day focused on water activities with young children, the <a href="/en/blog/marina-dor-water-park-filfila">Marina d'Or Water Park in Filfila</a> and the Rusica Park water park are the two options in the area. Rusica Park is the closer one, a 600 m walk from the residence. Comparing current opening days and prices is enough to choose.</p>
 
 <h2>Can you enjoy Rusica Park without staying there</h2>
 
-<p>This question often comes up among travellers staying nearby, in a furnished apartment for instance, who wonder whether Rusica Park's leisure areas or dining are accessible to them. The answer depends on the services the establishment offers at the time of the stay: some hotel complexes in the region occasionally open their dining areas or organise themed evenings in high season, without this being systematic or guaranteed on a fixed date.</p>
+<p>This question often comes up among travellers staying nearby, in a furnished apartment for instance, who wonder whether Rusica Park's leisure areas or dining are accessible to them. The water park and the private beach welcome outside visitors for a fee. Dates, hours and prices change with the season, and access to the other services depends on the establishment at the time of the stay.</p>
 
 <h3>Checking directly remains the best option</h3>
 
@@ -62,11 +62,11 @@ faq:
 
 <h2>Is Rusica Park suitable for a family stay</h2>
 
-<p>For a family staying in Filfila, <strong>Rusica Park</strong> can fit in as an occasional stop rather than the main destination of the day. The playgrounds and outdoor spaces suit a break for children, particularly alongside a morning at the beach.</p>
+<p>For a family staying in Filfila, <strong>Rusica Park</strong> can fill half a day or a whole day. Children enjoy the water park and the pools, alongside a morning at the beach.</p>
 
 <h3>A sample day combining beach, park and hotel complex</h3>
 
-<p>Filfila's tourist hub allows for a full day without multiplying trips: a morning swim at Larbi Ben M'hidi beach, lunch or a break in the area, an afternoon at the Marina d'Or Water Park for the pools and slides, and possibly a visit to Rusica Park's outdoor spaces later in the day. This proximity between the different sites remains one of Filfila's main advantages compared with the rest of Skikda province.</p>
+<p>Filfila's tourist hub allows for a full day without multiplying trips: a morning swim at Larbi Ben M'hidi beach, lunch or a break in the area, an afternoon at one of the two water parks, Rusica Park or Marina d'Or. This proximity between the different sites remains one of Filfila's main advantages compared with the rest of Skikda province.</p>
 
 <h3>For younger children</h3>
 
@@ -104,7 +104,7 @@ faq:
 <p>A few mix-ups come up regularly among travellers discovering the Filfila area for the first time.</p>
 
 <ul>
-  <li>Confusing Rusica Park with the Marina d'Or Water Park, expecting to find pools and slides there</li>
+  <li>Confusing Rusica Park with the Marina d'Or Water Park: they are two different water parks with separate tickets</li>
   <li>Assuming leisure areas are automatically open to non-residents without checking beforehand</li>
   <li>Booking a hotel room for a longer family stay when a furnished apartment offers more space, often at a lower rate</li>
   <li>Not anticipating the actual proximity between the tourist hub's different sites before planning the day</li>
@@ -112,15 +112,15 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Rusica Park</strong> is a 4-star hotel complex in Filfila's tourist hub, to be distinguished from the neighbouring Marina d'Or Water Park, which remains the reference for family water activities. It mainly serves as a geographic landmark and an occasional dining or hotel-stay option, rather than as a standalone tourist destination. For a longer beach stay in Filfila, a furnished apartment is often better suited than a classic hotel room. The <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis cover different group sizes, viewable in the <a href="/en/gallery">residence photo gallery</a> before booking through the <a href="/en/contact">contact page and directions</a>. More local outing ideas are available on <a href="/en/blog">the residence's blog</a>.</p>
+<p><strong>Rusica Park</strong> is a 4-star hotel complex in Filfila's tourist hub, with its own water park, pools and a paid private beach, a 600 m walk from Résidence Oasis. It is separate from the Marina d'Or Water Park, the area's second water park, about 1 km away. For a longer beach stay in Filfila, a furnished apartment is often better suited than a classic hotel room. The <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis cover different group sizes, viewable in the <a href="/en/gallery">residence photo gallery</a> before booking through the <a href="/en/contact">contact page and directions</a>. More local outing ideas are available on <a href="/en/blog">the residence's blog</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is Rusica Park in Filfila?</h3>
-<p class="p2"><strong>Rusica Park</strong> is a hotel complex rated 4 stars, located in Filfila's tourist hub, a few minutes from the area's furnished apartments. It offers leisure areas, on-site dining, playgrounds for children and seaside walks.</p>
+<p class="p2"><strong>Rusica Park</strong> is a hotel complex rated 4 stars, located in Filfila's tourist hub, a few minutes from the area's furnished apartments. Opened in July 2023, it combines a hotel, a water park, pools, dining and a paid private beach.</p>
 
 <h3 class="p1">Is Rusica Park a water park?</h3>
-<p class="p2">No. Rusica Park is a hotel complex, while the <a href="/en/blog/marina-dor-water-park-filfila">Marina d'Or Water Park</a>, located in the same area, is the reference water park with pools and slides. The two addresses complement each other.</p>
+<p class="p2">Yes, in part: this hotel complex has its own water park. The <a href="/en/blog/marina-dor-water-park-filfila">Marina d'Or Water Park</a>, next to the Royal Tulip, is a second, separate water park. Both charge admission.</p>
 
 <h3 class="p1">Can you visit Rusica Park without staying there?</h3>
 <p class="p2">It depends on the services the establishment offers at the time of the stay. The most reliable way to know what's accessible is to check directly with the hotel via the area's <a href="/en/contact">contact page and directions</a>.</p>
@@ -129,7 +129,7 @@ faq:
 <p class="p2">The complex offers <strong>playgrounds</strong> suited to a family break. For a full beach stay, it pairs well with a day of swimming and a visit to the Marina d'Or Water Park. See also <a href="/en/blog/activites-enfants-skikda">activities for children in Skikda</a>.</p>
 
 <h3 class="p1">How far is Rusica Park from Résidence Oasis?</h3>
-<p class="p2">Rusica Park sits in the <strong>same Filfila tourist hub</strong> as Résidence Oasis, a few minutes away, making it easy to combine the beach, the hotel complex and the water park without multiplying trips to Skikda city centre, 20 km away.</p>
+<p class="p2">Rusica Park is a <strong>600 m walk</strong> from Résidence Oasis, making it easy to combine the beach, the hotel complex and the water park without multiplying trips to Skikda city centre, 20 km away.</p>
 
 <h3 class="p1">Is it better to stay at Rusica Park or in an apartment in Filfila?</h3>
 <p class="p2">For a longer beach stay, a furnished apartment such as those at <strong>Résidence Oasis</strong> offers more space and an equipped kitchen, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night off-peak, with no deposit. See the <a href="/en/apartments">available studios and F2/F3 units</a>.</p>

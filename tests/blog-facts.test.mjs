@@ -148,3 +148,87 @@ describe("Larbi Ben M'hidi, the former Jeanne d'Arc beach, is 700 m away on foot
     expect(claims(PATTERNS)).toEqual([]);
   });
 });
+
+describe("the residence has no pool", () => {
+  // Guests swim in the sea or at the two paid water parks nearby.
+  const PATTERNS = {
+    fr: /piscine (?:de|à) la résidence|notre piscine|rafraîchir à la piscine/giu,
+    en: /(?:residence|our)(?:'s)? (?:swimming )?pool\b|cooling off (?:at|in) the pool/giu,
+    ar: /مسبح (?:الإقامة|الريزيدونس)|في المسبح/gu,
+  };
+
+  test("the patterns catch the claims they are for", () => {
+    expect("la piscine de la résidence offre").toMatch(PATTERNS.fr);
+    expect("the residence's pool offers").toMatch(PATTERNS.en);
+    expect("يوفر مسبح الإقامة").toMatch(PATTERNS.ar);
+  });
+
+  test("no article offers one", () => {
+    // Exempt: the article that says there is none, and one about public pools.
+    expect(claims(PATTERNS, ["piscine-residence-oasis", "skikda-famille-enfants"])).toEqual([]);
+  });
+});
+
+describe("contact is by phone, WhatsApp or Telegram, never by email", () => {
+  const PATTERNS = {
+    fr: /\be-?mails?\b|\bcourriels?\b/giu,
+    en: /\be-?mails?\b/giu,
+    ar: /بريد(?:ًا)? (?:ال)?إلكتروني|البريد الإلكتروني|إيميل/gu,
+  };
+
+  test("the patterns catch the words they are for", () => {
+    expect("par e-mail").toMatch(PATTERNS.fr);
+    expect("Email remains usable").toMatch(PATTERNS.en);
+    expect("عبر البريد الإلكتروني").toMatch(PATTERNS.ar);
+  });
+
+  test("no article sends a guest to an inbox nobody reads", () => {
+    expect(claims(PATTERNS)).toEqual([]);
+  });
+});
+
+describe("places are where the road says they are", () => {
+  // Measured by road from Filfila: Stora is about 22 km away, just under
+  // 30 minutes. Filfila already lies east of Skikda, so a trip east (Guerbès,
+  // Chetaïbi) never goes back through the city.
+  const STORA = {
+    fr: /Stora[^.<|"]{0,60}?\b(?:1[05]|20|vingtaine de) min|\b20 min\w*[^.<|"]{0,40}Stora/giu,
+    en: /Stora[^.<|"]{0,60}?\b(?:1[05]|20|twenty)[ -]min|\b(?:20|twenty)[ -]min\w*[^.<|"]{0,40}Stora/giu,
+    ar: /ستور[ةا][^.<|"]{0,60}?(?:20|عشرين) دقيقة|(?:20|عشرين) دقيقة[^.<|"]{0,40}ستور[ةا]/gu,
+  };
+  const DETOUR = {
+    fr: /il faut d'abord rejoindre Skikda|demande de traverser Skikda|en traversant la ville de Skikda/giu,
+    en: /first need to reach Skikda|requires crossing Skikda|by crossing the town of Skikda/giu,
+    ar: /يجب أولاً الوصول إلى سكيكدة|عبور (?:مدينة )?سكيكدة (?:أولاً|ثم)/gu,
+  };
+
+  test("the patterns catch the claims they are for", () => {
+    expect("le port de Stora, à environ 20 minutes").toMatch(STORA.fr);
+    expect("Stora harbour, about twenty minutes").toMatch(STORA.en);
+    expect("ميناء ستورة، على بعد حوالي 20 دقيقة").toMatch(STORA.ar);
+    expect("Depuis Filfila, il faut d'abord rejoindre Skikda").toMatch(DETOUR.fr);
+  });
+
+  test("Stora is not twenty minutes away", () => {
+    expect(claims(STORA)).toEqual([]);
+  });
+
+  test("a trip east does not go back through Skikda", () => {
+    expect(claims(DETOUR)).toEqual([]);
+  });
+});
+
+describe("Rusica Park has its own water park", () => {
+  const PATTERNS = {
+    fr: /Rusica Park est-il un parc aquatique \?"\s+a: "Non/giu,
+    en: /Is Rusica Park a water park\?"\s+a: "No\b/giu,
+    ar: /هل روزيكا بارك منتزه مائي؟"\s+a: "لا/gu,
+  };
+
+  test("no article denies it", () => {
+    const raw = ["fr", "en", "ar"].filter((lang) =>
+      readFileSync(join(BLOG_DIR, "rusica-park-filfila", `${lang}.md`), "utf8").match(PATTERNS[lang]),
+    );
+    expect(raw).toEqual([]);
+  });
+});

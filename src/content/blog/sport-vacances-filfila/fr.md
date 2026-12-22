@@ -16,7 +16,7 @@ heroAlt: "Front de mer de Filfila à Skikda, propice à la course à pied et au 
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire du sport pendant ses vacances à Filfila ?"
-    a: "Oui, sans salle de sport dédiée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo vers Stora à environ 20 minutes, la natation en mer de juin à novembre et la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif, été comme hors saison."
+    a: "Oui, sans salle de sport dédiée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo vers Stora, à environ 22 km, la natation en mer de juin à novembre et la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif, été comme hors saison."
   - q: "Y a-t-il une salle de sport à la Résidence Oasis ?"
     a: "Non, la résidence ne dispose pas de salle de sport équipée sur place. En contrepartie, l'environnement extérieur de Filfila offre suffisamment d'options pour rester actif : plage pour courir, littoral pour le vélo, mer pour nager et forêt proche pour la randonnée, sans dépendre d'un équipement intérieur."
   - q: "Quel est le meilleur moment pour courir à Filfila en été ?"
@@ -29,7 +29,7 @@ faq:
     a: "Le F2 avec jacuzzi privatif et sauna norvégien permet de détendre les muscles après une sortie sportive, course à pied ou randonnée. Les autres formats disposent tous d'une salle de bain complète avec eau chaude, suffisante pour une récupération classique après l'effort."
 ---
 
-<p>Faire du <strong>sport à Filfila</strong> pendant ses vacances est tout à fait possible, mais sans salle de sport équipée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo vers Stora à environ 20 minutes, la natation en mer de juin à novembre et la randonnée dans la forêt de Filfila couvrent l'essentiel d'un séjour actif, sans dépendre d'un club ou d'un abonnement.</p>
+<p>Faire du <strong>sport à Filfila</strong> pendant ses vacances est tout à fait possible, mais sans salle de sport équipée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo vers Stora, à environ 22 km, la natation en mer de juin à novembre et la randonnée dans la forêt de Filfila couvrent l'essentiel d'un séjour actif, sans dépendre d'un club ou d'un abonnement.</p>
 
 <p>Pour un voyageur habitué à courir ou à s'entraîner régulièrement, l'absence de salle de sport dans une résidence de vacances peut inquiéter. À Filfila, quartier balnéaire de la wilaya de Skikda, l'essentiel des besoins se couvre en extérieur : littoral praticable, plages étendues, sentiers de forêt à proximité et activités nautiques accessibles sans licence. Cet article détaille les options disponibles saison par saison, les horaires à privilégier en été et la façon d'organiser un séjour qui reste actif sans sacrifier la détente.</p>
 
@@ -47,7 +47,7 @@ faq:
 
 <h2>Le vélo entre Filfila et Stora</h2>
 
-<p>Le <strong>vélo</strong> constitue une alternative efficace à la course à pied pour couvrir davantage de distance tout en découvrant le littoral. Le trajet entre Filfila et Stora, à environ 20 minutes en voiture, se prête aussi à une sortie à vélo pour les cyclistes entraînés, avec un profil qui longe une partie de la côte. Le guide dédié au <a href="/fr/blog/velo-filfila-stora">vélo entre Filfila et Stora</a> détaille l'itinéraire, la location de vélos et les précautions à prendre sur la route côtière.</p>
+<p>Le <strong>vélo</strong> constitue une alternative efficace à la course à pied pour couvrir davantage de distance tout en découvrant le littoral. Le trajet entre Filfila et Stora, à environ 30 minutes en voiture, se prête aussi à une sortie à vélo pour les cyclistes entraînés, avec un profil qui longe une partie de la côte. Le guide dédié au <a href="/fr/blog/velo-filfila-stora">vélo entre Filfila et Stora</a> détaille l'itinéraire, la location de vélos et les précautions à prendre sur la route côtière.</p>
 
 <h2>La natation en mer, l'activité la plus accessible</h2>
 
@@ -77,7 +77,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Jogging</td><td>Plage Larbi Ben M'hidi (7 km de long)</td><td>Toute l'année, tôt le matin en été</td><td>Tous niveaux</td></tr>
-    <tr><td>Vélo</td><td>Filfila → Stora (~20 min)</td><td>Printemps, automne, matinées d'été</td><td>Intermédiaire</td></tr>
+    <tr><td>Vélo</td><td>Filfila → Stora (~22 km)</td><td>Printemps, automne, matinées d'été</td><td>Intermédiaire</td></tr>
     <tr><td>Natation</td><td>Plages de Filfila</td><td>Juin à novembre</td><td>Tous niveaux</td></tr>
     <tr><td>Paddle / kayak</td><td>Front de mer Filfila</td><td>Juin à novembre, mer calme</td><td>Débutant à intermédiaire</td></tr>
     <tr><td>Randonnée</td><td>Forêt de Filfila</td><td>Toute l'année, hors fortes chaleurs</td><td>Tous niveaux</td></tr>

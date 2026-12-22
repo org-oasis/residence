@@ -14,7 +14,7 @@ faq:
   - q: "How much does a night in the F3 with terrace cost at Résidence Oasis?"
     a: "The base rate (outside peak season) starts from {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DZD a night for the 8-person capacity. Rates then vary by time of year, with a full seasonal grid available from the residence, and a 10% discount applies from 7 nights."
   - q: "Can you grill fresh fish bought in Stora inside the apartment?"
-    a: "Yes. Fresh fish bought at Stora harbour, about twenty minutes from Filfila, is easy to prepare in the apartment's equipped kitchen (oven, stovetop) and then enjoy at the table on the F3's terrace or the balcony of the other formats, with no need for an open-flame barbecue."
+    a: "Yes. Fresh fish bought at Stora harbour, about thirty minutes from Filfila, is easy to prepare in the apartment's equipped kitchen (oven, stovetop) and then enjoy at the table on the F3's terrace or the balcony of the other formats, with no need for an open-flame barbecue."
 ---
 
 <p><strong>No</strong>: Résidence Oasis does not provide a charcoal or gas barbecue, as open flames are banned on the balconies and terraces of Filfila's multi-unit buildings for fire-safety reasons. The <strong>7 apartments</strong> instead have a fully equipped kitchen, and the F3's private terrace remains ideal for an outdoor meal.</p>

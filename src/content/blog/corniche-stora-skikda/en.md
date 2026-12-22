@@ -27,7 +27,7 @@ faq:
     a: "A car or taxi makes the discovery much easier, especially to stop freely at viewpoints without any schedule constraint. An organized tour or a day car rental is recommended for visitors who want to combine the coastal road with other sites in the province on the same day."
 ---
 
-<p>The <strong>Stora coastal road</strong> is the route linking downtown Skikda to the port of Stora along a rugged, rocky coastline, about 20 minutes' drive from the Jeanne d'Arc neighborhood in Filfila. It offers several viewpoints over the sea and cliffs, and can be explored both by car and by combining a few walkable stretches near the port.</p>
+<p>The <strong>Stora coastal road</strong> is the route linking downtown Skikda to the port of Stora along a rugged, rocky coastline, about 30 minutes' drive from the Jeanne d'Arc neighborhood in Filfila. It offers several viewpoints over the sea and cliffs, and can be explored both by car and by combining a few walkable stretches near the port.</p>
 
 <p>For a traveler based in Filfila looking for a half-day outing without straying too far from Résidence Oasis, the Stora coastal road often fits the bill better than a long excursion. It combines panoramas over the rocky coastline of Skikda province, photo stops, and a natural arrival at the fishing port for a fresh fish lunch. This article covers the route, the best stops, how to get there, and how to combine it with other sights in the region.</p>
 
@@ -65,7 +65,7 @@ faq:
 
 <h2>How to get to the Stora coastal road from Filfila</h2>
 
-<p>From the Jeanne d'Arc neighborhood in Filfila, reaching the start of the Stora coastal road takes about 20 minutes by car or taxi. The route crosses part of downtown Skikda before reaching the coast, allowing you to combine the outing with a short stop in town if needed.</p>
+<p>From the Jeanne d'Arc neighborhood in Filfila, reaching the start of the Stora coastal road takes about 30 minutes by car or taxi. The route crosses part of downtown Skikda before reaching the coast, allowing you to combine the outing with a short stop in town if needed.</p>
 
 <h3>Car, taxi or organized tour</h3>
 

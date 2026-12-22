@@ -94,7 +94,7 @@ faq:
 
 <h3>Keep a written record of the exchange</h3>
 
-<p>Beyond the question itself, keeping a written record of the answer (a WhatsApp message, an email) remains a simple good practice: in case of disagreement over the final amount on arrival, that exchange serves as a clear reference for both parties, without relying on a spoken memory of the conversation.</p>
+<p>Beyond the question itself, keeping a written record of the answer (a WhatsApp or Telegram message) remains a simple good practice: in case of disagreement over the final amount on arrival, that exchange serves as a clear reference for both parties, without relying on a spoken memory of the conversation.</p>
 
 <h3>Ask for a written confirmation</h3>
 

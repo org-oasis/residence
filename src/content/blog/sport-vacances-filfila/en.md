@@ -4,7 +4,7 @@ description: "Jogging, cycling, swimming, paddleboarding: the sports activities 
 heroAlt: "Filfila seafront in Skikda, suited to running and cycling along the beach"
 faq:
   - q: "Can you play sports during a vacation in Filfila?"
-    a: "Yes, with no dedicated gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling to Stora about 20 minutes away, sea swimming from June to November and hiking in the Filfila forest cover most needs for an active stay, summer or off-season."
+    a: "Yes, with no dedicated gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling to Stora about 22 km away, sea swimming from June to November and hiking in the Filfila forest cover most needs for an active stay, summer or off-season."
   - q: "Is there a gym at Oasis Residence?"
     a: "No, the residence does not have an indoor gym. In return, the outdoor environment of Filfila offers plenty of options to stay active: the beach for running, the coastline for cycling, the sea for swimming and the nearby forest for hiking, with no need for indoor equipment."
   - q: "What is the best time to run in Filfila in summer?"
@@ -17,7 +17,7 @@ faq:
     a: "The F2 with private jacuzzi and Norwegian sauna helps relax muscles after a run, ride or hike. The other formats all have a full bathroom with hot water, enough for a standard post-workout recovery."
 ---
 
-<p>Playing <strong>sports in Filfila</strong> during a vacation is entirely possible, just without an equipped gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling to Stora about 20 minutes away, sea swimming from June to November and hiking in the Filfila forest cover most of what an active stay needs, with no club membership required.</p>
+<p>Playing <strong>sports in Filfila</strong> during a vacation is entirely possible, just without an equipped gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling to Stora about 22 km away, sea swimming from June to November and hiking in the Filfila forest cover most of what an active stay needs, with no club membership required.</p>
 
 <p>For a traveller used to running or training regularly, the absence of a gym in a holiday residence can be a concern at first. In Filfila, a seaside district of the Skikda wilaya, most needs are met outdoors: a walkable coastline, wide beaches, nearby forest trails and water activities accessible without a license. This article details the options available season by season, the hours to favour in summer, and how to organise a stay that stays active without sacrificing rest.</p>
 
@@ -35,7 +35,7 @@ faq:
 
 <h2>Cycling between Filfila and Stora</h2>
 
-<p>Cycling is an efficient alternative to running for covering more distance while exploring the coastline. The route between Filfila and Stora, about 20 minutes by car, also suits a cycling outing for trained riders, following part of the coast. The dedicated guide on <a href="/en/blog/velo-filfila-stora">cycling between Filfila and Stora</a> covers the route, bike rental and precautions on the coastal road.</p>
+<p>Cycling is an efficient alternative to running for covering more distance while exploring the coastline. The route between Filfila and Stora, about 30 minutes by car, also suits a cycling outing for trained riders, following part of the coast. The dedicated guide on <a href="/en/blog/velo-filfila-stora">cycling between Filfila and Stora</a> covers the route, bike rental and precautions on the coastal road.</p>
 
 <h2>Sea swimming, the most accessible activity</h2>
 
@@ -65,7 +65,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Jogging</td><td>Larbi Ben M'hidi beach (7 km long)</td><td>Year-round, early morning in summer</td><td>All levels</td></tr>
-    <tr><td>Cycling</td><td>Filfila → Stora (~20 min)</td><td>Spring, autumn, summer mornings</td><td>Intermediate</td></tr>
+    <tr><td>Cycling</td><td>Filfila → Stora (~22 km)</td><td>Spring, autumn, summer mornings</td><td>Intermediate</td></tr>
     <tr><td>Swimming</td><td>Filfila beaches</td><td>June to November</td><td>All levels</td></tr>
     <tr><td>Paddleboarding / kayaking</td><td>Filfila seafront</td><td>June to November, calm sea</td><td>Beginner to intermediate</td></tr>
     <tr><td>Hiking</td><td>Filfila forest</td><td>Year-round, outside strong heat</td><td>All levels</td></tr>

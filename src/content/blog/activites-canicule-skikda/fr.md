@@ -2,7 +2,7 @@
 title: "Que faire à Skikda pendant une canicule ?"
 description: "Canicule à Skikda : horaires à éviter, activités à l'ombre ou dans l'eau, et comment adapter son séjour à Filfila quand le thermomètre grimpe."
 datePublished: "2026-10-08"
-dateModified: "2026-10-08"
+dateModified: "2026-12-22"
 cluster: "que faire"
 funnel: "TOFU"
 keywords:
@@ -108,9 +108,9 @@ faq:
 
 <p>Pour une famille élargie qui cherche à alterner facilement entre repos climatisé et accès à l'extérieur, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> permet de profiter d'un espace extérieur ombragé en soirée, une fois la chaleur retombée, tout en gardant l'intérieur climatisé disponible pour les heures les plus chaudes.</p>
 
-<h3>Rafraîchissement sur place : la piscine de la résidence</h3>
+<h3>Rafraîchissement à proximité : la mer et les parcs aquatiques</h3>
 
-<p>En complément de la mer à 700 m, la piscine de la résidence offre une option de rafraîchissement sans sortir du quartier Jeanne d'Arc, pratique pour une pause rapide entre deux activités ou pour les enfants en bas âge. L'article <a href="/fr/blog/piscine-residence-oasis">piscine de la Résidence Oasis</a> détaille les horaires et l'usage de cet espace.</p>
+<p>La Résidence Oasis n'a pas de piscine. La plage Larbi Ben M'hidi est à 700 m à pied, et deux parcs aquatiques payants se trouvent dans le quartier : celui du Rusica Park à 600 m et celui du Marina d'Or à 1 km. L'article <a href="/fr/blog/piscine-residence-oasis">piscine et baignade à Filfila</a> détaille ces alternatives.</p>
 
 <h2>Reconnaître les signes d'un coup de chaleur</h2>
 

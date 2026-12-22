@@ -26,10 +26,10 @@ faq:
   - q: "L'observation de dauphins convient-elle à une sortie en famille ?"
     a: "Oui, à condition d'ajuster les attentes des enfants avant le départ : l'absence d'observation ne doit pas gâcher la sortie, qui reste intéressante pour la navigation le long de la côte rocheuse, les criques et les éventuelles grottes marines. Prévoir des gilets de sauvetage pour chaque enfant reste indispensable, quelle que soit la faune croisée."
   - q: "Où loger pour organiser facilement une sortie en mer à Skikda ?"
-    a: "Filfila, à 700 m de la mer, offre un point de départ pratique pour rejoindre le port de Stora en une vingtaine de minutes en voiture. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable à la fois pour la mer calme et pour une éventuelle observation de dauphins."
+    a: "Filfila, à 700 m de la mer, offre un point de départ pratique pour rejoindre le port de Stora en une demi-heure en voiture. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable à la fois pour la mer calme et pour une éventuelle observation de dauphins."
 ---
 
-<p>Oui, il est possible d'apercevoir des <strong>dauphins au large de Skikda</strong>, mais rien ne le garantit. Le dauphin commun et le dauphin bleu et blanc fréquentent les eaux méditerranéennes de la wilaya, et des observations occasionnelles sont rapportées par des pêcheurs et des pilotes d'excursion au départ du port de Stora, à environ 20 minutes de Filfila. Les meilleures chances se situent tôt le matin, en mer calme, entre juin et septembre.</p>
+<p>Oui, il est possible d'apercevoir des <strong>dauphins au large de Skikda</strong>, mais rien ne le garantit. Le dauphin commun et le dauphin bleu et blanc fréquentent les eaux méditerranéennes de la wilaya, et des observations occasionnelles sont rapportées par des pêcheurs et des pilotes d'excursion au départ du port de Stora, à environ 30 minutes de Filfila. Les meilleures chances se situent tôt le matin, en mer calme, entre juin et septembre.</p>
 
 <p>Contrairement à des destinations organisées autour du "dolphin watching" avec sorties garanties et guides naturalistes, l'observation de dauphins à Skikda reste une possibilité, pas un produit touristique structuré. Cet article détaille les espèces réellement présentes en Méditerranée algérienne, les conditions qui augmentent les chances d'une rencontre, comment organiser une sortie en bateau dans cet esprit, et ce qu'il faut éviter de promettre à des enfants ou à des voyageurs venus spécifiquement pour cela.</p>
 
@@ -145,4 +145,4 @@ faq:
 <p class="p2">Oui, à condition d'ajuster les attentes des enfants avant le départ. La sortie reste intéressante pour la navigation le long de la côte, les criques et les éventuelles grottes marines. Des <strong>gilets de sauvetage</strong> pour chaque enfant restent indispensables, quelle que soit la faune croisée.</p>
 
 <h3 class="p1">Où loger pour organiser facilement une sortie en mer à Skikda ?</h3>
-<p class="p2">Filfila, à <strong>700 m de la mer</strong>, offre un point de départ pratique pour rejoindre le port de Stora en une vingtaine de minutes. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable pour une éventuelle observation.</p>
+<p class="p2">Filfila, à <strong>700 m de la mer</strong>, offre un point de départ pratique pour rejoindre le port de Stora en une demi-heure. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable pour une éventuelle observation.</p>

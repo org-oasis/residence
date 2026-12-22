@@ -14,10 +14,10 @@ faq:
   - q: "Is dolphin watching suitable for a family outing?"
     a: "Yes, provided children's expectations are set before departure: not seeing dolphins shouldn't spoil the trip, which remains worthwhile for cruising along the rocky coast, the coves and possible sea caves. Life jackets for every child remain essential regardless of the wildlife encountered."
   - q: "Where to stay to easily organise a sea trip in Skikda?"
-    a: "Filfila, 700 m from the sea, offers a practical starting point for reaching the port of Stora in about twenty minutes by car. Staying nearby simplifies organising a morning excursion, the most favourable time both for calm seas and for a possible dolphin sighting."
+    a: "Filfila, 700 m from the sea, offers a practical starting point for reaching the port of Stora in about thirty minutes by car. Staying nearby simplifies organising a morning excursion, the most favourable time both for calm seas and for a possible dolphin sighting."
 ---
 
-<p>Yes, it is possible to spot <strong>dolphins off the coast of Skikda</strong>, but nothing guarantees it. The common dolphin and the striped dolphin frequent the wilaya's Mediterranean waters, and occasional sightings are reported by fishermen and excursion pilots departing from the port of Stora, about 20 minutes from Filfila. The best chances lie early in the morning, in calm seas, between June and September.</p>
+<p>Yes, it is possible to spot <strong>dolphins off the coast of Skikda</strong>, but nothing guarantees it. The common dolphin and the striped dolphin frequent the wilaya's Mediterranean waters, and occasional sightings are reported by fishermen and excursion pilots departing from the port of Stora, about 30 minutes from Filfila. The best chances lie early in the morning, in calm seas, between June and September.</p>
 
 <p>Unlike destinations built around organised "dolphin watching" with guaranteed trips and naturalist guides, dolphin spotting in Skikda remains a possibility, not a structured tourist product. This article details the species genuinely present in the Algerian Mediterranean, the conditions that improve the odds of an encounter, how to organise a boat trip with this in mind, and what not to promise to children or to travellers who came specifically for it.</p>
 
@@ -133,4 +133,4 @@ faq:
 <p class="p2">Yes, provided children's expectations are set before departure. The trip remains worthwhile for cruising along the coast, the coves and possible sea caves. <strong>Life jackets</strong> for every child remain essential regardless of the wildlife encountered.</p>
 
 <h3 class="p1">Where to stay to easily organise a sea trip in Skikda?</h3>
-<p class="p2">Filfila, <strong>700 m from the sea</strong>, offers a practical starting point for reaching the port of Stora in about twenty minutes. Staying nearby simplifies organising a morning excursion, the most favourable time for a possible sighting.</p>
+<p class="p2">Filfila, <strong>700 m from the sea</strong>, offers a practical starting point for reaching the port of Stora in about thirty minutes. Staying nearby simplifies organising a morning excursion, the most favourable time for a possible sighting.</p>

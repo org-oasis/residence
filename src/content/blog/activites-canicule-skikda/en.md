@@ -108,9 +108,9 @@ faq:
 
 <p>For an extended family looking to easily alternate between air-conditioned rest and outdoor access, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers a shaded outdoor space to enjoy in the evening, once the heat drops, while keeping the air-conditioned interior available for the hottest hours.</p>
 
-<h3>Cooling off on-site: the residence pool</h3>
+<h3>Cooling off nearby: the sea and the water parks</h3>
 
-<p>In addition to the sea 700 m away, the residence's pool offers a cooling option without leaving the Jeanne d'Arc neighborhood, handy for a quick break between activities or for young children. The article on the <a href="/en/blog/piscine-residence-oasis">Résidence Oasis pool</a> covers hours and use of this space.</p>
+<p>Résidence Oasis has no swimming pool. Larbi Ben M'hidi beach is a 700 m walk away, and the neighborhood has two paid water parks: Rusica Park at 600 m and Marina d'Or at 1 km. The article on <a href="/en/blog/piscine-residence-oasis">a pool at Résidence Oasis</a> covers these alternatives.</p>
 
 <h2>Recognizing the signs of heat exhaustion</h2>
 

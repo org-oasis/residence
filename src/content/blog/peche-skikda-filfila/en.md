@@ -4,7 +4,7 @@ description: "Fishing in Skikda and Filfila: rocky shoreline, Stora fishing port
 heroAlt: "Colorful fishing boats moored at Stora port, Skikda wilaya coastline"
 faq:
   - q: "Where to fish in Skikda and Filfila?"
-    a: "Two areas stand out. Filfila's rocky shoreline, a few minutes' walk from the residence, suits shore fishing from the rocks early and late in the day. Stora fishing port, about 20 minutes by road, offers more organized access and also serves as the starting point for boat trips along the wilaya's rocky coast."
+    a: "Two areas stand out. Filfila's rocky shoreline, a few minutes' walk from the residence, suits shore fishing from the rocks early and late in the day. Stora fishing port, about 30 minutes by road, offers more organized access and also serves as the starting point for boat trips along the wilaya's rocky coast."
   - q: "Is Stora port accessible to amateur fishers?"
     a: "The port itself remains primarily an active professional fishing port, with its quays and working boats. Amateur fishers tend to fish from the jetties and rocky areas around the port, or board an organized trip along the coast. It is also one of the best places to watch boats return and buy fish fresh off the boat."
   - q: "What is the best time to fish in Skikda?"
@@ -17,7 +17,7 @@ faq:
     a: "The Mediterranean coastline of the Skikda wilaya offers a classic regional coastal catch: rock fish, sea bream family species and surface species depending on the season, alongside the catches brought in daily by Stora's professional boats. Quantities and species vary widely by day, spot and sea conditions."
 ---
 
-<p>Fishing in Skikda and Filfila is possible at several points along the coast: the rocky shoreline a few minutes' walk from the residence, and the active fishing port of Stora, about 20 minutes by road. The most favorable period follows the bathing season, from June to November.</p>
+<p>Fishing in Skikda and Filfila is possible at several points along the coast: the rocky shoreline a few minutes' walk from the residence, and the active fishing port of Stora, about 30 minutes by road. The most favorable period follows the bathing season, from June to November.</p>
 
 <p>For a traveller planning a stay in Filfila with the wish to fit in a fishing trip between two swims, the question comes up quickly: where to go, at what time, and are any special steps needed? This article details the spots accessible around Filfila and Stora, the best periods, what to expect on the line, and how to organize a trip without unpleasant surprises.</p>
 
@@ -129,7 +129,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Fishing in Skikda and Filfila remains an accessible activity that complements a beach stay, between the rocky shoreline a short walk from the residence and the active fishing port of Stora, about twenty minutes away. The best period follows the bathing season, from June to November, with dawn and dusk as the most favorable windows. To plan the rest of the stay, <a href="/en/blog/excursion-bateau-skikda">boat excursion from Skikda</a> and <a href="/en/blog/observation-dauphins-skikda">dolphin watching in Skikda</a> pair well with a sea outing, and <a href="/en/blog">more tips on the blog</a> cover the other coastal activities.</p>
+<p>Fishing in Skikda and Filfila remains an accessible activity that complements a beach stay, between the rocky shoreline a short walk from the residence and the active fishing port of Stora, about thirty minutes away. The best period follows the bathing season, from June to November, with dawn and dusk as the most favorable windows. To plan the rest of the stay, <a href="/en/blog/excursion-bateau-skikda">boat excursion from Skikda</a> and <a href="/en/blog/observation-dauphins-skikda">dolphin watching in Skikda</a> pair well with a sea outing, and <a href="/en/blog">more tips on the blog</a> cover the other coastal activities.</p>
 
 <h2 class="p3">FAQ</h2>
 

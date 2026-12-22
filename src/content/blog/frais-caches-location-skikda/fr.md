@@ -106,7 +106,7 @@ faq:
 
 <h3>Garder une trace écrite des échanges</h3>
 
-<p>Au-delà de la question posée, garder une trace écrite de la réponse (message WhatsApp, e-mail) reste une bonne pratique simple : en cas de désaccord sur le montant final à l'arrivée, cet échange sert de référence claire pour les deux parties, sans dépendre d'un souvenir oral de la conversation.</p>
+<p>Au-delà de la question posée, garder une trace écrite de la réponse (message WhatsApp ou Telegram) reste une bonne pratique simple : en cas de désaccord sur le montant final à l'arrivée, cet échange sert de référence claire pour les deux parties, sans dépendre d'un souvenir oral de la conversation.</p>
 
 <h3>Demander une confirmation écrite</h3>
 

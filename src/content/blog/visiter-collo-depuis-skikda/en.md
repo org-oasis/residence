@@ -10,7 +10,7 @@ faq:
   - q: "What is there to see in Collo for a day trip?"
     a: "The main draw is the coastline, wilder and less developed than Filfila or Stora: rocky coves, coastal views from the cliffside road, and a fishing village more authentic than the wilaya's busiest seaside areas."
   - q: "Is Collo suitable for a family outing with children?"
-    a: "Yes for children used to several hours of driving, less so for very young children who tolerate long trips poorly. For a shorter, simpler outing with young children, Stora, about 20 minutes from Filfila, remains a more practical alternative."
+    a: "Yes for children used to several hours of driving, less so for very young children who tolerate long trips poorly. For a shorter, simpler outing with young children, Stora, about 30 minutes from Filfila, remains a more practical alternative."
   - q: "Is it better to visit Collo in high season or off-season?"
     a: "Collo can be visited year-round, with the bathing season running from June to November on this part of the coast as elsewhere in the wilaya. Outside July-August, the roads are less busy and the coastline quieter, which makes driving the cliffside road easier."
   - q: "Can you combine Collo with another excursion on the same day?"
@@ -57,7 +57,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Atmosphere</td><td>Fishing village, wild coastline</td><td>Developed seaside, family-oriented</td></tr>
-    <tr><td>Distance from Filfila</td><td>Over an hour's drive</td><td>On site / ~20 minutes for Stora</td></tr>
+    <tr><td>Distance from Filfila</td><td>Over an hour's drive</td><td>On site / ~30 minutes for Stora</td></tr>
     <tr><td>Amenities</td><td>Limited, more rustic</td><td>Residences, restaurants, parking</td></tr>
     <tr><td>Best for</td><td>Full day excursion</td><td>Daily seaside stay</td></tr>
     <tr><td>Public transport</td><td>No regular direct line</td><td>Taxis common</td></tr>
@@ -120,7 +120,7 @@ faq:
 <p class="p2">The <strong>wild coastline</strong>, less developed than Filfila or Stora, is the main draw: rocky coves, coastal views from the cliffside road, and a more authentic fishing village.</p>
 
 <h3 class="p1">Is Collo suitable for a family outing with children?</h3>
-<p class="p2">Yes for children used to several hours of driving, less so for very young children. For a shorter outing, <strong>Stora, about 20 minutes from Filfila</strong>, remains a more practical alternative.</p>
+<p class="p2">Yes for children used to several hours of driving, less so for very young children. For a shorter outing, <strong>Stora, about 30 minutes from Filfila</strong>, remains a more practical alternative.</p>
 
 <h3 class="p1">Is it better to visit Collo in high season or off-season?</h3>
 <p class="p2">Collo can be visited year-round, with the <strong>bathing season running from June to November</strong>. Outside July-August, the roads are clearer and the village atmosphere quieter.</p>

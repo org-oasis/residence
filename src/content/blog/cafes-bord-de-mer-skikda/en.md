@@ -29,7 +29,7 @@ faq:
     a: "Yes, every apartment at Résidence Oasis in Filfila has an equipped kitchen, which makes it possible to prepare your own coffee or tea on the spot. The residence sits 700 m from the sea, a short walk from a balcony or a bench facing the water to enjoy it."
 ---
 
-<p>Yes, several <strong>seafront cafés in Skikda</strong> exist, mainly around Filfila and the Stora port, about a 20-minute drive apart. The offering stays concentrated around these two beach areas rather than spread across the whole province coastline, with a simple menu centred on Algerian-style coffee, mint tea, and a view over the Mediterranean.</p>
+<p>Yes, several <strong>seafront cafés in Skikda</strong> exist, mainly around Filfila and the Stora port, about a 30-minute drive apart. The offering stays concentrated around these two beach areas rather than spread across the whole province coastline, with a simple menu centred on Algerian-style coffee, mint tea, and a view over the Mediterranean.</p>
 
 <p>For a visitor planning a stay in Filfila, knowing where to find a good terrace facing the sea changes how you organise your days, between swimming and shaded breaks. This article covers the areas where you'll find these cafés, what's typically on the menu, the best times to enjoy them, and how to combine this break with the rest of a beach stay.</p>
 
@@ -115,7 +115,7 @@ faq:
 
 <h2>Where to stay to enjoy seafront cafés</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea, within walking distance of the quietest stretches of coastline, and about a 20-minute drive from Stora for a café-and-fishing-port outing. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> lets you see the surroundings.</p>
+<p>Résidence Oasis, in Filfila, sits 700 m from the sea, within walking distance of the quietest stretches of coastline, and about a 30-minute drive from Stora for a café-and-fishing-port outing. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> lets you see the surroundings.</p>
 
 <p>Booking is handled directly via WhatsApp, with a one-night deposit paid by bank transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 

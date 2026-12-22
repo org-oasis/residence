@@ -29,7 +29,7 @@ faq:
     a: "Yes, the equipped kitchen of a rented apartment in Filfila makes it easy to prepare a picnic before heading to the nearby beach or forest. Most units in the residence are a few minutes' walk from the sea, which simplifies carrying the cooler and gear without a long car trip."
 ---
 
-<p>Having a family picnic around Skikda is easy and free: Filfila's beaches, the Filfila forest, and the edges of the Stora - Carrière trail each offer a different setting, all within 20 minutes of the Jeanne d'Arc neighborhood. No booking is needed, and the only thing that really matters is choosing the right time of day during the summer heat.</p>
+<p>Having a family picnic around Skikda is easy and free: Filfila's beaches, the Filfila forest, and the edges of the Stora - Carrière trail each offer a different setting, all within 30 minutes of the Jeanne d'Arc neighborhood. No booking is needed, and the only thing that really matters is choosing the right time of day during the summer heat.</p>
 
 <p>For a family staying in Filfila, a picnic is one of the simplest outings to organize between two swims: little gear needed, no entry cost, and several possible settings depending on the mood of the day. This article details the best spots for a picnic around Skikda, seasonal precautions, what to pack, and how to easily fit this activity into a beach vacation.</p>
 

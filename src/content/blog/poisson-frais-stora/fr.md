@@ -1,6 +1,6 @@
 ---
 title: "Poisson frais à Stora : où le manger à Skikda"
-description: "Le port de pêche de Stora, à environ 20 minutes de Filfila, concentre les meilleures adresses de poisson frais de la wilaya de Skikda."
+description: "Le port de pêche de Stora, à environ 30 minutes de Filfila, concentre les meilleures adresses de poisson frais de la wilaya de Skikda."
 datePublished: "2026-08-12"
 dateModified: "2026-08-12"
 cluster: "gastronomie"
@@ -16,7 +16,7 @@ heroAlt: "Bateaux de pêche colorés amarrés au port de Stora, wilaya de Skikda
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où manger du poisson frais à Stora ?"
-    a: "Directement sur le front de quai du port de Stora, à environ 20 minutes de route de Filfila. Les restaurants y sont regroupés à quelques mètres des bateaux de pêche, ce qui garantit un poisson débarqué le matin même plutôt que stocké plusieurs jours."
+    a: "Directement sur le front de quai du port de Stora, à environ 30 minutes de route de Filfila. Les restaurants y sont regroupés à quelques mètres des bateaux de pêche, ce qui garantit un poisson débarqué le matin même plutôt que stocké plusieurs jours."
   - q: "Quels poissons trouve-t-on à Stora ?"
     a: "La pêche locale varie selon la saison, mais on retrouve régulièrement sardine, dorade, rouget, mérou et poulpe, ainsi que des calamars et des crevettes selon les arrivages. La carte des restaurants du port change donc d'un jour à l'autre en fonction de ce que les bateaux ont ramené."
   - q: "Faut-il réserver une table à Stora en été ?"
@@ -26,7 +26,7 @@ faq:
   - q: "Peut-on combiner Stora avec un séjour balnéaire à Filfila ?"
     a: "Oui, c'est même la formule la plus courante : les vacanciers logés à Filfila, à 700 m de la mer, profitent des plages au quotidien et réservent une sortie ponctuelle vers Stora pour le déjeuner de poisson et l'ambiance du port de pêche."
   - q: "Où loger pour rejoindre facilement Stora ?"
-    a: "Le quartier Jeanne d'Arc à Filfila reste bien positionné, à environ 20 minutes de route du port de Stora et à 20 km du centre de Skikda. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et sorties gastronomiques."
+    a: "Le quartier Jeanne d'Arc à Filfila reste bien positionné, à environ 30 minutes de route du port de Stora et à 20 km du centre de Skikda. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et sorties gastronomiques."
 ---
 
 <p>Le <strong>poisson frais à Stora</strong> se mange en priorité sur le front de quai du port de pêche, à environ 20 minutes de route de Filfila. Les restaurants y sont installés à quelques mètres des bateaux, ce qui garantit un poisson débarqué le jour même. C'est aujourd'hui l'une des adresses les plus réputées de la wilaya de Skikda pour un déjeuner ou un dîner de fruits de mer.</p>
@@ -140,4 +140,4 @@ faq:
 <p class="p2">Oui, c'est la formule la plus courante : loger à <strong>Filfila, à 700 m de la mer</strong>, pour la plage au quotidien, et réserver une sortie ponctuelle vers Stora pour le déjeuner de poisson.</p>
 
 <h3 class="p1">Où loger pour rejoindre facilement Stora ?</h3>
-<p class="p2">Le quartier Jeanne d'Arc à Filfila, à environ 20 minutes de route du port de Stora et à 20 km du centre de Skikda. La <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent du studio au F3 avec terrasse.</p>
+<p class="p2">Le quartier Jeanne d'Arc à Filfila, à environ 30 minutes de route du port de Stora et à 20 km du centre de Skikda. La <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent du studio au F3 avec terrasse.</p>

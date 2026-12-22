@@ -26,7 +26,7 @@ faq:
   - q: "Quelle est la meilleure période pour pratiquer le paddle à Filfila ?"
     a: "Tôt le matin, quand la mer est la plus plate, reste le moment le plus confortable, en particulier en dehors de la haute saison. Juin, septembre et le début d'octobre offrent une eau encore agréable avec une mer souvent plus calme qu'en plein cœur de l'été, tout en restant dans la saison de baignade qui court de juin à novembre."
   - q: "Peut-on combiner paddle ou kayak avec une excursion en bateau à Stora ?"
-    a: "Oui, c'est une bonne façon de varier un séjour actif. Une session de paddle ou de kayak en matinée près de Filfila se combine bien avec une excursion en bateau l'après-midi au départ du port de Stora, à environ 20 minutes en voiture, pour découvrir les criques de la côte rocheuse inaccessibles autrement."
+    a: "Oui, c'est une bonne façon de varier un séjour actif. Une session de paddle ou de kayak en matinée près de Filfila se combine bien avec une excursion en bateau l'après-midi au départ du port de Stora, à environ 30 minutes en voiture, pour découvrir les criques de la côte rocheuse inaccessibles autrement."
 ---
 
 <p>Oui, le <strong>paddle et le kayak</strong> se pratiquent facilement le long des plages de Filfila, à 700 m de la Résidence Oasis, dans une eau généralement abritée qui atteint environ 26 °C en août. La saison de baignade s'étend de juin à novembre, ce qui laisse une large fenêtre pour s'initier ou pratiquer plus régulièrement sur ce tronçon du littoral de la wilaya de Skikda.</p>
@@ -151,4 +151,4 @@ faq:
 <p class="p2">Tôt le matin, quand la mer est la plus plate, reste le moment le plus confortable. <strong>Juin, septembre et début octobre</strong> offrent une eau encore agréable avec une mer souvent plus calme qu'en plein été.</p>
 
 <h3 class="p1">Peut-on combiner paddle ou kayak avec une excursion en bateau à Stora ?</h3>
-<p class="p2">Oui. Une session en matinée près de Filfila se combine bien avec une <a href="/fr/blog/excursion-bateau-skikda">excursion en bateau</a> l'après-midi au départ du port de Stora, à environ 20 minutes en voiture, pour découvrir les criques de la côte rocheuse.</p>
+<p class="p2">Oui. Une session en matinée près de Filfila se combine bien avec une <a href="/fr/blog/excursion-bateau-skikda">excursion en bateau</a> l'après-midi au départ du port de Stora, à environ 30 minutes en voiture, pour découvrir les criques de la côte rocheuse.</p>

@@ -88,7 +88,7 @@ faq:
 
 <h2>Where to stay to eat well during a Skikda stay</h2>
 
-<p>Staying in Filfila makes it easy to combine the region's three culinary areas: everyday nearby meals, a fresh-fish outing in Stora about 20 minutes away, and a downtown evening about 20 km away. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc district, with <a href="/en/apartments">available studios and F2/F3 units</a> equipped with a full kitchen, ideal for alternating between restaurants and home-cooked meals depending on the day.</p>
+<p>Staying in Filfila makes it easy to combine the region's three culinary areas: everyday nearby meals, a fresh-fish outing in Stora about 30 minutes away, and a downtown evening about 20 km away. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc district, with <a href="/en/apartments">available studios and F2/F3 units</a> equipped with a full kitchen, ideal for alternating between restaurants and home-cooked meals depending on the day.</p>
 
 <h3>Booking and practical terms</h3>
 

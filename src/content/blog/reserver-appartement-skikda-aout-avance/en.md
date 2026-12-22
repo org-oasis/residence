@@ -14,7 +14,7 @@ faq:
   - q: "Is it better to book the first or second half of August?"
     a: "The first half is slightly less tight and the heat stays moderate (28-32 °C). The second half concentrates late-returning diaspora travellers and reaches peak occupancy. For a family with young children, the 1-15 August window is more comfortable for beach and road traffic. For a nightlife-driven trip, the second half is livelier."
   - q: "How can apartment availability in Skikda be confirmed quickly?"
-    a: "The fastest channel is instant messaging. WhatsApp or Telegram return a reply within one business hour during peak season. The contact page and directions lists the three direct channels. Email remains usable but introduces a 12 to 24 hour delay, which is problematic when stock shifts several times a day in June-July."
+    a: "The fastest channel is instant messaging. WhatsApp or Telegram return a reply within one business hour during peak season. The contact page and directions lists the three direct channels. This helps in June-July, when availability changes several times a day."
   - q: "Is a deposit required at booking with Oasis Residence?"
     a: "No. Oasis Residence requests no deposit, neither before arrival nor at check-in. Only a modest advance equal to one night is required to block the booking, paid by CCP bank transfer. This absence of deposit remains rare on the peak-season premium segment and considerably simplifies logistics for diaspora travellers."
   - q: "What should be done if everything is taken in Skikda for the desired dates?"
@@ -140,7 +140,7 @@ faq:
 <p>September remains <strong>the most undervalued month</strong> on the Algerian coast. The sea drops slowly from 26 °C in early September to 23 °C in late September. The Larbi Ben M'hidi and Filfila beaches empty out after 5 September. Roads run smoothly again, restaurants in Stora and the city centre serve under normal conditions. For travellers without school-age children, it is probably the best period.</p>
 
 <h3 class="p1">Activating direct channels via instant messaging</h3>
-<p>When displayed stock is at zero, <strong>instant messaging</strong> via <a href="/en/contact">WhatsApp, Telegram and phone</a> enables a formal waitlist placement. The list is processed first-come, first-served as soon as a cancellation opens a slot. Travellers ready to confirm within the hour have a real probability of securing a unit. Email remains useful for documentation, but instant messaging captures the windows opened by cancellations.</p>
+<p>When displayed stock is at zero, <strong>instant messaging</strong> via <a href="/en/contact">WhatsApp, Telegram and phone</a> enables a formal waitlist placement. The list is processed first-come, first-served as soon as a cancellation opens a slot. Travellers ready to confirm within the hour have a real probability of securing a unit. The written message also keeps a record of the dates requested.</p>
 
 <h2 class="p3">Best practices to secure the booking</h2>
 
@@ -192,7 +192,7 @@ faq:
 <p class="p2">The <strong>first half</strong> is slightly less tight, with moderate heat (28-32 °C). The second half hits peak occupancy. For a family with young children, the 1-15 August window is more comfortable, especially in an <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> that comfortably hosts a larger group.</p>
 
 <h3 class="p1">How can apartment availability in Skikda be confirmed quickly?</h3>
-<p class="p2">The fastest channel is <strong>instant messaging</strong>. The <a href="/en/contact">WhatsApp, Telegram and phone</a> channels return a reply within one business hour. Email remains usable but introduces a delay that is problematic when stock shifts several times a day in June-July.</p>
+<p class="p2">The fastest channel is <strong>instant messaging</strong>. The <a href="/en/contact">WhatsApp, Telegram and phone</a> channels return a reply within one business hour. This helps in June-July, when availability changes several times a day.</p>
 
 <h3 class="p1">Is a deposit required at booking with Oasis Residence?</h3>
 <p class="p2">No. Oasis Residence requests <strong>no deposit</strong>, neither before arrival nor at check-in. Only a modest advance equal to one night is required to block the booking, paid by CCP transfer. This absence remains rare on the peak-season segment and simplifies logistics for the diaspora.</p>

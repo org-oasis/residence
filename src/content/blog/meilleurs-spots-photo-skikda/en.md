@@ -20,7 +20,7 @@ faq:
   - q: "Where can you photograph the sunset in Filfila?"
     a: "The seafront of Larbi Ben M'hidi beach and the rocky heights around Filfila offer the best views over the bay at the end of the day. A simple stroll along the seafront in late afternoon is enough for a good sunset shot, with no special travel needed from a stay in the area."
   - q: "Is Stora harbour a good photo spot?"
-    a: "Yes, it is one of the liveliest scenes in the province: colourful fishing boats, activity as fishermen return late morning, and a genuine maritime village atmosphere. Stora is about a 20-minute drive from Filfila, making it easy to combine a morning of photos with a fresh-fish lunch."
+    a: "Yes, it is one of the liveliest scenes in the province: colourful fishing boats, activity as fishermen return late morning, and a genuine maritime village atmosphere. Stora is about a 30-minute drive from Filfila, making it easy to combine a morning of photos with a fresh-fish lunch."
   - q: "Can you get good photos of Skikda's heritage sites?"
     a: "Yes, Skikda's town centre, about 20 km from Filfila, combines a colonial-era street grid, a still-active historic harbour, and the ancient Rusicade ruins scattered around the port. These three elements can be covered in half a day and offer a sharp contrast with the coastal spots."
   - q: "Are Cap Bougaroun and Collo worth the trip for a photographer?"
@@ -115,7 +115,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>best photo spots in Skikda</strong> are found both a short walk from a stay in Filfila (the beach, the coastal trail, the sunset) and a short drive away (Stora, about 20 minutes), or further afield for anyone drawn to wilder landscapes (Cap Bougaroun, Collo, more than an hour's drive). Spreading these outings across the stay and aiming for the softer light hours lets a visitor build a complete picture of the province. For a visual preview before travelling, the <a href="/en/gallery">residence photo gallery</a> already shows several of these settings, and <a href="/en/blog">more tips on the blog</a> cover each excursion in detail.</p>
+<p>The <strong>best photo spots in Skikda</strong> are found both a short walk from a stay in Filfila (the beach, the coastal trail, the sunset) and a short drive away (Stora, about 30 minutes), or further afield for anyone drawn to wilder landscapes (Cap Bougaroun, Collo, more than an hour's drive). Spreading these outings across the stay and aiming for the softer light hours lets a visitor build a complete picture of the province. For a visual preview before travelling, the <a href="/en/gallery">residence photo gallery</a> already shows several of these settings, and <a href="/en/blog">more tips on the blog</a> cover each excursion in detail.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -126,7 +126,7 @@ faq:
 <p class="p2">The seafront of Larbi Ben M'hidi beach and the <strong>rocky heights</strong> around Filfila offer the best views at the end of the day. See <a href="/en/blog/coucher-soleil-skikda">where to watch the sunset in Skikda and Filfila</a> for details.</p>
 
 <h3 class="p1">Is Stora harbour a good photo spot?</h3>
-<p class="p2">Yes, one of the liveliest scenes in the province: <strong>colourful fishing boats</strong> and activity in late morning. Stora is about a 20-minute drive from Filfila, covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>.</p>
+<p class="p2">Yes, one of the liveliest scenes in the province: <strong>colourful fishing boats</strong> and activity in late morning. Stora is about a 30-minute drive from Filfila, covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>.</p>
 
 <h3 class="p1">Can you get good photos of Skikda's heritage sites?</h3>
 <p class="p2">Yes, the town centre, about 20 km from Filfila, combines a <strong>colonial street grid</strong>, a historic harbour and the ancient Rusicade ruins. See <a href="/en/blog/patrimoine-skikda">Skikda's heritage sites</a>.</p>

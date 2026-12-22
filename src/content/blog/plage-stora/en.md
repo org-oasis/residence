@@ -10,7 +10,7 @@ faq:
   - q: "Can you take a boat excursion from Stora?"
     a: "Yes, Stora is the preferred starting point for boat excursions along the rocky coast of the Skikda region. These trips reveal coves and sea caves unreachable on foot, a highly recommended activity alongside a classic beach stay."
   - q: "How do you get to Stora from Filfila?"
-    a: "Stora is reached by car or taxi in about 20 minutes from the Jeanne d'Arc district in Filfila. The road follows part of the coastline, making the drive enjoyable in itself. Renting a car for the day is the most practical option if you plan to combine Stora with other sites."
+    a: "Stora is reached by car or taxi in about 30 minutes from the Jeanne d'Arc district in Filfila. The road follows part of the coastline, making the drive enjoyable in itself. Renting a car for the day is the most practical option if you plan to combine Stora with other sites."
   - q: "Are there restaurants in Stora?"
     a: "Yes, Stora harbour is renowned for its fresh fish restaurants, served just a few metres from the fishing boats. It's one of the best addresses in the region for a seafood lunch or dinner after a day of swimming or a boat excursion."
   - q: "Is Stora suitable for a family stay with children?"
@@ -67,7 +67,7 @@ faq:
 
 <h2>How to get to Stora from Filfila</h2>
 
-<p>From the Jeanne d'Arc district in Filfila, Stora is reached in about 20 minutes by car or taxi. The road follows part of the coastline, making the drive pleasant regardless of the destination. For travellers without a vehicle, a taxi remains the simplest solution; those planning to combine Stora with other sites in the region (town centre, Cap Bougaroun) will benefit from renting a car for the day.</p>
+<p>From the Jeanne d'Arc district in Filfila, Stora is reached in about 30 minutes by car or taxi. The road follows part of the coastline, making the drive pleasant regardless of the destination. For travellers without a vehicle, a taxi remains the simplest solution; those planning to combine Stora with other sites in the region (town centre, Cap Bougaroun) will benefit from renting a car for the day.</p>
 
 <h3>Combining Stora with other visits</h3>
 

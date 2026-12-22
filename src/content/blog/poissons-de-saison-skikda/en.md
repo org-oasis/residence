@@ -8,7 +8,7 @@ faq:
   - q: "Is fresh fish available year-round in Skikda?"
     a: "Yes, the Stora fishing harbour stays active year-round, but the species available vary with the season and sea conditions. Autumn and spring generally bring more bream, octopus and squid, while winter remains suited to bottom-dwelling fish whenever the sea allows."
   - q: "Where can you buy fresh fish in Skikda?"
-    a: "Stora harbour, about 20 minutes by road from Filfila, remains the reference point for buying or eating fish landed the same day. Markets in Skikda and Filfila also sell fresh fish, with a selection that depends directly on what the boats brought in the day before or that morning."
+    a: "Stora harbour, about 30 minutes by road from Filfila, remains the reference point for buying or eating fish landed the same day. Markets in Skikda and Filfila also sell fresh fish, with a selection that depends directly on what the boats brought in the day before or that morning."
   - q: "Does the price of fish vary with the season?"
     a: "Yes, significantly. Sardines and other blue fish stay noticeably more affordable year-round than grouper, bream or seafood, whose price climbs when fishing becomes scarcer, particularly during strong winds that limit boats going out to sea."
   - q: "Can fish bought fresh be cooked in the apartment?"
@@ -17,7 +17,7 @@ faq:
     a: "Late spring and early autumn, outside the peak summer rush, generally combine active fishing with restaurants that are less crowded than in July-August. The swimming season runs from June to November, leaving a wide window to combine beach time with local seafood."
 ---
 
-<p><strong>Sardines and small blue fish in summer, bream and octopus in the shoulder seasons, bottom-dwelling fish when calm weather allows in winter</strong>: local fishing off Skikda varies throughout the year with the season and sea conditions. Stora harbour, about 20 minutes by road from Filfila, remains the most reliable landing point for finding whatever the boats brought in that same day.</p>
+<p><strong>Sardines and small blue fish in summer, bream and octopus in the shoulder seasons, bottom-dwelling fish when calm weather allows in winter</strong>: local fishing off Skikda varies throughout the year with the season and sea conditions. Stora harbour, about 30 minutes by road from Filfila, remains the most reliable landing point for finding whatever the boats brought in that same day.</p>
 
 <p>For a traveler staying in Filfila, knowing what's in season helps choose a restaurant more wisely, anticipate the budget for a seafood meal, and enjoy genuinely fresh fish rather than a menu that stays fixed all year. This article covers the broad seasonal trends of local fishing, where to find fish in Skikda, how prices vary by species and period, and how to plan a stay that combines the beach with local seafood.</p>
 

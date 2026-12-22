@@ -2,7 +2,7 @@
 title: "Où observer les oiseaux près de Skikda, à Guerbès-Senhadja ?"
 description: "Réserve humide de Guerbès-Senhadja près de Skikda : observation ornithologique, meilleure période, accès depuis Filfila et conseils pratiques."
 datePublished: "2026-10-20"
-dateModified: "2026-10-20"
+dateModified: "2026-12-22"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -16,7 +16,7 @@ heroAlt: "Zone humide côtière de Guerbès-Senhadja, halte d'oiseaux migrateurs
 ogImage: "/og/og-home.png"
 faq:
   - q: "Où se trouve la zone humide de Guerbès-Senhadja ?"
-    a: "À l'est de la wilaya de Skikda, au-delà du centre-ville, sur le même axe routier qui mène vers Chetaïbi et Annaba. Depuis Filfila, il faut d'abord rejoindre Skikda (20 km), puis poursuivre vers l'est sur la route côtière avant de rejoindre les abords de la zone humide, à l'intérieur des terres plutôt que directement sur le littoral."
+    a: "À l'est de la wilaya de Skikda, sur le même axe routier que Chetaïbi. Depuis Filfila, déjà située à l'est de la ville, la route part directement vers l'est : environ 23 km et une demi-heure jusqu'aux abords de Guerbès, sans repasser par Skikda."
   - q: "Quels oiseaux peut-on observer à Guerbès-Senhadja ?"
     a: "La zone humide accueille des échassiers, des canards et d'autres oiseaux d'eau, dont certaines espèces migratrices qui font escale sur ce type de milieu à certaines périodes de l'année. L'observation reste meilleure tôt le matin ou en fin de journée, lorsque les oiseaux sont le plus actifs autour des plans d'eau."
   - q: "Quelle est la meilleure période pour observer les oiseaux ?"
@@ -29,7 +29,7 @@ faq:
     a: "Elle convient surtout à des enfants déjà sensibilisés à la nature et capables de rester calmes et silencieux près des zones d'observation, condition nécessaire pour apercevoir les oiseaux sans les effrayer. Pour une sortie nature plus courte et plus accessible en famille, la réserve naturelle de Filfila, bien plus proche de la résidence, reste une alternative plus simple."
 ---
 
-<p>La <strong>zone humide de Guerbès-Senhadja</strong>, à l'est de la wilaya de Skikda, compte parmi les sites les moins connus des visiteurs de passage mais parmi les plus intéressants pour l'observation ornithologique de la région. Après les 20 km qui séparent Filfila de Skikda, la route se poursuit vers l'est, sur le même axe qui mène à Chetaïbi, avant de s'écarter du littoral pour rejoindre les abords de cette zone humide protégée.</p>
+<p>La <strong>zone humide de Guerbès-Senhadja</strong>, à l'est de la wilaya de Skikda, compte parmi les sites les moins connus des visiteurs de passage mais parmi les plus intéressants pour l'observation ornithologique de la région. Depuis Filfila, la route part vers l'est, sur le même axe que Chetaïbi : environ 23 km et une demi-heure jusqu'aux abords de cette zone humide protégée.</p>
 
 <p>Pour un voyageur qui a déjà profité des plages de Filfila et cherche une excursion différente, orientée nature plutôt que balnéaire, Guerbès-Senhadja offre une alternative peu fréquentée. Cet article présente ce qu'on y observe, la meilleure période pour s'y rendre, comment organiser l'accès depuis la résidence, et comment la combiner avec d'autres sorties de l'est de la wilaya.</p>
 
@@ -39,7 +39,7 @@ faq:
 
 <h3>Localisation par rapport à Skikda et Chetaïbi</h3>
 
-<p>La zone humide se situe à l'intérieur des terres, à l'est du centre de Skikda, sur un axe proche de celui qui dessert Chetaïbi plus loin sur la côte. Contrairement à la réserve naturelle de Filfila, directement accessible depuis le quartier Jeanne d'Arc, Guerbès-Senhadja demande de traverser Skikda au préalable, ce qui en fait une excursion à part plutôt qu'une sortie de proximité.</p>
+<p>La zone humide se situe à l'intérieur des terres, à l'est du centre de Skikda, sur un axe proche de celui qui dessert Chetaïbi plus loin sur la côte. La réserve naturelle de Filfila est directement accessible depuis le quartier Jeanne d'Arc. Guerbès-Senhadja demande environ une demi-heure de voiture vers l'est, sans passer par Skikda : une excursion d'une demi-journée.</p>
 
 <h3>Un écosystème différent de celui de Filfila</h3>
 
@@ -90,7 +90,7 @@ faq:
     <tr><th>Critère</th><th>Guerbès-Senhadja</th><th>Réserve naturelle de Filfila</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance depuis Filfila</td><td>Au-delà de Skikda, à l'est</td><td>Sur place, massif de Filfila</td></tr>
+    <tr><td>Distance depuis Filfila</td><td>Environ 23 km, à l'est</td><td>Sur place, massif de Filfila</td></tr>
     <tr><td>Écosystème dominant</td><td>Plans d'eau et marais</td><td>Forêt de chêne-liège, dunes, zone humide</td></tr>
     <tr><td>Activité phare</td><td>Observation ornithologique</td><td>Promenade nature, faune variée</td></tr>
     <tr><td>Accès</td><td>Voiture indispensable</td><td>Proche, accès facilité</td></tr>
@@ -116,7 +116,7 @@ faq:
 
 <h2>Où loger pour explorer l'est de la wilaya de Skikda</h2>
 
-<p>Pour combiner une sortie nature à Guerbès-Senhadja avec un séjour balnéaire confortable le reste du temps, loger à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, dans le quartier Jeanne d'Arc, à 20 km de Skikda, point de passage obligé vers l'est de la wilaya. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo au séjour en famille élargie.</p>
+<p>Pour combiner une sortie nature à Guerbès-Senhadja avec un séjour balnéaire confortable le reste du temps, loger à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, dans le quartier Jeanne d'Arc, du côté est de Skikda, à environ une demi-heure de route de Guerbès. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo au séjour en famille élargie.</p>
 
 {{PRICING_TABLE}}
 
@@ -128,12 +128,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>zone humide de Guerbès-Senhadja</strong> offre une excursion nature différente des plages et criques qui dominent le reste de la wilaya, particulièrement adaptée aux amateurs d'ornithologie prêts à voyager un peu plus loin vers l'est, au-delà de Skikda. L'automne et l'hiver restent les périodes les plus favorables, en complément d'un séjour balnéaire estival basé à Filfila. Pour comparer cette sortie à d'autres options nature de la région, <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les excursions, la faune locale et les meilleures périodes pour visiter la wilaya de Skikda.</p>
+<p>La <strong>zone humide de Guerbès-Senhadja</strong> offre une excursion nature différente des plages et criques qui dominent le reste de la wilaya, particulièrement adaptée aux amateurs d'ornithologie prêts à voyager un peu plus loin vers l'est. L'automne et l'hiver restent les périodes les plus favorables, en complément d'un séjour balnéaire estival basé à Filfila. Pour comparer cette sortie à d'autres options nature de la région, <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les excursions, la faune locale et les meilleures périodes pour visiter la wilaya de Skikda.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où se trouve la zone humide de Guerbès-Senhadja ?</h3>
-<p class="p2">À l'est de la wilaya de <strong>Skikda</strong>, sur le même axe routier qui mène vers Chetaïbi et Annaba. Depuis Filfila, il faut d'abord rejoindre Skikda (20 km), puis poursuivre vers l'est.</p>
+<p class="p2">À l'est de la wilaya de <strong>Skikda</strong>, sur le même axe routier que Chetaïbi. Depuis Filfila, comptez environ 23 km et une demi-heure, directement vers l'est.</p>
 
 <h3 class="p1">Quels oiseaux peut-on observer à Guerbès-Senhadja ?</h3>
 <p class="p2">La zone humide accueille des <strong>échassiers, des canards et d'autres oiseaux d'eau</strong>, dont certaines espèces migratrices selon la période. L'observation reste meilleure tôt le matin ou en fin de journée.</p>

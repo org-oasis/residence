@@ -20,7 +20,7 @@ faq:
   - q: "Y a-t-il du poisson frais toute l'année à Skikda ?"
     a: "Oui, le port de pêche de Stora reste actif toute l'année, mais les espèces disponibles varient selon la saison et la météo marine. L'automne et le printemps apportent généralement davantage de dorade, de poulpe et de calamar, tandis que l'hiver reste propice aux poissons de fond lorsque la mer le permet."
   - q: "Où acheter du poisson frais à Skikda ?"
-    a: "Le port de Stora, à environ 20 minutes de route de Filfila, reste le point de référence pour acheter ou manger du poisson débarqué le jour même. Les marchés de Skikda et de Filfila proposent aussi du poisson frais, avec un choix qui dépend directement de ce que les bateaux ont ramené la veille ou le matin."
+    a: "Le port de Stora, à environ 30 minutes de route de Filfila, reste le point de référence pour acheter ou manger du poisson débarqué le jour même. Les marchés de Skikda et de Filfila proposent aussi du poisson frais, avec un choix qui dépend directement de ce que les bateaux ont ramené la veille ou le matin."
   - q: "Le prix du poisson varie-t-il selon la saison ?"
     a: "Oui, fortement. La sardine et les poissons bleus restent nettement plus accessibles toute l'année que le mérou, la dorade ou les fruits de mer, dont le tarif grimpe quand la pêche se fait plus rare, notamment en période de vent fort qui limite les sorties en mer."
   - q: "Peut-on cuisiner le poisson acheté frais dans l'appartement ?"
@@ -29,7 +29,7 @@ faq:
     a: "La fin du printemps et le début de l'automne, en dehors du pic de fréquentation estivale, combinent généralement une pêche active et des restaurants moins pris d'assaut qu'en juillet-août. La saison de baignade s'étend de juin à novembre, ce qui laisse une large fenêtre pour associer plage et gastronomie locale."
 ---
 
-<p><strong>Sardine et petits poissons bleus en été, dorade et poulpe en entre-saison, poissons de fond quand la mer calme le permet en hiver</strong> : la pêche locale à Skikda varie tout au long de l'année selon la saison et la météo marine. Le port de Stora, à environ 20 minutes de route de Filfila, reste le point de débarquement le plus fiable pour trouver ce que les bateaux ont ramené le jour même.</p>
+<p><strong>Sardine et petits poissons bleus en été, dorade et poulpe en entre-saison, poissons de fond quand la mer calme le permet en hiver</strong> : la pêche locale à Skikda varie tout au long de l'année selon la saison et la météo marine. Le port de Stora, à environ 30 minutes de route de Filfila, reste le point de débarquement le plus fiable pour trouver ce que les bateaux ont ramené le jour même.</p>
 
 <p>Pour un voyageur en séjour à Filfila, savoir ce qui est de saison aide à mieux choisir son restaurant, à anticiper le budget d'un repas de fruits de mer et à profiter d'un poisson réellement frais plutôt que d'une carte figée toute l'année. Cet article détaille les grandes tendances de la pêche locale par saison, où se procurer le poisson à Skikda, comment le prix varie selon l'espèce et la période, et comment organiser un séjour qui combine plage et gastronomie marine.</p>
 

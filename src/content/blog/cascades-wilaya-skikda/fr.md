@@ -69,7 +69,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Ambiance</td><td>Nature, fraîcheur, verdure</td><td>Littoral sauvage</td><td>Balnéaire aménagé</td></tr>
-    <tr><td>Trajet</td><td>Variable + marche d'approche</td><td>Plus d'une heure de route</td><td>Sur place / ~20 min pour Stora</td></tr>
+    <tr><td>Trajet</td><td>Variable + marche d'approche</td><td>Plus d'une heure de route</td><td>Sur place / ~30 min pour Stora</td></tr>
     <tr><td>Effort physique</td><td>Marche, parfois terrain irrégulier</td><td>Principalement en voiture</td><td>Minimal</td></tr>
     <tr><td>Idéal pour</td><td>Pause fraîcheur en plein été</td><td>Panorama côtier</td><td>Séjour balnéaire au quotidien</td></tr>
     <tr><td>Transport en commun</td><td>Pas de ligne régulière</td><td>Pas de ligne directe régulière</td><td>Taxis courants</td></tr>

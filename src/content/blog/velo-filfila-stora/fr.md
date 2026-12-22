@@ -16,7 +16,7 @@ heroAlt: "Route côtière entre Filfila et Stora, propice à une sortie à vélo
 ogImage: "/og/og-home.png"
 faq:
   - q: "Peut-on faire du vélo autour de Filfila et Stora ?"
-    a: "Oui. La route côtière qui relie Filfila au port de Stora, parcourue en environ 20 minutes en voiture, se prête à une sortie à vélo pour un cycliste à l'aise sur route vallonnée. Le massif boisé de Filfila offre en complément des pistes plus techniques adaptées au VTT, à quelques minutes de la résidence."
+    a: "Oui. La route côtière qui relie Filfila au port de Stora, parcourue en environ 30 minutes en voiture, se prête à une sortie à vélo pour un cycliste à l'aise sur route vallonnée. Le massif boisé de Filfila offre en complément des pistes plus techniques adaptées au VTT, à quelques minutes de la résidence."
   - q: "Faut-il apporter son propre vélo à Skikda ?"
     a: "C'est la solution la plus fiable. La location de vélo reste ponctuelle et informelle dans la wilaya de Skikda, sans réseau structuré comparable à l'Europe. Les cyclistes réguliers voyagent généralement avec leur propre vélo, démonté ou en housse de transport, plutôt que de compter sur une location sur place."
   - q: "La route entre Filfila et Stora est-elle sûre à vélo ?"
@@ -29,7 +29,7 @@ faq:
     a: "Facilement. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi une fois la chaleur installée. C'est une organisation courante pour les voyageurs actifs qui séjournent à Filfila plusieurs jours."
 ---
 
-<p>Faire du <strong>vélo autour de Filfila et Stora</strong> est possible et agréable pour un cycliste à l'aise sur une route côtière vallonnée. Le trajet qui relie Filfila au port de Stora se parcourt en environ 20 minutes en voiture, ce qui donne une idée du profil d'une sortie à vélo sur cet axe. Le massif boisé voisin ajoute des pistes plus techniques pour qui préfère le VTT à la route.</p>
+<p>Faire du <strong>vélo autour de Filfila et Stora</strong> est possible et agréable pour un cycliste à l'aise sur une route côtière vallonnée. Le trajet qui relie Filfila au port de Stora se parcourt en environ 30 minutes en voiture, ce qui donne une idée du profil d'une sortie à vélo sur cet axe. Le massif boisé voisin ajoute des pistes plus techniques pour qui préfère le VTT à la route.</p>
 
 <p>La wilaya de Skikda n'est pas un territoire connu pour le cyclotourisme organisé, contrairement à certaines régions de la côte méditerranéenne. Il n'existe pas de réseau de pistes cyclables balisées ni de loueurs de vélo structurés comme on peut en trouver en Europe. Cela ne signifie pas que la pratique est impossible, mais qu'elle demande un minimum de préparation. Cet article détaille où rouler autour de Filfila et Stora, le type de vélo adapté selon le terrain, les précautions de sécurité à respecter et la meilleure période pour profiter d'une sortie à vélo pendant un séjour à la Résidence Oasis.</p>
 
@@ -135,7 +135,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on faire du vélo autour de Filfila et Stora ?</h3>
-<p class="p2">Oui. La route côtière qui relie Filfila au port de Stora, parcourue en environ 20 minutes en voiture, se prête à une sortie à vélo pour un cycliste à l'aise sur route vallonnée. Le <strong>massif boisé de Filfila</strong> offre en complément des pistes plus techniques adaptées au VTT.</p>
+<p class="p2">Oui. La route côtière qui relie Filfila au port de Stora, parcourue en environ 30 minutes en voiture, se prête à une sortie à vélo pour un cycliste à l'aise sur route vallonnée. Le <strong>massif boisé de Filfila</strong> offre en complément des pistes plus techniques adaptées au VTT.</p>
 
 <h3 class="p1">Faut-il apporter son propre vélo à Skikda ?</h3>
 <p class="p2">C'est la solution la plus fiable. La <strong>location de vélo</strong> reste ponctuelle et informelle dans la wilaya de Skikda. Les cyclistes réguliers voyagent généralement avec leur propre vélo plutôt que de compter sur une location sur place.</p>

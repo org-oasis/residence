@@ -57,7 +57,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Atmosphere</td><td>Nature, coolness, greenery</td><td>Wild coastline</td><td>Developed seaside</td></tr>
-    <tr><td>Travel</td><td>Variable + approach walk</td><td>Over an hour's drive</td><td>On site / ~20 min for Stora</td></tr>
+    <tr><td>Travel</td><td>Variable + approach walk</td><td>Over an hour's drive</td><td>On site / ~30 min for Stora</td></tr>
     <tr><td>Physical effort</td><td>Walking, sometimes uneven terrain</td><td>Mostly by car</td><td>Minimal</td></tr>
     <tr><td>Best for</td><td>Midsummer cool break</td><td>Coastal panorama</td><td>Daily seaside stay</td></tr>
     <tr><td>Public transport</td><td>No regular line</td><td>No regular direct line</td><td>Taxis common</td></tr>

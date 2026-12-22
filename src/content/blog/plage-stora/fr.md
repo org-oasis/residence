@@ -22,7 +22,7 @@ faq:
   - q: "Peut-on faire une excursion en bateau depuis Stora ?"
     a: "Oui, Stora est le point de départ privilégié pour les excursions en bateau le long de la côte rocheuse de la wilaya de Skikda. Ces sorties permettent de découvrir des criques et grottes marines inaccessibles à pied, une activité très recommandée en complément d'un séjour plage classique."
   - q: "Comment se rendre à Stora depuis Filfila ?"
-    a: "Stora se rejoint en voiture ou en taxi en environ 20 minutes depuis le quartier Jeanne d'Arc à Filfila. La route longe une partie du littoral, ce qui rend le trajet agréable en lui-même. Une location de voiture pour la journée reste la solution la plus pratique si vous prévoyez de combiner Stora avec d'autres sites."
+    a: "Stora se rejoint en voiture ou en taxi en environ 30 minutes depuis le quartier Jeanne d'Arc à Filfila. La route longe une partie du littoral, ce qui rend le trajet agréable en lui-même. Une location de voiture pour la journée reste la solution la plus pratique si vous prévoyez de combiner Stora avec d'autres sites."
   - q: "Y a-t-il des restaurants à Stora ?"
     a: "Oui, le port de Stora est réputé pour ses restaurants de poisson frais, servis directement à quelques mètres des bateaux de pêche. C'est l'une des meilleures adresses de la wilaya pour un déjeuner ou un dîner de fruits de mer après une journée de baignade ou une excursion en bateau."
   - q: "Stora convient-elle à un séjour en famille avec enfants ?"
@@ -79,7 +79,7 @@ faq:
 
 <h2>Comment se rendre à Stora depuis Filfila</h2>
 
-<p>Depuis le quartier Jeanne d'Arc à Filfila, Stora se rejoint en environ 20 minutes en voiture ou en taxi. La route longe une partie du littoral, ce qui rend le trajet agréable indépendamment de la destination. Pour les voyageurs sans véhicule, un taxi reste la solution la plus simple ; ceux qui prévoient de combiner Stora avec d'autres sites de la wilaya (centre-ville, cap Bougaroun) gagneront à louer une voiture pour la journée.</p>
+<p>Depuis le quartier Jeanne d'Arc à Filfila, Stora se rejoint en environ 30 minutes en voiture ou en taxi. La route longe une partie du littoral, ce qui rend le trajet agréable indépendamment de la destination. Pour les voyageurs sans véhicule, un taxi reste la solution la plus simple ; ceux qui prévoient de combiner Stora avec d'autres sites de la wilaya (centre-ville, cap Bougaroun) gagneront à louer une voiture pour la journée.</p>
 
 <h3>Combiner Stora avec d'autres visites</h3>
 

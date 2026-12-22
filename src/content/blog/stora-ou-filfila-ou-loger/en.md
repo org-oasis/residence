@@ -6,7 +6,7 @@ faq:
   - q: "Is it better to stay in Filfila or in Stora for a holiday in Skikda?"
     a: "For a daily beach stay, Filfila is clearly the better choice: it's a residential, tourist-oriented district built around the beach, with accommodation just a few hundred metres from the sea. Stora remains above all an active fishing harbour, interesting for a half-day trip, not as a base for an entire stay."
   - q: "What is the distance between Filfila and Stora?"
-    a: "Allow about 20 minutes by car between the Jeanne d'Arc district in Filfila and Stora harbour. The road follows part of the coastline, making the trip pleasant whether by car, taxi, or as part of an organised excursion."
+    a: "Allow about 30 minutes by car between the Jeanne d'Arc district in Filfila and Stora harbour. The road follows part of the coastline, making the trip pleasant whether by car, taxi, or as part of an organised excursion."
   - q: "Are there holiday apartments available in Stora?"
     a: "The tourist accommodation supply there is far more limited than in Filfila. Stora remains structured around its fishing activity and restaurants, not around furnished residences for holidaymakers. Filfila concentrates most of the studios, F2 and F3 units available for seasonal rental in the Skikda region."
   - q: "Can you swim in Stora like in Filfila?"
@@ -17,7 +17,7 @@ faq:
     a: "Accommodation rates mainly apply to Filfila, where the furnished supply is structured by format: studio, F2, F2 with jacuzzi, or F3 with terrace. {{PRICING_TABLE}} {{EXTRA_PERSON_NOTE}} A 10% discount applies from 7 nights onward, regardless of the format chosen."
 ---
 
-<p>Between <strong>Stora and Filfila</strong>, the choice becomes clear once the roles are understood: Filfila is the residential, seaside district of the Skikda region, 700 m from the sea, designed for a daily stay; Stora is an active fishing harbour, about 20 minutes away by road, suited to a half-day outing. The two complement each other but don't play the same role in a stay.</p>
+<p>Between <strong>Stora and Filfila</strong>, the choice becomes clear once the roles are understood: Filfila is the residential, seaside district of the Skikda region, 700 m from the sea, designed for a daily stay; Stora is an active fishing harbour, about 30 minutes away by road, suited to a half-day outing. The two complement each other but don't play the same role in a stay.</p>
 
 <p>For a traveller planning a holiday in Skikda, the question of where to stay often comes down to this: Filfila or Stora? This article compares the two areas on the criteria that actually matter — atmosphere, distance to the sea, accommodation supply, restaurants and budget — to help you choose without relying solely on listing photos.</p>
 

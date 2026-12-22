@@ -4,7 +4,7 @@ description: "Cycling around Filfila and Stora, Skikda province: coastal route, 
 heroAlt: "Coastal road between Filfila and Stora, suited to a bike ride near Skikda"
 faq:
   - q: "Can you cycle around Filfila and Stora?"
-    a: "Yes. The coastal road linking Filfila to Stora harbour, covered in about 20 minutes by car, suits a bike ride for a cyclist comfortable on hilly roads. The wooded Filfila massif adds more technical trails suited to mountain biking, just minutes from the residence."
+    a: "Yes. The coastal road linking Filfila to Stora harbour, covered in about 30 minutes by car, suits a bike ride for a cyclist comfortable on hilly roads. The wooded Filfila massif adds more technical trails suited to mountain biking, just minutes from the residence."
   - q: "Should you bring your own bike to Skikda?"
     a: "That's the most reliable option. Bike rental remains occasional and informal in Skikda province, without a structured network comparable to Europe. Regular cyclists generally travel with their own bike, disassembled or in a travel bag, rather than counting on a local rental."
   - q: "Is the road between Filfila and Stora safe to cycle?"
@@ -17,7 +17,7 @@ faq:
     a: "Easily. Résidence Oasis sits 700 m from the sea, letting you head out early for a ride then enjoy the beach in the afternoon once the heat sets in. It's a common arrangement for active travellers staying in Filfila for several days."
 ---
 
-<p><strong>Cycling around Filfila and Stora</strong> is possible and enjoyable for a cyclist comfortable on a hilly coastal road. The route linking Filfila to Stora harbour is covered in about 20 minutes by car, which gives an idea of the profile for a bike ride along this stretch. The nearby wooded massif adds more technical trails for those who prefer mountain biking to road cycling.</p>
+<p><strong>Cycling around Filfila and Stora</strong> is possible and enjoyable for a cyclist comfortable on a hilly coastal road. The route linking Filfila to Stora harbour is covered in about 30 minutes by car, which gives an idea of the profile for a bike ride along this stretch. The nearby wooded massif adds more technical trails for those who prefer mountain biking to road cycling.</p>
 
 <p>Skikda province isn't known for organised cycle tourism, unlike some other Mediterranean coastal regions. There's no network of marked bike lanes or structured bike rental shops as you might find in Europe. That doesn't make the activity impossible, but it does call for a bit of preparation. This article covers where to ride around Filfila and Stora, the type of bike suited to the terrain, the safety precautions worth following, and the best time to enjoy a bike ride during a stay at Résidence Oasis.</p>
 
@@ -123,7 +123,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you cycle around Filfila and Stora?</h3>
-<p class="p2">Yes. The coastal road linking Filfila to Stora harbour, covered in about 20 minutes by car, suits a bike ride for a cyclist comfortable on hilly roads. The <strong>wooded Filfila massif</strong> adds more technical trails suited to mountain biking.</p>
+<p class="p2">Yes. The coastal road linking Filfila to Stora harbour, covered in about 30 minutes by car, suits a bike ride for a cyclist comfortable on hilly roads. The <strong>wooded Filfila massif</strong> adds more technical trails suited to mountain biking.</p>
 
 <h3 class="p1">Should you bring your own bike to Skikda?</h3>
 <p class="p2">That's the most reliable option. <strong>Bike rental</strong> remains occasional and informal in Skikda province. Regular cyclists generally travel with their own bike rather than counting on a local rental.</p>

@@ -112,7 +112,7 @@ faq:
 
 <h2>Où loger pour profiter sereinement de la restauration locale</h2>
 
-<p>Loger à Filfila permet de combiner facilement la restauration de proximité au quotidien, une sortie poisson frais à Stora à une vingtaine de minutes, et un dîner en centre-ville pour varier les plaisirs sur un séjour plus long. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc, avec <a href="/fr/apartments">nos appartements en bord de mer</a> tous équipés d'une cuisine complète pour alterner restaurant et repas maison selon les envies.</p>
+<p>Loger à Filfila permet de combiner facilement la restauration de proximité au quotidien, une sortie poisson frais à Stora à une demi-heure, et un dîner en centre-ville pour varier les plaisirs sur un séjour plus long. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc, avec <a href="/fr/apartments">nos appartements en bord de mer</a> tous équipés d'une cuisine complète pour alterner restaurant et repas maison selon les envies.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

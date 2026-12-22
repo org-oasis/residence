@@ -16,7 +16,7 @@ heroAlt: "Fresh fruit and vegetable stall typical of a market near Skikda"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you buy fresh produce in Filfila?"
-    a: "The Jeanne d'Arc neighborhood in Filfila has local shops (fruit, vegetables, groceries) that are convenient for everyday shopping. For a wider selection of fruit and vegetables or a traditional market atmosphere, downtown Skikda, about 20 km away, remains the reference. For fresh fish, the port of Stora, about twenty minutes away, is the most reliable address in the province."
+    a: "The Jeanne d'Arc neighborhood in Filfila has local shops (fruit, vegetables, groceries) that are convenient for everyday shopping. For a wider selection of fruit and vegetables or a traditional market atmosphere, downtown Skikda, about 20 km away, remains the reference. For fresh fish, the port of Stora, about thirty minutes away, is the most reliable address in the province."
   - q: "Can you buy fresh fish directly at Stora?"
     a: "Yes, the port of Stora lets you buy fresh fish directly, alongside the restaurants set up on site. Fishing boats return in the late morning and early afternoon, guaranteeing a freshness hard to match elsewhere along the province's coastline."
   - q: "Do you need to go all the way downtown to Skikda for proper grocery shopping?"
@@ -118,7 +118,7 @@ faq:
 
 <h2>Where to stay to make fresh-produce shopping easier</h2>
 
-<p>Staying in the Jeanne d'Arc neighborhood in Filfila makes it easy to combine everyday local shopping, a fresh-fish trip to Stora about twenty minutes away, and a shopping excursion downtown to Skikda for a longer stay. Résidence Oasis sits 700 m from the sea, with <a href="/en/apartments">our beachfront apartments</a> all equipped with a full kitchen for easily cooking locally bought produce.</p>
+<p>Staying in the Jeanne d'Arc neighborhood in Filfila makes it easy to combine everyday local shopping, a fresh-fish trip to Stora about thirty minutes away, and a shopping excursion downtown to Skikda for a longer stay. Résidence Oasis sits 700 m from the sea, with <a href="/en/apartments">our beachfront apartments</a> all equipped with a full kitchen for easily cooking locally bought produce.</p>
 
 <h3>Booking and practical terms</h3>
 

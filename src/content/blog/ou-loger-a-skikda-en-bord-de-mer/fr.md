@@ -135,7 +135,7 @@ faq:
   <li>Ignorer les avis récents des précédents voyageurs (moins de 6 mois)</li>
 </ul>
 
-<p>Pour limiter les risques, privilégier un contact direct via la <a href="/fr/contact">page contact et plan d'accès</a> avant tout versement, et confirmer toutes les conditions par message écrit (WhatsApp ou e-mail).</p>
+<p>Pour limiter les risques, privilégier un contact direct via la <a href="/fr/contact">page contact et plan d'accès</a> avant tout versement, et confirmer toutes les conditions par message écrit (WhatsApp ou Telegram).</p>
 
 <h2>Bonnes pratiques pour un séjour réussi à Skikda</h2>
 

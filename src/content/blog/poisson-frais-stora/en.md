@@ -1,6 +1,6 @@
 ---
 title: "Fresh Fish in Stora: Where to Eat It in Skikda"
-description: "Stora's fishing port, about 20 minutes from Filfila, is home to the best fresh fish restaurants in Skikda province."
+description: "Stora's fishing port, about 30 minutes from Filfila, is home to the best fresh fish restaurants in Skikda province."
 datePublished: "2026-08-12"
 dateModified: "2026-08-12"
 cluster: "gastronomie"
@@ -16,7 +16,7 @@ heroAlt: "Colorful fishing boats moored at the port of Stora, Skikda province"
 ogImage: "/og/og-home.png"
 faq:
   - q: "Where can you eat fresh fish in Stora?"
-    a: "Right on the quayside of Stora's fishing port, about 20 minutes' drive from Filfila. The restaurants there are clustered a few metres from the fishing boats, which guarantees fish landed the same morning rather than stored for days."
+    a: "Right on the quayside of Stora's fishing port, about 30 minutes' drive from Filfila. The restaurants there are clustered a few metres from the fishing boats, which guarantees fish landed the same morning rather than stored for days."
   - q: "What kind of fish is available in Stora?"
     a: "The local catch varies by season, but sardine, sea bream, red mullet, grouper and octopus come up regularly, along with squid and shrimp depending on the day's landings. The menu at the port restaurants therefore changes from one day to the next based on what the boats brought in."
   - q: "Do you need to book a table in Stora in summer?"
@@ -26,7 +26,7 @@ faq:
   - q: "Can Stora be combined with a beach stay in Filfila?"
     a: "Yes, that's actually the most common pattern: visitors staying in Filfila, 700 m from the sea, enjoy the beach daily and book a one-off trip to Stora for a fish lunch and the atmosphere of the fishing port."
   - q: "Where should you stay to reach Stora easily?"
-    a: "The Jeanne d'Arc neighbourhood in Filfila is well placed, about 20 minutes' drive from Stora's port and 20 km from central Skikda. Résidence Oasis offers seven furnished apartments there, from a studio to an F3 with terrace, for combining daily beach time with food outings."
+    a: "The Jeanne d'Arc neighbourhood in Filfila is well placed, about 30 minutes' drive from Stora's port and 20 km from central Skikda. Résidence Oasis offers seven furnished apartments there, from a studio to an F3 with terrace, for combining daily beach time with food outings."
 ---
 
 <p><strong>Fresh fish in Stora</strong> is best eaten right on the quayside of the fishing port, about 20 minutes' drive from Filfila. The restaurants there sit just metres from the boats, which guarantees fish landed that same day. It is now one of the most reputed addresses in Skikda province for a seafood lunch or dinner.</p>
@@ -114,7 +114,7 @@ faq:
 
 <h2>Booking a seaside stay to enjoy Stora's fresh fish</h2>
 
-<p>Résidence Oasis, in Filfila, offers seven furnished apartments — from a 3-person studio to an F3 with terrace for up to 8 people, plus 4-person F2 units and the F2 with jacuzzi — 700 m from the sea and about twenty minutes from Stora's port. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>Résidence Oasis, in Filfila, offers seven furnished apartments — from a 3-person studio to an F3 with terrace for up to 8 people, plus 4-person F2 units and the F2 with jacuzzi — 700 m from the sea and about thirty minutes from Stora's port. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <p>Booking is handled directly via WhatsApp, with a one-night deposit paid by bank transfer to confirm the dates, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> remains the fastest channel for any question before booking.</p>
 
@@ -140,4 +140,4 @@ faq:
 <p class="p2">Yes, that's the most common pattern: staying in <strong>Filfila, 700 m from the sea</strong>, for the beach every day, and booking a one-off trip to Stora for a fish lunch.</p>
 
 <h3 class="p1">Where should you stay to reach Stora easily?</h3>
-<p class="p2">The Jeanne d'Arc neighbourhood in Filfila, about 20 minutes' drive from Stora's port and 20 km from central Skikda. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> range from a studio to an F3 with terrace.</p>
+<p class="p2">The Jeanne d'Arc neighbourhood in Filfila, about 30 minutes' drive from Stora's port and 20 km from central Skikda. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> range from a studio to an F3 with terrace.</p>

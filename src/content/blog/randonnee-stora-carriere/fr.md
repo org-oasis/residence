@@ -122,7 +122,7 @@ faq:
 
 <h2>Comment se rendre à Stora depuis Filfila</h2>
 
-<p>Pour les voyageurs logés à Filfila, Stora se rejoint généralement en une vingtaine de minutes en voiture. Le trajet reste également possible en taxi pour les séjours sans véhicule personnel. Depuis la <a href="/fr/contact">page contact et plan d'accès</a> de la résidence, l'équipe peut orienter les voyageurs sur les options de déplacement disponibles selon la période de séjour.</p>
+<p>Pour les voyageurs logés à Filfila, Stora se rejoint généralement en une demi-heure en voiture. Le trajet reste également possible en taxi pour les séjours sans véhicule personnel. Depuis la <a href="/fr/contact">page contact et plan d'accès</a> de la résidence, l'équipe peut orienter les voyageurs sur les options de déplacement disponibles selon la période de séjour.</p>
 
 <table>
   <thead>

@@ -124,7 +124,7 @@ faq:
   <li>Skipping recent reviews from past travellers (less than 6 months old)</li>
 </ul>
 
-<p>To limit risk, prefer direct contact via the <a href="/en/contact">contact page and directions</a> before any payment, and confirm all conditions in writing (WhatsApp or email).</p>
+<p>To limit risk, prefer direct contact via the <a href="/en/contact">contact page and directions</a> before any payment, and confirm all conditions in writing (WhatsApp or Telegram).</p>
 
 <h2>Best practices for a successful Skikda stay</h2>
 

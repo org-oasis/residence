@@ -4,7 +4,7 @@ description: "Guerbès-Senhadja wetland near Skikda: birdwatching, best season, 
 heroAlt: "Coastal wetland of Guerbès-Senhadja, a stopover for migratory birds east of the Skikda region"
 faq:
   - q: "Where is the Guerbès-Senhadja wetland located?"
-    a: "East of the Skikda region, beyond the town centre, on the same road axis that leads to Chetaïbi and Annaba. From Filfila, you first need to reach Skikda (20 km), then continue east along the coastal road before reaching the wetland's surroundings, inland rather than directly on the coast."
+    a: "In the east of Skikda province, on the same road axis as Chetaïbi. From Filfila, which already lies east of the town, the road heads straight east: about 23 km and half an hour to the Guerbès area, without going back through Skikda."
   - q: "What birds can you see at Guerbès-Senhadja?"
     a: "The wetland hosts wading birds, ducks and other waterbirds, including some migratory species that stop over on this type of habitat at certain times of year. Observation is generally best early in the morning or late in the day, when the birds are most active around the water bodies."
   - q: "What is the best time to watch birds?"
@@ -17,7 +17,7 @@ faq:
     a: "It suits children already familiar with nature and able to stay calm and quiet near the observation areas, a necessary condition for spotting birds without scaring them off. For a shorter and more accessible nature outing with the family, the Filfila nature reserve, much closer to the residence, remains a simpler alternative."
 ---
 
-<p>The <strong>Guerbès-Senhadja wetland</strong>, east of the Skikda region, ranks among the sites least known to passing visitors yet among the most interesting for birdwatching in the area. After the 20 km separating Filfila from Skikda, the road continues east, on the same axis leading to Chetaïbi, before branching off the coastline to reach the surroundings of this protected wetland.</p>
+<p>The <strong>Guerbès-Senhadja wetland</strong>, east of the Skikda region, ranks among the sites least known to passing visitors yet among the most interesting for birdwatching in the area. From Filfila, the road heads east, on the same axis as Chetaïbi: about 23 km and half an hour to the surroundings of this protected wetland.</p>
 
 <p>For a traveller who has already enjoyed Filfila's beaches and is looking for a different kind of excursion, nature-focused rather than seaside, Guerbès-Senhadja offers a little-visited alternative. This article covers what you can observe there, the best time to go, how to arrange access from the residence, and how to combine it with other trips in the region's east.</p>
 
@@ -27,7 +27,7 @@ faq:
 
 <h3>Location relative to Skikda and Chetaïbi</h3>
 
-<p>The wetland lies inland, east of Skikda town centre, on an axis close to the one serving Chetaïbi further along the coast. Unlike the Filfila nature reserve, directly accessible from the Jeanne d'Arc district, Guerbès-Senhadja requires crossing Skikda first, making it a standalone excursion rather than a nearby outing.</p>
+<p>The wetland lies inland, east of Skikda town centre, on an axis close to the one serving Chetaïbi further along the coast. The Filfila nature reserve is directly accessible from the Jeanne d'Arc district. Guerbès-Senhadja takes about half an hour by car heading east, without going through Skikda: a half-day outing.</p>
 
 <h3>A different ecosystem from Filfila's</h3>
 
@@ -78,7 +78,7 @@ faq:
     <tr><th>Criterion</th><th>Guerbès-Senhadja</th><th>Filfila nature reserve</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance from Filfila</td><td>Beyond Skikda, to the east</td><td>On site, Filfila massif</td></tr>
+    <tr><td>Distance from Filfila</td><td>About 23 km, to the east</td><td>On site, Filfila massif</td></tr>
     <tr><td>Dominant ecosystem</td><td>Water bodies and marshes</td><td>Cork oak forest, dunes, wetland</td></tr>
     <tr><td>Main activity</td><td>Birdwatching</td><td>Nature walk, varied wildlife</td></tr>
     <tr><td>Access</td><td>Car essential</td><td>Nearby, easy access</td></tr>
@@ -104,7 +104,7 @@ faq:
 
 <h2>Where to stay to explore the east of the Skikda region</h2>
 
-<p>To combine a nature trip to Guerbès-Senhadja with a comfortable beach stay the rest of the time, staying in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc district, 20 km from Skikda, the mandatory passage point toward the region's east. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to extended family stays.</p>
+<p>To combine a nature trip to Guerbès-Senhadja with a comfortable beach stay the rest of the time, staying in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc district, on the eastern side of Skikda, about half an hour by road from Guerbès. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to extended family stays.</p>
 
 {{PRICING_TABLE}}
 
@@ -116,12 +116,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>Guerbès-Senhadja wetland</strong> offers a nature excursion different from the beaches and coves that dominate the rest of the region, particularly suited to birdwatching enthusiasts willing to travel a little further east, beyond Skikda. Autumn and winter remain the most favourable periods, alongside a summer beach stay based in Filfila. To compare this trip with other nature options in the area, <a href="/en/blog">more tips on the blog</a> cover excursions, local wildlife and the best times to visit the Skikda region.</p>
+<p>The <strong>Guerbès-Senhadja wetland</strong> offers a nature excursion different from the beaches and coves that dominate the rest of the region, particularly suited to birdwatching enthusiasts willing to travel a little further east. Autumn and winter remain the most favourable periods, alongside a summer beach stay based in Filfila. To compare this trip with other nature options in the area, <a href="/en/blog">more tips on the blog</a> cover excursions, local wildlife and the best times to visit the Skikda region.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where is the Guerbès-Senhadja wetland located?</h3>
-<p class="p2">East of the <strong>Skikda</strong> region, on the same road axis that leads to Chetaïbi and Annaba. From Filfila, you first need to reach Skikda (20 km), then continue east.</p>
+<p class="p2">East of the <strong>Skikda</strong> region, on the same road axis as Chetaïbi. From Filfila, allow about 23 km and half an hour, heading straight east.</p>
 
 <h3 class="p1">What birds can you see at Guerbès-Senhadja?</h3>
 <p class="p2">The wetland hosts <strong>wading birds, ducks and other waterbirds</strong>, including some migratory species depending on the season. Observation is generally best early in the morning or late in the day.</p>
