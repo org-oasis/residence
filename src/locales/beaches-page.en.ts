@@ -1,8 +1,8 @@
 import type { beachesPageFr } from "./beaches-page.fr";
 
 export const beachesPageEn: typeof beachesPageFr = {
-  title: "Beaches around Filfila",
-  lead: "Four private beaches a few minutes away, eight wild beaches to the east and west. Every distance is by road from the residence.",
+  title: "Beaches and attractions around Filfila",
+  lead: "Twelve beaches, from wild coves to private sands, and two resorts with a hotel, one with a water park. Every distance is by road from the residence.",
   chips: {
     private: "{n} private beaches",
     wild: "{n} wild beaches",
@@ -12,13 +12,14 @@ export const beachesPageEn: typeof beachesPageFr = {
   via: { east: "by road, east side", west: "by road, west side" },
   coast: {
     title: "The coast, from the residence",
-    lead: "West as far as Oued El Hdjar, east as far as Cap de Fer. Choose a beach to find it further down.",
-    label: "Beaches ordered by distance from the residence, west to east",
+    lead: "West as far as Oued El Hdjar, east as far as Cap de Fer, with Rusica Park and Marina d’Or close by. Choose a place to find it further down.",
+    label: "Beaches and resorts ordered by distance from the residence, west to east",
     home: "Oasis Residence",
     west: "West",
     east: "East",
     legendPrivate: "Private beach",
     legendWild: "Wild beach",
+    legendResort: "Resort",
     note: "Distances by road, not to scale.",
   },
   nextDoor: {
@@ -54,6 +55,17 @@ export const beachesPageEn: typeof beachesPageFr = {
     wreck: "Wreck of a cargo ship",
     fourByFour: "4x4 advised",
     descent: "Way down to the sea",
+  },
+  resorts: {
+    title: "Two resorts next door",
+    lead: "A hotel, a water park, a private beach: a full day out, a few minutes from the residence.",
+    kind: "Resort",
+    items: {
+      "rusica-park": { name: "Rusica Park", detail: "Hotel and water park" },
+      "marina-dor": { name: "Marina d’Or", detail: "Royal Tulip hotel" },
+    },
+    features: { hotel: "Hotel", aquapark: "Water park", privateBeach: "Private beach" },
+    toBeach: "See its private beach",
   },
   readGuide: "Read the guide",
   tips: {

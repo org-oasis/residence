@@ -89,7 +89,7 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
   const navLinks = [
     { name: t.nav.home, path: loc("/") },
     { name: t.nav.apartments, path: loc("/apartments") },
-    { name: t.nav.beaches, path: loc("/beaches") },
+    { name: t.nav.attractions, path: loc("/attractions") },
     { name: t.nav.reglement, path: loc("/reglement") },
     { name: t.nav.contact, path: loc("/contact") },
   ];

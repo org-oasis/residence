@@ -49,7 +49,7 @@ export default function Footer() {
               {[
                 { name: t.nav.home, path: loc("/") },
                 { name: t.nav.apartments, path: loc("/apartments") },
-                { name: t.nav.beaches, path: loc("/beaches") },
+                { name: t.nav.attractions, path: loc("/attractions") },
                 { name: t.nav.gallery, path: loc("/gallery") },
                 { name: t.nav.blog, path: loc("/blog") },
                 { name: t.nav.reglement, path: loc("/reglement") },

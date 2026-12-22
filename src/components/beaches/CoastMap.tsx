@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from "react";
 import { Home } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { beachAnchor, type BeachId, type BeachKind } from "@/data/beaches";
+import { beachAnchor, resortAnchor, type BeachKind, type Resort, type ResortGlyph } from "@/data/beaches";
 import { formatKm } from "./km";
 import { useBeachCopy } from "./useBeachCopy";
 import {
@@ -14,6 +14,8 @@ import {
   HOME_POINT,
   LAND_PATH,
   PINS,
+  RESORT_PATHS,
+  RESORT_PINS,
   RIVER_PATHS,
   ROAD_PATHS,
   SHORE_PATH,
@@ -22,6 +24,8 @@ import {
 } from "./coast";
 
 const VIEW = `0 0 ${COAST_W} ${COAST_H}`;
+const RESORTS_WEST = RESORT_PINS.filter((pin) => pin.resort.side === "west").map((pin) => pin.resort);
+const RESORTS_EAST = RESORT_PINS.filter((pin) => pin.resort.side === "east").map((pin) => pin.resort);
 
 /** A parasol for a private beach, a wave for a wild one. */
 function PinGlyph({ kind }: { kind: BeachKind }) {
@@ -36,37 +40,80 @@ function PinGlyph({ kind }: { kind: BeachKind }) {
   );
 }
 
+/** A resort's tile: its slides into the water, or its hotel. */
+function ResortMark({ glyph }: { glyph: ResortGlyph }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      {glyph === "slides" ? (
+        <path d="M6 20V4M6 8h3c5 0 4 8 11 8M3 21c2-1.4 4 1.4 6 0s4 1.4 6 0 4 1.4 6 0" />
+      ) : (
+        <path d="M5 21V4h10v17M15 9h4v12M8 8h4M8 12h4M8 16h4M3 21h18" />
+      )}
+    </svg>
+  );
+}
+
+/** Which place is lit, on the drawing and in the lists at once: "beach:<id>" or "resort:<id>". */
+type ActiveKey = `beach:${string}` | `resort:${string}`;
+
 const point = (x: number, y: number, extra: Record<string, number> = {}) =>
   ({ "--x": x, "--y": y, ...Object.fromEntries(Object.entries(extra).map(([k, v]) => [`--${k}`, v])) }) as CSSProperties;
 
 interface LegendProps {
   pins: readonly CoastPin[];
+  resorts: readonly Resort[];
   title: string;
   side: "west" | "east";
-  active: BeachId | null;
-  onActive: (id: BeachId | null) => void;
+  active: ActiveKey | null;
+  onActive: (key: ActiveKey | null) => void;
 }
 
-function Legend({ pins, title, side, active, onActive }: LegendProps) {
+interface LegendRow {
+  key: ActiveKey;
+  href: string;
+  kind: BeachKind | "resort";
+  name: string;
+  detail?: string;
+  km: number;
+}
+
+/** One side of the coast as a list, nearest first; a resort comes just before its own beach. */
+function Legend({ pins, resorts, title, side, active, onActive }: LegendProps) {
   const { language } = useLanguage();
   const b = useBeachCopy();
+  const rows: LegendRow[] = pins.flatMap(({ beach }) => [
+    ...resorts
+      .filter((resort) => resort.beach === beach.id)
+      .map((resort): LegendRow => ({
+        key: `resort:${resort.id}`,
+        href: `#${resortAnchor(resort.id)}`,
+        kind: "resort",
+        name: b.resorts.items[resort.id].name,
+        detail: b.resorts.items[resort.id].detail,
+        km: resort.km,
+      })),
+    { key: `beach:${beach.id}`, href: `#${beachAnchor(beach.id)}`, kind: beach.kind, name: b.items[beach.id], km: beach.km },
+  ]);
   return (
     <div className={`coast__group coast__group--${side}`}>
       <h3>{title}</h3>
       <ol>
-        {pins.map(({ beach }) => (
-          <li key={beach.id}>
+        {rows.map((row) => (
+          <li key={row.key}>
             <a
-              href={`#${beachAnchor(beach.id)}`}
-              data-active={active === beach.id ? "" : undefined}
-              onPointerEnter={() => onActive(beach.id)}
+              href={row.href}
+              data-active={active === row.key ? "" : undefined}
+              onPointerEnter={() => onActive(row.key)}
               onPointerLeave={() => onActive(null)}
-              onFocus={() => onActive(beach.id)}
+              onFocus={() => onActive(row.key)}
               onBlur={() => onActive(null)}
             >
-              <span className="coast__key" data-kind={beach.kind} aria-hidden="true" />
-              <span className="coast__key-name">{b.items[beach.id]}</span>
-              <span className="coast__key-km">{formatKm(language, beach.km, b.km)}</span>
+              <span className="coast__key" data-kind={row.kind} aria-hidden="true" />
+              <span className="coast__key-name">
+                {row.name}
+                {row.detail && <span className="coast__key-detail"> {row.detail}</span>}
+              </span>
+              <span className="coast__key-km">{formatKm(language, row.km, b.km)}</span>
             </a>
           </li>
         ))}
@@ -79,7 +126,8 @@ function Legend({ pins, title, side, active, onActive }: LegendProps) {
  * The page's signature: the coast either side of the residence, drawn in the
  * logo's colours. The sea glints and laps at the shore, the residence sends
  * out a slow pulse, and as the reader scrolls the road runs out from the
- * residence and each beach rises onto the sand when the road reaches it.
+ * residence and each beach rises onto the sand when the road reaches it,
+ * with the two resorts standing inland behind their own beaches.
  * The drawing reads west to east in every language, as the coast does; the
  * lists under it carry the same beaches, names and distances as text.
  */
@@ -87,7 +135,7 @@ export default function CoastMap() {
   const { language } = useLanguage();
   const b = useBeachCopy();
   const c = b.coast;
-  const [active, setActive] = useState<BeachId | null>(null);
+  const [active, setActive] = useState<ActiveKey | null>(null);
   const [homeX, homeY] = [HOME_POINT[0] / COAST_W, HOME_POINT[1] / COAST_H];
 
   return (
@@ -128,6 +176,9 @@ export default function CoastMap() {
           <path className="coast__road-bed" d={ROAD_PATHS.east} />
           <path className="coast__road-line" d={ROAD_PATHS.west} pathLength={1} />
           <path className="coast__road-line" d={ROAD_PATHS.east} pathLength={1} />
+          {RESORT_PATHS.map((d) => (
+            <path key={d} className="coast__trail" d={d} />
+          ))}
         </svg>
 
         <span className="coast__compass coast__compass--west">
@@ -154,11 +205,11 @@ export default function CoastMap() {
             href={`#${beachAnchor(beach.id)}`}
             className="coast__pin"
             data-kind={beach.kind}
-            data-active={active === beach.id ? "" : undefined}
+            data-active={active === `beach:${beach.id}` ? "" : undefined}
             data-edge={x < 0.14 ? "start" : x > 0.86 ? "end" : undefined}
             style={point(x, y, { p: along })}
             tabIndex={-1}
-            onPointerEnter={() => setActive(beach.id)}
+            onPointerEnter={() => setActive(`beach:${beach.id}`)}
             onPointerLeave={() => setActive(null)}
           >
             <span className="coast__dot">
@@ -172,17 +223,46 @@ export default function CoastMap() {
             </span>
           </a>
         ))}
+
+        {RESORT_PINS.map(({ resort, x, y, along }) => {
+          const item = b.resorts.items[resort.id];
+          return (
+            <a
+              key={resort.id}
+              href={`#${resortAnchor(resort.id)}`}
+              className="coast__pin coast__pin--resort"
+              data-kind="resort"
+              data-active={active === `resort:${resort.id}` ? "" : undefined}
+              style={point(x, y, { p: along })}
+              tabIndex={-1}
+              onPointerEnter={() => setActive(`resort:${resort.id}`)}
+              onPointerLeave={() => setActive(null)}
+            >
+              <span className="coast__dot">
+                <ResortMark glyph={resort.glyph} />
+              </span>
+              <span className="coast__km" dir="auto">
+                {item.name}
+              </span>
+              <span className="coast__name" dir="auto">
+                {item.detail}
+              </span>
+            </a>
+          );
+        })}
       </div>
 
       <nav className="coast__legend" aria-label={c.label}>
-        <Legend pins={WEST_PINS} title={b.side.west} side="west" active={active} onActive={setActive} />
-        <Legend pins={EAST_PINS} title={b.side.east} side="east" active={active} onActive={setActive} />
+        <Legend pins={WEST_PINS} resorts={RESORTS_WEST} title={b.side.west} side="west" active={active} onActive={setActive} />
+        <Legend pins={EAST_PINS} resorts={RESORTS_EAST} title={b.side.east} side="east" active={active} onActive={setActive} />
       </nav>
       <p className="coast__note">
         <span className="coast__key" data-kind="private" aria-hidden="true" />
         {c.legendPrivate}
         <span className="coast__key" data-kind="wild" aria-hidden="true" />
         {c.legendWild}
+        <span className="coast__key" data-kind="resort" aria-hidden="true" />
+        {c.legendResort}
         <span className="coast__note-scale">{c.note}</span>
       </p>
     </div>

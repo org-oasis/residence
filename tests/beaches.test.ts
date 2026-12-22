@@ -3,7 +3,7 @@ import { describe, expect, test } from "bun:test";
 import { formatKm } from "../src/components/beaches/km.ts";
 import { beachCopy } from "../src/components/beaches/useBeachCopy.ts";
 import { PINS } from "../src/components/beaches/coast.ts";
-import { BEACHES, beachReach, beachesBy, nearestBeaches } from "../src/data/beaches.ts";
+import { BEACHES, RESORTS, beachReach, beachesBy, nearestBeaches, resortAnchor } from "../src/data/beaches.ts";
 import { dictFor } from "../src/lib/i18n.ts";
 import { buildBeachList } from "../src/lib/jsonld.ts";
 import { LOCALES } from "../src/lib/locales.ts";
@@ -80,13 +80,49 @@ describe("beach list structured data", () => {
   test("names each beach and links to its card, without coordinates", () => {
     const list = buildBeachList({
       name: "Plages",
-      pathname: "/fr/beaches/",
+      pathname: "/fr/attractions/",
       beaches: BEACHES.map((beach) => ({ name: beach.id, anchor: `plage-${beach.id}` })),
     });
     const json = JSON.stringify(list);
     expect(list.numberOfItems).toBe(12);
     expect(json).not.toContain("geo");
     expect(json).not.toContain("latitude");
-    expect(json).toContain("/fr/beaches/#plage-cap-de-fer");
+    expect(json).toContain("/fr/attractions/#plage-cap-de-fer");
   });
+
+  test("lists the resorts after the beaches, each linking to its card", () => {
+    const list = buildBeachList({
+      name: "Attractions",
+      pathname: "/fr/attractions/",
+      beaches: BEACHES.map((beach) => ({ name: beach.id, anchor: `plage-${beach.id}` })),
+      resorts: RESORTS.map((resort) => ({ name: resort.id, anchor: resortAnchor(resort.id) })),
+    });
+    expect(list.numberOfItems).toBe(BEACHES.length + RESORTS.length);
+    const json = JSON.stringify(list);
+    expect(json).toContain('"@type":"Resort"');
+    expect(json).toContain("/fr/attractions/#complexe-marina-dor");
+  });
+});
+
+describe("resorts", () => {
+  test("each stands behind its own private beach and shares its distance", () => {
+    for (const resort of RESORTS) {
+      const beach = BEACHES.find((b) => b.id === resort.beach);
+      expect(beach?.kind).toBe("private");
+      expect(beach?.side).toBe(resort.side);
+      expect(resort.km).toBe(beach?.km ?? Number.NaN);
+    }
+    expect(RESORTS.map((r) => r.id)).toEqual(["rusica-park", "marina-dor"]);
+  });
+
+  for (const lang of ["fr", "en", "ar"] as const) {
+    test(`${lang}: every resort and feature has its words`, () => {
+      const r = beachCopy(lang).resorts;
+      for (const resort of RESORTS) {
+        expect(r.items[resort.id].name.trim().length).toBeGreaterThan(0);
+        expect(r.items[resort.id].detail.trim().length).toBeGreaterThan(0);
+        for (const feature of resort.features) expect(r.features[feature].trim().length).toBeGreaterThan(0);
+      }
+    });
+  }
 });

@@ -1,9 +1,9 @@
-import type { BeachExtra, BeachKind, BeachSide, RoadKind } from "../data/beaches";
+import type { BeachExtra, BeachKind, BeachSide, ResortFeature, ResortId, RoadKind } from "../data/beaches";
 
 /** The beach guide's own copy, loaded with that page only. */
 export const beachesPageFr = {
-  title: "Les plages autour de Filfila",
-  lead: "Quatre plages privées à quelques minutes, huit plages sauvages à l’est et à l’ouest. Chaque distance est comptée par la route depuis la résidence.",
+  title: "Plages et attractions autour de Filfila",
+  lead: "Douze plages, des criques sauvages aux plages privées, et deux complexes avec hôtel, dont un parc aquatique. Chaque distance est comptée par la route depuis la résidence.",
   chips: {
     private: "{n} plages privées",
     wild: "{n} plages sauvages",
@@ -13,13 +13,14 @@ export const beachesPageFr = {
   via: { east: "par la route, côté est", west: "par la route, côté ouest" } satisfies Record<BeachSide, string>,
   coast: {
     title: "La côte, depuis la résidence",
-    lead: "À l’ouest jusqu’à Oued El Hdjar, à l’est jusqu’au cap de Fer. Choisissez une plage pour la retrouver plus bas.",
-    label: "Les plages classées par distance depuis la résidence, de l’ouest à l’est",
+    lead: "À l’ouest jusqu’à Oued El Hdjar, à l’est jusqu’au cap de Fer, avec Rusica Park et Marina d’Or tout près. Choisissez un lieu pour le retrouver plus bas.",
+    label: "Les plages et les complexes classés par distance depuis la résidence, de l’ouest à l’est",
     home: "Résidence Oasis",
     west: "Ouest",
     east: "Est",
     legendPrivate: "Plage privée",
     legendWild: "Plage sauvage",
+    legendResort: "Complexe hôtelier",
     note: "Distances par la route, pas à l’échelle.",
   },
   nextDoor: {
@@ -56,6 +57,17 @@ export const beachesPageFr = {
     fourByFour: "4x4 conseillé",
     descent: "Point de descente",
   } satisfies Record<BeachExtra, string>,
+  resorts: {
+    title: "Deux complexes à deux pas",
+    lead: "Un hôtel, un parc aquatique, une plage privée : de quoi remplir une journée à quelques minutes de la résidence.",
+    kind: "Complexe",
+    items: {
+      "rusica-park": { name: "Rusica Park", detail: "Hôtel et parc aquatique" },
+      "marina-dor": { name: "Marina d’Or", detail: "Hôtel Royal Tulip" },
+    } satisfies Record<ResortId, { name: string; detail: string }>,
+    features: { hotel: "Hôtel", aquapark: "Parc aquatique", privateBeach: "Plage privée" } satisfies Record<ResortFeature, string>,
+    toBeach: "Voir sa plage privée",
+  },
   readGuide: "Lire le guide",
   tips: {
     title: "Avant de prendre la route",

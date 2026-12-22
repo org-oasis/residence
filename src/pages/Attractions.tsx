@@ -10,11 +10,12 @@ import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { ArrowRight, Car, Waves as WavesIcon } from "@/components/icons";
 import { fill, formatNumber } from "@/components/home/format";
 import BeachCard from "@/components/beaches/BeachCard";
+import ResortCard from "@/components/beaches/ResortCard";
 import { formatKm } from "@/components/beaches/km";
 import CoastMap from "@/components/beaches/CoastMap";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { beachCopy, useBeachCopy } from "@/components/beaches/useBeachCopy";
-import { BEACHES, MAX_BEACH_KM, NEXT_DOOR_BEACH, beachAnchor, beachesBy } from "@/data/beaches";
+import { BEACHES, MAX_BEACH_KM, NEXT_DOOR_BEACH, RESORTS, beachAnchor, beachesBy, resortAnchor } from "@/data/beaches";
 import { BEACH_GUIDES } from "@/data/guides";
 import { loadGuides } from "@/lib/blog.server";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
@@ -38,19 +39,20 @@ export const meta: MetaFunction = ({ params }) => {
   const ordered = [...BEACHES].sort((a, b) => a.km - b.km);
   return buildMeta({
     lang,
-    pathname: "/beaches",
-    title: t.seo.beaches.title,
-    description: t.seo.beaches.description,
+    pathname: "/attractions",
+    title: t.seo.attractions.title,
+    description: t.seo.attractions.description,
     image: "/og/og-home.png",
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
-        { name: t.nav.beaches, url: `/${lang}/beaches` },
+        { name: t.nav.attractions, url: `/${lang}/attractions` },
       ]),
       buildBeachList({
         name: copy.title,
-        pathname: `/${lang}/beaches/`,
+        pathname: `/${lang}/attractions/`,
         beaches: ordered.map((beach) => ({ name: copy.items[beach.id], anchor: beachAnchor(beach.id) })),
+        resorts: RESORTS.map((resort) => ({ name: copy.resorts.items[resort.id].name, anchor: resortAnchor(resort.id) })),
       }),
     ],
   });
@@ -59,7 +61,7 @@ export const meta: MetaFunction = ({ params }) => {
 /** Tips, each with its own badge. */
 const TIP_ICONS = [Car, Car, WavesIcon] as const;
 
-export default function Beaches() {
+export default function Attractions() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const data = useLoaderData<typeof loader>() as Awaited<ReturnType<typeof loader>> | undefined;
@@ -131,8 +133,25 @@ export default function Beaches() {
           </div>
         </section>
 
+        {/* ---------- The two resorts next door ---------- */}
+        <section className="kit-section" aria-labelledby="resorts-title">
+          <div className="container">
+            <div className="section-head rv">
+              <h2 id="resorts-title" className="h-section">
+                {b.resorts.title}
+              </h2>
+              <p className="lead">{b.resorts.lead}</p>
+            </div>
+            <ul className="beach-grid beach-grid--two rv-stagger">
+              {RESORTS.map((resort, i) => (
+                <ResortCard key={resort.id} resort={resort} index={i} />
+              ))}
+            </ul>
+          </div>
+        </section>
+
         {/* ---------- Private beaches ---------- */}
-        <section className="kit-section" aria-labelledby="private-title">
+        <section className="kit-section band-tint" aria-labelledby="private-title">
           <div className="container">
             <div className="section-head rv">
               <h2 id="private-title" className="h-section">
@@ -155,7 +174,7 @@ export default function Beaches() {
         </section>
 
         {/* ---------- Wild beaches, east then west ---------- */}
-        <section className="kit-section band-tint" aria-labelledby="wild-title">
+        <section className="kit-section" aria-labelledby="wild-title">
           <div className="container">
             <div className="section-head rv">
               <h2 id="wild-title" className="h-section">

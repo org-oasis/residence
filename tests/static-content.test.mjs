@@ -4,14 +4,14 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { createStaticHandler, createStaticRouter, StaticRouterProvider } from "react-router";
 import ApartmentDetail, { meta as apartmentMeta } from "../src/pages/ApartmentDetail";
 import Apartments, { meta as apartmentsMeta } from "../src/pages/Apartments";
-import Beaches, { meta as beachesMeta } from "../src/pages/Beaches";
+import Attractions, { meta as attractionsMeta } from "../src/pages/Attractions";
 import Contact, { meta as contactMeta } from "../src/pages/Contact";
 import Gallery, { meta as galleryMeta } from "../src/pages/Gallery";
 import Legal, { meta as legalMeta } from "../src/pages/Legal";
 import Reglement from "../src/pages/Reglement";
 import LangLayout from "../src/routes/lang-layout";
 import { allApartments, galleryImages } from "../src/data/appData";
-import { BEACHES } from "../src/data/beaches";
+import { BEACHES, RESORTS } from "../src/data/beaches";
 import { beachCopy } from "../src/components/beaches/useBeachCopy";
 import { dictFor } from "../src/lib/i18n";
 import { LOCALES } from "../src/lib/locales";
@@ -59,7 +59,7 @@ test("public pages resolve localized, self-canonical metadata for valid requests
     ["apartments", apartmentsMeta],
     ["apartments/f2-jacuzzi-3", apartmentMeta, "f2-jacuzzi-3"],
     ["gallery", galleryMeta],
-    ["beaches", beachesMeta],
+    ["attractions", attractionsMeta],
     ["contact", contactMeta],
     ["legal/confidentialite", legalMeta, "confidentialite"],
   ];
@@ -112,14 +112,18 @@ for (const lang of LOCALES) {
     expect(page.links).toContain(`/${lang}/apartments/`);
   });
 
-  test(`${lang}: the beaches page names every beach with its distance before hydration`, async () => {
-    const page = await renderPage(lang, "beaches", "beaches", Beaches);
+  test(`${lang}: the attractions page names every beach and resort with its distance before hydration`, async () => {
+    const page = await renderPage(lang, "attractions", "attractions", Attractions);
     const copy = beachCopy(lang);
     expect(page.headings[0]).toBe(copy.title);
     const text = page.mainText.replaceAll("&#x27;", "'").replaceAll("&amp;", "&");
     for (const beach of BEACHES) {
       expect(text).toContain(copy.items[beach.id]);
       expect(page.links).toContain(`#plage-${beach.id}`);
+    }
+    for (const resort of RESORTS) {
+      expect(text).toContain(copy.resorts.items[resort.id].name);
+      expect(page.links).toContain(`#complexe-${resort.id}`);
     }
     expect(page.links).toContain(`/${lang}/blog/plage-larbi-ben-mhidi/`);
     // The next-door beach and the Rusica Park card show real places: they need words.
@@ -143,7 +147,7 @@ for (const lang of LOCALES) {
       ["apartments", "apartments", Apartments],
       ["apartments/f2-jacuzzi-3", "apartments/:slug", ApartmentDetail],
       ["gallery", "gallery", Gallery],
-      ["beaches", "beaches", Beaches],
+      ["attractions", "attractions", Attractions],
       ["contact", "contact", Contact],
       ["reglement", "reglement", Reglement],
       ["legal/confidentialite", "legal/:slug", Legal],

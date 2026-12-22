@@ -1,4 +1,4 @@
-import { BEACHES, type Beach, type RoadKind } from "@/data/beaches";
+import { BEACHES, RESORTS, type Beach, type Resort, type RoadKind } from "@/data/beaches";
 
 /**
  * The coast drawn on the beach page: a stylised strip of shore, west to east,
@@ -65,6 +65,39 @@ export const WEST_PINS: readonly CoastPin[] = pinsFor(west, westSlots, -1, westE
 export const EAST_PINS: readonly CoastPin[] = pinsFor(east, eastSlots, 1, eastEnd);
 /** West to east, as the drawing reads. */
 export const PINS: readonly CoastPin[] = [...WEST_PINS].reverse().concat(EAST_PINS);
+
+/** A resort stands inland behind its beach, a little further out along the coast. */
+const RESORT_INLAND = 96;
+const RESORT_OUT = 30;
+
+export interface ResortPin {
+  resort: Resort;
+  /** Position in the drawing, as fractions of its width and height. */
+  x: number;
+  y: number;
+  /** Rises just after its beach. */
+  along: number;
+  /** Its beach's pin, in viewBox units, for the path between them. */
+  beach: Point;
+}
+
+const pinOf = (id: Beach["id"]): CoastPin => {
+  const pin = PINS.find((p) => p.beach.id === id);
+  if (!pin) throw new Error(`No pin for beach ${id}`);
+  return pin;
+};
+
+export const RESORT_PINS: readonly ResortPin[] = RESORTS.map((resort) => {
+  const beachPin = pinOf(resort.beach);
+  const x = beachPin.x * COAST_W + (resort.side === "west" ? -RESORT_OUT : RESORT_OUT);
+  return {
+    resort,
+    x: x / COAST_W,
+    y: (shoreY(x) + RESORT_INLAND) / COAST_H,
+    along: beachPin.along + 0.06,
+    beach: [beachPin.x * COAST_W, beachPin.y * COAST_H] as Point,
+  };
+});
 
 const r = (n: number) => Math.round(n * 10) / 10;
 const pt = ([x, y]: Point) => `${r(x)} ${r(y)}`;
@@ -167,4 +200,13 @@ export const GLINT_SETS: readonly string[] = [0, 1, 2].map((set) => {
     d += `M${r(x)} ${r(y)}h${14 + ((seed * 29) % 18)}`;
   }
   return d;
+});
+
+/** A short footpath from each resort down to its own beach, bowed away from the residence. */
+export const RESORT_PATHS: readonly string[] = RESORT_PINS.map(({ resort, x, y, beach }) => {
+  const from: Point = [x * COAST_W, y * COAST_H];
+  const to: Point = [beach[0], beach[1] + 12];
+  const bow = resort.side === "west" ? -22 : 22;
+  const mid: Point = [(from[0] + to[0]) / 2 + bow, (from[1] + to[1]) / 2];
+  return `M${pt(from)}Q${pt(mid)} ${pt(to)}`;
 });

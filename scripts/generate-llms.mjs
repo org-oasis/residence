@@ -83,7 +83,7 @@ Capacités disponibles : ${capacities.join(", ")} personnes par appartement (+ j
 
 - [Accueil](${SITE}/fr/) : présentation de la résidence, carte du site
 - [Liste des appartements](${SITE}/fr/apartments/) : ${allApartments.length} logements meublés — filtres par type, étage et prix
-- [Plages autour de Filfila](${SITE}/fr/beaches/) : 4 plages privées et 8 plages sauvages, avec leur distance par la route depuis la résidence
+- [Plages et attractions autour de Filfila](${SITE}/fr/attractions/) : 4 plages privées, 8 plages sauvages et 2 complexes (Rusica Park, hôtel et parc aquatique ; Marina d'Or, hôtel Royal Tulip), avec leur distance par la route depuis la résidence
 - [Galerie photos](${SITE}/fr/gallery/) : images des appartements, extérieurs, plages
 - [Blog](${SITE}/fr/blog/) : guides pratiques sur Skikda, réservation, tarifs, règles de vie
 - [Règlement intérieur](${SITE}/fr/reglement/) : horaires, tabac, animaux, calme, documents requis

@@ -79,7 +79,7 @@ export default function HomeWhere() {
               <small>{h.wildStat}</small>
             </li>
           </ul>
-          <Link viewTransition to={loc("/beaches")} className="btn btn--sun press tide__link">
+          <Link viewTransition to={loc("/attractions")} className="btn btn--sun press tide__link">
             {h.link}
             <ArrowRight aria-hidden="true" />
           </Link>

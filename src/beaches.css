@@ -103,6 +103,10 @@
   transition: transform var(--dur-short) var(--ease-out-soft);
 }
 .coast__pin[data-kind="private"] .coast__dot { background: var(--color-sun); }
+/* A resort: a palm tile instead of a disc, standing inland behind its beach. */
+.coast__pin--resort .coast__dot { border-radius: 30%; color: var(--color-sun); background: var(--color-palm); border-color: var(--color-shell); }
+.coast__pin--resort .coast__km { font-family: var(--font-display); font-weight: 600; }
+.coast__trail { fill: none; stroke: var(--color-palm); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 2 7; vector-effect: non-scaling-stroke; opacity: 0.7; }
 .coast__pin[data-active] .coast__dot { transform: scale(1.25); }
 .coast__dot svg { width: 64%; height: 64%; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .coast__km {
@@ -165,6 +169,8 @@
 .coast__group a:focus-visible { outline: 2px solid var(--color-palm); outline-offset: 2px; }
 .coast__key { display: inline-block; flex: none; width: 0.9rem; height: 0.9rem; border-radius: 50%; border: 2px solid var(--color-palm); background: var(--color-shell); }
 .coast__key[data-kind="private"] { background: var(--color-sun); }
+.coast__key[data-kind="resort"] { border-radius: 30%; border-color: var(--color-shell); background: var(--color-palm); box-shadow: 0 0 0 1px var(--color-palm); }
+.coast__key-detail { font-size: 0.875em; color: hsl(var(--muted-foreground)); }
 .coast__key-km { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--color-palm); white-space: nowrap; }
 .coast__note { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1.25rem; font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
 .coast__note .coast__key:not(:first-child) { margin-inline-start: 0.75rem; }
@@ -181,6 +187,7 @@
 @media (min-width: 40rem) { .beach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .beach-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 80rem) { .beach-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .beach-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .beach-grid > li { display: flex; }
 .beach-side + .beach-side { margin-top: clamp(3rem, 6vw, 4.5rem); }
 .beach-side__title { margin-top: clamp(2.5rem, 5vw, 3.5rem); font-family: var(--font-display); font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem); font-weight: 600; color: var(--color-palm); }
@@ -213,6 +220,9 @@
   background: var(--color-palm);
 }
 .beach[data-kind="private"] .beach__kind { color: var(--color-palm); background: var(--color-sun); }
+.beach[data-kind="resort"] .beach__kind { color: var(--color-sun); background: var(--color-palm); }
+.beach__detail { margin-top: 0.3rem; font-size: 0.9375rem; color: hsl(var(--muted-foreground)); }
+.beach__links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: auto; padding-top: 0.25rem; }
 .beach__body { display: flex; flex: 1; flex-direction: column; gap: 0.9rem; padding: clamp(1.25rem, 2.4vw, 1.6rem); }
 .beach__name { font-family: var(--font-display); font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem); font-weight: 600; line-height: 1.2; color: hsl(var(--foreground)); }
 .beach__distance { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.6rem; }
@@ -256,6 +266,8 @@
 .scene .towel { fill: var(--color-lagoon); }
 .scene .pool { fill: var(--color-lagoon-light); stroke: var(--color-shell); stroke-width: 4; }
 .scene .stream { fill: none; stroke: var(--color-lagoon-light); stroke-width: 10; stroke-linecap: round; }
+.scene .tube { fill: none; stroke: var(--color-sun); stroke-width: 8; stroke-linecap: round; }
+.scene .tube--b { stroke: var(--color-lagoon-light); }
 .scene .sand { fill: var(--color-dune); }
 .scene__lap { fill: none; stroke: var(--color-shell); stroke-width: 3; stroke-linecap: round; }
 .scene__ripple { fill: none; stroke: var(--color-shell); stroke-width: 2; transform-box: fill-box; transform-origin: center; }
@@ -353,6 +365,11 @@
       animation-timeline: --coast;
       animation-range: cover calc(16% + var(--p) * 32%) cover calc(22% + var(--p) * 32%);
     }
+    .coast__trail {
+      animation: trail-show linear both;
+      animation-timeline: --coast;
+      animation-range: cover 30% cover 40%;
+    }
     .coast__km {
       animation: label-rise linear both;
       animation-timeline: --coast;
@@ -373,5 +390,6 @@
 }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes pop { from { scale: 0.2; opacity: 0; } }
+@keyframes trail-show { from { opacity: 0; } }
 @keyframes label-rise { from { clip-path: inset(0 0 100% 0); translate: -50% -6px; } }
 @keyframes meter-fill { from { scale: 0 1; } }

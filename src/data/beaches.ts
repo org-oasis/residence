@@ -22,6 +22,12 @@ export type BeachExtra = "aquapark" | "pool" | "wreck" | "fourByFour" | "descent
 /** The little scene drawn on a card without a photograph. */
 export type BeachGlyph = "parasol" | "pool" | "wreck" | "cape" | "rocks" | "river";
 
+/** The scene drawn on a resort's card: its slides, or its hotel on the shore. */
+export type ResortGlyph = "slides" | "hotel";
+
+/** Every scene a card can draw. */
+export type SceneGlyph = BeachGlyph | ResortGlyph;
+
 export type BeachId =
   | "royal-tulip"
   | "rusica-park"
@@ -86,3 +92,38 @@ export const beachesBy = (kind: BeachKind, side?: BeachSide): Beach[] =>
 export const nearestBeaches = (count = 3): Beach[] => [...BEACHES].sort(byDistance).slice(0, count);
 
 export const beachAnchor = (id: BeachId): string => `plage-${id}`;
+
+/* ---------- Resorts: the hotels and leisure parks on the same coast ---------- */
+
+export type ResortId = "rusica-park" | "marina-dor";
+export type ResortFeature = "hotel" | "aquapark" | "privateBeach";
+
+export interface Resort {
+  id: ResortId;
+  side: BeachSide;
+  /** Road distance from the residence, in km: the same as its own beach. */
+  km: number;
+  features: readonly ResortFeature[];
+  /** Its private beach, listed with the other private beaches. */
+  beach: BeachId;
+  glyph: ResortGlyph;
+  guide?: string;
+}
+
+function kmOf(id: BeachId): number {
+  const beach = BEACHES.find((b) => b.id === id);
+  if (!beach) throw new Error(`Unknown beach: ${id}`);
+  return beach.km;
+}
+
+/**
+ * The two resorts beside the residence, each behind its own private beach:
+ * Rusica Park (hotel and water park) and Marina d'Or (the Royal Tulip hotel).
+ * They take their beach's distance, so the map and the cards never disagree.
+ */
+export const RESORTS: readonly Resort[] = [
+  { id: "rusica-park", side: "west", km: kmOf("rusica-park"), features: ["hotel", "aquapark", "privateBeach"], beach: "rusica-park", glyph: "slides", guide: "rusica-park-filfila" },
+  { id: "marina-dor", side: "east", km: kmOf("royal-tulip"), features: ["hotel", "privateBeach"], beach: "royal-tulip", glyph: "hotel" },
+];
+
+export const resortAnchor = (id: ResortId): string => `complexe-${id}`;

@@ -9,7 +9,7 @@ import { LOCALES } from "../src/lib/locales.ts";
 import { SITE_URL as HOSTNAME } from "../src/lib/site-url.ts";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const STATIC_PATHS = ["", "/apartments", "/beaches", "/gallery", "/contact", "/reglement"];
+const STATIC_PATHS = ["", "/apartments", "/attractions", "/gallery", "/contact", "/reglement"];
 const LEGAL_SLUGS = ["mentions-legales", "confidentialite", "conditions"];
 const LEGAL_PATHS = LEGAL_SLUGS.map((s) => `/legal/${s}`);
 const APT_PATHS = allApartments.map((a) => `/apartments/${a.slug}`);
@@ -20,7 +20,7 @@ const APT_PATHS = allApartments.map((a) => `/apartments/${a.slug}`);
 const PAGE_SOURCES = {
   "": ["src/pages/Index.tsx", "src/data/appData.ts", "src/data/pricing.ts", "src/lib/jsonld.ts"],
   "/apartments": ["src/pages/Apartments.tsx", "src/data/appData.ts", "src/data/pricing.ts"],
-  "/beaches": ["src/pages/Beaches.tsx", "src/data/beaches.ts", "src/components/beaches/BeachCard.tsx", "src/components/beaches/CoastMap.tsx"],
+  "/attractions": ["src/pages/Beaches.tsx", "src/data/beaches.ts", "src/components/beaches/BeachCard.tsx", "src/components/beaches/CoastMap.tsx"],
   "/gallery": ["src/pages/Gallery.tsx", "src/data/appData.ts"],
   "/contact": ["src/pages/Contact.tsx", "src/data/appData.ts"],
   "/reglement": ["src/pages/Reglement.tsx"],
@@ -84,7 +84,7 @@ const baseLocalized = LOCALES.flatMap((lang) => {
       sources: [
         ...PAGE_SOURCES[p],
         ...(p === "" ? HOME_COMPONENT_SOURCES : []),
-        ...(p === "/beaches" ? [`src/locales/beaches.${lang}.ts`, `src/locales/beaches-page.${lang}.ts`] : []),
+        ...(p === "/attractions" ? [`src/locales/beaches.${lang}.ts`, `src/locales/beaches-page.${lang}.ts`] : []),
         ...shared,
       ],
     })),

@@ -345,7 +345,7 @@ export default function ApartmentDetail() {
                   </li>
                 ))}
               </ul>
-              <Link viewTransition to={loc("/beaches")} className="text-link draw-underline split__more">
+              <Link viewTransition to={loc("/attractions")} className="text-link draw-underline split__more">
                 {t.beaches.nearest}
                 <ArrowRight aria-hidden="true" />
               </Link>

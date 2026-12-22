@@ -1,10 +1,37 @@
-import type { BeachGlyph } from "@/data/beaches";
+import type { SceneGlyph } from "@/data/beaches";
 
 const SHORE = "M0 138C70 128 140 146 210 136S300 128 320 134";
 
-/** What stands behind the water: a wreck, a cliff, hills. */
-function Back({ glyph }: { glyph: BeachGlyph }) {
+/** A hotel's windows: rows of small lit squares. */
+function windows(x0: number, y0: number, cols: number, rows: number, gap = 12): string {
+  let d = "";
+  for (let row = 0; row < rows; row++)
+    for (let col = 0; col < cols; col++) d += `M${x0 + col * gap} ${y0 + row * gap}h6v5h-6z`;
+  return d;
+}
+
+/** What stands behind the water: a wreck, a cliff, hills, a hotel, a water park's slides. */
+function Back({ glyph }: { glyph: SceneGlyph }) {
   switch (glyph) {
+    case "hotel":
+      return (
+        <g className="scene__hotel">
+          <rect className="solid" x="42" y="26" width="58" height="70" rx="3" />
+          <rect className="solid" x="100" y="52" width="52" height="44" rx="3" />
+          <rect className="solid" x="62" y="18" width="18" height="10" rx="2" />
+          <path className="warm scene__lights" d={`${windows(50, 34, 4, 5)}${windows(108, 60, 4, 3)}`} />
+        </g>
+      );
+    case "slides":
+      return (
+        <g className="scene__slides">
+          <path className="ink" d="M58 112V36M76 112V36M58 48H76M58 62H76M58 76H76M58 90H76" />
+          <rect className="solid" x="52" y="28" width="30" height="10" rx="3" />
+          <path className="tube" d="M80 34C132 34 106 78 152 86S196 112 214 126" />
+          <path className="tube tube--b" d="M80 50C114 56 98 92 134 100S160 122 176 132" />
+          <path className="scene__flow sea-anim" d="M80 34C132 34 106 78 152 86S196 112 214 126" />
+        </g>
+      );
     case "wreck":
       return (
         <g className="scene__wreck" transform="translate(0 -16) rotate(-8 170 118)">
@@ -30,8 +57,29 @@ function Back({ glyph }: { glyph: BeachGlyph }) {
 }
 
 /** What stands on the sand, in front of the water. */
-function Front({ glyph }: { glyph: BeachGlyph }) {
+function Front({ glyph }: { glyph: SceneGlyph }) {
   switch (glyph) {
+    case "slides":
+      return (
+        <>
+          <rect className="pool" x="150" y="140" width="140" height="28" rx="12" />
+          <ellipse className="scene__ripple sea-anim" cx="210" cy="154" rx="24" ry="5" />
+          <ellipse className="scene__ripple scene__ripple--late sea-anim" cx="210" cy="154" rx="24" ry="5" />
+          <g className="scene__spray sea-anim">
+            <circle cx="198" cy="140" r="4" />
+            <circle cx="212" cy="136" r="5" />
+            <circle cx="224" cy="141" r="3" />
+          </g>
+        </>
+      );
+    case "hotel":
+      // The hotel is the subject: only two towels on the sand, clear of it.
+      return (
+        <>
+          <rect className="towel" x="196" y="148" width="46" height="14" rx="3" transform="rotate(-5 219 155)" />
+          <rect className="towel" x="252" y="150" width="46" height="14" rx="3" transform="rotate(4 275 157)" />
+        </>
+      );
     case "parasol":
       return (
         <>
@@ -89,14 +137,15 @@ function Front({ glyph }: { glyph: BeachGlyph }) {
 }
 
 /**
- * A beach drawn flat, in the logo's colours, for the beaches without a
+ * A beach drawn flat, in the logo's colours, for the places without a
  * photograph: sky, sun, the sea in two rolling layers, the sand, and the one
- * thing that tells this beach apart (a parasol, a pool, a wreck, a cliff,
- * rocks, a river mouth). The swell layers are composited and slide; the
- * small loops run only while the card is on screen. Three variants (the hour
- * of the day, the side the beach opens to) keep neighbours apart.
+ * thing that tells this place apart (a parasol, a pool, a wreck, a cliff,
+ * rocks, a river mouth; for a resort, its hotel or its water park's slides).
+ * The swell layers are composited and slide; the small loops run only while
+ * the card is on screen. Three variants (the hour of the day, the side the
+ * beach opens to) keep neighbours apart.
  */
-export default function BeachScene({ glyph, variant = 0 }: { glyph: BeachGlyph; variant?: number }) {
+export default function BeachScene({ glyph, variant = 0 }: { glyph: SceneGlyph; variant?: number }) {
   return (
     <div className="scene" data-sea data-glyph={glyph} data-variant={variant % 3} aria-hidden="true">
       <svg className="scene__back" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" focusable="false">

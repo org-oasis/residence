@@ -28,9 +28,9 @@ export const en = {
       title: "Page not found | Oasis Residence",
       description: "The page you requested does not exist. Return to the home page to explore our accommodations."
     },
-    beaches: {
-      title: "Beaches near Filfila, Skikda: 12 beaches | Oasis Residence",
-      description: "Rusica Park, Royal Tulip, Sophia beach, Cap de Fer: 12 private and wild beaches around Filfila, each with its road distance from the residence."
+    attractions: {
+      title: "Beaches and attractions near Filfila | Oasis Residence",
+      description: "Rusica Park and its water park, Marina d’Or and the Royal Tulip hotel, 12 private and wild beaches around Filfila, each with its road distance."
     },
     reglement: {
       title: "House Rules | Oasis Residence Skikda",
@@ -68,7 +68,7 @@ export const en = {
     apartments: "Apartments",
     gallery: "Gallery",
     contact: "Contact",
-    beaches: "Beaches",
+    attractions: "Attractions",
     blog: "Blog",
     reglement: "Rules"
   },
