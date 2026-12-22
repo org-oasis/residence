@@ -35,13 +35,25 @@ function ensureTrailingSlash(url: string): string {
 
 const SITE_HOME = ensureTrailingSlash(SITE_URL);
 
+/** The business, under one identifier wherever it is named. */
+const LODGING_ID = `${SITE_URL}#lodging`;
+const ALTERNATE_NAMES = ["Oasis Residence", "إقامة الواحة"];
+const TELEPHONE = contactInfo.phone.primary;
+
+/** The business as the author and publisher of what this site says. */
+const BUSINESS_REFERENCE: JsonLd = {
+  "@type": "LodgingBusiness",
+  "@id": LODGING_ID,
+  name: siteConfig.name,
+  url: SITE_HOME,
+  logo: { "@type": "ImageObject", url: `${SITE_URL}${siteConfig.logo}` },
+};
+
 /** Nightly rate envelope of a tier across the whole year, in DZD. */
 function seasonRangeDzd(tier: TierKey): { low: number; high: number } {
   const rates = Object.values(SEASON_RATES_DZD).map((r) => r[tier]);
   return { low: Math.min(...rates), high: Math.max(...rates) };
 }
-
-const SEASON_COUNT = Object.keys(SEASON_RATES_DZD).length;
 
 const ALL_RATES_DZD = Object.values(SEASON_RATES_DZD).flatMap((r) =>
   Object.values(r),
@@ -63,7 +75,6 @@ function buildAggregateOffer(tier: TierKey, url: string): JsonLd {
     priceCurrency: "DZD",
     lowPrice,
     highPrice,
-    offerCount: SEASON_COUNT,
     url,
     priceSpecification: {
       "@type": "UnitPriceSpecification",
@@ -90,9 +101,10 @@ export function buildWebSite(): JsonLd {
     "@type": "WebSite",
     "@id": `${SITE_URL}#website`,
     name: siteConfig.name,
+    alternateName: ALTERNATE_NAMES,
     url: SITE_HOME,
     inLanguage: ["fr-FR", "en-US", "ar-DZ"],
-    publisher: { "@id": `${SITE_URL}#lodging` },
+    publisher: { "@id": LODGING_ID },
   };
 }
 
@@ -100,12 +112,19 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
   return {
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
-    "@id": `${SITE_URL}#lodging`,
+    "@id": LODGING_ID,
     name: siteConfig.name,
+    alternateName: ALTERNATE_NAMES,
     url: SITE_HOME,
     image: allApartments.map((apt) => `${SITE_URL}${apt.image}`),
     logo: `${SITE_URL}${siteConfig.logoOnly}`,
-    telephone: contactInfo.phone.primary.split("(")[0].trim(),
+    telephone: TELEPHONE,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: TELEPHONE,
+      contactType: "Reservations",
+      availableLanguage: ["fr", "en", "ar"],
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: contactInfo.address.street,
@@ -118,20 +137,6 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
       "@type": "GeoCoordinates",
       latitude: contactInfo.geo.latitude,
       longitude: contactInfo.geo.longitude,
-    },
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday",
-      ],
-      opens: "00:00",
-      closes: "23:59",
     },
     checkinTime: "14:00",
     checkoutTime: "12:00",
@@ -151,8 +156,9 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
       const url = `${SITE_URL}/${lang}/apartments/${apt.slug}/`;
       return {
         ...buildAggregateOffer(tierForType(apt.type), url),
+        // A Product must carry its own price: here the price is on the offer around it.
         itemOffered: {
-          "@type": ["Apartment", "Product"],
+          "@type": "Apartment",
           "@id": url,
           name: apartmentName(apt, lang),
           accommodationCategory: apt.type,
@@ -168,36 +174,6 @@ export function buildLodgingBusiness(lang: Lang = DEFAULT_LANG): JsonLd {
         },
       };
     }),
-    sameAs: [
-      googleMapsUrl,
-      contactInfo.social.facebook,
-      contactInfo.social.telegram,
-    ].filter(Boolean),
-  };
-}
-
-/**
- * Organisation schema — separate from LodgingBusiness so AI auditors can pick
- * up an explicit "brand" entity. Limits sameAs to owned channels.
- */
-export function buildOrganization(): JsonLd {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": `${SITE_URL}#organization`,
-    name: siteConfig.name,
-    url: SITE_HOME,
-    logo: {
-      "@type": "ImageObject",
-      url: `${SITE_URL}${siteConfig.logo}`,
-    },
-    contactPoint: {
-      "@type": "ContactPoint",
-      telephone: contactInfo.phone.primary.split("(")[0].trim(),
-      contactType: "Reservations",
-      areaServed: ["DZ", "FR", "EU"],
-      availableLanguage: ["fr", "en", "ar"],
-    },
     sameAs: [
       googleMapsUrl,
       contactInfo.social.facebook,
@@ -277,7 +253,6 @@ export interface ArticleSchemaInput {
   datePublished: string;
   dateModified: string;
   inLanguage: string;
-  authorName?: string;
   keywords?: string[];
 }
 
@@ -289,7 +264,6 @@ export function buildArticleSchema({
   datePublished,
   dateModified,
   inLanguage,
-  authorName = "Résidence Oasis",
   keywords = [],
 }: ArticleSchemaInput): JsonLd {
   return {
@@ -306,15 +280,8 @@ export function buildArticleSchema({
       "@type": "WebPage",
       "@id": ensureTrailingSlash(url),
     },
-    author: { "@type": "Organization", name: authorName, url: SITE_HOME },
-    publisher: {
-      "@type": "Organization",
-      name: siteConfig.name,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE_URL}${siteConfig.logo}`,
-      },
-    },
+    author: BUSINESS_REFERENCE,
+    publisher: BUSINESS_REFERENCE,
   };
 }
 
@@ -339,11 +306,7 @@ export function buildBlogSchema(
     url,
     name: `${siteConfig.name} — Blog`,
     inLanguage,
-    publisher: {
-      "@type": "Organization",
-      name: siteConfig.name,
-      url: SITE_HOME,
-    },
+    publisher: BUSINESS_REFERENCE,
     blogPost: posts.map((p) => ({
       "@type": "BlogPosting",
       headline: p.headline,
@@ -391,7 +354,7 @@ export function buildApartmentSchema({
     })),
     containedInPlace: {
       "@type": "LodgingBusiness",
-      "@id": `${SITE_URL}#lodging`,
+      "@id": LODGING_ID,
       name: siteConfig.name,
     },
     offers: buildAggregateOffer(tierForType(apartment.type), url),

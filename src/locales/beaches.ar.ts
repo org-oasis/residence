@@ -5,7 +5,7 @@ export const beachesAr: typeof beachesFr = {
   m: "{n}\u00a0م",
   by: { foot: "سيرًا على الأقدام", road: "بالطريق" },
   home: {
-    title: "الشاطئ الكبير على بعد 700\u00a0م، واثنا عشر شاطئًا آخر حوله",
+    title: "شاطئ العربي بن مهيدي على بعد 700\u00a0م، واثنا عشر شاطئًا آخر حوله",
     privateStat: "على بعد أقل من 5\u00a0كم",
     wildStat: "من 15 إلى 59\u00a0كم",
     privateLabel: "شواطئ خاصة",

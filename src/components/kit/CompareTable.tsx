@@ -2,16 +2,16 @@ import { Link } from "react-router";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments } from "@/data/appData";
-import { SEASON_RATES_DZD, TIER_CAPACITY, tierForType, type TierKey } from "@/data/pricing";
-import { DZD_UNIT, formatNumber } from "@/components/home/format";
+import { peakRateDzd, SEASON_RATES_DZD, TIER_CAPACITY, tierForType, type TierKey } from "@/data/pricing";
+import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { nameOf, thumbOf } from "./apartment";
 
 const TIER_ORDER: readonly TierKey[] = ["studio", "f2", "f2jacuzzi", "f3"];
 
 /**
  * The seven apartments folded into their four kinds, side by side: guests,
- * surface, how many there are, what only that kind has, and the lowest nightly
- * rate of the year. Every figure is read from src/data.
+ * surface, how many there are, what only that kind has, and the lowest and
+ * highest nightly rates of the year. Every figure is read from src/data.
  */
 interface CompareTableProps {
   headingId: string;
@@ -34,7 +34,7 @@ export default function CompareTable({ headingId, current }: CompareTableProps) 
       tier,
       first,
       label: members.length > 1 ? first.type : nameOf(t, first),
-      size: min === max ? `${min} m²` : `${min}–${max} m²`,
+      size: fill(t.landing.board.size, { n: min === max ? min : `${min}–${max}` }),
       count: members.length,
     };
   }).filter((row) => row.first);
@@ -50,6 +50,7 @@ export default function CompareTable({ headingId, current }: CompareTableProps) 
             <th scope="col">{c.count}</th>
             <th scope="col">{c.extra}</th>
             <th scope="col">{c.from}</th>
+            <th scope="col">{c.summer}</th>
             <th scope="col"><span className="sr-only">{c.see}</span></th>
           </tr>
         </thead>
@@ -68,6 +69,9 @@ export default function CompareTable({ headingId, current }: CompareTableProps) 
               <td>{c.extras[row.tier]}</td>
               <td className="compare__price">
                 {formatNumber(language, SEASON_RATES_DZD.base[row.tier])} {DZD_UNIT[language]}
+              </td>
+              <td className="compare__price">
+                {formatNumber(language, peakRateDzd(row.tier))} {DZD_UNIT[language]}
               </td>
               <td className="compare__see">
                 <Link viewTransition to={loc(`/apartments/${row.first.slug}`)} className="text-link">

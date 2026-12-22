@@ -13,7 +13,7 @@ import {
   useLocalizedHref,
   type Lang,
 } from "@/lib/i18n";
-import { buildMeta, fitTitle, SITE_URL } from "@/lib/seo";
+import { buildMeta, fitTitle, HOME_CARD, SITE_URL } from "@/lib/seo";
 import { buildBreadcrumbList, buildBlogSchema } from "@/lib/jsonld";
 import { loadBlogIndex } from "@/lib/blog.server";
 import { blogIndexPath } from "@/lib/blog-pagination";
@@ -50,7 +50,6 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
     pathname,
     title,
     description,
-    image: "/og/og-home.png",
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
@@ -63,7 +62,7 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
           url: `${SITE_URL}/${lang}/blog/${a.slug}`,
           headline: a.title,
           description: a.description,
-          image: a.heroImage || "/og/og-home.png",
+          image: a.heroImage || HOME_CARD,
           datePublished: a.datePublished,
         })),
         lang,

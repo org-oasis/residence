@@ -5,14 +5,22 @@ import { NumberTicker } from "@/components/motion/NumberTicker";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { thumbOf } from "@/components/kit/apartment";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { useLocalizedHref } from "@/lib/i18n";
+import { useLocalizedHref, type Lang } from "@/lib/i18n";
 import { allApartments } from "@/data/appData";
+import { eurFrom, peakRateDzd, tierForType, type TierKey } from "@/data/pricing";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { DZD_UNIT, fill, formatNumber, NUMBER_LOCALE } from "./format";
 
 type Currency = "dzd" | "eur";
 
 const photoName = (on: boolean) => (on ? { viewTransitionName: APARTMENT_PHOTO_TRANSITION } : undefined);
+
+/** The July and August rate, in the currency on show. */
+function summerRate(tier: TierKey, currency: Currency, language: Lang): string {
+  const dzd = peakRateDzd(tier);
+  if (currency === "dzd") return `${formatNumber(language, dzd)} ${DZD_UNIT[language]}`;
+  return language === "en" ? `€${formatNumber(language, eurFrom(dzd))}` : `${formatNumber(language, eurFrom(dzd))} €`;
+}
 
 /** A row's own photograph (phones), named while navigating to its apartment. */
 function RowThumb({ href, src }: { href: string; src: string }) {
@@ -33,8 +41,8 @@ function RowThumb({ href, src }: { href: string; src: string }) {
 }
 
 /**
- * The seven apartments as one board: name, guests, size and the off-season
- * rate. On a wide screen the photograph of the row under the pointer (or the
+ * The seven apartments as one board: name, guests, size, the off-season rate
+ * and the rate of July and August. On a wide screen the photograph of the row under the pointer (or the
  * keyboard) stands beside the list; on a phone each row carries its own.
  * The dinar/euro switch rolls every price like an odometer (NumberTicker).
  */
@@ -125,6 +133,9 @@ export default function ApartmentBoard() {
                         {!(euroFirst && currency === "eur") && <span>{unit}</span>}
                       </span>
                       <span className="board__small">{b.perNight}</span>
+                      <span className="board__small board__summer">
+                        {fill(b.summer, { price: summerRate(tierForType(apartment.type), currency, language) })}
+                      </span>
                     </span>
                   </Link>
                 </li>

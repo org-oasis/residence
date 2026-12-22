@@ -8,10 +8,9 @@ import {
   buildBlogSchema,
   buildBreadcrumbList,
   buildLodgingBusiness,
-  buildOrganization,
   buildWebSite,
 } from "../src/lib/jsonld.ts";
-import { buildMeta, SITE_URL } from "../src/lib/seo.ts";
+import { buildMeta, photoShareImage, SITE_URL } from "../src/lib/seo.ts";
 
 /** Raw i18n keys such as "apartment3_name" must never reach the markup. */
 const RAW_KEY = /apartment[0-9]+_(name|description)/;
@@ -20,7 +19,6 @@ const apartment = allApartments[0];
 
 const sampleSchemas = () => ({
   WebSite: buildWebSite(),
-  Organization: buildOrganization(),
   LodgingBusiness: buildLodgingBusiness(),
   BreadcrumbList: buildBreadcrumbList([
     { name: "Accueil", url: "/fr" },
@@ -36,7 +34,7 @@ const sampleSchemas = () => ({
     url: `${SITE_URL}/fr/blog/plage-stora/`,
     headline: "Plage de Stora",
     description: "Guide de la plage de Stora.",
-    image: "/og/og-home.png",
+    image: "/og/og-home.jpg",
     datePublished: "2026-07-01",
     dateModified: "2026-07-02",
     inLanguage: "fr",
@@ -49,7 +47,7 @@ const sampleSchemas = () => ({
         url: `${SITE_URL}/fr/blog/plage-stora/`,
         headline: "Plage de Stora",
         description: "Guide de la plage de Stora.",
-        image: "/og/og-home.png",
+        image: "/og/og-home.jpg",
         datePublished: "2026-07-01",
       },
     ],
@@ -149,7 +147,7 @@ describe("JSON-LD builders", () => {
   });
 
   test("no raw i18n key leaks into the apartment or article schemas", () => {
-    for (const label of ["Apartment", "Article", "Blog", "WebSite", "Organization"]) {
+    for (const label of ["Apartment", "Article", "Blog", "WebSite"]) {
       for (const [path, value] of leaves(schemas[label])) {
         if (typeof value === "string") {
           expect(RAW_KEY.test(value), `${label} ${path} → ${value}`).toBe(false);
@@ -180,6 +178,28 @@ describe("JSON-LD builders", () => {
       expect(offer.lowPrice).toBeGreaterThan(0);
     }
     expect(schema.name).toBe(siteConfig.name);
+  });
+
+  test("one business, under one identifier and its three names", () => {
+    const lodging = schemas.LodgingBusiness;
+    const id = `${SITE_URL}#lodging`;
+    expect(lodging["@id"]).toBe(id);
+    expect(lodging.alternateName).toEqual(["Oasis Residence", "إقامة الواحة"]);
+    expect(schemas.WebSite.alternateName).toEqual(lodging.alternateName);
+    expect(lodging.contactPoint.telephone).toBe(lodging.telephone);
+    for (const reference of [schemas.WebSite.publisher, schemas.Article.author, schemas.Article.publisher, schemas.Blog.publisher]) {
+      expect(reference["@id"]).toBe(id);
+    }
+  });
+
+  test("the markup claims no opening hours and does not count seasons as offers", () => {
+    expect(schemas.LodgingBusiness.openingHoursSpecification).toBeUndefined();
+    expect(JSON.stringify(schemas)).not.toContain("offerCount");
+  });
+
+  test("an apartment is a product only where its price is given with it", () => {
+    for (const offer of schemas.LodgingBusiness.makesOffer) expect(offer.itemOffered["@type"]).toBe("Apartment");
+    expect(schemas.Apartment["@type"]).toContain("Product");
   });
 
   test("localized lodging offers refer to their corresponding canonical detail page", () => {
@@ -245,10 +265,15 @@ describe("buildMeta", () => {
         .map((tag) => [tag.property, tag.content]),
     );
 
-    expect(imageDetails("/og/og-home.png")).toEqual({
+    expect(imageDetails("/og/og-home.jpg")).toEqual({
       "og:image:width": "1200",
       "og:image:height": "630",
-      "og:image:type": "image/png",
+      "og:image:type": "image/jpeg",
+    });
+    expect(imageDetails(photoShareImage("/assets/COMMON/00-background.avif"))).toEqual({
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg",
     });
     expect(imageDetails("/og/apartment-studio-deluxe-1.jpg")).toEqual({
       "og:image:width": "1200",
@@ -257,6 +282,18 @@ describe("buildMeta", () => {
     });
     expect(imageDetails("/assets/1-STUDIO/01.avif")).toEqual({});
     expect(imageDetails("https://cdn.example.com/photo.png")).toEqual({});
+  });
+
+  test("a photo's preview card has a stable address of its own", () => {
+    expect(photoShareImage("/assets/COMMON/00-background.avif")).toBe("/og/photo-common-00-background.jpg");
+    expect(photoShareImage("/assets/7-F3/01.avif")).toBe("/og/photo-7-f3-01.jpg");
+  });
+
+  test("the preview image is described by its own words when it has some", () => {
+    const base = { lang: "fr", pathname: "", title: "Titre", description: "D" };
+    const altOf = (tags) => findTag(tags, (t) => t.property === "og:image:alt").content;
+    expect(altOf(buildMeta(base))).toBe("Titre");
+    expect(altOf(buildMeta({ ...base, imageAlt: "La plage au lever du jour" }))).toBe("La plage au lever du jour");
   });
 
   test("noindex flips the robots directive", () => {
@@ -279,7 +316,7 @@ describe("buildMeta", () => {
       pathname: "/apartments",
       title: "T",
       description: "D",
-      jsonLd: [buildWebSite(), buildOrganization()],
+      jsonLd: [buildWebSite(), buildLodgingBusiness()],
     });
     const scripts = allTags(tags, (t) => "script:ld+json" in t);
     expect(scripts).toHaveLength(2);
@@ -294,7 +331,7 @@ describe("buildMeta", () => {
       pathname: "/apartments",
       title: "Nos appartements",
       description: "Sept logements en bord de mer.",
-      jsonLd: [buildWebSite(), buildOrganization()],
+      jsonLd: [buildWebSite(), buildLodgingBusiness()],
     });
     for (const [path, value] of leaves(tags)) {
       if (typeof value === "string") {

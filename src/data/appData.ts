@@ -42,6 +42,7 @@ export const allApartments: ApartmentProps[] = [
     type: "Studio",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/rooms/1210309363040804447",
+    airbnbRating: { rating: 4.72, count: 36 },
     contactPhone: "213561472990",
     slug: "studio-deluxe-1"
   },
@@ -64,6 +65,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/rooms/1403490902913383980",
+    airbnbRating: { rating: 4.69, count: 29 },
     contactPhone: "213561472990",
     slug: "f2-classique-2"
   },
@@ -88,6 +90,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2-jacuzzi",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine", "Jacuzzi", "Sauna"],
     airbnbLink: "https://www.airbnb.fr/rooms/1406477130010047362",
+    airbnbRating: { rating: 4.85, count: 34 },
     contactPhone: "213561472990",
     slug: "f2-jacuzzi-3"
   },
@@ -112,6 +115,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-4-f2-moderne",
+    airbnbRating: { rating: 4.63, count: 24 },
     contactPhone: "213561472990",
     slug: "f2-moderne-4"
   },
@@ -137,6 +141,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-5-f2-moderne",
+    airbnbRating: { rating: 4.81, count: 32 },
     contactPhone: "213561472990",
     slug: "f2-moderne-5"
   },
@@ -161,6 +166,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-6-f2-moderne",
+    airbnbRating: { rating: 4.62, count: 13 },
     contactPhone: "213561472990",
     slug: "f2-deluxe-6"
   },
@@ -187,6 +193,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F3",
     features: ["Wi-Fi", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine", "TV", "Microwave", "Terrace", "Dishwasher", "Electric Shutters", "Private Balcony"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-7-f3-terrasse-privee",
+    airbnbRating: { rating: 5, count: 11 },
     contactPhone: "213561472990",
     slug: "f3-terrasse-7"
   },
@@ -295,7 +302,7 @@ export const testimonials: Testimonial[] = [
   {
     id: 2,
     name: 'Ranya',
-    location: 'Monaco, France',
+    location: 'Monaco',
     avatar: '/assets/logo.avif',
     originalContent: 'Le logement était impeccable, très propre et conforme à la description ainsi qu\'aux photos. On s\'y sent tout de suite bien. L\'hôtel est très agréable, bien situé et parfaitement entretenu. Merci pour ce super séjour !',
     translatedContent: 'The accommodation was impeccable, very clean and in line with the description and photos. You feel at home right away. The hotel is very pleasant, well located and perfectly maintained. Thank you for this great stay!',
@@ -326,12 +333,9 @@ export const contactInfo = {
     primary: "+213 5 61 47 29 90",
   },
   social: {
-    facebook: "https://www.facebook.com/profile.php?id=61578022628802",
+    facebook: "https://www.facebook.com/residence.oasis.21/",
     whatsapp: "https://wa.me/213561472990",
     telegram: "https://t.me/residence_oasis"
-  },
-  hours: {
-    reception: "24h",
   },
   geo: {
     latitude: 36.8941843,
@@ -365,7 +369,7 @@ export const googleMapsUrl = "https://maps.app.goo.gl/yzCbNecz2QeQAXCC6";
  * dashboard; the public listing page does not show it.
  */
 export const googleReviews: { rating: number; count: number | null; url: string } = {
-  rating: 4.8,
+  rating: 4.7,
   count: null,
   url: googleMapsUrl,
 };
@@ -373,7 +377,7 @@ export const googleReviews: { rating: number; count: number | null; url: string 
 // Site configuration
 export const siteConfig = {
   name: "Résidence Oasis",
-  description: "Modern equipped apartments near the beaches, offering the perfect blend of comfort and elegance for dream vacations.",
+  description: "Seven furnished apartments in Filfila, Skikda, 700 m from the beach.",
   logo: "/assets/logo.avif",
   logoOnly: "/assets/logo-only.avif",
   heroImage: "/assets/COMMON/00-background.avif",

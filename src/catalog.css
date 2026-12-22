@@ -58,6 +58,7 @@
 .catalog-card__price > p { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 0.5rem; }
 .catalog-card__price strong { color: var(--color-palm); font-size: 1.35rem; font-variant-numeric: tabular-nums; }
 .catalog-card__price span { color: hsl(var(--muted-foreground)); font-size: 0.875rem; }
+.catalog-card__summer,
 .catalog-card__approx { color: hsl(var(--muted-foreground)); font-size: 0.875rem; }
 .catalog-card__availability { min-height: 2.75rem; width: 100%; color: var(--color-palm); border-color: var(--color-palm); }
 .catalog-rates { border-block: 1px solid hsl(var(--border)); font-size: 0.875rem; }
@@ -71,6 +72,10 @@
 .catalog-contacts a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: var(--color-palm); }
 .catalog-contacts a:hover { background: hsl(var(--muted)); }
 .catalog-contacts svg { width: 1.2rem; height: 1.2rem; }
+/* WhatsApp is how guests book: it says so in words, on its own line. */
+.catalog-contacts__main { flex: 1 1 100%; }
+.catalog-contacts .catalog-contacts__main a { display: flex; align-items: center; justify-content: center; gap: 0.5rem; width: 100%; border-radius: 999px; background: var(--color-palm); color: var(--color-shell); font-weight: 600; }
+.catalog-contacts .catalog-contacts__main a:hover { background: color-mix(in oklab, var(--color-palm) 88%, white); }
 .catalog-empty { display: grid; justify-items: center; gap: 0.65rem; text-align: center; border: 1px solid hsl(var(--border)); padding: 2rem 1rem; border-radius: 1rem; }
 .catalog-empty h3 { font: 600 1.4rem / 1.3 var(--font-display); text-wrap: balance; }
 .catalog-empty p { color: hsl(var(--muted-foreground)); }

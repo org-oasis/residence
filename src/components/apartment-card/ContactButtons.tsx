@@ -16,18 +16,22 @@ export default function ContactButtons({
   contactPhone,
 }: Props) {
   const { t } = useLanguage();
-  const prefix = t.contact.messagePrefix;
-  const subject = { name: apartmentName, id: apartmentId, phone: contactPhone };
+  const topic = { apartment: { name: apartmentName, id: apartmentId, phone: contactPhone } };
 
   const links = [
-    { href: whatsappHref(prefix, subject), Icon: Whatsapp, label: "WhatsApp" },
-    { href: telegramHref(prefix, subject), Icon: Telegram, label: "Telegram" },
+    { href: telegramHref(t.contact.message, topic), Icon: Telegram, label: "Telegram" },
     { href: phoneHref(contactPhone), Icon: Phone, label: t.contact.phone },
   ];
   const channels = airbnbLink ? [...links, { href: airbnbLink, Icon: Airbnb, label: t.apartments.bookOnAirbnb }] : links;
 
   return (
     <ul className="catalog-contacts">
+      <li className="catalog-contacts__main">
+        <a href={whatsappHref(t.contact.message, topic)} target="_blank" rel="noopener noreferrer">
+          <Whatsapp aria-hidden="true" />
+          {t.kit.bar.bookOn}
+        </a>
+      </li>
       {channels.map(({ href, Icon, label }) => (
         <li key={href}>
           <a

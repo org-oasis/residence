@@ -41,7 +41,6 @@ export const meta: MetaFunction = ({ params }) => {
     pathname: `/legal/${slug}`,
     title: seo.title,
     description: seo.description,
-    image: "/og/og-home.png",
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },

@@ -79,11 +79,21 @@ describe("apartment snippets", () => {
         expect(description.length).toBeGreaterThanOrEqual(70);
         expect(description.length).toBeLessThanOrEqual(160);
         expect(title.length).toBeLessThanOrEqual(TITLE_BUDGET);
-        expect(seen.has(description)).toBe(false);
-        seen.add(description);
+        expect(title).toMatch(/Skikda|سكيكدة/u);
+        expect(title).toContain(dictFor(lang).seo.brandSuffix);
+        for (const text of [title, description]) {
+          expect(seen.has(text)).toBe(false);
+          seen.add(text);
+        }
       }
     });
   }
+
+  test("a title says what people type: the kind of flat, to rent, in Skikda", () => {
+    const titleOf = (slug: string) => read(apartmentMeta({ params: { lang: "fr", slug } } as never)).title;
+    expect(titleOf("f2-moderne-4")).toBe("F2 à louer à Skikda, 2e étage, 33 m² (N°4) | Résidence Oasis");
+    expect(titleOf("f2-jacuzzi-3")).toBe("F2 avec jacuzzi et sauna à Skikda, 4 personnes | Résidence Oasis");
+  });
 
   test("the description states the apartment's real capacity", () => {
     const f3 = allApartments.find((apartment) => apartment.slug === "f3-terrasse-7");

@@ -229,6 +229,7 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 .board__price { grid-area: price; display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.35rem; }
 .board__amount { display: inline-flex; align-items: baseline; gap: 0.3rem; font-family: var(--font-display); font-size: 1.4rem; color: hsl(var(--foreground)); }
 .board__small { font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
+.board__summer { flex-basis: 100%; }
 .board__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
 .board__note { font-size: 0.875rem; color: hsl(var(--muted-foreground)); min-height: 1.4em; }
 

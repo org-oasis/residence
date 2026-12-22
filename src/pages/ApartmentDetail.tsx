@@ -33,8 +33,9 @@ import { nearestBeaches } from "@/data/beaches";
 import { formatKm } from "@/components/beaches/km";
 import { loadGuides } from "@/lib/blog.server";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
-import { nameOf, thumbOf } from "@/components/kit/apartment";
+import { labelOf, nameOf, numberOf, thumbOf } from "@/components/kit/apartment";
 import BookingCta from "@/components/kit/BookingCta";
+import SendDates from "@/components/kit/SendDates";
 import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
@@ -42,7 +43,7 @@ import { getFeatureIcon } from "@/lib/iconUtils";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, getApartmentBySlug, googleReviews } from "@/data/appData";
 import { useGoogleRating } from "@/lib/google-place";
-import { currentSeasonKey, eurFrom, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
+import { currentSeasonKey, eurFrom, peakRateDzd, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
 import { apartmentShareImage, buildMeta, fitTitle } from "@/lib/seo";
 import { buildApartmentSchema, buildBreadcrumbList } from "@/lib/jsonld";
@@ -75,25 +76,24 @@ export const meta: MetaFunction = ({ params }) => {
   const name = t.apartmentNames[apt.name as keyof typeof t.apartmentNames] || apt.name;
   const summary =
     t.apartmentDescriptionsShort[apt.description as keyof typeof t.apartmentDescriptionsShort] || apt.description;
-  const label =
-    t.apartmentNumber[apt.id as keyof typeof t.apartmentNumber] ||
-    `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apt.id}`;
+  const label = labelOf(t, apt);
   // The snippet names what differs between apartments (number, size, floor,
   // price) within ~155 characters; the long text stays on the page itself.
-  const floorLabel = t.floors[String(apt.floor) as keyof typeof t.floors] || String(apt.floor);
-  const description = fill(t.seo.apartmentMeta, {
+  const facts = {
+    id: apt.id,
     label,
     name,
     guests: formatNumber(lang, apt.capacity),
     size: formatNumber(lang, apt.size),
-    floor: floorLabel.replace(/\s*\(.*\)$/, ""),
+    floor: t.floors[String(apt.floor) as keyof typeof t.floors] || String(apt.floor),
     price: `${formatNumber(lang, apt.pricedz)} ${DZD_UNIT[lang]}`,
-  });
+  };
+  const description = fill(t.seo.apartmentMeta, facts);
   const pathname = `/apartments/${apt.slug}`;
   return buildMeta({
     lang,
     pathname,
-    title: fitTitle(`${name} · ${label}`, [t.seo.apartmentDetailSuffix, t.seo.brandSuffix]),
+    title: fitTitle(fill(t.seo.apartmentTitles[tierForType(apt.type)], facts), [t.seo.brandSuffix]),
     description,
     image: apartmentShareImage(apt.slug),
     jsonLd: [
@@ -135,17 +135,16 @@ export default function ApartmentDetail() {
   const longDescription =
     t.apartmentDescriptionsShort[apartment.description as keyof typeof t.apartmentDescriptionsShort] ||
     apartment.description;
-  const label =
-    t.apartmentNumber[apartment.id as keyof typeof t.apartmentNumber] ||
-    `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apartment.id}`;
+  const label = labelOf(t, apartment);
   const tier = tierForType(apartment.type);
   const extra = tier === "f2jacuzzi" || tier === "f3" ? t.kit.compare.extras[tier] : null;
   const unit = DZD_UNIT[language];
   const price = `${formatNumber(language, apartment.pricedz)} ${unit}`;
   const rating = formatNumber(language, googleRating, { minimumFractionDigits: 1 });
   const floor = t.floors[String(apartment.floor) as keyof typeof t.floors] || String(apartment.floor);
-  const subject = { name, id: apartment.id, phone: apartment.contactPhone };
-  const book = whatsappHref(t.contact.messagePrefix, subject);
+  const topic = { apartment: { name, id: apartment.id, phone: apartment.contactPhone } };
+  const book = whatsappHref(t.contact.message, topic);
+  const summerPrice = `${formatNumber(language, peakRateDzd(tier))} ${unit}`;
   const amenities = t.home.amenities.features;
   const steps = [1, 2, 3, 4].map((n) => ({
     n,
@@ -183,6 +182,7 @@ export default function ApartmentDetail() {
                 </h1>
                 <div className="pdp-actions">
                   <BookingCta href={book} price={price} />
+                  <p className="pdp-summer">{fill(t.kit.bar.summer, { price: summerPrice })}</p>
                   <p className="trust">
                     <span>
                       <Shield aria-hidden="true" />
@@ -191,6 +191,10 @@ export default function ApartmentDetail() {
                     <span>
                       <Check aria-hidden="true" />
                       {d.trustArrival}
+                    </span>
+                    <span>
+                      <Check aria-hidden="true" />
+                      {d.trustCancel}
                     </span>
                   </p>
                 </div>
@@ -215,6 +219,17 @@ export default function ApartmentDetail() {
                   </span>
                   <span>{fill(d.rating, { rating })}</span>
                 </a>
+                {apartment.airbnbRating && (
+                  <a className="pdp-rating" href={apartment.airbnbLink} target="_blank" rel="noopener noreferrer">
+                    <Airbnb aria-hidden="true" />
+                    <span>
+                      {fill(d.airbnbRating, {
+                        rating: formatNumber(language, apartment.airbnbRating.rating, { minimumFractionDigits: 1 }),
+                        count: apartment.airbnbRating.count,
+                      })}
+                    </span>
+                  </a>
+                )}
                 <ul className="pdp-facts">
                   <li>
                     <Users aria-hidden="true" />
@@ -242,9 +257,9 @@ export default function ApartmentDetail() {
                             to={loc(`/apartments/${a.slug}`)}
                             className="swatch"
                             aria-current={current ? "page" : undefined}
-                            title={`${aName} · N°${a.id}`}
+                            title={`${aName} ${numberOf(t, a)}`}
                           >
-                            <img src={thumbOf(a.image)} alt={`${aName}, N°${a.id}`} width={40} height={40} loading="lazy" decoding="async" />
+                            <img src={thumbOf(a.image)} alt={`${aName} ${numberOf(t, a)}`} width={40} height={40} loading="lazy" decoding="async" />
                           </Link>
                         </li>
                       );
@@ -379,6 +394,7 @@ export default function ApartmentDetail() {
               {t.apartments.availability}
             </h2>
             <DeferredCalendar key={apartment.id} apartmentId={apartment.id} apartmentName={name} />
+            <SendDates href={book} />
           </div>
         </section>
 
@@ -402,7 +418,7 @@ export default function ApartmentDetail() {
             </ol>
             <div className="mt-12 flex flex-wrap justify-center gap-3">
               <BookingCta href={book} price={price} />
-              <a className="btn btn--glass press" href={telegramHref(t.contact.messagePrefix, subject)} target="_blank" rel="noopener noreferrer">
+              <a className="btn btn--glass press" href={telegramHref(t.contact.message, topic)} target="_blank" rel="noopener noreferrer">
                 <Telegram className="h-5 w-5" aria-hidden="true" />
                 Telegram
               </a>

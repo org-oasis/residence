@@ -4,7 +4,8 @@ import { Star, Whatsapp } from "@/components/icons";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
-import { contactInfo, googleReviews, PRICE_DZD_MIN } from "@/data/appData";
+import { whatsappHref } from "@/components/kit/contact-links";
+import { googleReviews, PRICE_DZD_MIN } from "@/data/appData";
 import { useGoogleRating } from "@/lib/google-place";
 import { DZD_UNIT, formatNumber } from "./format";
 
@@ -48,7 +49,7 @@ export default function HomeHero() {
 
         <div className="hero__actions">
           <a
-            href={contactInfo.social.whatsapp}
+            href={whatsappHref(t.contact.message)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn--sun press"

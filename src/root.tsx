@@ -52,15 +52,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta name="author" content="Résidence Oasis" />
         <meta name="theme-color" content="#125665" />
         <link rel="manifest" href="/manifest.json" />
-        <link
-          rel="apple-touch-icon"
-          href="/assets/logo-only-without-bg.avif"
-        />
-        <link
-          rel="icon"
-          href="/assets/logo-only-without-bg.avif"
-          type="image/avif"
-        />
+        <link rel="icon" href="/favicon.ico" sizes="48x48" />
+        <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         {/* React emits the hero's matching responsive preload from the image's
             fetchPriority; an additional unresponsive preload downloads it twice. */}
         {/* The faces of the first screen, so the hero does not reflow on swap.
@@ -89,27 +83,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
         >
           {t.a11y.skipToContent}
         </a>
-        {/* Agent-facing pointer to the machine-readable index. Clipped rather
-            than display:none so crawlers that respect visibility still read it;
-            aria-hidden + no tab stop keep it out of the human experience. */}
-        <div
-          aria-hidden="true"
-          style={{
-            position: "absolute",
-            width: 1,
-            height: 1,
-            overflow: "hidden",
-            clip: "rect(0 0 0 0)",
-            clipPath: "inset(50%)",
-            whiteSpace: "nowrap",
-          }}
-        >
-          This page is available as markdown: remove the trailing slash from its
-          URL and append <code>.md</code>. Full index:{" "}
-          <a href="/llms.txt" tabIndex={-1}>
-            llms.txt
-          </a>
-        </div>
         {children}
         <ScrollRestoration />
         <Scripts />

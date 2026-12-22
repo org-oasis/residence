@@ -24,7 +24,7 @@ src/lib/blog-content/
 public/llms.txt
 public/sitemap.xml
 public/robots.txt
-public/og/apartment-*.jpg
+public/og/
 
 # ============================================================
 # Environment & secrets (NEVER commit)

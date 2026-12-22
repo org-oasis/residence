@@ -1,15 +1,16 @@
 import type { MetaDescriptor } from "react-router";
-import { TOP_MENU_PAGES } from "@/data/navigation";
 import { LOCALES, ogLocaleFor, type Lang } from "@/lib/i18n";
 import { SITE_URL } from "./site-url";
 
 export { SITE_URL } from "./site-url";
-const DEFAULT_OG = "/og/og-home.png";
+/** The preview cards of the site: a photograph with the logo (scripts/generate-og.mjs). */
+export const HOME_CARD = "/og/og-home.jpg";
+export const APARTMENTS_CARD = "/og/og-apartments.jpg";
 export const SHARE_CARD_WIDTH = 1200;
 export const SHARE_CARD_HEIGHT = 630;
 
-const menuShareCards = new Set(TOP_MENU_PAGES.map(({ slug }) => `/og/og-${slug}.png`));
-const apartmentShareCard = /^\/og\/apartment-[a-z\d-]+\.jpg$/;
+/** Every card in /og/ is made at one size, so its dimensions can be declared. */
+const SHARE_CARD = /^\/og\/[a-z\d-]+\.jpg$/;
 
 /** Longest title Google usually shows whole (about 580 px of Latin text). */
 export const TITLE_BUDGET = 65;
@@ -44,13 +45,18 @@ export function apartmentShareImage(slug: string): string {
   return `/og/apartment-${slug}.jpg`;
 }
 
+/** The preview card cut from a site photograph: "/assets/COMMON/05.avif" gives "/og/photo-common-05.jpg". */
+export function photoShareImage(photo: string): string {
+  const name = photo.replace(/^\/assets\//, "").replace(/\.[a-z]+$/, "");
+  return `/og/photo-${name.toLowerCase().replace(/\//g, "-")}.jpg`;
+}
+
 function shareCardTags(image: string): MetaDescriptor[] {
-  const format = menuShareCards.has(image) ? "png" : apartmentShareCard.test(image) ? "jpeg" : null;
-  if (!format) return [];
+  if (!SHARE_CARD.test(image)) return [];
   return [
     { property: "og:image:width", content: String(SHARE_CARD_WIDTH) },
     { property: "og:image:height", content: String(SHARE_CARD_HEIGHT) },
-    { property: "og:image:type", content: `image/${format}` },
+    { property: "og:image:type", content: "image/jpeg" },
   ];
 }
 
@@ -61,6 +67,8 @@ export interface SeoInput {
   title: string;
   description: string;
   image?: string;
+  /** What the image shows; the page title when it has no words of its own. */
+  imageAlt?: string;
   type?: "website" | "article";
   noindex?: boolean;
   jsonLd?: Array<Record<string, unknown>>;
@@ -85,7 +93,8 @@ export function buildMeta({
   pathname,
   title,
   description,
-  image = DEFAULT_OG,
+  image = HOME_CARD,
+  imageAlt = title,
   type = "website",
   noindex = false,
   jsonLd = [],
@@ -108,7 +117,7 @@ export function buildMeta({
     { property: "og:description", content: description },
     { property: "og:image", content: ogImage },
     ...shareCardTags(image),
-    { property: "og:image:alt", content: title },
+    { property: "og:image:alt", content: imageAlt },
     { property: "og:type", content: type },
     { property: "og:url", content: canonical },
     { property: "og:locale", content: ogLocaleFor(lang) },
@@ -117,6 +126,7 @@ export function buildMeta({
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
     { name: "twitter:image", content: ogImage },
+    { name: "twitter:image:alt", content: imageAlt },
   );
 
   for (const altLang of LOCALES) {

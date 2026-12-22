@@ -8,6 +8,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from 
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
   ArrowRight,
+  Building,
   Calendar,
   Expand,
   Info,
@@ -15,11 +16,14 @@ import {
 } from "@/components/icons";
 import OverlayFeatures from "./apartment-card/OverlayFeatures";
 import SeasonalPricing from "./apartment-card/SeasonalPricing";
-import { eurFrom } from "@/data/pricing";
+import { eurFrom, peakRateDzd, tierForType } from "@/data/pricing";
 import ContactButtons from "./apartment-card/ContactButtons";
-import { DZD_UNIT, fill, formatNumber } from "./home/format";
+import { DZD_UNIT, fill, formatEuro, formatNumber } from "./home/format";
+import { labelOf } from "./kit/apartment";
 import ResponsivePhoto from "./kit/ResponsivePhoto";
 import DeferredCalendar from "./calendar/DeferredCalendar";
+import SendDates from "./kit/SendDates";
+import { whatsappHref } from "./kit/contact-links";
 
 export interface ApartmentProps {
   id: string;
@@ -36,6 +40,12 @@ export interface ApartmentProps {
   type: string;
   features: string[];
   airbnbLink?: string;
+  /**
+   * What the Airbnb listing shows, read by hand: change the month in
+   * `kit.detail.airbnbRating` with it. Never put it in the structured data,
+   * these are another site's reviews.
+   */
+  airbnbRating?: { rating: number; count: number };
   contactPhone?: string;
 }
 
@@ -63,9 +73,7 @@ export default function ApartmentCard({
     (f) => !(COMMON_FEATURES as readonly string[]).includes(f),
   );
 
-  const apartmentLabel =
-    t.apartmentNumber[apartment.id as keyof typeof t.apartmentNumber] ||
-    `${t.apartmentNumber.appartement} ${t.apartmentNumber.numero} ${apartment.id}`;
+  const apartmentLabel = labelOf(t, apartment);
 
   return (
     <div className="catalog-card">
@@ -103,6 +111,10 @@ export default function ApartmentCard({
             <Expand aria-hidden="true" />
             {fill(t.landing.board.size, { n: formatNumber(language, apartment.size) })}
           </span>
+          <span>
+            <Building aria-hidden="true" />
+            {t.floors[String(apartment.floor) as keyof typeof t.floors]}
+          </span>
         </div>
 
         {translatedDescription && <p className="catalog-card__description">{translatedDescription}</p>}
@@ -111,12 +123,15 @@ export default function ApartmentCard({
           <p>
             <span>{t.kit.bar.from}</span>
             <strong><bdi>{formatNumber(language, fromRate)} {DZD_UNIT[language]}</bdi></strong>
-            <span>{t.kit.bar.perNight}</span>
+            <span>{t.landing.hero.fromLabel}</span>
+          </p>
+          <p className="catalog-card__summer">
+            {fill(t.kit.bar.summer, { price: `${formatNumber(language, peakRateDzd(tierForType(apartment.type)))} ${DZD_UNIT[language]}` })}
           </p>
           <p className="catalog-card__approx">
-            <bdi>≈ €{formatNumber(language, eurFrom(fromRate))}</bdi>
+            <bdi>≈ {formatEuro(language, eurFrom(fromRate))}</bdi>
             <span aria-hidden="true">·</span>
-            <span>~{formatNumber(language, Math.round(fromRate / apartment.capacity))} {DZD_UNIT[language]} / {t.apartments.perPerson}</span>
+            <span>~{formatNumber(language, Math.round(fromRate / apartment.capacity))} {DZD_UNIT[language]} {t.apartments.perPerson}</span>
           </p>
         </div>
 
@@ -139,6 +154,11 @@ export default function ApartmentCard({
             </DialogHeader>
             <div className="px-2 pb-3 sm:px-4 sm:pb-4">
               <DeferredCalendar apartmentId={apartment.id} apartmentName={apartmentLabel} />
+              <SendDates
+                href={whatsappHref(t.contact.message, {
+                  apartment: { name: translatedName, id: apartment.id, phone: apartment.contactPhone },
+                })}
+              />
             </div>
           </DialogContent>
         </Dialog>

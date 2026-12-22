@@ -4,7 +4,6 @@ import { buildMeta } from "@/lib/seo";
 import { DEFAULT_LANG, isLang, storedLanguage } from "@/lib/i18n";
 import {
   buildLodgingBusiness,
-  buildOrganization,
   buildWebSite,
 } from "@/lib/jsonld";
 import { contactInfo, googleMapsUrl, googleReviews } from "@/data/appData";
@@ -27,16 +26,16 @@ import { HOME_FAQ } from "./root-redirect-faq";
  */
 
 const TITLE =
-  "Résidence Oasis Skikda — Appartements meublés bord de mer Filfila";
+  "Résidence Oasis Skikda | Appartements meublés à Filfila";
 const DESCRIPTION =
-  "Résidence Oasis : 7 appartements meublés (studio, F2, F2 jacuzzi, F3 terrasse) en bord de mer à Filfila, Skikda. Wi-Fi fibre, climatisation, parking. Réservation directe par WhatsApp.";
+  "Résidence Oasis : 7 appartements meublés (studio, F2, F2 jacuzzi, F3 terrasse) à Filfila, Skikda, à 700 m de la plage. Wi-Fi fibre, climatisation, parking. Réservation par WhatsApp.";
 
 export const meta: MetaFunction = () => buildMeta({
   lang: DEFAULT_LANG,
   pathname: "",
   title: TITLE,
   description: DESCRIPTION,
-  jsonLd: [buildWebSite(), buildOrganization(), buildLodgingBusiness()],
+  jsonLd: [buildWebSite(), buildLodgingBusiness()],
 });
 
 const LANG_LINKS = [
@@ -77,8 +76,8 @@ export default function RootRedirect() {
           Résidence Oasis Skikda
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          Appartements meublés en bord de mer à Filfila, Skikda — Algérie.
-          Furnished beachfront apartments. شقق مفروشة على البحر.
+          Sept appartements meublés à Filfila, Skikda, à 700 m de la plage.
+          Furnished apartments, 700 m from the beach. شقق مفروشة على بعد 700 متر من الشاطئ.
         </p>
       </header>
 
@@ -161,22 +160,22 @@ export default function RootRedirect() {
           <p>
             La Résidence Oasis regroupe sept appartements meublés (studio,
             F2, F2 avec jacuzzi privatif, F3 avec terrasse) à Filfila, à 20 km
-            de Skikda et 100 km de Constantine. Wi-Fi fibre 240 Mbps,
-            climatisation neuve, cuisine entièrement équipée, parking de rue.
-            Plage Jeanne d'Arc à 700 m, complexes Rusica Park et Royal Tulip
-            à proximité. Réservation directe par WhatsApp, acompte CCP d'une
+            de Skikda et 90 km de Constantine. Wi-Fi fibre 240 Mbps,
+            climatisation réversible, cuisine équipée, parking de rue gratuit.
+            Plage Jeanne d'Arc à 700 m, Rusica Park à 600 m et Royal Tulip
+            à 1 km. Réservation directe par WhatsApp, acompte CCP d'une
             nuit, solde à l'arrivée en DA ou euros.
           </p>
         </article>
         <article lang="en">
           <h2 className="text-base font-semibold mb-2">About</h2>
           <p>
-            Oasis Residence offers seven furnished apartments (studio, F2, F2
+            Résidence Oasis offers seven furnished apartments (studio, F2, F2
             with private jacuzzi, F3 with terrace) in Filfila, 20 km from
-            Skikda and 100 km from Constantine. 240 Mbps fibre Wi-Fi, new air
-            conditioning, fully equipped kitchen, street parking. Jeanne
-            d'Arc beach 700 m away; Rusica Park and Royal Tulip resorts
-            nearby. Direct booking via WhatsApp, one-night CCP deposit,
+            Skikda and 90 km from Constantine. 240 Mbps fibre Wi-Fi, reversible
+            air conditioning, equipped kitchen, free street parking. Jeanne
+            d'Arc beach 700 m away, Rusica Park 600 m away and the Royal Tulip
+            1 km away. Direct booking via WhatsApp, one-night CCP deposit,
             balance on arrival in DZD or EUR.
           </p>
         </article>
@@ -184,11 +183,11 @@ export default function RootRedirect() {
           <h2 className="text-base font-semibold mb-2">عن الإقامة</h2>
           <p>
             إقامة الواحة سبع شقق مفروشة (ستوديو، F2، F2 مع جاكوزي خاص، F3
-            مع تراس) في فيلفيلا على بعد 20 كم من سكيكدة و100 كم من قسنطينة.
-            واي فاي ألياف بصرية 240 ميغابت، تكييف جديد، مطبخ مجهز بالكامل،
-            موقف سيارات. شاطئ جان دارك على بعد 700 متر، ومجمعا روسيكا بارك
-            ورويال توليب قريبان. الحجز المباشر عبر واتساب، تأمين ليلة واحدة
-            عبر البريد، الباقي عند الوصول.
+            مع تراس) في فلفلة على بعد 20 كم من سكيكدة و90 كم من قسنطينة.
+            واي فاي ألياف بصرية 240 ميغابت، مكيف للتبريد والتدفئة، مطبخ مجهز،
+            موقف سيارات مجاني في الشارع. شاطئ جان دارك على بعد 700 متر، وروسيكا بارك على بعد
+            600 متر، ورويال توليب على بعد 1 كم. الحجز المباشر عبر واتساب،
+            عربون ليلة واحدة عبر CCP، والباقي عند الوصول.
           </p>
         </article>
       </section>
@@ -210,20 +209,19 @@ export default function RootRedirect() {
             DA ou en €.
           </li>
           <li className="border-l-2 border-primary/30 pl-3">
-            <strong>Propriétaire disponible.</strong> Réponse WhatsApp en moins
-            d'une heure en haute saison.
+            <strong>Vous parlez au propriétaire.</strong> Par WhatsApp, Telegram
+            ou téléphone.
           </li>
           <li className="border-l-2 border-primary/30 pl-3">
-            <strong>Wi-Fi fibre 240 Mbps.</strong> Modem dédié par étage —
-            adapté Zoom, Meet, streaming 4K.
+            <strong>Wi-Fi fibre 240 Mbps.</strong> Modem dédié par étage.
           </li>
           <li className="border-l-2 border-primary/30 pl-3">
-            <strong>F2 jacuzzi privatif &amp; sauna.</strong> Offre rare à
-            Skikda, idéale couples ou cure thermale.
+            <strong>F2 jacuzzi privatif &amp; sauna.</strong> Réservés à
+            l'appartement N°3.
           </li>
           <li className="border-l-2 border-primary/30 pl-3">
             <strong>F3 132 m² avec terrasse privée.</strong>
-            {` Jusqu'à ${TIERS.f3.capacity} personnes, parfait pour les familles élargies.`}
+            {` Jusqu'à ${TIERS.f3.capacity} personnes, deux chambres.`}
           </li>
         </ul>
       </section>

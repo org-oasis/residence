@@ -22,6 +22,12 @@ export function formatNumber(lang: Lang, value: number, options?: Intl.NumberFor
   return plainFormatters[lang].format(value);
 }
 
+/** Whole euros as each language writes them. */
+export function formatEuro(lang: Lang, value: number): string {
+  const amount = formatNumber(lang, value);
+  return lang === "en" ? `€${amount}` : `${amount}\u00a0€`;
+}
+
 /** Fills "{n}"-style placeholders in a copy string. */
 export function fill(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (match, key: string) =>

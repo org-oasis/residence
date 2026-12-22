@@ -1,4 +1,4 @@
-import { TIERS, type TierKey } from "@/data/pricing";
+import { peakRateDzd, TIERS, type TierKey } from "@/data/pricing";
 import { contactInfo } from "@/data/appData";
 
 export interface HomeFaqItem {
@@ -31,11 +31,11 @@ export const HOME_FAQ: HomeFaqItem[] = [
   {
     question: "Où se trouve la Résidence Oasis exactement ?",
     answer:
-      "La résidence est située à Filfila, à 20 km à l'est de Skikda et à 100 km de Constantine. Plage Jeanne d'Arc à 700 m, complexes touristiques Rusica Park et Royal Tulip à proximité immédiate.",
+      "La résidence est située à Filfila, à 20 km à l'est de Skikda et à 90 km de Constantine. La plage Larbi Ben M'hidi, anciennement Jeanne d'Arc, est à 700 m, Rusica Park à 600 m et le Royal Tulip à 1 km.",
   },
   {
     question: "Quels types d'appartements proposez-vous à Filfila ?",
-    answer: `Sept appartements meublés : un studio (${TIERS.studio.capacity} pers.), quatre F2 modernes (${TIERS.f2.capacity} pers.), un F2 avec jacuzzi privatif et sauna (${TIERS.f2jacuzzi.capacity} pers.), et un F3 de 132 m² avec terrasse privée (${TIERS.f3.capacity} pers.). Tous équipés cuisine, climatisation neuve, Wi-Fi fibre 240 Mbps.`,
+    answer: `Sept appartements meublés : un studio (${TIERS.studio.capacity} pers.), quatre F2 modernes (${TIERS.f2.capacity} pers.), un F2 avec jacuzzi privatif et sauna (${TIERS.f2jacuzzi.capacity} pers.), et un F3 de 132 m² avec terrasse privée (${TIERS.f3.capacity} pers.). Tous ont une cuisine équipée, la climatisation réversible et le Wi-Fi fibre 240 Mbps.`,
   },
   {
     question: "Comment réserver depuis l'étranger ?",
@@ -43,7 +43,7 @@ export const HOME_FAQ: HomeFaqItem[] = [
   },
   {
     question: "Quels sont les tarifs ?",
-    answer: `Les tarifs démarrent à ${fromRate("studio")} pour le studio et ${fromRate("f2")} pour un F2 moderne. Le F2 avec jacuzzi et sauna démarre à ${fromRate("f2jacuzzi")}, le F3 avec terrasse privée à ${fromRate("f3")}. Ces montants sont les tarifs de base valables hors haute saison ; juillet-août constitue le palier le plus élevé de la grille saisonnière.`,
+    answer: `Les tarifs démarrent à ${fromRate("studio")} pour le studio et ${fromRate("f2")} pour un F2 moderne. Le F2 avec jacuzzi et sauna démarre à ${fromRate("f2jacuzzi")}, le F3 avec terrasse privée à ${fromRate("f3")}. Ces montants valent d'octobre à mai. En juillet et août, la nuit coûte ${dzd(peakRateDzd("studio"))} DA en studio, ${dzd(peakRateDzd("f2"))} DA en F2, ${dzd(peakRateDzd("f2jacuzzi"))} DA en F2 avec jacuzzi et ${dzd(peakRateDzd("f3"))} DA en F3.`,
   },
   {
     question: "Y a-t-il un appartement avec jacuzzi à Skikda ?",
@@ -52,6 +52,6 @@ export const HOME_FAQ: HomeFaqItem[] = [
   {
     question: "Le Wi-Fi est-il rapide pour le télétravail ?",
     answer:
-      "Oui, fibre optique 240 Mbps avec un modem dédié par étage pour répartir la charge. Adapté à Zoom, Google Meet, streaming 4K et appels vidéo simultanés.",
+      "Oui, fibre optique 240 Mbps avec un modem dédié par étage pour répartir la charge. Le débit convient aux appels vidéo et au streaming.",
   },
 ];

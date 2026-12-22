@@ -5,7 +5,7 @@ import type { ComponentType, ReactNode } from "react";
 import { type IconProps, MapPin, Phone, Clock, Whatsapp, Telegram } from "@/components/icons";
 import PageHero from "@/components/kit/PageHero";
 import IconBadge, { type BadgeDeco } from "@/components/kit/IconBadge";
-import { phoneHref, whatsappHref } from "@/components/kit/contact-links";
+import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
 import FaqList from "@/components/kit/FaqList";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { contactInfo, googleMapsUrl } from "@/data/appData";
@@ -34,7 +34,6 @@ export const meta: MetaFunction = ({ params }) => {
     pathname: "/contact",
     title: t.seo.contact.title,
     description: t.seo.contact.description,
-    image: "/og/og-contact.png",
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
@@ -64,7 +63,7 @@ export default function Contact() {
       deco: "rings",
       title: "WhatsApp",
       lines: (
-        <a href={contactInfo.social.whatsapp} target="_blank" rel="noopener noreferrer" className={linkClass} dir="ltr">
+        <a href={whatsappHref(t.contact.message)} target="_blank" rel="noopener noreferrer" className={linkClass} dir="ltr">
           {contactInfo.phone.primary.split("(")[0].trim()}
         </a>
       ),
@@ -86,7 +85,7 @@ export default function Contact() {
       deco: "rays",
       title: "Telegram",
       lines: (
-        <a href={contactInfo.social.telegram} target="_blank" rel="noopener noreferrer" className={linkClass} dir="ltr">
+        <a href={telegramHref(t.contact.message)} target="_blank" rel="noopener noreferrer" className={linkClass} dir="ltr">
           @residence_oasis
         </a>
       ),
@@ -110,11 +109,9 @@ export default function Contact() {
       key: "hours",
       Icon: Clock,
       deco: "dots",
-      title: t.contact.receptionHours,
+      title: t.contact.stayHours,
       lines: (
         <p className="text-muted-foreground">
-          {t.contact.receptionDays}: {contactInfo.hours.reception}
-          <br />
           {t.contact.checkInTime}
           <br />
           {t.contact.checkOutTime}
@@ -134,13 +131,13 @@ export default function Contact() {
           lead={t.contact.subtitle}
           actions={
             <>
-              <a className="btn-split" href={whatsappHref(t.contact.messagePrefix)} target="_blank" rel="noopener noreferrer">
+              <a className="btn-split" href={whatsappHref(t.contact.message)} target="_blank" rel="noopener noreferrer">
                 <span className="btn-split__do">
                   <Whatsapp aria-hidden="true" />
                   WhatsApp
                 </span>
               </a>
-              <a className="btn btn--glass press" href={contactInfo.social.telegram} target="_blank" rel="noopener noreferrer">
+              <a className="btn btn--glass press" href={telegramHref(t.contact.message)} target="_blank" rel="noopener noreferrer">
                 <Telegram className="h-5 w-5" aria-hidden="true" />
                 Telegram
               </a>

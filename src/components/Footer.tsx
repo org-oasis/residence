@@ -2,6 +2,7 @@
 import { useSyncExternalStore } from "react";
 import { Link } from "react-router";
 import { Facebook, MessageCircle, Send, Phone, MapPin } from "@/components/icons";
+import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { contactInfo, googleMapsUrl, siteConfig } from "@/data/appData";
@@ -32,11 +33,11 @@ export default function Footer() {
                 <Facebook size={20} />
                 <span className="sr-only">Facebook</span>
               </a>
-              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.whatsapp} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
+              <a target="_blank" rel="noopener noreferrer" href={whatsappHref(t.contact.message)} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
                 <MessageCircle size={20} />
                 <span className="sr-only">WhatsApp</span>
               </a>
-              <a target="_blank" rel="noopener noreferrer" href={contactInfo.social.telegram} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
+              <a target="_blank" rel="noopener noreferrer" href={telegramHref(t.contact.message)} className="grid size-11 place-items-center text-muted-foreground hover:text-primary transition-colors">
                 <Send size={20} />
                 <span className="sr-only">Telegram</span>
               </a>
@@ -86,7 +87,7 @@ export default function Footer() {
               <li className="flex items-center">
                 <Phone className="w-6 h-6 me-2 text-primary" />
                 <a
-                  href={`tel:${contactInfo.phone.primary.replace(/[^+\d]/g, "")}`}
+                  href={phoneHref()}
                   dir="ltr"
                   className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
                 >
@@ -96,7 +97,7 @@ export default function Footer() {
               <li className="flex items-center">
                 <MessageCircle className="w-6 h-6 me-2 text-primary" />
                 <a
-                  href={contactInfo.social.whatsapp}
+                  href={whatsappHref(t.contact.message)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
@@ -107,7 +108,7 @@ export default function Footer() {
               <li className="flex items-center">
                 <Send className="w-6 h-6 me-2 text-primary" />
                 <a
-                  href={contactInfo.social.telegram}
+                  href={telegramHref(t.contact.message)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"

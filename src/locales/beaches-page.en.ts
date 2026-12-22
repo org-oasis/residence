@@ -17,7 +17,7 @@ export const beachesPageEn: typeof beachesPageFr = {
     title: "The coast, from the residence",
     lead: "West as far as Oued El Hdjar, east as far as Cap de Fer, with Jeanne d’Arc beach, Rusica Park and Marina d’Or close by. Choose a place to find it further down.",
     label: "Beaches and resorts ordered by distance from the residence, west to east",
-    home: "Oasis Residence",
+    home: "Résidence Oasis",
     west: "West",
     east: "East",
     legendPrivate: "Private beach",

@@ -3,7 +3,10 @@ import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import { ArrowLeft } from "@/components/icons";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ArticleClose from "@/components/kit/ArticleClose";
+import GuideRail from "@/components/kit/GuideRail";
 import PageHero from "@/components/kit/PageHero";
+import { fill } from "@/components/home/format";
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
   dictFor,
@@ -12,23 +15,30 @@ import {
   useLocalizedHref,
   type Lang,
 } from "@/lib/i18n";
-import { articleTitle, buildMeta, SITE_URL } from "@/lib/seo";
+import { articleTitle, buildMeta, HOME_CARD, photoShareImage, SITE_URL } from "@/lib/seo";
 import {
   buildArticleSchema,
   buildBreadcrumbList,
 } from "@/lib/jsonld";
-import { loadBlogArticle } from "@/lib/blog.server";
+import { formatArticleDate, loadBlogArticle, relatedGuides } from "@/lib/blog.server";
 import { clusterLabel } from "@/lib/blog-clusters";
 
 /**
- * The loader serializes only the selected article, including its body, for
- * both the prerendered document and client navigation.
+ * The loader serializes only the selected article, including its body, and
+ * the cards of three related guides, for both the prerendered document and
+ * client navigation.
  */
 export async function loader({ params }: LoaderFunctionArgs) {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
   const data = await loadBlogArticle(params.slug ?? "", lang);
   if (!data) throw new Response(null, { status: 404 });
-  return data;
+  const { datePublished, dateModified, slug } = data.article;
+  return {
+    ...data,
+    published: formatArticleDate(datePublished, lang),
+    updated: dateModified > datePublished ? formatArticleDate(dateModified, lang) : null,
+    guides: relatedGuides(lang, slug),
+  };
 }
 
 export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
@@ -47,7 +57,7 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
       url,
       headline: article.title,
       description: article.description,
-      image: article.heroImage || "/og/og-home.png",
+      image: article.heroImage || HOME_CARD,
       datePublished: article.datePublished,
       dateModified: article.dateModified,
       inLanguage: { fr: "fr-FR", en: "en-US", ar: "ar-DZ" }[lang],
@@ -59,7 +69,8 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
     pathname: `/blog/${article.slug}`,
     title: articleTitle(article.title, [t.seo.blogArticleSuffix, t.seo.brandSuffix]),
     description: article.description,
-    image: article.ogImage || "/og/og-home.png",
+    image: article.heroImage ? photoShareImage(article.heroImage) : HOME_CARD,
+    imageAlt: article.heroAlt || article.title,
     type: "article",
     jsonLd,
   });
@@ -68,7 +79,8 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
 export default function BlogArticle() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
-  const { article, bodyHtml } = useLoaderData<typeof loader>();
+  const { article, bodyHtml, published, updated, guides } = useLoaderData<typeof loader>();
+  const words = t.kit.article;
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
@@ -81,8 +93,9 @@ export default function BlogArticle() {
           compact
           chips={[
             clusterLabel(article.cluster, language),
-            `${article.readingMinutes} min ${t.blog.readingTime}`,
-            article.datePublished,
+            fill(t.kit.guides.minutes, { n: article.readingMinutes }),
+            fill(words.published, { date: published }),
+            ...(updated ? [fill(words.updated, { date: updated })] : []),
           ]}
           title={article.title}
           lead={article.description}
@@ -101,6 +114,8 @@ export default function BlogArticle() {
             />
           </article>
         </section>
+        <ArticleClose slug={article.slug} title={article.title} />
+        <GuideRail id="next-guides" title={words.guidesTitle} lead={words.guidesLead} guides={guides} />
       </main>
       <Footer />
     </div>

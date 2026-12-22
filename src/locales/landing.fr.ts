@@ -3,13 +3,13 @@ import type { landingEn } from "./landing.en";
 /**
  * Textes de la page d'accueil (français). Chaque fait vient des données du
  * propriétaire : 700 m et 10 minutes, 240 Mbps, l'acompte d'une nuit par CCP,
- * les 10 % dès 7 nuits, 20 km de Skikda et 100 km de Constantine. Les prix et
+ * les 10 % dès 7 nuits, 20 km de Skikda et 90 km de Constantine. Les prix et
  * la note Google sont lus dans src/data au rendu, jamais écrits ici.
  */
 export const landingFr: typeof landingEn = {
   hero: {
-    titleLines: ["Appartements à Filfila,", "la plage à pied"],
-    lead: "Du studio au F3 avec terrasse, choisissez votre pied-à-terre près de Skikda.",
+    titleLines: ["Location d’appartements", "à Filfila, Skikda"],
+    lead: "Résidence Oasis : sept appartements meublés, du studio au F3 avec terrasse, à dix minutes à pied de la plage.",
     book: "Réserver sur WhatsApp",
     browse: "Voir les appartements",
     beachValue: "700\u00a0m",
@@ -30,6 +30,7 @@ export const landingFr: typeof landingEn = {
     size: "{n}\u00a0m²",
     from: "dès",
     perNight: "la nuit",
+    summer: "{price} en juillet et août",
     currency: "Devise",
     dzd: "Dinars",
     eur: "Euros",
@@ -38,14 +39,14 @@ export const landingFr: typeof landingEn = {
   },
   chapters: {
     title: "Une journée à Filfila",
-    lead: "Du premier bain au dîner sur le front de mer.",
+    lead: "Du premier bain au retour à l’appartement.",
     choose: "Choisir un moment",
     unavailable: "Photo indisponible",
     items: [
       {
         label: "Matin",
         title: "Le premier bain",
-        text: "La plage de Jeanne d’Arc est à dix minutes à pied. Laissez la voiture au parking et filez vers la mer.",
+        text: "La plage de Jeanne d’Arc est à dix minutes à pied. Pas besoin de la voiture pour aller se baigner.",
         alt: "La plage de Jeanne d’Arc vue du ciel, l’eau turquoise et les rangées de parasols",
       },
       {
@@ -56,8 +57,8 @@ export const landingFr: typeof landingEn = {
       },
       {
         label: "Soir",
-        title: "Un dîner devant la baie",
-        text: "Regardez le soleil descendre sur la baie, puis installez-vous à la terrasse d’un restaurant du front de mer.",
+        title: "Le coucher du soleil",
+        text: "Regardez le soleil descendre, puis dînez dans un restaurant des environs ou dans votre cuisine.",
         alt: "La plage au coucher du soleil, les parasols face à une mer calme",
       },
       {
@@ -69,7 +70,7 @@ export const landingFr: typeof landingEn = {
     ],
   },
   amenities: {
-    title: "Ce que chaque séjour comprend",
+    title: "Dans l’appartement et à côté",
   },
   reviews: {
     title: "Nos clients en parlent",
@@ -80,7 +81,7 @@ export const landingFr: typeof landingEn = {
   },
   where: {
     title: "Filfila, entre Skikda et la mer",
-    lead: "Un quartier résidentiel calme et sûr, au bord de la Méditerranée.",
+    lead: "Un quartier résidentiel calme, à 700\u00a0m de la plage et à 20\u00a0km du centre de Skikda.",
     arrival: "Arrivée dès 14\u00a0h",
     departure: "Départ avant midi",
     address: "Adresse",

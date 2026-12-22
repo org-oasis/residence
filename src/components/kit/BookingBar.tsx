@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useLocation } from "react-router";
+import { Link, useLocation, useMatches } from "react-router";
 import { ChevronLeft, ChevronRight, Shield, Star } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
@@ -19,6 +19,7 @@ const DETAIL_PATH = /\/apartments\/([^/]+)\/?$/;
  * page school: on an apartment page it steps to the neighbouring apartments
  * and books that one; elsewhere it shows the Google rating, and the button
  * carries the lowest nightly rate. The middle keeps the deposit terms visible.
+ * On a phone, where the button has no room for it, the rate replaces the rating.
  * It replaces the floating WhatsApp button, and is inert while
  * it waits below the screen.
  */
@@ -43,10 +44,11 @@ export default function BookingBar() {
   const price = apartment?.pricedz ?? PRICE_DZD_MIN;
   const priceText = `${formatNumber(language, price)} ${DZD_UNIT[language]}`;
   const name = apartment ? nameOf(t, apartment) : undefined;
-  const href = whatsappHref(
-    t.contact.messagePrefix,
-    apartment && name ? { name, id: apartment.id, phone: apartment.contactPhone } : undefined,
-  );
+  const article = useArticleTitle();
+  const href = whatsappHref(t.contact.message, {
+    apartment: apartment && name ? { name, id: apartment.id, phone: apartment.contactPhone } : undefined,
+    article,
+  });
 
   return (
     <aside className="bbar" aria-label={t.kit.bar.label} data-shown={shown ? "" : undefined} inert={!shown}>
@@ -60,6 +62,8 @@ export default function BookingBar() {
               <Star className="bbar__star" aria-hidden="true" />
               {fill(t.kit.detail.rating, { rating: formatNumber(language, googleRating, { minimumFractionDigits: 1 }) })}
             </strong>
+            {/* On a phone the button loses its price: the rate stands here instead of the rating. */}
+            <span className="bbar__rate">{fill(t.kit.bar.offSeason, { price: priceText })}</span>
           </p>
         )}
 
@@ -72,6 +76,15 @@ export default function BookingBar() {
       </div>
     </aside>
   );
+}
+
+/** The title of the blog article on screen: the message then says which one brought the guest. */
+function useArticleTitle(): string | undefined {
+  for (const { loaderData } of useMatches()) {
+    const title = (loaderData as { article?: { title?: unknown } } | undefined)?.article?.title;
+    if (typeof title === "string") return title;
+  }
+  return undefined;
 }
 
 interface StepperProps {

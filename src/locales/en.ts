@@ -9,54 +9,60 @@ export const en = {
   beaches: beachesEn,
   seo: {
     home: {
-      title: "Apartments in Filfila, Skikda, by the Sea | Résidence Oasis",
-      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 700 m from the beach. Fibre Wi-Fi, AC, parking. Book on WhatsApp from €${PRICE_EUR_MIN} a night.`
+      title: "Skikda apartments to rent, 700 m from the beach | Résidence Oasis",
+      description: `Résidence Oasis: studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 700 m from the beach. Fibre Wi-Fi, AC, parking. From €${PRICE_EUR_MIN} a night off season.`
     },
     apartments: {
-      title: "Beachfront Furnished Apartments & Studios | Oasis Residence",
-      description: `Browse our modern studios, F2 and F3 in Skikda. Filter by type, floor and price. From €${PRICE_EUR_MIN} per night.`
+      title: "Apartments to rent in Skikda: studio, F2, F3 | Résidence Oasis",
+      description: `Seven furnished apartments to rent by the night in Filfila, Skikda, 700 m from the beach: studio, F2, F2 with jacuzzi, F3 with terrace. From €${PRICE_EUR_MIN} off season.`
     },
     gallery: {
-      title: "Residence and Apartment Photo Gallery | Oasis Residence",
-      description: "Explore Oasis Residence in pictures: furnished apartments, terrace, jacuzzi and the nearby beaches in Skikda."
+      title: "Residence and Apartment Photo Gallery | Résidence Oasis",
+      description: "Résidence Oasis in pictures: the seven furnished apartments, the terrace, the jacuzzi and the beaches of Filfila, near Skikda."
     },
     contact: {
-      title: "Contact, Directions and FAQ | Oasis Residence Skikda",
-      description: "Phone, WhatsApp, Telegram, address and map. 24/7 reception. FAQ on check-in, parking, transfers."
+      title: "Contact, Directions and FAQ | Résidence Oasis Skikda",
+      description: "Phone, WhatsApp, Telegram, address and map in Filfila, Skikda. Arrival and departure times, parking, restaurants, extra guests."
     },
     notFound: {
-      title: "Page not found | Oasis Residence",
+      title: "Page not found | Résidence Oasis",
       description: "The page you requested does not exist. Return to the home page to explore our accommodations."
     },
     attractions: {
-      title: "Beaches and attractions near Filfila | Oasis Residence",
+      title: "Beaches and attractions near Filfila | Résidence Oasis",
       description: "Jeanne d’Arc beach a 700 m walk away, Rusica Park and its water park, Marina d’Or and the Royal Tulip hotel, and 12 more private and wild beaches near Filfila."
     },
     reglement: {
-      title: "House Rules | Oasis Residence Skikda",
-      description: "House rules at Oasis Residence: check-in times, smoking, pets, quiet hours, events, required documents and shared-space conduct."
+      title: "House Rules | Résidence Oasis Skikda",
+      description: "House rules at Résidence Oasis: check-in times, smoking, pets, quiet hours, events, required documents and shared-space conduct."
     },
     blog: {
       name: "Skikda travel blog: guides, beaches and tips",
-      title: "Skikda travel blog: guides, beaches and tips | Oasis Residence",
-      description: "Practical advice for planning your stay in Skikda: where to stay, what to do, beaches, transport, food and beachfront tips."
+      title: "Skikda travel blog: guides, beaches and tips | Résidence Oasis",
+      description: "Practical advice for planning your stay in Skikda: where to stay, what to do, beaches, transport, food and local tips."
     },
-    apartmentDetailSuffix: "| Oasis Residence Skikda",
-    blogArticleSuffix: "| Oasis Residence Blog",
-    brandSuffix: "| Oasis Residence",
-    apartmentMeta: "{label} · {name} in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, 700 m from the beach. From {price} a night, book direct.",
+    blogArticleSuffix: "| Résidence Oasis Blog",
+    brandSuffix: "| Résidence Oasis",
+    apartmentMeta: "{label} · {name}, to rent by the night in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, 700 m from the beach. From {price} off season.",
+    /** Search titles by kind of apartment: the words people type, then what tells it apart. */
+    apartmentTitles: {
+      studio: "Studio to rent in Skikda, sleeps {guests} (N°{id})",
+      f2: "F2 to rent in Skikda, {floor}, {size} m² (N°{id})",
+      f2jacuzzi: "F2 with jacuzzi and sauna in Skikda, sleeps {guests}",
+      f3: "F3 with terrace in Skikda, sleeps {guests}",
+    },
     legal: {
       mentionsLegales: {
-        title: "Legal Notice | Oasis Residence Skikda",
-        description: "Legal notice for Oasis Residence: site publisher, hosting, intellectual property and contact details."
+        title: "Legal Notice | Résidence Oasis Skikda",
+        description: "Legal notice for Résidence Oasis: site publisher, hosting, intellectual property and contact details."
       },
       confidentialite: {
-        title: "Privacy Policy | Oasis Residence Skikda",
-        description: "How Oasis Residence collects, uses and protects your personal data when you book via WhatsApp or Telegram."
+        title: "Privacy Policy | Résidence Oasis Skikda",
+        description: "How Résidence Oasis collects, uses and protects your personal data when you book via WhatsApp or Telegram."
       },
       conditions: {
-        title: "Terms and Conditions | Oasis Residence Skikda",
-        description: "Booking terms, CCP deposit, cancellation, check-in/check-out and stay rules at Oasis Residence in Filfila, Skikda."
+        title: "Terms and Conditions | Résidence Oasis Skikda",
+        description: "Booking terms, CCP deposit, cancellation, check-in/check-out and stay rules at Résidence Oasis in Filfila, Skikda."
       }
     }
   },
@@ -75,8 +81,8 @@ export const en = {
   },
   reglement: {
     title: "House Rules",
-    subtitle: "Living guidelines for a pleasant stay at Oasis Residence",
-    intro: "These house rules apply to all travellers staying in Oasis Residence apartments. They aim to guarantee comfort, safety and quietness for everyone. Reading and acceptance are implicit at the time of booking.",
+    subtitle: "Living guidelines for a pleasant stay at Résidence Oasis",
+    intro: "These house rules apply to all travellers staying in Résidence Oasis apartments. They aim to guarantee comfort, safety and quietness for everyone. Reading and acceptance are implicit at the time of booking.",
     acknowledgement: "Failure to respect these rules may lead to immediate eviction without refund. In case of doubt or specific request, contact us via WhatsApp, Telegram or phone.",
     sections: {
       checkInOut: {
@@ -114,21 +120,13 @@ export const en = {
     }
   },
   blog: {
-    title: "Oasis Residence Blog",
+    title: "Résidence Oasis Blog",
     subtitle: "Practical guides for your stay in Skikda",
-    empty: "First articles coming soon.",
-    readingTime: "read"
+    empty: "First articles coming soon."
   },
   apartmentNumber: {
-    numero: "N°",
-    appartement: "Apartment",
-    "1": "Apartment N°1",
-    "2": "Apartment N°2",
-    "3": "Apartment N°3",
-    "4": "Apartment N°4",
-    "5": "Apartment N°5",
-    "6": "Apartment N°6",
-    "7": "Apartment N°7"
+    label: "Apartment N°{id}",
+    number: "N°{id}"
   },
   hero: {
     features: {
@@ -137,7 +135,7 @@ export const en = {
     },
   },
   footer: {
-    description: "Modern equipped apartments near the beaches, offering the perfect blend of comfort and elegance for dream vacations.",
+    description: "Seven furnished apartments in Filfila, 700 m from the beach.",
     quickLinks: "Quick Links",
     contact: "Contact",
     allRights: "All rights reserved."
@@ -151,16 +149,16 @@ export const en = {
     amenities: {
       features: {
         beachfront: {
-          title: "Location Near the Sea",
-          description: "Quick access to pristine beaches with crystal clear waters just a ten-minute walk or 2 minutes by car"
+          title: "The beach on foot",
+          description: "Larbi Ben M'hidi beach, formerly Jeanne d'Arc, is 700 m away, about 10 minutes on foot."
         },
         pools: {
-          title: "Water Parks",
-          description: "Relax by the pools with stunning sea views at nearby tourist complexes (Rusica Park and Marina d'Or)"
+          title: "A water park next door",
+          description: "The residence has no pool. Rusica Park and its water park are 600 m away on foot; entry is not included."
         },
         restaurant: {
-          title: "Beachfront Restaurants",
-          description: "Savor local and international cuisine with stunning sea views, these establishments offer seafood specialties"
+          title: "Cook or go out",
+          description: "The residence has no restaurant. Each apartment has its own kitchen, and there are restaurants in the area."
         },
         wifi: {
           title: "Very High-Speed Wi-Fi",
@@ -172,13 +170,13 @@ export const en = {
         },
         ac: {
           title: "Air Conditioning & Heating",
-          description: "Modern and efficient air conditioning, ensuring coolness during summer days and warmth in cooler periods."
+          description: "The air conditioning is reversible: it cools in summer and heats in winter."
         }
       }
     }
   },
   apartments: {
-    title: "Our apartments",
+    title: "Apartments to rent in Filfila, Skikda",
     seasonalPricing: "Seasonal Pricing",
     weeklyDiscount: "−10% from 7 nights",
     seasons: {
@@ -237,7 +235,7 @@ export const en = {
       q2: "Is there a security hold?",
       a2: "No security hold. No card blocking. You pay only what is agreed.",
       q3: "How far is the beach?",
-      a3: "Jeanne D'Arc beach is about a 10-minute walk or a 2-minute drive away.",
+      a3: "Larbi Ben M'hidi beach, formerly Jeanne d'Arc, is 700 m away, about 10 minutes on foot.",
       q4: "Is the Wi-Fi fast?",
       a4: "Yes, 240 Mbps fibre with a dedicated modem per floor for better signal distribution and stable speed in every apartment. Ideal for Zoom, streaming and remote work.",
       q5: "Do you accept families with children?",
@@ -252,7 +250,8 @@ export const en = {
   },
   gallery: {
     title: "Photo Gallery",
-    subtitle: "Explore our seaside residence through captivating images",
+    subtitle: "The seven apartments in photos, and the beach 700 m away",
+    place: "Filfila, Skikda",
     filters: {
       all: "All",
       apartments: "Apartments",
@@ -274,16 +273,23 @@ export const en = {
   },
   contact: {
     title: "Contact Us",
-    subtitle: "We're here to make your stay unforgettable",
+    subtitle: "Send us your dates and the number of people.",
     address: "Address",
     phone: "Phone",
-    receptionHours: "Reception Hours",
-    receptionDays: "Monday - Sunday",
+    stayHours: "Arrival and departure",
     checkInTime: "Check-in: After 2:00 PM",
     checkOutTime: "Check-out: Before 12:00 PM (noon)",
     faq: "Frequently Asked Questions",
-    faqSubtitle: "Find quick answers to commonly asked questions about our accommodations and services.",
-    messagePrefix: "Salem alaykoum / Hello, I'm interested in the apartment",
+    faqSubtitle: "Answers to the questions guests ask most.",
+    /** The first WhatsApp or Telegram message, with blanks for what a price needs. */
+    message: {
+      opening: "Salem alaykoum, hello.\nI would like to know the price and availability at Résidence Oasis.",
+      apartment: "Apartment: {name}, N°{id}",
+      article: "Article read: {title}",
+      arrival: "Arrival:",
+      departure: "Departure:",
+      guests: "Number of people:",
+    },
     questions: {
       checkInOut: {
         question: "What are your check-in and check-out times?",
@@ -291,7 +297,7 @@ export const en = {
       },
       parking: {
         question: "Is parking available at the property?",
-        answer: "Free street parking right in front of the residence. It is simple kerbside parking, no guard and no fence. No issue has been reported in recent years."
+        answer: "Free street parking right in front of the residence. It is simple kerbside parking, no guard and no fence."
       },
       pets: {
         question: "Are pets allowed in the apartments?",
@@ -299,7 +305,7 @@ export const en = {
       },
       restaurant: {
         question: "Is there a restaurant available at the property?",
-        answer: "The property does not have a restaurant, but you will find several restaurants and cafes nearby, accessible by car in just a few minutes."
+        answer: "The residence has no restaurant. Each apartment has its own kitchen, and there are restaurants in the area."
       },
       capacity: {
         question: "Can we be more guests than the listed capacity?",
@@ -307,34 +313,34 @@ export const en = {
       },
       amenities: {
         question: "What services are available at the property?",
-        answer: "Our property does not have services other than accommodation but benefits from a privileged location near renowned tourist complexes such as Rusica Park and Royal Tulip. You can thus enjoy quality facilities while residing in a peaceful and independent setting."
+        answer: "The residence offers accommodation only. Rusica Park is 600 m away on foot and the Royal Tulip 1 km away. Their private beaches and the water park charge an entrance fee."
       }
     }
   },
   apartmentDescriptions: {
     "1": {
       name: "Studio Deluxe",
-      description: "Elegant studio with modern amenities, equipped kitchen and private bathroom."
+      description: "On the 1st floor, a studio with an equipped kitchen and a private bathroom."
     },
     "2": {
       name: "F2 Double Classic",
-      description: "Spacious apartment ideal for a small family, with equipped kitchen."
+      description: "On the 1st floor, a separate bedroom and an equipped kitchen for a small family."
     },
     "3": {
       name: "F2 Suite Jacuzzi & Sauna",
-      description: "A private Jacuzzi and sauna, with an equipped kitchen and a living room for evenings in."
+      description: "A private Jacuzzi and sauna, with an equipped kitchen, a living room and a separate bedroom."
     },
     "4": {
       name: "F2 Double Classic",
-      description: "Deluxe apartment, modern and comfortable, with equipped kitchen."
+      description: "On the 2nd floor, a separate bedroom and an equipped kitchen. Same size and price as N°5."
     },
     "5": {
       name: "F2 Double Classic",
-      description: "Modern and comfortable apartment with contemporary amenities and equipped kitchen."
+      description: "On the 2nd floor, a separate bedroom and an equipped kitchen. Same size and price as N°4."
     },
     "6": {
       name: "F2 Deluxe Double",
-      description: "Comfortable, peaceful and elegant apartment, with equipped kitchen and living room."
+      description: "On the 2nd floor, the largest of the classic F2s, with an equipped kitchen and a living room."
     },
     "7": {
       name: "F3 Private Terrace",
@@ -351,13 +357,13 @@ export const en = {
     apartment7_name: "F3 Private Terrace"
   },
   apartmentDescriptionsShort: {
-    apartment1_description: "Modern furnished studio on the 1st floor in a recent, well-kept residence. New air conditioning, 240 Mbps fibre Wi-Fi, equipped kitchen and private bathroom. Responsive, attentive owner for a smooth seaside stay.",
-    apartment2_description: "Modern F2 on the 1st floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
-    apartment3_description: "F2 Suite with private jacuzzi and sauna on the 1st floor, in a recent and immaculate residence. New air conditioning, 240 Mbps fibre Wi-Fi, equipped kitchen. Premium seaside stay with a reachable, attentive owner.",
-    apartment4_description: "Modern F2 on the 2nd floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
-    apartment5_description: "Modern F2 on the 2nd floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
-    apartment6_description: "Modern F2 on the 2nd floor in a recent, spotless residence. Separate bedroom, equipped kitchen, new air conditioning and 240 Mbps fibre Wi-Fi. Responsive owner via WhatsApp. Ideal for a couple or small family by the sea.",
-    apartment7_description: "F3 with private terrace on the 3rd floor, in a recent, well-kept residence. 2 bedrooms, equipped kitchen, dishwasher, electric shutters, 240 Mbps fibre Wi-Fi. Capacity 8, reliable owner available on WhatsApp."
+    apartment1_description: "Studio N°1, on the 1st floor, for 3 people. Equipped kitchen, private bathroom, reversible air conditioning, washing machine and 240 Mbps fibre Wi-Fi.",
+    apartment2_description: "F2 N°2, on the 1st floor, for 4 people. Separate bedroom, equipped kitchen, reversible air conditioning, washing machine and 240 Mbps fibre Wi-Fi. A classic F2 with only one floor to climb.",
+    apartment3_description: "F2 N°3, on the 1st floor, for 4 people, with a jacuzzi and a sauna reserved for the apartment. Equipped kitchen, reversible air conditioning, washing machine and 240 Mbps fibre Wi-Fi.",
+    apartment4_description: "F2 N°4, on the 2nd floor, for 4 people. Separate bedroom, equipped kitchen, reversible air conditioning, washing machine and 240 Mbps fibre Wi-Fi. N°5, on the same floor, is the same size.",
+    apartment5_description: "F2 N°5, on the 2nd floor, for 4 people. Separate bedroom, equipped kitchen, reversible air conditioning, washing machine and 240 Mbps fibre Wi-Fi. N°4, on the same floor, is the same size.",
+    apartment6_description: "F2 N°6, on the 2nd floor, for 4 people. At 36 m², it is the largest of the classic F2s. Separate bedroom, living room, equipped kitchen, reversible air conditioning, washing machine and 240 Mbps fibre Wi-Fi.",
+    apartment7_description: "F3 N°7, on the 3rd floor, for 8 people. Two bedrooms, a toilet separate from the bathroom, a private terrace, an equipped kitchen with dishwasher and microwave, electric shutters and 240 Mbps fibre Wi-Fi."
   },
   features: {
     "Wi-Fi": "Wi-Fi",
@@ -389,7 +395,7 @@ export const en = {
       sections: [
         {
           heading: "Publisher",
-          body: "Oasis Residence — short-term rental property.\nAddress: Villa No. 17, Route Bouzaaroura, Filfila, Skikda 21000, Algeria.\nContact: WhatsApp +213 5 61 47 29 90 — Telegram @residence_oasis.\nPublication director: owner of Oasis Residence."
+          body: "Résidence Oasis — short-term rental property.\nAddress: Villa No. 17, Route Bouzaaroura, Filfila, Skikda 21000, Algeria.\nContact: WhatsApp +213 5 61 47 29 90 — Telegram @residence_oasis.\nPublication director: owner of Résidence Oasis."
         },
         {
           heading: "Hosting",
@@ -397,11 +403,11 @@ export const en = {
         },
         {
           heading: "Intellectual Property",
-          body: "All site content (text, photos, logos, design) is the exclusive property of Oasis Residence or its partners. Reproduction, representation or distribution without prior written authorization is prohibited. Third-party brands cited (Rusica Park, Royal Tulip, Airbnb, WhatsApp, Telegram) remain the property of their respective owners."
+          body: "All site content (text, photos, logos, design) is the exclusive property of Résidence Oasis or its partners. Reproduction, representation or distribution without prior written authorization is prohibited. Third-party brands cited (Rusica Park, Royal Tulip, Airbnb, WhatsApp, Telegram) remain the property of their respective owners."
         },
         {
           heading: "Liability",
-          body: "Oasis Residence strives to ensure the accuracy of information published (rates, amenities, availability). However, this information may change; only confirmation via WhatsApp or Telegram is binding for a booking. The residence cannot be held responsible for temporary site unavailability or improper use by a third party."
+          body: "Résidence Oasis strives to ensure the accuracy of information published (rates, amenities, availability). However, this information may change; only confirmation via WhatsApp or Telegram is binding for a booking. The residence cannot be held responsible for temporary site unavailability or improper use by a third party."
         },
         {
           heading: "Contact",
@@ -439,11 +445,11 @@ export const en = {
     conditions: {
       title: "Terms and Conditions",
       subtitle: "Booking, payment, cancellation and stay rules.",
-      lastUpdated: "May 10, 2026",
+      lastUpdated: "December 22, 2026",
       sections: [
         {
           heading: "Booking",
-          body: "Bookings are made via WhatsApp (+213 5 61 47 29 90), Telegram (@residence_oasis) or phone. Availability is confirmed within 24 hours. No booking is firm until the deposit has been received."
+          body: "Bookings are made via WhatsApp (+213 5 61 47 29 90), Telegram (@residence_oasis) or phone. The owner confirms availability in the reply. No booking is firm until the deposit has been received."
         },
         {
           heading: "Deposit and Payment",
@@ -451,7 +457,7 @@ export const en = {
         },
         {
           heading: "Cancellation",
-          body: "Free cancellation up to 7 days before arrival: deposit fully refunded. Between 7 and 48 hours before arrival: deposit retained. Less than 48 hours or no-show: first night charged."
+          body: "Free cancellation up to 7 days before arrival: deposit fully refunded. Between 7 days and 48 hours before arrival: deposit retained. Less than 48 hours or no-show: first night charged."
         },
         {
           heading: "Check-in and Check-out",
@@ -469,9 +475,9 @@ export const en = {
     }
   },
   floors: {
-    "1": "Floor 1",
-    "2": "Floor 2",
-    "3": "Floor 3 (only)"
+    "1": "1st floor",
+    "2": "2nd floor",
+    "3": "3rd floor"
   },
   apartmentTypes: {
     "Studio": "Studio",

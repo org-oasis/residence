@@ -248,6 +248,7 @@
 .bbar__from small { font-size: 0.8125rem; color: hsl(var(--muted-foreground)); }
 .bbar__from strong { font-size: 1.125rem; color: var(--color-palm); font-variant-numeric: tabular-nums; }
 .bbar__from strong { display: inline-flex; align-items: center; gap: 0.35rem; }
+.bbar__from .bbar__rate { display: none; }
 .bbar__star { width: 1rem; height: 1rem; color: var(--color-sun); fill: currentColor; }
 .bbar__lines { display: flex; align-items: center; gap: 0.5rem; max-width: 23rem; font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
 .bbar__lines svg { width: 1rem; height: 1rem; flex: none; color: var(--color-palm); }
@@ -261,6 +262,9 @@
 }
 @media (max-width: 30rem) {
   .bbar__cta .btn-split__price { display: none; }
+  .bbar__cta .btn-split__do { padding-inline: 1.25rem; }
+  .bbar__from strong { display: none; }
+  .bbar__from .bbar__rate { display: block; font-size: 0.875rem; font-weight: 600; line-height: 1.3; color: var(--color-palm); }
 }
 @media (prefers-reduced-motion: reduce) {
   .bbar { transition: none; }
@@ -281,6 +285,7 @@
 .pdp-rating::after { content: ""; position: absolute; inset: -0.6rem 0; }
 .pdp-rating__stars { display: inline-flex; gap: 0.15rem; color: var(--color-sun); }
 .pdp-rating__stars svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.pdp-rating > svg { flex: none; width: 1.15rem; height: 1.15rem; }
 .pdp-rating:hover span:last-child { text-decoration: underline; text-underline-offset: 3px; }
 .pdp-facts { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; padding-block: 1.1rem; border-block: 1px solid hsl(var(--border)); }
 .pdp-facts li { display: flex; align-items: center; gap: 0.6rem; font-size: 1rem; color: hsl(var(--foreground)); }
@@ -302,6 +307,9 @@
 .swatch[aria-current="page"] { border-color: var(--color-palm); }
 .swatch:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .pdp-actions { display: flex; flex-direction: column; gap: 0.9rem; align-items: flex-start; }
+.pdp-summer { font-size: 0.9375rem; color: hsl(var(--muted-foreground)); }
+.send-dates { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 1.25rem; margin-top: 1.5rem; text-align: center; }
+.send-dates p { font-weight: 600; color: hsl(var(--foreground)); }
 @media (max-width: 64rem) {
   .pdp-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .pdp-stage { order: -1; }
@@ -815,3 +823,18 @@ main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 +
 /* The strip still lifts over the hero, but its block starts where the hero
    ends, so the wave rises from the hero's foot and the card floats on it. */
 .pdp-hero + .container { display: flow-root; }
+
+/* ---------- End of an article: the price on request and two apartments ---------- */
+
+.article-close { display: grid; gap: 2.5rem; align-items: center; }
+.article-close .lead { margin-top: 1rem; max-width: 38rem; }
+.article-close__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.article-close__list { display: grid; gap: 0.75rem; }
+.article-close__apt { display: flex; align-items: center; gap: 1rem; padding: 0.75rem; border-radius: 1rem; border: 1px solid color-mix(in oklab, var(--color-shell) 22%, transparent); color: inherit; text-decoration: none; transition: background-color var(--dur-short); }
+.article-close__apt:hover { background: color-mix(in oklab, var(--color-shell) 10%, transparent); }
+.article-close__apt:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.article-close__apt img { flex: none; width: 5rem; height: 5rem; border-radius: 0.75rem; object-fit: cover; }
+.article-close__apt > span { display: grid; gap: 0.15rem; min-width: 0; }
+.article-close__apt > span > span { font-size: 0.9375rem; color: color-mix(in oklab, var(--color-shell) 82%, transparent); }
+@media (max-width: 40rem) { .article-close__actions .btn { flex: 1 1 100%; } }
+@media (min-width: 64rem) { .article-close { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 4rem; } }

@@ -10,7 +10,7 @@ import DeferredImageViewer from "@/components/kit/DeferredImageViewer";
 import ResponsivePhoto from "@/components/kit/ResponsivePhoto";
 import { fill, formatNumber } from "@/components/home/format";
 import { useGalleryFilters, type GalleryCategory } from "@/hooks/useGalleryFilters";
-import { nameOf } from "@/components/kit/apartment";
+import { nameOf, numberOf } from "@/components/kit/apartment";
 import type { MetaFunction } from "react-router";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
@@ -24,7 +24,6 @@ export const meta: MetaFunction = ({ params }) => {
     pathname: "/gallery",
     title: t.seo.gallery.title,
     description: t.seo.gallery.description,
-    image: "/og/og-home.png",
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
@@ -53,12 +52,16 @@ export default function Gallery() {
   };
 
   // Several photographs share a caption: their place in the list tells them
-  // apart, so every button says what it opens.
+  // apart, so every button says what it opens. The town is for image search.
   const labelOf = (image: GalleryPhoto, index: number): string =>
-    `${captionOf(image)}, ${fill(t.kit.detail.photo, {
-      i: formatNumber(language, index + 1),
-      n: formatNumber(language, filteredImages.length),
-    })}`;
+    [
+      captionOf(image),
+      t.gallery.place,
+      fill(t.kit.detail.photo, {
+        i: formatNumber(language, index + 1),
+        n: formatNumber(language, filteredImages.length),
+      }),
+    ].join(language === "ar" ? "، " : ", ");
 
   const selectCategory = (category: GalleryCategory) => {
     setLightbox(null);
@@ -136,7 +139,7 @@ export default function Gallery() {
                         : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
                     )}
                   >
-                    {apartment.type} (N°{apartment.id})
+                    {apartment.type} ({numberOf(t, apartment)})
                   </button>
                 ))}
               </div>

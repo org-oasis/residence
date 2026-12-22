@@ -86,7 +86,7 @@ const { street, locality, postalCode, region, country } = contactInfo.address;
 
 const content = `# ${siteConfig.name}
 
-> ${siteConfig.name} — résidence professionnelle de location courte durée en bord de mer à Filfila, wilaya de Skikda, Algérie. ${allApartments.length} appartements meublés (studios, F2, F2 avec jacuzzi et sauna, F3 avec terrasse privative). Proche des plages, des complexes touristiques Rusica Park et Marina d'Or.
+> ${siteConfig.name} — location d'appartements meublés à la nuit à Filfila, wilaya de Skikda, Algérie, à 700 m de la plage. ${allApartments.length} appartements : studio, F2, F2 avec jacuzzi et sauna, F3 avec terrasse privative. Rusica Park est à 600 m, Marina d'Or à 1 km.
 
 Site trilingue : [français](${SITE}/fr/) (par défaut), [anglais](${SITE}/en/), [arabe](${SITE}/ar/). Chaque page existe aussi en markdown : ajoutez .md à son URL.
 
@@ -149,7 +149,6 @@ ${
 - WhatsApp direct : ${contactInfo.social.whatsapp}
 - Telegram : ${contactInfo.social.telegram}
 - Facebook : ${contactInfo.social.facebook}
-- Réception : ${contactInfo.hours.reception}
 
 ## Usage
 

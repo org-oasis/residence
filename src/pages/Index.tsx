@@ -19,7 +19,6 @@ import { dictFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { buildMeta } from "@/lib/seo";
 import {
   buildLodgingBusiness,
-  buildOrganization,
   buildWebSite,
 } from "@/lib/jsonld";
 
@@ -37,10 +36,8 @@ export const meta: MetaFunction = ({ params }) => {
     pathname: "",
     title: t.seo.home.title,
     description: t.seo.home.description,
-    image: "/og/og-home.png",
     jsonLd: [
       buildWebSite(),
-      buildOrganization(),
       buildLodgingBusiness(lang),
     ],
   });

@@ -1,13 +1,13 @@
 /**
  * Home page copy (English). Every fact here comes from the owner's own data:
  * the 700 m and 10 minutes, 240 Mbps, the one-night CCP deposit, the 10 % from
- * 7 nights, 20 km to Skikda and 100 km to Constantine. Prices and the Google
+ * 7 nights, 20 km to Skikda and 90 km to Constantine. Prices and the Google
  * rating are read from src/data at render time, never written here.
  */
 export const landingEn = {
   hero: {
-    titleLines: ["Apartments in Filfila,", "a walk from the beach"],
-    lead: "From a studio to a two-bedroom with a terrace, find your place to stay near Skikda.",
+    titleLines: ["Apartments to rent", "in Filfila, Skikda"],
+    lead: "Résidence Oasis: seven furnished apartments, from a studio to a two-bedroom F3 with a terrace, ten minutes on foot from the beach.",
     book: "Book on WhatsApp",
     browse: "See the apartments",
     beachValue: "700 m",
@@ -28,6 +28,7 @@ export const landingEn = {
     size: "{n} m²",
     from: "from",
     perNight: "a night",
+    summer: "{price} in July and August",
     currency: "Currency",
     dzd: "Dinars",
     eur: "Euros",
@@ -36,14 +37,14 @@ export const landingEn = {
   },
   chapters: {
     title: "A day in Filfila",
-    lead: "From the morning swim to dinner by the water.",
+    lead: "From the morning swim to the evening in your apartment.",
     choose: "Choose a time of day",
     unavailable: "Photo unavailable",
     items: [
       {
         label: "Morning",
         title: "A morning swim",
-        text: "Jeanne d’Arc beach is a ten-minute walk away. Leave the car parked and head straight for the water.",
+        text: "Jeanne d’Arc beach is a ten-minute walk away. No need for the car to go for a swim.",
         alt: "Jeanne d’Arc beach from the air, turquoise water and rows of parasols",
       },
       {
@@ -54,8 +55,8 @@ export const landingEn = {
       },
       {
         label: "Evening",
-        title: "Dinner by the bay",
-        text: "Watch the sun set over the bay, then sit down to dinner on a seafront terrace.",
+        title: "Sunset",
+        text: "Watch the sun go down, then have dinner in a restaurant in the area or in your own kitchen.",
         alt: "Beach at sunset, parasols facing a calm sea",
       },
       {
@@ -67,7 +68,7 @@ export const landingEn = {
     ],
   },
   amenities: {
-    title: "What every stay includes",
+    title: "In the apartment and nearby",
   },
   reviews: {
     title: "In our guests’ words",
@@ -78,7 +79,7 @@ export const landingEn = {
   },
   where: {
     title: "Filfila, between Skikda and the sea",
-    lead: "A quiet, secure residential district on the Mediterranean coast.",
+    lead: "A quiet residential district, 700 m from the beach and 20 km from the centre of Skikda.",
     arrival: "Arrival from 2 pm",
     departure: "Departure before noon",
     address: "Address",
