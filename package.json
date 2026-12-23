@@ -8,7 +8,7 @@
     "dev": "react-router dev",
     "prebuild": "bun scripts/validate-env.mjs production && bun run generate",
     "build": "react-router build",
-    "postbuild": "bun scripts/generate-404.mjs && bun scripts/generate-markdown.mjs && bun scripts/verify-build.mjs",
+    "postbuild": "bun scripts/generate-404.mjs && bun scripts/generate-markdown.mjs && bun scripts/generate-agent-files.mjs && bun scripts/verify-build.mjs",
     "og": "bun scripts/generate-og.mjs",
     "blog:gen": "bun scripts/generate-blog-data.mjs",
     "images:gen": "bun scripts/generate-image-variants.mjs",

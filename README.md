@@ -45,7 +45,7 @@ The root page leads to `/fr/`. The `/fr/`, `/en/`, and `/ar/` sites each include
 - Edit rates and capacities in `src/data/pricing.ts`. The apartment pages, price filters, structured data and generated blog tables use that data.
 - After you add or replace a photo in `public/assets/`, run `bun run images:gen` and commit the smaller copies with `scripts/image-fingerprints.json`. Without them, every deployment encodes the photo again.
 - Read `WRITING.md` before you add or change an article. It lists the confirmed facts and what must never be written.
-- `src/lib/seo.ts` and `src/lib/jsonld.ts` contain shared metadata and structured data. `scripts/generate-sitemap.mjs` and `scripts/generate-markdown.mjs` handle the corresponding static files.
+- `src/lib/seo.ts` and `src/lib/jsonld.ts` contain shared metadata and structured data. `scripts/generate-sitemap.mjs`, `scripts/generate-markdown.mjs` and `scripts/generate-agent-files.mjs` handle the corresponding static files.
 
 The homepage photo itinerary uses native radio controls, with a finite `motion/mini` transition after selection. Apartment filtering uses the same timing tokens in `src/lib/motion-tokens.ts`. Keep content visible in the prerendered page, preserve native navigation, and remove spatial effects when reduced motion is requested.
 
@@ -63,7 +63,20 @@ Actions are pinned to commits, with the release in a comment. Update both togeth
 
 After deployment, verify the production homepage, an apartment's availability, a blog link, and the sitemap. To roll back a release, revert the site change on `main` and let the deployment workflow publish again. Check the deployed commit and the same public pages after the rollback.
 
-Every page has a Markdown copy at its own address with `.md` at the end, published on GitHub Pages. The Cloudflare [Markdown worker](infra/cloudflare-markdown-worker.js), which would also answer `Accept: text/markdown` on the normal address, is not running: a request on 22 December 2026 still received HTML. Deploy it through `infra/wrangler.toml` if you want that.
+### AI agents
+
+The build publishes a Markdown copy of every page at its address with `.md` at the end, `llms.txt`, `llms-full.txt` (the text of every French page except the articles) and `agents.json` (apartments, prices and the list of pages). `robots.txt` states what AI services may do with the content; change it in `src/lib/content-signal.ts`.
+
+The [Cloudflare Worker](infra/worker/index.js) adds what GitHub Pages cannot serve: pages as Markdown for `Accept: text/markdown`, the catalogs under `/.well-known/`, a search, an MCP server at `/mcp` and an A2A agent at `/a2a`. Both answer from `agents.json`, so a new price needs no new deployment of the Worker. They only read public data, estimate prices and send the guest to WhatsApp, Telegram or the phone. There is no sign-up for agents, because the site has no accounts.
+
+To put the Worker online, publish the site first, because the Worker needs `agents.json`. Then:
+
+1. Sign in with `bunx wrangler login` and run `bunx wrangler deploy --config infra/wrangler.toml`.
+2. In the Cloudflare dashboard, set each route of the Worker to **Fail open**. Above 100,000 requests a day, the pages are then served without the Worker instead of an error.
+3. In the redirect rule that sends `/` to a language, add `and not any(http.request.headers["accept"][*] contains "text/markdown")`. The redirect runs before the Worker, so without this an agent never gets the root page as Markdown.
+4. Check with `is-agent-ready audit https://residence-oasis.com/fr/ --level 5`. Only the agent sign-up should be missing.
+
+To take it offline, run `bunx wrangler delete --config infra/wrangler.toml`. The site works without it.
 
 ### Cloudflare
 
@@ -71,7 +84,7 @@ GitHub Pages does not apply `public/_headers`. Cloudflare adds the headers and c
 
 - **Transform Rules:** security headers on the main domain, and a one-year browser cache for JS and CSS in `/assets/`. `public/_headers` is the reference copy.
 - **Cache Rules:** Cloudflare keeps images in `/assets/` for 1 day and JS and CSS for 30 days. A photo replaced under the same name can take about a day to appear; purge the Cloudflare cache to speed it up.
-- **Redirect Rules:** `www` goes to the main domain with a 301. Its DNS record is a placeholder (`192.0.2.1`) and must stay proxied.
+- **Redirect Rules:** `/` goes to `/fr/`, `/en/` or `/ar/` with a 302, by the language of the browser. `www` goes to the main domain with a 301. Its DNS record is a placeholder (`192.0.2.1`) and must stay proxied.
 - **SSL/TLS:** the mode must stay on **Full**. **Full (strict)** takes the site offline, because the GitHub Pages certificate does not cover the domain. HTTPS is forced, the minimum version is TLS 1.2, and HSTS lasts 30 days without subdomains.
 - **Web Analytics:** enabled, and named in the privacy policy. Update the policy if you turn it off.
 

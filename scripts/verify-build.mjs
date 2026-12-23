@@ -127,6 +127,9 @@ for (const entry of files) {
 
 accessSync(join(build, "robots.txt"));
 accessSync(join(build, "llms.txt"));
+accessSync(join(build, "llms-full.txt"));
+const agentPages = new Set(JSON.parse(readFileSync(join(build, "agents.json"), "utf8")).pages.map(({ path }) => path));
+for (const path of paths) if (!agentPages.has(path)) fail(path, "missing from agents.json");
 if (issues.size) {
   console.error([...issues].slice(0, 30).join("\n"));
   if (issues.size > 30) console.error(`… ${issues.size - 30} more issues`);

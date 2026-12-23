@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import { CONTENT_SIGNAL } from "../src/lib/content-signal.ts";
 import { SITE_URL as HOSTNAME } from "../src/lib/site-url.ts";
 import { sitemapRoutes } from "./sitemap-routes.mjs";
 
@@ -51,12 +52,12 @@ const AI_BOTS = [
   "Amazonbot",
 ];
 
-const aiBotBlock = AI_BOTS.map((ua) => `User-agent: ${ua}\nAllow: /\n`).join("\n");
-
-const robots = `User-agent: *
+// One group for all of them: a crawler reads only the group that names it, so
+// the content policy has to stand in the same one.
+const robots = `${["*", ...AI_BOTS].map((ua) => `User-agent: ${ua}`).join("\n")}
+Content-Signal: ${CONTENT_SIGNAL}
 Allow: /
 
-${aiBotBlock}
 Sitemap: ${HOSTNAME}/sitemap.xml
 `;
 

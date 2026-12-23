@@ -167,22 +167,27 @@ function metaOf(html, key, attr = "name") {
   return m ? decode(m[1]) : "";
 }
 
+const mainOf = (html) => withoutHidden(html.match(/<main[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "");
+
+/** How a page introduces itself: its heading, with the site's name, and its description. */
+export function pageFacts(html, main = mainOf(html)) {
+  const title =
+    plain(main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? "") ||
+    decode(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? "").split("|")[0].trim();
+  // Read on its own, the copy must still say whose page it is.
+  const siteName = metaOf(html, "og:site_name", "property");
+  const heading = !siteName || title.includes(siteName) ? title : `${title} | ${siteName}`;
+  return { heading, description: metaOf(html, "description") };
+}
+
 export function pageToMarkdown(html, urlPath, pagePaths) {
-  const main = withoutHidden(html.match(/<main[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "");
+  const main = mainOf(html);
   const canonicalTag = html.match(/<link\b(?=[^>]*\brel="canonical")[^>]*>/i)?.[0] ?? "";
   const canonical = decode(canonicalTag.match(/\bhref="([^"]+)"/i)?.[1] ?? `${SITE}${urlPath}`);
   const textOf = (fragment) => inline(fragment, (href) => markdownLink(href, canonical, pagePaths));
   const blocks = htmlToMarkdown(main.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, ""), textOf);
 
-  const title =
-    plain(main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? "") ||
-    decode(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? "").split("|")[0].trim();
-  const description = metaOf(html, "description");
-
-  // Read on its own, the copy must still say whose page it is.
-  const siteName = metaOf(html, "og:site_name", "property");
-  const heading = !siteName || title.includes(siteName) ? title : `${title} | ${siteName}`;
-
+  const { heading, description } = pageFacts(html, main);
   const head = [`# ${heading}`, DIRECTIVE];
   if (description) head.push(`*${description}*`);
   head.push(`Canonical HTML version: ${canonical}`);
