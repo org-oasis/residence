@@ -31,6 +31,7 @@
         "@types/react": "19.3.4",
         "@types/react-dom": "19.3.0",
         "@types/sanitize-html": "2.16.2",
+        "jose": "6.3.1",
         "oxlint": "1.99.0",
         "postcss": "8.5.35",
         "sanitize-html": "2.19.0",
@@ -462,6 +463,8 @@
     "isbot": ["isbot@5.2.6", "", {}, "sha512-o2QvNgpEkbUBUiFaQ0rJyFV4ZArNNFalAFqbK0fKMLAs4icBnDYZQGpwF1jg4IkwlTE6DVcFSJBg9SnXS4fNWw=="],
 
     "jiti": ["jiti@2.7.0", "", { "bin": { "jiti": "lib/jiti-cli.mjs" } }, "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ=="],
+
+    "jose": ["jose@6.3.1", "", {}, "sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg=="],
 
     "js-tokens": ["js-tokens@4.0.0", "", {}, "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ=="],
 

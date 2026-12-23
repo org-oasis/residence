@@ -18,4 +18,33 @@ routes = [
   { pattern = "residence-oasis.com/.well-known/*", zone_name = "residence-oasis.com" },
   { pattern = "residence-oasis.com/mcp*", zone_name = "residence-oasis.com" },
   { pattern = "residence-oasis.com/a2a*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/auth.md*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/agent/identity*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/oauth2/*", zone_name = "residence-oasis.com" },
 ]
+
+# Deletes expired sign-ups and their tasks, at 03:17 UTC.
+[triggers]
+crons = ["17 3 * * *"]
+
+# Signs the tokens of agents. 32 random bytes in base64, never in this file.
+[secrets]
+required = ["AGENT_SIGNING_KEY"]
+
+# Sign-ups and saved tasks, kept in the European Union.
+[[d1_databases]]
+binding = "DB"
+database_name = "residence-oasis-agents"
+database_id = "4bbdc001-b0cb-46a7-91e7-18a446dca376"
+migrations_dir = "migrations"
+
+# For one network address, or one block of IPv6 addresses. signup-docs.js names the numbers.
+[[ratelimits]]
+name = "SIGN_UP_LIMITER"
+namespace_id = "7001"
+simple = { limit = 5, period = 60 }
+
+[[ratelimits]]
+name = "AGENT_LIMITER"
+namespace_id = "7002"
+simple = { limit = 60, period = 60 }

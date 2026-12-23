@@ -5,7 +5,8 @@
  * leaves out folders that start with a dot. Cloudflare already proxies the
  * domain, so this Worker adds the rest: pages as Markdown for those who ask
  * (markdown.js), the catalogs under /.well-known/ (discovery.js), a search, an
- * MCP server (mcp.js) and an A2A agent (a2a.js).
+ * MCP server (mcp.js), an A2A agent (a2a.js) and a sign-up for agents that want
+ * their A2A tasks saved (signup.js).
  *
  * Everything that announces these services comes from here too. Without the
  * Worker the site works as before and announces nothing that is not there.
@@ -15,12 +16,14 @@ import { createA2aEndpoint } from "./a2a.js";
 import { DISCOVERY_LINKS, discoveryResponse } from "./discovery.js";
 import { createMcpEndpoint } from "./mcp.js";
 import { pageResponse } from "./markdown.js";
+import { SIGN_UP_ENDPOINTS } from "./signup.js";
 import { createSiteLoader } from "./site.js";
+import { deleteExpired } from "./store.js";
 import { TOOLS, resultsAsMarkdown, runTool } from "./tools.js";
 
 const MAX_BODY_BYTES = 32 * 1024;
 const loadSite = createSiteLoader();
-const ENDPOINTS = { "/mcp": createMcpEndpoint(loadSite), "/a2a": createA2aEndpoint(loadSite) };
+const ENDPOINTS = { "/mcp": createMcpEndpoint(loadSite), "/a2a": createA2aEndpoint(loadSite), ...SIGN_UP_ENDPOINTS };
 const searchTool = TOOLS.find(({ name }) => name === "search_site");
 
 const plain = (status, text) => new Response(`${text}\n`, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
@@ -41,12 +44,12 @@ async function readBody(request) {
   return new Blob(chunks).arrayBuffer();
 }
 
-async function callEndpoint(handle, request) {
+async function callEndpoint(handle, request, env) {
   if (isForeign(request)) return plain(403, "Calls from the pages of other sites are not accepted.");
-  if (request.method !== "POST") return handle(request);
+  if (request.method !== "POST") return handle(request, env);
   const body = await readBody(request);
   if (!body) return plain(413, "The request is too large.");
-  return handle(new Request(request.url, { method: "POST", headers: request.headers, body }));
+  return handle(new Request(request.url, { method: "POST", headers: request.headers, body }), env);
 }
 
 async function searchResponse(url) {
@@ -61,10 +64,10 @@ async function searchResponse(url) {
 }
 
 export default {
-  async fetch(request, _env, ctx) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const endpoint = Object.hasOwn(ENDPOINTS, url.pathname) ? ENDPOINTS[url.pathname] : null;
-    if (endpoint) return callEndpoint(endpoint, request);
+    if (endpoint) return callEndpoint(endpoint, request, env);
     // From here on, a failure of the Worker shows the site's own answer, not an error.
     ctx?.passThroughOnException();
     if (request.method !== "GET" && request.method !== "HEAD") return fetch(request);
@@ -72,5 +75,10 @@ export default {
     const own = url.pathname === "/.well-known/search" ? await searchResponse(url) : await discoveryResponse(url.pathname);
     if (own) return request.method === "HEAD" ? new Response(null, own) : own;
     return pageResponse(request, DISCOVERY_LINKS);
+  },
+
+  /** Once a day (infra/wrangler.toml). */
+  async scheduled(_event, env) {
+    await deleteExpired(env.DB);
   },
 };

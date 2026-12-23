@@ -101,7 +101,7 @@ export function resultsAsMarkdown(results) {
   return results.map(({ title, url, description }) => `- [${title.replace(/[[\]]/g, "\\$&")}](${url}): ${description}`).join("\n");
 }
 
-/** Runs a tool. An answer that says what was wrong with the question has `failed` set. */
+/** Runs a tool. An answer that says what was wrong has `failed` set, and `unavailable` when it was not the question. */
 export async function runTool(tool, input, loadSite) {
   const parsed = tool.input.safeParse(input);
   if (!parsed.success) return { failed: true, text: z.prettifyError(parsed.error) };
@@ -110,6 +110,6 @@ export async function runTool(tool, input, loadSite) {
   } catch (error) {
     if (error instanceof StayError) return { failed: true, text: error.message };
     console.error("agent tool failed", tool.name, error);
-    return { failed: true, text: `The site's data cannot be read at the moment. Try again later, or read ${SITE_URL}/llms.txt.` };
+    return { failed: true, unavailable: true, text: `The site's data cannot be read at the moment. Try again later, or read ${SITE_URL}/llms.txt.` };
   }
 }

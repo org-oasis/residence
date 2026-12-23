@@ -1,38 +1,15 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
-import { chooseTool } from "../infra/worker/a2a.js";
+import { chooseTool } from "../infra/worker/a2a-message.js";
 import worker from "../infra/worker/index.js";
-import { searchPages, searchTextOf } from "../infra/worker/search.js";
+import { searchPages } from "../infra/worker/search.js";
 import { createSiteLoader } from "../infra/worker/site.js";
 import { StayError, estimateStay } from "../infra/worker/stay.js";
 import { TOOLS } from "../infra/worker/tools.js";
 import { CONTENT_SIGNAL } from "../src/lib/content-signal.ts";
 import { SITE_URL } from "../src/lib/site-url.ts";
+import { site } from "./agent-site.mjs";
 
-const page = (path, title, description) => ({ path, lang: path.split("/")[1], title, description, search: searchTextOf({ title, description }) });
-const site = {
-  name: "Résidence Oasis",
-  url: SITE_URL,
-  contact: { phone: "+213 0", whatsapp: "https://wa.me/0", telegram: "https://t.me/x" },
-  pricing: {
-    currency: "DZD",
-    dzdPerEur: 250,
-    base: { studio: 4000, f3: 10000 },
-    seasons: [{ from: "07-01", to: "09-01", rates: { studio: 10000, f3: 30000 } }],
-    longStay: { minNights: 7, percentOff: 10 },
-    extraGuest: { perNight: 1000, max: 2 },
-  },
-  apartments: [
-    { slug: "f3-terrasse-7", number: 7, names: { fr: "F3 Terrasse", en: "F3 Terrace", ar: "شقة" }, type: "F3", tier: "f3", sizeM2: 132, beds: 6, floor: 3, guests: 8, features: ["Terrace"], airbnb: "https://example.test/7" },
-    { slug: "studio-deluxe-1", number: 1, names: { fr: "Studio", en: "Studio", ar: "استوديو" }, type: "Studio", tier: "studio", sizeM2: 23, beds: 2, floor: 1, guests: 3, features: ["TV"], airbnb: "https://example.test/1" },
-  ],
-  pages: [
-    page("/fr/attractions/", "Plages près de Filfila", "La plage Jeanne d'Arc à 700 m"),
-    page("/fr/blog/ete/", "Un été à Skikda", "Que faire sur la plage"),
-    page("/en/attractions/", "Beaches near Filfila", "Jeanne d'Arc beach, 700 m away"),
-    page("/ar/attractions/", "شواطئ فلفلة", "شاطئ جان دارك"),
-  ],
-};
 const TODAY = Date.parse("2027-01-10T12:00:00Z");
 
 const originalFetch = globalThis.fetch;
@@ -265,7 +242,8 @@ describe("A2A agent", () => {
     expect(await code([])).toBe(-32600);
     expect(await code(call("SendMessage"), {})).toBe(-32009);
     expect(await code(call("SendMessage"))).toBe(-32602);
-    expect(await code(call("GetTask", { id: "1" }))).toBe(-32001);
+    expect(await code(call("GetTask", { id: "1" }))).toBe(-32000);
+    expect((await send([{ text: "beaches" }], { taskId: "1" })).error.code).toBe(-32001);
     // The card declares neither streaming nor an extended card nor notifications.
     for (const method of ["SendStreamingMessage", "SubscribeToTask", "GetExtendedAgentCard"]) expect(await code(call(method))).toBe(-32004);
     expect(await code(call("CreateTaskPushNotificationConfig"))).toBe(-32003);

@@ -67,16 +67,21 @@ After deployment, verify the production homepage, an apartment's availability, a
 
 The build publishes a Markdown copy of every page at its address with `.md` at the end, `llms.txt`, `llms-full.txt` (the text of every French page except the articles) and `agents.json` (apartments, prices and the list of pages). `robots.txt` states what AI services may do with the content; change it in `src/lib/content-signal.ts`.
 
-The [Cloudflare Worker](infra/worker/index.js) adds what GitHub Pages cannot serve: pages as Markdown for `Accept: text/markdown`, the catalogs under `/.well-known/`, a search, an MCP server at `/mcp` and an A2A agent at `/a2a`. Both answer from `agents.json`, so a new price needs no new deployment of the Worker. They only read public data, estimate prices and send the guest to WhatsApp, Telegram or the phone. There is no sign-up for agents, because the site has no accounts.
+The [Cloudflare Worker](infra/worker/index.js) adds what GitHub Pages cannot serve: pages as Markdown for `Accept: text/markdown`, the catalogs under `/.well-known/`, a search, an MCP server at `/mcp` and an A2A agent at `/a2a`. Both answer from `agents.json`, so a new price needs no new deployment of the Worker. They only read public data, estimate prices and send the guest to WhatsApp, Telegram or the phone.
+
+An agent can sign up without a name to have its A2A tasks saved, as `/auth.md` explains ([anonymous flow of auth.md](https://workos.com/auth-md)). The code is in [signup.js](infra/worker/signup.js) and [a2a-tasks.js](infra/worker/a2a-tasks.js). Sign-ups and tasks are in a Cloudflare D1 database in the European Union and are deleted after at most 30 days. Visitors never see any of this, and a sign-up gives no access to the site or to bookings. The privacy policy describes what is stored: change both together.
 
 To put the Worker online, publish the site first, because the Worker needs `agents.json`. Then:
 
-1. Sign in with `bunx wrangler login` and run `bunx wrangler deploy --config infra/wrangler.toml`.
-2. In the Cloudflare dashboard, set each route of the Worker to **Fail open**. Above 100,000 requests a day, the pages are then served without the Worker instead of an error.
-3. In the redirect rule that sends `/` to a language, add `and not any(http.request.headers["accept"][*] contains "text/markdown")`. The redirect runs before the Worker, so without this an agent never gets the root page as Markdown.
-4. Check with `is-agent-ready audit https://residence-oasis.com/fr/ --level 5`. Only the agent sign-up should be missing.
+1. Sign in with `bunx wrangler login`.
+2. Create the tables: `bunx wrangler d1 migrations apply residence-oasis-agents --remote --config infra/wrangler.toml`. Run it again after each new file in `infra/migrations/`.
+3. Set the key that signs the tokens, the first time only: `openssl rand -base64 32 | bunx wrangler secret put AGENT_SIGNING_KEY --config infra/wrangler.toml`. A new key ends every sign-up.
+4. Run `bunx wrangler deploy --config infra/wrangler.toml`.
+5. In the Cloudflare dashboard, set each route of the Worker to **Fail open**. Above 100,000 requests a day, the pages are then served without the Worker instead of an error.
+6. In the redirect rule that sends `/` to a language, add `and not any(http.request.headers["accept"][*] contains "text/markdown")`. The redirect runs before the Worker, so without this an agent never gets the root page as Markdown.
+7. Check with `is-agent-ready audit https://residence-oasis.com/fr/ --level 5`. Add `--active --authorized residence-oasis.com` to also sign up, save a task and delete both.
 
-To take it offline, run `bunx wrangler delete --config infra/wrangler.toml`. The site works without it.
+To take it offline, run `bunx wrangler delete --config infra/wrangler.toml`. The site works without it. The database stays until you run `bunx wrangler d1 delete residence-oasis-agents`.
 
 ### Cloudflare
 

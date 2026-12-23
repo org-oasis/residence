@@ -1,8 +1,9 @@
 import * as z from "zod";
 import { CONTENT_SIGNAL } from "../../src/lib/content-signal.ts";
 import { SITE_URL } from "../../src/lib/site-url.ts";
-import { skillId } from "./a2a.js";
+import { skillId } from "./a2a-message.js";
 import { READ_ONLY, SERVER_INFO } from "./mcp.js";
+import { SECURITY_SCHEMES, SIGN_UP_FILES } from "./signup-docs.js";
 import { TOOLS } from "./tools.js";
 
 const NAME = "Résidence Oasis";
@@ -55,13 +56,14 @@ const mcpCard = {
 
 const agentCard = {
   name: NAME,
-  description: `${SUMMARY} It follows fixed rules, answers at once and stores nothing. It does not check availability or take bookings: the residence does, on WhatsApp, Telegram or by phone.`,
+  description: `${SUMMARY} It follows fixed rules and answers at once, without a sign-up. An agent that signs up can have its tasks saved. It does not check availability or take bookings: the residence does, on WhatsApp, Telegram or by phone.`,
   version: SERVER_INFO.version,
   provider: { organization: NAME, url: SITE_URL },
   documentationUrl: at("/llms.txt"),
   iconUrl: at("/icon-512.png"),
   supportedInterfaces: [{ url: at("/a2a"), protocolBinding: "JSONRPC", protocolVersion: "1.0" }],
   capabilities: { streaming: false, pushNotifications: false, extendedAgentCard: false },
+  securitySchemes: SECURITY_SCHEMES,
   defaultInputModes: ["text/plain", "application/json"],
   defaultOutputModes: ["text/markdown", "application/json"],
   skills: TOOLS.map((tool) => ({
@@ -76,7 +78,7 @@ const agentCard = {
 const apiCatalog = {
   linkset: [
     { anchor: at("/mcp"), "service-desc": [{ href: at(MCP_CARD), type: MCP_TYPE }], "service-doc": [{ href: at("/llms.txt"), type: "text/plain" }] },
-    { anchor: at("/a2a"), "service-desc": [{ href: at(AGENT_CARD), type: A2A_TYPE }], "service-doc": [{ href: at("/llms.txt"), type: "text/plain" }] },
+    { anchor: at("/a2a"), "service-desc": [{ href: at(AGENT_CARD), type: A2A_TYPE }], "service-doc": [{ href: at("/llms.txt"), type: "text/plain" }, { href: at("/auth.md"), type: "text/markdown" }] },
   ],
 };
 
@@ -98,7 +100,7 @@ const readiness = {
   endpoint: at("/mcp"),
   card: at(MCP_CARD),
   tools: TOOLS.map(({ name }) => name),
-  a2a: { card: at(AGENT_CARD), endpoint: at("/a2a"), protocolVersion: "1.0", auth: { required: false } },
+  a2a: { card: at(AGENT_CARD), endpoint: at("/a2a"), protocolVersion: "1.0", auth: { required: false, guide: at("/auth.md") } },
 };
 
 const skill = `---
@@ -132,6 +134,7 @@ const FILES = {
   [AGENT_CARD]: [JSON_TYPE, json(agentCard)],
   "/.well-known/agent-readiness.json": [JSON_TYPE, json(readiness)],
   [SKILL_FILE]: ["text/markdown; charset=utf-8", skill],
+  ...SIGN_UP_FILES,
 };
 
 async function skillsIndex() {
