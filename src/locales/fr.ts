@@ -426,7 +426,7 @@ export const fr = {
     confidentialite: {
       title: "Politique de confidentialité",
       subtitle: "Données collectées, finalités, conservation et droits.",
-      lastUpdated: "22 décembre 2026",
+      lastUpdated: "23 décembre 2026",
       sections: [
         {
           heading: "Données collectées",
@@ -439,6 +439,10 @@ export const fr = {
         {
           heading: "Cookies et traceurs",
           body: "Le site ne pose aucun cookie publicitaire et n'utilise ni Google Analytics, ni Meta Pixel. La fréquentation est mesurée avec Cloudflare Web Analytics : un petit script de Cloudflare compte les pages vues et mesure leur vitesse d'affichage. Selon Cloudflare, il n'utilise ni cookie ni localStorage, et ne cherche pas à reconnaître les visiteurs par leur adresse IP ou leur navigateur. La langue que vous choisissez est conservée dans le localStorage de votre navigateur. La carte de la page Contact et les avis affichés sur l'accueil viennent de Google : quand ils se chargent, votre navigateur contacte Google, qui reçoit votre adresse IP et peut déposer ses propres cookies. Le calendrier de disponibilités est lu chez notre hébergeur de données, Supabase."
+        },
+        {
+          heading: "Assistants IA",
+          body: "Un assistant IA peut s'inscrire de façon anonyme pour enregistrer une estimation de séjour. Nous conservons alors un identifiant aléatoire, le nombre d'utilisations, les dates, le nombre de personnes, l'appartement et la réponse donnée, sans nom, numéro de téléphone ni adresse IP. Ces données servent uniquement à retrouver l'estimation et à limiter les abus. Elles sont stockées par Cloudflare dans l'Union européenne et supprimées au plus tard 30 jours après l'inscription, ou plus tôt si l'assistant y met fin. Les sauvegardes de l'hébergeur peuvent les contenir 7 jours de plus. Une simple visite du site ne crée aucune inscription."
         },
         {
           heading: "Durée de conservation",

@@ -426,7 +426,7 @@ export const en = {
     confidentialite: {
       title: "Privacy Policy",
       subtitle: "Data collected, purposes, retention and your rights.",
-      lastUpdated: "December 22, 2026",
+      lastUpdated: "December 23, 2026",
       sections: [
         {
           heading: "Data Collected",
@@ -439,6 +439,10 @@ export const en = {
         {
           heading: "Cookies and Trackers",
           body: "The site sets no advertising cookies and uses neither Google Analytics nor Meta Pixel. Visits are measured with Cloudflare Web Analytics: a small Cloudflare script counts page views and measures how fast pages load. According to Cloudflare, it uses no cookies or localStorage, and does not try to recognise visitors by their IP address or browser. The language you choose is kept in your browser's localStorage. The map on the Contact page and the reviews shown on the home page come from Google: when they load, your browser contacts Google, which receives your IP address and may set its own cookies. The availability calendar is read from our data host, Supabase."
+        },
+        {
+          heading: "AI Assistants",
+          body: "An AI assistant can sign up anonymously to save the estimate of a stay. We then keep a random ID, the number of uses, the dates, the number of guests, the apartment and the answer given, without a name, phone number or IP address. This data is only used to find the estimate again and to limit abuse. Cloudflare stores it in the European Union. It is deleted at most 30 days after the sign-up, or earlier if the assistant ends it. The host's backups can hold it for 7 more days. Visiting the site does not create a sign-up."
         },
         {
           heading: "Retention Period",
