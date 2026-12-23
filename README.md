@@ -71,6 +71,21 @@ The [Cloudflare Worker](infra/worker/index.js) adds what GitHub Pages cannot ser
 
 An agent can sign up without a name to have its A2A tasks saved, as `/auth.md` explains ([anonymous flow of auth.md](https://workos.com/auth-md)). The code is in [signup.js](infra/worker/signup.js) and [a2a-tasks.js](infra/worker/a2a-tasks.js). Sign-ups and tasks are in a Cloudflare D1 database in the European Union and are deleted after at most 30 days. Visitors never see any of this, and a sign-up gives no access to the site or to bookings. The privacy policy describes what is stored: change both together.
 
+In a browser with [WebMCP](https://developer.chrome.com/docs/ai/webmcp), each page also offers the tools of the MCP server to the visitor's own assistant ([browser-tools.ts](src/lib/browser-tools.ts)). Their descriptions are written into the build from [tools.js](infra/worker/tools.js), so publish the site and the Worker together after a change there. Other browsers load nothing for it. Chrome still keeps WebMCP behind a flag or an [origin trial](https://developer.chrome.com/origintrials/#/register_trial/4163014905550602241).
+
+DNS says where the catalog and the two agents are ([DNS-AID](https://datatracker.ietf.org/doc/draft-mozleywilliams-dawn-dnsaid/), a draft). The records are in Cloudflare, DNS only: change them with the addresses they name.
+
+| Name | Type | Content |
+| --- | --- | --- |
+| `_index._agents` | SVCB | `1 residence-oasis.com. alpn="h3,h2" port=443` |
+| `_index._agents` | TXT | `"well-known=ai-catalog.json"` |
+| `mcp` | SVCB | `1 residence-oasis.com. alpn="h3,h2" port=443` |
+| `mcp` | TXT | `"proto=mcp" "path=/mcp"` |
+| `a2a` | SVCB | `1 residence-oasis.com. alpn="h3,h2" port=443` |
+| `a2a` | TXT | `"proto=a2a" "well-known=agent-card.json"` |
+| `_mcp._agents` | SVCB | `0 mcp.residence-oasis.com.` |
+| `_a2a._agents` | SVCB | `0 a2a.residence-oasis.com.` |
+
 To put the Worker online, publish the site first, because the Worker needs `agents.json`. Then:
 
 1. Sign in with `bunx wrangler login`.

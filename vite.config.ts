@@ -2,6 +2,7 @@ import { defineConfig, loadEnv } from "vite";
 import { reactRouter } from "@react-router/dev/vite";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
+import { TOOL_CARDS } from "./infra/worker/tools.js";
 import { validateClientEnv } from "./scripts/client-env.ts";
 
 // Sitemap and robots.txt are generated in the prebuild step by
@@ -17,7 +18,11 @@ export default defineConfig(({ mode }) => {
     base: "/",
     // The prerendered pages and the browser bundle agree on the copyright year
     // they were built with; the footer then moves to the visitor's year.
-    define: { "import.meta.env.VITE_BUILD_YEAR": JSON.stringify(String(new Date().getFullYear())) },
+    // The browser offers the tools of the MCP server (src/lib/agent-tools.ts).
+    define: {
+      "import.meta.env.VITE_BUILD_YEAR": JSON.stringify(String(new Date().getFullYear())),
+      __AGENT_TOOLS__: JSON.stringify(TOOL_CARDS),
+    },
     // Listen on every interface so a phone on the same Wi-Fi can open the
     // site at http://<laptop IP>:5173 (Vite prints it as "Network").
     server: {

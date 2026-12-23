@@ -96,6 +96,15 @@ export const TOOLS = [
   },
 ];
 
+/** What every tool promises: it only reads. */
+export const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+
+/** The tools as MCP describes them, for the server card and for the visitor's browser (vite.config.ts). */
+export const TOOL_CARDS = TOOLS.map(({ name, title, description, input }) => {
+  const { $schema: _, ...inputSchema } = z.toJSONSchema(input);
+  return { name, title, description, inputSchema, annotations: READ_ONLY };
+});
+
 export function resultsAsMarkdown(results) {
   if (!results.length) return "No page of the site matches these words.";
   return results.map(({ title, url, description }) => `- [${title.replace(/[[\]]/g, "\\$&")}](${url}): ${description}`).join("\n");

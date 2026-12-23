@@ -1,8 +1,7 @@
 import { McpServer, WebStandardStreamableHTTPServerTransport, createMcpHandler, isLegacyRequest } from "@modelcontextprotocol/server";
-import { TOOLS, runTool } from "./tools.js";
+import { READ_ONLY, TOOLS, runTool } from "./tools.js";
 
 export const SERVER_INFO = { name: "residence-oasis", version: "1.0.0" };
-export const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 
 function createServer(loadSite) {
   const server = new McpServer(SERVER_INFO);

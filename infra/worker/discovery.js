@@ -1,10 +1,9 @@
-import * as z from "zod";
 import { CONTENT_SIGNAL } from "../../src/lib/content-signal.ts";
 import { SITE_URL } from "../../src/lib/site-url.ts";
 import { skillId } from "./a2a-message.js";
-import { READ_ONLY, SERVER_INFO } from "./mcp.js";
+import { SERVER_INFO } from "./mcp.js";
 import { SECURITY_SCHEMES, SIGN_UP_FILES } from "./signup-docs.js";
-import { TOOLS } from "./tools.js";
+import { TOOLS, TOOL_CARDS } from "./tools.js";
 
 const NAME = "Résidence Oasis";
 const SUMMARY = "Seven furnished apartments by the night in Filfila, Skikda, Algeria, 700 m from the beach. Search the site, list the apartments and estimate the price of a stay.";
@@ -32,11 +31,6 @@ export const DISCOVERY_LINKS = [
   `</llms.txt>; rel="service-doc"; type="text/plain"`,
 ].join(", ");
 
-const inputSchema = ({ input }) => {
-  const { $schema: _, ...schema } = z.toJSONSchema(input);
-  return schema;
-};
-
 const mcpCard = {
   version: "1.0",
   protocolVersion: "2025-11-25",
@@ -45,13 +39,7 @@ const mcpCard = {
   documentationUrl: at("/llms.txt"),
   transport: { type: "streamable-http", endpoint: at("/mcp") },
   capabilities: { tools: { listChanged: true } },
-  tools: TOOLS.map((tool) => ({
-    name: tool.name,
-    title: tool.title,
-    description: tool.description,
-    inputSchema: inputSchema(tool),
-    annotations: READ_ONLY,
-  })),
+  tools: TOOL_CARDS,
 };
 
 const agentCard = {
