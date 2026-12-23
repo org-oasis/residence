@@ -81,6 +81,12 @@ describe("texts that help a guest", () => {
     }
   });
 
+  test.each([...LOCALES])("%s: the description leaves the floor to the line above it", (lang) => {
+    for (const { description } of Object.values(dictFor(lang).apartmentDescriptions)) {
+      expect(description).not.toMatch(/étage|floor|الطابق/u);
+    }
+  });
+
   test.each([...LOCALES])("%s: the road and the deposit from abroad are answered before the journey", (lang) => {
     const { road, abroad } = dictFor(lang).contact.questions;
     expect(road.answer).toMatch(/200.*300/u);

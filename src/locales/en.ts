@@ -328,11 +328,11 @@ export const en = {
   apartmentDescriptions: {
     "1": {
       name: "Studio Deluxe",
-      description: "On the 1st floor, a studio with an equipped kitchen and a private bathroom."
+      description: "A studio with an equipped kitchen and a private bathroom."
     },
     "2": {
       name: "F2 Double Classic",
-      description: "On the 1st floor, a separate bedroom and an equipped kitchen for a small family."
+      description: "A separate bedroom and an equipped kitchen for a small family."
     },
     "3": {
       name: "F2 Suite Jacuzzi & Sauna",
@@ -340,15 +340,15 @@ export const en = {
     },
     "4": {
       name: "F2 Double Classic",
-      description: "On the 2nd floor, a separate bedroom and an equipped kitchen. Same size and price as N°5."
+      description: "A separate bedroom and an equipped kitchen. Same size and price as N°5."
     },
     "5": {
       name: "F2 Double Classic",
-      description: "On the 2nd floor, a separate bedroom and an equipped kitchen. Same size and price as N°4."
+      description: "A separate bedroom and an equipped kitchen. Same size and price as N°4."
     },
     "6": {
       name: "F2 Deluxe Double",
-      description: "On the 2nd floor, the largest of the classic F2s, with an equipped kitchen and a living room."
+      description: "The largest of the classic F2s, with an equipped kitchen and a living room."
     },
     "7": {
       name: "F3 Private Terrace",
