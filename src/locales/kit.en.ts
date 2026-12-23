@@ -28,6 +28,8 @@ export const kitEn = {
     chipBeach: "700 m from the sea",
     rating: "{rating} on Google",
     guests: "Up to {n} guests",
+    /** The same on a card, where the row has to fit one line of a phone. */
+    guestsMax: "≤ {n} guests",
     size: "{n} m² to yourselves",
     pick: "Choose an apartment",
     photo: "Photo {i} of {n}",

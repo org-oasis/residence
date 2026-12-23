@@ -20,6 +20,7 @@ import { eurFrom, peakRateDzd, tierForType } from "@/data/pricing";
 import ContactButtons from "./apartment-card/ContactButtons";
 import { DZD_UNIT, fill, formatEuro, formatNumber } from "./home/format";
 import { fullNameOf, labelOf } from "./kit/apartment";
+import Ratings from "./kit/Ratings";
 import ResponsivePhoto from "./kit/ResponsivePhoto";
 import DeferredCalendar from "./calendar/DeferredCalendar";
 import SendDates from "./kit/SendDates";
@@ -75,6 +76,7 @@ export default function ApartmentCard({
   );
 
   const apartmentLabel = labelOf(t, apartment);
+  const guests = { n: formatNumber(language, apartment.capacity) };
 
   return (
     <div className="catalog-card">
@@ -102,10 +104,13 @@ export default function ApartmentCard({
       </div>
 
       <div className="catalog-card__body">
+        <Ratings apartment={apartment} compact />
+
         <div className="catalog-card__meta">
           <TooltipButton content={t.apartments.capacityPolicy.tooltip} contentClassName="max-w-[240px] leading-snug">
             <Users aria-hidden="true" />
-            <span>{fill(t.kit.detail.guests, { n: formatNumber(language, apartment.capacity) })}</span>
+            <span aria-hidden="true">{fill(t.kit.detail.guestsMax, guests)}</span>
+            <span className="sr-only">{fill(t.kit.detail.guests, guests)}</span>
             <Info aria-hidden="true" className="catalog-card__info" />
           </TooltipButton>
           <span>

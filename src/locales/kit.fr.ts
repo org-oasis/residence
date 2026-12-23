@@ -22,6 +22,7 @@ export const kitFr: typeof kitEn = {
     chipBeach: "700 m de la mer",
     rating: "{rating} sur Google",
     guests: "Jusqu'à {n} personnes",
+    guestsMax: "≤ {n} personnes",
     size: "{n} m² rien que pour vous",
     pick: "Choisir un appartement",
     photo: "Photo {i} sur {n}",

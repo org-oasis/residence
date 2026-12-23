@@ -22,6 +22,8 @@ export const kitAr: typeof kitEn = {
     chipBeach: "700 م من البحر",
     rating: "{rating} على Google",
     guests: "حتى {n} أشخاص",
+    // Already as short as the sign, which turns round in a right-to-left line.
+    guestsMax: "حتى {n} أشخاص",
     size: "{n} م² لكم وحدكم",
     pick: "اختر شقة",
     photo: "الصورة {i} من {n}",
