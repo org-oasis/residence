@@ -41,7 +41,7 @@ export const kitEn = {
     trustDeposit: "One night's deposit",
     trustArrival: "The rest on arrival",
     trustCancel: "Free cancellation until 7 days before arrival",
-    airbnbRating: "{rating} out of 5, {count} reviews on Airbnb in December 2026",
+    airbnbRating: "{rating} on Airbnb",
     datesTitle: "Are your dates free?",
     datesSend: "Send my dates on WhatsApp",
     /** Above the calendar: what a guest must know before asking for dates. Amounts and sizes come from src/data. */

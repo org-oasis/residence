@@ -43,7 +43,7 @@ export const allApartments: ApartmentProps[] = [
     type: "Studio",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/rooms/1210309363040804447",
-    airbnbRating: { rating: 4.72, count: 36 },
+    airbnbRating: 4.72,
     contactPhone: "213561472990",
     slug: "studio-deluxe-1"
   },
@@ -67,7 +67,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/rooms/1403490902913383980",
-    airbnbRating: { rating: 4.69, count: 29 },
+    airbnbRating: 4.69,
     contactPhone: "213561472990",
     slug: "f2-classique-2"
   },
@@ -93,7 +93,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2-jacuzzi",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine", "Jacuzzi", "Sauna"],
     airbnbLink: "https://www.airbnb.fr/rooms/1406477130010047362",
-    airbnbRating: { rating: 4.85, count: 34 },
+    airbnbRating: 4.85,
     contactPhone: "213561472990",
     slug: "f2-jacuzzi-3"
   },
@@ -120,7 +120,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-4-f2-moderne",
-    airbnbRating: { rating: 4.63, count: 24 },
+    airbnbRating: 4.63,
     contactPhone: "213561472990",
     slug: "f2-moderne-4"
   },
@@ -148,7 +148,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-5-f2-moderne",
-    airbnbRating: { rating: 4.81, count: 32 },
+    airbnbRating: 4.81,
     contactPhone: "213561472990",
     slug: "f2-moderne-5"
   },
@@ -174,7 +174,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F2",
     features: ["Wi-Fi", "TV", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-6-f2-moderne",
-    airbnbRating: { rating: 4.62, count: 13 },
+    airbnbRating: 4.62,
     contactPhone: "213561472990",
     slug: "f2-deluxe-6"
   },
@@ -202,7 +202,7 @@ export const allApartments: ApartmentProps[] = [
     type: "F3",
     features: ["Wi-Fi", "Kitchen", "Bathroom", "Air Conditioning", "Refrigerator", "Oven", "Stove", "Freezer", "Washing Machine", "TV", "Microwave", "Terrace", "Dishwasher", "Electric Shutters", "Private Balcony"],
     airbnbLink: "https://www.airbnb.fr/h/residence-oasis-7-f3-terrasse-privee",
-    airbnbRating: { rating: 5, count: 11 },
+    airbnbRating: 5,
     contactPhone: "213561472990",
     slug: "f3-terrasse-7"
   },

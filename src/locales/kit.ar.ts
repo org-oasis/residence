@@ -35,7 +35,7 @@ export const kitAr: typeof kitEn = {
     trustDeposit: "عربون ليلة واحدة",
     trustArrival: "والباقي عند الوصول",
     trustCancel: "إلغاء مجاني حتى 7 أيام قبل الوصول",
-    airbnbRating: "{rating} من 5، {count} تقييمًا على Airbnb في ديسمبر 2026",
+    airbnbRating: "{rating} على Airbnb",
     datesTitle: "هل تواريخكم متاحة؟",
     datesSend: "أرسل تواريخي عبر واتساب",
     /** Above the calendar: what a guest must know before asking for dates. Amounts and sizes come from src/data. */

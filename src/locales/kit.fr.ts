@@ -35,7 +35,7 @@ export const kitFr: typeof kitEn = {
     trustDeposit: "Une nuit d'acompte",
     trustArrival: "Le reste à l'arrivée",
     trustCancel: "Annulation gratuite jusqu'à 7 jours avant l'arrivée",
-    airbnbRating: "{rating} sur 5, {count} avis sur Airbnb en décembre 2026",
+    airbnbRating: "{rating} sur Airbnb",
     datesTitle: "Vos dates sont libres ?",
     datesSend: "Envoyer mes dates sur WhatsApp",
     /** Above the calendar: what a guest must know before asking for dates. Amounts and sizes come from src/data. */

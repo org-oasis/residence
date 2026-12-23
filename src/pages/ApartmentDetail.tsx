@@ -11,7 +11,6 @@ import {
   Phone,
   Shield,
   Snowflake,
-  Star,
   Telegram,
   Users,
   Waves,
@@ -35,14 +34,14 @@ import { loadGuides } from "@/lib/blog.server";
 import DeferredCalendar from "@/components/calendar/DeferredCalendar";
 import { fullNameOf, labelOf, nameOf, thumbOf } from "@/components/kit/apartment";
 import BookingCta from "@/components/kit/BookingCta";
+import Ratings from "@/components/kit/Ratings";
 import SendDates from "@/components/kit/SendDates";
 import { phoneHref, telegramHref, whatsappHref } from "@/components/kit/contact-links";
 import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
 import { APARTMENT_PHOTO_TRANSITION } from "@/lib/viewTransition";
 import { getFeatureIcon } from "@/lib/iconUtils";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { allApartments, getApartmentBySlug, googleReviews } from "@/data/appData";
-import { useGoogleRating } from "@/lib/google-place";
+import { allApartments, getApartmentBySlug } from "@/data/appData";
 import { currentSeasonKey, eurFrom, peakRateDzd, rateDzd, SEASON_DISPLAY_ORDER, tierForType } from "@/data/pricing";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
 import { apartmentShareImage, buildMeta, fitTitle } from "@/lib/seo";
@@ -123,7 +122,6 @@ export default function ApartmentDetail() {
   // The active-season badge describes the visitor's date, which need not be
   // the date this static page was built. Keep the rate table itself crawlable.
   const season = useSyncExternalStore(subscribeSeason, currentSeasonKey, getPrerenderedSeason);
-  const googleRating = useGoogleRating(googleReviews.rating);
 
   if (!apartment) {
     return <RouteFailurePage language={language} />;
@@ -141,7 +139,6 @@ export default function ApartmentDetail() {
   const extra = tier === "f2jacuzzi" || tier === "f3" ? t.kit.compare.extras[tier] : null;
   const unit = DZD_UNIT[language];
   const price = `${formatNumber(language, apartment.pricedz)} ${unit}`;
-  const rating = formatNumber(language, googleRating, { minimumFractionDigits: 1 });
   const floor = t.floors[String(apartment.floor) as keyof typeof t.floors] || String(apartment.floor);
   const topic = { apartment: { name, id: apartment.id, phone: apartment.contactPhone } };
   const book = whatsappHref(t.contact.message, topic);
@@ -218,25 +215,7 @@ export default function ApartmentDetail() {
                     {tagline}
                   </p>
                 )}
-                <a className="pdp-rating" href={googleReviews.url} target="_blank" rel="noopener noreferrer">
-                  <span className="pdp-rating__stars" aria-hidden="true">
-                    {[0, 1, 2, 3, 4].map((i) => (
-                      <Star key={i} />
-                    ))}
-                  </span>
-                  <span>{fill(d.rating, { rating })}</span>
-                </a>
-                {apartment.airbnbRating && (
-                  <a className="pdp-rating" href={apartment.airbnbLink} target="_blank" rel="noopener noreferrer">
-                    <Airbnb aria-hidden="true" />
-                    <span>
-                      {fill(d.airbnbRating, {
-                        rating: formatNumber(language, apartment.airbnbRating.rating, { minimumFractionDigits: 1 }),
-                        count: apartment.airbnbRating.count,
-                      })}
-                    </span>
-                  </a>
-                )}
+                <Ratings apartment={apartment} />
                 <ul className="pdp-facts">
                   <li>
                     <Users aria-hidden="true" />

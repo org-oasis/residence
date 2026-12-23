@@ -43,11 +43,10 @@ export interface ApartmentProps {
   features: string[];
   airbnbLink?: string;
   /**
-   * What the Airbnb listing shows, read by hand: change the month in
-   * `kit.detail.airbnbRating` with it. Never put it in the structured data,
-   * these are another site's reviews.
+   * What the Airbnb listing shows, read by hand in December 2026. Never put
+   * it in the structured data: these are another site's reviews.
    */
-  airbnbRating?: { rating: number; count: number };
+  airbnbRating?: number;
   contactPhone?: string;
 }
 

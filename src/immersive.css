@@ -281,12 +281,18 @@
 .pdp-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.85rem, 1.25rem + 2vw, 3rem); line-height: 1.12; letter-spacing: -0.02em; color: hsl(var(--foreground)); overflow-wrap: break-word; text-wrap: balance; }
 :lang(ar) .pdp-title { line-height: 1.4; letter-spacing: 0; font-weight: 700; }
 .pdp-tagline { font-size: 1rem; line-height: 1.6; color: hsl(var(--muted-foreground)); max-width: 55ch; text-wrap: pretty; }
-.pdp-rating { position: relative; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; color: hsl(var(--foreground)); width: fit-content; }
-.pdp-rating::after { content: ""; position: absolute; inset: -0.6rem 0; }
-.pdp-rating__stars { display: inline-flex; gap: 0.15rem; color: var(--color-sun); }
-.pdp-rating__stars svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
-.pdp-rating > svg { flex: none; width: 1.15rem; height: 1.15rem; }
-.pdp-rating:hover span:last-child { text-decoration: underline; text-underline-offset: 3px; }
+/* Ratings: the site's icon, five stars in that site's colour, the figure. */
+.ratings { display: grid; justify-items: start; gap: 0.7rem; }
+.rating { --stars: var(--color-sun); position: relative; display: inline-flex; align-items: center; gap: 0.65rem; font-weight: 600; font-variant-numeric: tabular-nums; color: hsl(var(--foreground)); }
+.rating--airbnb { --stars: #ff385c; }
+/* The figure stays one line high; the finger gets 44px. */
+.rating::after { content: ""; position: absolute; inset: -0.6rem 0; }
+.rating__site { display: grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: white; }
+.rating__site svg { width: 1.1rem; height: 1.1rem; }
+.rating--airbnb .rating__site { color: var(--stars); }
+.rating__stars { display: inline-flex; gap: 0.15rem; color: var(--stars); }
+.rating__stars svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.rating:hover .rating__text { text-decoration: underline; text-underline-offset: 3px; }
 .pdp-facts { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; padding-block: 1.1rem; border-block: 1px solid hsl(var(--border)); }
 .pdp-facts li { display: flex; align-items: center; gap: 0.6rem; font-size: 1rem; color: hsl(var(--foreground)); }
 .pdp-facts svg { width: 1.35rem; height: 1.35rem; color: var(--color-lagoon); flex: none; }
@@ -818,7 +824,7 @@ main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 +
 .pdp-hero .chip { color: var(--color-shell); border-color: color-mix(in oklab, var(--color-shell) 38%, transparent); background: color-mix(in oklab, var(--color-palm) 40%, transparent); }
 .pdp-hero :is(.trust, .pdp-facts) svg { color: var(--color-lagoon-light); }
 .pdp-hero .text-link:focus-visible,
-.pdp-hero .pdp-rating:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.pdp-hero .rating:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .pdp-hero .swatch:hover { border-color: color-mix(in oklab, var(--color-shell) 55%, transparent); }
 .pdp-hero .swatch[aria-current="page"] { border-color: var(--color-sun); }
 .pdp-hero .stage { box-shadow: 0 1.5rem 3rem -1.5rem rgb(0 0 0 / 0.55); }
