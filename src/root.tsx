@@ -11,6 +11,7 @@ import {
 } from "react-router";
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import { dictFor, dirFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
+import { FIRST_LOAD_SCRIPT } from "@/lib/loading-screen";
 import "./index.css";
 
 /** Fonts the first screen paints with, by script, in the order they are needed. */
@@ -42,13 +43,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const t = dictFor(lang);
 
   return (
-    <html lang={lang} dir={dir}>
+    // The script below sets `data-loading` here before React starts.
+    <html lang={lang} dir={dir} suppressHydrationWarning>
       <head>
         <meta charSet="UTF-8" />
         <meta
           name="viewport"
           content="width=device-width, initial-scale=1.0"
         />
+        {routeLanguage && <script dangerouslySetInnerHTML={{ __html: FIRST_LOAD_SCRIPT }} />}
         <meta name="author" content="Résidence Oasis" />
         <meta name="theme-color" content="#125665" />
         <link rel="manifest" href="/manifest.json" />

@@ -77,13 +77,15 @@ a:focus-visible .hover-zoom img { transform: scale(1.03); }
 /* ---------- 3. Between pages (View Transitions API, <Link viewTransition>) ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
-  ::view-transition-old(root) { animation: 220ms var(--ease-in-soft) both vt-out; }
-  ::view-transition-new(root) { animation: 560ms var(--ease-settle) both vt-in; }
+  /* The new page fades in over the last one, which stays whole underneath:
+     nothing moves, and the screen never dips to its background in between. */
+  ::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
+  ::view-transition-new(root) { animation: 480ms cubic-bezier(0.4, 0, 0.2, 1) both vt-in; mix-blend-mode: normal; }
+  html[data-navigated] :is(.enter-rise, .enter-lift) { animation: none; }
   /* A named photograph (a card's picture) flies to its place on the next page. */
   ::view-transition-group(*) { animation-duration: 560ms; animation-timing-function: var(--ease-settle); }
 }
-@keyframes vt-out { to { opacity: 0; } }
-@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+@keyframes vt-in { from { opacity: 0; } }
 
 /* ---------- 5. Number ticker ---------- */
 
