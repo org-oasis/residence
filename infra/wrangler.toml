@@ -1,9 +1,21 @@
-name = "residence-oasis-markdown"
-main = "cloudflare-markdown-worker.js"
-compatibility_date = "2026-08-21"
+name = "residence-oasis-agents"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
 
-# The zone already proxies GitHub Pages; this route only adds markdown
-# negotiation on top of it.
-[[routes]]
-pattern = "residence-oasis.com/*"
-zone_name = "residence-oasis.com"
+# Reachable through the site only.
+workers_dev = false
+preview_urls = false
+
+# Pages and agent addresses only: photos, scripts and fonts do not run the
+# Worker, which has 100,000 free requests a day. Without a star, a pattern does
+# not match an address with a query string.
+routes = [
+  { pattern = "residence-oasis.com/", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/index.md", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/fr*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/en*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/ar*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/.well-known/*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/mcp*", zone_name = "residence-oasis.com" },
+  { pattern = "residence-oasis.com/a2a*", zone_name = "residence-oasis.com" },
+]

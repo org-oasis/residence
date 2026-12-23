@@ -1,5 +1,5 @@
 import { afterEach, expect, test } from "bun:test";
-import worker from "../infra/cloudflare-markdown-worker.js";
+import worker from "../infra/worker/index.js";
 
 const origin = "https://residence.example.test";
 const originalFetch = globalThis.fetch;
