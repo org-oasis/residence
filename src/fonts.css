@@ -1,72 +1,140 @@
 /*
- * Self-hosted faces (SIL Open Font License), subset exactly as Google Fonts
- * serves them. The CSP allows fonts from 'self' only. Unicode ranges limit
- * downloads to the scripts on the page; Arabic pages also use Latin faces
- * for mixed text.
+ * Self-hosted faces (SIL Open Font License). The CSP allows fonts from 'self'
+ * only. Unicode ranges limit downloads to the scripts on the page; Arabic pages
+ * also use the Latin faces for digits and names.
  *
- * Lora: the display serif, warm and brushed, variable 400 to 700.
- * Amiri: the Arabic display face (700), same calligraphic root as Lora. Cut
- *   to the basic Arabic block with only the shaping features (joining forms,
- *   required ligatures, marks, kerning): 75 KB instead of 98 KB, as it is the
- *   face of every Arabic h1 and is preloaded there.
- * Readex Pro: the text face for Latin and Arabic alike, variable 160 to 700.
+ * Barlow Condensed: the titles, in one weight (600), whatever weight they ask.
+ * Barlow: the text, in two weights: medium, and bold from 600 up. Regular is too
+ *   thin over the photos and next to the Arabic; 5% larger, both scripts look
+ *   the same size. Neither family is variable on Google Fonts, so
+ *   each weight is a file of its own, 20 KB on every page.
+ *   The Latin files are cut from the full fonts, as Google's own leave out the
+ *   signs of the price tables (≤ and ≈). To make them again:
+ *   python3 -m fontTools.subset Barlow-Medium.ttf --unicodes="<the range below>" --layout-features=kern,liga,locl,ccmp,mark,mkmk,tnum --flavor=woff2 --output-file=public/fonts/barlow-500-latin.woff2
+ * Traditional Arabic: every Arabic letter, titles and text. Its licence forbids
+ *   serving the file, so a visitor who has it (Windows in Arabic, Microsoft
+ *   Office) reads their own copy, and everybody else reads Oasis Naskh.
+ * Oasis Naskh: the same drawing in a free font, Scheherazade New by SIL, cut to
+ *   the Arabic of the site by scripts/cut-naskh.py: 24 KB a weight. The licence
+ *   keeps the original name for the whole font, hence the new one.
+ *   Both are small on their body: size-adjust brings them to the size of Barlow.
+ *   Titles take less of it, under a name of their own, from the same files.
  */
 @font-face {
-  font-family: "Lora";
+  font-family: "Barlow Condensed";
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
-  src: url("/fonts/lora-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  src: url("/fonts/barlow-condensed-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2212, U+2215, U+2248, U+2264-2265, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: "Lora";
+  font-family: "Barlow Condensed";
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
-  src: url("/fonts/lora-latin-ext.woff2") format("woff2");
+  src: url("/fonts/barlow-condensed-600-latin-ext.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: "Amiri";
+  font-family: "Barlow";
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400 500;
   font-display: swap;
-  src: url("/fonts/amiri-arabic.woff2") format("woff2");
-  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+204F, U+2E41;
+  src: url("/fonts/barlow-500-latin.woff2") format("woff2");
+  size-adjust: 105%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2212, U+2215, U+2248, U+2264-2265, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: "Readex Pro";
+  font-family: "Barlow";
   font-style: normal;
-  font-weight: 160 700;
+  font-weight: 400 500;
   font-display: swap;
-  src: url("/fonts/readex-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Readex Pro";
-  font-style: normal;
-  font-weight: 160 700;
-  font-display: swap;
-  src: url("/fonts/readex-latin-ext.woff2") format("woff2");
+  src: url("/fonts/barlow-500-latin-ext.woff2") format("woff2");
+  size-adjust: 105%;
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: "Readex Pro";
+  font-family: "Barlow";
   font-style: normal;
-  font-weight: 160 700;
+  font-weight: 600 700;
   font-display: swap;
-  src: url("/fonts/readex-arabic.woff2") format("woff2");
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+  src: url("/fonts/barlow-700-latin.woff2") format("woff2");
+  size-adjust: 105%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2212, U+2215, U+2248, U+2264-2265, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("/fonts/barlow-700-latin-ext.woff2") format("woff2");
+  size-adjust: 105%;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Traditional Arabic Text";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: local("Traditional Arabic"), local("TraditionalArabic");
+  size-adjust: 165%;
+  unicode-range: U+060C, U+061B, U+061F, U+0621-0655, U+0660-066C, U+0670-0671, U+067E, U+0686, U+0698, U+06A4, U+06A8-06A9, U+06AF, U+06CC, U+200C-200F, U+FD3E-FD3F;
+}
+@font-face {
+  font-family: "Traditional Arabic Text";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: local("Traditional Arabic Bold"), local("TraditionalArabic-Bold");
+  size-adjust: 165%;
+  unicode-range: U+060C, U+061B, U+061F, U+0621-0655, U+0660-066C, U+0670-0671, U+067E, U+0686, U+0698, U+06A4, U+06A8-06A9, U+06AF, U+06CC, U+200C-200F, U+FD3E-FD3F;
+}
+@font-face {
+  font-family: "Oasis Naskh";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("/fonts/naskh-500-arabic.woff2") format("woff2");
+  size-adjust: 125%;
+  unicode-range: U+060C, U+061B, U+061F, U+0621-0655, U+0660-066C, U+0670-0671, U+067E, U+0686, U+0698, U+06A4, U+06A8-06A9, U+06AF, U+06CC, U+200C-200F, U+FD3E-FD3F;
+}
+@font-face {
+  font-family: "Oasis Naskh";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("/fonts/naskh-700-arabic.woff2") format("woff2");
+  size-adjust: 125%;
+  unicode-range: U+060C, U+061B, U+061F, U+0621-0655, U+0660-066C, U+0670-0671, U+067E, U+0686, U+0698, U+06A4, U+06A8-06A9, U+06AF, U+06CC, U+200C-200F, U+FD3E-FD3F;
+}
+@font-face {
+  font-family: "Traditional Arabic Title";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: local("Traditional Arabic Bold"), local("TraditionalArabic-Bold");
+  size-adjust: 143%;
+  unicode-range: U+060C, U+061B, U+061F, U+0621-0655, U+0660-066C, U+0670-0671, U+067E, U+0686, U+0698, U+06A4, U+06A8-06A9, U+06AF, U+06CC, U+200C-200F, U+FD3E-FD3F;
+}
+@font-face {
+  font-family: "Oasis Naskh Title";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/naskh-700-arabic.woff2") format("woff2");
+  size-adjust: 110%;
+  unicode-range: U+060C, U+061B, U+061F, U+0621-0655, U+0660-066C, U+0670-0671, U+067E, U+0686, U+0698, U+06A4, U+06A8-06A9, U+06AF, U+06CC, U+200C-200F, U+FD3E-FD3F;
 }
 
 /* Refresh this four-letter label after changing it in LanguageSelector:
-   python3 -m fontTools.subset public/fonts/readex-arabic.woff2 --text=عربي --layout-features='*' --flavor=woff2 --output-file=public/fonts/readex-arabic-switch.woff2 */
+   python3 -I scripts/cut-naskh.py ScheherazadeNew-Medium.ttf Medium public/fonts/naskh-500-switch.woff2 عربي */
 @font-face {
-  font-family: "Readex Locale Label";
+  font-family: "Oasis Naskh Label";
   font-style: normal;
-  font-weight: 160 700;
+  font-weight: 400 700;
   font-display: swap;
-  src: url("/fonts/readex-arabic-switch.woff2") format("woff2");
+  src: url("/fonts/naskh-500-switch.woff2") format("woff2");
+  size-adjust: 125%;
   unicode-range: U+0628, U+0631, U+0639, U+064A;
 }

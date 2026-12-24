@@ -281,8 +281,8 @@
 .pdp-hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; }
 .pdp-back { margin-bottom: 0.65rem; }
 .pdp-panel { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
-.pdp-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.85rem, 1.25rem + 2vw, 3rem); line-height: 1.12; letter-spacing: -0.02em; color: hsl(var(--foreground)); overflow-wrap: break-word; text-wrap: balance; }
-:lang(ar) .pdp-title { line-height: 1.4; letter-spacing: 0; font-weight: 700; }
+.pdp-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.85rem, 1.25rem + 2vw, 3rem); line-height: 1.12; color: hsl(var(--foreground)); overflow-wrap: break-word; text-wrap: balance; }
+:lang(ar) .pdp-title { line-height: 1.4; font-weight: 700; }
 .pdp-tagline { font-size: 1rem; line-height: 1.6; color: hsl(var(--muted-foreground)); max-width: 55ch; text-wrap: pretty; }
 /* Ratings: the site's icon, five stars in that site's colour, the figure. */
 .ratings { display: grid; justify-items: start; gap: 0.7rem; }
@@ -515,8 +515,8 @@ header[data-on-photo] {
   linear-gradient(to top, color-mix(in oklab, var(--color-palm) 88%, black) 0%, color-mix(in oklab, var(--color-palm) 55%, transparent) 45%, rgb(0 0 0 / 0.15) 100%); }
 .phero--plain { min-height: auto; padding-top: 9rem; padding-bottom: clamp(3.5rem, 7vw, 5rem); background: var(--color-palm); }
 .phero__body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.1rem; max-width: 46rem; }
-.phero__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--color-shell); overflow-wrap: break-word; }
-:lang(ar) .phero__title { line-height: 1.35; letter-spacing: 0; font-weight: 700; }
+.phero__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem); line-height: 1.02; color: var(--color-shell); overflow-wrap: break-word; }
+:lang(ar) .phero__title { line-height: 1.35; font-weight: 700; }
 .phero__title--compact { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.4rem); line-height: 1.1; text-wrap: balance; }
 .phero__lead { font-size: 1.1875rem; line-height: 1.6; color: color-mix(in oklab, var(--color-shell) 86%, transparent); max-width: 38rem; }
 .phero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
@@ -564,6 +564,9 @@ header[data-on-photo] {
 .ticker__viewport {
   flex: 1;
   min-width: 0;
+  /* Room for the letters that go deep under the line in Arabic. */
+  padding-block: 0.4rem;
+  margin-block: -0.4rem;
   /* hidden, not clip: accessibility checkers treat items fully outside a
      hidden box as off screen instead of measuring them on the page ground. */
   overflow: hidden;
@@ -577,7 +580,6 @@ header[data-on-photo] {
   gap: 1.75rem;
   padding-inline-end: 1.75rem;
   white-space: nowrap;
-  font-family: var(--font-display);
   font-size: clamp(1.0625rem, 0.95rem + 0.45vw, 1.3125rem);
   line-height: 1.4;
 }

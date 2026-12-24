@@ -18,8 +18,8 @@ import "./index.css";
 
 /** Fonts the first screen paints with, by script, in the order they are needed. */
 const FONT_PRELOADS = {
-  latin: ["/fonts/readex-latin.woff2", "/fonts/lora-latin.woff2"],
-  ar: ["/fonts/amiri-arabic.woff2", "/fonts/readex-arabic.woff2", "/fonts/lora-latin.woff2", "/fonts/readex-latin.woff2"],
+  latin: ["/fonts/barlow-condensed-600-latin.woff2", "/fonts/barlow-500-latin.woff2", "/fonts/barlow-700-latin.woff2"],
+  ar: ["/fonts/naskh-700-arabic.woff2", "/fonts/naskh-500-arabic.woff2", "/fonts/barlow-condensed-600-latin.woff2", "/fonts/barlow-500-latin.woff2", "/fonts/barlow-700-latin.woff2"],
 } as const;
 
 /** Anchor target rendered by each route, available before hydration. */
@@ -66,8 +66,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         {/* React emits the hero's matching responsive preload from the image's
             fetchPriority; an additional unresponsive preload downloads it twice. */}
         {/* The faces of the first screen, so the hero does not reflow on swap.
-            An Arabic page needs all four: Amiri and Readex for the script, and
-            the Latin files for the digits and the F2/F3 names inside it. */}
+            An Arabic page needs all five: the Naskh for the script, and the
+            Latin files for the digits and the F2/F3 names inside it. */}
         {FONT_PRELOADS[lang === "ar" ? "ar" : "latin"].map((href) => (
           <link key={href} rel="preload" as="font" type="font/woff2" href={href} crossOrigin="anonymous" />
         ))}

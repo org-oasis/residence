@@ -5,7 +5,7 @@
   text-wrap: balance;
   line-height: 1.14;
 }
-:lang(ar) :is(.catalog-card__title, .catalog-amenities h2) { line-height: 1.4; letter-spacing: 0; font-weight: 700; }
+:lang(ar) :is(.catalog-card__title, .catalog-amenities h2) { line-height: 1.4; font-weight: 700; }
 
 .catalog-results { padding-block: clamp(1.25rem, 3vw, 2.25rem) clamp(3rem, 7vw, 5.75rem); }
 :is(.catalog-results, .catalog-comparison) { scroll-margin-block-start: 5rem; }

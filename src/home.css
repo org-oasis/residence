@@ -16,14 +16,13 @@
 
 .h-section {
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(2rem, 1.35rem + 2.4vw, 3.4rem);
   line-height: 1.08;
-  letter-spacing: -0.01em;
   overflow-wrap: break-word;
   min-width: 0;
 }
-:lang(ar) .h-section { line-height: 1.4; letter-spacing: 0; }
+:lang(ar) .h-section { line-height: 1.4; }
 
 .lead {
   font-size: 1.125rem;
@@ -114,15 +113,14 @@
 .hero__content { position: relative; z-index: 1; width: 100%; padding-block: 8rem calc(var(--shore-h-sm) * 1.35 + clamp(1.75rem, 4vh, 2.75rem)); }
 .hero__title {
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(2rem, 1.32rem + 2.45vw, 3.625rem);
   line-height: 1.06;
-  letter-spacing: -0.023em;
   overflow-wrap: break-word;
   min-width: 0;
 }
 .hero__title span { display: block; text-wrap: balance; width: fit-content; }
-:lang(ar) .hero__title { line-height: 1.36; letter-spacing: 0; }
+:lang(ar) .hero__title { line-height: 1.45; margin-block-end: 0.2em; }
 .hero__lead { margin-top: 1rem; max-width: 54ch; font-size: 1rem; line-height: 1.6; color: var(--color-shell); text-wrap: pretty; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.4rem; }
 .hero__facts {
@@ -167,14 +165,13 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 }
 .statement__title {
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(1.55rem, 1.3rem + .95vw, 2rem);
   line-height: 1.14;
-  letter-spacing: -0.012em;
   text-wrap: balance;
 }
 .statement__text { max-width: 62ch; color: var(--home-ink); font-size: 1rem; line-height: 1.65; text-wrap: pretty; }
-:lang(ar) .statement__title { line-height: 1.4; letter-spacing: 0; }
+:lang(ar) .statement__title { line-height: 1.4; }
 @media (min-width: 48rem) { .statement__body { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
 
 /* ---------- Apartment board ---------- */
@@ -349,7 +346,7 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 .chapters__outgoing { pointer-events: none; background-position: center; background-size: cover; }
 .chapters__unavailable { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; text-align: center; }
 .chapters__caption { align-self: center; }
-.chapters__title { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.35rem, 1.1rem + 1.25vw, 2.25rem); line-height: 1.14; text-wrap: balance; }
+.chapters__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.35rem, 1.1rem + 1.25vw, 2.25rem); line-height: 1.14; text-wrap: balance; }
 :lang(ar) .chapters__title { line-height: 1.4; }
 .chapters__text { margin-block-start: .6rem; max-width: 42ch; line-height: 1.6; text-wrap: pretty; }
 @media (min-width: 48rem) {
@@ -363,7 +360,7 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 .amen__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: clamp(2rem, 4vw, 3rem); }
 .amen__item { position: relative; display: flex; flex-direction: column; padding: clamp(1rem, 3vw, 1.75rem); border-radius: 1.25rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
 .amen__item .ib { margin-inline-start: -0.35rem; }
-.amen__title { margin-top: 1rem; font-family: var(--font-display); font-weight: 500; font-size: 1.35rem; line-height: 1.25; overflow-wrap: break-word; }
+.amen__title { margin-top: 1rem; font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; line-height: 1.25; overflow-wrap: break-word; }
 .amen__text { margin-top: 0.5rem; color: hsl(var(--muted-foreground)); line-height: 1.6; }
 @media (max-width: 47.99rem) {
   .amen__item { aspect-ratio: 1; justify-content: center; align-items: center; text-align: center; }
@@ -381,7 +378,7 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 .reviews__score { display: flex; align-items: center; gap: 0.6rem; font-size: 1.05rem; }
 .reviews__score svg { width: 1.25rem; height: 1.25rem; color: var(--color-sun); fill: currentColor; }
 .review { display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: 1.25rem; background: hsl(var(--card)); }
-.review__quote { font-family: var(--font-display); font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.4rem); line-height: 1.45; }
+.review__quote { font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.4rem); line-height: 1.45; }
 .review__quote::before { content: "\201C"; }
 .review__quote::after { content: "\201D"; }
 :lang(fr) .review__quote::before { content: "\00AB\00A0"; }
