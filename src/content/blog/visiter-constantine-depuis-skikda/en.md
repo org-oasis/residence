@@ -1,7 +1,7 @@
 ---
 title: "Constantine from Skikda: is the day trip worth it?"
 description: "Visiting Constantine from Skikda: driving time, what to see, whether to stay overnight, and how to combine the trip with a stay in Filfila."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Is it worth visiting Constantine from Skikda?"
     a: "Yes, if your trip includes at least one night there or a well-planned full day. Constantine is about 90 km from Filfila, a drive of about 1 h 20 that gives access to an urban heritage (Rhummel gorges, suspended bridges, old town) completely different from the Filfila coast. On a rushed same-day round trip, the interest remains real but the time on site becomes limited."

@@ -1,12 +1,12 @@
 ---
 title: "Is Stora Beach Worth the Detour? 2026 Guide"
 description: "Stora beach in Skikda: harbour atmosphere, boat excursions, access from Filfila and a comparison with the region's other beaches for 2026."
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Is Stora beach worth the detour from Filfila?"
     a: "Yes, for an atmosphere different from the classic sandy beaches. Stora combines an active fishing harbour, a smaller beach, and above all the starting point for boat excursions to the rocky coves. Allow about 30 minutes by car from Filfila, making it an easy half-day trip to fit into a stay."
   - q: "What makes Stora beach distinctive?"
-    a: "Unlike Larbi Ben M'hidi or Grande Plage, Stora pairs swimming with the life of an active fishing harbour. The atmosphere is livelier, with colourful boats, fresh fish restaurants right nearby, and direct access to sea excursions toward the caves and coves of the rocky coastline."
+    a: "Unlike Larbi Ben M'hidi (Jeanne d'Arc side) or Grande Plage, Stora pairs swimming with the life of an active fishing harbour. The atmosphere is livelier, with colourful boats, fresh fish restaurants right nearby, and direct access to sea excursions toward the caves and coves of the rocky coastline."
   - q: "Can you take a boat excursion from Stora?"
     a: "Yes, Stora is the preferred starting point for boat excursions along the rocky coast of the Skikda region. These trips reveal coves and sea caves unreachable on foot, a highly recommended activity alongside a classic beach stay."
   - q: "How do you get to Stora from Filfila?"
@@ -14,10 +14,10 @@ faq:
   - q: "Are there restaurants in Stora?"
     a: "Yes, Stora harbour is renowned for its fresh fish restaurants, served just a few metres from the fishing boats. It's one of the best addresses in the region for a seafood lunch or dinner after a day of swimming or a boat excursion."
   - q: "Is Stora suitable for a family stay with children?"
-    a: "Stora works well for a half-day family outing, particularly for watching the fishing boats and possibly boarding a short excursion. For a main beach stay with young children, the Filfila beaches such as Larbi Ben M'hidi remain more suited to daily use, with more direct access from accommodation."
+    a: "Stora works well for a half-day family outing, particularly for watching the fishing boats and possibly boarding a short excursion. For a main beach stay with young children, the Filfila beaches such as Larbi Ben M'hidi (Jeanne d'Arc side) remain more suited to daily use, with more direct access from accommodation."
 ---
 
-<p><strong>Stora beach</strong> is worth the detour, but not for the same reasons as a classic sandy beach like Larbi Ben M'hidi or Grande Plage. Located west of Skikda, Stora combines an active fishing harbour, a seaside-village atmosphere, and above all the starting point for boat excursions toward the coves and caves of the rocky coast. It's a complement rather than a substitute to Filfila's main beaches.</p>
+<p><strong>Stora beach</strong> is worth the detour, but not for the same reasons as a classic sandy beach like Larbi Ben M'hidi (Jeanne d'Arc side) or Grande Plage. Located west of Skikda, Stora combines an active fishing harbour, a seaside-village atmosphere, and above all the starting point for boat excursions toward the coves and caves of the rocky coast. It's a complement rather than a substitute to Filfila's main beaches.</p>
 
 <p>For a traveller planning a stay in Skikda, the question often comes down to this: is it worth spending half a day at Stora rather than at a beach closer to accommodation? This article details what makes Stora distinctive, the activities possible on site, the best way to get there from Filfila, and how to fit it smartly into a stay built around the region's beaches.</p>
 
@@ -31,7 +31,7 @@ faq:
 
 <h3>A smaller but authentic beach</h3>
 
-<p>Stora's beach itself is smaller than Grande Plage or Larbi Ben M'hidi. It wins visitors over less through the size of its sand than through the overall atmosphere of the place: a blend of harbour life, restaurants and excursion departures that fills a full day without being limited to swimming.</p>
+<p>Stora's beach itself is smaller than Grande Plage or Larbi Ben M'hidi (Jeanne d'Arc side). It wins visitors over less through the size of its sand than through the overall atmosphere of the place: a blend of harbour life, restaurants and excursion departures that fills a full day without being limited to swimming.</p>
 
 <h2>Boat excursions from Stora</h2>
 
@@ -49,7 +49,7 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Stora</th><th>Larbi Ben M'hidi / Grande Plage (Filfila)</th></tr>
+    <tr><th>Criterion</th><th>Stora</th><th>Larbi Ben M'hidi (Jeanne d'Arc side) / Grande Plage (Filfila)</th></tr>
   </thead>
   <tbody>
     <tr><td>Atmosphere</td><td>Fishing harbour, lively</td><td>Seaside, family-friendly</td></tr>
@@ -111,7 +111,7 @@ faq:
 <p class="p2">Yes, for a different atmosphere. <strong>Stora</strong> combines an active fishing harbour, a smaller beach, and the starting point for boat excursions. Allow about 30 minutes by car from Filfila.</p>
 
 <h3 class="p1">What makes Stora beach distinctive?</h3>
-<p class="p2">Unlike Larbi Ben M'hidi or Grande Plage, Stora pairs swimming with the life of an active <strong>fishing harbour</strong>, with colourful boats, fresh fish restaurants and direct access to sea excursions.</p>
+<p class="p2">Unlike Larbi Ben M'hidi (Jeanne d'Arc side) or Grande Plage, Stora pairs swimming with the life of an active <strong>fishing harbour</strong>, with colourful boats, fresh fish restaurants and direct access to sea excursions.</p>
 
 <h3 class="p1">Can you take a boat excursion from Stora?</h3>
 <p class="p2">Yes, Stora is the preferred starting point for <strong>boat excursions</strong> along the region's rocky coast. These trips reveal coves and sea caves unreachable on foot.</p>
@@ -123,4 +123,4 @@ faq:
 <p class="p2">Yes, Stora harbour is renowned for its <strong>fresh fish restaurants</strong>, served a few metres from the fishing boats. It's one of the region's best addresses for a seafood lunch.</p>
 
 <h3 class="p1">Is Stora suitable for a family stay with children?</h3>
-<p class="p2">Stora works well for a half-day family outing. For a main beach stay with young children, the <strong>Filfila beaches</strong> such as Larbi Ben M'hidi remain more suited to daily use. See <a href="/en/contact">contact page and directions</a> to organize the stay.</p>
+<p class="p2">Stora works well for a half-day family outing. For a main beach stay with young children, the <strong>Filfila beaches</strong> such as Larbi Ben M'hidi (Jeanne d'Arc side) remain more suited to daily use. See <a href="/en/contact">contact page and directions</a> to organize the stay.</p>

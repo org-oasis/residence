@@ -33,7 +33,7 @@ faq:
 
 <h3>The beaches best suited to children's play</h3>
 
-<p>Filfila and Larbi Ben M'hidi beach (formerly Jeanne d'Arc) offer a gentle slope into the water and easy access from neighbourhood residences, two criteria that matter more than a fixed play structure for younger children's safety. Grande Plage, larger, leaves more space to set up parasols, beach toys and separate play zones between several families.</p>
+<p>Filfila and Larbi Ben M'hidi beach (Jeanne d'Arc side) offer a gentle slope into the water and easy access from neighbourhood residences, two criteria that matter more than a fixed play structure for younger children's safety. Grande Plage, larger, leaves more space to set up parasols, beach toys and separate play zones between several families.</p>
 
 <h3>Beach games without specific equipment</h3>
 

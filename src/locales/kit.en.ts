@@ -57,7 +57,7 @@ export const kitEn = {
     beforeComing: "Before you come: the last 200 to 300 metres of road are not paved. Couples show their family record book or a marriage certificate.",
     essentials: "The essentials",
     beachTitle: "The beach is ten minutes away.",
-    beachText: "Leave the car where it is. Larbi Ben M’hidi beach, formerly Jeanne d’Arc, is 700 m from the door and 7 km long.",
+    beachText: "Leave the car where it is. Larbi Ben M’hidi beach (Jeanne d’Arc side) is 700 m from the door and 7 km long.",
     beachStat: "700 m",
     beachStatLabel: "to the beach, 10 minutes on foot",
     pricesTitle: "Prices through the year",

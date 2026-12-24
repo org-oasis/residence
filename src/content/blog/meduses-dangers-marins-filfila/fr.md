@@ -12,7 +12,7 @@ keywords:
   - piqûre méduse que faire
   - baignade sécurisée filfila
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, avec ses parasols et la mer bleue"
 faq:
   - q: "Y a-t-il des méduses à Filfila ?"
     a: "Des méduses peuvent occasionnellement être signalées sur la côte de Skikda, surtout en fin d'été lorsque l'eau atteint sa température la plus chaude, autour de 26 °C en août. Leur présence reste ponctuelle et non systématique d'une année sur l'autre, contrairement à d'autres zones de la Méditerranée où les bancs sont plus réguliers."
@@ -23,7 +23,7 @@ faq:
   - q: "Existe-t-il des courants dangereux à surveiller ?"
     a: "Comme sur la plupart des plages ouvertes, des courants localisés peuvent se former par vent fort ou mer agitée, en particulier hors des zones surveillées. Se baigner sur les plages surveillées pendant la saison balnéaire et respecter les drapeaux affichés reste la meilleure protection contre ce risque."
   - q: "Faut-il des chaussures d'eau pour se baigner à Filfila ?"
-    a: "Elles ne sont pas indispensables sur les zones de sable fin comme la plage Larbi Ben M'hidi, mais deviennent utiles sur les secteurs plus rocheux, notamment pour éviter tout contact avec des oursins ou des surfaces glissantes en bord d'eau."
+    a: "Elles ne sont pas indispensables sur les zones de sable fin comme la plage Larbi Ben M'hidi (côté Jeanne d'Arc), mais deviennent utiles sur les secteurs plus rocheux, notamment pour éviter tout contact avec des oursins ou des surfaces glissantes en bord d'eau."
   - q: "Où trouver de l'aide en cas de piqûre pendant un séjour à la Résidence Oasis ?"
     a: "Le personnel des plages surveillées dispose généralement du matériel de premiers secours de base pour une piqûre de méduse ou d'oursin. Pour un besoin médical au-delà des premiers gestes, une pharmacie de garde reste accessible à proximité de Filfila, et l'équipe de la résidence peut orienter rapidement vers la ressource la plus proche."
 ---
@@ -67,7 +67,7 @@ faq:
 
 <h3>Où le risque est le plus présent</h3>
 
-<p>Le risque concerne surtout les secteurs rocheux plutôt que le sable fin de la plage Larbi Ben M'hidi, où la fréquentation familiale reste largement dominante. Marcher pieds nus sur des rochers immergés ou légèrement recouverts d'algues augmente le risque de contact accidentel avec un oursin.</p>
+<p>Le risque concerne surtout les secteurs rocheux plutôt que le sable fin de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), où la fréquentation familiale reste largement dominante. Marcher pieds nus sur des rochers immergés ou légèrement recouverts d'algues augmente le risque de contact accidentel avec un oursin.</p>
 
 <h3>Prévenir plutôt que traiter</h3>
 
@@ -142,7 +142,7 @@ faq:
 <p class="p2">Des courants localisés peuvent se former par vent fort ou mer agitée. Se baigner sur les <a href="/fr/blog/plages-surveillees-skikda">plages surveillées de Skikda</a> pendant la saison balnéaire reste la meilleure protection.</p>
 
 <h3 class="p1">Faut-il des chaussures d'eau pour se baigner à Filfila ?</h3>
-<p class="p2">Elles ne sont pas indispensables sur le sable fin de <strong>Larbi Ben M'hidi</strong>, mais deviennent utiles sur les secteurs plus rocheux pour éviter tout contact avec des oursins.</p>
+<p class="p2">Elles ne sont pas indispensables sur le sable fin de <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), mais deviennent utiles sur les secteurs plus rocheux pour éviter tout contact avec des oursins.</p>
 
 <h3 class="p1">Où trouver de l'aide en cas de piqûre pendant un séjour à la Résidence Oasis ?</h3>
 <p class="p2">Le personnel des plages surveillées dispose du matériel de premiers secours de base. Une <a href="/fr/blog/pharmacie-garde-filfila">pharmacie de garde à Filfila</a> reste accessible, et l'équipe de la résidence peut orienter rapidement vers la ressource la plus proche.</p>

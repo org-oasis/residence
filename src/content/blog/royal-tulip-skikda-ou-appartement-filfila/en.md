@@ -6,9 +6,9 @@ faq:
   - q: "Is it better to book the Royal Tulip or an apartment in Filfila?"
     a: "It depends on the stay. The Royal Tulip, a 5-star seafront hotel, is right for being looked after and staying on site. A furnished apartment, 1 km from the hotel and 700 m from the public beach, is better for cooking, staying a week or housing up to 8 people together."
   - q: "How far is the Royal Tulip from Résidence Oasis?"
-    a: "1 km, on foot. The Marina d'Or water park is right next to the hotel. Rusica Park is 600 m from the residence, and the public Larbi Ben M'hidi beach is 700 m away, about ten minutes' walk."
+    a: "1 km, on foot. The Marina d'Or water park is right next to the hotel. Rusica Park is 600 m from the residence, and the public Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about ten minutes' walk."
   - q: "Can you use the Royal Tulip beach without staying at the hotel?"
-    a: "The hotel has a private beach with paid access. Ask the establishment directly about the price, opening days and conditions. For the restaurant, spa and pools, access for visitors is not confirmed. The public Larbi Ben M'hidi beach, 7 km long, remains free."
+    a: "The hotel has a private beach with paid access. Ask the establishment directly about the price, opening days and conditions. The restaurants are open to everyone, even without staying at the hotel. For the spa and pools, access for visitors is not confirmed. The public Larbi Ben M'hidi beach (Jeanne d'Arc side), 7 km long, remains free."
   - q: "Which option suits a large family better?"
     a: "The F3 with terrace, to live in a single home: 132 m², two bedrooms, up to 8 people, with a kitchen and washing machine. At the hotel, ask about room capacity and the price of two rooms for the same dates, then compare with meals included."
   - q: "Is the Royal Tulip more expensive than an apartment?"
@@ -75,10 +75,10 @@ faq:
   <li><strong>Royal Tulip</strong>, 1 km: private beach, paid access</li>
   <li><strong>Marina d'Or</strong>, 1 km, next to the hotel: <a href="/en/blog/marina-dor-water-park-filfila">water park</a>, paid entry</li>
   <li><strong>Rusica Park</strong>, 600 m: <a href="/en/blog/rusica-park-filfila">water park, pools and private beach</a>, paid access</li>
-  <li><strong>Larbi Ben M'hidi beach</strong>, 700 m: <a href="/en/blog/plage-larbi-ben-mhidi">public beach 7 km long</a>, free</li>
+  <li><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), 700 m: <a href="/en/blog/plage-larbi-ben-mhidi">public beach 7 km long</a>, free</li>
 </ul>
 
-<p>Opening days and prices should be checked with each establishment, as they vary with the season. For the restaurant, spa or pools of the Royal Tulip, access for people not staying at the hotel is not confirmed: phone before going.</p>
+<p>Opening days and prices should be checked with each establishment, as they vary with the season. The <a href="/en/restaurants">restaurants of the Royal Tulip</a> are open to everyone. For the spa or pools, access for people not staying at the hotel is not confirmed: phone before going.</p>
 
 <h2>Budget: compare like with like</h2>
 
@@ -135,10 +135,10 @@ faq:
 <p class="p2">It depends on the stay. The <strong>Royal Tulip</strong>, a 5-star seafront hotel, is right for being looked after and staying on site. A <strong>furnished apartment</strong>, 1 km from the hotel and 700 m from the public beach, is better for cooking, staying a week or housing up to 8 people together.</p>
 
 <h3 class="p1">How far is the Royal Tulip from Résidence Oasis?</h3>
-<p class="p2"><strong>1 km, on foot</strong>. The Marina d'Or water park is right next to the hotel. Rusica Park is 600 m from the residence, and the public Larbi Ben M'hidi beach is 700 m away, about ten minutes' walk.</p>
+<p class="p2"><strong>1 km, on foot</strong>. The Marina d'Or water park is right next to the hotel. Rusica Park is 600 m from the residence, and the public Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about ten minutes' walk.</p>
 
 <h3 class="p1">Can you use the Royal Tulip beach without staying at the hotel?</h3>
-<p class="p2">The hotel has a <strong>private beach with paid access</strong>. Ask the establishment directly about the price, opening days and conditions. For the restaurant, spa and pools, access for visitors is not confirmed. The public Larbi Ben M'hidi beach, 7 km long, remains free.</p>
+<p class="p2">The hotel has a <strong>private beach with paid access</strong>. Ask the establishment directly about the price, opening days and conditions. The restaurants are open to everyone, even without staying at the hotel. For the spa and pools, access for visitors is not confirmed. The public Larbi Ben M'hidi beach (Jeanne d'Arc side), 7 km long, remains free.</p>
 
 <h3 class="p1">Which option suits a large family better?</h3>
 <p class="p2">The <strong>F3 with terrace</strong>, to live in a single home: 132 m², two bedrooms, up to 8 people, with a kitchen and washing machine. At the hotel, ask about room capacity and the price of two rooms for the same dates, then compare with meals included.</p>

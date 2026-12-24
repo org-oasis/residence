@@ -25,7 +25,7 @@ faq:
   - q: "Quelle est la meilleure période pour une sortie nature près de Filfila ?"
     a: "De novembre à avril, hors période d'interdiction en forêt. L'automne et l'hiver conviennent aux oiseaux d'eau de Guerbès-Senhadja, mars et avril à la marche dans les collines."
   - q: "Quelle sortie nature choisir avec des enfants ?"
-    a: "La plage Larbi Ben M'hidi reste la plus simple, à 700 m à pied de la Résidence Oasis. Une marche courte en forêt convient à des enfants habitués, hors période d'interdiction. Guerbès-Senhadja demande de rester calme et silencieux."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) reste la plus simple, à 700 m à pied de la Résidence Oasis. Une marche courte en forêt convient à des enfants habitués, hors période d'interdiction. Guerbès-Senhadja demande de rester calme et silencieux."
 ---
 
 <p><strong>Aucune réserve naturelle officielle n'a pu être confirmée à Filfila</strong> : aucun texte de classement n'a été retrouvé sous ce nom. Il existe en revanche des collines boisées, une forêt récréative de 20 hectares à Oued Saboune et, à environ 23 km, une vraie zone humide protégée, Guerbès-Senhadja. C'est elle qu'il faut viser pour observer des oiseaux.</p>
@@ -66,7 +66,7 @@ faq:
 <ul>
   <li><strong>Voir des oiseaux :</strong> Guerbès-Senhadja, avec des jumelles, tôt le matin</li>
   <li><strong>Marcher une heure ou deux :</strong> les collines de Filfila, hors période d'interdiction en forêt</li>
-  <li><strong>Sortir avec de jeunes enfants :</strong> la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, publique et gratuite, à 700 m à pied</li>
+  <li><strong>Sortir avec de jeunes enfants :</strong> la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), publique et gratuite, à 700 m à pied</li>
   <li><strong>Passer une journée sur la côte rocheuse :</strong> le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a>, à environ 2 h de route</li>
   <li><strong>Regarder la mer plutôt que la forêt :</strong> une sortie d'<a href="/fr/blog/observation-dauphins-skikda">observation des dauphins</a> au large de Skikda, sans garantie d'en voir</li>
 </ul>
@@ -129,4 +129,4 @@ faq:
 <p class="p2">De <strong>novembre à avril</strong>, hors période d'interdiction en forêt. L'automne et l'hiver conviennent aux oiseaux d'eau de Guerbès-Senhadja, mars et avril à la marche dans les collines.</p>
 
 <h3 class="p1">Quelle sortie nature choisir avec des enfants ?</h3>
-<p class="p2">La <strong>plage Larbi Ben M'hidi</strong> reste la plus simple, à 700 m à pied de la Résidence Oasis. Une marche courte en forêt convient à des enfants habitués, hors période d'interdiction. Guerbès-Senhadja demande de rester calme et silencieux.</p>
+<p class="p2">La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) reste la plus simple, à 700 m à pied de la Résidence Oasis. Une marche courte en forêt convient à des enfants habitués, hors période d'interdiction. Guerbès-Senhadja demande de rester calme et silencieux.</p>

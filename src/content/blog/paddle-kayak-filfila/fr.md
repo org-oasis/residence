@@ -12,7 +12,7 @@ keywords:
   - location paddle filfila
   - activités nautiques filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Peut-on faire du paddle et du kayak à Filfila ?"
     a: "Oui. Les plages de Filfila, à 700 m de la Résidence Oasis, ont souvent une eau calme tôt le matin, qui se prête au paddle comme au kayak, avec une température proche de 26 °C en août. La saison de baignade s'étend de juin à novembre. Restez près du bord : rejoindre Stora à la pagaie n'est pas une sortie de loisir."

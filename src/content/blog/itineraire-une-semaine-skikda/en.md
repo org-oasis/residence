@@ -29,7 +29,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>1</td><td>Arrival from 14:00, shopping, first swim</td><td>On foot</td></tr>
-    <tr><td>2</td><td>Larbi Ben M'hidi beach</td><td>700 m on foot</td></tr>
+    <tr><td>2</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m on foot</td></tr>
     <tr><td>3</td><td>Stora: harbour, coast road, boat if the sea allows</td><td>22 km, just under 30 min</td></tr>
     <tr><td>4</td><td>Collo or Cap Bougaroun</td><td>85 km, 1 h 35, or 105 km, 2 h</td></tr>
     <tr><td>5</td><td>Rest: beach or water park</td><td>On foot</td></tr>
@@ -41,7 +41,7 @@ faq:
 
 <h2>Days 1 and 2: settle in and enjoy the beach</h2>
 
-<p>The first day stays light. Check-in starts at 14:00, followed by shopping for the first meals and a walk to the sea, about ten minutes away. The second day is for <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, which is public, free and 7 km long. There is room even in high season, if you are ready to walk a little.</p>
+<p>The first day stays light. Check-in starts at 14:00, followed by shopping for the first meals and a walk to the sea, about ten minutes away. The second day is for <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), which is public, free and 7 km long. There is room even in high season, if you are ready to walk a little.</p>
 
 <h2>Day 3: Stora, the harbour and the coast road</h2>
 

@@ -202,13 +202,16 @@ for (const lang of LOCALES) {
       expect(text).toContain(name);
       if (phone) expect(page.links).toContain(`tel:${phone.replaceAll(" ", "")}`);
     }
-    for (const { google } of [...RESTAURANTS, ...AREAS]) {
+    for (const { google } of RESTAURANTS) {
       if (google) expect(page.links.map((href) => href.replaceAll("&amp;", "&"))).toContain(googleMapsLink(google));
     }
     for (const { id, guide } of AREAS) {
       expect(text).toContain(copy.areas[id].title);
       if (guide) expect(page.links).toContain(`/${lang}/blog/${guide}/`);
     }
+    for (const detail of Object.values(copy.details)) expect(text).toContain(detail);
+    // Both complexes say that their restaurants are inside and open to everyone.
+    expect(text.split(copy.inside).length - 1).toBe(AREAS.filter(({ isComplex }) => isComplex).length);
     expect(page.summaries).toBe(copy.faq.items.length);
   });
 

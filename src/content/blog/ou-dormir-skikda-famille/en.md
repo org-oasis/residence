@@ -17,7 +17,7 @@ faq:
     a: "There is no security deposit. There is no cot and no high chair either: you need to bring them."
 ---
 
-<p>To decide <strong>where to stay in Skikda with a family</strong>, start from what you will do each day. If it is the beach, stay in Filfila: Résidence Oasis is 700 m from Larbi Ben M'hidi beach. Take an F2 for up to 4 people and an F3 for up to 8. If you mainly come for the city, the centre makes more sense.</p>
+<p>To decide <strong>where to stay in Skikda with a family</strong>, start from what you will do each day. If it is the beach, stay in Filfila: Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). Take an F2 for up to 4 people and an F3 for up to 8. If you mainly come for the city, the centre makes more sense.</p>
 
 <p>This article compares the three areas, says which apartment to take for the number of children, and lists what the residence does not provide. You will know what to put in the car.</p>
 
@@ -66,7 +66,7 @@ faq:
 
 <h2>The beach and outings with children</h2>
 
-<p>Larbi Ben M'hidi beach is 7 km long. From the residence, allow about ten minutes on foot. In 2023, authorised beaches had lifeguards from 17 June to 30 September, from 9:00 to 19:00. Check this year's hours on site, and stay close to the children even when a lifeguard is there.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is 7 km long. From the residence, allow about ten minutes on foot. In 2023, authorised beaches had lifeguards from 17 June to 30 September, from 9:00 to 19:00. Check this year's hours on site, and stay close to the children even when a lifeguard is there.</p>
 
 <p>Rusica Park, with its water park, is 600 m away on foot. Entry is paid and is not included in the rental. The other <a href="/en/attractions">beaches around the residence</a> need a car, and the page gives the state of the road for each one.</p>
 

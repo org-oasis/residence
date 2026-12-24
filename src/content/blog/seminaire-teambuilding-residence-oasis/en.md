@@ -95,7 +95,7 @@ faq:
 <h3>Nearby group activities</h3>
 
 <ul>
-  <li>A morning walk or run to Larbi Ben M'hidi beach (formerly Jeanne d'Arc)</li>
+  <li>A morning walk or run to Larbi Ben M'hidi beach (Jeanne d'Arc side)</li>
   <li>A team nature outing to the <a href="/en/blog/reserve-guerbes-senhadja">Guerbès-Senhadja</a> wetland, about 23 km away</li>
   <li>A half-day excursion to Stora or the Grande Plage to break the rhythm on a multi-day seminar</li>
   <li>Evening relaxation in the <a href="/en/blog/piscine-residence-oasis">private jacuzzi of the F2 Suite</a>, for the people staying in it</li>

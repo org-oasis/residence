@@ -81,7 +81,7 @@ faq:
 <h2>Les sorties à deux</h2>
 
 <ul>
-  <li>La plage publique Larbi Ben M'hidi, gratuite, à 700 m, environ 10 minutes à pied</li>
+  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), gratuite, à 700 m, environ 10 minutes à pied</li>
   <li>Une marche sur cette plage en fin de journée, en toute saison</li>
   <li>Stora, à 22 km, un peu moins de 30 minutes par la route</li>
   <li>Constantine, à 90 km, 1 h 20, pour une journée entière</li>

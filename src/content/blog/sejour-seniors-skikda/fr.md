@@ -42,7 +42,7 @@ faq:
 
 <h3>La mer à distance de marche, sans long trajet quotidien</h3>
 
-<p>La résidence se trouve à 700 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied, à un rythme tranquille, sans dépendre d'une voiture pour la sortie plage du jour. Ce point compte particulièrement pour un voyageur senior qui préfère limiter les trajets répétés en voiture pendant son séjour.</p>
+<p>La résidence se trouve à 700 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied, à un rythme tranquille, sans dépendre d'une voiture pour la sortie plage du jour. Ce point compte particulièrement pour un voyageur senior qui préfère limiter les trajets répétés en voiture pendant son séjour.</p>
 
 <h2>Quand partir : la saison creuse plutôt que le cœur de l'été</h2>
 
@@ -139,7 +139,7 @@ faq:
 <p class="p2">Skikda dispose de <strong>pharmacies de garde</strong> accessibles en cas de besoin ponctuel, et les numéros d'urgence nationaux restent valables dans toute la wilaya. Voir <a href="/fr/blog/numeros-urgence-skikda">les numéros d'urgence à Skikda</a>.</p>
 
 <h3 class="p1">Faut-il une voiture pour se déplacer à Filfila ?</h3>
-<p class="p2">Non, pas obligatoirement. La <strong>plage Larbi Ben M'hidi</strong> se rejoint à pied depuis la résidence. Une voiture ou un taxi devient utile surtout pour les sorties vers le centre de Skikda, à 20 km, ou au-delà.</p>
+<p class="p2">Non, pas obligatoirement. La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) se rejoint à pied depuis la résidence. Une voiture ou un taxi devient utile surtout pour les sorties vers le centre de Skikda, à 20 km, ou au-delà.</p>
 
 <h3 class="p1">Une caution ou des démarches compliquées sont-elles à prévoir ?</h3>
 <p class="p2">Non. La réservation se fait directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, avec un acompte d'une nuit par virement CCP et <strong>aucune caution demandée</strong>. Une remise de 10 % s'applique à partir de 7 nuits.</p>

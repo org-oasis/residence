@@ -31,7 +31,7 @@ faq:
 
 <h3>July and August: peak heat and crowds</h3>
 
-<p>July and August draw the highest turnout of the year on all the wilaya's beaches, from Larbi Ben M'hidi beach to Grande Plage. Water reaches its annual maximum around 26 °C in August, after exceeding 25 °C as early as July. These two months offer the most stable swimming conditions, at the cost of noticeably higher crowds on the sand and a tighter rental market.</p>
+<p>July and August draw the highest turnout of the year on all the wilaya's beaches, from Larbi Ben M'hidi beach (Jeanne d'Arc side) to Grande Plage. Water reaches its annual maximum around 26 °C in August, after exceeding 25 °C as early as July. These two months offer the most stable swimming conditions, at the cost of noticeably higher crowds on the sand and a tighter rental market.</p>
 
 <h3>September: the ideal transition</h3>
 

@@ -1,7 +1,7 @@
 ---
 title: "What Is the Weather Like in Skikda in Autumn?"
 description: "Skikda's autumn climate: October-to-November temperatures, whether the sea is still swimmable, crowds, rates and the best activities in 2026."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What is the weather like in Skikda in autumn?"
     a: "Autumn in Skikda stays mild, extending the summer: October keeps warm, sunny days, while November brings a cooler transition with more frequent rain. The local Mediterranean climate avoids the sharp temperature drops seen in more continental regions at the same time of year."
@@ -49,7 +49,7 @@ faq:
 
 <p>In Skikda, the <strong>water stays pleasant</strong> from June to November, with peak warmth around 26 °C at the height of summer. In autumn, the sea follows a curve opposite to spring: it stays warm in October thanks to summer's stored heat, then cools progressively through November. Many travellers discovering Skikda off-season are surprised by how mild the water is in October, often more pleasant than in June when the sea has only just come out of winter. In October and November no rescue post is open (in 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm): you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
-<p>That does not mean the coastline loses its appeal once swimming is less comfortable: the beaches of Filfila, Stora, the Grande Plage or Larbi Ben M'hidi (formerly Jeanne d'Arc) remain lovely to walk along or photograph in November, simply without the extended swimming that defines summer.</p>
+<p>That does not mean the coastline loses its appeal once swimming is less comfortable: the beaches of Filfila, Stora, the Grande Plage or Larbi Ben M'hidi (Jeanne d'Arc side) remain lovely to walk along or photograph in November, simply without the extended swimming that defines summer.</p>
 
 <h2>Why choose autumn for a stay in Skikda</h2>
 

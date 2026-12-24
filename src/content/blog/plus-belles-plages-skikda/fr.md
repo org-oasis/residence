@@ -12,12 +12,12 @@ keywords:
   - plage larbi ben m'hidi
   - où se baigner skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quelles sont les plus belles plages de Skikda ?"
-    a: "Cela dépend de votre envie : Larbi Ben M'hidi à Filfila pour une longue plage publique accessible à pied, les plages privées des hôtels, la Grande Plage à Aïn Zouit, ou Stora à côté de son port."
+    a: "Cela dépend de votre envie : Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila pour une longue plage publique accessible à pied, les plages privées des hôtels, la Grande Plage à Aïn Zouit, ou Stora à côté de son port."
   - q: "Quelle est la plage la plus proche de la Résidence Oasis ?"
-    a: "La plage privée de Rusica Park est à 600 m, avec une entrée payante. La plage publique Larbi Ben M'hidi, gratuite, est à 700 m, soit environ 10 minutes à pied."
+    a: "La plage privée de Rusica Park est à 600 m, avec une entrée payante. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), gratuite, est à 700 m, soit environ 10 minutes à pied."
   - q: "Les plages de Skikda sont-elles gratuites ?"
     a: "Les plages publiques sont gratuites, comme le prévoit la loi algérienne. Les plages privées des hôtels, comme celles de Rusica Park et du Royal Tulip, font payer l'entrée. Les prix se demandent sur place."
   - q: "Quelle est la meilleure période pour profiter des plages de Skikda ?"
@@ -25,10 +25,10 @@ faq:
   - q: "Y a-t-il des plages surveillées à Skikda ?"
     a: "Oui, en été, sur les plages autorisées. En 2023, la surveillance allait du 17 juin au 30 septembre, de 9h à 19h. Appelez la protection civile au 14 ou au 1021 pour connaître les plages surveillées cette année."
   - q: "Peut-on rejoindre plusieurs plages de Skikda sans voiture ?"
-    a: "Depuis la résidence, Larbi Ben M'hidi et les plages privées de Rusica Park et du Royal Tulip se rejoignent à pied. Pour Stora (22 km) ou la Grande Plage (33 km), il faut une voiture ou un taxi."
+    a: "Depuis la résidence, Larbi Ben M'hidi (côté Jeanne d'Arc) et les plages privées de Rusica Park et du Royal Tulip se rejoignent à pied. Pour Stora (22 km) ou la Grande Plage (33 km), il faut une voiture ou un taxi."
 ---
 
-<p>Les <strong>plus belles plages de Skikda</strong> dépendent de ce que vous cherchez : la longue plage publique Larbi Ben M'hidi à Filfila, les plages privées payantes des hôtels, la Grande Plage à Aïn Zouit, Stora à côté de son port, ou les plages sauvages de l'est et de l'ouest. Voici leurs distances depuis la Résidence Oasis et les règles de baignade à vérifier.</p>
+<p>Les <strong>plus belles plages de Skikda</strong> dépendent de ce que vous cherchez : la longue plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, les plages privées payantes des hôtels, la Grande Plage à Aïn Zouit, Stora à côté de son port, ou les plages sauvages de l'est et de l'ouest. Voici leurs distances depuis la Résidence Oasis et les règles de baignade à vérifier.</p>
 
 <p>Une plage peut plaire et rester interdite à la baignade. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. Avant chaque sortie, vérifiez la liste de l'année auprès de la protection civile, au 14 ou au 1021, ou de la commune.</p>
 
@@ -36,7 +36,7 @@ faq:
 
 <p>Le littoral de la <strong>wilaya de Skikda</strong> s'étend des deux côtés de la ville. Filfila est à l'est. Stora, Aïn Zouit et Collo sont à l'ouest : pour y aller depuis Filfila, il faut passer Skikda.</p>
 
-<h3>Filfila et la plage Larbi Ben M'hidi</h3>
+<h3>Filfila et la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h3>
 
 <p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, anciennement Jeanne d'Arc, est une plage publique et gratuite de sable, longue de 7 km. Elle est à 700 m de la résidence, environ 10 minutes à pied. En 2023, la baignade y était autorisée entre les postes de la protection civile. Restez loin du rejet d'eaux usées signalé sur cette plage.</p>
 
@@ -59,7 +59,7 @@ faq:
     <tr><th>Plage</th><th>Type</th><th>Distance depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Publique, gratuite</td><td>700 m, environ 10 min à pied</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>Publique, gratuite</td><td>700 m, environ 10 min à pied</td></tr>
     <tr><td>Rusica Park, Royal Tulip</td><td>Privées, entrée payante</td><td>600 m et 1 km</td></tr>
     <tr><td>Belle Vue, La Piscine Beach</td><td>Privées, entrée payante</td><td>2,6 km et 4,9 km</td></tr>
     <tr><td>Stora</td><td>À côté du port de pêche</td><td>22 km, un peu moins de 30 min</td></tr>
@@ -113,22 +113,22 @@ faq:
 
 <ul>
   <li>Emporter de l'eau, un chapeau et de l'ombre : aucun équipement n'est garanti hors des plages privées</li>
-  <li>Se baigner entre les postes de secours, pendant leurs heures, et loin du rejet d'eaux usées à Larbi Ben M'hidi</li>
+  <li>Se baigner entre les postes de secours, pendant leurs heures, et loin du rejet d'eaux usées à Larbi Ben M'hidi (côté Jeanne d'Arc)</li>
   <li>Garder les enfants à portée de main dans l'eau</li>
   <li>Noter les numéros d'urgence : protection civile 14 ou 1021, garde-côtes 1054</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>Pour une plage à pied, choisissez Larbi Ben M'hidi, à 700 m de la résidence. Pour des services payants, regardez les plages privées des hôtels. Pour une sortie en voiture, la Grande Plage et Stora sont à l'ouest de Skikda, et les plages sauvages à l'est de Filfila. Dans tous les cas, la liste des plages autorisées se vérifie chaque été. La <a href="/fr/gallery">galerie photos</a> montre les logements et la plage.</p>
+<p>Pour une plage à pied, choisissez Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence. Pour des services payants, regardez les plages privées des hôtels. Pour une sortie en voiture, la Grande Plage et Stora sont à l'ouest de Skikda, et les plages sauvages à l'est de Filfila. Dans tous les cas, la liste des plages autorisées se vérifie chaque été. La <a href="/fr/gallery">galerie photos</a> montre les logements et la plage.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quelles sont les plus belles plages de Skikda ?</h3>
-<p class="p2">Cela dépend de votre envie : <strong>Larbi Ben M'hidi</strong> à Filfila pour une longue plage publique accessible à pied, les plages privées des hôtels, la <a href="/fr/blog/grande-plage-skikda">Grande Plage</a> à Aïn Zouit, ou Stora à côté de son port.</p>
+<p class="p2">Cela dépend de votre envie : <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) à Filfila pour une longue plage publique accessible à pied, les plages privées des hôtels, la <a href="/fr/blog/grande-plage-skikda">Grande Plage</a> à Aïn Zouit, ou Stora à côté de son port.</p>
 
 <h3 class="p1">Quelle est la plage la plus proche de la Résidence Oasis ?</h3>
-<p class="p2">La plage privée de Rusica Park est à 600 m, avec une entrée payante. La plage publique <strong>Larbi Ben M'hidi</strong>, gratuite, est à 700 m, soit environ 10 minutes à pied.</p>
+<p class="p2">La plage privée de Rusica Park est à 600 m, avec une entrée payante. La plage publique <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), gratuite, est à 700 m, soit environ 10 minutes à pied.</p>
 
 <h3 class="p1">Les plages de Skikda sont-elles gratuites ?</h3>
 <p class="p2">Les <strong>plages publiques</strong> sont gratuites, comme le prévoit la loi algérienne. Les plages privées des hôtels, comme celles de Rusica Park et du Royal Tulip, font payer l'entrée. Les prix se demandent sur place.</p>
@@ -140,4 +140,4 @@ faq:
 <p class="p2">Oui, en été, sur les plages autorisées. En 2023, la surveillance allait du 17 juin au 30 septembre, de 9h à 19h. Appelez la protection civile au <strong>14 ou au 1021</strong> pour connaître les plages surveillées cette année.</p>
 
 <h3 class="p1">Peut-on rejoindre plusieurs plages de Skikda sans voiture ?</h3>
-<p class="p2">Depuis la résidence, <strong>Larbi Ben M'hidi</strong> et les plages privées de Rusica Park et du Royal Tulip se rejoignent à pied. Pour Stora (22 km) ou la Grande Plage (33 km), il faut une voiture ou un taxi.</p>
+<p class="p2">Depuis la résidence, <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) et les plages privées de Rusica Park et du Royal Tulip se rejoignent à pied. Pour Stora (22 km) ou la Grande Plage (33 km), il faut une voiture ou un taxi.</p>

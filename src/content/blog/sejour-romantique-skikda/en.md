@@ -23,7 +23,7 @@ faq:
   - q: "What is the nightly rate for an F2 with jacuzzi for a romantic stay?"
     a: "The base rate (rest of the year) starts from €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA per night for the F2 with jacuzzi and sauna. Rates then vary by season, with the full grid available when booking directly by WhatsApp."
   - q: "What romantic activities can a couple do around Filfila?"
-    a: "Larbi Ben M'hidi beach 700 m from the residence, a boat trip from Stora harbour, a fresh fish dinner by the sea, and a sunset outing on the Filfila hills make up an easy programme, mostly reachable without a car for the nearby activities."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) 700 m from the residence, a boat trip from Stora harbour, a fresh fish dinner by the sea, and a sunset outing on the Filfila hills make up an easy programme, mostly reachable without a car for the nearby activities."
   - q: "Should a couple book far in advance for a romantic stay in peak season?"
     a: "Yes, since the F2 jacuzzi is a unique apartment in the residence, it books up earlier than the other formats in July-August. Reaching out by WhatsApp a few weeks ahead is recommended to secure the desired dates, especially for a specific weekend."
 ---
@@ -103,7 +103,7 @@ faq:
 
 <h3>The beach a few minutes' walk away</h3>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, 700 m from the residence, allows for a late-afternoon swim or an evening walk without organising a trip. The water stays around 26 °C in August, making it possible to enjoy the sea late in the day without feeling any chill.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), 700 m from the residence, allows for a late-afternoon swim or an evening walk without organising a trip. The water stays around 26 °C in August, making it possible to enjoy the sea late in the day without feeling any chill.</p>
 
 <h3>A fresh fish dinner in Stora</h3>
 
@@ -148,7 +148,7 @@ faq:
 <p class="p2">The base rate starts <strong>from €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night. Rates then vary by season, with the full grid available when booking directly by WhatsApp.</p>
 
 <h3 class="p1">What romantic activities can a couple do around Filfila?</h3>
-<p class="p2"><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> 700 m away, a boat trip from <a href="/en/blog/plage-stora">Stora</a>, a fresh fish dinner, and a <a href="/en/blog/coucher-soleil-skikda">sunset</a> on the Filfila hills make up an easy programme, without a car except for Stora.</p>
+<p class="p2"><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) 700 m away, a boat trip from <a href="/en/blog/plage-stora">Stora</a>, a fresh fish dinner, and a <a href="/en/blog/coucher-soleil-skikda">sunset</a> on the Filfila hills make up an easy programme, without a car except for Stora.</p>
 
 <h3 class="p1">Should a couple book far in advance for a romantic stay in peak season?</h3>
 <p class="p2">Yes, since the <strong>F2 jacuzzi is unique</strong> in the residence, it books up earlier than the other formats in July-August. Reaching out via the <a href="/en/contact">contact page and directions</a> a few weeks ahead is recommended.</p>

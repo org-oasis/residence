@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 faq:
   - q: "Peut-on louer du matériel de plage directement à Filfila ?"
-    a: "Oui. Sur les plages surveillées de Filfila, dont la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), des loueurs saisonniers installent des stands de parasols et transats pendant toute la saison de baignade, de juin à novembre. L'offre est plus dense en juillet-août et se réduit en dehors de la haute saison, où il vaut mieux apporter son propre équipement léger."
+    a: "Oui. Sur les plages surveillées de Filfila, dont la plage Larbi Ben M'hidi (côté Jeanne d'Arc), des loueurs saisonniers installent des stands de parasols et transats pendant toute la saison de baignade, de juin à novembre. L'offre est plus dense en juillet-août et se réduit en dehors de la haute saison, où il vaut mieux apporter son propre équipement léger."
   - q: "Faut-il réserver le matériel de plage à l'avance ?"
     a: "Ce n'est généralement pas nécessaire : la location se fait sur place, à la journée ou à la demi-journée, directement auprès des stands installés sur le sable. En très haute saison (juillet-août), arriver tôt le matin permet d'avoir plus facilement le choix de l'emplacement, notamment sur les plages les plus fréquentées."
   - q: "Peut-on louer un kayak ou un pédalo à Filfila ?"
@@ -28,7 +28,7 @@ faq:
     a: "La résidence est à environ 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher ou déposer du matériel loué sur place, sans dépendre entièrement d'un transport motorisé pour chaque aller-retour."
 ---
 
-<p>À <strong>Filfila</strong>, les plages surveillées comme la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), longue d'environ 7 km, accueillent des loueurs saisonniers de parasols, transats et parfois de kayaks pendant toute la saison de baignade, de juin à novembre. La location se fait généralement sur place, sans réservation, ce qui évite de voyager avec un équipement encombrant pour un court séjour.</p>
+<p>À <strong>Filfila</strong>, les plages surveillées comme la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, accueillent des loueurs saisonniers de parasols, transats et parfois de kayaks pendant toute la saison de baignade, de juin à novembre. La location se fait généralement sur place, sans réservation, ce qui évite de voyager avec un équipement encombrant pour un court séjour.</p>
 
 <p>Pour un voyageur qui prépare son séjour à la Résidence Oasis, la question revient souvent : faut-il apporter son propre matériel de plage ou compter sur une location locale ? Cet article fait le point sur l'offre réelle disponible à Filfila et sur la côte de Skikda, les types d'équipements que l'on peut trouver, une fourchette de prix indicative, et les bons réflexes pour organiser des journées plage sans mauvaise surprise.</p>
 
@@ -54,7 +54,7 @@ faq:
 
 <h3>Les plages de Filfila, l'offre la plus proche de la résidence</h3>
 
-<p>À Filfila, la plage Larbi Ben M'hidi concentre la plus grande partie de l'offre de location de matériel, du fait de sa longueur et de sa fréquentation. C'est aussi la plage la plus pratique pour les séjours à la Résidence Oasis, du fait de sa proximité immédiate. Pour comparer les différentes options du secteur, <a href="/fr/blog/meilleure-plage-filfila">un article dédié aux meilleures plages de Filfila</a> détaille les particularités de chaque site.</p>
+<p>À Filfila, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) concentre la plus grande partie de l'offre de location de matériel, du fait de sa longueur et de sa fréquentation. C'est aussi la plage la plus pratique pour les séjours à la Résidence Oasis, du fait de sa proximité immédiate. Pour comparer les différentes options du secteur, <a href="/fr/blog/meilleure-plage-filfila">un article dédié aux meilleures plages de Filfila</a> détaille les particularités de chaque site.</p>
 
 <h3>Stora et les autres plages de la wilaya</h3>
 
@@ -67,7 +67,7 @@ faq:
     <tr><th>Secteur</th><th>Parasols / transats</th><th>Kayaks / pédalos</th><th>Distance depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi (Filfila)</td><td>Offre la plus dense</td><td>Variable selon la saison</td><td>Environ 700 m, accessible à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc, Filfila)</td><td>Offre la plus dense</td><td>Variable selon la saison</td><td>Environ 700 m, accessible à pied</td></tr>
     <tr><td>Stora</td><td>Offre limitée</td><td>Occasionnelle, liée aux excursions</td><td>Environ 30 minutes en voiture</td></tr>
     <tr><td>Grande Plage (Aïn Zouit) / centre Skikda</td><td>Offre variable</td><td>Occasionnelle</td><td>Environ 33 km / environ 20 km</td></tr>
   </tbody>
@@ -127,14 +127,14 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Louer du <strong>matériel de plage à Filfila</strong> reste simple pendant la saison de baignade, surtout sur la plage Larbi Ben M'hidi où l'offre de parasols, transats et parfois de kayaks est la plus dense de la wilaya. Pour un court séjour, la location sur place suffit largement ; pour un séjour plus long ou hors saison, apporter son propre équipement léger garantit plus de flexibilité. Pour découvrir d'autres plages à combiner avec votre séjour, <a href="/fr/blog/plage-stora">l'article consacré à la plage de Stora</a> et <a href="/fr/gallery">la galerie photos de la résidence</a> complètent utilement la préparation, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des activités disponibles autour de Filfila.</p>
+<p>Louer du <strong>matériel de plage à Filfila</strong> reste simple pendant la saison de baignade, surtout sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) où l'offre de parasols, transats et parfois de kayaks est la plus dense de la wilaya. Pour un court séjour, la location sur place suffit largement ; pour un séjour plus long ou hors saison, apporter son propre équipement léger garantit plus de flexibilité. Pour découvrir d'autres plages à combiner avec votre séjour, <a href="/fr/blog/plage-stora">l'article consacré à la plage de Stora</a> et <a href="/fr/gallery">la galerie photos de la résidence</a> complètent utilement la préparation, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des activités disponibles autour de Filfila.</p>
 
 <p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on louer du matériel de plage directement à Filfila ?</h3>
-<p class="p2">Oui. Sur les plages surveillées de Filfila, dont la <strong>plage Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc), des loueurs saisonniers installent des stands de parasols et transats pendant toute la saison de baignade, de juin à novembre. L'offre est plus dense en juillet-août.</p>
+<p class="p2">Oui. Sur les plages surveillées de Filfila, dont la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), des loueurs saisonniers installent des stands de parasols et transats pendant toute la saison de baignade, de juin à novembre. L'offre est plus dense en juillet-août.</p>
 
 <h3 class="p1">Faut-il réserver le matériel de plage à l'avance ?</h3>
 <p class="p2">Ce n'est généralement pas nécessaire : la location se fait sur place, <strong>à la journée ou à la demi-journée</strong>, directement auprès des stands installés sur le sable. En très haute saison, arriver tôt le matin facilite le choix de l'emplacement.</p>

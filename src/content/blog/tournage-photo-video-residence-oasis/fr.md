@@ -58,7 +58,7 @@ faq:
 
 <h2>Lumière et extérieurs à proximité</h2>
 
-<p>La plage Larbi Ben M'hidi (ex-Jeanne d'Arc) est à <strong>700 m</strong>, environ 10 minutes à pied. Elle est longue de 7 km. D'autres plages de la côte sont listées sur la page <a href="/fr/attractions">plages et sites autour de la résidence</a>. Pour filmer sur une plage ou dans un autre lieu public, demandez d'abord aux autorités locales si une autorisation est nécessaire : le propriétaire ne peut donner son accord que pour la résidence.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, environ 10 minutes à pied. Elle est longue de 7 km. D'autres plages de la côte sont listées sur la page <a href="/fr/attractions">plages et sites autour de la résidence</a>. Pour filmer sur une plage ou dans un autre lieu public, demandez d'abord aux autorités locales si une autorisation est nécessaire : le propriétaire ne peut donner son accord que pour la résidence.</p>
 
 <h3>Meilleurs moments pour la lumière naturelle</h3>
 

@@ -21,7 +21,7 @@ faq:
   - q: "Peut-on changer de l'argent dans la rue à Skikda ?"
     a: "Non. Le change dans la rue est illégal en Algérie et expose à des poursuites, à de faux billets et à une somme incomplète. Changer uniquement à la banque ou à un guichet agréé, avec le passeport, et garder les bordereaux : la douane peut les demander à la sortie du pays."
   - q: "Faut-il payer pour accéder à la plage ?"
-    a: "Non pour les plages publiques, comme Larbi Ben M'hidi à Filfila : l'accès est gratuit. La location d'un parasol ou d'une place de parking peut être payante ; demander le tarif et l'autorisation avant de s'installer. Les plages privées des hôtels sont payantes."
+    a: "Non pour les plages publiques, comme Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila : l'accès est gratuit. La location d'un parasol ou d'une place de parking peut être payante ; demander le tarif et l'autorisation avant de s'installer. Les plages privées des hôtels sont payantes."
   - q: "Comment vérifier une location de vacances avant de payer ?"
     a: "Demander l'adresse exacte, téléphoner, obtenir une vidéo du logement et comparer le numéro avec celui du site officiel. Ne jamais payer tout le séjour à l'avance. À la Résidence Oasis, une seule nuit est demandée par virement CCP, et les bons numéros figurent sur la page contact."
   - q: "Que faire en cas de vol ou d'escroquerie pendant le séjour ?"
@@ -118,7 +118,7 @@ faq:
 <p class="p2">Non. Le change dans la rue est <strong>illégal en Algérie</strong> et expose à des poursuites, à de faux billets et à une somme incomplète. Changer uniquement à la banque ou à un guichet agréé, avec le passeport, et garder les bordereaux : la douane peut les demander à la sortie du pays.</p>
 
 <h3 class="p1">Faut-il payer pour accéder à la plage ?</h3>
-<p class="p2">Non pour les plages publiques, comme <strong>Larbi Ben M'hidi</strong> à Filfila : l'accès est gratuit. La location d'un parasol ou d'une place de parking peut être payante ; demander le tarif et l'autorisation avant de s'installer. Les plages privées des hôtels sont payantes.</p>
+<p class="p2">Non pour les plages publiques, comme <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) à Filfila : l'accès est gratuit. La location d'un parasol ou d'une place de parking peut être payante ; demander le tarif et l'autorisation avant de s'installer. Les plages privées des hôtels sont payantes.</p>
 
 <h3 class="p1">Comment vérifier une location de vacances avant de payer ?</h3>
 <p class="p2">Demander l'adresse exacte, téléphoner, obtenir une vidéo du logement et comparer le numéro avec celui du <strong>site officiel</strong>. Ne jamais payer tout le séjour à l'avance. À la Résidence Oasis, une seule nuit est demandée par virement CCP, et les bons numéros figurent sur la page contact.</p>

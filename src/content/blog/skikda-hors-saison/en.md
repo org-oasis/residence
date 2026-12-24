@@ -1,7 +1,7 @@
 ---
 title: "Is Skikda Pleasant Off-Season? 2026 Guide"
 description: "Skikda off-season: climate, activities, budget and local life from October to May. What the wilaya really offers outside the beach season."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Is Skikda pleasant off-season?"
     a: "Yes. From October to May, Skikda keeps real appeal: mild climate, coastal hikes, heritage, local markets and an authentic neighbourhood pace. Swimming becomes secondary for most visitors, but the natural setting and calmer rhythm appeal to a growing number of travellers, especially those looking to avoid the summer crowds."

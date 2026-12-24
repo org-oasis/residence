@@ -34,7 +34,7 @@ export const en = {
     },
     restaurants: {
       title: "Restaurants in Skikda, Stora and Filfila | Résidence Oasis",
-      description: "42 places to eat in Skikda, Stora and Filfila: fish, grills, burgers, Algerian cooking. Distance from the residence, Google rating and phone."
+      description: "40 places to eat in Skikda, Stora and Filfila: fish, grills, pizzas, Algerian cooking. Specialities, Google rating and phone of each restaurant."
     },
     reglement: {
       title: "House Rules | Résidence Oasis Skikda",
@@ -146,7 +146,7 @@ export const en = {
       },
       place: {
         title: "Where we are",
-        body: "In Filfila, 700 m from Larbi Ben M'hidi beach, formerly Jeanne d'Arc. Rusica Park is 600 m away and the centre of Skikda 20 km away. The last 200 to 300 metres of the road are not paved.",
+        body: "In Filfila, 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). Rusica Park is 600 m away and the centre of Skikda 20 km away. The last 200 to 300 metres of the road are not paved.",
         link: "See the beaches"
       },
       guides: {
@@ -193,7 +193,7 @@ export const en = {
       features: {
         beachfront: {
           title: "The beach on foot",
-          description: "Larbi Ben M'hidi beach, formerly Jeanne d'Arc, is 700 m away, about 10 minutes on foot."
+          description: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot."
         },
         pools: {
           title: "A water park next door",
@@ -278,7 +278,7 @@ export const en = {
       q2: "Is there a security hold?",
       a2: "No security hold. No card blocking. You pay only what is agreed.",
       q3: "How far is the beach?",
-      a3: "Larbi Ben M'hidi beach, formerly Jeanne d'Arc, is 700 m away, about 10 minutes on foot.",
+      a3: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot.",
       q4: "Is the Wi-Fi fast?",
       a4: "Yes, 240 Mbps fibre with a dedicated modem per floor for better signal distribution and stable speed in every apartment. Ideal for Zoom, streaming and remote work.",
       q5: "Do you accept families with children?",

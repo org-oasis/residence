@@ -1,12 +1,11 @@
 import { Link } from "react-router";
-import { ArrowRight } from "@/components/icons";
+import { ArrowRight, MapPin } from "@/components/icons";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import PlacePhoto from "@/components/kit/PlacePhoto";
 import { formatKm } from "@/components/beaches/km";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { areaAnchor, restaurantsIn, type Area } from "@/data/restaurants";
 import { useLocalizedHref } from "@/lib/i18n";
-import GoogleRating from "./GoogleRating";
 import RestaurantRow from "./RestaurantRow";
 import { useRestaurantCopy } from "./useRestaurantCopy";
 
@@ -34,9 +33,12 @@ export default function AreaSection({ area, tint }: AreaSectionProps) {
         {copy.title}
       </h2>
       <p className="lead">{copy.text}</p>
-      {area.google && (
-        <p className="area__rating">
-          <GoogleRating listing={area.google} name={area.google.name} showName />
+      {area.isComplex && (
+        <p className="chips area__inside">
+          <span className="chip">
+            <MapPin aria-hidden="true" />
+            {r.inside}
+          </span>
         </p>
       )}
       {area.guide && (

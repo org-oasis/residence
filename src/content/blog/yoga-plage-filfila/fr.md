@@ -1,6 +1,6 @@
 ---
 title: "Peut-on pratiquer le yoga en plein air à Filfila ?"
-description: "Yoga en plein air à Filfila : la plage Larbi Ben M'hidi, la terrasse du F3, les heures de lever du soleil mois par mois et le matériel à apporter."
+description: "Yoga en plein air à Filfila : la plage Larbi Ben M'hidi (côté Jeanne d'Arc), la terrasse du F3, les heures de lever du soleil par mois et le matériel."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "que faire"
@@ -12,10 +12,10 @@ keywords:
   - étirements plage filfila
   - détente vacances skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Lumière de fin de journée sur la plage Larbi Ben M'hidi à Filfila, près de Skikda"
+heroAlt: "Lumière de fin de journée sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, près de Skikda"
 faq:
   - q: "Peut-on pratiquer le yoga en plein air à Filfila ?"
-    a: "Oui. La plage Larbi Ben M'hidi est publique, gratuite et longue de 7 km. On y trouve facilement un coin tranquille tôt le matin. La résidence n'organise pas de cours : la pratique est libre et autonome."
+    a: "Oui. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite et longue de 7 km. On y trouve facilement un coin tranquille tôt le matin. La résidence n'organise pas de cours : la pratique est libre et autonome."
   - q: "Quel est le meilleur moment de la journée pour une séance de yoga sur la plage ?"
     a: "Le début de matinée, avant 8 h en été. Le soleil se lève vers 5 h 25 à la mi-juillet et vers 6 h 15 à la mi-septembre. La fin d'après-midi convient aussi, une fois la chaleur retombée."
   - q: "Faut-il apporter son propre tapis de yoga en vacances à Skikda ?"
@@ -28,13 +28,13 @@ faq:
     a: "Nous n'avons pas pu confirmer de cours régulier à Filfila. Les hôtels voisins ou les salles de sport du centre de Skikda, à environ 20 km, peuvent renseigner. Il faut appeler avant de se déplacer."
 ---
 
-<p>Oui, le <strong>yoga en plein air</strong> se pratique librement à Filfila : la plage Larbi Ben M'hidi, publique et gratuite, s'étend sur <strong>7 km</strong>, assez pour dérouler un tapis loin du monde tôt le matin. La résidence n'organise ni cours ni séance : chacun vient avec son tapis, choisit son heure et pratique seul ou à deux.</p>
+<p>Oui, le <strong>yoga en plein air</strong> se pratique librement à Filfila : la plage Larbi Ben M'hidi (côté Jeanne d'Arc), publique et gratuite, s'étend sur <strong>7 km</strong>, assez pour dérouler un tapis loin du monde tôt le matin. La résidence n'organise ni cours ni séance : chacun vient avec son tapis, choisit son heure et pratique seul ou à deux.</p>
 
 <p>Pas de professeur, donc pas d'horaire à respecter non plus. Reste à choisir le bon endroit, la bonne heure et à emporter ce qui ne se trouve pas sur place. Voici les repères utiles, de la plage à la terrasse du F3.</p>
 
-<h2>Sur la plage Larbi Ben M'hidi</h2>
+<h2>Sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (ex-Jeanne d'Arc) se rejoint à pied depuis le quartier : 700 m, une dizaine de minutes. Le sable tassé, juste au-dessus de la zone mouillée, tient mieux sous les pieds que le sable sec et mou du haut de plage.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) se rejoint à pied depuis le quartier : 700 m, une dizaine de minutes. Le sable tassé, juste au-dessus de la zone mouillée, tient mieux sous les pieds que le sable sec et mou du haut de plage.</p>
 
 <h3>Choisir son emplacement</h3>
 
@@ -119,7 +119,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on pratiquer le yoga en plein air à Filfila ?</h3>
-<p class="p2">Oui. La plage Larbi Ben M'hidi est publique, gratuite et longue de <strong>7 km</strong>. On y trouve facilement un coin tranquille tôt le matin. La résidence n'organise pas de cours : la pratique est libre et autonome.</p>
+<p class="p2">Oui. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite et longue de <strong>7 km</strong>. On y trouve facilement un coin tranquille tôt le matin. La résidence n'organise pas de cours : la pratique est libre et autonome.</p>
 
 <h3 class="p1">Quel est le meilleur moment de la journée pour une séance de yoga sur la plage ?</h3>
 <p class="p2">Le <strong>début de matinée</strong>, avant 8 h en été. Le soleil se lève vers 5 h 25 à la mi-juillet et vers 6 h 15 à la mi-septembre. La fin d'après-midi convient aussi, une fois la chaleur retombée.</p>

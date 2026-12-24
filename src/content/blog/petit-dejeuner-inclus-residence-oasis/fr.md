@@ -115,7 +115,7 @@ faq:
 
 <h2>Petit-déjeuner et rythme des journées à Filfila</h2>
 
-<p>La liberté du petit-déjeuner prend tout son sens une fois la journée type du séjour installée. La Résidence Oasis se trouve à <strong>700 m de la mer</strong>, ce qui permet de prendre son temps le matin puis de rejoindre la plage Larbi Ben M'hidi à pied sans contrainte d'horaire de restaurant. Pendant la saison de baignade, de juin à novembre, avec une eau qui atteint environ 26 °C en août, beaucoup de voyageurs préfèrent un petit-déjeuner léger et rapide avant de profiter des heures les plus agréables en mer, puis un repas plus complet au retour, préparé dans la cuisine de l'appartement ou pris dans un restaurant local.</p>
+<p>La liberté du petit-déjeuner prend tout son sens une fois la journée type du séjour installée. La Résidence Oasis se trouve à <strong>700 m de la mer</strong>, ce qui permet de prendre son temps le matin puis de rejoindre la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied sans contrainte d'horaire de restaurant. Pendant la saison de baignade, de juin à novembre, avec une eau qui atteint environ 26 °C en août, beaucoup de voyageurs préfèrent un petit-déjeuner léger et rapide avant de profiter des heures les plus agréables en mer, puis un repas plus complet au retour, préparé dans la cuisine de l'appartement ou pris dans un restaurant local.</p>
 
 <h3>Un rythme qui s'adapte à chaque composition de groupe</h3>
 

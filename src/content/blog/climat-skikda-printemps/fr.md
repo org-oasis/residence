@@ -65,7 +65,7 @@ faq:
 
 <p>À Skikda, l'<strong>eau atteint une température confortable</strong> pour la majorité des visiteurs de juin à novembre, avec un pic autour de 26 °C en plein cœur de l'été. En 2023, les postes de secours étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h. Au printemps, la mer reste en phase de réchauffement : elle a emmagasiné peu de chaleur depuis l'hiver et reste fraîche, y compris en mai, jour de grand soleil.</p>
 
-<p>Cela ne signifie pas que le littoral perd tout intérêt : les plages de Filfila, de Stora, de la Grande Plage ou encore de Larbi Ben M'hidi (ex-Jeanne d'Arc) restent superbes à visiter, marcher ou photographier au printemps, simplement sans la composante baignade prolongée qui caractérise l'été.</p>
+<p>Cela ne signifie pas que le littoral perd tout intérêt : les plages de Filfila, de Stora, de la Grande Plage ou encore de Larbi Ben M'hidi (côté Jeanne d'Arc) restent superbes à visiter, marcher ou photographier au printemps, simplement sans la composante baignade prolongée qui caractérise l'été.</p>
 
 <h2>Pourquoi choisir le printemps pour un séjour à Skikda</h2>
 

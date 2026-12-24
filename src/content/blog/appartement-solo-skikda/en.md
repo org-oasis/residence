@@ -84,7 +84,7 @@ faq:
 
 <h2>What to do on foot from the studio</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is 700 m away, about ten minutes on foot. It is 7 km long, which leaves plenty of room to walk in any season. Rusica Park is 600 m away and Marina d'Or 1 km. The page on the <a href="/en/attractions">beaches around the residence</a> gives the other distances.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 700 m away, about ten minutes on foot. It is 7 km long, which leaves plenty of room to walk in any season. Rusica Park is 600 m away and Marina d'Or 1 km. The page on the <a href="/en/attractions">beaches around the residence</a> gives the other distances.</p>
 
 <h2>Booking the studio</h2>
 

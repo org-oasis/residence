@@ -1,12 +1,12 @@
 ---
 title: "Are There Lifeguarded Beaches in Skikda? Posts and Hours"
 description: "Yes: 36 supervised beaches were announced in Skikda in 2025, with civil protection posts in summer. Dates, hours, flags and banned beaches."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Are there lifeguarded beaches in Skikda?"
     a: "Yes. In summer the civil protection service watches the beaches where swimming is authorised. The press announced 36 of them in the province in June 2025."
   - q: "Which beaches are supervised?"
-    a: "The list is set each summer by an order of the wali. In 2023 it included Larbi Ben M'hidi, Grande Plage, Miramar and Château Vert. For the current summer, call 14 or 1021."
+    a: "The list is set each summer by an order of the wali. In 2023 it included Larbi Ben M'hidi (Jeanne d'Arc side), Grande Plage, Miramar and Château Vert. For the current summer, call 14 or 1021."
   - q: "At what time are the beaches supervised?"
     a: "In 2023, from 9 am to 7 pm, from 17 June to 30 September. Early in the morning, in the evening and out of season nobody is on duty."
   - q: "How do you know if swimming is safe on a given day?"
@@ -14,7 +14,7 @@ faq:
   - q: "What should you do on an unsupervised beach?"
     a: "First check that swimming is not banned there. If it is not, stay within your depth, with other people, keep your eyes on the children and carry a charged phone."
   - q: "Is the beach nearest to Filfila supervised?"
-    a: "Larbi Ben M'hidi beach, 700 m from the residence, was authorised in 2023 between the civil protection posts. Settle near one of them."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m from the residence, was authorised in 2023 between the civil protection posts. Settle near one of them."
 ---
 
 <p>Yes, <strong>there are lifeguarded beaches in Skikda</strong>. Each summer the civil protection service runs rescue posts on the beaches where swimming is authorised. In June 2025 the press announced 36 of them in the province, across ten coastal communes. The other beaches are not supervised, and on many of them swimming is banned.</p>
@@ -27,7 +27,7 @@ faq:
 
 <h3>A beach can be supervised only in part</h3>
 
-<p>Larbi Ben M'hidi beach is about 7 km long. On the 2023 list, swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet on either side. So settle near a post, not just near a car park.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is about 7 km long. On the 2023 list, swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet on either side. So settle near a post, not just near a car park.</p>
 
 <h3>The private beaches of the resorts</h3>
 
@@ -42,7 +42,7 @@ faq:
     <tr><th>Beach</th><th>Swimming in 2023</th><th>Good to know</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Authorised between the posts</td><td>On foot from Filfila</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>Authorised between the posts</td><td>On foot from Filfila</td></tr>
     <tr><td>Miramar and Château Vert</td><td>Authorised</td><td>In the city of Skikda</td></tr>
     <tr><td>Grande Plage</td><td>Authorised</td><td>In Aïn Zouit, about 33 km from Filfila</td></tr>
     <tr><td>Les Calatines</td><td>Banned</td><td>In Aïn Zouit, no supervision</td></tr>
@@ -109,7 +109,7 @@ faq:
 <p class="p2">Yes. In summer the civil protection service watches the beaches where swimming is authorised. The press announced <strong>36 of them in the province in June 2025</strong>.</p>
 
 <h3 class="p1">Which beaches are supervised?</h3>
-<p class="p2">The list is set each summer by an order of the wali. In 2023 it included <strong>Larbi Ben M'hidi, Grande Plage, Miramar and Château Vert</strong>. For the current summer, call 14 or 1021.</p>
+<p class="p2">The list is set each summer by an order of the wali. In 2023 it included <strong>Larbi Ben M'hidi (Jeanne d'Arc side), Grande Plage, Miramar and Château Vert</strong>. For the current summer, call 14 or 1021.</p>
 
 <h3 class="p1">At what time are the beaches supervised?</h3>
 <p class="p2">In 2023, <strong>from 9 am to 7 pm</strong>, from 17 June to 30 September. Early in the morning, in the evening and out of season nobody is on duty.</p>
@@ -121,4 +121,4 @@ faq:
 <p class="p2">First check that swimming is not banned there. If it is not, stay <strong>within your depth</strong>, with other people, keep your eyes on the children and carry a charged phone.</p>
 
 <h3 class="p1">Is the beach nearest to Filfila supervised?</h3>
-<p class="p2">Larbi Ben M'hidi beach, 700 m from the residence, was authorised in 2023 <strong>between the civil protection posts</strong>. Settle near one of them.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m from the residence, was authorised in 2023 <strong>between the civil protection posts</strong>. Settle near one of them.</p>

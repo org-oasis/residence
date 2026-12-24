@@ -28,7 +28,7 @@ faq:
     a: "Il n'y a pas de caution. Il n'y a pas non plus de lit bébé ni de chaise haute : il faut les apporter."
 ---
 
-<p>Pour savoir <strong>où dormir à Skikda en famille</strong>, partez de ce que vous ferez chaque jour. Si c'est la plage, logez à Filfila : la Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi. Prenez un F2 jusqu'à 4 personnes et un F3 jusqu'à 8. Si vous venez surtout pour la ville, le centre est plus logique.</p>
+<p>Pour savoir <strong>où dormir à Skikda en famille</strong>, partez de ce que vous ferez chaque jour. Si c'est la plage, logez à Filfila : la Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Prenez un F2 jusqu'à 4 personnes et un F3 jusqu'à 8. Si vous venez surtout pour la ville, le centre est plus logique.</p>
 
 <p>Cet article compare les trois secteurs, dit quel appartement prendre selon le nombre d'enfants, et liste ce que la résidence ne fournit pas. Vous saurez ce qu'il faut mettre dans la voiture.</p>
 
@@ -77,7 +77,7 @@ faq:
 
 <h2>La plage et les sorties avec des enfants</h2>
 
-<p>La plage Larbi Ben M'hidi est longue de 7 km. Depuis la résidence, comptez environ dix minutes à pied. En 2023, les plages autorisées étaient surveillées du 17 juin au 30 septembre, de 9 h à 19 h. Vérifiez les horaires de l'année sur place, et restez près des enfants même quand un maître-nageur est là.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est longue de 7 km. Depuis la résidence, comptez environ dix minutes à pied. En 2023, les plages autorisées étaient surveillées du 17 juin au 30 septembre, de 9 h à 19 h. Vérifiez les horaires de l'année sur place, et restez près des enfants même quand un maître-nageur est là.</p>
 
 <p>Rusica Park, avec son parc aquatique, est à 600 m à pied. L'entrée est payante et n'est pas comprise dans la location. Les autres <a href="/fr/attractions">plages autour de la résidence</a> demandent la voiture, et la page donne l'état de la route pour chacune.</p>
 

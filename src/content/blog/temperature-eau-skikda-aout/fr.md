@@ -113,7 +113,7 @@ faq:
 
 <h2>Où loger pour profiter de l'eau chaude d'août à Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), ce qui permet des allers-retours fréquents vers la mer pendant les journées les plus chaudes de l'année. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec la climatisation nécessaire pour bien récupérer entre deux sessions de baignade.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), ce qui permet des allers-retours fréquents vers la mer pendant les journées les plus chaudes de l'année. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec la climatisation nécessaire pour bien récupérer entre deux sessions de baignade.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

@@ -1,7 +1,7 @@
 ---
 title: "What to Do in Skikda When the Wind Picks Up?"
 description: "Strong wind in Skikda: water activities on hold, sheltered sites to prioritise, and how to plan a day without depending on the beach."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What to do in Skikda when the wind picks up?"
     a: "Several options don't depend on a calm sea: the Skikda museum, the historic mosques and the souks downtown for a cultural outing, or, outside the fire season, a hike through Filfila forest, better sheltered from the wind than the coastline. Skikda sits 20 km from Filfila, about 25 to 30 minutes by road, making it easy to switch to these alternatives as soon as the sea picks up."

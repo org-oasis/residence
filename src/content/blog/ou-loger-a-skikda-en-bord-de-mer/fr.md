@@ -27,7 +27,7 @@ faq:
     a: "Le stationnement est gratuit dans la rue en face, sans gardien ni clôture. Il n'y a pas de réception : le propriétaire répond par téléphone, WhatsApp ou Telegram. Pour une arrivée le soir ou la nuit, convenez de l'heure avant le voyage."
 ---
 
-<p>Pour <strong>loger à Skikda près de la mer</strong>, regardez d'abord Filfila si vous voulez aller à la plage à pied. Deux hôtels y ont une plage privée, à entrée payante. La Résidence Oasis se trouve à 700 m de la plage publique Larbi Ben M'hidi, soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau.</p>
+<p>Pour <strong>loger à Skikda près de la mer</strong>, regardez d'abord Filfila si vous voulez aller à la plage à pied. Deux hôtels y ont une plage privée, à entrée payante. La Résidence Oasis se trouve à 700 m de la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau.</p>
 
 <p>Cet article compare Filfila, le centre de Skikda et Stora, puis l'hôtel et l'appartement. Il ne donne ni prix ni classement des autres établissements : leurs tarifs se demandent sur place ou par téléphone.</p>
 
@@ -39,7 +39,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Route depuis la résidence</td><td>Sur place</td><td>20 km, 25 min</td><td>22 km, un peu moins de 30 min</td></tr>
-    <tr><td>Plage à pied</td><td>Larbi Ben M'hidi, publique, 7 km de long</td><td>À demander selon l'adresse</td><td>À demander selon l'adresse</td></tr>
+    <tr><td>Plage à pied</td><td>Larbi Ben M'hidi (côté Jeanne d'Arc), publique, 7 km de long</td><td>À demander selon l'adresse</td><td>À demander selon l'adresse</td></tr>
     <tr><td>À proximité</td><td>Rusica Park et Royal Tulip</td><td>La ville et son port de commerce</td><td>Le port de pêche</td></tr>
   </tbody>
 </table>

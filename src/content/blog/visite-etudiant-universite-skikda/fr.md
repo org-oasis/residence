@@ -74,7 +74,7 @@ faq:
 
 <h3>Pour passer du temps ensemble</h3>
 
-<p>La plage Larbi Ben M'hidi est à 700 m. D'autres <a href="/fr/attractions">plages autour de la résidence</a> se trouvent plus loin sur la côte. Les lieux à voir en ville sont présentés dans le guide des <a href="/fr/blog/sites-touristiques-wilaya-skikda">sites de la wilaya de Skikda</a>.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m. D'autres <a href="/fr/attractions">plages autour de la résidence</a> se trouvent plus loin sur la côte. Les lieux à voir en ville sont présentés dans le guide des <a href="/fr/blog/sites-touristiques-wilaya-skikda">sites de la wilaya de Skikda</a>.</p>
 
 <h2>Réserver le séjour</h2>
 

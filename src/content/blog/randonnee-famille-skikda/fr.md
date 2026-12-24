@@ -72,7 +72,7 @@ faq:
     <tr><td>Âge conseillé</td><td>À partir de 6-7 ans environ</td><td>Dès la petite enfance sur les tronçons courts</td></tr>
     <tr><td>Poussette</td><td>Non recommandée</td><td>Possible sur certaines portions courtes</td></tr>
     <tr><td>Distance depuis Filfila</td><td>~30 minutes en voiture</td><td>Quelques minutes à pied ou en voiture</td></tr>
-    <tr><td>Combinable avec la plage</td><td>Oui, avec la Grande Plage de Stora</td><td>Oui, avec la plage Larbi Ben M'hidi</td></tr>
+    <tr><td>Combinable avec la plage</td><td>Oui, avec la Grande Plage de Stora</td><td>Oui, avec la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td></tr>
   </tbody>
 </table>
 
@@ -93,7 +93,7 @@ faq:
 
 <h2>Combiner randonnée et plage le même jour</h2>
 
-<p>C'est la formule la plus courante pour une famille en séjour à Filfila : une marche courte en matinée sur l'un des deux sentiers, suivie d'un retour à la plage Larbi Ben M'hidi ou à la Grande Plage de Stora l'après-midi. Ce rythme évite d'épuiser les plus jeunes tout en variant le programme d'une journée de séjour à l'autre, sans sacrifier ni la sortie nature ni la baignade.</p>
+<p>C'est la formule la plus courante pour une famille en séjour à Filfila : une marche courte en matinée sur l'un des deux sentiers, suivie d'un retour à la plage Larbi Ben M'hidi (côté Jeanne d'Arc) ou à la Grande Plage de Stora l'après-midi. Ce rythme évite d'épuiser les plus jeunes tout en variant le programme d'une journée de séjour à l'autre, sans sacrifier ni la sortie nature ni la baignade.</p>
 
 <h2>Où loger pour faciliter les sorties en famille</h2>
 

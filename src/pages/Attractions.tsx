@@ -34,7 +34,7 @@ const MIN_BEACH_KM = Math.min(...BEACHES.map((b) => b.km));
 /** The article that says where swimming is authorised or banned, and how to check. */
 const SWIM_RULES_GUIDE = "restrictions-baignade-skikda";
 /** The photograph beside the link to the restaurants. */
-const EAT_PHOTO: PlacePhotoId = "stora-beach";
+const EAT_PHOTO: PlacePhotoId = "filfila-sunset";
 /** Every free photograph on this page, in reading order. */
 const PAGE_PHOTOS: readonly PlacePhotoId[] = [
   ...(["east", "west"] as const).flatMap((side) => beachesBy("wild", side).flatMap(({ placePhoto }) => placePhoto ?? [])),

@@ -91,7 +91,7 @@ faq:
 
 <h3>If the Answer Is No</h3>
 
-<p>The party is then held elsewhere: a table at a restaurant, a function room, or a family picnic on the public Larbi Ben M'hidi beach, 700 m away. The residence houses everyone before and after, in quiet.</p>
+<p>The party is then held elsewhere: a table at a restaurant, a function room, or a family picnic on the public Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away. The residence houses everyone before and after, in quiet.</p>
 
 <h2>Best Practices When the Party Is Accepted</h2>
 

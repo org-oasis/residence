@@ -50,7 +50,7 @@ export const kitFr: typeof kitEn = {
     beforeComing: "Avant de venir : les 200 à 300 derniers mètres de route ne sont pas goudronnés. Les couples présentent leur livret de famille ou un acte de mariage.",
     essentials: "L'essentiel",
     beachTitle: "La plage est à dix minutes.",
-    beachText: "Laissez la voiture où elle est. La plage Larbi Ben M’hidi, anciennement Jeanne d’Arc, est à 700 m de la porte et s’étend sur 7 km.",
+    beachText: "Laissez la voiture où elle est. La plage Larbi Ben M’hidi (côté Jeanne d’Arc) est à 700 m de la porte et s’étend sur 7 km.",
     beachStat: "700 m",
     beachStatLabel: "de la plage, 10 minutes à pied",
     pricesTitle: "Les prix selon la saison",

@@ -91,7 +91,7 @@ faq:
     <tr><th>Trajet depuis Filfila</th><th>Distance</th><th>Durée sans circulation</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi</td><td>700 m</td><td>environ 10 minutes à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>environ 10 minutes à pied</td></tr>
     <tr><td>Centre de Skikda</td><td>environ 20 km</td><td>25 minutes en voiture</td></tr>
     <tr><td>Stora</td><td>environ 22 km</td><td>un peu moins de 30 minutes</td></tr>
     <tr><td>Annaba</td><td>85 km</td><td>1 h 25</td></tr>

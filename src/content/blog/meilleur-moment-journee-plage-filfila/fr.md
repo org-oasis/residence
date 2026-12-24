@@ -12,7 +12,7 @@ keywords:
   - heure baignade skikda
   - éviter chaleur plage filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quel est le meilleur moment de la journée pour profiter de la plage à Filfila ?"
     a: "Le créneau 8h-11h et celui de 16h-19h restent les plus confortables : lumière douce, chaleur supportable et moindre affluence. Entre 12h et 16h, le soleil est au plus fort et l'exposition prolongée devient risquée, surtout pour les enfants, ce qui pousse beaucoup de familles à réserver cette plage horaire pour une pause ombragée."
@@ -46,7 +46,7 @@ faq:
 
 <h3>Moins de monde, plus d'espace</h3>
 
-<p>La plage reste généralement moins fréquentée en matinée, ce qui facilite l'installation, la surveillance des enfants et l'accès aux meilleures portions de sable, notamment sur la longue étendue de la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), qui s'étire sur environ 7 km.</p>
+<p>La plage reste généralement moins fréquentée en matinée, ce qui facilite l'installation, la surveillance des enfants et l'accès aux meilleures portions de sable, notamment sur la longue étendue de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), qui s'étire sur environ 7 km.</p>
 
 <h2>Pourquoi éviter le créneau 12h-16h en haute saison</h2>
 

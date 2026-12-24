@@ -12,7 +12,7 @@ keywords:
   - climatisation coupure skikda
   - voyager skikda électricité
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Les coupures de courant sont-elles fréquentes à Skikda ?"
     a: "Nous n'avons pas de chiffres fiables pour le dire. La demande monte pendant les vagues de chaleur, et un orage peut toucher les lignes. Prévoyez une lampe et une batterie externe."

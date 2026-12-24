@@ -1,7 +1,7 @@
 ---
 title: "What Water Activities Can You Do in Skikda?"
 description: "Jet-ski, paddleboarding, boat trips, diving and a water park: a full tour of water activities in Skikda and Filfila, just 700 m from the sea."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What water activities can you do in Skikda?"
     a: "The Skikda coast lets you try jet-skiing, paddleboarding, kayaking, tubing, boat excursions to the coves, snorkelling and guided scuba diving. The swimming season runs from June to November, with water reaching about 26°C in August, leaving plenty of time to combine several of these activities in a single stay."

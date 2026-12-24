@@ -12,7 +12,7 @@ keywords:
   - jellyfish sting what to do
   - safe swimming filfila
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Are there jellyfish at Filfila?"
     a: "Jellyfish can occasionally be reported along the Skikda coast, especially in late summer when the water reaches its warmest, around 26°C in August. Their presence stays occasional and isn't guaranteed year to year, unlike some other Mediterranean areas where shoals return more regularly."
@@ -23,7 +23,7 @@ faq:
   - q: "Are there dangerous currents to watch out for?"
     a: "As on most open beaches, localized currents can form in strong wind or rough seas, particularly outside supervised areas. Swimming at supervised beaches during the swimming season and respecting posted flags remains the best protection against this risk."
   - q: "Do you need water shoes to swim at Filfila?"
-    a: "They aren't essential on fine-sand stretches like Larbi Ben M'hidi beach, but become useful on rockier sections, particularly to avoid any contact with sea urchins or slippery surfaces at the water's edge."
+    a: "They aren't essential on fine-sand stretches like Larbi Ben M'hidi beach (Jeanne d'Arc side), but become useful on rockier sections, particularly to avoid any contact with sea urchins or slippery surfaces at the water's edge."
   - q: "Where can you get help for a sting during a stay at Résidence Oasis?"
     a: "Staff at supervised beaches generally carry basic first-aid supplies for a jellyfish or sea urchin sting. For a medical need beyond first response, an on-call pharmacy remains reachable near Filfila, and the residence team can quickly point you to the closest resource."
 ---
@@ -67,7 +67,7 @@ faq:
 
 <h3>Where the risk is highest</h3>
 
-<p>The risk mainly concerns rocky stretches rather than the fine sand of Larbi Ben M'hidi beach, where family attendance largely dominates. Walking barefoot on submerged rocks or ones lightly covered in algae increases the risk of accidental contact with a sea urchin.</p>
+<p>The risk mainly concerns rocky stretches rather than the fine sand of Larbi Ben M'hidi beach (Jeanne d'Arc side), where family attendance largely dominates. Walking barefoot on submerged rocks or ones lightly covered in algae increases the risk of accidental contact with a sea urchin.</p>
 
 <h3>Prevention over treatment</h3>
 
@@ -142,7 +142,7 @@ faq:
 <p class="p2">Localized currents can form in strong wind or rough seas. Swimming at <a href="/en/blog/plages-surveillees-skikda">supervised beaches in Skikda</a> during the swimming season remains the best protection.</p>
 
 <h3 class="p1">Do you need water shoes to swim at Filfila?</h3>
-<p class="p2">They aren't essential on the fine sand of <strong>Larbi Ben M'hidi</strong>, but become useful on rockier sections to avoid any contact with sea urchins.</p>
+<p class="p2">They aren't essential on the fine sand of <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side), but become useful on rockier sections to avoid any contact with sea urchins.</p>
 
 <h3 class="p1">Where can you get help for a sting during a stay at Résidence Oasis?</h3>
 <p class="p2">Staff at supervised beaches carry basic first-aid supplies. An <a href="/en/blog/pharmacie-garde-filfila">on-call pharmacy at Filfila</a> remains reachable, and the residence team can quickly point you to the closest resource.</p>

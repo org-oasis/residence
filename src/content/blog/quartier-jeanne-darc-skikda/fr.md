@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 faq:
   - q: "Qu'est-ce que le quartier Jeanne d'Arc à Skikda ?"
-    a: "C'est un quartier de la commune de Filfila, dans la wilaya de Skikda, à 20 km du centre-ville. Il partage son nom avec la plage voisine, aujourd'hui appelée Larbi Ben M'hidi et longue de 7 km."
+    a: "C'est un quartier de la commune de Filfila, dans la wilaya de Skikda, à 20 km du centre-ville. Il partage son nom avec la plage voisine, aujourd'hui appelée Larbi Ben M'hidi (côté Jeanne d'Arc) et longue de 7 km."
   - q: "Pourquoi le quartier et la plage n'ont-ils pas le même nom ?"
     a: "La plage s'appelait autrefois Jeanne d'Arc et porte aujourd'hui le nom de Larbi Ben M'hidi. L'ancien nom sert encore pour le quartier. Sur une carte, cherchez les deux noms."
   - q: "À quelle distance de la mer se trouve le quartier Jeanne d'Arc ?"
@@ -23,7 +23,7 @@ faq:
   - q: "Comment se rendre au quartier Jeanne d'Arc depuis Skikda ou les aéroports ?"
     a: "Le centre de Skikda est à 20 km, soit 25 minutes sans circulation. Skikda n'a pas d'aéroport : ceux de Constantine et d'Annaba sont à environ 100 km chacun."
   - q: "Que trouve-t-on près du quartier Jeanne d'Arc ?"
-    a: "La plage Larbi Ben M'hidi à 700 m de la résidence, Rusica Park à 600 m et le Royal Tulip à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence, Rusica Park à 600 m et le Royal Tulip à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver."
   - q: "Le quartier Jeanne d'Arc convient-il à un premier séjour à Skikda ?"
     a: "Oui, si la plage est la priorité : elle est à environ 10 minutes à pied de la résidence. Pour visiter la ville et ses sites archéologiques, prévoyez 20 km de route."
 ---
@@ -44,7 +44,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>à pied</td></tr>
-    <tr><td>Plage Larbi Ben M'hidi</td><td>700 m</td><td>environ 10 min à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>environ 10 min à pied</td></tr>
     <tr><td>Royal Tulip, Marina d'Or</td><td>1 km</td><td>à pied</td></tr>
     <tr><td>Centre de Skikda</td><td>20 km</td><td>25 min</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>un peu moins de 30 min</td></tr>
@@ -58,9 +58,9 @@ faq:
 
 <p>Le nom de Jeanne d'Arc sert encore pour le quartier. Pour un visiteur, le point pratique est simple : cherchez les deux noms sur une carte et vérifiez que le résultat se trouve bien à Filfila.</p>
 
-<h2>La plage Larbi Ben M'hidi</h2>
+<h2>La plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est une plage publique de sable, longue de 7 km et gratuite. Depuis la résidence, on y va à pied en 10 minutes environ. Les autres <a href="/fr/attractions">plages autour de la résidence</a> sont présentées sur une page à part, avec leur distance.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est une plage publique de sable, longue de 7 km et gratuite. Depuis la résidence, on y va à pied en 10 minutes environ. Les autres <a href="/fr/attractions">plages autour de la résidence</a> sont présentées sur une page à part, avec leur distance.</p>
 
 <h3>La baignade et les maîtres-nageurs</h3>
 
@@ -110,7 +110,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Qu'est-ce que le quartier Jeanne d'Arc à Skikda ?</h3>
-<p class="p2">C'est un quartier de la commune de <strong>Filfila</strong>, dans la wilaya de Skikda, à 20 km du centre-ville. Il partage son nom avec la plage voisine, aujourd'hui appelée <strong>Larbi Ben M'hidi</strong> et longue de 7 km.</p>
+<p class="p2">C'est un quartier de la commune de <strong>Filfila</strong>, dans la wilaya de Skikda, à 20 km du centre-ville. Il partage son nom avec la plage voisine, aujourd'hui appelée <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) et longue de 7 km.</p>
 
 <h3 class="p1">Pourquoi le quartier et la plage n'ont-ils pas le même nom ?</h3>
 <p class="p2">La plage s'appelait autrefois Jeanne d'Arc et porte aujourd'hui le nom de <strong>Larbi Ben M'hidi</strong>. L'ancien nom sert encore pour le quartier. Sur une carte, cherchez les deux noms.</p>
@@ -122,7 +122,7 @@ faq:
 <p class="p2">Le centre de Skikda est à <strong>20 km</strong>, soit 25 minutes sans circulation. Skikda n'a pas d'aéroport : ceux de <strong>Constantine</strong> et d'<strong>Annaba</strong> sont à environ 100 km chacun.</p>
 
 <h3 class="p1">Que trouve-t-on près du quartier Jeanne d'Arc ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi à 700 m de la résidence, <strong>Rusica Park</strong> à 600 m et le <strong>Royal Tulip</strong> à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence, <strong>Rusica Park</strong> à 600 m et le <strong>Royal Tulip</strong> à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver.</p>
 
 <h3 class="p1">Le quartier Jeanne d'Arc convient-il à un premier séjour à Skikda ?</h3>
 <p class="p2">Oui, si la plage est la priorité : elle est à environ 10 minutes à pied de la résidence. Pour visiter la ville et ses <a href="/fr/blog/sites-archeologiques-skikda">sites archéologiques</a>, prévoyez 20 km de route.</p>

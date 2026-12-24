@@ -21,11 +21,11 @@ faq:
   - q: "Comment rejoindre Les Calatines depuis Filfila ?"
     a: "En voiture ou en taxi, par Skikda puis Stora : comptez environ 45 minutes. La route s'arrête avant la plage et la fin se fait à pied."
   - q: "Les Calatines conviennent-elles aux enfants ?"
-    a: "Non, pas tant que la baignade n'est pas confirmée comme autorisée et surveillée. Avec des enfants, préférez la plage Larbi Ben M'hidi, entre les postes de secours."
+    a: "Non, pas tant que la baignade n'est pas confirmée comme autorisée et surveillée. Avec des enfants, préférez la plage Larbi Ben M'hidi (côté Jeanne d'Arc), entre les postes de secours."
   - q: "Y a-t-il des commerces sur place ?"
     a: "Ne comptez pas dessus : prenez de l'eau, de quoi manger et de l'ombre, et repartez avec vos déchets."
   - q: "Quelle plage choisir à la place ?"
-    a: "À pied depuis Filfila, Larbi Ben M'hidi. Sur la même côte que Les Calatines, la Grande Plage, qui était autorisée en 2023."
+    a: "À pied depuis Filfila, Larbi Ben M'hidi (côté Jeanne d'Arc). Sur la même côte que Les Calatines, la Grande Plage, qui était autorisée en 2023."
 ---
 
 <p>La <strong>plage Les Calatines</strong> se trouve dans la commune d'Aïn Zouit, à l'ouest de Stora, à environ 31 km de Filfila par la route. À savoir avant de partir : <strong>la baignade y était interdite</strong> sur la liste publiée dans la presse en juillet 2023. La liste change chaque été ; sans confirmation qu'elle est autorisée cette année, n'y allez pas pour nager.</p>
@@ -41,7 +41,7 @@ faq:
     <tr><th>Plage</th><th>Depuis Filfila</th><th>Baignade sur la liste de 2023</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>700 m à pied</td><td>Autorisée entre les postes de secours</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td><td>Autorisée entre les postes de secours</td></tr>
     <tr><td>Les Calatines</td><td>Environ 31 km par la route</td><td>Interdite</td></tr>
     <tr><td>Grande Plage</td><td>Environ 33 km par la route</td><td>Autorisée</td></tr>
   </tbody>
@@ -72,7 +72,7 @@ faq:
 <h2>Où se baigner à la place</h2>
 
 <ul>
-  <li><strong>Larbi Ben M'hidi</strong>, à pied depuis Filfila : restez entre les postes de secours. La plage mesure environ 7 km, et l'on y trouve du calme tôt le matin. Voir <a href="/fr/blog/plage-larbi-ben-mhidi">notre guide de la plage</a>.</li>
+  <li><strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à pied depuis Filfila : restez entre les postes de secours. La plage mesure environ 7 km, et l'on y trouve du calme tôt le matin. Voir <a href="/fr/blog/plage-larbi-ben-mhidi">notre guide de la plage</a>.</li>
   <li><strong>La Grande Plage</strong>, à Aïn Zouit, sur la même côte que Les Calatines : elle était autorisée en 2023.</li>
   <li><strong>Les plages privées de Filfila</strong>, à moins de 5 km, avec une entrée payante. Voir <a href="/fr/attractions">les plages autour de la résidence</a>.</li>
 </ul>
@@ -83,7 +83,7 @@ faq:
 
 <h2>Où loger</h2>
 
-<p>La Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi, à Filfila. Les <a href="/fr/apartments">studios, F2 et F3</a> conviennent à un couple comme à une famille. On réserve par WhatsApp, Telegram ou téléphone, avec un acompte d'une nuit par virement CCP et sans caution. Une remise de 10 % s'applique à partir de 7 nuits. La <a href="/fr/contact">page contact et plan d'accès</a> donne l'itinéraire.</p>
+<p>La Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila. Les <a href="/fr/apartments">studios, F2 et F3</a> conviennent à un couple comme à une famille. On réserve par WhatsApp, Telegram ou téléphone, avec un acompte d'une nuit par virement CCP et sans caution. Une remise de 10 % s'applique à partir de 7 nuits. La <a href="/fr/contact">page contact et plan d'accès</a> donne l'itinéraire.</p>
 
 <h2>Conclusion</h2>
 
@@ -101,10 +101,10 @@ faq:
 <p class="p2">En voiture ou en taxi, par Skikda puis Stora : comptez <strong>environ 45 minutes</strong>. La route s'arrête avant la plage et la fin se fait à pied.</p>
 
 <h3 class="p1">Les Calatines conviennent-elles aux enfants ?</h3>
-<p class="p2">Non, pas tant que la baignade n'est pas confirmée comme autorisée et surveillée. Avec des enfants, préférez la plage <strong>Larbi Ben M'hidi</strong>, entre les postes de secours.</p>
+<p class="p2">Non, pas tant que la baignade n'est pas confirmée comme autorisée et surveillée. Avec des enfants, préférez la plage <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), entre les postes de secours.</p>
 
 <h3 class="p1">Y a-t-il des commerces sur place ?</h3>
 <p class="p2">Ne comptez pas dessus : prenez <strong>de l'eau, de quoi manger et de l'ombre</strong>, et repartez avec vos déchets.</p>
 
 <h3 class="p1">Quelle plage choisir à la place ?</h3>
-<p class="p2">À pied depuis Filfila, <strong>Larbi Ben M'hidi</strong>. Sur la même côte que Les Calatines, la Grande Plage, qui était autorisée en 2023.</p>
+<p class="p2">À pied depuis Filfila, <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc). Sur la même côte que Les Calatines, la Grande Plage, qui était autorisée en 2023.</p>

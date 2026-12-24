@@ -12,23 +12,23 @@ keywords:
   - plage sans monde skikda
   - basse affluence filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quel est le meilleur moment de la journée pour éviter la foule à la plage à Filfila ?"
     a: "Essayez tôt le matin ou en fin de journée pour marcher. Pour vous baigner, attendez l'ouverture des postes de secours : en 2023, ils étaient ouverts de 9h à 19h."
   - q: "Quel mois choisir pour éviter la foule à Skikda ?"
     a: "Nous ne connaissons aucun comptage publié. Juin et septembre évitent la haute saison de juillet et août, avec une mer assez chaude. En 2023, les postes de secours étaient ouverts du 17 juin au 30 septembre."
-  - q: "Y a-t-il d'autres plages que Larbi Ben M'hidi près de Filfila ?"
+  - q: "Y a-t-il d'autres plages que Larbi Ben M'hidi (côté Jeanne d'Arc) près de Filfila ?"
     a: "Oui : les plages privées de Rusica Park (600 m) et du Royal Tulip (1 km), payantes, et des plages sauvages plus loin. Avant d'y aller, lisez les restrictions de baignade à Skikda, car certaines sont interdites."
   - q: "Quels jours tombe le week-end en Algérie ?"
     a: "Le vendredi et le samedi. Si vos dates sont libres, essayez la plage du dimanche au jeudi."
   - q: "Peut-on aller à la plage à pied depuis la Résidence Oasis ?"
-    a: "Oui. La plage publique Larbi Ben M'hidi est à 700 m, soit environ 10 minutes à pied."
+    a: "Oui. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied."
   - q: "Quand réserver pour juin ou septembre ?"
     a: "Dès que vos dates sont connues, par téléphone, WhatsApp ou Telegram. Une nuit versée d'avance par virement CCP confirme la réservation. Une remise de 10 % s'applique à partir de 7 nuits."
 ---
 
-<p>Pour profiter des <strong>plages de Filfila sans la foule</strong>, jouez sur quatre choix : le jour, l'heure, le mois et l'endroit où vous posez votre serviette. La plage Larbi Ben M'hidi mesure 7 km : il y a de la place pour s'éloigner des accès. Pour nager, en revanche, restez entre les postes de secours, pendant leurs heures.</p>
+<p>Pour profiter des <strong>plages de Filfila sans la foule</strong>, jouez sur quatre choix : le jour, l'heure, le mois et l'endroit où vous posez votre serviette. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) mesure 7 km : il y a de la place pour s'éloigner des accès. Pour nager, en revanche, restez entre les postes de secours, pendant leurs heures.</p>
 
 <p>Nous ne connaissons aucun comptage publié des baigneurs à Filfila. Cet article ne promet donc pas une plage vide : il donne des repères à essayer, et les points de sécurité à garder.</p>
 
@@ -83,9 +83,9 @@ faq:
 
 <p>Une plage plus lointaine n'est pas toujours une bonne idée. Beaucoup n'ont ni poste de secours ni équipement, et certaines sont interdites à la baignade. La page <a href="/fr/attractions">plages autour de la résidence</a> donne le type, la distance et la route de chacune.</p>
 
-<h3>Larbi Ben M'hidi, à pied</h3>
+<h3>Larbi Ben M'hidi (côté Jeanne d'Arc), à pied</h3>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est publique, gratuite et longue de 7 km. Elle est à 700 m de la résidence. En 2023, la baignade y était autorisée entre les postes de la protection civile et interdite à moins de 150 m du rejet d'eaux usées.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est publique, gratuite et longue de 7 km. Elle est à 700 m de la résidence. En 2023, la baignade y était autorisée entre les postes de la protection civile et interdite à moins de 150 m du rejet d'eaux usées.</p>
 
 <h3>Les plages privées et les plages sauvages</h3>
 
@@ -126,14 +126,14 @@ faq:
 <h3 class="p1">Quel mois choisir pour éviter la foule à Skikda ?</h3>
 <p class="p2">Nous ne connaissons aucun comptage publié. <strong>Juin et septembre</strong> évitent la haute saison de juillet et août, avec une mer assez chaude. En 2023, les postes de secours étaient ouverts du 17 juin au 30 septembre.</p>
 
-<h3 class="p1">Y a-t-il d'autres plages que Larbi Ben M'hidi près de Filfila ?</h3>
+<h3 class="p1">Y a-t-il d'autres plages que Larbi Ben M'hidi (côté Jeanne d'Arc) près de Filfila ?</h3>
 <p class="p2">Oui : les plages privées de Rusica Park (600 m) et du Royal Tulip (1 km), payantes, et des plages sauvages plus loin. Avant d'y aller, lisez les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a>, car certaines sont interdites.</p>
 
 <h3 class="p1">Quels jours tombe le week-end en Algérie ?</h3>
 <p class="p2">Le <strong>vendredi et le samedi</strong>. Si vos dates sont libres, essayez la plage du dimanche au jeudi.</p>
 
 <h3 class="p1">Peut-on aller à la plage à pied depuis la Résidence Oasis ?</h3>
-<p class="p2">Oui. La plage publique Larbi Ben M'hidi est à <strong>700 m</strong>, soit environ 10 minutes à pied.</p>
+<p class="p2">Oui. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, soit environ 10 minutes à pied.</p>
 
 <h3 class="p1">Quand réserver pour juin ou septembre ?</h3>
 <p class="p2">Dès que vos dates sont connues, par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>. Une nuit versée d'avance par virement CCP confirme la réservation. Une <strong>remise de 10 %</strong> s'applique à partir de 7 nuits.</p>

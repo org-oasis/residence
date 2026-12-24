@@ -12,7 +12,7 @@ keywords:
   - que voir à constantine
   - ville des ponts algérie
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Vaut-il le coup de visiter Constantine depuis Skikda ?"
     a: "Oui, pour un séjour qui inclut au moins une nuit sur place ou une journée complète bien organisée. Constantine est à environ 90 km de Filfila, un trajet d'environ 1 h 20 qui donne accès à un patrimoine urbain (gorges du Rhummel, ponts suspendus, vieille ville) totalement différent de la côte de Filfila. En simple aller-retour pressé, l'intérêt reste réel mais le temps sur place devient limité."

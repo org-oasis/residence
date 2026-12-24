@@ -1,6 +1,6 @@
 ---
 title: "Où jouer au beach-volley et aux sports de plage à Filfila ?"
-description: "Beach-volley, raquettes, pétanque et jeux de ballon à Filfila : espace disponible sur la plage Larbi Ben M'hidi, matériel à prévoir et bonnes pratiques."
+description: "Beach-volley, raquettes, pétanque et jeux de ballon à Filfila : l'espace sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), le matériel et les bonnes pratiques."
 datePublished: "2026-10-08"
 dateModified: "2026-10-08"
 cluster: "que faire"
@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 faq:
   - q: "Où jouer au beach-volley à Filfila ?"
-    a: "La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), longue d'environ 7 km, offre largement l'espace nécessaire pour improviser un terrain de beach-volley ou de jeux de ballon, en dehors des zones de baignade surveillées. Aucun terrain dédié avec filet fixe n'est garanti sur place : mieux vaut apporter son propre filet portable pour une partie organisée."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, offre largement l'espace nécessaire pour improviser un terrain de beach-volley ou de jeux de ballon, en dehors des zones de baignade surveillées. Aucun terrain dédié avec filet fixe n'est garanti sur place : mieux vaut apporter son propre filet portable pour une partie organisée."
   - q: "Faut-il apporter son propre matériel pour jouer au beach-volley ?"
     a: "Oui, c'est recommandé. Un filet de beach-volley portable, léger et rapide à monter, se transporte facilement dans une valise ou un sac de sport. Les boutiques de sport de Skikda proposent parfois des ballons et raquettes de plage, mais l'offre reste limitée comparée aux grandes stations balnéaires."
   - q: "Quels autres sports de plage pratiquer à Filfila sans club ni licence ?"
@@ -28,13 +28,13 @@ faq:
     a: "Loger dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer, permet de rejoindre la plage Larbi Ben M'hidi à pied avec le matériel de jeu, sans dépendre d'un trajet en voiture à chaque session. La Résidence Oasis propose un parking gratuit pour les visiteurs qui préfèrent transporter du matériel plus volumineux."
 ---
 
-<p>Le <strong>beach-volley et les sports de plage à Filfila</strong> se pratiquent librement sur la plage Larbi Ben M'hidi, longue d'environ 7 km, en dehors des zones de baignade surveillées. Aucun terrain fixe avec filet permanent n'est garanti sur place : les groupes qui veulent une partie organisée apportent généralement leur propre filet portable, leurs raquettes ou leur ballon, le sable offrant largement l'espace nécessaire pour improviser un terrain.</p>
+<p>Le <strong>beach-volley et les sports de plage à Filfila</strong> se pratiquent librement sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, en dehors des zones de baignade surveillées. Aucun terrain fixe avec filet permanent n'est garanti sur place : les groupes qui veulent une partie organisée apportent généralement leur propre filet portable, leurs raquettes ou leur ballon, le sable offrant largement l'espace nécessaire pour improviser un terrain.</p>
 
 <p>Pour un séjour en groupe ou en famille élargie à Filfila, les sports de plage complètent utilement la baignade et la détente au soleil. Beach-volley, raquettes, pétanque sur sable ou simple jeu de ballon n'exigent ni club ni licence, seulement un peu d'espace et, le cas échéant, un matériel léger facile à transporter. Cet article détaille où jouer sur la plage, quel matériel prévoir, les horaires les plus confortables et la façon d'organiser une session sans gêner les autres usagers de la plage.</p>
 
-<h2>La plage Larbi Ben M'hidi, le meilleur terrain de jeu à Filfila</h2>
+<h2>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), le meilleur terrain de jeu à Filfila</h2>
 
-<p>Avec environ <strong>7 km</strong> de sable, la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) reste le site le plus adapté pour improviser une partie de beach-volley ou de jeux de ballon à Filfila. Sa longueur permet de trouver facilement une portion dégagée, surtout en dehors du cœur de la zone de baignade la plus fréquentée.</p>
+<p>Avec environ <strong>7 km</strong> de sable, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) reste le site le plus adapté pour improviser une partie de beach-volley ou de jeux de ballon à Filfila. Sa longueur permet de trouver facilement une portion dégagée, surtout en dehors du cœur de la zone de baignade la plus fréquentée.</p>
 
 <h3>Choisir une portion de plage adaptée</h3>
 
@@ -145,12 +145,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le <strong>beach-volley et les sports de plage à Filfila</strong> se pratiquent librement sur les 7 km de la plage Larbi Ben M'hidi, sans club ni licence, à condition d'apporter son propre matériel : filet portable, raquettes ou jeu de pétanque. Les horaires matinaux ou de fin d'après-midi restent les plus confortables en pleine saison, et quelques règles de courtoisie simples suffisent à partager l'espace avec les autres usagers de la plage. Pour visualiser les hébergements à proximité immédiate du littoral, la <a href="/fr/gallery">galerie photos de la résidence</a> complète cette présentation, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les activités sportives et nautiques disponibles à Filfila.</p>
+<p>Le <strong>beach-volley et les sports de plage à Filfila</strong> se pratiquent librement sur les 7 km de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), sans club ni licence, à condition d'apporter son propre matériel : filet portable, raquettes ou jeu de pétanque. Les horaires matinaux ou de fin d'après-midi restent les plus confortables en pleine saison, et quelques règles de courtoisie simples suffisent à partager l'espace avec les autres usagers de la plage. Pour visualiser les hébergements à proximité immédiate du littoral, la <a href="/fr/gallery">galerie photos de la résidence</a> complète cette présentation, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent les activités sportives et nautiques disponibles à Filfila.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où jouer au beach-volley à Filfila ?</h3>
-<p class="p2">La plage <strong>Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc), longue d'environ 7 km, offre largement l'espace nécessaire pour improviser un terrain, en dehors des zones de baignade surveillées. Aucun terrain fixe n'est garanti : mieux vaut apporter son propre filet portable.</p>
+<p class="p2">La plage <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), longue d'environ 7 km, offre largement l'espace nécessaire pour improviser un terrain, en dehors des zones de baignade surveillées. Aucun terrain fixe n'est garanti : mieux vaut apporter son propre filet portable.</p>
 
 <h3 class="p1">Faut-il apporter son propre matériel pour jouer au beach-volley ?</h3>
 <p class="p2">Oui. Un <strong>filet de beach-volley portable</strong>, léger et rapide à monter, se transporte facilement en bagage. Les boutiques de sport de Skikda proposent parfois ballons et raquettes, mais l'offre reste limitée.</p>

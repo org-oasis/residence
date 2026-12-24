@@ -8,7 +8,7 @@ faq:
   - q: "Is an F2 enough for four people for a week?"
     a: "Yes, by its capacity. The F2 apartments measure 33 to 44 m² and have an equipped kitchen and a washing machine. Ask for the number of beds and where they are before booking. The discount is 10% from 7 nights."
   - q: "How far are the apartments from the beach?"
-    a: "Larbi Ben M'hidi beach is 700 m away, about 10 minutes on foot. Allow more time with young children."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot. Allow more time with young children."
   - q: "Are the apartments suitable for young children?"
     a: "With an adult watching. They are on the 1st to 3rd floors, with no lift, and the staircase has a handrail. The F3 terrace has a wall of normal height: a young child is never left there alone."
   - q: "Is there a cot or a high chair?"
@@ -65,7 +65,7 @@ faq:
 
 <p>The staircase has a handrail: hold young children by the hand. The F3 terrace has a wall of normal height, and a child never goes there without an adult. Also ask about the type of hob before booking.</p>
 
-<p>Larbi Ben M'hidi beach is public, free and 7 km long. In 2023, beaches were supervised from 17 June to 30 September, from 9 am to 7 pm. Outside these dates and hours, nobody is on duty. Read the <a href="/en/blog/restrictions-baignade-skikda">bathing rules in Skikda</a> before leaving for another beach. Distances are on the page <a href="/en/attractions">beaches and attractions</a>. In an emergency, civil protection answers on 14 or 1021.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is public, free and 7 km long. In 2023, beaches were supervised from 17 June to 30 September, from 9 am to 7 pm. Outside these dates and hours, nobody is on duty. Read the <a href="/en/blog/restrictions-baignade-skikda">bathing rules in Skikda</a> before leaving for another beach. Distances are on the page <a href="/en/attractions">beaches and attractions</a>. In an emergency, civil protection answers on 14 or 1021.</p>
 
 <h2>What the accommodation costs</h2>
 
@@ -98,7 +98,7 @@ faq:
 <p class="p2"><strong>Yes, by its capacity.</strong> The F2 apartments measure 33 to 44 m² and have an equipped kitchen and a washing machine. Ask for the number of beds and where they are before booking. The discount is 10% from 7 nights.</p>
 
 <h3 class="p1">How far are the apartments from the beach?</h3>
-<p class="p2">Larbi Ben M'hidi beach is <strong>700 m</strong> away, about 10 minutes on foot. Allow more time with young children.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about 10 minutes on foot. Allow more time with young children.</p>
 
 <h3 class="p1">Are the apartments suitable for young children?</h3>
 <p class="p2"><strong>With an adult watching.</strong> They are on the 1st to 3rd floors, with no lift, and the staircase has a handrail. The F3 terrace has a wall of normal height: a young child is never left there alone.</p>

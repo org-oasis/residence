@@ -8,7 +8,7 @@ import FaqList from "@/components/kit/FaqList";
 import IconBadge from "@/components/kit/IconBadge";
 import { placePhotoCopy, usePlacePhotoCopy } from "@/components/kit/placePhotoCopy";
 import BookingClose from "@/components/home/BookingClose";
-import { ChevronDown, Clock, CookingPot, Phone } from "@/components/icons";
+import { ChevronDown, CookingPot, MapPin, Phone } from "@/components/icons";
 import { fill, formatNumber } from "@/components/home/format";
 import { formatKm } from "@/components/beaches/km";
 import AreaSection from "@/components/restaurants/AreaSection";
@@ -56,12 +56,11 @@ export const meta: MetaFunction = ({ params }) => {
         name: copy.title,
         pathname: `/${lang}/restaurants/`,
         restaurants: AREAS.flatMap(({ id: area, locality }) =>
-          restaurantsIn(area).map(({ id, name, cuisines, light, locality: town, address, phone, google }) => ({
+          restaurantsIn(area).map(({ id, name, cuisines, light, locality: town, phone, google }) => ({
             name,
             anchor: restaurantAnchor(id),
             cuisines: cuisines.map((cuisine) => copy.cuisines[cuisine]),
             locality: town ?? locality,
-            address,
             isLight: light,
             phone,
             map: google && googleMapsLink(google),
@@ -73,7 +72,7 @@ export const meta: MetaFunction = ({ params }) => {
   });
 };
 
-const TIP_ICONS = [Phone, Clock, CookingPot] as const;
+const TIP_ICONS = [MapPin, Phone, CookingPot] as const;
 
 export default function Restaurants() {
   const { t, language } = useLanguage();

@@ -12,12 +12,12 @@ keywords:
   - marche plage filfila
   - vacances calmes skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Fin de journée sur la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) à Filfila, près de Skikda"
+heroAlt: "Fin de journée sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, près de Skikda"
 faq:
   - q: "Qu'est-ce qu'un séjour nature et déconnexion à Filfila ?"
     a: "C'est un séjour organisé autour de la plage de 7 km, de la zone humide de Guerbes-Senhadja et du ciel étoilé, plutôt que de sorties en ville. Les journées restent simples : marcher, se baigner, cuisiner, lire, avec le téléphone laissé à l'appartement."
   - q: "Quelles activités nature peut-on faire sans voiture à Filfila ?"
-    a: "La marche et la baignade sur la plage Larbi Ben M'hidi, à 700 m à pied, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi."
+    a: "La marche et la baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m à pied, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi."
   - q: "Peut-on marcher dans la forêt de Filfila toute l'année ?"
     a: "Non. En 2026, l'accès aux forêts était interdit dans tout le pays du 1er mai à la fin octobre à cause des incendies. Pour 2027, la règle doit être vérifiée avant le départ. De novembre à avril, une marche courte convient à un débutant bien chaussé."
   - q: "Quel est le meilleur moment pour un séjour déconnexion à Filfila ?"
@@ -39,7 +39,7 @@ faq:
     <tr><th>Lieu</th><th>Distance depuis Filfila</th><th>Ce qu'on y fait</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi</td><td>700 m à pied</td><td>Marche toute l'année, baignade en été près des postes de secours</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td><td>Marche toute l'année, baignade en été près des postes de secours</td></tr>
     <tr><td>Forêt récréative d'Oued Saboune</td><td>15 km, route très sinueuse</td><td>Pause en forêt, hors période d'interdiction</td></tr>
     <tr><td>Zone humide de Guerbes-Senhadja</td><td>Environ 23 km, 30 min</td><td>Observation des oiseaux</td></tr>
     <tr><td>Collo</td><td>85 km, 1 h 35</td><td>Côte boisée, port de pêche</td></tr>
@@ -49,7 +49,7 @@ faq:
 
 <h2>La plage, première sortie nature sans voiture</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est publique et gratuite. Tôt le matin, elle appartient aux marcheurs et aux pêcheurs. Sur 7 km de sable, une heure de marche dans un sens puis dans l'autre fait une vraie sortie, sans itinéraire à préparer ni voiture à garer.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est publique et gratuite. Tôt le matin, elle appartient aux marcheurs et aux pêcheurs. Sur 7 km de sable, une heure de marche dans un sens puis dans l'autre fait une vraie sortie, sans itinéraire à préparer ni voiture à garer.</p>
 
 <p>Le <a href="/fr/blog/meilleur-moment-journee-plage-filfila">meilleur moment de la journée</a> reste le début de matinée, avant la chaleur. En fin d'après-midi, la lumière baisse sur la mer : le soleil se couche vers 19 h 50 à la mi-juillet et vers 18 h 40 à la mi-septembre.</p>
 
@@ -130,7 +130,7 @@ faq:
 <p class="p2">C'est un séjour organisé autour de la <strong>plage de 7 km</strong>, de la zone humide de Guerbes-Senhadja et du ciel étoilé, plutôt que de sorties en ville. Les journées restent simples : marcher, se baigner, cuisiner, lire, avec le téléphone laissé à l'appartement.</p>
 
 <h3 class="p1">Quelles activités nature peut-on faire sans voiture à Filfila ?</h3>
-<p class="p2">La marche et la baignade sur la plage Larbi Ben M'hidi, à <strong>700 m à pied</strong>, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi.</p>
+<p class="p2">La marche et la baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à <strong>700 m à pied</strong>, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi.</p>
 
 <h3 class="p1">Peut-on marcher dans la forêt de Filfila toute l'année ?</h3>
 <p class="p2">Non. En 2026, l'accès aux forêts était interdit dans tout le pays <strong>du 1er mai à la fin octobre</strong> à cause des incendies. Pour 2027, la règle doit être vérifiée avant le départ. De novembre à avril, une marche courte convient à un débutant bien chaussé.</p>

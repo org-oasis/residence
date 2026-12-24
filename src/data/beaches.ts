@@ -79,7 +79,7 @@ export const BEACHES: readonly Beach[] = [
   { id: "kef-fatma", kind: "wild", side: "east", km: 28, travel: "road", road: "unknown", extras: [], glyph: "rocks" },
   { id: "cap-de-fer", kind: "wild", side: "east", km: 59, travel: "road", road: "veryWinding", extras: [], glyph: "cape", placePhoto: "cap-de-fer" },
   { id: "oued-tanji", kind: "wild", side: "west", km: 44, travel: "road", road: "paved", extras: [], glyph: "river" },
-  { id: "oued-bibi", kind: "wild", side: "west", km: 47, travel: "road", road: "paved", extras: [], glyph: "river", placePhoto: "oued-bibi" },
+  { id: "oued-bibi", kind: "wild", side: "west", km: 47, travel: "road", road: "paved", extras: [], glyph: "river" },
   { id: "oued-el-hdjar", kind: "wild", side: "west", km: 56, travel: "road", road: "pavedThenWinding", extras: [], glyph: "river" },
 ];
 

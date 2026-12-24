@@ -90,7 +90,7 @@ faq:
   <li>Un masque de snorkeling pour qui souhaite explorer les fonds rocheux de la côte</li>
 </ul>
 
-<p>La location ponctuelle de transats, parasols ou pédalos reste possible directement sur la plage Larbi Ben M'hidi, longue d'environ 7 km, auprès de prestataires indépendants, pour les voyageurs qui préfèrent ne pas transporter de matériel volumineux.</p>
+<p>La location ponctuelle de transats, parasols ou pédalos reste possible directement sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, auprès de prestataires indépendants, pour les voyageurs qui préfèrent ne pas transporter de matériel volumineux.</p>
 
 <h2>Trousse de pharmacie et petits imprévus</h2>
 

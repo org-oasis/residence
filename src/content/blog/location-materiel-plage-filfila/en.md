@@ -10,7 +10,7 @@ keywords:
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "Can you rent beach gear directly in Filfila?"
-    a: "Yes. On Filfila's supervised beaches, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), seasonal vendors set up parasol and sunlounger stands throughout the swimming season, from June to November. The supply is densest in July-August and thins out outside high season, when it's better to bring your own lightweight gear."
+    a: "Yes. On Filfila's supervised beaches, including Larbi Ben M'hidi beach (Jeanne d'Arc side), seasonal vendors set up parasol and sunlounger stands throughout the swimming season, from June to November. The supply is densest in July-August and thins out outside high season, when it's better to bring your own lightweight gear."
   - q: "Do you need to book beach equipment in advance?"
     a: "That's generally not necessary: rental happens on site, by the day or half-day, directly at the stands set up on the sand. In peak season (July-August), arriving early in the morning makes it easier to get a good spot, especially on the busiest beaches."
   - q: "Can you rent a kayak or pedal boat in Filfila?"
@@ -23,7 +23,7 @@ faq:
     a: "The residence is about 700 m from the sea, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up or drop off equipment rented on site, without depending entirely on a car for each trip."
 ---
 
-<p>In <strong>Filfila</strong>, supervised beaches such as Larbi Ben M'hidi beach (formerly Jeanne d'Arc), roughly 7 km long, host seasonal vendors renting parasols, sunloungers and sometimes kayaks throughout the swimming season, from June to November. Rental usually happens on site, with no booking needed, which saves you from traveling with bulky equipment for a short stay.</p>
+<p>In <strong>Filfila</strong>, supervised beaches such as Larbi Ben M'hidi beach (Jeanne d'Arc side), roughly 7 km long, host seasonal vendors renting parasols, sunloungers and sometimes kayaks throughout the swimming season, from June to November. Rental usually happens on site, with no booking needed, which saves you from traveling with bulky equipment for a short stay.</p>
 
 <p>For a traveler planning a stay at Résidence Oasis, the question often comes up: should you bring your own beach gear or rely on local rental? This article reviews the actual supply available in Filfila and along the Skikda coast, the types of equipment you can find, a rough price range, and good habits for organizing beach days without any surprise.</p>
 
@@ -49,7 +49,7 @@ faq:
 
 <h3>Filfila's beaches, the closest supply to the residence</h3>
 
-<p>In Filfila, Larbi Ben M'hidi beach holds most of the region's rental supply, due to its length and popularity. It's also the most convenient beach for stays at Résidence Oasis, given its immediate proximity. To compare the area's different options, <a href="/en/blog/meilleure-plage-filfila">a dedicated article on Filfila's best beaches</a> details each site's particularities.</p>
+<p>In Filfila, Larbi Ben M'hidi beach (Jeanne d'Arc side) holds most of the region's rental supply, due to its length and popularity. It's also the most convenient beach for stays at Résidence Oasis, given its immediate proximity. To compare the area's different options, <a href="/en/blog/meilleure-plage-filfila">a dedicated article on Filfila's best beaches</a> details each site's particularities.</p>
 
 <h3>Stora and the region's other beaches</h3>
 
@@ -62,7 +62,7 @@ faq:
     <tr><th>Area</th><th>Parasols / sunloungers</th><th>Kayaks / pedal boats</th><th>Distance from the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach (Filfila)</td><td>Densest supply</td><td>Varies by season</td><td>About 700 m, walkable</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side, Filfila)</td><td>Densest supply</td><td>Varies by season</td><td>About 700 m, walkable</td></tr>
     <tr><td>Stora</td><td>Limited supply</td><td>Occasional, tied to excursions</td><td>About 30 minutes by car</td></tr>
     <tr><td>Grande Plage (Aïn Zouit) / downtown Skikda</td><td>Variable supply</td><td>Occasional</td><td>About 33 km / about 20 km</td></tr>
   </tbody>
@@ -122,14 +122,14 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Renting <strong>beach equipment in Filfila</strong> remains straightforward during the swimming season, especially on Larbi Ben M'hidi beach where the supply of parasols, sunloungers and sometimes kayaks is the region's densest. For a short stay, renting on site is more than enough; for a longer stay or outside high season, bringing your own lightweight equipment guarantees more flexibility. To discover other beaches to combine with your stay, <a href="/en/blog/plage-stora">the article on Stora beach</a> and <a href="/en/gallery">the residence's photo gallery</a> usefully round out your preparation, and <a href="/en/blog">more tips on the blog</a> cover the rest of the activities available around Filfila.</p>
+<p>Renting <strong>beach equipment in Filfila</strong> remains straightforward during the swimming season, especially on Larbi Ben M'hidi beach (Jeanne d'Arc side) where the supply of parasols, sunloungers and sometimes kayaks is the region's densest. For a short stay, renting on site is more than enough; for a longer stay or outside high season, bringing your own lightweight equipment guarantees more flexibility. To discover other beaches to combine with your stay, <a href="/en/blog/plage-stora">the article on Stora beach</a> and <a href="/en/gallery">the residence's photo gallery</a> usefully round out your preparation, and <a href="/en/blog">more tips on the blog</a> cover the rest of the activities available around Filfila.</p>
 
 <p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you rent beach gear directly in Filfila?</h3>
-<p class="p2">Yes. On Filfila's supervised beaches, including <strong>Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), seasonal vendors set up parasol and sunlounger stands throughout the swimming season, from June to November. Supply is densest in July-August.</p>
+<p class="p2">Yes. On Filfila's supervised beaches, including <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), seasonal vendors set up parasol and sunlounger stands throughout the swimming season, from June to November. Supply is densest in July-August.</p>
 
 <h3 class="p1">Do you need to book beach equipment in advance?</h3>
 <p class="p2">That's generally not necessary: rental happens on site, <strong>by the day or half-day</strong>, directly at the stands set up on the sand. In peak season, arriving early in the morning makes it easier to get a good spot.</p>

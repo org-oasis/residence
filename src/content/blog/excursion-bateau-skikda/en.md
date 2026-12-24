@@ -1,7 +1,7 @@
 ---
 title: "Where to Take a Boat Excursion in Skikda? 2026 Guide"
 description: "Boat excursions in Skikda: departures from Stora, accessible coves, Collo's sea caves, indicative rates and tips for choosing the right trip."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Where do boat excursions in Skikda depart from?"
     a: "Most sea trips depart from the port of Stora, west of Skikda, where converted fishing boats and a handful of small pleasure craft offer on-demand tours. It is the most convenient and busiest starting point for reaching nearby coves."
@@ -112,7 +112,7 @@ faq:
 
 <p>Staying in Filfila, 700 m from the sea, makes it easy to organise a boat excursion from Stora, reachable in about thirty minutes by car. After a morning at sea, resting in an air-conditioned apartment or enjoying the F2 with private jacuzzi rounds out the day nicely. For families, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to hang beach towels to dry and rest after a sea trip.</p>
 
-<p>To combine the excursion with other water activities in the region, Larbi Ben M'hidi beach and Stora beach remain easy landmarks to fit into a multi-day itinerary. The <a href="/en/gallery">residence photo gallery</a> gives a sense of how close the accommodation is to the coast.</p>
+<p>To combine the excursion with other water activities in the region, Larbi Ben M'hidi beach (Jeanne d'Arc side) and Stora beach remain easy landmarks to fit into a multi-day itinerary. The <a href="/en/gallery">residence photo gallery</a> gives a sense of how close the accommodation is to the coast.</p>
 
 <h2>Conclusion</h2>
 

@@ -1,13 +1,13 @@
 ---
 title: "Banned Beaches in Skikda: Where Swimming Is Allowed"
 description: "Each summer an order of the wali sets which Skikda beaches are open or banned for swimming. What the known lists said and how to check before you go."
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Are there beaches where swimming is banned in Skikda?"
     a: "Yes. Each summer an order of the wali lists the authorised beaches and the banned ones. The list published in July 2023 had 30 authorised and 43 banned beaches. It changes from year to year."
   - q: "Which beaches were banned?"
     a: "In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Since then, Oued El Hdjar was authorised in 2025 and Cap de Fer in 2026, and others may have changed status: check the list for the current summer."
-  - q: "Can you swim at Larbi Ben M'hidi beach?"
+  - q: "Can you swim at Larbi Ben M'hidi beach (Jeanne d'Arc side)?"
     a: "In 2023 swimming was authorised there between the civil protection posts, except within 150 m of the waste-water outlet. Swim inside the marked, supervised area, a walk from Filfila."
   - q: "How do you know if a beach is authorised this summer?"
     a: "Call the civil protection service on 14 or 1021, or the town hall, and read the sign at the entrance to the beach. With no rescue post and no flag, treat the beach as unsupervised."
@@ -36,7 +36,7 @@ faq:
     <tr><th>Beach</th><th>Area</th><th>Swimming in 2023</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Filfila and Skikda</td><td>Authorised between the rescue posts, banned within 150 m of the waste-water outlet</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>Filfila and Skikda</td><td>Authorised between the rescue posts, banned within 150 m of the waste-water outlet</td></tr>
     <tr><td>Oued Righa</td><td>Filfila</td><td>Authorised in part, banned towards the river mouth</td></tr>
     <tr><td>Miramar and Château Vert</td><td>Skikda</td><td>Authorised</td></tr>
     <tr><td>Grande Plage</td><td>Aïn Zouit</td><td>Authorised</td></tr>
@@ -93,7 +93,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>In Skikda swimming is authorised on some beaches and banned on others, and the list changes each summer. The simplest choice is Larbi Ben M'hidi beach, on foot from Filfila, between the rescue posts. For any wild beach, call 14 or 1021 first. Keep <a href="/en/blog/numeros-urgence-skikda">the emergency numbers for Skikda</a> at hand too.</p>
+<p>In Skikda swimming is authorised on some beaches and banned on others, and the list changes each summer. The simplest choice is Larbi Ben M'hidi beach (Jeanne d'Arc side), on foot from Filfila, between the rescue posts. For any wild beach, call 14 or 1021 first. Keep <a href="/en/blog/numeros-urgence-skikda">the emergency numbers for Skikda</a> at hand too.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -103,7 +103,7 @@ faq:
 <h3 class="p1">Which beaches were banned?</h3>
 <p class="p2">In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Since then, Oued El Hdjar was authorised in 2025 and Cap de Fer in 2026, and others may have changed status: <strong>check the list for the current summer</strong>.</p>
 
-<h3 class="p1">Can you swim at Larbi Ben M'hidi beach?</h3>
+<h3 class="p1">Can you swim at Larbi Ben M'hidi beach (Jeanne d'Arc side)?</h3>
 <p class="p2">In 2023 swimming was authorised there between the civil protection posts, except within 150 m of the waste-water outlet. Swim <strong>inside the marked, supervised area</strong>, a walk from Filfila.</p>
 
 <h3 class="p1">How do you know if a beach is authorised this summer?</h3>

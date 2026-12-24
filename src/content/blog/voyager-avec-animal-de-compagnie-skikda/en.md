@@ -1,7 +1,7 @@
 ---
 title: "Can You Travel to Skikda With a Pet?"
 description: "Dog or cat in Skikda: Résidence Oasis does not accept pets. Who to ask about entry rules for Algeria, and how to prepare the return to the EU."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Does Résidence Oasis accept dogs and cats?"
     a: "No. Pets are not allowed in the apartments or in the shared areas."

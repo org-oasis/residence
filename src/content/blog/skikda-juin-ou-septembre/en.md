@@ -46,7 +46,7 @@ faq:
 <h2>What is the same in June and September</h2>
 
 <ul>
-  <li>The public beach of Larbi Ben M'hidi is free, 700 m from the residence on foot</li>
+  <li>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) is free, 700 m from the residence on foot</li>
   <li>In 2026, the forests were closed to the public from 1 May to the end of October because of fires: no walk, picnic or barbecue in the forest</li>
   <li>Jet skis, boats, paddle boards and kayaks are rented on the beaches of Filfila. Check the opening dates and the prices on the spot</li>
   <li>The water park of <a href="/en/blog/rusica-park-filfila">Rusica Park</a> is 600 m away on foot. Ask for its opening days before you promise it to the children</li>

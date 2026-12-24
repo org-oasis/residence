@@ -66,7 +66,7 @@ faq:
   </thead>
   <tbody>
     <tr><td><a href="/en/blog/rusica-park-filfila">Rusica Park</a></td><td>600 m</td><td>Hotel, water park and private beach, entrance fee</td></tr>
-    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a></td><td>700 m</td><td>Free public beach, 7 km long</td></tr>
+    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side)</td><td>700 m</td><td>Free public beach, 7 km long</td></tr>
     <tr><td>Royal Tulip</td><td>1 km</td><td>Hotel and private beach, entrance fee</td></tr>
   </tbody>
 </table>

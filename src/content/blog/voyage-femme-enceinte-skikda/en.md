@@ -99,7 +99,7 @@ faq:
 <h3>Generally compatible activities</h3>
 
 <ul>
-  <li>Walking along Larbi Ben M'hidi beach, nearly 7 km long</li>
+  <li>Walking along Larbi Ben M'hidi beach (Jeanne d'Arc side), nearly 7 km long</li>
   <li>Gentle swimming in summer, near a rescue post and during its hours (in 2023, from 17 June to 30 September, 9 am to 7 pm), without pushing into sporty swimming</li>
   <li>Exploring local heritage and Skikda's traditional markets, at a relaxed pace</li>
   <li>Dining out or on the apartment's terrace, favouring well-cooked food</li>

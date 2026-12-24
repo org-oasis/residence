@@ -12,12 +12,12 @@ keywords:
   - beach walk filfila
   - quiet holiday skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Late afternoon on Larbi Ben M'hidi beach (formerly Jeanne d'Arc) in Filfila, near Skikda"
+heroAlt: "Late afternoon on Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, near Skikda"
 faq:
   - q: "What is a nature and digital-detox stay in Filfila?"
     a: "It is a stay built around the 7 km beach, the Guerbes-Senhadja wetland and the starry sky rather than outings in town. Days stay simple: walking, swimming, cooking, reading, with the phone left in the apartment."
   - q: "What nature activities can you do without a car in Filfila?"
-    a: "Walking and swimming at Larbi Ben M'hidi beach, 700 m away on foot, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi."
+    a: "Walking and swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away on foot, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi."
   - q: "Can you walk in the Filfila forest all year round?"
     a: "No. In 2026, access to forests was banned across the whole country from 1 May to the end of October because of wildfires. For 2027, check the rule before you leave. From November to April, a short walk suits a beginner with proper shoes."
   - q: "When is the best time for a digital-detox stay in Filfila?"
@@ -39,7 +39,7 @@ faq:
     <tr><th>Place</th><th>Distance from Filfila</th><th>What to do there</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>700 m on foot</td><td>Walking all year, swimming in summer near the rescue posts</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m on foot</td><td>Walking all year, swimming in summer near the rescue posts</td></tr>
     <tr><td>Oued Saboune recreational forest</td><td>15 km, very winding road</td><td>A break in the forest, outside the ban period</td></tr>
     <tr><td>Guerbes-Senhadja wetland</td><td>About 23 km, 30 min</td><td>Birdwatching</td></tr>
     <tr><td>Collo</td><td>85 km, 1 h 35</td><td>Wooded coast, fishing port</td></tr>
@@ -49,7 +49,7 @@ faq:
 
 <h2>The beach, a nature outing with no car</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is public and free. Early in the morning it belongs to walkers and anglers. Over 7 km of sand, an hour's walk one way and back again makes a real outing, with no route to plan and no car to park.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is public and free. Early in the morning it belongs to walkers and anglers. Over 7 km of sand, an hour's walk one way and back again makes a real outing, with no route to plan and no car to park.</p>
 
 <p>The <a href="/en/blog/meilleur-moment-journee-plage-filfila">best time of day</a> is still early morning, before the heat. Late in the afternoon the light drops over the sea: the sun sets around 7:50 pm in mid-July and around 6:40 pm in mid-September.</p>
 
@@ -130,7 +130,7 @@ faq:
 <p class="p2">It is a stay built around the <strong>7 km beach</strong>, the Guerbes-Senhadja wetland and the starry sky rather than outings in town. Days stay simple: walking, swimming, cooking, reading, with the phone left in the apartment.</p>
 
 <h3 class="p1">What nature activities can you do without a car in Filfila?</h3>
-<p class="p2">Walking and swimming at Larbi Ben M'hidi beach, <strong>700 m away on foot</strong>, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi.</p>
+<p class="p2">Walking and swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), <strong>700 m away on foot</strong>, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi.</p>
 
 <h3 class="p1">Can you walk in the Filfila forest all year round?</h3>
 <p class="p2">No. In 2026, access to forests was banned across the whole country <strong>from 1 May to the end of October</strong> because of wildfires. For 2027, check the rule before you leave. From November to April, a short walk suits a beginner with proper shoes.</p>

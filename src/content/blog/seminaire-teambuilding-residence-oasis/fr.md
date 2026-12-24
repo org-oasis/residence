@@ -107,7 +107,7 @@ faq:
 <h3>Activités de groupe à proximité</h3>
 
 <ul>
-  <li>Marche ou footing matinal jusqu'à la plage Larbi Ben M'hidi (ex-Jeanne d'Arc)</li>
+  <li>Marche ou footing matinal jusqu'à la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</li>
   <li>Sortie nature en équipe à la zone humide de <a href="/fr/blog/reserve-guerbes-senhadja">Guerbès-Senhadja</a>, à environ 23 km</li>
   <li>Excursion d'une demi-journée vers Stora ou la Grande Plage pour casser le rythme sur un séminaire de plusieurs jours</li>
   <li>Détente en fin de journée dans le <a href="/fr/blog/piscine-residence-oasis">jacuzzi privatif du F2 Suite</a>, pour les personnes qui y logent</li>

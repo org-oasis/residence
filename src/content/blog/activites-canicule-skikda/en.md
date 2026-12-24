@@ -12,7 +12,7 @@ keywords:
   - shaded activities skikda
   - skikda vacation heatwave
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What should you do in Skikda during a heatwave?"
     a: "Shift outdoor activities to the cooler hours (before 10am and after 6pm), favor swimming and water activities around midday, and keep the museum, covered souks, or an air-conditioned restaurant in reserve for the hottest hours. Sea water at Filfila reaches about 26°C in August, well below air temperature during a heat spike, which makes it a direct comfort option."
@@ -109,7 +109,7 @@ faq:
 
 <h3>Cooling off nearby: the sea and the water parks</h3>
 
-<p>Résidence Oasis has no swimming pool. Larbi Ben M'hidi beach is a 700 m walk away, and the neighborhood has two paid water parks: Rusica Park at 600 m and Marina d'Or at 1 km. The article on <a href="/en/blog/piscine-residence-oasis">a pool at Résidence Oasis</a> covers these alternatives.</p>
+<p>Résidence Oasis has no swimming pool. Larbi Ben M'hidi beach (Jeanne d'Arc side) is a 700 m walk away, and the neighborhood has two paid water parks: Rusica Park at 600 m and Marina d'Or at 1 km. The article on <a href="/en/blog/piscine-residence-oasis">a pool at Résidence Oasis</a> covers these alternatives.</p>
 
 <h2>Recognizing the signs of heat exhaustion</h2>
 

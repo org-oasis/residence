@@ -4,20 +4,20 @@ description: "Kid-friendly beaches in Skikda and Filfila: gentle slope, calm wat
 heroAlt: "Water park seen from above in Filfila, with its colourful slides and pools"
 faq:
   - q: "Which is the best beach for kids in Skikda?"
-    a: "Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the top choice for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. Grande Plage offers more room, but it is in Aïn Zouit, about 33 km from Filfila, a drive of 40 to 45 minutes."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) remains the top choice for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. Grande Plage offers more room, but it is in Aïn Zouit, about 33 km from Filfila, a drive of 40 to 45 minutes."
   - q: "Are there beaches with a gentle slope in Skikda?"
-    a: "Yes. Most beaches around Filfila, including Larbi Ben M'hidi, have a gentle slope for the first few metres, which limits sudden depth and reassures parents of young swimmers. Rockier parts of the coast require extra caution."
+    a: "Yes. Most beaches around Filfila, including Larbi Ben M'hidi (Jeanne d'Arc side), have a gentle slope for the first few metres, which limits sudden depth and reassures parents of young swimmers. Rockier parts of the coast require extra caution."
   - q: "Are Skikda's beaches supervised in summer?"
     a: "Yes, at the beaches where swimming is authorised, where the civil protection service sets up its posts in summer. In 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm. Elsewhere, or outside those hours, do not count on a lifeguard. Even near a post, an adult should keep the children in sight."
   - q: "How far is Résidence Oasis from family-friendly beaches?"
-    a: "Résidence Oasis sits 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children."
+    a: "Résidence Oasis sits 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children."
   - q: "What gear should you bring to the beach with young children?"
     a: "A hat, high-SPF sunscreen, armbands or an age-appropriate float, water shoes for rocky areas, a parasol or beach tent, and enough water. A waterproof bag for wet items makes the trip back to the apartment easier."
   - q: "What is the best time to take children to the beach in Skikda?"
     a: "June and September offer an excellent balance: the sea is already or still warm (around 24 to 26 °C), crowds are lighter than in July-August, and temperatures stay comfortable for children at midday without excessive heat."
 ---
 
-<p>For a family planning a seaside stay, the question of <strong>which beach is best for children in Skikda</strong> often shapes the choice of neighbourhood and accommodation. The short answer: Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the most reliable option, thanks to a gentle slope into the water, fine sand without immediate rocky patches, and easy access from Filfila residences. Grande Plage, which is larger, means a drive of about 33 km to Aïn Zouit. Other beaches in the area work well too, provided you know their specifics before bringing young children.</p>
+<p>For a family planning a seaside stay, the question of <strong>which beach is best for children in Skikda</strong> often shapes the choice of neighbourhood and accommodation. The short answer: Larbi Ben M'hidi beach (Jeanne d'Arc side) remains the most reliable option, thanks to a gentle slope into the water, fine sand without immediate rocky patches, and easy access from Filfila residences. Grande Plage, which is larger, means a drive of about 33 km to Aïn Zouit. Other beaches in the area work well too, provided you know their specifics before bringing young children.</p>
 
 <p>This guide details the criteria that make a beach safe and enjoyable for children, compares the main options around Skikda and Filfila, and offers practical safety and gear tips. The goal is to help French-speaking travellers and the diaspora plan calm beach days, without surprises about water depth or the seabed.</p>
 
@@ -49,9 +49,9 @@ faq:
 
 <p>Grande Plage lives up to its name with its size, a major asset for families: more room to set up a parasol, beach tent and toys without being crowded by neighbours. Its size also makes it easier to find a quieter spot even in peak season, while still keeping children in view across a larger stretch of sand. It is not in Filfila: it is in Aïn Zouit, west of Stora, about 33 km by road, or 40 to 45 minutes. It is best to check the depth on site before letting children into the water.</p>
 
-<h3>Larbi Ben M'hidi (formerly Jeanne d'Arc): the historic reference</h3>
+<h3>Larbi Ben M'hidi (Jeanne d'Arc side): the historic reference</h3>
 
-<p>The <strong>Larbi Ben M'hidi</strong> beach, larger and well established within Skikda's tourist area, remains a reference for families seeking an organised setting, with light dining options nearby and a family atmosphere during the day. Its popularity does mean heavier crowds in July-August, especially around midday on weekends. Swim between the rescue posts, well away from the waste-water outlet.</p>
+<p>The <strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side), larger and well established within Skikda's tourist area, remains a reference for families seeking an organised setting, with light dining options nearby and a family atmosphere during the day. Its popularity does mean heavier crowds in July-August, especially around midday on weekends. Swim between the rescue posts, well away from the waste-water outlet.</p>
 
 <h3>The beaches close to Filfila</h3>
 
@@ -67,7 +67,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Grande Plage (Aïn Zouit)</td><td>Check on site</td><td>Sandy</td><td>Spacious, but about 33 km from Filfila</td></tr>
-    <tr><td>Larbi Ben M'hidi</td><td>Gentle</td><td>Sandy</td><td>Suitable, busier</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>Gentle</td><td>Sandy</td><td>Suitable, busier</td></tr>
     <tr><td>Beaches near Filfila</td><td>Variable</td><td>Sand and rocky patches</td><td>Suitable with caution</td></tr>
   </tbody>
 </table>
@@ -111,23 +111,23 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>For a family in Skikda, Larbi Ben M'hidi beach remains the safest choice for young children, thanks to its gentle slope and sandy seabed, as long as you stay between the civil protection posts. Grande Plage offers more room, but it is about 33 km from Filfila. The stretches closer to Filfila offer practical daily access. For any lesser-known beach, first check that swimming is authorised there this year. Constant supervision, suitable gear and choosing accommodation close to the sea remain the best levers for a successful family beach stay. To picture the surroundings and the real distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning, before finalising a booking via the <a href="/en/contact">contact page and directions</a>.</p>
+<p>For a family in Skikda, Larbi Ben M'hidi beach (Jeanne d'Arc side) remains the safest choice for young children, thanks to its gentle slope and sandy seabed, as long as you stay between the civil protection posts. Grande Plage offers more room, but it is about 33 km from Filfila. The stretches closer to Filfila offer practical daily access. For any lesser-known beach, first check that swimming is authorised there this year. Constant supervision, suitable gear and choosing accommodation close to the sea remain the best levers for a successful family beach stay. To picture the surroundings and the real distance to the sand, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning, before finalising a booking via the <a href="/en/contact">contact page and directions</a>.</p>
 
 <p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Which is the best beach for kids in Skikda?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi</strong> beach (formerly Jeanne d'Arc) remains the top choice for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. <strong>Grande Plage</strong> offers more room, but it is in Aïn Zouit, about 33 km from Filfila, a drive of 40 to 45 minutes.</p>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side) remains the top choice for a family with children: fine sand, a gentle slope into the water and easy access from Filfila residences. <strong>Grande Plage</strong> offers more room, but it is in Aïn Zouit, about 33 km from Filfila, a drive of 40 to 45 minutes.</p>
 
 <h3 class="p1">Are there beaches with a gentle slope in Skikda?</h3>
-<p class="p2">Yes. Most beaches around Filfila, including Larbi Ben M'hidi, have a <strong>gentle slope</strong> for the first few metres, which limits sudden depth. Rockier parts of the coast require extra caution.</p>
+<p class="p2">Yes. Most beaches around Filfila, including Larbi Ben M'hidi (Jeanne d'Arc side), have a <strong>gentle slope</strong> for the first few metres, which limits sudden depth. Rockier parts of the coast require extra caution.</p>
 
 <h3 class="p1">Are Skikda's beaches supervised in summer?</h3>
 <p class="p2">Yes, at the beaches where swimming is authorised, where the civil protection service sets up its posts <strong>in summer</strong>. In 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm. Elsewhere, or outside those hours, do not count on a lifeguard.</p>
 
 <h3 class="p1">How far is Résidence Oasis from family-friendly beaches?</h3>
-<p class="p2">Résidence Oasis sits <strong>700 m from Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
+<p class="p2">Résidence Oasis sits <strong>700 m from Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
 
 <h3 class="p1">What gear should you bring to the beach with young children?</h3>
 <p class="p2">A hat, <strong>high-SPF sunscreen</strong>, armbands or an age-appropriate float, water shoes for rocky areas, a parasol or beach tent, and enough water. A waterproof bag for wet items makes the trip back easier.</p>

@@ -18,37 +18,29 @@ const Row = ({ className }: { className: string }) => (
 
 interface GoogleRatingProps {
   listing: GoogleListing;
-  /** The name of what is rated. */
+  /** The name of the restaurant, for screen readers. */
   name: string;
-  /** Prints the name too, where the text around does not say what the rating is about. */
-  showName?: boolean;
 }
 
-/** What a place is rated on Google, its stars filled to the decimal once somebody has reviewed it, as a link to its listing on Google Maps. */
-export default function GoogleRating({ listing, name, showName = false }: GoogleRatingProps) {
+/** What a place is rated on Google, its stars filled to the decimal, as a link to its listing on Google Maps. */
+export default function GoogleRating({ listing, name }: GoogleRatingProps) {
   const { language } = useLanguage();
   const { google } = useRestaurantCopy();
   return (
     <a className="grating" href={googleMapsLink(listing)} target="_blank" rel="noopener noreferrer">
       <Google aria-hidden="true" className="grating__site" />
-      {showName && <bdi>{name}</bdi>}
-      {listing.rating === undefined ? (
-        <span className="grating__none">{google.unrated}</span>
-      ) : (
-        <>
-          <span className="grating__stars" style={{ "--score": listing.rating / BEST } as CSSProperties} aria-hidden="true">
-            <Row className="grating__row" />
-            <Row className="grating__row grating__row--full" />
-          </span>
-          <span>
-            <bdi>{formatNumber(language, listing.rating, { minimumFractionDigits: 1 })}</bdi>
-            <span className="sr-only"> {google.outOf}</span>
-          </span>
-        </>
-      )}
+      <span className="grating__stars" style={{ "--score": listing.rating / BEST } as CSSProperties} aria-hidden="true">
+        <Row className="grating__row" />
+        <Row className="grating__row grating__row--full" />
+      </span>
+      <span>
+        <bdi>{formatNumber(language, listing.rating, { minimumFractionDigits: 1 })}</bdi>
+        <span className="sr-only"> {google.outOf}</span>
+      </span>
+      {listing.isHotel && <span className="grating__note">{google.hotel}</span>}
       <span className="grating__link">
         {google.link}
-        {!showName && <span className="sr-only"> ({name})</span>}
+        <span className="sr-only"> ({name})</span>
       </span>
     </a>
   );

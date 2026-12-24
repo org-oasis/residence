@@ -23,7 +23,7 @@ faq:
   - q: "Peut-on se baigner à Chetaïbi ?"
     a: "Seulement là où c'est autorisé cette année. Le wali d'Annaba fixe la liste chaque été. Loin d'un poste de secours, ne nagez ni seul, ni par mer agitée. Urgence : 14 ou 1021."
   - q: "Chetaïbi convient-elle à une sortie en famille avec de jeunes enfants ?"
-    a: "C'est possible, avec environ 1 heure de route à l'aller. Pour une sortie plus courte, Stora est à 22 km et la plage Larbi Ben M'hidi à 700 m de la résidence."
+    a: "C'est possible, avec environ 1 heure de route à l'aller. Pour une sortie plus courte, Stora est à 22 km et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence."
 ---
 
 <p>Pour visiter <strong>Chetaïbi depuis Skikda</strong>, partez de Filfila, à l'est de la ville : la Résidence Oasis est à 53 km de Chetaïbi, soit environ 1 heure de voiture. Chetaïbi est un port de pêche de la wilaya d'Annaba, avec plusieurs plages. Vérifiez sur place si la baignade est autorisée et surveillée avant d'entrer dans l'eau.</p>
@@ -129,4 +129,4 @@ faq:
 <p class="p2">Seulement là où c'est autorisé cette année. Le <strong>wali d'Annaba</strong> fixe la liste chaque été. Loin d'un poste de secours, ne nagez ni seul, ni par mer agitée. Urgence : 14 ou 1021.</p>
 
 <h3 class="p1">Chetaïbi convient-elle à une sortie en famille avec de jeunes enfants ?</h3>
-<p class="p2">C'est possible, avec environ 1 heure de route à l'aller. Pour une sortie plus courte, <a href="/fr/blog/plage-stora">Stora</a> est à 22 km et la plage Larbi Ben M'hidi à <strong>700 m</strong> de la résidence.</p>
+<p class="p2">C'est possible, avec environ 1 heure de route à l'aller. Pour une sortie plus courte, <a href="/fr/blog/plage-stora">Stora</a> est à 22 km et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à <strong>700 m</strong> de la résidence.</p>

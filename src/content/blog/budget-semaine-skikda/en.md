@@ -14,7 +14,7 @@ faq:
   - q: "Do I need a car for a week?"
     a: "Not for the beach: it is 700 m away on foot. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose."
   - q: "What is free in Filfila?"
-    a: "The public beach of Larbi Ben M'hidi and parking in the street opposite the residence. The private beaches and the water park charge an entry fee."
+    a: "The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) and parking in the street opposite the residence. The private beaches and the water park charge an entry fee."
 ---
 
 <p>For a <strong>week in Skikda</strong>, the accommodation is the cost you can work out in advance. In July and August, 7 nights in an F2 at Résidence Oasis cost €{{SUMMER_WEEK_F2_EUR}} ({{SUMMER_WEEK_F2_DZD}} DA), with the 10% discount deducted. From October to May, count 6.3 times the price of one night, from €{{TIER_F2_EUR}}. Meals, travel and outings are extra.</p>
@@ -53,7 +53,7 @@ faq:
 
 <h2>Travel</h2>
 
-<p>On foot, you have the public beach of Larbi Ben M'hidi 700 m away, Rusica Park 600 m away and the Royal Tulip 1 km away. A week at the beach can therefore go by without a car. For day trips, count the kilometres from Filfila:</p>
+<p>On foot, you have the public beach of Larbi Ben M'hidi (Jeanne d'Arc side) 700 m away, Rusica Park 600 m away and the Royal Tulip 1 km away. A week at the beach can therefore go by without a car. For day trips, count the kilometres from Filfila:</p>
 
 <table>
   <thead>
@@ -127,4 +127,4 @@ faq:
 <p class="p2">Not for the beach: it is <strong>700 m away on foot</strong>. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose.</p>
 
 <h3 class="p1">What is free in Filfila?</h3>
-<p class="p2"><strong>The public beach of Larbi Ben M'hidi</strong> and parking in the street opposite the residence. The private beaches and the water park charge an entry fee.</p>
+<p class="p2"><strong>The public beach of Larbi Ben M'hidi</strong> (Jeanne d'Arc side) and parking in the street opposite the residence. The private beaches and the water park charge an entry fee.</p>

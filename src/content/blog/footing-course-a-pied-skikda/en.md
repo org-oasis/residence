@@ -4,7 +4,7 @@ description: "Running in Skikda: Filfila beach is 7 km long and a 10-minute walk
 heroAlt: "Aerial view of the Filfila seafront with the coast road and the sandy beach"
 faq:
   - q: "Where can you run in Filfila?"
-    a: "On Larbi Ben M'hidi beach, which is flat and 7 km long. The damp sand at the water's edge is the most comfortable. The seafront road also works very early in the morning."
+    a: "On Larbi Ben M'hidi beach (Jeanne d'Arc side), which is flat and 7 km long. The damp sand at the water's edge is the most comfortable. The seafront road also works very early in the morning."
   - q: "What is the best time to run in Skikda in summer?"
     a: "Before 9 am or after 6 pm in July and August. The sun rises between 5:15 and 6:00, which leaves a long cool period before the heat."
   - q: "Is there a marked or measured course?"
@@ -17,11 +17,11 @@ faq:
     a: "No. The residence offers equipped apartments, with no gym and no swimming pool. The beach, 700 m away, serves as the training ground."
 ---
 
-<p>For <strong>running in Skikda</strong>, the simplest place is Larbi Ben M'hidi beach in Filfila. It is 7 km long, flat, public and free, and lies 700 m from Résidence Oasis. In July and August it is better to run before 9 am or after 6 pm because of the heat.</p>
+<p>For <strong>running in Skikda</strong>, the simplest place is Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila. It is 7 km long, flat, public and free, and lies 700 m from Résidence Oasis. In July and August it is better to run before 9 am or after 6 pm because of the heat.</p>
 
 <p>No marked track or measured course could be confirmed in Filfila. Runners make do with what the area offers: a very long beach, a seafront road and forest paths that call for care. Here is how to use each of them without unpleasant surprises.</p>
 
-<h2>Larbi Ben M'hidi beach, the main running ground</h2>
+<h2>Larbi Ben M'hidi beach (Jeanne d'Arc side), the main running ground</h2>
 
 <p>Few beaches allow a long run without turning back. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, formerly Jeanne d'Arc beach, stretches for <strong>7 km</strong>. There and back is therefore about 14 km, enough for almost any holiday training session.</p>
 
@@ -44,7 +44,7 @@ faq:
     <tr><th>Place</th><th>Surface</th><th>Who it suits</th><th>Main precaution</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>Sand, flat</td><td>All levels, long runs</td><td>Direct sun, sloping shore</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>Sand, flat</td><td>All levels, long runs</td><td>Direct sun, sloping shore</td></tr>
     <tr><td>Seafront road</td><td>Tarmac, flat</td><td>Steady pace, short sessions</td><td>Cars, especially in summer</td></tr>
     <tr><td>Stora, Carrière path</td><td>Coastal path</td><td>Brisk walk or easy run</td><td>Just under 30 min by car</td></tr>
     <tr><td>Filfila forest</td><td>Earth and stones, hilly</td><td>Runners used to rough paths</td><td>Known route only, summer fires</td></tr>
@@ -114,7 +114,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you run in Filfila?</h3>
-<p class="p2">On <strong>Larbi Ben M'hidi beach</strong>, which is flat and 7 km long. The damp sand at the water's edge is the most comfortable. The seafront road also works very early in the morning.</p>
+<p class="p2">On <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), which is flat and 7 km long. The damp sand at the water's edge is the most comfortable. The seafront road also works very early in the morning.</p>
 
 <h3 class="p1">What is the best time to run in Skikda in summer?</h3>
 <p class="p2"><strong>Before 9 am or after 6 pm</strong> in July and August. The sun rises between 5:15 and 6:00, which leaves a long cool period before the heat.</p>

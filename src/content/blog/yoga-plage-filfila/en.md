@@ -1,6 +1,6 @@
 ---
 title: "Can you do yoga outdoors in Filfila?"
-description: "Outdoor yoga in Filfila: Larbi Ben M'hidi beach, the F3 terrace, sunrise times month by month and what to bring with you."
+description: "Outdoor yoga in Filfila: Larbi Ben M'hidi beach (Jeanne d'Arc side), the F3 terrace, sunrise times month by month and what to bring with you."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "things to do"
@@ -12,10 +12,10 @@ keywords:
   - stretching beach filfila
   - relaxing holiday skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Late-day light on Larbi Ben M'hidi beach in Filfila, near Skikda"
+heroAlt: "Late-day light on Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, near Skikda"
 faq:
   - q: "Can you do yoga outdoors in Filfila?"
-    a: "Yes. Larbi Ben M'hidi beach is public, free and 7 km long. A quiet spot is easy to find early in the morning. The residence runs no classes: you practise freely, on your own."
+    a: "Yes. Larbi Ben M'hidi beach (Jeanne d'Arc side) is public, free and 7 km long. A quiet spot is easy to find early in the morning. The residence runs no classes: you practise freely, on your own."
   - q: "What is the best time of day for a yoga session on the beach?"
     a: "Early morning, before 8 am in summer. The sun rises around 5:25 am in mid-July and around 6:15 am in mid-September. Late afternoon also works, once the heat has dropped."
   - q: "Should you bring your own yoga mat on holiday to Skikda?"
@@ -28,13 +28,13 @@ faq:
     a: "We could not confirm any regular class in Filfila. Neighbouring hotels or gyms in central Skikda, about 20 km away, may be able to tell you. Call before making the trip."
 ---
 
-<p>Yes, <strong>outdoor yoga</strong> is free to practise in Filfila: Larbi Ben M'hidi beach, public and free of charge, stretches for <strong>7 km</strong>, enough to roll out a mat away from everyone early in the morning. The residence runs no classes or sessions: you bring your own mat, pick your time and practise alone or with a partner.</p>
+<p>Yes, <strong>outdoor yoga</strong> is free to practise in Filfila: Larbi Ben M'hidi beach (Jeanne d'Arc side), public and free of charge, stretches for <strong>7 km</strong>, enough to roll out a mat away from everyone early in the morning. The residence runs no classes or sessions: you bring your own mat, pick your time and practise alone or with a partner.</p>
 
 <p>No teacher means no timetable either. What remains is choosing the right place and the right hour, and bringing what you will not find here. These are the useful pointers, from the beach to the F3 terrace.</p>
 
-<h2>On Larbi Ben M'hidi beach</h2>
+<h2>On Larbi Ben M'hidi beach (Jeanne d'Arc side)</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (formerly Jeanne d'Arc) is within walking distance of the district: 700 m, about ten minutes. The firm sand just above the wet strip holds better underfoot than the dry, soft sand higher up.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is within walking distance of the district: 700 m, about ten minutes. The firm sand just above the wet strip holds better underfoot than the dry, soft sand higher up.</p>
 
 <h3>Choosing your spot</h3>
 
@@ -119,7 +119,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you do yoga outdoors in Filfila?</h3>
-<p class="p2">Yes. Larbi Ben M'hidi beach is public, free and <strong>7 km long</strong>. A quiet spot is easy to find early in the morning. The residence runs no classes: you practise freely, on your own.</p>
+<p class="p2">Yes. Larbi Ben M'hidi beach (Jeanne d'Arc side) is public, free and <strong>7 km long</strong>. A quiet spot is easy to find early in the morning. The residence runs no classes: you practise freely, on your own.</p>
 
 <h3 class="p1">What is the best time of day for a yoga session on the beach?</h3>
 <p class="p2"><strong>Early morning</strong>, before 8 am in summer. The sun rises around 5:25 am in mid-July and around 6:15 am in mid-September. Late afternoon also works, once the heat has dropped.</p>

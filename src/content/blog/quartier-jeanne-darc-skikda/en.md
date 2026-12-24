@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "What is the Jeanne d'Arc district in Skikda?"
-    a: "It is a district of the commune of Filfila, in the wilaya of Skikda, 20 km from the town centre. It shares its name with the nearby beach, now called Larbi Ben M'hidi and 7 km long."
+    a: "It is a district of the commune of Filfila, in the wilaya of Skikda, 20 km from the town centre. It shares its name with the nearby beach, now called Larbi Ben M'hidi (Jeanne d'Arc side) and 7 km long."
   - q: "Why do the district and the beach have different names?"
     a: "The beach used to be called Jeanne d'Arc and is now named after Larbi Ben M'hidi. The former name is still used for the district. On a map, search for both names."
   - q: "How far is the Jeanne d'Arc district from the sea?"
@@ -23,7 +23,7 @@ faq:
   - q: "How do you reach the Jeanne d'Arc district from Skikda or the airports?"
     a: "Central Skikda is 20 km away, 25 minutes without traffic. Skikda has no airport: Constantine and Annaba airports are about 100 km away each."
   - q: "What is near the Jeanne d'Arc district?"
-    a: "Larbi Ben M'hidi beach 700 m from the residence, Rusica Park at 600 m and the Royal Tulip at 1 km. For a shop or a pharmacy, ask the owner before you arrive."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) 700 m from the residence, Rusica Park at 600 m and the Royal Tulip at 1 km. For a shop or a pharmacy, ask the owner before you arrive."
   - q: "Does the Jeanne d'Arc district suit a first trip to Skikda?"
     a: "Yes, if the beach is the priority: it is about 10 minutes on foot from the residence. To visit the town and its archaeological sites, plan a 20 km drive."
 ---
@@ -44,7 +44,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>on foot</td></tr>
-    <tr><td>Larbi Ben M'hidi beach</td><td>700 m</td><td>about 10 min on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>about 10 min on foot</td></tr>
     <tr><td>Royal Tulip, Marina d'Or</td><td>1 km</td><td>on foot</td></tr>
     <tr><td>Central Skikda</td><td>20 km</td><td>25 min</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>just under 30 min</td></tr>
@@ -58,9 +58,9 @@ faq:
 
 <p>The name Jeanne d'Arc is still used for the district. For a visitor, the practical point is simple: search for both names on a map and check that the result is in Filfila.</p>
 
-<h2>Larbi Ben M'hidi beach</h2>
+<h2>Larbi Ben M'hidi beach (Jeanne d'Arc side)</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is a public sandy beach, 7 km long and free of charge. From the residence it is about 10 minutes away on foot. The other <a href="/en/attractions">beaches around the residence</a> are shown on a separate page, with their distances.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is a public sandy beach, 7 km long and free of charge. From the residence it is about 10 minutes away on foot. The other <a href="/en/attractions">beaches around the residence</a> are shown on a separate page, with their distances.</p>
 
 <h3>Swimming and lifeguards</h3>
 
@@ -110,7 +110,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is the Jeanne d'Arc district in Skikda?</h3>
-<p class="p2">It is a district of the commune of <strong>Filfila</strong>, in the wilaya of Skikda, 20 km from the town centre. It shares its name with the nearby beach, now called <strong>Larbi Ben M'hidi</strong> and 7 km long.</p>
+<p class="p2">It is a district of the commune of <strong>Filfila</strong>, in the wilaya of Skikda, 20 km from the town centre. It shares its name with the nearby beach, now called <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side) and 7 km long.</p>
 
 <h3 class="p1">Why do the district and the beach have different names?</h3>
 <p class="p2">The beach used to be called Jeanne d'Arc and is now named after <strong>Larbi Ben M'hidi</strong>. The former name is still used for the district. On a map, search for both names.</p>
@@ -122,7 +122,7 @@ faq:
 <p class="p2">Central Skikda is <strong>20 km</strong> away, 25 minutes without traffic. Skikda has no airport: <strong>Constantine</strong> and <strong>Annaba</strong> airports are about 100 km away each.</p>
 
 <h3 class="p1">What is near the Jeanne d'Arc district?</h3>
-<p class="p2">Larbi Ben M'hidi beach 700 m from the residence, <strong>Rusica Park</strong> at 600 m and the <strong>Royal Tulip</strong> at 1 km. For a shop or a pharmacy, ask the owner before you arrive.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side) 700 m from the residence, <strong>Rusica Park</strong> at 600 m and the <strong>Royal Tulip</strong> at 1 km. For a shop or a pharmacy, ask the owner before you arrive.</p>
 
 <h3 class="p1">Does the Jeanne d'Arc district suit a first trip to Skikda?</h3>
 <p class="p2">Yes, if the beach is the priority: it is about 10 minutes on foot from the residence. To visit the town and its <a href="/en/blog/sites-archeologiques-skikda">archaeological sites</a>, plan a 20 km drive.</p>

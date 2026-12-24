@@ -25,7 +25,7 @@ faq:
   - q: "When is the best time for a nature outing near Filfila?"
     a: "From November to April, outside the forest closure period. Autumn and winter suit the waterbirds of Guerbès-Senhadja, March and April suit walking in the hills."
   - q: "Which nature outing is best with children?"
-    a: "Larbi Ben M'hidi beach is the simplest, 700 m on foot from Résidence Oasis. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is the simplest, 700 m on foot from Résidence Oasis. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet."
 ---
 
 <p><strong>No official nature reserve could be confirmed in Filfila</strong>: no text granting that status was found under this name. What does exist is a range of wooded hills, a 20-hectare recreational forest at Oued Saboune and, about 23 km away, a genuine protected wetland, Guerbès-Senhadja. That is the place to go to watch birds.</p>
@@ -66,7 +66,7 @@ faq:
 <ul>
   <li><strong>To see birds:</strong> Guerbès-Senhadja, with binoculars, early in the morning</li>
   <li><strong>To walk for an hour or two:</strong> the hills of Filfila, outside the forest closure period</li>
-  <li><strong>With young children:</strong> <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, public and free, 700 m on foot</li>
+  <li><strong>With young children:</strong> <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), public and free, 700 m on foot</li>
   <li><strong>For a day on the rocky coast:</strong> <a href="/en/blog/cap-bougaroun-depuis-filfila">Cap Bougaroun</a>, about 2 hours by road</li>
   <li><strong>For the sea rather than the forest:</strong> a <a href="/en/blog/observation-dauphins-skikda">dolphin-watching</a> trip off Skikda, with no guarantee of a sighting</li>
 </ul>
@@ -129,4 +129,4 @@ faq:
 <p class="p2">From <strong>November to April</strong>, outside the forest closure period. Autumn and winter suit the waterbirds of Guerbès-Senhadja, March and April suit walking in the hills.</p>
 
 <h3 class="p1">Which nature outing is best with children?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi beach</strong> is the simplest, 700 m on foot from Résidence Oasis. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet.</p>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side) is the simplest, 700 m on foot from Résidence Oasis. A short forest walk suits children who are used to walking, outside the closure period. Guerbès-Senhadja requires staying calm and quiet.</p>

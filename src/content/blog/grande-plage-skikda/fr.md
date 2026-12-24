@@ -12,7 +12,7 @@ keywords:
   - grande plage ou filfila
   - plages wilaya skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila, point de départ de la route vers la Grande Plage de Skikda"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, point de départ de la route vers la Grande Plage de Skikda"
 faq:
   - q: "Où se trouve la Grande Plage de Skikda ?"
     a: "Elle se trouve à l'ouest de Skikda, dans la commune d'Aïn Zouit, après le port de Stora. Ce n'est pas une plage du centre-ville. Depuis Filfila, il faut parcourir environ 33 km."
@@ -90,7 +90,7 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Critère</th><th>Grande Plage (Aïn Zouit)</th><th>Larbi Ben M'hidi (Filfila)</th></tr>
+    <tr><th>Critère</th><th>Grande Plage (Aïn Zouit)</th><th>Larbi Ben M'hidi (côté Jeanne d'Arc, Filfila)</th></tr>
   </thead>
   <tbody>
     <tr><td>Situation</td><td>Ouest de Skikda, après Stora</td><td>Quartier Jeanne d'Arc</td></tr>
@@ -101,7 +101,7 @@ faq:
   </tbody>
 </table>
 
-<p>Les deux plages se complètent. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> sert au quotidien, sans voiture. La Grande Plage mérite une journée entière pour le paysage. Le <a href="/fr/blog/plus-belles-plages-skikda">comparatif des plus belles plages</a> aide à choisir une deuxième sortie.</p>
+<p>Les deux plages se complètent. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) sert au quotidien, sans voiture. La Grande Plage mérite une journée entière pour le paysage. Le <a href="/fr/blog/plus-belles-plages-skikda">comparatif des plus belles plages</a> aide à choisir une deuxième sortie.</p>
 
 <h2>Quand y aller et que prévoir</h2>
 

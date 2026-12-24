@@ -12,7 +12,7 @@ keywords:
   - télétravail skikda appartement
   - connexion internet skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, avec ses parasols et la mer bleue"
 faq:
   - q: "Y a-t-il le Wi-Fi haut débit dans les locations à Skikda ?"
     a: "Oui, dans les résidences meublées professionnelles de Filfila, le Wi-Fi haut débit est aujourd'hui un équipement standard inclus sans supplément. La Résidence Oasis propose une connexion fibre jusqu'à 240 Mbps dans ses sept logements, suffisante pour le télétravail, le streaming vidéo en 4K ou plusieurs appareils connectés simultanément. L'offre reste plus inégale chez les loueurs particuliers non professionnels."

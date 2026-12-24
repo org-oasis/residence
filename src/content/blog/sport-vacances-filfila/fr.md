@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 faq:
   - q: "Peut-on faire du sport pendant ses vacances à Filfila ?"
-    a: "Oui, sans salle de sport dédiée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif, été comme hors saison."
+    a: "Oui, sans salle de sport dédiée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif, été comme hors saison."
   - q: "Y a-t-il une salle de sport à la Résidence Oasis ?"
     a: "Non, la résidence ne dispose pas de salle de sport équipée sur place. En contrepartie, l'environnement extérieur de Filfila offre suffisamment d'options pour rester actif : plage pour courir, littoral pour le vélo, mer pour nager et forêt proche pour la randonnée, sans dépendre d'un équipement intérieur."
   - q: "Quel est le meilleur moment pour courir à Filfila en été ?"
@@ -28,7 +28,7 @@ faq:
     a: "Le F2 avec jacuzzi privatif et sauna norvégien permet de détendre les muscles après une sortie sportive, course à pied ou randonnée. Les autres formats disposent tous d'une salle de bain complète avec eau chaude, suffisante pour une récupération classique après l'effort."
 ---
 
-<p>Faire du <strong>sport à Filfila</strong> pendant ses vacances est tout à fait possible, mais sans salle de sport équipée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi, le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel d'un séjour actif, sans dépendre d'un club ou d'un abonnement.</p>
+<p>Faire du <strong>sport à Filfila</strong> pendant ses vacances est tout à fait possible, mais sans salle de sport équipée sur place. Le jogging le long des 7 km de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel d'un séjour actif, sans dépendre d'un club ou d'un abonnement.</p>
 
 <p>Pour un voyageur habitué à courir ou à s'entraîner régulièrement, l'absence de salle de sport dans une résidence de vacances peut inquiéter. À Filfila, quartier balnéaire de la wilaya de Skikda, l'essentiel des besoins se couvre en extérieur : littoral praticable, plages étendues, sentiers de forêt à proximité et activités nautiques accessibles sans licence. Cet article détaille les options disponibles saison par saison, les horaires à privilégier en été et la façon d'organiser un séjour qui reste actif sans sacrifier la détente.</p>
 
@@ -36,9 +36,9 @@ faq:
 
 <p>La <strong>course à pied</strong> reste l'activité sportive la plus simple à pratiquer à Filfila, sans matériel ni réservation. Le littoral offre un terrain naturel, entre sable ferme en bord de mer et route côtière pour les coureurs qui préfèrent l'asphalte.</p>
 
-<h3>Courir le long de la plage Larbi Ben M'hidi</h3>
+<h3>Courir le long de la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h3>
 
-<p>La plage Larbi Ben M'hidi (ex-Jeanne d'Arc) s'étend sur environ 7 km, ce qui en fait un terrain de course idéal pour varier les distances sans repasser par le même tronçon. Le sable est plus praticable en début de matinée, avant que la chaleur et l'affluence estivale ne rendent la course moins agréable.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) s'étend sur environ 7 km, ce qui en fait un terrain de course idéal pour varier les distances sans repasser par le même tronçon. Le sable est plus praticable en début de matinée, avant que la chaleur et l'affluence estivale ne rendent la course moins agréable.</p>
 
 <h3>Meilleurs horaires selon la saison</h3>
 
@@ -75,7 +75,7 @@ faq:
     <tr><th>Activité</th><th>Lieu</th><th>Meilleure saison</th><th>Niveau requis</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jogging</td><td>Plage Larbi Ben M'hidi (7 km de long)</td><td>Toute l'année, tôt le matin en été</td><td>Tous niveaux</td></tr>
+    <tr><td>Jogging</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc, 7 km de long)</td><td>Toute l'année, tôt le matin en été</td><td>Tous niveaux</td></tr>
     <tr><td>Vélo</td><td>Filfila → Stora (~22 km, ~44 km aller-retour)</td><td>Printemps, automne, matinées d'été</td><td>Confirmé</td></tr>
     <tr><td>Natation</td><td>Plages de Filfila</td><td>En été, aux heures des postes de secours</td><td>Tous niveaux</td></tr>
     <tr><td>Paddle / kayak</td><td>Front de mer Filfila</td><td>Juin à novembre, mer calme</td><td>Débutant à intermédiaire</td></tr>
@@ -110,7 +110,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on faire du sport pendant ses vacances à Filfila ?</h3>
-<p class="p2">Oui, sans salle de sport dédiée sur place. Le <strong>jogging</strong> le long des 7 km de la plage Larbi Ben M'hidi, le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif.</p>
+<p class="p2">Oui, sans salle de sport dédiée sur place. Le <strong>jogging</strong> le long des 7 km de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), le vélo sur les routes du secteur, la natation en mer en été et, hors saison des incendies, la randonnée dans la forêt de Filfila couvrent l'essentiel des besoins d'un séjour actif.</p>
 
 <h3 class="p1">Y a-t-il une salle de sport à la Résidence Oasis ?</h3>
 <p class="p2">Non, la résidence ne dispose pas de <strong>salle de sport équipée</strong> sur place. L'environnement extérieur de Filfila offre suffisamment d'options pour rester actif : plage, littoral, mer et forêt proche.</p>

@@ -12,7 +12,7 @@ keywords:
   - balade bateau stora
   - criques skikda bateau
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Où partent les excursions en bateau à Skikda ?"
     a: "La majorité des sorties en mer partent du port de Stora, à l'ouest de Skikda, où se concentrent les barques de pêcheurs reconverties et quelques petites embarcations de plaisance proposant des tours à la demande. C'est le point de départ le plus pratique et le plus fréquenté pour rejoindre les criques environnantes."
@@ -123,7 +123,7 @@ faq:
 
 <p>Loger à Filfila, à 700 m de la mer, facilite l'organisation d'une excursion en bateau depuis Stora, accessible en une demi-heure en voiture. Après une matinée en mer, se reposer dans un appartement climatisé ou profiter du F2 avec jacuzzi privatif complète agréablement la journée. Pour les familles, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace nécessaire pour étendre le linge de bain et se reposer après une sortie en mer.</p>
 
-<p>Pour combiner l'excursion avec d'autres activités nautiques de la région, la plage Larbi Ben M'hidi et la plage de Stora restent des points de repère faciles à intégrer dans un programme de plusieurs jours. La <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu de la proximité entre l'hébergement et la côte.</p>
+<p>Pour combiner l'excursion avec d'autres activités nautiques de la région, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et la plage de Stora restent des points de repère faciles à intégrer dans un programme de plusieurs jours. La <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu de la proximité entre l'hébergement et la côte.</p>
 
 <h2>Conclusion</h2>
 

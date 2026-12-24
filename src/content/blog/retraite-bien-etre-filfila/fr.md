@@ -28,7 +28,7 @@ faq:
     a: "Oui, il est compris dans le prix de la nuit et réservé aux occupants de l'appartement. Seule limite : le calme de 22 h à 7 h, donc pas de musique ni de jets bruyants en pleine nuit."
 ---
 
-<p>Une <strong>retraite bien-être à Filfila</strong> s'organise soi-même, sans centre ni programme encadré : quelques nuits dans le F2 n° 3, le seul des sept appartements de la résidence avec jacuzzi et sauna privatifs, et la plage Larbi Ben M'hidi à <strong>700 m</strong> à pied. La résidence ne propose ni massage, ni soins, ni cours.</p>
+<p>Une <strong>retraite bien-être à Filfila</strong> s'organise soi-même, sans centre ni programme encadré : quelques nuits dans le F2 n° 3, le seul des sept appartements de la résidence avec jacuzzi et sauna privatifs, et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à <strong>700 m</strong> à pied. La résidence ne propose ni massage, ni soins, ni cours.</p>
 
 <p>Vous avez donc un appartement, un jacuzzi, un sauna et la mer à pied. Le reste dépend de vous. Cet article explique comment construire ce type de séjour, quel appartement choisir et à quelle période venir.</p>
 
@@ -57,7 +57,7 @@ faq:
     <tr><th>Moment de la journée</th><th>Activité type</th><th>Lieu</th></tr>
   </thead>
   <tbody>
-    <tr><td>Matin</td><td>Marche ou baignade avant la chaleur</td><td>Plage Larbi Ben M'hidi, à 700 m</td></tr>
+    <tr><td>Matin</td><td>Marche ou baignade avant la chaleur</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m</td></tr>
     <tr><td>Milieu de journée</td><td>Repas léger, lecture, sieste</td><td>Séjour climatisé de l'appartement</td></tr>
     <tr><td>Après-midi</td><td>Sauna court, puis jacuzzi</td><td>F2 n° 3</td></tr>
     <tr><td>Soirée</td><td>Marche au coucher du soleil</td><td>Plage</td></tr>

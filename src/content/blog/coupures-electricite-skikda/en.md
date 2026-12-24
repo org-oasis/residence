@@ -1,7 +1,7 @@
 ---
 title: "Power Cuts in Skikda: Should You Worry?"
 description: "A power cut during a stay in Skikda: what stops working in the apartment, how long the fridge keeps food safe and what to prepare."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Are power cuts frequent in Skikda?"
     a: "We have no reliable figures to answer that. Demand rises during heat waves, and a storm can affect the lines. Bring a torch and a power bank."

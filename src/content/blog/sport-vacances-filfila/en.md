@@ -4,7 +4,7 @@ description: "Jogging, cycling, swimming, paddleboarding: the sports activities 
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Can you play sports during a vacation in Filfila?"
-    a: "Yes, with no dedicated gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most needs for an active stay, summer or off-season."
+    a: "Yes, with no dedicated gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach (Jeanne d'Arc side), cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most needs for an active stay, summer or off-season."
   - q: "Is there a gym at Résidence Oasis?"
     a: "No, the residence does not have an indoor gym. In return, the outdoor environment of Filfila offers plenty of options to stay active: the beach for running, the coastline for cycling, the sea for swimming and the nearby forest for hiking, with no need for indoor equipment."
   - q: "What is the best time to run in Filfila in summer?"
@@ -17,7 +17,7 @@ faq:
     a: "The F2 with private jacuzzi and Norwegian sauna helps relax muscles after a run, ride or hike. The other formats all have a full bathroom with hot water, enough for a standard post-workout recovery."
 ---
 
-<p>Playing <strong>sports in Filfila</strong> during a vacation is entirely possible, just without an equipped gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach, cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most of what an active stay needs, with no club membership required.</p>
+<p>Playing <strong>sports in Filfila</strong> during a vacation is entirely possible, just without an equipped gym on site. Jogging along the 7 km of Larbi Ben M'hidi beach (Jeanne d'Arc side), cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most of what an active stay needs, with no club membership required.</p>
 
 <p>For a traveller used to running or training regularly, the absence of a gym in a holiday residence can be a concern at first. In Filfila, a seaside district of the Skikda wilaya, most needs are met outdoors: a walkable coastline, wide beaches, nearby forest trails and water activities accessible without a license. This article details the options available season by season, the hours to favour in summer, and how to organise a stay that stays active without sacrificing rest.</p>
 
@@ -25,9 +25,9 @@ faq:
 
 <p>Running remains the simplest sports activity to practise in Filfila, with no equipment or booking needed. The coastline offers natural terrain, from firm sand along the shore to the coastal road for runners who prefer asphalt.</p>
 
-<h3>Running along Larbi Ben M'hidi beach</h3>
+<h3>Running along Larbi Ben M'hidi beach (Jeanne d'Arc side)</h3>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc) stretches for about 7 km, making it an ideal running ground for varying distances without retracing the same stretch. The sand is more comfortable early in the morning, before the heat and summer crowds make running less pleasant.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) stretches for about 7 km, making it an ideal running ground for varying distances without retracing the same stretch. The sand is more comfortable early in the morning, before the heat and summer crowds make running less pleasant.</p>
 
 <h3>Best hours by season</h3>
 
@@ -64,7 +64,7 @@ faq:
     <tr><th>Activity</th><th>Location</th><th>Best season</th><th>Level required</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jogging</td><td>Larbi Ben M'hidi beach (7 km long)</td><td>Year-round, early morning in summer</td><td>All levels</td></tr>
+    <tr><td>Jogging</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side, 7 km long)</td><td>Year-round, early morning in summer</td><td>All levels</td></tr>
     <tr><td>Cycling</td><td>Filfila → Stora (~22 km, ~44 km there and back)</td><td>Spring, autumn, summer mornings</td><td>Experienced</td></tr>
     <tr><td>Swimming</td><td>Filfila beaches</td><td>In summer, during rescue post hours</td><td>All levels</td></tr>
     <tr><td>Paddleboarding / kayaking</td><td>Filfila seafront</td><td>June to November, calm sea</td><td>Beginner to intermediate</td></tr>
@@ -99,7 +99,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you play sports during a vacation in Filfila?</h3>
-<p class="p2">Yes, with no dedicated gym on site. <strong>Jogging</strong> along the 7 km of Larbi Ben M'hidi beach, cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most needs for an active stay.</p>
+<p class="p2">Yes, with no dedicated gym on site. <strong>Jogging</strong> along the 7 km of Larbi Ben M'hidi beach (Jeanne d'Arc side), cycling on the local roads, sea swimming in summer and, outside the fire season, hiking in the Filfila forest cover most needs for an active stay.</p>
 
 <h3 class="p1">Is there a gym at Résidence Oasis?</h3>
 <p class="p2">No, the residence does not have an <strong>equipped gym</strong> on site. The outdoor environment of Filfila offers plenty of options to stay active: beach, coastline, sea and nearby forest.</p>

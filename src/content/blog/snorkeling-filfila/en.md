@@ -12,10 +12,10 @@ keywords:
   - snorkel gear filfila skikda
   - marine life filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Where can you go snorkeling in Filfila?"
-    a: "The best areas are the rocky points framing Larbi Ben M'hidi beach, less than 1 km from Résidence Oasis, as well as the wilder coves heading toward Stora. The water there is usually clearer than in the sandy stretches, with a rocky seabed visible from as little as 1 to 2 m deep."
+    a: "The best areas are the rocky points framing Larbi Ben M'hidi beach (Jeanne d'Arc side), less than 1 km from Résidence Oasis, as well as the wilder coves heading toward Stora. The water there is usually clearer than in the sandy stretches, with a rocky seabed visible from as little as 1 to 2 m deep."
   - q: "What gear do you need for snorkeling in Filfila?"
     a: "A mask, snorkel and fins (a basic snorkeling set) are enough for most sessions. Water shoes are recommended on the rocky areas to avoid cuts from sea urchins or sharp rocks. Waterproof sunscreen and a UV rash guard round out the kit for longer sessions."
   - q: "What is the best time of year for snorkeling in Skikda?"
@@ -28,7 +28,7 @@ faq:
     a: "No, the two activities complement each other rather than compete. Snorkeling stays accessible without training or heavy gear and is practiced at the surface, while scuba diving reaches deeper spots inaccessible from above, under professional supervision. Many visitors combine a free snorkeling session with a guided dive during the same stay."
 ---
 
-<p>Yes, <strong>snorkeling works well in Filfila</strong>, less than 1 km from Résidence Oasis: the rocky points framing Larbi Ben M'hidi beach shelter sea urchins, small fish and crabs visible from just 1 to 2 m deep. The most favorable season is summer, with water around 26 °C in August, ideal for a first session without a wetsuit.</p>
+<p>Yes, <strong>snorkeling works well in Filfila</strong>, less than 1 km from Résidence Oasis: the rocky points framing Larbi Ben M'hidi beach (Jeanne d'Arc side) shelter sea urchins, small fish and crabs visible from just 1 to 2 m deep. The most favorable season is summer, with water around 26 °C in August, ideal for a first session without a wetsuit.</p>
 
 <p>Unlike scuba diving, which requires training and professional supervision, <strong>snorkeling (or free diving)</strong> stays accessible to the whole family with lightweight gear: mask, snorkel, fins. The trick is knowing where to go along the Skikda coastline to find clear water and interesting rocky terrain rather than a flat, featureless stretch of sand. This article covers the best spots around Filfila, the gear to bring, the ideal season, and the precautions worth knowing before getting started.</p>
 
@@ -36,9 +36,9 @@ faq:
 
 <p>The Filfila coastline alternates between sandy beaches and rocky points, the latter being the most interesting for observing marine life at the surface. The purely sandy stretches, great for everyday family swimming, offer little interest for snorkeling for lack of underwater relief.</p>
 
-<h3>The rocky points of Larbi Ben M'hidi</h3>
+<h3>The rocky points of Larbi Ben M'hidi (Jeanne d'Arc side)</h3>
 
-<p>At the edges of <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> beach, the rocky outcrops create small coves where the water stays calm while offering varied terrain: rocks, crevices, small schools of fish. This is the most convenient area from Résidence Oasis, reachable on foot in a few minutes.</p>
+<p>At the edges of <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> beach (Jeanne d'Arc side), the rocky outcrops create small coves where the water stays calm while offering varied terrain: rocks, crevices, small schools of fish. This is the most convenient area from Résidence Oasis, reachable on foot in a few minutes.</p>
 
 <h3>The coves toward Stora</h3>
 
@@ -147,12 +147,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Snorkeling in Filfila</strong> is easy to enjoy on the rocky points framing Larbi Ben M'hidi beach, less than a kilometer from Résidence Oasis, as well as on the wilder coves heading toward Stora. Light gear (mask, snorkel, fins, water shoes) is enough, provided you follow a few basic safety rules and pick a day with a calm sea, preferably in summer. To picture the surroundings and compare accommodation formats, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning.</p>
+<p><strong>Snorkeling in Filfila</strong> is easy to enjoy on the rocky points framing Larbi Ben M'hidi beach (Jeanne d'Arc side), less than a kilometer from Résidence Oasis, as well as on the wilder coves heading toward Stora. Light gear (mask, snorkel, fins, water shoes) is enough, provided you follow a few basic safety rules and pick a day with a calm sea, preferably in summer. To picture the surroundings and compare accommodation formats, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out trip planning.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you go snorkeling in Filfila?</h3>
-<p class="p2">The best areas are the rocky points framing <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> beach, less than 1 km from Résidence Oasis, as well as the wilder coves heading toward Stora. The water is usually clearer, with a rocky seabed visible from just 1 to 2 m deep.</p>
+<p class="p2">The best areas are the rocky points framing <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> beach (Jeanne d'Arc side), less than 1 km from Résidence Oasis, as well as the wilder coves heading toward Stora. The water is usually clearer, with a rocky seabed visible from just 1 to 2 m deep.</p>
 
 <h3 class="p1">What gear do you need for snorkeling in Filfila?</h3>
 <p class="p2">A <strong>mask, snorkel and fins (a basic snorkeling set)</strong> are enough for most sessions. Water shoes are recommended on rocky areas to avoid cuts. Waterproof sunscreen rounds out the kit for longer sessions.</p>

@@ -88,7 +88,7 @@ faq:
 
 <h2>Booking the apartment in Filfila</h2>
 
-<p>The residence has seven apartments, 700 m from Larbi Ben M'hidi beach. The studio, for 3 people, starts from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night in low season. One night paid by CCP transfer confirms the dates; the balance is paid on arrival, in dinars or euros, with no security deposit. The <a href="/en/apartments">available studios and F2/F3 units</a> show each apartment.</p>
+<p>The residence has seven apartments, 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). The studio, for 3 people, starts from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night in low season. One night paid by CCP transfer confirms the dates; the balance is paid on arrival, in dinars or euros, with no security deposit. The <a href="/en/apartments">available studios and F2/F3 units</a> show each apartment.</p>
 
 <h2>Conclusion</h2>
 

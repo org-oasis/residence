@@ -1,7 +1,7 @@
 ---
 title: "What's the Weather Like in Skikda in Summer?"
 description: "Skikda's summer climate: heat, the sea at 26°C in August, crowds and rates. July vs August comparison and tips for picking your dates in 2026."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What's the weather like in Skikda in summer?"
     a: "Summer in Skikda, from July to August, is hot and dry with strong daily sunshine and a sea that reaches about 26°C in the height of August. It's the busiest period of the year on the coast. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm."
@@ -47,7 +47,7 @@ faq:
 
 <h2>The sea in summer: temperature and bathing comfort</h2>
 
-<p>In Skikda, the <strong>water stays pleasant</strong> from June to November, but summer is undeniably the core of the season, and the only period when the authorised beaches are supervised. The sea warms up progressively from June, crosses a clear threshold in July, then reaches its annual peak of about 26°C in the height of August. This water temperature, combined with long, sunny days, explains why July-August remains the most sought-after period for families and groups enjoying the beaches of <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> or Grande Plage.</p>
+<p>In Skikda, the <strong>water stays pleasant</strong> from June to November, but summer is undeniably the core of the season, and the only period when the authorised beaches are supervised. The sea warms up progressively from June, crosses a clear threshold in July, then reaches its annual peak of about 26°C in the height of August. This water temperature, combined with long, sunny days, explains why July-August remains the most sought-after period for families and groups enjoying the beaches of <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> (Jeanne d'Arc side) or Grande Plage.</p>
 
 <p>Compared to neighbouring seasons, summer's water clearly outshines <a href="/en/blog/climat-skikda-printemps">spring's</a>, still cold in May, and stays warmer than autumn's from late September onward. For a swimmer who values a comfortable sea above all for long sessions, summer remains the reference period, despite heavier crowds than the rest of the year.</p>
 

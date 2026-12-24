@@ -14,7 +14,7 @@ faq:
   - q: "Can this visit be combined with Chetaïbi?"
     a: "Yes, the site sits on the same axis as the trip to Chetaïbi, allowing a morning of birdwatching and an afternoon on the fishing village's coves, or the reverse, for travellers with a full day available."
   - q: "Is the visit suitable for children?"
-    a: "It suits children already familiar with nature and able to stay calm and quiet near the observation areas, a necessary condition for spotting birds without scaring them off. For a shorter and simpler family outing, a walk on Larbi Ben M'hidi beach, in Filfila, remains a good alternative."
+    a: "It suits children already familiar with nature and able to stay calm and quiet near the observation areas, a necessary condition for spotting birds without scaring them off. For a shorter and simpler family outing, a walk on Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, remains a good alternative."
 ---
 
 <p>The <strong>Guerbès-Senhadja wetland</strong>, east of the Skikda region, ranks among the sites least known to passing visitors yet among the most interesting for birdwatching in the area. From Filfila, the road heads east, on the same axis as Chetaïbi: about 23 km and half an hour to the surroundings of this protected wetland.</p>
@@ -136,4 +136,4 @@ faq:
 <p class="p2">Yes, the site sits on the same axis as the trip to <a href="/en/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, allowing a morning of birdwatching and an afternoon on the coves.</p>
 
 <h3 class="p1">Is the visit suitable for children?</h3>
-<p class="p2">It suits children able to stay calm near the observation areas. For a simpler outing, a walk on <strong>Larbi Ben M'hidi beach</strong>, in Filfila, remains a good alternative.</p>
+<p class="p2">It suits children able to stay calm near the observation areas. For a simpler outing, a walk on <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), in Filfila, remains a good alternative.</p>

@@ -25,7 +25,7 @@ faq:
   - q: "How do you reach the trails from Résidence Oasis?"
     a: "The edges of the massif can be reached on foot or with a few minutes' drive from the Jeanne d'Arc neighborhood, depending on the chosen starting point. The residence has free parking, handy for an early departure by car toward the more distant access points of the massif."
   - q: "Can you combine hiking and the beach on the same day in Filfila?"
-    a: "Yes, when forest access is allowed: a morning walk in the massif, then an afternoon back at Larbi Ben M'hidi beach. In summer, when the forest is closed, walk by the water instead, on this beach that is 7 km long."
+    a: "Yes, when forest access is allowed: a morning walk in the massif, then an afternoon back at Larbi Ben M'hidi beach (Jeanne d'Arc side). In summer, when the forest is closed, walk by the water instead, on this beach that is 7 km long."
 ---
 
 <p>The <strong>wooded Filfila massif</strong>, bordering the coastline just minutes from Résidence Oasis, 700 m from the sea, offers several hiking options between coastal trails and more forested tracks. It's a natural complement to the beach, easy to reach without a long trip, suited both to a short morning walk and a fuller nature outing. Forest access can be banned in summer, however: in 2026 it was banned from 1 May to the end of October because of the fire risk.</p>
@@ -143,4 +143,4 @@ faq:
 <p class="p2">The edges of the massif can be reached on foot or with a few minutes' drive from the Jeanne d'Arc neighborhood. The residence has <a href="/en/blog/parking-residence-filfila">free parking</a> for an early car departure.</p>
 
 <h3 class="p1">Can you combine hiking and the beach on the same day in Filfila?</h3>
-<p class="p2">Yes, when forest access is allowed: a <strong>morning walk</strong>, then an afternoon at the beach. In summer, when the forest is closed, walk by the water on Larbi Ben M'hidi beach, which is 7 km long.</p>
+<p class="p2">Yes, when forest access is allowed: a <strong>morning walk</strong>, then an afternoon at the beach. In summer, when the forest is closed, walk by the water on Larbi Ben M'hidi beach (Jeanne d'Arc side), which is 7 km long.</p>

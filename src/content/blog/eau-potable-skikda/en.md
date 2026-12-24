@@ -1,7 +1,7 @@
 ---
 title: "Is Tap Water Safe to Drink in Skikda? 2026 Guide"
 description: "Tap water in Skikda: general quality, recommended precautions, bottled-water alternatives and good habits for a worry-free stay."
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Is tap water safe to drink in Skikda?"
     a: "Tap water on Skikda's public network is treated and distributed under Algeria's sanitary standards, as everywhere in the country. As a precaution, especially for a short tourist stay, most travellers and a large share of residents prefer bottled water for direct drinking, while using tap water without issue for washing or cooking."
@@ -101,7 +101,7 @@ faq:
 
 <h3>Stay attentive during hot spells</h3>
 
-<p>In full summer, when temperatures climb and time spent under the sun on the beaches of Filfila, Stora or Larbi Ben M'hidi (formerly Jeanne d'Arc) stretches out, regular hydration becomes a priority, far more so than the debate over the source of the water consumed. Drinking enough, in the shade as well as in the sun, remains the most important precaution for a successful summer stay in Skikda.</p>
+<p>In full summer, when temperatures climb and time spent under the sun on the beaches of Filfila, Stora or Larbi Ben M'hidi (Jeanne d'Arc side) stretches out, regular hydration becomes a priority, far more so than the debate over the source of the water consumed. Drinking enough, in the shade as well as in the sun, remains the most important precaution for a successful summer stay in Skikda.</p>
 
 <h2>What to remember before heading to Skikda</h2>
 

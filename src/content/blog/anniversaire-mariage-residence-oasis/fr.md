@@ -95,7 +95,7 @@ faq:
 
 <h3>Le coucher du soleil à pied</h3>
 
-<p>La plage Larbi Ben M'hidi est à une dizaine de minutes. Le soleil se couche vers 19 h 50 à la mi-juillet, 18 h 40 à la mi-septembre et 17 h 20 en décembre. L'article sur le <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil à Skikda</a> indique les meilleurs endroits.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à une dizaine de minutes. Le soleil se couche vers 19 h 50 à la mi-juillet, 18 h 40 à la mi-septembre et 17 h 20 en décembre. L'article sur le <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil à Skikda</a> indique les meilleurs endroits.</p>
 
 <h3>Dîner à Stora ou à l'appartement</h3>
 

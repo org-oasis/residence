@@ -42,7 +42,7 @@ faq:
 
 <h2>Morning at the beach</h2>
 
-<p><strong>Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), stretching over roughly 7 km of sand, offers enough room to find a quieter spot even in peak season. Swimming season runs from <strong>June to November</strong>, with water reaching around <strong>26°C in August</strong>, keeping the sea pleasant for most of the morning without a cold shock when entering the water.</p>
+<p><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), stretching over roughly 7 km of sand, offers enough room to find a quieter spot even in peak season. Swimming season runs from <strong>June to November</strong>, with water reaching around <strong>26°C in August</strong>, keeping the sea pleasant for most of the morning without a cold shock when entering the water.</p>
 
 <p>For families with young children, the morning rhythm often includes more frequent shade breaks and an earlier return before the hottest part of midday.</p>
 

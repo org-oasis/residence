@@ -8,7 +8,7 @@ faq:
   - q: "Is there a water park for children in Skikda?"
     a: "Yes, the Marina d'Or Water Park in Filfila offers pools and slides designed for families, a good option on windy or rough-sea days, or simply to vary days spent entirely at the beach."
   - q: "Which activities suit toddlers in Skikda?"
-    a: "Young children mainly enjoy gently sloping beaches like Filfila or Larbi Ben M'hidi, the shallow pools at the water park, and short stroller walks along the seafront, ideally outside the hottest hours."
+    a: "Young children mainly enjoy gently sloping beaches like Filfila or Larbi Ben M'hidi (Jeanne d'Arc side), the shallow pools at the water park, and short stroller walks along the seafront, ideally outside the hottest hours."
   - q: "Are there activities to occupy children on a bad weather day?"
     a: "On windy or rainy days, the Marina d'Or Water Park (subject to seasonal opening), a boat excursion if weather truly allows, or simply a trip to central Skikda for a change of scenery remain options. An apartment with a comfortable living space also allows for a calmer day without frustration."
   - q: "Should you book children's activities ahead in high season?"
@@ -27,7 +27,7 @@ faq:
 
 <h3>The beaches best suited to children</h3>
 
-<p>Filfila and Larbi Ben M'hidi beach (formerly Jeanne d'Arc) offer a gentle slope into the water, relatively fine sand, and easy access from the neighbourhood's residences. The Grande Plage offers more space to set up parasols and games, useful when watching several children at once.</p>
+<p>Filfila and Larbi Ben M'hidi beach (Jeanne d'Arc side) offer a gentle slope into the water, relatively fine sand, and easy access from the neighbourhood's residences. The Grande Plage offers more space to set up parasols and games, useful when watching several children at once.</p>
 
 <h3>Beach games and activities without equipment</h3>
 
@@ -134,7 +134,7 @@ faq:
 <p class="p2">Yes, the <strong>Marina d'Or Water Park in Filfila</strong> offers pools and slides designed for families, a good option on windy or rough-sea days, or simply to vary beach days.</p>
 
 <h3 class="p1">Which activities suit toddlers in Skikda?</h3>
-<p class="p2">Young children mainly enjoy <strong>gently sloping beaches</strong> like Filfila or Larbi Ben M'hidi, the shallow pools at the water park, and short stroller walks along the seafront.</p>
+<p class="p2">Young children mainly enjoy <strong>gently sloping beaches</strong> like Filfila or Larbi Ben M'hidi (Jeanne d'Arc side), the shallow pools at the water park, and short stroller walks along the seafront.</p>
 
 <h3 class="p1">Are there activities to occupy children on a bad weather day?</h3>
 <p class="p2">On windy days, the <strong>Marina d'Or Water Park</strong> (subject to seasonal opening), a boat excursion if weather allows, or a trip to central Skikda remain options for a change of scenery.</p>

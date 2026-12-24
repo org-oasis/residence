@@ -40,7 +40,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>1</td><td>Arrivée à partir de 14 h, courses, première baignade</td><td>À pied</td></tr>
-    <tr><td>2</td><td>Plage Larbi Ben M'hidi</td><td>700 m à pied</td></tr>
+    <tr><td>2</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td></tr>
     <tr><td>3</td><td>Stora : port, corniche, bateau si la mer le permet</td><td>22 km, un peu moins de 30 min</td></tr>
     <tr><td>4</td><td>Collo ou cap Bougaroun</td><td>85 km, 1 h 35, ou 105 km, 2 h</td></tr>
     <tr><td>5</td><td>Repos : plage ou parc aquatique</td><td>À pied</td></tr>
@@ -52,7 +52,7 @@ faq:
 
 <h2>Jours 1 et 2 : s'installer et profiter de la plage</h2>
 
-<p>Le premier jour reste léger. L'arrivée se fait à partir de 14 h, puis viennent les courses pour les premiers repas et une marche jusqu'à la mer, à une dizaine de minutes. Le deuxième jour est pour la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, publique, gratuite et longue de 7 km. On y trouve de la place même en pleine saison, à condition de marcher un peu.</p>
+<p>Le premier jour reste léger. L'arrivée se fait à partir de 14 h, puis viennent les courses pour les premiers repas et une marche jusqu'à la mer, à une dizaine de minutes. Le deuxième jour est pour la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), publique, gratuite et longue de 7 km. On y trouve de la place même en pleine saison, à condition de marcher un peu.</p>
 
 <h2>Jour 3 : Stora, le port et la corniche</h2>
 

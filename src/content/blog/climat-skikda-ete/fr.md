@@ -12,7 +12,7 @@ keywords:
   - quand partir skikda été
   - mer skikda août
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quel temps fait-il à Skikda en été ?"
     a: "L'été à Skikda, de juillet à août, est chaud et sec avec un fort ensoleillement quotidien et une mer qui atteint environ 26 °C en plein mois d'août. C'est la période la plus fréquentée de l'année sur la côte. En 2023, les postes de secours étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h."
@@ -58,7 +58,7 @@ faq:
 
 <h2>La mer en été : température et confort de baignade</h2>
 
-<p>À Skikda, l'<strong>eau reste agréable</strong> de juin à novembre, mais l'été reste le cœur incontestable de la saison, et la seule période où les plages autorisées sont surveillées. La mer se réchauffe progressivement à partir de juin, franchit un cap net en juillet, puis atteint son pic annuel autour de 26 °C en plein mois d'août. Cette chaleur de l'eau, associée à des journées longues et ensoleillées, explique pourquoi juillet-août reste la période la plus recherchée par les familles et les groupes venus profiter des plages de <a href="/fr/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> ou de la Grande Plage.</p>
+<p>À Skikda, l'<strong>eau reste agréable</strong> de juin à novembre, mais l'été reste le cœur incontestable de la saison, et la seule période où les plages autorisées sont surveillées. La mer se réchauffe progressivement à partir de juin, franchit un cap net en juillet, puis atteint son pic annuel autour de 26 °C en plein mois d'août. Cette chaleur de l'eau, associée à des journées longues et ensoleillées, explique pourquoi juillet-août reste la période la plus recherchée par les familles et les groupes venus profiter des plages de <a href="/fr/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> (côté Jeanne d'Arc) ou de la Grande Plage.</p>
 
 <p>Comparée aux saisons voisines, l'eau de l'été surpasse nettement celle du <a href="/fr/blog/climat-skikda-printemps">printemps</a>, encore froide en mai, et reste plus chaude que celle de l'automne dès la fin septembre. Pour un baigneur qui privilégie avant tout une mer confortable sur de longues sessions, l'été reste la période de référence, malgré une affluence plus soutenue que le reste de l'année.</p>
 

@@ -110,7 +110,7 @@ faq:
 
 <h2>Breakfast and the daily rhythm in Filfila</h2>
 
-<p>The freedom around breakfast makes full sense once the stay's typical day is in place. Résidence Oasis is <strong>700 m from the sea</strong>, which lets guests take their time in the morning before walking to Larbi Ben M'hidi beach with no restaurant schedule to follow. During the swimming season, from June to November, with water reaching about 26 °C in August, many travellers prefer a light, quick breakfast before enjoying the best hours at sea, then a fuller meal on return, cooked in the apartment or eaten at a local restaurant.</p>
+<p>The freedom around breakfast makes full sense once the stay's typical day is in place. Résidence Oasis is <strong>700 m from the sea</strong>, which lets guests take their time in the morning before walking to Larbi Ben M'hidi beach (Jeanne d'Arc side) with no restaurant schedule to follow. During the swimming season, from June to November, with water reaching about 26 °C in August, many travellers prefer a light, quick breakfast before enjoying the best hours at sea, then a fuller meal on return, cooked in the apartment or eaten at a local restaurant.</p>
 
 <h3>A rhythm that adapts to each group's composition</h3>
 

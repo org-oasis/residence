@@ -21,14 +21,14 @@ faq:
   - q: "La plongée sous-marine est-elle chère à Skikda ?"
     a: "La plongée encadrée revient plus chère que le simple snorkeling, car elle nécessite du matériel spécialisé, un encadrement qualifié et parfois une sortie en bateau. Le tarif exact dépend du club ou du moniteur choisi et n'est pas fixé de manière uniforme dans la wilaya, d'où l'intérêt de comparer plusieurs prestataires avant de s'engager."
   - q: "Existe-t-il des activités nautiques gratuites ou peu coûteuses à Filfila ?"
-    a: "Oui. La baignade elle-même reste gratuite sur l'ensemble des plages de la wilaya, dont la plage Larbi Ben M'hidi qui s'étend sur environ 7 km. Le snorkeling avec masque et tuba personnel, la marche le long du littoral ou l'observation depuis la plage ne demandent aucun budget particulier, seul le matériel loué ou les sorties encadrées ont un coût."
+    a: "Oui. La baignade elle-même reste gratuite sur l'ensemble des plages de la wilaya, dont la plage Larbi Ben M'hidi (côté Jeanne d'Arc) qui s'étend sur environ 7 km. Le snorkeling avec masque et tuba personnel, la marche le long du littoral ou l'observation depuis la plage ne demandent aucun budget particulier, seul le matériel loué ou les sorties encadrées ont un coût."
   - q: "Comment payer les activités nautiques sur place, en cash ou par carte ?"
     a: "Les prestataires indépendants de plage (location de matériel, excursions avec les pêcheurs) fonctionnent presque toujours en espèces, en dinars. Prévoir du liquide avant de se rendre sur la plage évite toute complication, les terminaux de paiement étant rares pour ce type de prestation informelle."
   - q: "Quel budget prévoir pour une semaine d'activités nautiques en famille ?"
     a: "Le budget dépend surtout du nombre de sorties encadrées choisies (bateau, plongée) plutôt que de la baignade elle-même, qui reste gratuite. Un séjour qui alterne journées de plage classique et une ou deux sorties payantes (bateau ou kayak) reste généralement plus économique qu'un programme quotidien d'activités encadrées."
 ---
 
-<p>Le <strong>budget des activités nautiques à Skikda</strong> varie fortement selon le type de sortie : la baignade sur les 7 km de la plage Larbi Ben M'hidi reste gratuite, tandis que la location de kayak ou de paddle, une excursion en bateau depuis Stora ou une session de plongée encadrée se négocient directement sur place, sans grille tarifaire officielle unique. Ce guide explique comment fonctionnent ces tarifs pour aider à budgéter un séjour à Filfila sans mauvaise surprise.</p>
+<p>Le <strong>budget des activités nautiques à Skikda</strong> varie fortement selon le type de sortie : la baignade sur les 7 km de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) reste gratuite, tandis que la location de kayak ou de paddle, une excursion en bateau depuis Stora ou une session de plongée encadrée se négocient directement sur place, sans grille tarifaire officielle unique. Ce guide explique comment fonctionnent ces tarifs pour aider à budgéter un séjour à Filfila sans mauvaise surprise.</p>
 
 <p>Pour un voyageur qui prépare ses vacances à Skikda, la question du budget activités revient presque aussi souvent que celle de l'hébergement. Contrairement au prix d'une nuit d'hôtel ou d'appartement, généralement affiché à l'avance, les activités nautiques de la wilaya restent en grande partie proposées par des prestataires indépendants (pêcheurs, loueurs de matériel, clubs de plongée), avec des tarifs qui se discutent sur place plutôt qu'ils ne se réservent en ligne. Cet article détaille comment aborder ce poste de dépense, activité par activité, et comment l'articuler avec le reste du budget séjour.</p>
 
@@ -84,7 +84,7 @@ faq:
 
 <h2>Ce qui reste gratuit ou presque le long de la côte</h2>
 
-<p>Une part importante du plaisir nautique à Filfila ne coûte rien. La baignade sur la plage Larbi Ben M'hidi, longue d'environ 7 km, reste entièrement libre et gratuite, tout comme la marche le long du littoral ou l'observation du coucher de soleil depuis le sable. Pour un séjour qui doit rester économique, alterner journées de plage classique et une ou deux sorties payantes ponctuelles (bateau ou kayak) permet de profiter pleinement de la mer sans faire exploser le budget vacances.</p>
+<p>Une part importante du plaisir nautique à Filfila ne coûte rien. La baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, reste entièrement libre et gratuite, tout comme la marche le long du littoral ou l'observation du coucher de soleil depuis le sable. Pour un séjour qui doit rester économique, alterner journées de plage classique et une ou deux sorties payantes ponctuelles (bateau ou kayak) permet de profiter pleinement de la mer sans faire exploser le budget vacances.</p>
 
 <h2>Comment payer les activités nautiques sur place</h2>
 
@@ -133,7 +133,7 @@ faq:
 <p class="p2">La plongée encadrée coûte plus cher que le snorkeling, car elle nécessite du <strong>matériel spécialisé</strong> et un encadrement qualifié. Le tarif dépend du club choisi et n'est pas uniformisé dans la wilaya.</p>
 
 <h3 class="p1">Existe-t-il des activités nautiques gratuites à Filfila ?</h3>
-<p class="p2">Oui. La <strong>baignade reste gratuite</strong> sur la plage Larbi Ben M'hidi, longue d'environ 7 km. Le snorkeling personnel et la marche côtière ne demandent aucun budget particulier.</p>
+<p class="p2">Oui. La <strong>baignade reste gratuite</strong> sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km. Le snorkeling personnel et la marche côtière ne demandent aucun budget particulier.</p>
 
 <h3 class="p1">Comment payer les activités nautiques sur place ?</h3>
 <p class="p2">Les prestataires indépendants fonctionnent presque toujours en <strong>espèces, en dinars</strong>. Prévoir du liquide avant de se rendre sur la plage évite toute complication.</p>

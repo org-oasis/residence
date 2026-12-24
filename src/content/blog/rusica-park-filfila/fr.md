@@ -19,9 +19,9 @@ faq:
   - q: "Le Rusica Park est-il un parc aquatique ?"
     a: "Oui, en partie. Le Rusica Park est un complexe hôtelier qui possède son propre parc aquatique, avec piscines et toboggans. Le Marina d'Or Water Park, voisin du Royal Tulip, est un second parc aquatique, distinct, à environ 1 km de la Résidence Oasis. Les deux sont payants : jours d'ouverture et tarifs se vérifient auprès de chacun."
   - q: "Peut-on visiter le Rusica Park sans y loger ?"
-    a: "Le parc aquatique et la plage privée sont accessibles contre paiement, selon la saison et les conditions du complexe. Les autres services dépendent de l'établissement au moment du séjour. La façon la plus fiable de savoir ce qui est accessible est de se renseigner directement auprès de l'hôtel, les conditions pouvant varier selon la période."
+    a: "Oui. Les restaurants sont ouverts à tous, même sans y loger. Le parc aquatique et la plage privée sont accessibles contre paiement, selon la saison. Pour les autres services et les horaires, se renseigner directement auprès de l'hôtel."
   - q: "Le Rusica Park convient-il aux familles avec enfants ?"
-    a: "Le complexe propose un parc aquatique, des piscines et une plage privée, adaptés à une sortie en famille à la journée. Pour un séjour balnéaire complet avec des enfants, il se combine bien avec une journée de baignade à la plage Larbi Ben M'hidi et une visite du Marina d'Or Water Park tout proche."
+    a: "Le complexe propose un parc aquatique, des piscines et une plage privée, adaptés à une sortie en famille à la journée. Pour un séjour balnéaire complet avec des enfants, il se combine bien avec une journée de baignade à la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et une visite du Marina d'Or Water Park tout proche."
   - q: "À quelle distance se trouve le Rusica Park depuis la Résidence Oasis ?"
     a: "Le Rusica Park se trouve à 600 m à pied de la Résidence Oasis, dans le même secteur touristique de Filfila. Cette proximité permet de combiner facilement plage, complexe hôtelier et parc aquatique sur une même journée sans multiplier les déplacements vers le centre-ville de Skikda, à 20 km."
   - q: "Vaut-il mieux loger au Rusica Park ou en appartement à Filfila ?"
@@ -65,11 +65,11 @@ faq:
 
 <h2>Peut-on profiter du Rusica Park sans y loger</h2>
 
-<p>La question revient souvent chez les voyageurs qui logent à proximité, dans une résidence meublée par exemple, et qui se demandent si les espaces de loisirs ou la restauration du Rusica Park leur sont accessibles. Le parc aquatique et la plage privée accueillent des visiteurs extérieurs contre paiement. Les dates, les horaires et les tarifs changent selon la saison, et l'accès aux autres services dépend de l'établissement au moment du séjour.</p>
+<p>La question revient souvent chez les voyageurs qui logent à proximité, dans une résidence meublée par exemple, et qui se demandent si les espaces de loisirs ou la restauration du Rusica Park leur sont accessibles. Les <a href="/fr/restaurants">restaurants du complexe</a> sont ouverts à tous, même sans y loger. Le parc aquatique et la plage privée accueillent des visiteurs extérieurs contre paiement. Les dates, les horaires et les tarifs changent selon la saison.</p>
 
 <h3>Se renseigner directement reste la meilleure option</h3>
 
-<p>Plutôt que de se fier à des informations générales qui évoluent d'une saison à l'autre, le plus fiable reste de contacter directement l'établissement pour connaître les conditions d'accès aux espaces de loisirs et de restauration en dehors d'un séjour hôtelier classique.</p>
+<p>Plutôt que de se fier à des informations générales qui évoluent d'une saison à l'autre, le plus fiable reste de contacter directement l'établissement pour connaître les conditions d'accès aux espaces de loisirs et les horaires des restaurants en dehors d'un séjour hôtelier classique.</p>
 
 <h2>Le Rusica Park convient-il à un séjour en famille</h2>
 
@@ -77,7 +77,7 @@ faq:
 
 <h3>Un programme type combinant plage, parc et complexe hôtelier</h3>
 
-<p>Le pôle touristique de Filfila permet de composer une journée complète sans multiplier les trajets : baignade matinale à la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), déjeuner ou pause dans le secteur, après-midi dans l'un des deux parcs aquatiques, celui du Rusica Park ou celui du Marina d'Or. Cette proximité entre les différents sites reste l'un des atouts principaux de Filfila comparé au reste de la wilaya de Skikda.</p>
+<p>Le pôle touristique de Filfila permet de composer une journée complète sans multiplier les trajets : baignade matinale à la plage Larbi Ben M'hidi (côté Jeanne d'Arc), déjeuner ou pause dans le secteur, après-midi dans l'un des deux parcs aquatiques, celui du Rusica Park ou celui du Marina d'Or. Cette proximité entre les différents sites reste l'un des atouts principaux de Filfila comparé au reste de la wilaya de Skikda.</p>
 
 <h3>Pour les enfants plus jeunes</h3>
 
@@ -134,7 +134,7 @@ faq:
 <p class="p2">Oui, en partie : ce complexe hôtelier possède son propre parc aquatique. Le <a href="/fr/blog/marina-dor-water-park-filfila">Marina d'Or Water Park</a>, voisin du Royal Tulip, est un second parc aquatique, distinct. Les deux sont payants.</p>
 
 <h3 class="p1">Peut-on visiter le Rusica Park sans y loger ?</h3>
-<p class="p2">Cela dépend des services proposés par l'établissement au moment du séjour. La façon la plus fiable de savoir ce qui est accessible est de se renseigner directement auprès de l'hôtel via la <a href="/fr/contact">page contact et plan d'accès</a> du secteur.</p>
+<p class="p2">Oui. Les restaurants sont ouverts à tous, même sans y loger. Le parc aquatique et la plage privée sont accessibles contre paiement, selon la saison. Pour les autres services et les horaires, se renseigner directement auprès de l'hôtel.</p>
 
 <h3 class="p1">Le Rusica Park convient-il aux familles avec enfants ?</h3>
 <p class="p2">Le complexe propose un <strong>parc aquatique</strong>, des piscines et une plage privée, adaptés à une sortie en famille. Pour un séjour balnéaire complet, il se combine bien avec une journée de baignade et une visite du Marina d'Or Water Park. Voir aussi les <a href="/fr/blog/activites-enfants-skikda">activités enfants à Skikda</a>.</p>

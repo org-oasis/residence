@@ -34,7 +34,7 @@ export const fr = {
     },
     restaurants: {
       title: "Restaurants à Skikda, Stora et Filfila | Résidence Oasis",
-      description: "42 adresses à Skikda, Stora et Filfila : poisson, grillades, burgers, cuisine algérienne. Distance depuis la résidence, note Google et téléphone."
+      description: "40 adresses à Skikda, Stora et Filfila : poisson, grillades, pizzas, cuisine algérienne. Spécialités, note Google et téléphone de chaque restaurant."
     },
     reglement: {
       title: "Règlement intérieur | Résidence Oasis Skikda",
@@ -146,7 +146,7 @@ export const fr = {
       },
       place: {
         title: "Où nous sommes",
-        body: "À Filfila, à 700 m de la plage Larbi Ben M'hidi, l'ancienne plage Jeanne d'Arc. Rusica Park est à 600 m et le centre de Skikda à 20 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
+        body: "À Filfila, à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Rusica Park est à 600 m et le centre de Skikda à 20 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
         link: "Voir les plages"
       },
       guides: {
@@ -193,7 +193,7 @@ export const fr = {
       features: {
         beachfront: {
           title: "La plage à pied",
-          description: "La plage Larbi Ben M'hidi, anciennement Jeanne d'Arc, est à 700 m, environ 10 minutes à pied."
+          description: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, environ 10 minutes à pied."
         },
         pools: {
           title: "Un parc aquatique à côté",
@@ -278,7 +278,7 @@ export const fr = {
       q2: "Y a-t-il une caution à bloquer ?",
       a2: "Aucune caution. Aucun blocage de carte. Vous payez ce qui est convenu, c'est tout.",
       q3: "Quelle est la distance à la plage ?",
-      a3: "La plage Larbi Ben M'hidi, anciennement Jeanne d'Arc, est à 700 m, environ 10 minutes à pied.",
+      a3: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, environ 10 minutes à pied.",
       q4: "Le Wi-Fi est-il rapide ?",
       a4: "Oui, fibre 240 Mbps avec un modem dédié par étage pour une meilleure répartition du signal et un débit stable dans tous les appartements. Idéal pour Zoom, streaming et télétravail.",
       q5: "Acceptez-vous les familles avec enfants ?",

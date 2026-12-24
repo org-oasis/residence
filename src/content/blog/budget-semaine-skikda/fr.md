@@ -25,7 +25,7 @@ faq:
   - q: "Faut-il une voiture pour une semaine ?"
     a: "Pas pour la plage : elle est à 700 m à pied. Pour Constantine, Annaba ou Collo, comparez le prix d'une location à celui d'un taxi avant de choisir."
   - q: "Qu'est-ce qui est gratuit à Filfila ?"
-    a: "La plage publique Larbi Ben M'hidi et le stationnement dans la rue en face de la résidence. Les plages privées et le parc aquatique sont payants."
+    a: "La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) et le stationnement dans la rue en face de la résidence. Les plages privées et le parc aquatique sont payants."
 ---
 
 <p>Pour une <strong>semaine à Skikda</strong>, le logement est la dépense que l'on peut calculer d'avance. En juillet et en août, 7 nuits en F2 à la Résidence Oasis coûtent {{SUMMER_WEEK_F2_EUR}} € ({{SUMMER_WEEK_F2_DZD}} DA), remise de 10 % déduite. D'octobre à mai, comptez 6,3 fois le prix d'une nuit, à partir de {{TIER_F2_EUR}} €. Les repas, les trajets et les sorties s'ajoutent.</p>
@@ -64,7 +64,7 @@ faq:
 
 <h2>Les trajets</h2>
 
-<p>À pied, vous avez la plage publique Larbi Ben M'hidi à 700 m, le Rusica Park à 600 m et le Royal Tulip à 1 km. Une semaine à la plage peut donc se passer sans voiture. Pour les excursions, comptez les kilomètres depuis Filfila :</p>
+<p>À pied, vous avez la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m, le Rusica Park à 600 m et le Royal Tulip à 1 km. Une semaine à la plage peut donc se passer sans voiture. Pour les excursions, comptez les kilomètres depuis Filfila :</p>
 
 <table>
   <thead>
@@ -138,4 +138,4 @@ faq:
 <p class="p2">Pas pour la plage : elle est à <strong>700 m à pied</strong>. Pour Constantine, Annaba ou Collo, comparez le prix d'une location à celui d'un taxi avant de choisir.</p>
 
 <h3 class="p1">Qu'est-ce qui est gratuit à Filfila ?</h3>
-<p class="p2"><strong>La plage publique Larbi Ben M'hidi</strong> et le stationnement dans la rue en face de la résidence. Les plages privées et le parc aquatique sont payants.</p>
+<p class="p2"><strong>La plage publique Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) et le stationnement dans la rue en face de la résidence. Les plages privées et le parc aquatique sont payants.</p>

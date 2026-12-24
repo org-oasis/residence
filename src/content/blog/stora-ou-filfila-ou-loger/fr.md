@@ -21,7 +21,7 @@ faq:
   - q: "Trouve-t-on des appartements de vacances à Stora ?"
     a: "L'offre d'hébergement touristique y est beaucoup plus limitée qu'à Filfila. Stora reste structurée autour de son activité de pêche et de ses restaurants, pas autour de résidences meublées pour vacanciers. Filfila concentre la majorité des studios, F2 et F3 destinés à la location saisonnière dans la wilaya de Skikda."
   - q: "Peut-on se baigner à Stora comme à Filfila ?"
-    a: "La baignade est possible à Stora, mais la plage y est plus modeste que les plages de Filfila comme Larbi Ben M'hidi. L'intérêt principal de Stora tient à son port de pêche et à ses excursions en bateau, pas à l'étendue de sable disponible pour une journée de farniente."
+    a: "La baignade est possible à Stora, mais la plage y est plus modeste que les plages de Filfila comme Larbi Ben M'hidi (côté Jeanne d'Arc). L'intérêt principal de Stora tient à son port de pêche et à ses excursions en bateau, pas à l'étendue de sable disponible pour une journée de farniente."
   - q: "Comment combiner Filfila et Stora sur un même séjour ?"
     a: "La formule la plus courante consiste à loger à Filfila, à 700 m de la mer, pour profiter de la plage chaque jour, puis à consacrer une demi-journée à Stora pour l'ambiance du port, une éventuelle excursion en bateau et un repas de poisson frais avant de rentrer."
   - q: "Quel budget prévoir selon le secteur choisi ?"
@@ -54,7 +54,7 @@ faq:
     <tr><td>Nature du lieu</td><td>Quartier balnéaire résidentiel</td><td>Port de pêche actif</td></tr>
     <tr><td>Distance à la mer</td><td>À partir de 700 m</td><td>Accès direct au port</td></tr>
     <tr><td>Offre d'hébergement</td><td>Nombreux studios, F2, F3 meublés</td><td>Très limitée, non structurée pour le tourisme</td></tr>
-    <tr><td>Plage</td><td>Étendue, environ 7 km (Larbi Ben M'hidi)</td><td>Modeste</td></tr>
+    <tr><td>Plage</td><td>Étendue, environ 7 km (Larbi Ben M'hidi, côté Jeanne d'Arc)</td><td>Modeste</td></tr>
     <tr><td>Activité phare</td><td>Baignade quotidienne, vie de quartier</td><td>Excursion en bateau, restaurants de poisson</td></tr>
     <tr><td>Adapté pour</td><td>Base principale du séjour</td><td>Sortie d'une demi-journée</td></tr>
   </tbody>
@@ -115,7 +115,7 @@ faq:
   <li>Prévoir de passer toute une journée de plage à Stora plutôt qu'à Filfila</li>
   <li>Sous-estimer le temps de trajet aller-retour entre les deux secteurs sur une même journée chargée</li>
   <li>Négliger de réserver son logement à Filfila suffisamment en avance en haute saison</li>
-  <li>Oublier que la plage de Larbi Ben M'hidi, à Filfila, reste la plus adaptée pour un usage quotidien en famille</li>
+  <li>Oublier que la plage de Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, reste la plus adaptée pour un usage quotidien en famille</li>
 </ul>
 
 <h2>Le cas des familles élargies et des groupes d'amis</h2>
@@ -144,7 +144,7 @@ faq:
 <p class="p2">L'offre y est beaucoup plus limitée qu'à Filfila. Stora reste structurée autour de son <strong>activité de pêche</strong>, pas autour de résidences meublées. Filfila concentre la majorité des studios, F2 et F3 destinés à la location saisonnière dans la wilaya.</p>
 
 <h3 class="p1">Peut-on se baigner à Stora comme à Filfila ?</h3>
-<p class="p2">La baignade est possible à Stora, mais la plage y est <strong>plus modeste</strong> que les plages de Filfila comme Larbi Ben M'hidi. L'intérêt de Stora tient surtout à son port et à ses excursions en bateau.</p>
+<p class="p2">La baignade est possible à Stora, mais la plage y est <strong>plus modeste</strong> que les plages de Filfila comme Larbi Ben M'hidi (côté Jeanne d'Arc). L'intérêt de Stora tient surtout à son port et à ses excursions en bateau.</p>
 
 <h3 class="p1">Comment combiner Filfila et Stora sur un même séjour ?</h3>
 <p class="p2">La formule la plus courante consiste à loger à Filfila, à <strong>700 m de la mer</strong>, puis à consacrer une demi-journée à Stora pour l'ambiance du port et un repas de poisson frais avant de rentrer.</p>

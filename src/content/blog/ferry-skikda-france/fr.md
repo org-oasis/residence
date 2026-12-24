@@ -12,7 +12,7 @@ keywords:
   - arriver à skikda en ferry
   - port de skikda
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, avec ses parasols et la mer bleue"
 faq:
   - q: "Quelles compagnies vont de France à Skikda ?"
     a: "Corsica Linea présente Marseille–Skikda et Sète–Skikda. Algérie Ferries compte Skikda parmi ses ports et a publié des avis sur la ligne de Marseille. Sites lus le 22 décembre 2026."

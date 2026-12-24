@@ -14,18 +14,18 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "What are the best hikes near Skikda?"
-    a: "The confirmed walk is Larbi Ben M'hidi beach, which is 7 km long and 700 m from the residence. No marked trail could be confirmed in the wilaya: ask on the spot."
+    a: "The confirmed walk is Larbi Ben M'hidi beach (Jeanne d'Arc side), which is 7 km long and 700 m from the residence. No marked trail could be confirmed in the wilaya: ask on the spot."
   - q: "Can you walk in the forest around Skikda?"
     a: "Not all year round. In 2026, the forests were closed to the public from 1 May to the end of October because of fires. Check the rule of the current year with the town hall or the gendarmerie (1055)."
   - q: "How long does the walk between Stora and La Carrière take?"
     a: "No duration could be confirmed, nor the starting point or the condition of the path. Ask in Stora itself before you set out."
   - q: "Which walk is best with children?"
-    a: "Larbi Ben M'hidi beach, about 10 minutes on foot from the residence. You can turn back whenever you like. Children must stay close to an adult at the water's edge."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot from the residence. You can turn back whenever you like. Children must stay close to an adult at the water's edge."
   - q: "Do you need a car for these outings?"
     a: "Not for the beach, 700 m away on foot. You need one for Stora (22 km), Guerbès (23 km) or Collo (85 km)."
 ---
 
-<p>For a <strong>hike near Skikda</strong>, the confirmed walk is Larbi Ben M'hidi beach, which is 7 km long and starts 700 m from Résidence Oasis. No marked trail could be confirmed in the wilaya. In 2026, the forests were closed to the public from 1 May to the end of October.</p>
+<p>For a <strong>hike near Skikda</strong>, the confirmed walk is Larbi Ben M'hidi beach (Jeanne d'Arc side), which is 7 km long and starts 700 m from Résidence Oasis. No marked trail could be confirmed in the wilaya. In 2026, the forests were closed to the public from 1 May to the end of October.</p>
 
 <h2>What is confirmed, and what is not</h2>
 
@@ -36,7 +36,7 @@ faq:
     <tr><th>Place</th><th>From the residence</th><th>What is known for walkers</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>700 m, about 10 min on foot</td><td>Sandy beach, 7 km long</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m, about 10 min on foot</td><td>Sandy beach, 7 km long</td></tr>
     <tr><td>Stora</td><td>22 km, just under 30 min by car</td><td>Path to La Carrière not confirmed</td></tr>
     <tr><td>Guerbès</td><td>23 km, 30 min by car</td><td>No confirmed trail</td></tr>
     <tr><td>Collo</td><td>85 km, 1 h 35 by car</td><td>No confirmed trail</td></tr>
@@ -45,7 +45,7 @@ faq:
 
 <p>Driving times are measured by road, without traffic.</p>
 
-<h2>Walking on Larbi Ben M'hidi beach</h2>
+<h2>Walking on Larbi Ben M'hidi beach (Jeanne d'Arc side)</h2>
 
 <p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, formerly Jeanne d'Arc beach, can be reached on foot from the residence. You choose the distance: just turn back when you like. Walking 2 km one way and then returning makes 4 km on sand.</p>
 
@@ -99,7 +99,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What are the best hikes near Skikda?</h3>
-<p class="p2">The confirmed walk is <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, which is 7 km long and 700 m from the residence. No marked trail could be confirmed in the wilaya: ask on the spot.</p>
+<p class="p2">The confirmed walk is <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), which is 7 km long and 700 m from the residence. No marked trail could be confirmed in the wilaya: ask on the spot.</p>
 
 <h3 class="p1">Can you walk in the forest around Skikda?</h3>
 <p class="p2">Not all year round. In 2026, the forests were closed to the public from 1 May to the end of October because of fires. Check the rule of the current year with the town hall or the gendarmerie (1055).</p>
@@ -108,7 +108,7 @@ faq:
 <p class="p2">No duration could be confirmed, nor the starting point or the condition of the path. Ask in Stora itself before you set out.</p>
 
 <h3 class="p1">Which walk is best with children?</h3>
-<p class="p2">Larbi Ben M'hidi beach, about 10 minutes on foot from the residence. You can turn back whenever you like. Children must stay close to an adult at the water's edge.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot from the residence. You can turn back whenever you like. Children must stay close to an adult at the water's edge.</p>
 
 <h3 class="p1">Do you need a car for these outings?</h3>
 <p class="p2">Not for the beach, 700 m away on foot. You need one for Stora (22 km), Guerbès (23 km) or Collo (85 km).</p>

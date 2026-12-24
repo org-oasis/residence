@@ -99,7 +99,7 @@ Capacités disponibles : ${capacities.join(", ")} personnes par appartement (+ j
 - [Accueil](${SITE}/fr/) : présentation de la résidence, carte du site
 - [Liste des appartements](${SITE}/fr/apartments/) : ${allApartments.length} logements meublés — filtres par type, étage et prix
 - [Plages et attractions autour de Filfila](${SITE}/fr/attractions/) : la plage publique Jeanne d'Arc à 700 m à pied, 4 plages privées, 8 plages sauvages et 2 complexes avec hôtel et parc aquatique (Rusica Park ; Marina d'Or, hôtel Royal Tulip), avec leur distance depuis la résidence, à pied pour les plus proches et par la route pour les autres ; et ${SIGHTS.length} lieux à voir, dont le théâtre romain de Rusicade, le port de Stora, l'île Srigina et la zone humide de Guerbès-Sanhadja
-- [Restaurants à Skikda, Stora et Filfila](${SITE}/fr/restaurants/) : ${RESTAURANTS.length} adresses relevées en décembre 2026, de Rusica Park (600 m à pied) au port de Stora (22 km), avec le type de cuisine, et les heures et le téléphone quand l'établissement les publie
+- [Restaurants à Skikda, Stora et Filfila](${SITE}/fr/restaurants/) : ${RESTAURANTS.length} adresses relevées en décembre 2026, de Rusica Park (600 m à pied) au port de Stora (22 km), avec leur spécialité, et le téléphone quand l'établissement le publie
 - [Galerie photos](${SITE}/fr/gallery/) : images des appartements, de la terrasse, du jacuzzi et des plages proches
 - [Blog](${SITE}/fr/blog/) : guides pratiques sur Skikda, réservation, tarifs, règles de vie
 - [Règlement intérieur](${SITE}/fr/reglement/) : horaires, tabac, animaux, calme, documents requis

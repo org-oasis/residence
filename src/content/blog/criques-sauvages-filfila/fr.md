@@ -25,7 +25,7 @@ faq:
   - q: "Quelle est la meilleure saison pour y aller ?"
     a: "L'eau est agréable de juin à novembre, avec environ 26 °C en août. Il n'y a pas de surveillance garantie dans les criques, et aucun poste de secours n'est ouvert en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Le printemps et l'automne conviennent mieux à la marche et aux photos, avec moins de monde."
   - q: "Ces plages conviennent-elles aux jeunes enfants ?"
-    a: "Rarement : il n'y a ni ombre, ni commerce, ni surveillance garantis. Avec de jeunes enfants, la plage Larbi Ben M'hidi, à 700 m à pied, reste plus simple."
+    a: "Rarement : il n'y a ni ombre, ni commerce, ni surveillance garantis. Avec de jeunes enfants, la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m à pied, reste plus simple."
 ---
 
 <p>Les criques et plages sauvages les plus proches de Filfila sont <strong>Oued Saboune</strong>, à 15 km, <strong>Sophia</strong> et son épave, à 19 km, puis <strong>Guerbaz</strong>, à 21 km. Les deux premières se rejoignent par une route très sinueuse. La baignade n'est pas autorisée partout : il faut vérifier la liste de la saison avant de partir.</p>
@@ -122,4 +122,4 @@ faq:
 <p class="p2">L'eau est agréable de <strong>juin à novembre</strong>, avec environ 26 °C en août. Il n'y a pas de surveillance garantie dans les criques, et aucun poste de secours n'est ouvert en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Le printemps et l'automne conviennent mieux à la marche et aux photos, avec moins de monde.</p>
 
 <h3 class="p1">Ces plages conviennent-elles aux jeunes enfants ?</h3>
-<p class="p2">Rarement : il n'y a ni ombre, ni commerce, ni surveillance garantis. Avec de jeunes enfants, la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, à <strong>700 m à pied</strong>, reste plus simple.</p>
+<p class="p2">Rarement : il n'y a ni ombre, ni commerce, ni surveillance garantis. Avec de jeunes enfants, la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), à <strong>700 m à pied</strong>, reste plus simple.</p>

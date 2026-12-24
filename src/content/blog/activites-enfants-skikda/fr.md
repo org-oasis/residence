@@ -19,7 +19,7 @@ faq:
   - q: "Existe-t-il un parc aquatique pour enfants à Skikda ?"
     a: "Oui, le Marina d'Or Water Park de Filfila propose des bassins et toboggans pensés pour les familles, une option intéressante les jours de vent ou de forte houle, ou simplement pour varier des journées entièrement passées à la plage."
   - q: "Quelles activités conviennent aux tout-petits à Skikda ?"
-    a: "Les jeunes enfants profitent surtout des plages à pente douce comme Filfila ou Larbi Ben M'hidi, des bassins peu profonds du parc aquatique, et de promenades courtes en poussette sur le front de mer, de préférence en dehors des heures les plus chaudes."
+    a: "Les jeunes enfants profitent surtout des plages à pente douce comme Filfila ou Larbi Ben M'hidi (côté Jeanne d'Arc), des bassins peu profonds du parc aquatique, et de promenades courtes en poussette sur le front de mer, de préférence en dehors des heures les plus chaudes."
   - q: "Y a-t-il des activités pour occuper des enfants un jour de mauvais temps ?"
     a: "Les jours de vent ou de pluie, le Marina d'Or Water Park (selon ouverture saisonnière), une excursion en bateau si la météo le permet, ou simplement une sortie vers le centre de Skikda pour changer de décor restent des options. Un appartement avec espace de vie confortable permet aussi de passer une journée plus calme sans frustration."
   - q: "Faut-il réserver les activités enfants à l'avance en haute saison ?"
@@ -38,7 +38,7 @@ faq:
 
 <h3>Les plages les plus adaptées aux enfants</h3>
 
-<p>Filfila et la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau, un sable relativement fin et un accès facile depuis les résidences du quartier. La Grande Plage propose davantage d'espace pour installer parasols et jeux, utile avec plusieurs enfants à surveiller simultanément.</p>
+<p>Filfila et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau, un sable relativement fin et un accès facile depuis les résidences du quartier. La Grande Plage propose davantage d'espace pour installer parasols et jeux, utile avec plusieurs enfants à surveiller simultanément.</p>
 
 <h3>Jeux et activités de plage sans matériel</h3>
 
@@ -145,7 +145,7 @@ faq:
 <p class="p2">Oui, le <strong>Marina d'Or Water Park de Filfila</strong> propose des bassins et toboggans pensés pour les familles, une option intéressante les jours de vent ou de forte houle, ou simplement pour varier des journées de plage.</p>
 
 <h3 class="p1">Quelles activités conviennent aux tout-petits à Skikda ?</h3>
-<p class="p2">Les jeunes enfants profitent surtout des <strong>plages à pente douce</strong> comme Filfila ou Larbi Ben M'hidi, des bassins peu profonds du parc aquatique, et de promenades courtes en poussette sur le front de mer.</p>
+<p class="p2">Les jeunes enfants profitent surtout des <strong>plages à pente douce</strong> comme Filfila ou Larbi Ben M'hidi (côté Jeanne d'Arc), des bassins peu profonds du parc aquatique, et de promenades courtes en poussette sur le front de mer.</p>
 
 <h3 class="p1">Y a-t-il des activités pour occuper des enfants un jour de mauvais temps ?</h3>
 <p class="p2">Les jours de vent, le <strong>Marina d'Or Water Park</strong> (selon ouverture saisonnière), une excursion en bateau si la météo le permet, ou une sortie vers le centre de Skikda restent des options pour changer de décor.</p>

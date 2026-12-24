@@ -6,7 +6,7 @@ faq:
   - q: "Can you hold a birthday party in the apartment?"
     a: "Only with the owner's prior agreement, requested before booking. Without it, parties, evening events and gatherings are not allowed, including on the F3 terrace. A family tea on the public beach remains the simplest option."
   - q: "Is the beach in Filfila free?"
-    a: "Yes, Larbi Ben M'hidi beach is public and free. It is 700 m from the residence, about 10 minutes on foot."
+    a: "Yes, Larbi Ben M'hidi beach (Jeanne d'Arc side) is public and free. It is 700 m from the residence, about 10 minutes on foot."
   - q: "What is the best time for a birthday tea on the beach?"
     a: "In summer, from 16:30 to 18:30, or in the morning from 9:00 to 11:00. Between noon and 16:00, it is too hot for young children."
   - q: "Are there lifeguards?"
@@ -15,7 +15,7 @@ faq:
     a: "A cake without cream, with yoghurt, lemon or chocolate, kept in a cool box. The apartment's oven lets you bake it the day before."
 ---
 
-<p>For a child's birthday in Filfila, the simplest idea is a family tea on <strong>Larbi Ben M'hidi beach</strong>, which is public and free: a party at Résidence Oasis is possible only with the owner's prior agreement. The beach is 700 m away, about 10 minutes on foot. Two hours are enough for a few sand games, a cake and a swim watched by the parents.</p>
+<p>For a child's birthday in Filfila, the simplest idea is a family tea on <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), which is public and free: a party at Résidence Oasis is possible only with the owner's prior agreement. The beach is 700 m away, about 10 minutes on foot. Two hours are enough for a few sand games, a cake and a swim watched by the parents.</p>
 
 <p>Without that agreement, parties, evening events and gatherings are not allowed in the apartments, including on the F3 terrace: the apartment is for preparing the food and resting afterwards. To have guests, ask before booking, by phone, WhatsApp or Telegram, with the date, the hours, the number of children and adults, and any music or caterer. Wait for the written answer before paying the deposit: a paid booking is not an agreement.</p>
 
@@ -108,7 +108,7 @@ faq:
 <p class="p2">Only with the <strong>owner's prior agreement</strong>, requested before booking. Without it, parties, evening events and gatherings are not allowed, including on the F3 terrace. A family tea on the public beach remains the simplest option.</p>
 
 <h3 class="p1">Is the beach in Filfila free?</h3>
-<p class="p2">Yes, <strong>Larbi Ben M'hidi beach</strong> is public and free. It is 700 m from the residence, about 10 minutes on foot.</p>
+<p class="p2">Yes, <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side) is public and free. It is 700 m from the residence, about 10 minutes on foot.</p>
 
 <h3 class="p1">What is the best time for a birthday tea on the beach?</h3>
 <p class="p2">In summer, from <strong>16:30 to 18:30</strong>, or in the morning from 9:00 to 11:00. Between noon and 16:00, it is too hot for young children.</p>

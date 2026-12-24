@@ -91,7 +91,7 @@ faq:
     <tr><th>Trip from Filfila</th><th>Distance</th><th>Time without traffic</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>700 m</td><td>about 10 minutes on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>about 10 minutes on foot</td></tr>
     <tr><td>Centre of Skikda</td><td>about 20 km</td><td>25 minutes by car</td></tr>
     <tr><td>Stora</td><td>about 22 km</td><td>just under 30 minutes</td></tr>
     <tr><td>Annaba</td><td>85 km</td><td>1 h 25</td></tr>

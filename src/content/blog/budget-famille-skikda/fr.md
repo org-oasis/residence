@@ -80,7 +80,7 @@ faq:
 <h2>Les activités : ce qui est gratuit, ce qui se paie</h2>
 
 <ul>
-  <li><strong>Gratuit</strong> : la plage publique Larbi Ben M'hidi, à 700 m, environ 10 minutes à pied, longue de 7 km. Aucun poste de surveillance n'est à tenir pour acquis : un adulte garde les enfants dans l'eau. Le choix des lieux est détaillé dans <a href="/fr/blog/plages-enfants-skikda">les plages adaptées aux enfants</a>.</li>
+  <li><strong>Gratuit</strong> : la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m, environ 10 minutes à pied, longue de 7 km. Aucun poste de surveillance n'est à tenir pour acquis : un adulte garde les enfants dans l'eau. Le choix des lieux est détaillé dans <a href="/fr/blog/plages-enfants-skikda">les plages adaptées aux enfants</a>.</li>
   <li><strong>Gratuit</strong> : le stationnement dans la rue en face de la résidence, sans gardien.</li>
   <li><strong>Payant</strong> : les parcs aquatiques du Rusica Park, à 600 m, et de Marina d'Or, à 1 km. Les jours d'ouverture et les tarifs sont à demander sur place avant d'en parler aux enfants.</li>
   <li><strong>Payant</strong> : les trajets. Stora est à environ 22 km, un peu moins de 30 minutes ; Constantine à environ 90 km, 1 h 20 ; Annaba à 85 km, 1 h 25.</li>

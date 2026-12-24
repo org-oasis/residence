@@ -87,7 +87,7 @@ Never quote the prices of other businesses. Never compare our price with a platf
 | Place | Distance | Time |
 |---|---|---|
 | Rusica Park | 600 m | on foot |
-| Larbi Ben M'hidi beach, formerly Jeanne d'Arc | 700 m | about 10 min on foot |
+| Larbi Ben M'hidi beach (Jeanne d'Arc side) | 700 m | about 10 min on foot |
 | Royal Tulip, Marina d'Or | 1 km | on foot |
 | Centre of Skikda | 20 km | 25 min |
 | Stora | 22 km | just under 30 min |
@@ -102,7 +102,7 @@ Never quote the prices of other businesses. Never compare our price with a platf
 | Jijel | 160 km | 2 h 30 |
 | Sétif | 220 km | 2 h 45 |
 
-The other beaches are in `src/data/beaches.ts`. Larbi Ben M'hidi beach is 7 km **long**, never 7 km away. Filfila is east of Skikda, so a trip east does not go through the town.
+The other beaches are in `src/data/beaches.ts`. Larbi Ben M'hidi beach is 7 km **long**, never 7 km away. Guests know it by its former name, so every paragraph, heading, table row and alt text that names it adds the name once: "Larbi Ben M'hidi (côté Jeanne d'Arc)", "Larbi Ben M'hidi beach (Jeanne d'Arc side)", "العربي بن مهيدي (جهة جان دارك)". Filfila is east of Skikda, so a trip east does not go through the town.
 
 Skikda has no airport. Constantine and Annaba airports are each about 100 km away.
 
@@ -121,13 +121,16 @@ For a place that is not listed, give no distance and no time.
 
 ### Restaurants, monuments and nature (read in December 2026)
 
-- The restaurants are in `src/data/restaurants.ts`, with the source of each, and shown on `/restaurants`. The owner chose 25 of them from Google Maps on 24 December 2026: say nothing about their food beyond that file. Do not add a name from a directory, an app or a review site alone, unless the owner asks for it. The Google ratings are read by hand on Google Maps and shown with their date; read them all again at the same time, and never put them in the structured data. Give no prices, and hours only where the operator gives them. Nobody confirmed that Rusica Park and the Royal Tulip serve people who do not stay there: tell guests to call first.
+- The restaurants are in `src/data/restaurants.ts`, with the source of each, and shown on `/restaurants`. Only well-known places are listed: a Google rating of 3.7 or more, a following on Facebook or on review sites, and a confirmed speciality. A small fast-food counter in a remote district has no place there. Mama Louiza (3.4) stays because it is the best-known table of Stora, and Pacifique because the owner asked for it. The owner gave the speciality of La Voûte Romaine, Ennassim and Restaurant Mama: grilled meat.
+- Every restaurant has at least one speciality and one short line about it (51 characters or fewer, so that it fits on one line). An address is not a description.
+- The restaurants of Rusica Park and of the Royal Tulip are inside the complexes and open to everyone, even without staying there (owner, December 2026). Say so, and give them no Google link. For the spa and the pools of the Royal Tulip, access for visitors is still not confirmed.
+- The Google ratings are read by hand on Google Maps and shown with their date; read them all again at the same time, and never put them in the structured data. Give no prices, and opening hours only where the operator gives them.
 - Rusica Park and Marina d'Or each have a water park. Opening days and prices are not confirmed.
 - The confirmed places to see are in `src/data/sights.ts`, and their facts in `sights` of `src/locales/beaches-page.fr.ts`. The regional theatre and the railway station are protected; the town hall is not on the list. The Roman theatre reopened to visitors on 20 November 2026 (OGEBC).
 
 ### Photographs of places
 
-Photos from Google, iStock or other sites are not free to copy. A photo that the owner did not take comes from Wikimedia Commons, under CC0, CC BY or CC BY-SA, shows exactly the place it illustrates, and is listed in `src/data/place-photos.ts` with its author and licence. The legal notice (`mentions-legales`) prints `PhotoCredits`, one list for the whole site. Size: 1000 by 563 pixels for a card, 2000 by 1125 for a hero or half a page, AVIF, in `public/assets/ATTRACTIONS/`, then `bun run images:gen`. Look at the photo at its real size first: never publish a blurred, noisy or stretched one. No picture is better than the wrong one.
+Photos from Google, iStock or other sites are not free to copy. A photo that the owner did not take comes from Wikimedia Commons, under CC0, CC BY or CC BY-SA, shows exactly the place it illustrates, and is listed in `src/data/place-photos.ts` with its author and licence. The legal notice (`mentions-legales`) prints `PhotoCredits`, one list for the whole site. Size: 1000 by 563 pixels for a card, 2000 by 1125 for a hero or half a page, AVIF, in `public/assets/ATTRACTIONS/`, then `bun run images:gen`. Look at the photo at its real size first: never publish a blurred, noisy or stretched one, nor one that shows a person, even small or from behind. No picture is better than the wrong one.
 
 Of the owner's photos, `COMMON/01` and `COMMON/04` show Rusica Park, `COMMON/03` the water park of Marina d'Or, `COMMON/02` and `COMMON/05` the Jeanne d'Arc beach.
 

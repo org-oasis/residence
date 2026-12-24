@@ -17,7 +17,7 @@ faq:
   - q: "Peut-on organiser un anniversaire dans l'appartement ?"
     a: "Seulement avec l'accord préalable du propriétaire, à demander avant de réserver. Sans cet accord, les fêtes, soirées et réunions ne sont pas autorisées, terrasse du F3 comprise. Le goûter en famille sur la plage publique reste le plus simple."
   - q: "La plage de Filfila est-elle gratuite ?"
-    a: "Oui, la plage Larbi Ben M'hidi est publique et gratuite. Elle se trouve à 700 m de la résidence, soit environ 10 minutes à pied."
+    a: "Oui, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est publique et gratuite. Elle se trouve à 700 m de la résidence, soit environ 10 minutes à pied."
   - q: "Quelle est la meilleure heure pour un goûter sur la plage ?"
     a: "En été, de 16 h 30 à 18 h 30, ou le matin de 9 h à 11 h. Entre midi et 16 heures, la chaleur est trop forte pour de jeunes enfants."
   - q: "Y a-t-il des surveillants de baignade ?"
@@ -26,7 +26,7 @@ faq:
     a: "Un gâteau sans crème, au yaourt, au citron ou au chocolat, gardé dans une glacière. Le four de l'appartement permet de le préparer la veille."
 ---
 
-<p>Pour l'anniversaire d'un enfant à Filfila, le plus simple est un goûter en famille sur la <strong>plage Larbi Ben M'hidi</strong>, publique et gratuite : une fête à la Résidence Oasis n'est possible qu'avec l'accord préalable du propriétaire. La plage est à 700 m, environ 10 minutes à pied. Deux heures suffisent pour des jeux de sable, un gâteau et une baignade surveillée par les parents.</p>
+<p>Pour l'anniversaire d'un enfant à Filfila, le plus simple est un goûter en famille sur la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), publique et gratuite : une fête à la Résidence Oasis n'est possible qu'avec l'accord préalable du propriétaire. La plage est à 700 m, environ 10 minutes à pied. Deux heures suffisent pour des jeux de sable, un gâteau et une baignade surveillée par les parents.</p>
 
 <p>Sans cet accord, les fêtes, les soirées et les réunions ne sont pas autorisées dans les appartements, terrasse du F3 comprise : l'appartement sert à préparer le goûter et à se reposer ensuite. Pour recevoir des invités, la demande se fait avant de réserver, par téléphone, WhatsApp ou Telegram, avec la date, les horaires, le nombre d'enfants et d'adultes, la musique et le traiteur éventuels. Il faut attendre la réponse écrite avant de payer l'acompte : une réservation payée ne vaut pas accord.</p>
 
@@ -119,7 +119,7 @@ faq:
 <p class="p2">Seulement avec l'<strong>accord préalable du propriétaire</strong>, à demander avant de réserver. Sans cet accord, les fêtes, soirées et réunions ne sont pas autorisées, terrasse du F3 comprise. Le goûter en famille sur la plage publique reste le plus simple.</p>
 
 <h3 class="p1">La plage de Filfila est-elle gratuite ?</h3>
-<p class="p2">Oui, la plage <strong>Larbi Ben M'hidi</strong> est publique et gratuite. Elle se trouve à 700 m de la résidence, soit environ 10 minutes à pied.</p>
+<p class="p2">Oui, la plage <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) est publique et gratuite. Elle se trouve à 700 m de la résidence, soit environ 10 minutes à pied.</p>
 
 <h3 class="p1">Quelle est la meilleure heure pour un goûter sur la plage ?</h3>
 <p class="p2">En été, de <strong>16 h 30 à 18 h 30</strong>, ou le matin de 9 h à 11 h. Entre midi et 16 heures, la chaleur est trop forte pour de jeunes enfants.</p>

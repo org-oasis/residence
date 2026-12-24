@@ -31,7 +31,7 @@ faq:
 
 <h3>What to expect in Filfila</h3>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is a long sandy beach open to the north. From June to August it is mostly calm or slightly choppy, which suits families. In autumn and winter, north and north-west winds raise waves that break close to the shore.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is a long sandy beach open to the north. From June to August it is mostly calm or slightly choppy, which suits families. In autumn and winter, north and north-west winds raise waves that break close to the shore.</p>
 
 <h2>Is there a real surf spot near Skikda?</h2>
 

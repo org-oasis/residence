@@ -12,7 +12,7 @@ keywords:
   - meilleure période automne skikda
   - météo skikda octobre
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quel temps fait-il à Skikda en automne ?"
     a: "L'automne à Skikda reste doux, dans le prolongement de l'été : octobre garde des journées chaudes et ensoleillées, novembre installe une transition plus fraîche avec des pluies plus fréquentes. Le climat méditerranéen local évite les chutes brutales de température que connaissent des régions plus continentales à la même période."
@@ -60,7 +60,7 @@ faq:
 
 <p>À Skikda, l'<strong>eau reste agréable</strong> de juin à novembre, avec un pic de chaleur autour de 26 °C en plein cœur de l'été. En automne, la mer suit une courbe inverse à celle du printemps : elle reste chaude en octobre grâce à la chaleur accumulée pendant l'été, puis se refroidit progressivement tout au long de novembre. Beaucoup de voyageurs qui découvrent Skikda hors saison sont surpris par la douceur de l'eau en octobre, souvent plus agréable qu'en juin où la mer sort tout juste de l'hiver. En octobre et novembre, aucun poste de secours n'est ouvert (en 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h) : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
-<p>Cela ne signifie pas que le littoral perd tout intérêt une fois la baignade moins confortable : les plages de Filfila, de Stora, de la Grande Plage ou de Larbi Ben M'hidi (ex-Jeanne d'Arc) restent superbes à parcourir à pied ou à photographier en novembre, simplement sans la composante baignade prolongée qui caractérise l'été.</p>
+<p>Cela ne signifie pas que le littoral perd tout intérêt une fois la baignade moins confortable : les plages de Filfila, de Stora, de la Grande Plage ou de Larbi Ben M'hidi (côté Jeanne d'Arc) restent superbes à parcourir à pied ou à photographier en novembre, simplement sans la composante baignade prolongée qui caractérise l'été.</p>
 
 <h2>Pourquoi choisir l'automne pour un séjour à Skikda</h2>
 

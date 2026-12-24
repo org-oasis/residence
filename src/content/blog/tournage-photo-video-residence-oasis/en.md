@@ -47,7 +47,7 @@ faq:
 
 <h2>Light and nearby outdoor locations</h2>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc) is <strong>700 m</strong> away, about 10 minutes on foot. It is 7 km long. Other beaches on the coast are listed on the page <a href="/en/attractions">beaches and sights around the residence</a>. To film on a beach or in another public place, ask the local authorities first whether a permit is needed: the owner can only agree to a shoot in the residence.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about 10 minutes on foot. It is 7 km long. Other beaches on the coast are listed on the page <a href="/en/attractions">beaches and sights around the residence</a>. To film on a beach or in another public place, ask the local authorities first whether a permit is needed: the owner can only agree to a shoot in the residence.</p>
 
 <h3>Best times for natural light</h3>
 

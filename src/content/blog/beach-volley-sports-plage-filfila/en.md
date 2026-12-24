@@ -1,6 +1,6 @@
 ---
 title: "Where to play beach volleyball and beach sports in Filfila?"
-description: "Beach volleyball, rackets, pétanque and ball games in Filfila: available space on Larbi Ben M'hidi beach, gear to bring, and good practices."
+description: "Beach volleyball, rackets, pétanque and ball games in Filfila: available space on Larbi Ben M'hidi beach (Jeanne d'Arc side), gear to bring, and good practices."
 datePublished: "2026-10-08"
 dateModified: "2026-10-08"
 cluster: "things to do"
@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Where can you play beach volleyball in Filfila?"
-    a: "Larbi Ben M'hidi beach (formerly Jeanne d'Arc), about 7 km long, offers plenty of room to set up an improvised beach volleyball or ball game court, away from supervised swimming zones. No fixed net court is guaranteed on-site, so it's best to bring your own portable net for an organized game."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), about 7 km long, offers plenty of room to set up an improvised beach volleyball or ball game court, away from supervised swimming zones. No fixed net court is guaranteed on-site, so it's best to bring your own portable net for an organized game."
   - q: "Do you need to bring your own gear to play beach volleyball?"
     a: "Yes, that's recommended. A lightweight, quick-to-set-up portable beach volleyball net packs easily into a suitcase or sports bag. Sports shops in Skikda occasionally carry balls and beach rackets, but the selection stays limited compared to major seaside resorts."
   - q: "What other beach sports can you play in Filfila without a club or license?"
@@ -28,13 +28,13 @@ faq:
     a: "Staying in the Jeanne d'Arc neighborhood in Filfila, 700 m from the sea, makes it easy to walk to Larbi Ben M'hidi beach with your gear, without relying on a car trip for every session. Résidence Oasis offers free parking for visitors carrying bulkier equipment."
 ---
 
-<p><strong>Beach volleyball and beach sports in Filfila</strong> are played freely on Larbi Ben M'hidi beach, about 7 km long, away from supervised swimming zones. No fixed court with a permanent net is guaranteed on-site: groups wanting an organized match usually bring their own portable net, rackets, or ball, with the sand offering plenty of room to improvise a court.</p>
+<p><strong>Beach volleyball and beach sports in Filfila</strong> are played freely on Larbi Ben M'hidi beach (Jeanne d'Arc side), about 7 km long, away from supervised swimming zones. No fixed court with a permanent net is guaranteed on-site: groups wanting an organized match usually bring their own portable net, rackets, or ball, with the sand offering plenty of room to improvise a court.</p>
 
 <p>For a group or extended-family stay in Filfila, beach sports are a great complement to swimming and sunbathing. Beach volleyball, rackets, sand pétanque, or a simple ball game require no club membership or license, just a bit of space and, where needed, light gear that's easy to pack. This article covers where to play on the beach, what gear to bring, the most comfortable hours, and how to run a session without disturbing other beachgoers.</p>
 
-<h2>Larbi Ben M'hidi beach, Filfila's best playing field</h2>
+<h2>Larbi Ben M'hidi beach (Jeanne d'Arc side), Filfila's best playing field</h2>
 
-<p>At about <strong>7 km</strong> long, Larbi Ben M'hidi beach (formerly Jeanne d'Arc) remains the best-suited site for improvising a beach volleyball match or ball games in Filfila. Its length makes it easy to find a clear stretch, especially away from the busiest swimming areas.</p>
+<p>At about <strong>7 km</strong> long, Larbi Ben M'hidi beach (Jeanne d'Arc side) remains the best-suited site for improvising a beach volleyball match or ball games in Filfila. Its length makes it easy to find a clear stretch, especially away from the busiest swimming areas.</p>
 
 <h3>Picking a suitable stretch of beach</h3>
 
@@ -145,12 +145,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Beach volleyball and beach sports in Filfila</strong> can be played freely along the 7 km of Larbi Ben M'hidi beach, with no club or license required, as long as you bring your own gear: a portable net, rackets, or a pétanque set. Morning or late-afternoon slots remain the most comfortable in peak season, and a few simple etiquette rules are enough to share the space with other beachgoers. To see accommodation right by the coastline, the <a href="/en/gallery">residence photo gallery</a> rounds out this overview, and <a href="/en/blog">more tips on the blog</a> cover the sports and water activities available in Filfila.</p>
+<p><strong>Beach volleyball and beach sports in Filfila</strong> can be played freely along the 7 km of Larbi Ben M'hidi beach (Jeanne d'Arc side), with no club or license required, as long as you bring your own gear: a portable net, rackets, or a pétanque set. Morning or late-afternoon slots remain the most comfortable in peak season, and a few simple etiquette rules are enough to share the space with other beachgoers. To see accommodation right by the coastline, the <a href="/en/gallery">residence photo gallery</a> rounds out this overview, and <a href="/en/blog">more tips on the blog</a> cover the sports and water activities available in Filfila.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you play beach volleyball in Filfila?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi</strong> beach (formerly Jeanne d'Arc), about 7 km long, offers plenty of room to set up a court, away from supervised swimming zones. No fixed court is guaranteed: it's best to bring your own portable net.</p>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side), about 7 km long, offers plenty of room to set up a court, away from supervised swimming zones. No fixed court is guaranteed: it's best to bring your own portable net.</p>
 
 <h3 class="p1">Do you need to bring your own gear to play beach volleyball?</h3>
 <p class="p2">Yes. A <strong>portable beach volleyball net</strong>, lightweight and quick to set up, packs easily into luggage. Sports shops in Skikda occasionally carry balls and rackets, but the selection stays limited.</p>

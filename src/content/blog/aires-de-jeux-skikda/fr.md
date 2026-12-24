@@ -44,7 +44,7 @@ faq:
 
 <h3>Les plages les plus adaptées aux jeux d'enfants</h3>
 
-<p>Filfila et la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau et un accès facile depuis les résidences du quartier, deux critères qui comptent davantage qu'une structure de jeu fixe pour la sécurité des plus jeunes. La Grande Plage, plus vaste, laisse davantage d'espace pour installer parasols, jeux de plage et zones de jeu séparées entre plusieurs familles.</p>
+<p>Filfila et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau et un accès facile depuis les résidences du quartier, deux critères qui comptent davantage qu'une structure de jeu fixe pour la sécurité des plus jeunes. La Grande Plage, plus vaste, laisse davantage d'espace pour installer parasols, jeux de plage et zones de jeu séparées entre plusieurs familles.</p>
 
 <h3>Jeux de plage sans matériel spécifique</h3>
 

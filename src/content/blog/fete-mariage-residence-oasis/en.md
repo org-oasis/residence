@@ -85,7 +85,7 @@ faq:
 
 <h3>Key moments and photos</h3>
 
-<p>The nearby Larbi Ben M'hidi beach makes it easy to fit a couple's photo session by the sea into the program, alongside photos taken on the terrace during the reception. Planning this moment early or late in the day, depending on the light wanted, avoids disrupting the rest of the ceremony's schedule.</p>
+<p>The nearby Larbi Ben M'hidi beach (Jeanne d'Arc side) makes it easy to fit a couple's photo session by the sea into the program, alongside photos taken on the terrace during the reception. Planning this moment early or late in the day, depending on the light wanted, avoids disrupting the rest of the ceremony's schedule.</p>
 
 <h2>If the answer is no</h2>
 

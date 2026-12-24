@@ -93,7 +93,7 @@ faq:
 
 <h3>The beach, still accessible</h3>
 
-<p>Filfila's beaches, including Larbi Ben M'hidi beach (formerly Jeanne d'Arc), remain accessible as usual during Eid, whatever day the holiday falls on. If the date falls in summer, the day can easily combine prayer and family visits in the morning with a relaxing moment by the sea in the afternoon.</p>
+<p>Filfila's beaches, including Larbi Ben M'hidi beach (Jeanne d'Arc side), remain accessible as usual during Eid, whatever day the holiday falls on. If the date falls in summer, the day can easily combine prayer and family visits in the morning with a relaxing moment by the sea in the afternoon.</p>
 
 <h3>Family outings beyond the holiday itself</h3>
 

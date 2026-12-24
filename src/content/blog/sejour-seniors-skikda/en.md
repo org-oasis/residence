@@ -31,7 +31,7 @@ faq:
 
 <h3>The sea within walking distance, no daily long trip</h3>
 
-<p>The residence sits 700 m from the sea, which makes it possible to reach Larbi Ben M'hidi beach on foot, at an unhurried pace, without depending on a car for the day's beach outing. This matters particularly for a senior traveller who prefers to limit repeated car trips during the stay.</p>
+<p>The residence sits 700 m from the sea, which makes it possible to reach Larbi Ben M'hidi beach (Jeanne d'Arc side) on foot, at an unhurried pace, without depending on a car for the day's beach outing. This matters particularly for a senior traveller who prefers to limit repeated car trips during the stay.</p>
 
 <h2>When to go: the low season rather than the height of summer</h2>
 
@@ -128,7 +128,7 @@ faq:
 <p class="p2">Skikda has <strong>on-duty pharmacies</strong> available for occasional needs, and national emergency numbers remain valid throughout the wilaya. See <a href="/en/blog/numeros-urgence-skikda">emergency numbers in Skikda</a>.</p>
 
 <h3 class="p1">Is a car needed to get around Filfila?</h3>
-<p class="p2">No, not necessarily. <strong>Larbi Ben M'hidi beach</strong> is reachable on foot from the residence. A car or taxi becomes useful mainly for outings toward central Skikda, 20 km away, or beyond.</p>
+<p class="p2">No, not necessarily. <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side) is reachable on foot from the residence. A car or taxi becomes useful mainly for outings toward central Skikda, 20 km away, or beyond.</p>
 
 <h3 class="p1">Is a deposit or complicated paperwork required?</h3>
 <p class="p2">No. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and <strong>no deposit required</strong>. A 10% discount applies from 7 nights onward.</p>

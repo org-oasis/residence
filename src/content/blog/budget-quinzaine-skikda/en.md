@@ -78,7 +78,7 @@ faq:
     <tr><th>Trip</th><th>Distance</th><th>Time</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>700 m</td><td>About 10 minutes on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>About 10 minutes on foot</td></tr>
     <tr><td>Centre of Skikda</td><td>20 km</td><td>25 minutes</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>Just under 30 minutes</td></tr>
     <tr><td>Constantine</td><td>90 km</td><td>1 h 20</td></tr>

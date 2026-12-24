@@ -12,7 +12,7 @@ keywords:
   - stora lever du jour
   - photo lever soleil mer algérie
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, une côte tournée vers le nord"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, une côte tournée vers le nord"
 faq:
   - q: "Le soleil se lève-t-il sur la mer à Filfila ?"
     a: "Oui, mais seulement de fin mai à fin juillet. La plage fait face au nord et le soleil se lève alors au nord-est. Le reste de l'année, il sort de derrière le massif de Filfila ou du côté des terres."
@@ -32,7 +32,7 @@ faq:
 
 <h2>Pourquoi la date change tout</h2>
 
-<p>La plage Larbi Ben M'hidi s'étire d'ouest en est et fait face au nord. Or le soleil ne se lève exactement à l'est que vers le 20 mars et le 23 septembre. En été, il se décale vers le nord-est, donc du côté de la mer. En hiver, il glisse vers le sud-est, du côté des terres.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) s'étire d'ouest en est et fait face au nord. Or le soleil ne se lève exactement à l'est que vers le 20 mars et le 23 septembre. En été, il se décale vers le nord-est, donc du côté de la mer. En hiver, il glisse vers le sud-est, du côté des terres.</p>
 
 <h3>Ce que cela donne sur la plage de Filfila</h3>
 
@@ -70,7 +70,7 @@ faq:
 
 <h2>Les meilleurs endroits selon la saison</h2>
 
-<h3>La plage Larbi Ben M'hidi, en juin et en juillet</h3>
+<h3>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), en juin et en juillet</h3>
 
 <p>C'est le choix le plus simple en début d'été. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> fait 7 km de long et se rejoint en dix minutes à pied depuis le quartier Jeanne d'Arc. Il vaut mieux rester dans la partie ouest ou centrale : à l'extrémité est, le massif est trop proche et cache le soleil toute l'année. Le reste de l'année, la plage garde son intérêt pour la lumière douce et le calme, pas pour le disque sur l'eau.</p>
 

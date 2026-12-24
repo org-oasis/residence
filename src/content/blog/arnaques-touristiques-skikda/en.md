@@ -10,7 +10,7 @@ faq:
   - q: "Can I change money in the street in Skikda?"
     a: "No. Street exchange is illegal in Algeria and exposes you to prosecution, counterfeit notes and missing cash. Change money only at a bank or an authorised counter, with a passport, and keep the slips: customs may ask for them when you leave the country."
   - q: "Is there a charge to access the beach?"
-    a: "Not for public beaches such as Larbi Ben M'hidi in Filfila: access is free. Renting a parasol or a parking space may be charged; ask for the price and the permit before settling in. Private hotel beaches charge for entry."
+    a: "Not for public beaches such as Larbi Ben M'hidi (Jeanne d'Arc side) in Filfila: access is free. Renting a parasol or a parking space may be charged; ask for the price and the permit before settling in. Private hotel beaches charge for entry."
   - q: "How do I check a holiday rental before paying?"
     a: "Ask for the exact address, phone, obtain a video of the property and compare the number with the one on the official website. Never pay for the whole stay in advance. At Résidence Oasis, only one night is requested by CCP transfer, and the right numbers are on the contact page."
   - q: "What should I do in case of theft or fraud during the stay?"
@@ -107,7 +107,7 @@ faq:
 <p class="p2">No. Street exchange is <strong>illegal in Algeria</strong> and exposes you to prosecution, counterfeit notes and missing cash. Change money only at a bank or an authorised counter, with a passport, and keep the slips: customs may ask for them when you leave the country.</p>
 
 <h3 class="p1">Is there a charge to access the beach?</h3>
-<p class="p2">Not for public beaches such as <strong>Larbi Ben M'hidi</strong> in Filfila: access is free. Renting a parasol or a parking space may be charged; ask for the price and the permit before settling in. Private hotel beaches charge for entry.</p>
+<p class="p2">Not for public beaches such as <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side) in Filfila: access is free. Renting a parasol or a parking space may be charged; ask for the price and the permit before settling in. Private hotel beaches charge for entry.</p>
 
 <h3 class="p1">How do I check a holiday rental before paying?</h3>
 <p class="p2">Ask for the exact address, phone, obtain a video of the property and compare the number with the one on the <strong>official website</strong>. Never pay for the whole stay in advance. At Résidence Oasis, only one night is requested by CCP transfer, and the right numbers are on the contact page.</p>

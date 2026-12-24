@@ -93,7 +93,7 @@ faq:
 
 <h3>La plage, toujours accessible</h3>
 
-<p>Les plages de Filfila, dont la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), restent accessibles normalement pendant l'Aïd, quel que soit le jour de la fête. Si la date tombe en été, la journée peut facilement combiner prière et visites familiales le matin, puis un moment de détente en bord de mer l'après-midi.</p>
+<p>Les plages de Filfila, dont la plage Larbi Ben M'hidi (côté Jeanne d'Arc), restent accessibles normalement pendant l'Aïd, quel que soit le jour de la fête. Si la date tombe en été, la journée peut facilement combiner prière et visites familiales le matin, puis un moment de détente en bord de mer l'après-midi.</p>
 
 <h3>Sorties en famille au-delà de la fête</h3>
 

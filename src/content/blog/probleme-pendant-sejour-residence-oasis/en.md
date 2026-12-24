@@ -7,7 +7,7 @@ keywords:
   - contact residence oasis skikda
   - seasonal rental assistance skikda
   - wifi air conditioning apartment filfila
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Whom do I contact if there is a problem during the stay?"
     a: "The owner, by phone, WhatsApp or Telegram. There is no reception desk on site. The details are on the contact page."

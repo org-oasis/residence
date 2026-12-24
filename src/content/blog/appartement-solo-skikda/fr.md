@@ -95,7 +95,7 @@ faq:
 
 <h2>Que faire à pied depuis le studio</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est à 700 m, soit environ dix minutes de marche. Elle est longue de 7 km, ce qui laisse de quoi marcher en toute saison. Rusica Park est à 600 m et Marina d'Or à 1 km. La page des <a href="/fr/attractions">plages autour de la résidence</a> donne les autres distances.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est à 700 m, soit environ dix minutes de marche. Elle est longue de 7 km, ce qui laisse de quoi marcher en toute saison. Rusica Park est à 600 m et Marina d'Or à 1 km. La page des <a href="/fr/attractions">plages autour de la résidence</a> donne les autres distances.</p>
 
 <h2>Réserver le studio</h2>
 

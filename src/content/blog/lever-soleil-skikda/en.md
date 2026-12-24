@@ -1,7 +1,7 @@
 ---
 title: "Where to See the Sun Rise Over the Sea in Skikda"
 description: "Sunrise in Skikda: Filfila beach from late May to late July, the Stora seafront all year round. Month-by-month times, directions and photo tips."
-heroAlt: "Larbi Ben M'hidi beach in Filfila from the air, on a coast that faces north"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila from the air, on a coast that faces north"
 faq:
   - q: "Does the sun rise over the sea in Filfila?"
     a: "Yes, but only from late May to late July. The beach faces north and the sun then rises in the north-east. For the rest of the year it comes up behind the Filfila hills or on the land side."
@@ -21,7 +21,7 @@ faq:
 
 <h2>Why the date changes everything</h2>
 
-<p>Larbi Ben M'hidi beach stretches from west to east and faces north. The sun only rises exactly in the east around 20 March and 23 September. In summer it moves towards the north-east, on the sea side. In winter it slides towards the south-east, on the land side.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) stretches from west to east and faces north. The sun only rises exactly in the east around 20 March and 23 September. In summer it moves towards the north-east, on the sea side. In winter it slides towards the south-east, on the land side.</p>
 
 <h3>What this means on Filfila beach</h3>
 
@@ -59,7 +59,7 @@ faq:
 
 <h2>The best places by season</h2>
 
-<h3>Larbi Ben M'hidi beach, in June and July</h3>
+<h3>Larbi Ben M'hidi beach (Jeanne d'Arc side), in June and July</h3>
 
 <p>This is the simplest choice in early summer. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is 7 km long and a ten-minute walk from the Jeanne d'Arc district. Stay in the western or central part: at the eastern end the hills are too close and hide the sun all year. In other months the beach is still worth it for soft light and quiet, not for the disc on the water.</p>
 

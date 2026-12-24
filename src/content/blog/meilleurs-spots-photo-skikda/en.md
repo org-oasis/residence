@@ -1,6 +1,6 @@
 ---
 title: "What are the best photo spots in Skikda?"
-description: "Larbi Ben M'hidi beach, Stora harbour, heritage sites and Cap Bougaroun: the best photo spots around Filfila and how to plan your outing."
+description: "Larbi Ben M'hidi beach (Jeanne d'Arc side), Stora harbour, heritage sites and Cap Bougaroun: the best photo spots around Filfila and how to plan your outing."
 datePublished: "2026-09-06"
 dateModified: "2026-09-06"
 cluster: "things to do"
@@ -12,12 +12,12 @@ keywords:
   - skikda sunset photo
   - stora harbour photo
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What are the best photo spots in Skikda?"
-    a: "Six places stand out: Larbi Ben M'hidi beach and its 7 km of sand, the Filfila coastal trail, Stora fishing harbour, Skikda's historic town centre with the Rusicade ruins, Cap Bougaroun, and the Collo coastline. Each offers a different mood, from beach life to heritage streets to traditional fishing."
+    a: "Six places stand out: Larbi Ben M'hidi beach (Jeanne d'Arc side) and its 7 km of sand, the Filfila coastal trail, Stora fishing harbour, Skikda's historic town centre with the Rusicade ruins, Cap Bougaroun, and the Collo coastline. Each offers a different mood, from beach life to heritage streets to traditional fishing."
   - q: "Where can you photograph the sunset in Filfila?"
-    a: "The seafront of Larbi Ben M'hidi beach and the rocky heights around Filfila offer the best views over the bay at the end of the day. A simple stroll along the seafront in late afternoon is enough for a good sunset shot, with no special travel needed from a stay in the area."
+    a: "The seafront of Larbi Ben M'hidi beach (Jeanne d'Arc side) and the rocky heights around Filfila offer the best views over the bay at the end of the day. A simple stroll along the seafront in late afternoon is enough for a good sunset shot, with no special travel needed from a stay in the area."
   - q: "Is Stora harbour a good photo spot?"
     a: "Yes, it is one of the liveliest scenes in the province: colourful fishing boats, fishermen at work, and a genuine maritime village atmosphere. Stora is about a 30-minute drive from Filfila, making it easy to combine a morning of photos with a fresh-fish lunch."
   - q: "Can you get good photos of Skikda's heritage sites?"
@@ -40,7 +40,7 @@ faq:
 
 <p>Filfila hosts most of the province's tourist accommodation and is the natural starting point for most coastal photo outings.</p>
 
-<h3>Larbi Ben M'hidi beach and its 7 km of sand</h3>
+<h3>Larbi Ben M'hidi beach (Jeanne d'Arc side) and its 7 km of sand</h3>
 
 <p><strong>Larbi Ben M'hidi beach</strong>, still widely known by its former name, Jeanne d'Arc, stretches over roughly 7 km of fine sand. That length makes it easy to find an open, uncluttered frame away from the busiest stretches, even in peak season. Early morning, before the crowds arrive, the raking light on wet sand gives one of the province's most sought-after shots.</p>
 
@@ -81,7 +81,7 @@ faq:
     <tr><th>Spot</th><th>Distance from Filfila</th><th>Best time</th><th>Theme</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>Direct access from the neighbourhood</td><td>Early morning or sunset</td><td>Beach, raking light</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>Direct access from the neighbourhood</td><td>Early morning or sunset</td><td>Beach, raking light</td></tr>
     <tr><td>Filfila coastal trail</td><td>Direct access from the neighbourhood</td><td>Late afternoon</td><td>Panorama, coastal relief</td></tr>
     <tr><td>Stora harbour</td><td>~30-minute drive</td><td>When the boats return (ask the time at the harbour)</td><td>Harbour life, colour</td></tr>
     <tr><td>Town centre and Rusicade</td><td>~20 km</td><td>Morning</td><td>Heritage, architecture</td></tr>
@@ -92,7 +92,7 @@ faq:
 
 <h2>Best times of day and year</h2>
 
-<p>As everywhere on the Mediterranean coast, midday light is the hardest to work with: harsh contrasts, short shadows and often a washed-out sky in high summer. The two hours after sunrise and before sunset give softer light, both at Larbi Ben M'hidi beach and at Stora harbour.</p>
+<p>As everywhere on the Mediterranean coast, midday light is the hardest to work with: harsh contrasts, short shadows and often a washed-out sky in high summer. The two hours after sunrise and before sunset give softer light, both at Larbi Ben M'hidi beach (Jeanne d'Arc side) and at Stora harbour.</p>
 
 <p>As for season, swimming runs from <strong>June to November</strong>, with water reaching around <strong>26°C in August</strong>. July and August bring the most reliable weather but also the heaviest crowds, which can make it harder to find a clear frame on the busiest beaches. June and September remain excellent alternatives for photographing the coast in pleasant light with fewer people in shot.</p>
 
@@ -119,10 +119,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What are the best photo spots in Skikda?</h3>
-<p class="p2">Six places stand out: <strong>Larbi Ben M'hidi beach</strong> and its 7 km of sand, the Filfila coastal trail, Stora fishing harbour, the heritage town centre with the Rusicade ruins, Cap Bougaroun and the Collo coastline.</p>
+<p class="p2">Six places stand out: <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side) and its 7 km of sand, the Filfila coastal trail, Stora fishing harbour, the heritage town centre with the Rusicade ruins, Cap Bougaroun and the Collo coastline.</p>
 
 <h3 class="p1">Where can you photograph the sunset in Filfila?</h3>
-<p class="p2">The seafront of Larbi Ben M'hidi beach and the <strong>rocky heights</strong> around Filfila offer the best views at the end of the day. See <a href="/en/blog/coucher-soleil-skikda">where to watch the sunset in Skikda and Filfila</a> for details.</p>
+<p class="p2">The seafront of Larbi Ben M'hidi beach (Jeanne d'Arc side) and the <strong>rocky heights</strong> around Filfila offer the best views at the end of the day. See <a href="/en/blog/coucher-soleil-skikda">where to watch the sunset in Skikda and Filfila</a> for details.</p>
 
 <h3 class="p1">Is Stora harbour a good photo spot?</h3>
 <p class="p2">Yes, one of the liveliest scenes in the province: <strong>colourful fishing boats</strong> and fishermen at work. Stora is about a 30-minute drive from Filfila, covered in the article on <a href="/en/blog/plage-stora">Stora beach</a>.</p>

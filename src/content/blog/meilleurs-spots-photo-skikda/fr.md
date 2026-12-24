@@ -1,6 +1,6 @@
 ---
 title: "Quels sont les meilleurs spots photo à Skikda ?"
-description: "Plage Larbi Ben M'hidi, port de Stora, patrimoine et cap Bougaroun : les meilleurs spots photo autour de Filfila et comment organiser sa sortie."
+description: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc), port de Stora, patrimoine et cap Bougaroun : les meilleurs spots photo autour de Filfila et comment s'y rendre."
 datePublished: "2026-09-06"
 dateModified: "2026-12-22"
 cluster: "que faire"
@@ -12,12 +12,12 @@ keywords:
   - coucher de soleil photo skikda
   - port stora photo
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quels sont les meilleurs spots photo à Skikda ?"
-    a: "Six lieux concentrent l'essentiel de l'intérêt : la plage Larbi Ben M'hidi et ses 7 km de sable, le sentier côtier de Filfila, le port de pêche de Stora, le centre-ville patrimonial de Skikda avec les vestiges de Rusicade, le cap Bougaroun et le littoral de Collo. Chacun offre une ambiance différente, du farniente balnéaire au décor patrimonial en passant par la pêche traditionnelle."
+    a: "Six lieux concentrent l'essentiel de l'intérêt : la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et ses 7 km de sable, le sentier côtier de Filfila, le port de pêche de Stora, le centre-ville patrimonial de Skikda avec les vestiges de Rusicade, le cap Bougaroun et le littoral de Collo. Chacun offre une ambiance différente, du farniente balnéaire au décor patrimonial en passant par la pêche traditionnelle."
   - q: "Où photographier le coucher de soleil à Filfila ?"
-    a: "Le front de mer de la plage Larbi Ben M'hidi et les hauteurs rocheuses autour de Filfila offrent les meilleurs points de vue sur la baie en fin de journée. Une simple balade sur la corniche en fin d'après-midi suffit pour un coucher de soleil réussi, sans déplacement particulier depuis un logement du quartier."
+    a: "Le front de mer de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et les hauteurs rocheuses autour de Filfila offrent les meilleurs points de vue sur la baie en fin de journée. Une simple balade sur la corniche en fin d'après-midi suffit pour un coucher de soleil réussi, sans déplacement particulier depuis un logement du quartier."
   - q: "Le port de Stora est-il un bon spot photo ?"
     a: "Oui, c'est l'un des décors les plus vivants de la wilaya : bateaux de pêche colorés, activité des pêcheurs et ambiance de village maritime. Stora se rejoint en environ 30 minutes de route depuis Filfila, ce qui en fait une sortie facile à combiner avec une matinée photo suivie d'un déjeuner de poisson frais."
   - q: "Peut-on prendre de belles photos du patrimoine de Skikda ?"
@@ -40,7 +40,7 @@ faq:
 
 <p>Filfila concentre la majorité des hébergements touristiques de la wilaya et sert de point de départ naturel pour la plupart des sorties photo du littoral.</p>
 
-<h3>La plage Larbi Ben M'hidi et ses 7 km de sable</h3>
+<h3>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) et ses 7 km de sable</h3>
 
 <p>La <strong>plage Larbi Ben M'hidi</strong>, toujours largement connue sous son ancien nom de Jeanne d'Arc, s'étend sur environ 7 km de sable fin. Cette longueur permet de trouver facilement un cadre dégagé, loin des parasols les plus denses, même en pleine saison. Tôt le matin, avant l'arrivée de la foule, la lumière rasante sur le sable humide offre l'un des rendus les plus recherchés de la wilaya.</p>
 
@@ -81,7 +81,7 @@ faq:
     <tr><th>Spot</th><th>Distance depuis Filfila</th><th>Meilleur moment</th><th>Thème</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi</td><td>Accès direct depuis le quartier</td><td>Tôt le matin ou coucher de soleil</td><td>Balnéaire, lumière rasante</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>Accès direct depuis le quartier</td><td>Tôt le matin ou coucher de soleil</td><td>Balnéaire, lumière rasante</td></tr>
     <tr><td>Sentier côtier de Filfila</td><td>Accès direct depuis le quartier</td><td>Fin d'après-midi</td><td>Panorama, relief côtier</td></tr>
     <tr><td>Port de Stora</td><td>~30 minutes en voiture</td><td>Au retour des bateaux (heure à demander au port)</td><td>Vie de port, couleurs</td></tr>
     <tr><td>Centre-ville et Rusicade</td><td>~20 km</td><td>Matinée</td><td>Patrimoine, architecture</td></tr>
@@ -92,7 +92,7 @@ faq:
 
 <h2>Meilleurs moments de la journée et de l'année</h2>
 
-<p>Comme partout sur la côte méditerranéenne, la lumière de la mi-journée reste la plus dure à exploiter : contrastes marqués, ombres courtes et ciel souvent délavé en plein été. Les deux heures qui suivent le lever du soleil et celles qui précèdent le coucher offrent une lumière plus douce, aussi bien sur la plage Larbi Ben M'hidi qu'au port de Stora.</p>
+<p>Comme partout sur la côte méditerranéenne, la lumière de la mi-journée reste la plus dure à exploiter : contrastes marqués, ombres courtes et ciel souvent délavé en plein été. Les deux heures qui suivent le lever du soleil et celles qui précèdent le coucher offrent une lumière plus douce, aussi bien sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) qu'au port de Stora.</p>
 
 <p>Côté saison, la période de baignade s'étend de <strong>juin à novembre</strong>, avec une eau atteignant environ <strong>26 °C en août</strong>. Juillet et août concentrent la meilleure météo mais aussi la plus forte fréquentation, ce qui complique parfois la recherche d'un cadre dégagé sur les plages les plus courues. Juin et septembre restent d'excellentes alternatives pour photographier la côte avec une lumière agréable et moins de monde dans le champ.</p>
 
@@ -119,10 +119,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quels sont les meilleurs spots photo à Skikda ?</h3>
-<p class="p2">Six lieux concentrent l'essentiel de l'intérêt : la <strong>plage Larbi Ben M'hidi</strong> et ses 7 km de sable, le sentier côtier de Filfila, le port de pêche de Stora, le centre-ville patrimonial avec les vestiges de Rusicade, le cap Bougaroun et le littoral de Collo.</p>
+<p class="p2">Six lieux concentrent l'essentiel de l'intérêt : la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) et ses 7 km de sable, le sentier côtier de Filfila, le port de pêche de Stora, le centre-ville patrimonial avec les vestiges de Rusicade, le cap Bougaroun et le littoral de Collo.</p>
 
 <h3 class="p1">Où photographier le coucher de soleil à Filfila ?</h3>
-<p class="p2">Le front de mer de la plage Larbi Ben M'hidi et les <strong>hauteurs rocheuses</strong> autour de Filfila offrent les meilleurs points de vue en fin de journée. Voir <a href="/fr/blog/coucher-soleil-skikda">où voir le coucher de soleil à Skikda et Filfila</a> pour le détail.</p>
+<p class="p2">Le front de mer de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et les <strong>hauteurs rocheuses</strong> autour de Filfila offrent les meilleurs points de vue en fin de journée. Voir <a href="/fr/blog/coucher-soleil-skikda">où voir le coucher de soleil à Skikda et Filfila</a> pour le détail.</p>
 
 <h3 class="p1">Le port de Stora est-il un bon spot photo ?</h3>
 <p class="p2">Oui, l'un des décors les plus vivants de la wilaya : <strong>bateaux de pêche colorés</strong> et activité des pêcheurs. Stora se rejoint en environ 30 minutes depuis Filfila, détaillé dans l'article sur <a href="/fr/blog/plage-stora">la plage de Stora</a>.</p>

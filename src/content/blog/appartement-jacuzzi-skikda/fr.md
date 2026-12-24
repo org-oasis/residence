@@ -108,7 +108,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le F2 N°3 de la Résidence Oasis offre un jacuzzi et un sauna privatifs dans un appartement équipé, à dix minutes à pied de la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>. Son prix dépend surtout du mois choisi. Pour voir les autres formats, consultez <a href="/fr/apartments">les sept appartements</a> ou la <a href="/fr/gallery">galerie photos</a>.</p>
+<p>Le F2 N°3 de la Résidence Oasis offre un jacuzzi et un sauna privatifs dans un appartement équipé, à dix minutes à pied de la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc). Son prix dépend surtout du mois choisi. Pour voir les autres formats, consultez <a href="/fr/apartments">les sept appartements</a> ou la <a href="/fr/gallery">galerie photos</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

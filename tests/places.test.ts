@@ -38,7 +38,7 @@ describe("free photographs of places", () => {
   });
 
   test("all have the same shape, with smaller copies for phones: 1000 pixels wide for a card, 2000 where it is shown large", () => {
-    const large: readonly PlacePhotoId[] = ["filfila-sunset", "skikda-port", "stora-harbour", "stora-beach"];
+    const large: readonly PlacePhotoId[] = ["filfila-sunset", "regional-theatre", "stora-harbour"];
     for (const [id, { src }] of PHOTOS) expect(imageVariants[src]).toEqual(large.includes(id) ? [2000, 1125, 480, 768, 1280] : [1000, 563, 480, 768]);
   });
 
@@ -98,15 +98,14 @@ describe("restaurants", () => {
     for (const { phone } of RESTAURANTS) if (phone) expect(phone.replaceAll(" ", "")).toMatch(/^\+213\d{8,9}$/);
   });
 
-  test("every address leads to Google Maps, by its own listing or by the one of its complex", () => {
-    const listings = [...RESTAURANTS, ...AREAS].flatMap(({ google }) => google ?? []);
-    for (const { area, google } of RESTAURANTS) expect(google ?? AREAS.find(({ id }) => id === area)?.google).toBeDefined();
+  test("a restaurant inside a complex has no Google link, and every other one opens its own listing", () => {
+    const complexes = AREAS.filter(({ isComplex }) => isComplex).map(({ id }) => id);
+    expect(complexes).toEqual(["rusica-park", "royal-tulip"]);
+    for (const { area, google } of RESTAURANTS) expect(google === undefined).toBe(complexes.includes(area));
+    const listings = RESTAURANTS.flatMap(({ google }) => google ?? []);
     for (const listing of listings) {
       expect(listing.placeId).toMatch(/^ChIJ[\w-]{23}$/);
-      if (listing.rating !== undefined) {
-        expect(listing.rating).toBeGreaterThanOrEqual(1);
-        expect(listing.rating).toBeLessThanOrEqual(5);
-      }
+      expect(listing.rating).toBeLessThanOrEqual(5);
       const link = new URL(googleMapsLink(listing));
       expect(link.origin + link.pathname).toBe("https://www.google.com/maps/search/");
       expect(link.searchParams.get("query_place_id")).toBe(listing.placeId);
@@ -115,11 +114,22 @@ describe("restaurants", () => {
     expect(new Set(listings.map(({ placeId }) => placeId)).size).toBe(listings.length);
   });
 
-  test.each([...LOCALES])("%s: every address says something more than its name, and no word is left over", (lang) => {
+  test("only well-rated places are listed, but for the best-known table of Stora", () => {
+    const low = RESTAURANTS.filter(({ google }) => google && google.rating < 3.7).map(({ id }) => id);
+    expect(low).toEqual(["mama-louiza"]);
+  });
+
+  test.each([...LOCALES])("%s: every address has a speciality and one short line of its own, and no word is left over", (lang) => {
     const { details, cuisines } = restaurantCopy(lang);
-    const said: Partial<Record<string, string>> = details;
-    for (const { id, cuisines: kinds, address, phone } of RESTAURANTS) expect(kinds.length > 0 || Boolean(address ?? phone ?? said[id])).toBe(true);
-    expect(Object.keys(details).filter((id) => !RESTAURANTS.some((restaurant) => restaurant.id === id))).toEqual([]);
+    for (const { id, cuisines: kinds } of RESTAURANTS) {
+      expect(kinds.length).toBeGreaterThan(0);
+      expect(details[id].length).toBeGreaterThan(12);
+      // One line in the narrowest column of the page.
+      expect(details[id].length).toBeLessThanOrEqual(51);
+      expect(details[id]).toEndWith(".");
+    }
+    expect(new Set(Object.values(details)).size).toBe(RESTAURANTS.length);
+    expect(Object.keys(details).sort()).toEqual(RESTAURANTS.map(({ id }) => id).sort());
     expect(Object.keys(cuisines).sort()).toEqual([...new Set(RESTAURANTS.flatMap(({ cuisines: kinds }) => kinds))].sort());
   });
 
@@ -134,18 +144,18 @@ describe("restaurants", () => {
     expect(loadGuides(lang, guides).map(({ slug }) => slug)).toEqual(guides);
   });
 
-  test("the list names each address with its town, and only what its operator says", () => {
+  test("the list names each address with its town, and its phone and map only when there is one", () => {
     const list = buildRestaurantList({
       name: "Restaurants",
       pathname: "/fr/restaurants/",
       restaurants: [
         { name: "Mama Louiza", anchor: "restaurant-mama-louiza", cuisines: ["Poisson"], locality: "Stora", map: "https://www.google.com/maps/search/?api=1" },
-        { name: "Le Titanic", anchor: "restaurant-le-titanic", cuisines: [], locality: "Larbi Ben M’hidi", address: "Boulevard du Front de Mer", phone: "+213 30 83 84 85" },
+        { name: "Bunmo Food", anchor: "restaurant-bunmo-food", cuisines: ["Cuisine américaine"], locality: "Filfila", phone: "+213 557 75 96 67" },
         { name: "Carlo Gelato", anchor: "restaurant-carlo-gelato", cuisines: ["Glaces"], locality: "Filfila", isLight: true },
       ],
     }) as unknown as ItemList;
     expect(list.numberOfItems).toBe(3);
-    const [louiza, titanic, gelato] = list.itemListElement.map(({ item }) => item);
+    const [louiza, bunmo, gelato] = list.itemListElement.map(({ item }) => item);
     expect(louiza).toMatchObject({
       "@type": "Restaurant",
       servesCuisine: ["Poisson"],
@@ -154,9 +164,8 @@ describe("restaurants", () => {
     });
     expect(louiza).not.toHaveProperty("telephone");
     expect(louiza).toHaveProperty("hasMap", "https://www.google.com/maps/search/?api=1");
-    expect(titanic).not.toHaveProperty("hasMap");
-    expect(titanic).not.toHaveProperty("servesCuisine");
-    expect(titanic).toMatchObject({ telephone: "+213 30 83 84 85", address: { streetAddress: "Boulevard du Front de Mer" } });
+    expect(bunmo).not.toHaveProperty("hasMap");
+    expect(bunmo).toMatchObject({ telephone: "+213 557 75 96 67", servesCuisine: ["Cuisine américaine"] });
     expect(gelato).toMatchObject({ "@type": "FoodEstablishment" });
   });
 });

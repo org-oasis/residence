@@ -17,7 +17,7 @@ faq:
   - q: "Résidence Oasis dispose-t-elle d'une piscine ?"
     a: "Non. Les 7 appartements de la Résidence Oasis n'incluent pas de piscine sur site. La résidence mise sur sa position à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila plutôt que sur un bassin commun, et un seul logement, le F2 avec jacuzzi et sauna privatifs, propose un équipement bien-être en intérieur."
   - q: "Pourquoi la résidence n'a-t-elle pas fait le choix d'une piscine ?"
-    a: "Une piscine commune demande un entretien constant (traitement de l'eau, surveillance, fermeture hors saison) et occupe un espace au sol que la résidence a préféré consacrer au parking gratuit et aux espaces extérieurs des logements. À 700 m à pied de la plage Larbi Ben M'hidi, la baignade en mer reste l'option la plus utilisée par les résidents en été, quand les postes de secours sont tenus."
+    a: "Une piscine commune demande un entretien constant (traitement de l'eau, surveillance, fermeture hors saison) et occupe un espace au sol que la résidence a préféré consacrer au parking gratuit et aux espaces extérieurs des logements. À 700 m à pied de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), la baignade en mer reste l'option la plus utilisée par les résidents en été, quand les postes de secours sont tenus."
   - q: "Quelle alternative à la piscine propose la résidence ?"
     a: "Deux alternatives concrètes existent. La première est la mer elle-même, à 700 m, avec une eau qui atteint environ 26 °C en août. La seconde est le jacuzzi privatif deux places du F2 Suite, disponible en intérieur toute l'année, y compris en dehors de la saison de baignade."
   - q: "Le F2 avec jacuzzi remplace-t-il une piscine ?"
@@ -48,9 +48,9 @@ faq:
 
 <p>Deux équipements jouent le rôle d'alternative concrète à la piscine, chacun avec un usage différent selon la saison et le profil du séjour.</p>
 
-<h3>La plage Larbi Ben M'hidi à 700 m</h3>
+<h3>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m</h3>
 
-<p>La <strong>plage Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc), longue d'environ 7 km, se rejoint à pied en quelques minutes depuis la résidence. C'est l'équivalent fonctionnel d'une piscine à ciel ouvert, avec une eau qui monte à environ 26 °C en août et une saison de baignade qui s'étend de juin à novembre. Pour le quotidien d'un séjour balnéaire, cette proximité pèse davantage qu'un bassin de résidence, souvent plus petit et parfois payant en supplément ailleurs.</p>
+<p>La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), longue d'environ 7 km, se rejoint à pied en quelques minutes depuis la résidence. C'est l'équivalent fonctionnel d'une piscine à ciel ouvert, avec une eau qui monte à environ 26 °C en août et une saison de baignade qui s'étend de juin à novembre. Pour le quotidien d'un séjour balnéaire, cette proximité pèse davantage qu'un bassin de résidence, souvent plus petit et parfois payant en supplément ailleurs.</p>
 
 <h3>Le jacuzzi privatif du F2 Suite</h3>
 
@@ -104,7 +104,7 @@ faq:
 
 <p>Sur le littoral algérien comme ailleurs, une piscine sur site se répercute presque toujours sur le tarif nuit, qu'elle soit facturée en supplément ou simplement intégrée au prix affiché. En s'appuyant sur la mer, gratuite et à 700 m, la Résidence Oasis évite cette ligne de coût et peut consacrer le budget équipement à d'autres postes : cuisine complète dans les 7 logements, climatisation réversible, Wi-Fi haut débit, parking gratuit, et le jacuzzi privatif réservé au seul F2 Suite plutôt qu'un bassin partagé par tous les résidents.</p>
 
-<p>Pour un voyageur qui compare deux annonces à tarif proche, l'une avec piscine commune et l'autre à 700 m de la mer, la question à se poser porte moins sur l'équipement lui-même que sur l'usage réel qui en sera fait. Une piscine de résidence de taille modeste, souvent surchargée en plein été, apporte rarement plus de confort qu'une plage de 7 km comme Larbi Ben M'hidi, praticable à pied et sans limite d'horaire.</p>
+<p>Pour un voyageur qui compare deux annonces à tarif proche, l'une avec piscine commune et l'autre à 700 m de la mer, la question à se poser porte moins sur l'équipement lui-même que sur l'usage réel qui en sera fait. Une piscine de résidence de taille modeste, souvent surchargée en plein été, apporte rarement plus de confort qu'une plage de 7 km comme Larbi Ben M'hidi (côté Jeanne d'Arc), praticable à pied et sans limite d'horaire.</p>
 
 <h2>Quel profil de voyageur a vraiment besoin d'une piscine à Filfila</h2>
 
@@ -128,7 +128,7 @@ faq:
   <li>Prévoir la baignade en mer plutôt que la piscine comme activité principale, en été, aux heures des postes de secours</li>
   <li>Réserver le F2 avec jacuzzi si l'équipement bien-être en intérieur est un critère prioritaire, en particulier hors saison</li>
   <li>Vérifier la météo marine avant de partir : un jour de vent fort peut justifier une sortie vers Marina d'Or Water Park ou Rusica Park</li>
-  <li>Prévoir des tongs ou chaussures d'eau pour le trajet à pied jusqu'à la plage Larbi Ben M'hidi</li>
+  <li>Prévoir des tongs ou chaussures d'eau pour le trajet à pied jusqu'à la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</li>
   <li>Ne pas confondre le jacuzzi privatif, réservé au F2 Suite, avec un équipement partagé entre les 7 logements</li>
 </ul>
 

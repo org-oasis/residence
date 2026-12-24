@@ -64,7 +64,7 @@ faq:
 
 <h3>La plage, sans la foule</h3>
 
-<p>La plage Larbi Ben M'hidi s'étire sur 7 km de long, à 700 m de la Résidence Oasis. En mars ou en avril, on peut y marcher longtemps en croisant peu de monde. Les enfants jouent dans le sable et les photographes profitent d'une lumière plus douce qu'en été.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) s'étire sur 7 km de long, à 700 m de la Résidence Oasis. En mars ou en avril, on peut y marcher longtemps en croisant peu de monde. Les enfants jouent dans le sable et les photographes profitent d'une lumière plus douce qu'en été.</p>
 
 <h2>Découvrir la ville de Skikda</h2>
 

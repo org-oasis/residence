@@ -1,7 +1,7 @@
 ---
 title: "Can You Paddleboard and Kayak in Filfila?"
 description: "Paddleboarding and kayaking in Filfila, Skikda: where to go, gear rental, family safety and the best time for a session in 2026."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Can you paddleboard and kayak in Filfila?"
     a: "Yes. Filfila's beaches, 700 m from Résidence Oasis, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing."

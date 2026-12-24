@@ -12,7 +12,7 @@ keywords:
   - excursion bateau skikda
   - sports nautiques algérie
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Quelles activités nautiques peut-on pratiquer à Skikda ?"
     a: "La côte de Skikda permet de pratiquer le jet-ski, le paddle, le kayak, la banane tractée, l'excursion en bateau vers les criques, le snorkeling et la plongée bouteille encadrée. La saison de baignade s'étend de juin à novembre, avec une eau qui atteint environ 26 °C en août, ce qui laisse une large fenêtre pour combiner plusieurs activités en un seul séjour."

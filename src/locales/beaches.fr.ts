@@ -6,7 +6,7 @@ export const beachesFr = {
   m: "{n}\u00a0m",
   by: { foot: "à pied", road: "par la route" } satisfies Record<Travel, string>,
   home: {
-    title: "La plage Larbi Ben M’hidi à 700\u00a0m, et douze autres autour",
+    title: "La plage Larbi Ben M’hidi (côté Jeanne d’Arc) à 700\u00a0m, et douze autres autour",
     privateStat: "à moins de 5\u00a0km",
     wildStat: "de 15 à 59\u00a0km",
     privateLabel: "plages privées",

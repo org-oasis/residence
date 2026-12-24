@@ -17,7 +17,7 @@ faq:
   - q: "Does Résidence Oasis have a swimming pool?"
     a: "No. The 7 apartments at Résidence Oasis do not include an on-site pool. The residence relies on its location 700 m from the sea in the Jeanne d'Arc district of Filfila rather than on a shared pool, and only one unit, the F2 with a private jacuzzi and sauna, offers an indoor wellness alternative."
   - q: "Why didn't the residence build a pool?"
-    a: "A shared pool requires constant upkeep (water treatment, supervision, off-season closure) and takes up ground space the residence chose to devote instead to free parking and each unit's own outdoor space. Being 700 m on foot from Larbi Ben M'hidi beach, sea bathing remains the option most residents use in summer, when the rescue posts are staffed."
+    a: "A shared pool requires constant upkeep (water treatment, supervision, off-season closure) and takes up ground space the residence chose to devote instead to free parking and each unit's own outdoor space. Being 700 m on foot from Larbi Ben M'hidi beach (Jeanne d'Arc side), sea bathing remains the option most residents use in summer, when the rescue posts are staffed."
   - q: "What alternative to a pool does the residence offer?"
     a: "Two concrete alternatives exist. The first is the sea itself, 700 m away, with water reaching about 26°C in August. The second is the two-person private jacuzzi in the F2 Suite, available indoors year-round, including outside the swimming season."
   - q: "Does the F2 with jacuzzi replace a pool?"
@@ -48,9 +48,9 @@ faq:
 
 <p>Two amenities act as a concrete alternative to a pool, each suited to a different season and type of stay.</p>
 
-<h3>Larbi Ben M'hidi beach, 700 m away</h3>
+<h3>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away</h3>
 
-<p><strong>Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc), about 7 km long, is a few minutes' walk from the residence. It is the functional equivalent of an open-air pool, with water reaching about 26°C in August and a swimming season running from June to November. For the day-to-day of a beach stay, this proximity matters more than a residence pool, which is often smaller and sometimes billed as an extra elsewhere.</p>
+<p><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), about 7 km long, is a few minutes' walk from the residence. It is the functional equivalent of an open-air pool, with water reaching about 26°C in August and a swimming season running from June to November. For the day-to-day of a beach stay, this proximity matters more than a residence pool, which is often smaller and sometimes billed as an extra elsewhere.</p>
 
 <h3>The private jacuzzi in the F2 Suite</h3>
 
@@ -104,7 +104,7 @@ faq:
 
 <p>On the Algerian coast as elsewhere, an on-site pool almost always shows up in the nightly rate, whether billed as an extra or simply built into the advertised price. By relying on the sea, free and 700 m away, Résidence Oasis avoids that cost line and can put the amenity budget elsewhere: a full kitchen in all 7 units, reversible air conditioning, high-speed Wi-Fi, free parking, and the private jacuzzi kept exclusive to the F2 Suite rather than a pool shared by every guest.</p>
 
-<p>For a traveler comparing two similarly priced listings, one with a shared pool and one 700 m from the sea, the real question is less about the amenity itself than about how it will actually be used. A modest residence pool, often crowded in midsummer, rarely offers more comfort than a 7 km beach like Larbi Ben M'hidi, walkable and open around the clock.</p>
+<p>For a traveler comparing two similarly priced listings, one with a shared pool and one 700 m from the sea, the real question is less about the amenity itself than about how it will actually be used. A modest residence pool, often crowded in midsummer, rarely offers more comfort than a 7 km beach like Larbi Ben M'hidi (Jeanne d'Arc side), walkable and open around the clock.</p>
 
 <h2>Which traveler profile actually needs a pool in Filfila</h2>
 
@@ -128,7 +128,7 @@ faq:
   <li>Plan on sea swimming rather than a pool as the main water activity, in summer, during rescue post hours</li>
   <li>Book the F2 with jacuzzi if an indoor wellness amenity is a priority, particularly off-season</li>
   <li>Check the sea conditions before heading out: a day with strong wind can be a good reason for a trip to Marina d'Or Water Park or Rusica Park</li>
-  <li>Pack sandals or water shoes for the walk to Larbi Ben M'hidi beach</li>
+  <li>Pack sandals or water shoes for the walk to Larbi Ben M'hidi beach (Jeanne d'Arc side)</li>
   <li>Don't confuse the private jacuzzi, reserved for the F2 Suite, with a shared facility across all 7 units</li>
 </ul>
 

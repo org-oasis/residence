@@ -4,24 +4,24 @@ description: "Free outings around Filfila: the public beach 700 m away, wild bea
 heroAlt: "Sandy beach at the foot of wooded mountains, on the Mediterranean"
 faq:
   - q: "What free activities can you do in Skikda and Filfila?"
-    a: "Larbi Ben M'hidi beach, a long walk on the sand, the wild beaches to the east, Stora port and a walk in the centre of Skikda."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), a long walk on the sand, the wild beaches to the east, Stora port and a walk in the centre of Skikda."
   - q: "Is the beach in Filfila free?"
-    a: "Larbi Ben M'hidi beach is public and free. The private beaches of the hotels charge an entry fee."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is public and free. The private beaches of the hotels charge an entry fee."
   - q: "Can you walk in the forest of Filfila?"
     a: "Not all year round. In 2026, the forests were closed to the public from 1 May to the end of October. Ask the municipality before you go."
   - q: "What is free to do with children?"
     a: "The beach, 700 m away on foot, with a bucket and a ball. Always stay next to them. Rusica Park is next door, but entry is paid."
   - q: "Do I need a car for the free outings?"
-    a: "Not for Larbi Ben M'hidi beach. You need one for Stora, the centre of Skikda, Guerbès and the wild beaches."
+    a: "Not for Larbi Ben M'hidi beach (Jeanne d'Arc side). You need one for Stora, the centre of Skikda, Guerbès and the wild beaches."
 ---
 
-<p>The <strong>free activities in Skikda</strong> start with the beach. Larbi Ben M'hidi is public, 7 km long and 700 m on foot from Résidence Oasis. By car, you can add wild beaches to the east, Stora port 22 km away and a walk in the centre of Skikda, 20 km away. None of these outings needs a ticket.</p>
+<p>The <strong>free activities in Skikda</strong> start with the beach. Larbi Ben M'hidi (Jeanne d'Arc side) is public, 7 km long and 700 m on foot from Résidence Oasis. By car, you can add wild beaches to the east, Stora port 22 km away and a walk in the centre of Skikda, 20 km away. None of these outings needs a ticket.</p>
 
 <p>This article sorts the outings by distance, says what is paid nearby, and recalls the safety rules for the sea and the forest.</p>
 
 <h2>On foot from the residence</h2>
 
-<h3>Larbi Ben M'hidi beach</h3>
+<h3>Larbi Ben M'hidi beach (Jeanne d'Arc side)</h3>
 
 <p>This is the former Jeanne d'Arc beach. Allow about ten minutes on foot. Entry is free. Bring your towels, your parasol and water: the residence does not lend beach equipment. The <a href="/en/blog/plage-larbi-ben-mhidi">guide to Larbi Ben M'hidi beach</a> gives more details.</p>
 
@@ -90,10 +90,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What free activities can you do in Skikda and Filfila?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi beach</strong>, a long walk on the sand, the wild beaches to the east, Stora port and a walk in the centre of Skikda.</p>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), a long walk on the sand, the wild beaches to the east, Stora port and a walk in the centre of Skikda.</p>
 
 <h3 class="p1">Is the beach in Filfila free?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi</strong> beach is public and free. The private beaches of the hotels charge an entry fee.</p>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side) is public and free. The private beaches of the hotels charge an entry fee.</p>
 
 <h3 class="p1">Can you walk in the forest of Filfila?</h3>
 <p class="p2">Not all year round. In 2026, the forests were <strong>closed to the public from 1 May to the end of October</strong>. Ask the municipality before you go.</p>
@@ -102,4 +102,4 @@ faq:
 <p class="p2">The beach, <strong>700 m away on foot</strong>, with a bucket and a ball. Always stay next to them. Rusica Park is next door, but entry is paid.</p>
 
 <h3 class="p1">Do I need a car for the free outings?</h3>
-<p class="p2">Not for <strong>Larbi Ben M'hidi beach</strong>. You need one for Stora, the centre of Skikda, Guerbès and the wild beaches.</p>
+<p class="p2">Not for <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side). You need one for Stora, the centre of Skikda, Guerbès and the wild beaches.</p>

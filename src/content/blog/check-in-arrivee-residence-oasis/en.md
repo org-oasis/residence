@@ -98,7 +98,7 @@ faq:
   <li>Note the useful numbers: civil protection 14, police 17, gendarmerie 1055</li>
 </ul>
 
-<p>The public beach of Larbi Ben M'hidi is 700 m away, about 10 minutes on foot. The page on the <a href="/en/attractions">beaches and outings around the residence</a> helps you prepare the first day.</p>
+<p>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot. The page on the <a href="/en/attractions">beaches and outings around the residence</a> helps you prepare the first day.</p>
 
 <h2 class="p3">FAQ</h2>
 

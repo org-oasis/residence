@@ -79,7 +79,7 @@ faq:
   <li>A snorkelling mask for anyone wanting to explore the region's rocky seabeds</li>
 </ul>
 
-<p>Sun loungers, parasols or pedal boats can still be rented on the spot on Larbi Ben M'hidi beach, roughly 7 km long, from independent operators, for travellers who prefer not to carry bulky gear.</p>
+<p>Sun loungers, parasols or pedal boats can still be rented on the spot on Larbi Ben M'hidi beach (Jeanne d'Arc side), roughly 7 km long, from independent operators, for travellers who prefer not to carry bulky gear.</p>
 
 <h2>First-aid kit and small contingencies</h2>
 

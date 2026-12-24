@@ -12,7 +12,7 @@ keywords:
   - transport animal avion algérie
   - vacances chien chat skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "La Résidence Oasis accepte-t-elle les chiens et les chats ?"
     a: "Non. Les animaux de compagnie ne sont admis ni dans les appartements ni dans les parties communes."

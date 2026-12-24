@@ -75,7 +75,7 @@ faq:
 
 <ul>
   <li>The sea is at about 26 °C</li>
-  <li>The public beach of Larbi Ben M'hidi is free, 700 m away on foot. The others are on the page of the <a href="/en/attractions">beaches</a></li>
+  <li>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) is free, 700 m away on foot. The others are on the page of the <a href="/en/attractions">beaches</a></li>
   <li>In 2023, lifeguard posts were open from 9:00 to 19:00. In the evening, nobody is on duty</li>
   <li>In 2026, the forests were closed to the public from 1 May to the end of October because of fires: no picnic and no barbecue in the forest</li>
   <li>Every apartment has air conditioning</li>

@@ -21,7 +21,7 @@ faq:
   - q: "Quelles activités faire à Skikda avec des enfants ?"
     a: "La plage reste l'activité centrale, complétée par le Marina d'Or Water Park de Filfila pour les journées de vent ou pour varier les plaisirs. Une excursion en bateau, une balade sur le front de mer de Stora ou une sortie au cap Bougaroun conviennent aux enfants un peu plus grands capables de supporter un trajet plus long."
   - q: "Les plages de Skikda sont-elles sûres pour de jeunes enfants ?"
-    a: "Les plages de Filfila et la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau, ce qui limite les profondeurs brutales. Une surveillance parentale reste indispensable, la présence de sauveteurs n'étant pas garantie sur toutes les plages ni à tous les horaires."
+    a: "Les plages de Filfila et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau, ce qui limite les profondeurs brutales. Une surveillance parentale reste indispensable, la présence de sauveteurs n'étant pas garantie sur toutes les plages ni à tous les horaires."
   - q: "Quel budget prévoir pour une semaine en famille à Skikda ?"
     a: "Un F3 avec cuisine équipée pour 4 à 6 personnes permet de limiter les frais de restauration en cuisinant sur place. Une remise de 10 % s'applique généralement dès 7 nuits de séjour, ce qui allège le budget hébergement sur une semaine complète."
   - q: "Faut-il une voiture pour un séjour en famille à Skikda ?"
@@ -42,7 +42,7 @@ faq:
 
 <h3>Des plages à pente douce</h3>
 
-<p>Plusieurs plages de la zone, dont Filfila et la plage Larbi Ben M'hidi (ex-Jeanne d'Arc), présentent une pente douce à l'entrée de l'eau. Cette configuration limite les profondeurs brutales et rassure pour la baignade des jeunes enfants, à condition de maintenir une surveillance constante : la présence de sauveteurs n'est pas systématique sur l'ensemble du littoral.</p>
+<p>Plusieurs plages de la zone, dont Filfila et la plage Larbi Ben M'hidi (côté Jeanne d'Arc), présentent une pente douce à l'entrée de l'eau. Cette configuration limite les profondeurs brutales et rassure pour la baignade des jeunes enfants, à condition de maintenir une surveillance constante : la présence de sauveteurs n'est pas systématique sur l'ensemble du littoral.</p>
 
 <h3>Une offre d'hébergement pensée pour les familles</h3>
 
@@ -184,7 +184,7 @@ faq:
 <p class="p2">La plage reste l'activité centrale, complétée par le <strong>Marina d'Or Water Park</strong> de Filfila pour les journées de vent. Une excursion en bateau, une balade sur le front de mer de Stora ou une sortie au cap Bougaroun conviennent aux enfants plus grands.</p>
 
 <h3 class="p1">Les plages de Skikda sont-elles sûres pour de jeunes enfants ?</h3>
-<p class="p2">Les plages de Filfila et la <strong>plage Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau. Une surveillance parentale reste indispensable, la présence de sauveteurs n'étant pas garantie sur toutes les plages ni à tous les horaires.</p>
+<p class="p2">Les plages de Filfila et la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) offrent une pente douce à l'entrée de l'eau. Une surveillance parentale reste indispensable, la présence de sauveteurs n'étant pas garantie sur toutes les plages ni à tous les horaires.</p>
 
 <h3 class="p1">Quel budget prévoir pour une semaine en famille à Skikda ?</h3>
 <p class="p2">Un <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> pour 4 à 6 personnes permet de limiter les frais de restauration en cuisinant sur place. Une <strong>remise de 10 %</strong> s'applique généralement dès 7 nuits de séjour.</p>

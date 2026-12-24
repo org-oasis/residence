@@ -58,7 +58,7 @@ faq:
 
 <h3>A fourth day to rest</h3>
 
-<p>Keep one day without the bike, for Larbi Ben M'hidi beach 700 m away, or to move a stage in case of rain or wind.</p>
+<p>Keep one day without the bike, for Larbi Ben M'hidi beach (Jeanne d'Arc side) 700 m away, or to move a stage in case of rain or wind.</p>
 
 <h2>Which motorbike, which equipment?</h2>
 

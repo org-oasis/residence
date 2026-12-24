@@ -28,7 +28,7 @@ faq:
     a: "Yes, it is included in the nightly rate and reserved for the apartment's guests. The only limit is the quiet hours from 10 pm to 7 am, so no music or noisy jets in the middle of the night."
 ---
 
-<p>A <strong>wellness retreat in Filfila</strong> is something you arrange yourself, with no centre and no guided programme: a few nights in F2 no. 3, the only one of the residence's seven apartments with a private jacuzzi and sauna, and Larbi Ben M'hidi beach <strong>700 m</strong> away on foot. The residence offers no massage, no treatments and no classes.</p>
+<p>A <strong>wellness retreat in Filfila</strong> is something you arrange yourself, with no centre and no guided programme: a few nights in F2 no. 3, the only one of the residence's seven apartments with a private jacuzzi and sauna, and Larbi Ben M'hidi beach (Jeanne d'Arc side) <strong>700 m</strong> away on foot. The residence offers no massage, no treatments and no classes.</p>
 
 <p>So you have an apartment, a jacuzzi, a sauna and the sea within walking distance. The rest is up to you. This article explains how to build this kind of stay, which apartment to choose and when to come.</p>
 
@@ -57,7 +57,7 @@ faq:
     <tr><th>Time of day</th><th>Typical activity</th><th>Place</th></tr>
   </thead>
   <tbody>
-    <tr><td>Morning</td><td>Walk or swim before the heat</td><td>Larbi Ben M'hidi beach, 700 m away</td></tr>
+    <tr><td>Morning</td><td>Walk or swim before the heat</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away</td></tr>
     <tr><td>Midday</td><td>Light meal, reading, nap</td><td>Air-conditioned living room</td></tr>
     <tr><td>Afternoon</td><td>Short sauna, then the jacuzzi</td><td>F2 no. 3</td></tr>
     <tr><td>Evening</td><td>Sunset walk</td><td>Beach</td></tr>

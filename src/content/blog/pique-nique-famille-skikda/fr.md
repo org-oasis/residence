@@ -15,11 +15,11 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 faq:
   - q: "Où pique-niquer en famille autour de Skikda ?"
-    a: "Trois types de lieux se prêtent bien au pique-nique en famille : les plages de Filfila comme Larbi Ben M'hidi pour un pique-nique les pieds dans le sable, la forêt de Filfila pour l'ombre des arbres, uniquement hors saison des incendies, et les abords des sentiers de Stora - Carrière pour une pause après une petite marche. Le choix dépend surtout de la chaleur du jour et de l'âge des enfants."
+    a: "Trois types de lieux se prêtent bien au pique-nique en famille : les plages de Filfila comme Larbi Ben M'hidi (côté Jeanne d'Arc) pour un pique-nique les pieds dans le sable, la forêt de Filfila pour l'ombre des arbres, uniquement hors saison des incendies, et les abords des sentiers de Stora - Carrière pour une pause après une petite marche. Le choix dépend surtout de la chaleur du jour et de l'âge des enfants."
   - q: "Faut-il réserver un emplacement pour pique-niquer à Skikda ?"
     a: "Non, aucune réservation n'est nécessaire pour un pique-nique sur les plages de Filfila, ouvertes et gratuites. La forêt, elle, est fermée au public pendant la saison des incendies. Il reste préférable d'arriver tôt le matin en pleine saison estivale pour trouver un coin d'ombre ou un emplacement dégagé avant l'affluence de la mi-journée."
   - q: "Quel est le meilleur moment de la journée pour pique-niquer avec des enfants ?"
-    a: "La fin de matinée ou le début d'après-midi, entre une baignade matinale et une sieste, fonctionne bien pour la plupart des familles. En plein été, mieux vaut s'installer sous un parasol à la plage Larbi Ben M'hidi, tôt le matin ou en fin de journée : la forêt de Filfila est alors fermée au public."
+    a: "La fin de matinée ou le début d'après-midi, entre une baignade matinale et une sieste, fonctionne bien pour la plupart des familles. En plein été, mieux vaut s'installer sous un parasol à la plage Larbi Ben M'hidi (côté Jeanne d'Arc), tôt le matin ou en fin de journée : la forêt de Filfila est alors fermée au public."
   - q: "La forêt de Filfila est-elle adaptée à un pique-nique avec de jeunes enfants ?"
     a: "Oui, mais seulement hors saison des incendies. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts. Le reste du temps, rester sur les zones plates et garder une surveillance rapprochée, le relief devenant plus escarpé vers l'intérieur du massif."
   - q: "Que prévoir dans son sac pour un pique-nique réussi à Skikda ?"
@@ -36,9 +36,9 @@ faq:
 
 <p>Pour une famille logée à Filfila, la plage reste l'option la plus immédiate : accessible à pied depuis la plupart des résidences, à 700 m de la mer, elle ne demande aucun déplacement en voiture pour combiner baignade et pique-nique dans la même sortie.</p>
 
-<h3>La plage Larbi Ben M'hidi, un grand espace pour s'installer</h3>
+<h3>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), un grand espace pour s'installer</h3>
 
-<p>La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), qui s'étend sur environ 7 km, laisse largement la place de trouver un emplacement dégagé, même en pleine saison. La pente douce à l'entrée de l'eau facilite la surveillance des enfants entre deux bouchées, un avantage réel pour les familles avec de jeunes enfants qui alternent jeu dans l'eau et pause repas.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), qui s'étend sur environ 7 km, laisse largement la place de trouver un emplacement dégagé, même en pleine saison. La pente douce à l'entrée de l'eau facilite la surveillance des enfants entre deux bouchées, un avantage réel pour les familles avec de jeunes enfants qui alternent jeu dans l'eau et pause repas.</p>
 
 <h3>S'éloigner des accès principaux pour plus de calme</h3>
 
@@ -67,7 +67,7 @@ faq:
     <tr><th>Lieu</th><th>Distance depuis Filfila</th><th>Ombre disponible</th><th>Idéal pour</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi</td><td>À pied</td><td>Faible, parasol recommandé</td><td>Pique-nique après la baignade</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>À pied</td><td>Faible, parasol recommandé</td><td>Pique-nique après la baignade</td></tr>
     <tr><td>Forêt de Filfila</td><td>Quelques minutes en voiture</td><td>Bonne, sous les arbres</td><td>Hors saison des incendies uniquement</td></tr>
     <tr><td>Sentier Stora - Carrière</td><td>~30 minutes en voiture</td><td>Variable selon le point d'arrêt</td><td>Pause après une petite marche</td></tr>
   </tbody>
@@ -75,7 +75,7 @@ faq:
 
 <h2>Quand pique-niquer : adapter la sortie à la saison</h2>
 
-<p>La <strong>saison de baignade</strong>, de juin à novembre, correspond aussi à la meilleure période pour combiner pique-nique et plage. En plein été, avec une eau de mer autour de 26 °C en août, la chaleur ambiante rend l'ombre plus précieuse que jamais : mieux vaut s'installer sous un parasol à la plage Larbi Ben M'hidi, tôt le matin ou en fin de journée, plutôt que le pique-nique en plein soleil de la mi-journée.</p>
+<p>La <strong>saison de baignade</strong>, de juin à novembre, correspond aussi à la meilleure période pour combiner pique-nique et plage. En plein été, avec une eau de mer autour de 26 °C en août, la chaleur ambiante rend l'ombre plus précieuse que jamais : mieux vaut s'installer sous un parasol à la plage Larbi Ben M'hidi (côté Jeanne d'Arc), tôt le matin ou en fin de journée, plutôt que le pique-nique en plein soleil de la mi-journée.</p>
 
 <h3>Hors saison, un cadre plus calme</h3>
 
@@ -134,13 +134,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où pique-niquer en famille autour de Skikda ?</h3>
-<p class="p2">Trois lieux se prêtent bien au pique-nique : les <strong>plages de Filfila</strong> comme Larbi Ben M'hidi, la <strong>forêt de Filfila</strong>, uniquement hors saison des incendies, et les abords du sentier Stora - Carrière pour une pause après une petite marche.</p>
+<p class="p2">Trois lieux se prêtent bien au pique-nique : les <strong>plages de Filfila</strong> comme Larbi Ben M'hidi (côté Jeanne d'Arc), la <strong>forêt de Filfila</strong>, uniquement hors saison des incendies, et les abords du sentier Stora - Carrière pour une pause après une petite marche.</p>
 
 <h3 class="p1">Faut-il réserver un emplacement pour pique-niquer à Skikda ?</h3>
 <p class="p2">Non, aucune réservation n'est nécessaire. Ce sont des <strong>espaces ouverts et gratuits</strong>. Mieux vaut arriver tôt le matin en pleine saison estivale pour trouver un emplacement ombragé avant l'affluence.</p>
 
 <h3 class="p1">Quel est le meilleur moment de la journée pour pique-niquer avec des enfants ?</h3>
-<p class="p2">La <strong>fin de matinée ou le début d'après-midi</strong> fonctionne bien pour la plupart des familles. En plein été, mieux vaut s'installer sous un parasol à la plage Larbi Ben M'hidi, tôt le matin ou en fin de journée.</p>
+<p class="p2">La <strong>fin de matinée ou le début d'après-midi</strong> fonctionne bien pour la plupart des familles. En plein été, mieux vaut s'installer sous un parasol à la plage Larbi Ben M'hidi (côté Jeanne d'Arc), tôt le matin ou en fin de journée.</p>
 
 <h3 class="p1">La forêt de Filfila est-elle adaptée à un pique-nique avec de jeunes enfants ?</h3>
 <p class="p2">Oui, mais seulement hors saison des incendies : en 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre. Le reste du temps, la <a href="/fr/blog/randonnee-foret-filfila">forêt de Filfila</a> convient sur les zones plates, avec une surveillance rapprochée.</p>

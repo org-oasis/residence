@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 faq:
   - q: "Quelles activités faire à Skikda en été ?"
-    a: "La plage Larbi Ben M'hidi, le jet ski, le paddle ou le kayak, Rusica Park avec son parc aquatique, et une sortie en voiture à Stora ou dans le centre de Skikda."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), le jet ski, le paddle ou le kayak, Rusica Park avec son parc aquatique, et une sortie en voiture à Stora ou dans le centre de Skikda."
   - q: "Quel mois d'été choisir ?"
     a: "Juin ou septembre pour un prix plus bas qu'en juillet et août. Août pour l'eau la plus chaude, environ 26 °C."
   - q: "Les plages sont-elles surveillées ?"
@@ -28,7 +28,7 @@ faq:
     a: "Non, si l'accès est fermé. En 2026, les forêts étaient interdites au public du 1er mai à la fin d'octobre."
 ---
 
-<p>Les <strong>activités à Skikda en été</strong> tournent autour de la mer. À Filfila, la plage Larbi Ben M'hidi est à 700 m de la Résidence Oasis. Sur les plages de Filfila, on loue des jet skis, des bateaux, des paddles et des kayaks. Rusica Park et son parc aquatique sont à 600 m à pied. En voiture, Stora est à 22 km et le centre de Skikda à 20 km.</p>
+<p>Les <strong>activités à Skikda en été</strong> tournent autour de la mer. À Filfila, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m de la Résidence Oasis. Sur les plages de Filfila, on loue des jet skis, des bateaux, des paddles et des kayaks. Rusica Park et son parc aquatique sont à 600 m à pied. En voiture, Stora est à 22 km et le centre de Skikda à 20 km.</p>
 
 <p>Cet article classe ces sorties, dit ce qui est payant, et donne les règles d'été à connaître : plages autorisées, heures de surveillance et forêts fermées.</p>
 
@@ -39,7 +39,7 @@ faq:
     <tr><th>Activité</th><th>Où</th><th>Prix</th></tr>
   </thead>
   <tbody>
-    <tr><td>Baignade, jeux de sable</td><td>Plage Larbi Ben M'hidi, 700 m à pied</td><td>Gratuit</td></tr>
+    <tr><td>Baignade, jeux de sable</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc), 700 m à pied</td><td>Gratuit</td></tr>
     <tr><td>Parc aquatique</td><td>Rusica Park, 600 m à pied</td><td>Payant, à demander</td></tr>
     <tr><td>Plages privées</td><td>Rusica Park à 600 m, Royal Tulip à 1 km</td><td>Payant, à demander</td></tr>
     <tr><td>Jet ski, bateau, paddle, kayak</td><td>Plages de Filfila</td><td>Payant, à demander sur place</td></tr>
@@ -50,7 +50,7 @@ faq:
 
 <h2>La plage à pied</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est longue de 7 km. Comptez environ dix minutes à pied depuis la résidence. Venez tôt ou en fin d'après-midi, avec de l'ombre et de l'eau. Apportez serviettes et parasol, car la résidence n'en fournit pas.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est longue de 7 km. Comptez environ dix minutes à pied depuis la résidence. Venez tôt ou en fin d'après-midi, avec de l'ombre et de l'eau. Apportez serviettes et parasol, car la résidence n'en fournit pas.</p>
 
 <p>L'eau est à environ 26 °C en août. Elle reste assez chaude pour se baigner de juin à novembre.</p>
 
@@ -117,7 +117,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quelles activités faire à Skikda en été ?</h3>
-<p class="p2">La <strong>plage Larbi Ben M'hidi</strong>, le jet ski, le paddle ou le kayak, Rusica Park avec son parc aquatique, et une sortie en voiture à Stora ou dans le centre de Skikda.</p>
+<p class="p2">La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), le jet ski, le paddle ou le kayak, Rusica Park avec son parc aquatique, et une sortie en voiture à Stora ou dans le centre de Skikda.</p>
 
 <h3 class="p1">Quel mois d'été choisir ?</h3>
 <p class="p2"><strong>Juin ou septembre</strong> pour un prix plus bas qu'en juillet et août. Août pour l'eau la plus chaude, environ 26 °C.</p>

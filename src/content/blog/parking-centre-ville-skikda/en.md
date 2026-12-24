@@ -90,7 +90,7 @@ faq:
 
 <h2>Back in Filfila</h2>
 
-<p>Cars are left free of charge on the street, opposite <strong>Résidence Oasis</strong>. There is no attendant and no fence, so the same precautions apply: nothing visible in the car. Details are in the article on <a href="/en/blog/parking-residence-filfila">parking at the residence in Filfila</a>. Larbi Ben M'hidi beach is 700 m away, so the car can stay where it is on swimming days.</p>
+<p>Cars are left free of charge on the street, opposite <strong>Résidence Oasis</strong>. There is no attendant and no fence, so the same precautions apply: nothing visible in the car. Details are in the article on <a href="/en/blog/parking-residence-filfila">parking at the residence in Filfila</a>. Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, so the car can stay where it is on swimming days.</p>
 
 <h2>Conclusion</h2>
 

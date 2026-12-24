@@ -61,7 +61,7 @@ faq:
     <tr><td>Recommended age</td><td>From about 6-7 years old</td><td>From early childhood on the short stretches</td></tr>
     <tr><td>Stroller</td><td>Not recommended</td><td>Possible on some short sections</td></tr>
     <tr><td>Distance from Filfila</td><td>~30 minutes by car</td><td>A few minutes on foot or by car</td></tr>
-    <tr><td>Combinable with the beach</td><td>Yes, with Stora's Grande Plage</td><td>Yes, with Larbi Ben M'hidi beach</td></tr>
+    <tr><td>Combinable with the beach</td><td>Yes, with Stora's Grande Plage</td><td>Yes, with Larbi Ben M'hidi beach (Jeanne d'Arc side)</td></tr>
   </tbody>
 </table>
 
@@ -82,7 +82,7 @@ faq:
 
 <h2>Combining a hike and the beach on the same day</h2>
 
-<p>This is the most common approach for a family staying in Filfila: a short morning walk on one of the two trails, followed by an afternoon back at Larbi Ben M'hidi beach or Stora's Grande Plage. This pace avoids exhausting the youngest while varying the programme from one day of the stay to the next, without sacrificing either the nature outing or the swim.</p>
+<p>This is the most common approach for a family staying in Filfila: a short morning walk on one of the two trails, followed by an afternoon back at Larbi Ben M'hidi beach (Jeanne d'Arc side) or Stora's Grande Plage. This pace avoids exhausting the youngest while varying the programme from one day of the stay to the next, without sacrificing either the nature outing or the swim.</p>
 
 <h2>Where to stay to make family outings easier</h2>
 

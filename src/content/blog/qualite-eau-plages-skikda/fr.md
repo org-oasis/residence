@@ -12,20 +12,20 @@ keywords:
   - mer propre skikda
   - plage filfila eau claire
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, avec ses parasols et la mer bleue"
 faq:
   - q: "La qualité de l'eau des plages de Skikda est-elle bonne pour se baigner ?"
     a: "Nous ne pouvons pas le confirmer : aucun résultat d'analyse récent n'a été trouvé en ligne. Choisissez une plage autorisée cette année, baignez-vous entre les postes de secours et restez loin des rejets et des embouchures."
   - q: "Existe-t-il un bulletin officiel de qualité de l'eau à Skikda ?"
     a: "La loi 03-02 de 2003 prévoit des analyses régulières et l'information des baigneurs. Nous n'avons pas trouvé de bulletin en ligne pour Skikda. Demandez les résultats à la commune ou au poste de secours."
   - q: "Quelles plages ont l'eau la plus claire autour de Skikda ?"
-    a: "Aucun classement fiable n'existe à notre connaissance. L'eau est plus claire quand la mer est calme depuis quelques jours. À Larbi Ben M'hidi, restez loin du rejet d'eaux usées : en 2023, la baignade était interdite à moins de 150 m."
+    a: "Aucun classement fiable n'existe à notre connaissance. L'eau est plus claire quand la mer est calme depuis quelques jours. À Larbi Ben M'hidi (côté Jeanne d'Arc), restez loin du rejet d'eaux usées : en 2023, la baignade était interdite à moins de 150 m."
   - q: "Le vent affecte-t-il la clarté de l'eau à Filfila ?"
     a: "Oui. Le vent et les vagues soulèvent le sable du fond et troublent l'eau près du bord. Elle s'éclaircit quand la mer se calme."
   - q: "Faut-il se méfier de l'eau après la pluie ?"
     a: "Oui. Après une forte pluie, le ruissellement peut entraîner de la terre et des déchets vers la mer, surtout près des oueds. Attendez que l'eau redevienne claire et demandez au poste de secours."
   - q: "Où loger pour aller à la plage à pied ?"
-    a: "La Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi, à Filfila, soit environ 10 minutes à pied. Voir la page contact pour demander les dates libres."
+    a: "La Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, soit environ 10 minutes à pied. Voir la page contact pour demander les dates libres."
 ---
 
 <p>La <strong>qualité de l'eau des plages de Skikda</strong> ne peut pas être garantie par cet article : nous n'avons trouvé aucun résultat d'analyse récent publié en ligne. La loi algérienne prévoit des analyses régulières et l'information des baigneurs. Avant de vous baigner, demandez si la plage est autorisée cette année et restez loin des rejets et des embouchures.</p>
@@ -38,7 +38,7 @@ faq:
 
 <h3>La liste des plages autorisées</h3>
 
-<p>Chaque été, un arrêté du wali fixe les plages autorisées et les plages interdites à la baignade. La dernière liste confirmée date de 2023. Elle autorisait la baignade à Larbi Ben M'hidi entre les postes de la protection civile, mais l'interdisait à moins de 150 m d'un rejet d'eaux usées. Consultez les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a> et vérifiez la liste de l'année au 14 ou au 1021.</p>
+<p>Chaque été, un arrêté du wali fixe les plages autorisées et les plages interdites à la baignade. La dernière liste confirmée date de 2023. Elle autorisait la baignade à Larbi Ben M'hidi (côté Jeanne d'Arc) entre les postes de la protection civile, mais l'interdisait à moins de 150 m d'un rejet d'eaux usées. Consultez les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a> et vérifiez la liste de l'année au 14 ou au 1021.</p>
 
 <h2>Ce qui trouble l'eau</h2>
 
@@ -55,7 +55,7 @@ faq:
     <tr><th>Secteur</th><th>Ce qui est confirmé</th><th>À faire</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi, à 700 m de la résidence</td><td>Plage de sable de 7 km, avec un rejet d'eaux usées signalé en 2023</td><td>Se baigner entre les postes de secours, loin du rejet</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence</td><td>Plage de sable de 7 km, avec un rejet d'eaux usées signalé en 2023</td><td>Se baigner entre les postes de secours, loin du rejet</td></tr>
     <tr><td>Stora, à 22 km</td><td>Port de pêche à côté de la plage</td><td>Rester loin des quais et des bateaux</td></tr>
     <tr><td>Plages sauvages</td><td>Aucun équipement, plusieurs plages interdites en 2023</td><td>Vérifier la liste avant de partir</td></tr>
   </tbody>
@@ -113,7 +113,7 @@ faq:
 <p class="p2">La loi 03-02 de 2003 prévoit des <strong>analyses régulières</strong> et l'information des baigneurs. Nous n'avons pas trouvé de bulletin en ligne pour Skikda. Demandez les résultats à la commune ou au poste de secours.</p>
 
 <h3 class="p1">Quelles plages ont l'eau la plus claire autour de Skikda ?</h3>
-<p class="p2">Aucun classement fiable n'existe à notre connaissance. L'eau est plus claire quand la mer est calme depuis quelques jours. À <strong>Larbi Ben M'hidi</strong>, restez loin du rejet d'eaux usées : en 2023, la baignade était interdite à moins de 150 m.</p>
+<p class="p2">Aucun classement fiable n'existe à notre connaissance. L'eau est plus claire quand la mer est calme depuis quelques jours. À <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), restez loin du rejet d'eaux usées : en 2023, la baignade était interdite à moins de 150 m.</p>
 
 <h3 class="p1">Le vent affecte-t-il la clarté de l'eau à Filfila ?</h3>
 <p class="p2">Oui. Le <strong>vent</strong> et les vagues soulèvent le sable du fond et troublent l'eau près du bord. Elle s'éclaircit quand la mer se calme.</p>
@@ -122,4 +122,4 @@ faq:
 <p class="p2">Oui. Après une <strong>forte pluie</strong>, le ruissellement peut entraîner de la terre et des déchets vers la mer, surtout près des oueds. Attendez que l'eau redevienne claire et demandez au poste de secours.</p>
 
 <h3 class="p1">Où loger pour aller à la plage à pied ?</h3>
-<p class="p2">La <strong>Résidence Oasis</strong> est à 700 m de la plage Larbi Ben M'hidi, à Filfila, soit environ 10 minutes à pied. Voir la <a href="/fr/contact">page contact</a> pour demander les dates libres.</p>
+<p class="p2">La <strong>Résidence Oasis</strong> est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, soit environ 10 minutes à pied. Voir la <a href="/fr/contact">page contact</a> pour demander les dates libres.</p>

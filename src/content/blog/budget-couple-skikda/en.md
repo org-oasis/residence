@@ -70,7 +70,7 @@ faq:
 <h2>Outings for two</h2>
 
 <ul>
-  <li>The public beach of Larbi Ben M'hidi, free, 700 m away, about 10 minutes on foot</li>
+  <li>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side), free, 700 m away, about 10 minutes on foot</li>
   <li>A walk on that beach at the end of the day, in any season</li>
   <li>Stora, 22 km away, just under 30 minutes by road</li>
   <li>Constantine, 90 km away, 1 h 20, for a full day</li>

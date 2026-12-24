@@ -25,7 +25,7 @@ faq:
   - q: "Peut-on combiner cette visite avec Chetaïbi ?"
     a: "Oui, le site se trouve sur le même axe que l'excursion vers Chetaïbi, ce qui permet d'enchaîner une matinée nature et une après-midi sur les criques du village de pêcheurs, ou inversement, pour les voyageurs disposant d'une journée complète."
   - q: "La visite convient-elle aux enfants ?"
-    a: "Elle convient surtout à des enfants déjà sensibilisés à la nature et capables de rester calmes et silencieux près des zones d'observation, condition nécessaire pour apercevoir les oiseaux sans les effrayer. Pour une sortie plus courte et plus simple en famille, une marche sur la plage Larbi Ben M'hidi, à Filfila, reste une bonne alternative."
+    a: "Elle convient surtout à des enfants déjà sensibilisés à la nature et capables de rester calmes et silencieux près des zones d'observation, condition nécessaire pour apercevoir les oiseaux sans les effrayer. Pour une sortie plus courte et plus simple en famille, une marche sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, reste une bonne alternative."
 ---
 
 <p>La <strong>zone humide de Guerbès-Senhadja</strong>, à l'est de la wilaya de Skikda, compte parmi les sites les moins connus des visiteurs de passage mais parmi les plus intéressants pour l'observation ornithologique de la région. Depuis Filfila, la route part vers l'est, sur le même axe que Chetaïbi : environ 23 km et une demi-heure jusqu'aux abords de cette zone humide protégée.</p>
@@ -147,4 +147,4 @@ faq:
 <p class="p2">Oui, le site se trouve sur le même axe que l'excursion vers <a href="/fr/blog/visiter-chetaibi-depuis-skikda">Chetaïbi</a>, ce qui permet d'enchaîner une matinée nature et une après-midi sur les criques.</p>
 
 <h3 class="p1">La visite convient-elle aux enfants ?</h3>
-<p class="p2">Elle convient surtout à des enfants capables de rester calmes près des zones d'observation. Pour une sortie plus simple, une marche sur la <strong>plage Larbi Ben M'hidi</strong>, à Filfila, reste une bonne alternative.</p>
+<p class="p2">Elle convient surtout à des enfants capables de rester calmes près des zones d'observation. Pour une sortie plus simple, une marche sur la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à Filfila, reste une bonne alternative.</p>

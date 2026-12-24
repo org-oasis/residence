@@ -42,7 +42,7 @@ faq:
 
 <h3>Ce que l'on observe à Filfila</h3>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est une longue plage de sable ouverte vers le nord. De juin à août, elle est surtout calme ou peu agitée, ce qui convient aux familles. En automne et en hiver, les coups de vent de nord et de nord-ouest y lèvent des vagues qui cassent près du bord.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est une longue plage de sable ouverte vers le nord. De juin à août, elle est surtout calme ou peu agitée, ce qui convient aux familles. En automne et en hiver, les coups de vent de nord et de nord-ouest y lèvent des vagues qui cassent près du bord.</p>
 
 <h2>Y a-t-il un vrai spot de surf près de Skikda ?</h2>
 

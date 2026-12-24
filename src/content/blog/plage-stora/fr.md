@@ -12,12 +12,12 @@ keywords:
   - port stora skikda
   - que faire à stora
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, avec ses parasols et la mer bleue"
 faq:
   - q: "La plage de Stora vaut-elle le détour depuis Filfila ?"
     a: "Oui, pour une ambiance différente des plages de sable classiques. Stora combine un port de pêche actif, une plage plus modeste et surtout le point de départ des excursions en bateau vers les criques rocheuses. Comptez environ 30 minutes en voiture depuis Filfila, ce qui en fait une sortie facile à intégrer sur une demi-journée."
   - q: "Quelle est la particularité de la plage de Stora ?"
-    a: "Contrairement à Larbi Ben M'hidi ou la Grande Plage, Stora associe la baignade à la vie d'un port de pêche actif. L'ambiance y est plus animée, avec des bateaux colorés, des restaurants de poisson frais à proximité immédiate, et un accès direct aux excursions en mer vers les grottes et criques du littoral rocheux."
+    a: "Contrairement à Larbi Ben M'hidi (côté Jeanne d'Arc) ou la Grande Plage, Stora associe la baignade à la vie d'un port de pêche actif. L'ambiance y est plus animée, avec des bateaux colorés, des restaurants de poisson frais à proximité immédiate, et un accès direct aux excursions en mer vers les grottes et criques du littoral rocheux."
   - q: "Peut-on faire une excursion en bateau depuis Stora ?"
     a: "Oui, Stora est le point de départ privilégié pour les excursions en bateau le long de la côte rocheuse de la wilaya de Skikda. Ces sorties permettent de découvrir des criques et grottes marines inaccessibles à pied, une activité très recommandée en complément d'un séjour plage classique."
   - q: "Comment se rendre à Stora depuis Filfila ?"
@@ -25,10 +25,10 @@ faq:
   - q: "Y a-t-il des restaurants à Stora ?"
     a: "Oui, le port de Stora est réputé pour ses restaurants de poisson frais, servis directement à quelques mètres des bateaux de pêche. C'est l'une des meilleures adresses de la wilaya pour un déjeuner ou un dîner de fruits de mer après une journée de baignade ou une excursion en bateau."
   - q: "Stora convient-elle à un séjour en famille avec enfants ?"
-    a: "Stora convient bien pour une sortie d'une demi-journée en famille, notamment pour observer les bateaux de pêche et éventuellement embarquer pour une courte excursion. Pour un séjour balnéaire principal avec de jeunes enfants, les plages de Filfila comme Larbi Ben M'hidi restent toutefois plus adaptées au quotidien, avec un accès plus direct depuis l'hébergement."
+    a: "Stora convient bien pour une sortie d'une demi-journée en famille, notamment pour observer les bateaux de pêche et éventuellement embarquer pour une courte excursion. Pour un séjour balnéaire principal avec de jeunes enfants, les plages de Filfila comme Larbi Ben M'hidi (côté Jeanne d'Arc) restent toutefois plus adaptées au quotidien, avec un accès plus direct depuis l'hébergement."
 ---
 
-<p>La <strong>plage de Stora</strong> vaut le détour, mais pas pour les mêmes raisons qu'une plage de sable classique comme Larbi Ben M'hidi ou la Grande Plage. Située à l'ouest de Skikda, Stora combine un port de pêche actif, une ambiance de village maritime et surtout le point de départ des excursions en bateau vers les criques et grottes de la côte rocheuse. C'est une sortie complémentaire plutôt qu'un substitut aux plages principales de Filfila.</p>
+<p>La <strong>plage de Stora</strong> vaut le détour, mais pas pour les mêmes raisons qu'une plage de sable classique comme Larbi Ben M'hidi (côté Jeanne d'Arc) ou la Grande Plage. Située à l'ouest de Skikda, Stora combine un port de pêche actif, une ambiance de village maritime et surtout le point de départ des excursions en bateau vers les criques et grottes de la côte rocheuse. C'est une sortie complémentaire plutôt qu'un substitut aux plages principales de Filfila.</p>
 
 <p>Pour un voyageur qui prépare son séjour à Skikda, la question se pose souvent en ces termes : faut-il consacrer une demi-journée à Stora plutôt qu'à une plage de plus près de l'hébergement ? Cet article détaille ce qui rend Stora particulière, les activités possibles sur place, la meilleure façon de s'y rendre depuis Filfila, et comment l'intégrer intelligemment dans un séjour organisé autour des plages de la wilaya.</p>
 
@@ -42,7 +42,7 @@ faq:
 
 <h3>Une plage plus modeste mais authentique</h3>
 
-<p>La plage de Stora elle-même est plus modeste en superficie que la Grande Plage ou Larbi Ben M'hidi. Elle convainc moins par l'étendue de son sable que par l'ambiance générale du lieu : mélange de vie portuaire, de restaurants et de départs d'excursions qui occupe une journée entière sans se limiter à la baignade.</p>
+<p>La plage de Stora elle-même est plus modeste en superficie que la Grande Plage ou Larbi Ben M'hidi (côté Jeanne d'Arc). Elle convainc moins par l'étendue de son sable que par l'ambiance générale du lieu : mélange de vie portuaire, de restaurants et de départs d'excursions qui occupe une journée entière sans se limiter à la baignade.</p>
 
 <h2>Les excursions en bateau depuis Stora</h2>
 
@@ -60,7 +60,7 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Critère</th><th>Stora</th><th>Larbi Ben M'hidi / Grande Plage (Filfila)</th></tr>
+    <tr><th>Critère</th><th>Stora</th><th>Larbi Ben M'hidi (côté Jeanne d'Arc) / Grande Plage (Filfila)</th></tr>
   </thead>
   <tbody>
     <tr><td>Ambiance</td><td>Port de pêche, animée</td><td>Balnéaire, familiale</td></tr>
@@ -124,7 +124,7 @@ faq:
 <p class="p2">Oui, pour une ambiance différente. <strong>Stora</strong> combine un port de pêche actif, une plage plus modeste et le point de départ des excursions en bateau. Comptez environ 30 minutes en voiture depuis Filfila.</p>
 
 <h3 class="p1">Quelle est la particularité de la plage de Stora ?</h3>
-<p class="p2">Contrairement à Larbi Ben M'hidi ou la Grande Plage, Stora associe la baignade à la vie d'un <strong>port de pêche actif</strong>, avec des bateaux colorés, des restaurants de poisson frais et un accès direct aux excursions en mer.</p>
+<p class="p2">Contrairement à Larbi Ben M'hidi (côté Jeanne d'Arc) ou la Grande Plage, Stora associe la baignade à la vie d'un <strong>port de pêche actif</strong>, avec des bateaux colorés, des restaurants de poisson frais et un accès direct aux excursions en mer.</p>
 
 <h3 class="p1">Peut-on faire une excursion en bateau depuis Stora ?</h3>
 <p class="p2">Oui, Stora est le point de départ privilégié pour les <strong>excursions en bateau</strong> le long de la côte rocheuse de la wilaya. Ces sorties révèlent des criques et grottes marines inaccessibles à pied.</p>
@@ -136,4 +136,4 @@ faq:
 <p class="p2">Oui, le port de Stora est réputé pour ses <strong>restaurants de poisson frais</strong>, servis à quelques mètres des bateaux de pêche. C'est l'une des meilleures adresses de la wilaya pour un déjeuner de fruits de mer.</p>
 
 <h3 class="p1">Stora convient-elle à un séjour en famille avec enfants ?</h3>
-<p class="p2">Stora convient pour une sortie d'une demi-journée en famille. Pour un séjour balnéaire principal avec de jeunes enfants, les <strong>plages de Filfila</strong> comme Larbi Ben M'hidi restent plus adaptées au quotidien. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>
+<p class="p2">Stora convient pour une sortie d'une demi-journée en famille. Pour un séjour balnéaire principal avec de jeunes enfants, les <strong>plages de Filfila</strong> comme Larbi Ben M'hidi (côté Jeanne d'Arc) restent plus adaptées au quotidien. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>

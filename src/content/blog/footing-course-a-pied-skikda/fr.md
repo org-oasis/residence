@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila avec la route côtière et la plage de sable"
 faq:
   - q: "Où courir à Filfila ?"
-    a: "Sur la plage Larbi Ben M'hidi, plate et longue de 7 km. Le sable humide au bord de l'eau est le plus confortable. La route du bord de mer convient aussi, très tôt le matin."
+    a: "Sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), plate et longue de 7 km. Le sable humide au bord de l'eau est le plus confortable. La route du bord de mer convient aussi, très tôt le matin."
   - q: "Quel est le meilleur moment pour courir en été à Skikda ?"
     a: "Avant 9 h ou après 18 h en juillet et août. Le soleil se lève entre 5 h 15 et 6 h, ce qui laisse un long créneau frais avant la chaleur."
   - q: "Existe-t-il un parcours balisé ou mesuré ?"
@@ -28,11 +28,11 @@ faq:
     a: "Non. La résidence propose des appartements équipés, sans salle de sport ni piscine. La plage, à 700 m, sert de terrain d'entraînement."
 ---
 
-<p>Pour un <strong>footing à Skikda</strong>, le terrain le plus simple est la plage Larbi Ben M'hidi, à Filfila. Elle fait 7 km de long, elle est plate, publique et gratuite, et se trouve à 700 m de la Résidence Oasis. En juillet et août, il vaut mieux courir avant 9 h ou après 18 h, à cause de la chaleur.</p>
+<p>Pour un <strong>footing à Skikda</strong>, le terrain le plus simple est la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila. Elle fait 7 km de long, elle est plate, publique et gratuite, et se trouve à 700 m de la Résidence Oasis. En juillet et août, il vaut mieux courir avant 9 h ou après 18 h, à cause de la chaleur.</p>
 
 <p>Aucune piste balisée ni parcours mesuré n'a pu être confirmé à Filfila. Les coureurs s'organisent donc avec ce que le terrain offre : une très longue plage, une route de bord de mer et des chemins forestiers à aborder avec prudence. Voici comment utiliser chacun sans mauvaise surprise.</p>
 
-<h2>La plage Larbi Ben M'hidi, le terrain principal</h2>
+<h2>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), le terrain principal</h2>
 
 <p>Peu de plages permettent une sortie longue sans faire demi-tour. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, l'ancienne plage Jeanne d'Arc, s'étire sur <strong>7 km de long</strong>. Un aller-retour complet représente donc environ 14 km, ce qui suffit à presque tous les entraînements de vacances.</p>
 
@@ -55,7 +55,7 @@ faq:
     <tr><th>Terrain</th><th>Sol</th><th>Pour qui</th><th>Précaution principale</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi</td><td>Sable, plat</td><td>Tous niveaux, sorties longues</td><td>Soleil direct, pente du rivage</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>Sable, plat</td><td>Tous niveaux, sorties longues</td><td>Soleil direct, pente du rivage</td></tr>
     <tr><td>Route du bord de mer</td><td>Goudron, plat</td><td>Allure régulière, séances courtes</td><td>Voitures, surtout en été</td></tr>
     <tr><td>Stora, sentier de la Carrière</td><td>Chemin côtier</td><td>Marche rapide ou course facile</td><td>Un peu moins de 30 min de voiture</td></tr>
     <tr><td>Forêt de Filfila</td><td>Terre et pierres, en pente</td><td>Coureurs habitués aux chemins</td><td>Itinéraire à connaître, feux en été</td></tr>
@@ -125,7 +125,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où courir à Filfila ?</h3>
-<p class="p2">Sur la <strong>plage Larbi Ben M'hidi</strong>, plate et longue de 7 km. Le sable humide au bord de l'eau est le plus confortable. La route du bord de mer convient aussi, très tôt le matin.</p>
+<p class="p2">Sur la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), plate et longue de 7 km. Le sable humide au bord de l'eau est le plus confortable. La route du bord de mer convient aussi, très tôt le matin.</p>
 
 <h3 class="p1">Quel est le meilleur moment pour courir en été à Skikda ?</h3>
 <p class="p2"><strong>Avant 9 h ou après 18 h</strong> en juillet et août. Le soleil se lève entre 5 h 15 et 6 h, ce qui laisse un long créneau frais avant la chaleur.</p>

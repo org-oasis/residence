@@ -10,7 +10,8 @@ for (const lang of ["fr", "ar"]) {
     await page.locator(".phero__actions a").click();
     await expect(page.locator("#restaurants-rusica-park h2")).toBeInViewport();
     await expect(page.locator('a[href="tel:+21339395599"]')).toHaveCount(1);
-    await expect(page.locator('a.grating[href*="query_place_id="]')).toHaveCount(32);
+    await expect(page.locator('a.grating[href*="query_place_id="]')).toHaveCount(27);
+    await expect(page.locator("#restaurants-rusica-park a.grating, #restaurants-royal-tulip a.grating")).toHaveCount(0);
   });
 }
 

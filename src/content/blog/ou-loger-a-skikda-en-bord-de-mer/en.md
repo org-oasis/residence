@@ -17,7 +17,7 @@ faq:
     a: "Parking is free in the street opposite, with no guard and no fence. There is no reception desk: the owner answers by phone, WhatsApp or Telegram. For an arrival in the evening or at night, agree the time before the journey."
 ---
 
-<p>To <strong>stay near the sea in Skikda</strong>, look at Filfila first if you want to walk to the beach. Two hotels there have a private beach with an entrance fee. Résidence Oasis is 700 m from the public Larbi Ben M'hidi beach, about 10 minutes on foot. It is not at the water's edge.</p>
+<p>To <strong>stay near the sea in Skikda</strong>, look at Filfila first if you want to walk to the beach. Two hotels there have a private beach with an entrance fee. Résidence Oasis is 700 m from the public Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. It is not at the water's edge.</p>
 
 <p>This article compares Filfila, the centre of Skikda and Stora, then the hotel and the apartment. It gives no prices and no ranking of other establishments: ask them for their rates on the spot or by phone.</p>
 
@@ -29,7 +29,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Drive from the residence</td><td>On site</td><td>20 km, 25 min</td><td>22 km, just under 30 min</td></tr>
-    <tr><td>Beach on foot</td><td>Larbi Ben M'hidi, public, 7 km long</td><td>Ask, depending on the address</td><td>Ask, depending on the address</td></tr>
+    <tr><td>Beach on foot</td><td>Larbi Ben M'hidi (Jeanne d'Arc side), public, 7 km long</td><td>Ask, depending on the address</td><td>Ask, depending on the address</td></tr>
     <tr><td>Nearby</td><td>Rusica Park and Royal Tulip</td><td>The town and its commercial port</td><td>The fishing port</td></tr>
   </tbody>
 </table>

@@ -12,12 +12,12 @@ keywords:
   - plages skikda été
   - littoral skikda sécurité
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Y a-t-il des plages surveillées à Skikda ?"
     a: "Oui. La Protection civile surveille en été les plages où la baignade est autorisée. La presse en a annoncé 36 dans la wilaya en juin 2025."
   - q: "Quelles plages sont surveillées ?"
-    a: "La liste est fixée chaque été par un arrêté du wali. En 2023, Larbi Ben M'hidi, la Grande Plage, Miramar et Château Vert en faisaient partie. Pour l'été en cours, appelez le 14 ou le 1021."
+    a: "La liste est fixée chaque été par un arrêté du wali. En 2023, Larbi Ben M'hidi (côté Jeanne d'Arc), la Grande Plage, Miramar et Château Vert en faisaient partie. Pour l'été en cours, appelez le 14 ou le 1021."
   - q: "À quelle heure les plages sont-elles surveillées ?"
     a: "En 2023, de 9 h à 19 h, du 17 juin au 30 septembre. Tôt le matin, le soir et hors saison, il n'y a personne en poste."
   - q: "Comment savoir si la baignade est sûre un jour donné ?"
@@ -25,7 +25,7 @@ faq:
   - q: "Que faire sur une plage sans surveillance ?"
     a: "Vérifiez d'abord que la baignade n'y est pas interdite. Sinon, restez là où vous avez pied, à plusieurs, sans quitter les enfants des yeux, avec un téléphone chargé."
   - q: "La plage la plus proche de Filfila est-elle surveillée ?"
-    a: "La plage Larbi Ben M'hidi, à 700 m de la résidence, était autorisée en 2023 entre les postes de la Protection civile. Installez-vous près de l'un d'eux."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence, était autorisée en 2023 entre les postes de la Protection civile. Installez-vous près de l'un d'eux."
 ---
 
 <p>Oui, <strong>il existe des plages surveillées à Skikda</strong>. Chaque été, la Protection civile tient des postes de secours sur les plages où la baignade est autorisée. En juin 2025, la presse en a annoncé 36 dans la wilaya, réparties sur dix communes côtières. Les autres plages ne sont pas surveillées, et sur beaucoup d'entre elles la baignade est interdite.</p>
@@ -38,7 +38,7 @@ faq:
 
 <h3>Une plage peut n'être surveillée qu'en partie</h3>
 
-<p>La plage Larbi Ben M'hidi mesure environ 7 km. Sur la liste de 2023, la baignade y était autorisée entre les postes de la Protection civile, et interdite à 150 m de part et d'autre du rejet d'eaux usées. Installez-vous donc près d'un poste, pas seulement près d'un parking.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) mesure environ 7 km. Sur la liste de 2023, la baignade y était autorisée entre les postes de la Protection civile, et interdite à 150 m de part et d'autre du rejet d'eaux usées. Installez-vous donc près d'un poste, pas seulement près d'un parking.</p>
 
 <h3>Les plages privées des complexes</h3>
 
@@ -53,7 +53,7 @@ faq:
     <tr><th>Plage</th><th>Baignade en 2023</th><th>À savoir</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Autorisée entre les postes</td><td>À pied depuis Filfila</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>Autorisée entre les postes</td><td>À pied depuis Filfila</td></tr>
     <tr><td>Miramar et Château Vert</td><td>Autorisée</td><td>Dans la ville de Skikda</td></tr>
     <tr><td>Grande Plage</td><td>Autorisée</td><td>À Aïn Zouit, environ 33 km de Filfila</td></tr>
     <tr><td>Les Calatines</td><td>Interdite</td><td>À Aïn Zouit, sans surveillance</td></tr>
@@ -120,7 +120,7 @@ faq:
 <p class="p2">Oui. La Protection civile surveille en été les plages où la baignade est autorisée. La presse en a annoncé <strong>36 dans la wilaya en juin 2025</strong>.</p>
 
 <h3 class="p1">Quelles plages sont surveillées ?</h3>
-<p class="p2">La liste est fixée chaque été par un arrêté du wali. En 2023, <strong>Larbi Ben M'hidi, la Grande Plage, Miramar et Château Vert</strong> en faisaient partie. Pour l'été en cours, appelez le 14 ou le 1021.</p>
+<p class="p2">La liste est fixée chaque été par un arrêté du wali. En 2023, <strong>Larbi Ben M'hidi (côté Jeanne d'Arc), la Grande Plage, Miramar et Château Vert</strong> en faisaient partie. Pour l'été en cours, appelez le 14 ou le 1021.</p>
 
 <h3 class="p1">À quelle heure les plages sont-elles surveillées ?</h3>
 <p class="p2">En 2023, <strong>de 9 h à 19 h</strong>, du 17 juin au 30 septembre. Tôt le matin, le soir et hors saison, il n'y a personne en poste.</p>
@@ -132,4 +132,4 @@ faq:
 <p class="p2">Vérifiez d'abord que la baignade n'y est pas interdite. Sinon, restez <strong>là où vous avez pied</strong>, à plusieurs, sans quitter les enfants des yeux, avec un téléphone chargé.</p>
 
 <h3 class="p1">La plage la plus proche de Filfila est-elle surveillée ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi, à 700 m de la résidence, était autorisée en 2023 <strong>entre les postes de la Protection civile</strong>. Installez-vous près de l'un d'eux.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence, était autorisée en 2023 <strong>entre les postes de la Protection civile</strong>. Installez-vous près de l'un d'eux.</p>

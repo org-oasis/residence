@@ -12,20 +12,20 @@ keywords:
   - clean sea skikda
   - filfila beach clear water
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Is the water quality at Skikda's beaches good for swimming?"
     a: "We cannot confirm it: no recent test results were found online. Choose a beach that is authorised this year, swim between the rescue posts and stay away from outlets and river mouths."
   - q: "Is there an official water-quality bulletin in Skikda?"
     a: "Law 03-02 of 2003 provides for regular analyses and for bathers to be informed. We found no bulletin online for Skikda. Ask the municipality or the rescue post for the results."
   - q: "Which beaches around Skikda have the clearest water?"
-    a: "We know of no reliable ranking. The water is clearer when the sea has been calm for a few days. At Larbi Ben M'hidi, stay away from the waste-water outlet: in 2023 swimming was banned within 150 m of it."
+    a: "We know of no reliable ranking. The water is clearer when the sea has been calm for a few days. At Larbi Ben M'hidi (Jeanne d'Arc side), stay away from the waste-water outlet: in 2023 swimming was banned within 150 m of it."
   - q: "Does wind affect water clarity in Filfila?"
     a: "Yes. Wind and waves stir up sand from the seabed and cloud the water near the shore. It clears when the sea calms down."
   - q: "Should swimmers be cautious about the water after rain?"
     a: "Yes. After heavy rain, runoff can carry soil and waste to the sea, above all near the wadis. Wait until the water is clear again and ask at the rescue post."
   - q: "Where can I stay to walk to the beach?"
-    a: "Résidence Oasis is 700 m from Larbi Ben M'hidi beach, in Filfila, about 10 minutes on foot. See the contact page to ask for free dates."
+    a: "Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, about 10 minutes on foot. See the contact page to ask for free dates."
 ---
 
 <p>This article cannot guarantee the <strong>water quality at Skikda's beaches</strong>: we found no recent test results published online. Algerian law provides for regular analyses and for bathers to be informed. Before you swim, ask whether the beach is authorised this year, and stay away from waste-water outlets and river mouths.</p>
@@ -38,7 +38,7 @@ faq:
 
 <h3>The list of authorised beaches</h3>
 
-<p>Every summer an order of the wali sets the beaches where swimming is authorised and those where it is banned. The latest confirmed list dates from 2023. It authorised swimming at Larbi Ben M'hidi between the civil protection posts, but banned it within 150 m of a waste-water outlet. Read about the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a> and check this year's list on 14 or 1021.</p>
+<p>Every summer an order of the wali sets the beaches where swimming is authorised and those where it is banned. The latest confirmed list dates from 2023. It authorised swimming at Larbi Ben M'hidi (Jeanne d'Arc side) between the civil protection posts, but banned it within 150 m of a waste-water outlet. Read about the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a> and check this year's list on 14 or 1021.</p>
 
 <h2>What makes the water cloudy</h2>
 
@@ -55,7 +55,7 @@ faq:
     <tr><th>Area</th><th>What is confirmed</th><th>What to do</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi, 700 m from the residence</td><td>7 km sandy beach, with a waste-water outlet reported in 2023</td><td>Swim between the rescue posts, away from the outlet</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side), 700 m from the residence</td><td>7 km sandy beach, with a waste-water outlet reported in 2023</td><td>Swim between the rescue posts, away from the outlet</td></tr>
     <tr><td>Stora, 22 km away</td><td>Fishing port next to the beach</td><td>Stay away from the quays and the boats</td></tr>
     <tr><td>Wild beaches</td><td>No facilities, several beaches banned in 2023</td><td>Check the list before you leave</td></tr>
   </tbody>
@@ -113,7 +113,7 @@ faq:
 <p class="p2">Law 03-02 of 2003 provides for <strong>regular analyses</strong> and for bathers to be informed. We found no bulletin online for Skikda. Ask the municipality or the rescue post for the results.</p>
 
 <h3 class="p1">Which beaches around Skikda have the clearest water?</h3>
-<p class="p2">We know of no reliable ranking. The water is clearer when the sea has been calm for a few days. At <strong>Larbi Ben M'hidi</strong>, stay away from the waste-water outlet: in 2023 swimming was banned within 150 m of it.</p>
+<p class="p2">We know of no reliable ranking. The water is clearer when the sea has been calm for a few days. At <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side), stay away from the waste-water outlet: in 2023 swimming was banned within 150 m of it.</p>
 
 <h3 class="p1">Does wind affect water clarity in Filfila?</h3>
 <p class="p2">Yes. <strong>Wind</strong> and waves stir up sand from the seabed and cloud the water near the shore. It clears when the sea calms down.</p>
@@ -122,4 +122,4 @@ faq:
 <p class="p2">Yes. After <strong>heavy rain</strong>, runoff can carry soil and waste to the sea, above all near the wadis. Wait until the water is clear again and ask at the rescue post.</p>
 
 <h3 class="p1">Where can I stay to walk to the beach?</h3>
-<p class="p2"><strong>Résidence Oasis</strong> is 700 m from Larbi Ben M'hidi beach, in Filfila, about 10 minutes on foot. See the <a href="/en/contact">contact page</a> to ask for free dates.</p>
+<p class="p2"><strong>Résidence Oasis</strong> is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, about 10 minutes on foot. See the <a href="/en/contact">contact page</a> to ask for free dates.</p>

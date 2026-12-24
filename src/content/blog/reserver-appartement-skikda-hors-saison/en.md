@@ -1,7 +1,7 @@
 ---
 title: "Should You Book Early for an Off-Season Stay?"
 description: "Booking in Skikda from October to May: write as soon as your dates are known, lowest rate of the year, heating, swimming and booking steps."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Do I have to book long in advance off-season?"
     a: "Book as soon as your dates are known. No exact lead time can be guaranteed, and the residence has only seven apartments."

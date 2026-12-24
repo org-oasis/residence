@@ -12,7 +12,7 @@ keywords:
   - water activities filfila
   - boat beach filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Can you rent a jet-ski in Filfila?"
     a: "Yes, local operators offer jet-ski rental on some beaches in Filfila and Skikda, mostly during peak season between July and August. The offer stays seasonal and informal, with no published official price list: you need to negotiate on site and check the equipment and safety gear before committing."
@@ -30,7 +30,7 @@ faq:
 
 <p>Yes, it is possible to <strong>rent a boat or jet-ski in Filfila</strong>, but the offer remains seasonal and carried by local operators rather than structured outfits. It is concentrated between June and November, the swimming season when the sea reaches about 26°C in August, with a peak in availability in July-August on the beaches and at the nearby port of Stora.</p>
 
-<p>For a traveller planning a seaside stay in Filfila, the question often comes up: beyond classic swimming at Larbi Ben M'hidi beach, which motorised or water-based activities are actually accessible on site? This guide details where to look for a boat or jet-ski rental around Filfila, precautions to take before committing, the seasonality of the offer, and more supervised alternatives for enjoying the sea without unpleasant surprises.</p>
+<p>For a traveller planning a seaside stay in Filfila, the question often comes up: beyond classic swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), which motorised or water-based activities are actually accessible on site? This guide details where to look for a boat or jet-ski rental around Filfila, precautions to take before committing, the seasonality of the offer, and more supervised alternatives for enjoying the sea without unpleasant surprises.</p>
 
 <h2>Jet-ski rental in Filfila: what to know</h2>
 

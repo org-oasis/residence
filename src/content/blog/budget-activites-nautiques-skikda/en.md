@@ -10,14 +10,14 @@ faq:
   - q: "Is scuba diving expensive in Skikda?"
     a: "Guided diving costs more than simple snorkelling, since it requires specialised equipment, qualified supervision and sometimes a boat trip. The exact rate depends on the club or instructor chosen and is not standardised across the wilaya, hence the value of comparing several operators before committing."
   - q: "Are there free or low-cost water activities in Filfila?"
-    a: "Yes. Swimming itself remains free on all the wilaya's beaches, including Larbi Ben M'hidi beach, which stretches about 7 km. Snorkelling with your own mask and snorkel, walking along the coastline or watching from the beach require no particular budget; only rented equipment or guided outings carry a cost."
+    a: "Yes. Swimming itself remains free on all the wilaya's beaches, including Larbi Ben M'hidi beach (Jeanne d'Arc side), which stretches about 7 km. Snorkelling with your own mask and snorkel, walking along the coastline or watching from the beach require no particular budget; only rented equipment or guided outings carry a cost."
   - q: "How do you pay for water activities on site, cash or card?"
     a: "Independent beach operators (equipment rental, excursions with fishermen) almost always work in cash, in dinars. Bringing enough cash before heading to the beach avoids any complication, as card terminals are rare for this kind of informal service."
   - q: "What budget should be planned for a week of water activities as a family?"
     a: "The budget mainly depends on the number of guided outings chosen (boat, diving) rather than swimming itself, which stays free. A stay alternating classic beach days with one or two paid outings (boat or kayak) generally stays more economical than a daily programme of guided activities."
 ---
 
-<p>The <strong>budget for water activities in Skikda</strong> varies widely by type of outing: swimming along the 7 km of Larbi Ben M'hidi beach stays free, while renting a kayak or paddleboard, a boat excursion from Stora or a guided diving session are negotiated directly on site, with no single official price list. This guide explains how these rates work to help budget a stay in Filfila without unpleasant surprises.</p>
+<p>The <strong>budget for water activities in Skikda</strong> varies widely by type of outing: swimming along the 7 km of Larbi Ben M'hidi beach (Jeanne d'Arc side) stays free, while renting a kayak or paddleboard, a boat excursion from Stora or a guided diving session are negotiated directly on site, with no single official price list. This guide explains how these rates work to help budget a stay in Filfila without unpleasant surprises.</p>
 
 <p>For a traveller planning a holiday in Skikda, the question of an activities budget comes up almost as often as accommodation cost. Unlike a hotel or apartment night, usually priced in advance, the wilaya's water activities are largely offered by independent operators (fishermen, equipment rental operators, diving clubs), with rates discussed on site rather than booked online. This article details how to approach this expense, activity by activity, and how to fit it into the rest of the trip budget.</p>
 
@@ -73,7 +73,7 @@ faq:
 
 <h2>What stays free or almost free along the coast</h2>
 
-<p>A large part of the water enjoyment in Filfila costs nothing. Swimming at Larbi Ben M'hidi beach, about 7 km long, remains entirely free, as does walking along the coastline or watching the sunset from the sand. For a stay that needs to stay economical, alternating classic beach days with one or two occasional paid outings (boat or kayak) allows fully enjoying the sea without blowing the holiday budget.</p>
+<p>A large part of the water enjoyment in Filfila costs nothing. Swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), about 7 km long, remains entirely free, as does walking along the coastline or watching the sunset from the sand. For a stay that needs to stay economical, alternating classic beach days with one or two occasional paid outings (boat or kayak) allows fully enjoying the sea without blowing the holiday budget.</p>
 
 <h2>How to pay for water activities on site</h2>
 
@@ -122,7 +122,7 @@ faq:
 <p class="p2">Guided diving costs more than snorkelling, since it requires <strong>specialised equipment</strong> and qualified supervision. The rate depends on the club chosen and is not standardised across the wilaya.</p>
 
 <h3 class="p1">Are there free water activities in Filfila?</h3>
-<p class="p2">Yes. <strong>Swimming stays free</strong> at Larbi Ben M'hidi beach, about 7 km long. Personal snorkelling and coastal walks require no particular budget.</p>
+<p class="p2">Yes. <strong>Swimming stays free</strong> at Larbi Ben M'hidi beach (Jeanne d'Arc side), about 7 km long. Personal snorkelling and coastal walks require no particular budget.</p>
 
 <h3 class="p1">How do you pay for water activities on site?</h3>
 <p class="p2">Independent operators almost always work in <strong>cash, in dinars</strong>. Bringing cash before heading to the beach avoids any complication.</p>

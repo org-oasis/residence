@@ -12,7 +12,7 @@ keywords:
   - mer agitée skikda
   - alternative plage skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Que faire à Skikda quand le vent souffle fort ?"
     a: "Plusieurs options ne dépendent pas d'une mer calme : le musée de Skikda, les mosquées historiques et les souks du centre-ville pour une sortie culturelle, ou, hors saison des incendies, une randonnée dans la forêt de Filfila, mieux protégée du vent que le littoral. Skikda se trouve à 20 km de Filfila, soit environ 25 à 30 minutes de route, ce qui permet de basculer facilement vers ces alternatives dès que la mer se lève."

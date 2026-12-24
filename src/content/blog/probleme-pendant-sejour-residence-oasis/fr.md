@@ -12,7 +12,7 @@ keywords:
   - assistance location saisonnière skikda
   - wifi climatisation appartement filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Qui contacter en cas de problème pendant le séjour ?"
     a: "Le propriétaire, par téléphone, WhatsApp ou Telegram. Il n'y a pas de réception sur place. Les contacts sont sur la page contact."

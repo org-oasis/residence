@@ -50,7 +50,7 @@ faq:
 
 <h3>À la plage</h3>
 
-<p>Regardez ce que portent les autres baigneuses et choisissez ce qui vous met à l'aise. Près de la résidence, la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est publique et gratuite. Rusica Park et le Royal Tulip ont une plage privée avec entrée payante. La page <a href="/fr/attractions">plages autour de la résidence</a> compare les distances.</p>
+<p>Regardez ce que portent les autres baigneuses et choisissez ce qui vous met à l'aise. Près de la résidence, la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est publique et gratuite. Rusica Park et le Royal Tulip ont une plage privée avec entrée payante. La page <a href="/fr/attractions">plages autour de la résidence</a> compare les distances.</p>
 
 <h3>Dans la valise</h3>
 
@@ -98,7 +98,7 @@ faq:
 <h3>Trois distances utiles</h3>
 
 <ul>
-  <li>La plage Larbi Ben M'hidi, à 700 m, à pied</li>
+  <li>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m, à pied</li>
   <li>Rusica Park, à 600 m à pied, avec une entrée payante</li>
   <li>Le port de <a href="/fr/blog/plage-stora">Stora</a>, à 22 km, un peu moins de 30 minutes en voiture</li>
 </ul>

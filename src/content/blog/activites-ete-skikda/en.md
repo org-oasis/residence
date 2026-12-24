@@ -4,7 +4,7 @@ description: "What to do in Skikda in summer: beach 700 m away, jet ski and padd
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "What activities can you do in Skikda in summer?"
-    a: "Larbi Ben M'hidi beach, jet ski, paddle board or kayak, Rusica Park with its water park, and an outing by car to Stora or the centre of Skikda."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), jet ski, paddle board or kayak, Rusica Park with its water park, and an outing by car to Stora or the centre of Skikda."
   - q: "Which summer month should I choose?"
     a: "June or September for a lower price than in July and August. August for the warmest water, about 26 °C."
   - q: "Do the beaches have lifeguards?"
@@ -17,7 +17,7 @@ faq:
     a: "Not if access is closed. In 2026, the forests were closed to the public from 1 May to the end of October."
 ---
 
-<p><strong>Summer activities in Skikda</strong> centre on the sea. In Filfila, Larbi Ben M'hidi beach is 700 m from Résidence Oasis. Jet skis, boats, paddle boards and kayaks are for rent on the beaches of Filfila. Rusica Park and its water park are 600 m away on foot. By car, Stora is 22 km away and the centre of Skikda 20 km.</p>
+<p><strong>Summer activities in Skikda</strong> centre on the sea. In Filfila, Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m from Résidence Oasis. Jet skis, boats, paddle boards and kayaks are for rent on the beaches of Filfila. Rusica Park and its water park are 600 m away on foot. By car, Stora is 22 km away and the centre of Skikda 20 km.</p>
 
 <p>This article sorts these outings, says what is paid, and gives the summer rules to know: authorised beaches, lifeguard hours and closed forests.</p>
 
@@ -28,7 +28,7 @@ faq:
     <tr><th>Activity</th><th>Where</th><th>Price</th></tr>
   </thead>
   <tbody>
-    <tr><td>Swimming, sand games</td><td>Larbi Ben M'hidi beach, 700 m on foot</td><td>Free</td></tr>
+    <tr><td>Swimming, sand games</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m on foot</td><td>Free</td></tr>
     <tr><td>Water park</td><td>Rusica Park, 600 m on foot</td><td>Paid, ask for the price</td></tr>
     <tr><td>Private beaches</td><td>Rusica Park at 600 m, Royal Tulip at 1 km</td><td>Paid, ask for the price</td></tr>
     <tr><td>Jet ski, boat, paddle board, kayak</td><td>Beaches of Filfila</td><td>Paid, ask on site</td></tr>
@@ -39,7 +39,7 @@ faq:
 
 <h2>The beach on foot</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is 7 km long. Allow about ten minutes on foot from the residence. Come early or late in the afternoon, with shade and water. Bring towels and a parasol, because the residence does not provide them.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 7 km long. Allow about ten minutes on foot from the residence. Come early or late in the afternoon, with shade and water. Bring towels and a parasol, because the residence does not provide them.</p>
 
 <p>The water is about 26 °C in August. It stays warm enough for a swim from June to November.</p>
 
@@ -106,7 +106,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What activities can you do in Skikda in summer?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi beach</strong>, jet ski, paddle board or kayak, Rusica Park with its water park, and an outing by car to Stora or the centre of Skikda.</p>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), jet ski, paddle board or kayak, Rusica Park with its water park, and an outing by car to Stora or the centre of Skikda.</p>
 
 <h3 class="p1">Which summer month should I choose?</h3>
 <p class="p2"><strong>June or September</strong> for a lower price than in July and August. August for the warmest water, about 26 °C.</p>

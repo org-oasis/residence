@@ -10,7 +10,7 @@ faq:
   - q: "What activities can you do in Skikda with children?"
     a: "The beach remains the central activity, complemented by the Marina d'Or Water Park in Filfila for windy days or for variety. A boat excursion, a walk along the Stora seafront, or a trip to Cap Bougaroun suit slightly older children who can handle a longer ride."
   - q: "Are Skikda's beaches safe for young children?"
-    a: "The Filfila beaches and Larbi Ben M'hidi beach (formerly Jeanne d'Arc) offer a gentle slope into the water, limiting sudden depth changes. Parental supervision remains essential, as lifeguard presence is not guaranteed on every beach or at every hour."
+    a: "The Filfila beaches and Larbi Ben M'hidi beach (Jeanne d'Arc side) offer a gentle slope into the water, limiting sudden depth changes. Parental supervision remains essential, as lifeguard presence is not guaranteed on every beach or at every hour."
   - q: "What budget should you plan for a family week in Skikda?"
     a: "An F3 with an equipped kitchen for 4 to 6 people helps limit dining costs by cooking on site. A 10 % discount usually applies from 7 nights, which eases the accommodation budget over a full week."
   - q: "Do you need a car for a family stay in Skikda?"
@@ -31,7 +31,7 @@ faq:
 
 <h3>Gently sloping beaches</h3>
 
-<p>Several beaches in the area, including Filfila and Larbi Ben M'hidi beach (formerly Jeanne d'Arc), have a gentle slope into the water. This layout limits sudden depth changes and reassures parents about young children swimming, provided constant supervision is maintained: lifeguard presence is not systematic along the whole coastline.</p>
+<p>Several beaches in the area, including Filfila and Larbi Ben M'hidi beach (Jeanne d'Arc side), have a gentle slope into the water. This layout limits sudden depth changes and reassures parents about young children swimming, provided constant supervision is maintained: lifeguard presence is not systematic along the whole coastline.</p>
 
 <h3>Accommodation designed for families</h3>
 
@@ -173,7 +173,7 @@ faq:
 <p class="p2">The beach remains the central activity, complemented by the <strong>Marina d'Or Water Park</strong> in Filfila for windy days. A boat excursion, a walk along the Stora seafront, or a trip to Cap Bougaroun suit older children.</p>
 
 <h3 class="p1">Are Skikda's beaches safe for young children?</h3>
-<p class="p2">The Filfila beaches and <strong>Larbi Ben M'hidi beach</strong> (formerly Jeanne d'Arc) offer a gentle slope into the water. Parental supervision remains essential, as lifeguard presence is not guaranteed on every beach or at every hour.</p>
+<p class="p2">The Filfila beaches and <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side) offer a gentle slope into the water. Parental supervision remains essential, as lifeguard presence is not guaranteed on every beach or at every hour.</p>
 
 <h3 class="p1">What budget should you plan for a family week in Skikda?</h3>
 <p class="p2">An <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for 4 to 6 people helps limit dining costs by cooking on site. A <strong>10 % discount</strong> usually applies from 7 nights.</p>

@@ -81,7 +81,7 @@ faq:
 
 <p>Half a day is enough: leave in the late morning, have lunch standing up in town, take a walk, then return to the beach. The drive takes about 25 minutes each way, and longer in July and August. For a sit-down meal, use the guide to the <a href="/en/blog/meilleurs-restaurants-skikda">best restaurants in Skikda</a>.</p>
 
-<p>Résidence Oasis, 700 m from Larbi Ben M'hidi beach, has 7 <a href="/en/apartments">apartments with an equipped kitchen</a>. You can therefore bring back strawberries or fish and cook dinner yourself. The studio starts from <strong>€{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DA</strong> per night in low season, with 10% off from 7 nights. <a href="/en/contact">Booking</a> is by WhatsApp, Telegram or phone.</p>
+<p>Résidence Oasis, 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), has 7 <a href="/en/apartments">apartments with an equipped kitchen</a>. You can therefore bring back strawberries or fish and cook dinner yourself. The studio starts from <strong>€{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DA</strong> per night in low season, with 10% off from 7 nights. <a href="/en/contact">Booking</a> is by WhatsApp, Telegram or phone.</p>
 
 <h2 class="p3">FAQ</h2>
 

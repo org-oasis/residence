@@ -10,11 +10,11 @@ faq:
   - q: "How do you get to Les Calatines from Filfila?"
     a: "By car or taxi, through Skikda and then Stora: allow about 45 minutes. The road stops before the beach and the last part is on foot."
   - q: "Is Les Calatines suitable for children?"
-    a: "No, not unless swimming is confirmed as authorised and supervised. With children, choose Larbi Ben M'hidi beach, between the rescue posts."
+    a: "No, not unless swimming is confirmed as authorised and supervised. With children, choose Larbi Ben M'hidi beach (Jeanne d'Arc side), between the rescue posts."
   - q: "Are there shops at the beach?"
     a: "Do not count on them: take water, food and some shade, and take your rubbish back with you."
   - q: "Which beach should you choose instead?"
-    a: "On foot from Filfila, Larbi Ben M'hidi. On the same coast as Les Calatines, Grande Plage, which was authorised in 2023."
+    a: "On foot from Filfila, Larbi Ben M'hidi (Jeanne d'Arc side). On the same coast as Les Calatines, Grande Plage, which was authorised in 2023."
 ---
 
 <p><strong>Les Calatines beach</strong> is in the commune of Aïn Zouit, west of Stora, about 31 km from Filfila by road. Before you set off, know this: <strong>swimming was banned there</strong> on the list published in the press in July 2023. The list changes each summer; unless you have confirmed that it is authorised this year, do not go there to swim.</p>
@@ -30,7 +30,7 @@ faq:
     <tr><th>Beach</th><th>From Filfila</th><th>Swimming on the 2023 list</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>700 m on foot</td><td>Authorised between the rescue posts</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>700 m on foot</td><td>Authorised between the rescue posts</td></tr>
     <tr><td>Les Calatines</td><td>About 31 km by road</td><td>Banned</td></tr>
     <tr><td>Grande Plage</td><td>About 33 km by road</td><td>Authorised</td></tr>
   </tbody>
@@ -61,7 +61,7 @@ faq:
 <h2>Where to swim instead</h2>
 
 <ul>
-  <li><strong>Larbi Ben M'hidi</strong>, on foot from Filfila: stay between the rescue posts. The beach is about 7 km long, and it is quiet early in the morning. See <a href="/en/blog/plage-larbi-ben-mhidi">our guide to the beach</a>.</li>
+  <li><strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side), on foot from Filfila: stay between the rescue posts. The beach is about 7 km long, and it is quiet early in the morning. See <a href="/en/blog/plage-larbi-ben-mhidi">our guide to the beach</a>.</li>
   <li><strong>Grande Plage</strong>, in Aïn Zouit, on the same coast as Les Calatines: it was authorised in 2023.</li>
   <li><strong>The private beaches of Filfila</strong>, under 5 km away, with an entry fee. See <a href="/en/attractions">the beaches around the residence</a>.</li>
 </ul>
@@ -72,7 +72,7 @@ faq:
 
 <h2>Where to stay</h2>
 
-<p>Résidence Oasis is 700 m from Larbi Ben M'hidi beach, in Filfila. The <a href="/en/apartments">studios, F2 and F3 apartments</a> suit a couple as well as a family. You book by WhatsApp, Telegram or phone, with one night paid in advance by CCP transfer and no security deposit. A 10% discount applies from 7 nights. The <a href="/en/contact">contact and directions page</a> gives the route.</p>
+<p>Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila. The <a href="/en/apartments">studios, F2 and F3 apartments</a> suit a couple as well as a family. You book by WhatsApp, Telegram or phone, with one night paid in advance by CCP transfer and no security deposit. A 10% discount applies from 7 nights. The <a href="/en/contact">contact and directions page</a> gives the route.</p>
 
 <h2>Conclusion</h2>
 
@@ -90,10 +90,10 @@ faq:
 <p class="p2">By car or taxi, through Skikda and then Stora: allow <strong>about 45 minutes</strong>. The road stops before the beach and the last part is on foot.</p>
 
 <h3 class="p1">Is Les Calatines suitable for children?</h3>
-<p class="p2">No, not unless swimming is confirmed as authorised and supervised. With children, choose <strong>Larbi Ben M'hidi</strong> beach, between the rescue posts.</p>
+<p class="p2">No, not unless swimming is confirmed as authorised and supervised. With children, choose <strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side), between the rescue posts.</p>
 
 <h3 class="p1">Are there shops at the beach?</h3>
 <p class="p2">Do not count on them: take <strong>water, food and some shade</strong>, and take your rubbish back with you.</p>
 
 <h3 class="p1">Which beach should you choose instead?</h3>
-<p class="p2">On foot from Filfila, <strong>Larbi Ben M'hidi</strong>. On the same coast as Les Calatines, Grande Plage, which was authorised in 2023.</p>
+<p class="p2">On foot from Filfila, <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side). On the same coast as Les Calatines, Grande Plage, which was authorised in 2023.</p>

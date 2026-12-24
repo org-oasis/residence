@@ -69,7 +69,7 @@ faq:
 <h2>Activities: what is free and what is paid</h2>
 
 <ul>
-  <li><strong>Free</strong>: the public Larbi Ben M'hidi beach, 700 m away, about 10 minutes on foot, 7 km long. Do not count on lifeguards: an adult should watch children in the water. The choice of spots is covered in <a href="/en/blog/plages-enfants-skikda">beaches suited to children</a>.</li>
+  <li><strong>Free</strong>: the public Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away, about 10 minutes on foot, 7 km long. Do not count on lifeguards: an adult should watch children in the water. The choice of spots is covered in <a href="/en/blog/plages-enfants-skikda">beaches suited to children</a>.</li>
   <li><strong>Free</strong>: street parking opposite the residence, with no attendant.</li>
   <li><strong>Paid</strong>: the water parks at Rusica Park, 600 m away, and Marina d'Or, 1 km away. Ask them for opening days and prices before telling the children.</li>
   <li><strong>Paid</strong>: transport. Stora is about 22 km away, just under 30 minutes; Constantine about 90 km, 1 h 20; Annaba 85 km, 1 h 25.</li>

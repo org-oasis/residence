@@ -22,12 +22,9 @@ export type PlacePhotoId =
   | "cap-de-fer"
   | "oued-saboune"
   | "sophia"
-  | "oued-bibi"
   | "roman-theatre"
   | "regional-theatre"
   | "stora-harbour"
-  | "stora-beach"
-  | "skikda-port"
   | "filfila-sunset"
   | "la-carriere"
   | "srigina"
@@ -65,12 +62,6 @@ export const PLACE_PHOTOS: Readonly<Record<PlacePhotoId, PlacePhoto>> = {
     licence: "CC BY-SA 4.0",
     source: commons("Skikda4-060440.jpg"),
   },
-  "oued-bibi": {
-    src: "/assets/ATTRACTIONS/plage-oued-bibi-skikda.avif",
-    author: "Farouk bio 05",
-    licence: "CC BY-SA 4.0",
-    source: commons("Oued_Bibi_-Skikda-.jpg"),
-  },
   "roman-theatre": {
     src: "/assets/ATTRACTIONS/theatre-romain-rusicade-skikda.avif",
     author: "Rijksmuseum",
@@ -90,18 +81,6 @@ export const PLACE_PHOTOS: Readonly<Record<PlacePhotoId, PlacePhoto>> = {
     author: "Alla Bouzaouit",
     licence: "CC BY-SA 4.0",
     source: commons("Port_de_p%C3%AAche,_Skikda.jpg"),
-  },
-  "stora-beach": {
-    src: "/assets/ATTRACTIONS/plage-stora-skikda.avif",
-    author: "Abdousid",
-    licence: "CC BY-SA 4.0",
-    source: commons("Skikda_Stora_beach.jpg"),
-  },
-  "skikda-port": {
-    src: "/assets/ATTRACTIONS/port-skikda.avif",
-    author: "Ayabouguerra",
-    licence: "CC BY-SA 4.0",
-    source: commons("Summer_day_in_skikda.jpg"),
   },
   "filfila-sunset": {
     src: "/assets/ATTRACTIONS/coucher-soleil-filfila-skikda.avif",

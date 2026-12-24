@@ -21,7 +21,7 @@ faq:
   - q: "Peut-on se baigner dans une cascade ?"
     a: "Non, il ne faut pas le faire. La profondeur, le courant et les rochers ne sont pas connus, et aucune surveillance n'est confirmée."
   - q: "Quelle sortie choisir à la place ?"
-    a: "La plage Larbi Ben M'hidi à pied, Stora à 22 km, Guerbès à 23 km ou Collo à 85 km. Pour une cascade, celle de Hammam Debagh se trouve dans la wilaya de Guelma."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied, Stora à 22 km, Guerbès à 23 km ou Collo à 85 km. Pour une cascade, celle de Hammam Debagh se trouve dans la wilaya de Guelma."
 ---
 
 <p>Aucune <strong>cascade de la wilaya de Skikda</strong> n'a pu être confirmée pour cet article par une source officielle ou par la presse nationale : aucune n'est donc nommée ici. Attention aussi à la date de la sortie. En 2026, les forêts étaient fermées au public du 1er mai à la fin octobre à cause des incendies.</p>
@@ -50,7 +50,7 @@ faq:
     <tr><th>Sortie</th><th>Depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/fr/blog/plage-larbi-ben-mhidi">Plage Larbi Ben M'hidi</a>, longue de 7 km</td><td>700 m, environ 10 min à pied</td></tr>
+    <tr><td><a href="/fr/blog/plage-larbi-ben-mhidi">Plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), longue de 7 km</td><td>700 m, environ 10 min à pied</td></tr>
     <tr><td>Stora</td><td>22 km, un peu moins de 30 min</td></tr>
     <tr><td><a href="/fr/blog/reserve-guerbes-senhadja">Guerbès</a></td><td>23 km, 30 min</td></tr>
     <tr><td><a href="/fr/blog/visiter-collo-depuis-skikda">Collo</a></td><td>85 km, 1 h 35</td></tr>
@@ -73,4 +73,4 @@ faq:
 <p class="p2"><strong>Non, il ne faut pas le faire.</strong> La profondeur, le courant et les rochers ne sont pas connus, et aucune surveillance n'est confirmée.</p>
 
 <h3 class="p1">Quelle sortie choisir à la place ?</h3>
-<p class="p2">La <strong>plage Larbi Ben M'hidi</strong> à pied, Stora à 22 km, Guerbès à 23 km ou Collo à 85 km. Pour une cascade, celle de Hammam Debagh se trouve dans la wilaya de Guelma.</p>
+<p class="p2">La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) à pied, Stora à 22 km, Guerbès à 23 km ou Collo à 85 km. Pour une cascade, celle de Hammam Debagh se trouve dans la wilaya de Guelma.</p>

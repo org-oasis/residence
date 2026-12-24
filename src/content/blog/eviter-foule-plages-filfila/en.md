@@ -12,23 +12,23 @@ keywords:
   - uncrowded beach skikda
   - low season filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What is the best time of day to avoid crowds at the beach in Filfila?"
     a: "Try early in the morning or at the end of the day for a walk. To swim, wait for the rescue posts to open: in 2023 they were open from 9 am to 7 pm."
   - q: "Which month should I choose to avoid the crowds in Skikda?"
     a: "We know of no published count. June and September avoid the high season of July and August, with a sea that is warm enough. In 2023 the rescue posts were open from 17 June to 30 September."
-  - q: "Are there beaches other than Larbi Ben M'hidi near Filfila?"
+  - q: "Are there beaches other than Larbi Ben M'hidi (Jeanne d'Arc side) near Filfila?"
     a: "Yes: the private beaches of Rusica Park (600 m) and the Royal Tulip (1 km), which charge an entrance fee, and wild beaches further away. Before you go, read about the swimming restrictions in Skikda, because some are banned."
   - q: "Which days are the weekend in Algeria?"
     a: "Friday and Saturday. If your dates are flexible, try the beach from Sunday to Thursday."
   - q: "Can I walk to the beach from Résidence Oasis?"
-    a: "Yes. The public Larbi Ben M'hidi beach is 700 m away, about 10 minutes on foot."
+    a: "Yes. The public Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot."
   - q: "When should I book for June or September?"
     a: "As soon as you know your dates, by phone, WhatsApp or Telegram. One night paid in advance by CCP transfer confirms the booking. A 10 % discount applies from 7 nights."
 ---
 
-<p>To enjoy <strong>Filfila's beaches without the crowds</strong>, you have four choices to play with: the day, the time, the month and the spot where you put your towel. Larbi Ben M'hidi beach is 7 km long, so there is room to move away from the access points. To swim, however, stay between the rescue posts, during their hours.</p>
+<p>To enjoy <strong>Filfila's beaches without the crowds</strong>, you have four choices to play with: the day, the time, the month and the spot where you put your towel. Larbi Ben M'hidi beach (Jeanne d'Arc side) is 7 km long, so there is room to move away from the access points. To swim, however, stay between the rescue posts, during their hours.</p>
 
 <p>We know of no published count of beachgoers in Filfila. This article therefore does not promise an empty beach: it gives you things to try, and the safety points to keep in mind.</p>
 
@@ -83,9 +83,9 @@ faq:
 
 <p>A beach further away is not always a good idea. Many have neither a rescue post nor facilities, and some are closed to swimmers. The page on <a href="/en/attractions">beaches around the residence</a> gives the type, distance and road for each one.</p>
 
-<h3>Larbi Ben M'hidi, on foot</h3>
+<h3>Larbi Ben M'hidi (Jeanne d'Arc side), on foot</h3>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is public, free and 7 km long. It is 700 m from the residence. In 2023 swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is public, free and 7 km long. It is 700 m from the residence. In 2023 swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet.</p>
 
 <h3>Private beaches and wild beaches</h3>
 
@@ -126,14 +126,14 @@ faq:
 <h3 class="p1">Which month should I choose to avoid the crowds in Skikda?</h3>
 <p class="p2">We know of no published count. <strong>June and September</strong> avoid the high season of July and August, with a sea that is warm enough. In 2023 the rescue posts were open from 17 June to 30 September.</p>
 
-<h3 class="p1">Are there beaches other than Larbi Ben M'hidi near Filfila?</h3>
+<h3 class="p1">Are there beaches other than Larbi Ben M'hidi (Jeanne d'Arc side) near Filfila?</h3>
 <p class="p2">Yes: the private beaches of Rusica Park (600 m) and the Royal Tulip (1 km), which charge an entrance fee, and wild beaches further away. Before you go, read about the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a>, because some are banned.</p>
 
 <h3 class="p1">Which days are the weekend in Algeria?</h3>
 <p class="p2"><strong>Friday and Saturday</strong>. If your dates are flexible, try the beach from Sunday to Thursday.</p>
 
 <h3 class="p1">Can I walk to the beach from Résidence Oasis?</h3>
-<p class="p2">Yes. The public Larbi Ben M'hidi beach is <strong>700 m</strong> away, about 10 minutes on foot.</p>
+<p class="p2">Yes. The public Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about 10 minutes on foot.</p>
 
 <h3 class="p1">When should I book for June or September?</h3>
 <p class="p2">As soon as you know your dates, by <a href="/en/contact">phone, WhatsApp or Telegram</a>. One night paid in advance by CCP transfer confirms the booking. A <strong>10 % discount</strong> applies from 7 nights.</p>

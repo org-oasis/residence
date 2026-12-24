@@ -1,7 +1,7 @@
 ---
 title: "Where Is Skikda's Grande Plage?"
 description: "Grande Plage is not in the town centre. It lies west of Skikda, in the commune of Aïn Zouit. Route from Filfila, driving time and practical advice."
-heroAlt: "Larbi Ben M'hidi beach in Filfila, the starting point for the drive to Skikda's Grande Plage"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, the starting point for the drive to Skikda's Grande Plage"
 faq:
   - q: "Where is Skikda's Grande Plage?"
     a: "It lies west of Skikda, in the commune of Aïn Zouit, beyond Stora harbour. It is not a town-centre beach. From Filfila, the drive is about 33 km."
@@ -79,7 +79,7 @@ faq:
 
 <table>
   <thead>
-    <tr><th>Criterion</th><th>Grande Plage (Aïn Zouit)</th><th>Larbi Ben M'hidi (Filfila)</th></tr>
+    <tr><th>Criterion</th><th>Grande Plage (Aïn Zouit)</th><th>Larbi Ben M'hidi (Jeanne d'Arc side, Filfila)</th></tr>
   </thead>
   <tbody>
     <tr><td>Location</td><td>West of Skikda, after Stora</td><td>Jeanne d'Arc district</td></tr>
@@ -90,7 +90,7 @@ faq:
   </tbody>
 </table>
 
-<p>The two beaches complement each other. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is for every day, without a car. Grande Plage deserves a full day for the scenery. The <a href="/en/blog/plus-belles-plages-skikda">comparison of the most beautiful beaches</a> helps with choosing a second outing.</p>
+<p>The two beaches complement each other. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is for every day, without a car. Grande Plage deserves a full day for the scenery. The <a href="/en/blog/plus-belles-plages-skikda">comparison of the most beautiful beaches</a> helps with choosing a second outing.</p>
 
 <h2>When to go and what to bring</h2>
 

@@ -15,11 +15,11 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Where can you have a family picnic around Skikda?"
-    a: "Three types of spots work well for a family picnic: Filfila's beaches such as Larbi Ben M'hidi for a picnic right by the sand, Filfila forest for shade under the trees, only outside the fire season, and the edges of the Stora - Carrière trail for a break after a short walk. The choice mostly depends on how hot the day is and the age of the children."
+    a: "Three types of spots work well for a family picnic: Filfila's beaches such as Larbi Ben M'hidi (Jeanne d'Arc side) for a picnic right by the sand, Filfila forest for shade under the trees, only outside the fire season, and the edges of the Stora - Carrière trail for a break after a short walk. The choice mostly depends on how hot the day is and the age of the children."
   - q: "Do you need to book a spot to picnic in Skikda?"
     a: "No, no booking is needed for a picnic on Filfila's beaches, which are open and free. The forest, however, is closed to the public during the fire season. It is still best to arrive early in the morning during peak summer season to find a shaded or open spot before the midday crowds."
   - q: "What is the best time of day to picnic with children?"
-    a: "Late morning or early afternoon, between a morning swim and a nap, works well for most families. In the height of summer, it is best to settle under a parasol at Larbi Ben M'hidi beach, early in the morning or late in the day: Filfila forest is closed to the public at that time."
+    a: "Late morning or early afternoon, between a morning swim and a nap, works well for most families. In the height of summer, it is best to settle under a parasol at Larbi Ben M'hidi beach (Jeanne d'Arc side), early in the morning or late in the day: Filfila forest is closed to the public at that time."
   - q: "Is Filfila forest suitable for a picnic with young children?"
     a: "Yes, but only outside the fire season. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). The rest of the time, stay on flat areas and keep close supervision, as the terrain becomes steeper further into the massif."
   - q: "What should you pack for a successful picnic in Skikda?"
@@ -36,9 +36,9 @@ faq:
 
 <p>For a family staying in Filfila, the beach remains the most immediate option: reachable on foot from most residences, 700 m from the sea, requiring no car trip to combine a swim and a picnic in the same outing.</p>
 
-<h3>Larbi Ben M'hidi beach, plenty of room to settle in</h3>
+<h3>Larbi Ben M'hidi beach (Jeanne d'Arc side), plenty of room to settle in</h3>
 
-<p>Larbi Ben M'hidi beach (formerly Jeanne d'Arc), which stretches for about 7 km, leaves plenty of room to find an open spot, even during peak season. The gentle slope at the water's edge makes it easier to keep an eye on children between bites, a real advantage for families with young kids alternating between playing in the water and taking a meal break.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side), which stretches for about 7 km, leaves plenty of room to find an open spot, even during peak season. The gentle slope at the water's edge makes it easier to keep an eye on children between bites, a real advantage for families with young kids alternating between playing in the water and taking a meal break.</p>
 
 <h3>Moving away from the main access points for more calm</h3>
 
@@ -67,7 +67,7 @@ faq:
     <tr><th>Spot</th><th>Distance from Filfila</th><th>Shade available</th><th>Best for</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach</td><td>On foot</td><td>Limited, parasol recommended</td><td>Picnic after a swim</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>On foot</td><td>Limited, parasol recommended</td><td>Picnic after a swim</td></tr>
     <tr><td>Filfila forest</td><td>A few minutes by car</td><td>Good, under the trees</td><td>Outside the fire season only</td></tr>
     <tr><td>Stora - Carrière trail</td><td>~30 minutes by car</td><td>Varies by stopping point</td><td>Break after a short walk</td></tr>
   </tbody>
@@ -75,7 +75,7 @@ faq:
 
 <h2>When to picnic: adapting the outing to the season</h2>
 
-<p>The <strong>swimming season</strong>, from June to November, is also the best period to combine a picnic with the beach. In the height of summer, with sea water around 26°C in August, the heat makes shade more valuable than ever: it is best to settle under a parasol at Larbi Ben M'hidi beach, early in the morning or late in the day, rather than a midday picnic in full sun.</p>
+<p>The <strong>swimming season</strong>, from June to November, is also the best period to combine a picnic with the beach. In the height of summer, with sea water around 26°C in August, the heat makes shade more valuable than ever: it is best to settle under a parasol at Larbi Ben M'hidi beach (Jeanne d'Arc side), early in the morning or late in the day, rather than a midday picnic in full sun.</p>
 
 <h3>Off-season, a quieter setting</h3>
 
@@ -134,13 +134,13 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where can you have a family picnic around Skikda?</h3>
-<p class="p2">Three spots work well: <strong>Filfila's beaches</strong> such as Larbi Ben M'hidi, <strong>Filfila forest</strong>, only outside the fire season, and the edges of the Stora - Carrière trail for a break after a short walk.</p>
+<p class="p2">Three spots work well: <strong>Filfila's beaches</strong> such as Larbi Ben M'hidi (Jeanne d'Arc side), <strong>Filfila forest</strong>, only outside the fire season, and the edges of the Stora - Carrière trail for a break after a short walk.</p>
 
 <h3 class="p1">Do you need to book a spot to picnic in Skikda?</h3>
 <p class="p2">No, no booking is needed. These are <strong>open, free spaces</strong>. It is best to arrive early in the morning during peak summer season to find a shaded spot before the crowds.</p>
 
 <h3 class="p1">What is the best time of day to picnic with children?</h3>
-<p class="p2"><strong>Late morning or early afternoon</strong> works well for most families. In the height of summer, settle under a parasol at Larbi Ben M'hidi beach, early in the morning or late in the day.</p>
+<p class="p2"><strong>Late morning or early afternoon</strong> works well for most families. In the height of summer, settle under a parasol at Larbi Ben M'hidi beach (Jeanne d'Arc side), early in the morning or late in the day.</p>
 
 <h3 class="p1">Is Filfila forest suitable for a picnic with young children?</h3>
 <p class="p2">Yes, but only outside the fire season: in 2026, forests were closed to the public from 1 May to the end of October. The rest of the time, <a href="/en/blog/randonnee-foret-filfila">Filfila forest</a> is suitable on flat areas, with close supervision.</p>

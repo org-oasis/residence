@@ -12,7 +12,7 @@ keywords:
   - location skikda octobre mai
   - réservation avance skikda
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Faut-il réserver longtemps à l'avance hors saison ?"
     a: "Réservez dès que vos dates sont connues. Aucun délai précis ne peut être garanti, et la résidence n'a que sept appartements."

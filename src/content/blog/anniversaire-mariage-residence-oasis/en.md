@@ -95,7 +95,7 @@ faq:
 
 <h3>The sunset, on foot</h3>
 
-<p>Larbi Ben M'hidi beach is about ten minutes away. The sun sets around 7:50 pm in mid-July, 6:40 pm in mid-September and 5:20 pm in December. The article on <a href="/en/blog/coucher-soleil-skikda">sunsets in Skikda</a> lists the best spots.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is about ten minutes away. The sun sets around 7:50 pm in mid-July, 6:40 pm in mid-September and 5:20 pm in December. The article on <a href="/en/blog/coucher-soleil-skikda">sunsets in Skikda</a> lists the best spots.</p>
 
 <h3>Dinner in Stora or at the apartment</h3>
 

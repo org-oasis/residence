@@ -69,7 +69,7 @@ faq:
 
 <h3>Un quatrième jour pour souffler</h3>
 
-<p>Garder une journée sans moto, pour la plage Larbi Ben M'hidi à 700 m ou pour décaler une étape en cas de pluie ou de vent.</p>
+<p>Garder une journée sans moto, pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m ou pour décaler une étape en cas de pluie ou de vent.</p>
 
 <h2>Quelle moto, quel équipement ?</h2>
 

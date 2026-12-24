@@ -19,7 +19,7 @@ faq:
   - q: "Vaut-il mieux loger à Filfila, à Stora ou au centre de Skikda ?"
     a: "Pour aller à la plage à pied, Filfila : trois plages sont à 1 km ou moins de la résidence. Pour des démarches en ville, le centre. Stora est à 22 km de la résidence, un peu moins de 30 minutes en voiture."
   - q: "Peut-on aller à la plage à pied depuis Filfila ?"
-    a: "Oui. La plage Larbi Ben M'hidi est à 700 mètres de la Résidence Oasis, environ 10 minutes de marche. Rusica Park est à 600 m et le Royal Tulip à 1 km, avec une entrée payante."
+    a: "Oui. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 mètres de la Résidence Oasis, environ 10 minutes de marche. Rusica Park est à 600 m et le Royal Tulip à 1 km, avec une entrée payante."
   - q: "Les appartements ont-ils une vue sur la mer ?"
     a: "Non. La résidence est dans un quartier, à 700 mètres de la plage. Seul le F3, au 3e étage, a une terrasse privative."
   - q: "Que demander à un loueur qui annonce « proche de la plage » ?"
@@ -28,7 +28,7 @@ faq:
     a: "Dès que vos dates sont connues. La disponibilité se vérifie par téléphone, WhatsApp ou Telegram avant de payer l'acompte."
 ---
 
-<p>Pour une <strong>résidence proche des plages de Skikda</strong>, regardez Filfila, à l'est de la ville. La Résidence Oasis y est à 700 mètres de la plage Larbi Ben M'hidi, soit environ 10 minutes à pied. Elle n'est pas sur la plage et n'a pas de vue sur la mer. Pour toute autre adresse, demandez la distance en mètres et le nom de la plage.</p>
+<p>Pour une <strong>résidence proche des plages de Skikda</strong>, regardez Filfila, à l'est de la ville. La Résidence Oasis y est à 700 mètres de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied. Elle n'est pas sur la plage et n'a pas de vue sur la mer. Pour toute autre adresse, demandez la distance en mètres et le nom de la plage.</p>
 
 <p>Cet article donne les distances mesurées depuis notre résidence, puis les questions à poser à n'importe quel loueur avant de réserver. Nous ne classons pas les autres résidences : nous ne les avons pas vérifiées.</p>
 
@@ -56,7 +56,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>À pied</td><td>Privée, entrée payante</td></tr>
-    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>700 m</td><td>À pied</td><td>Publique et gratuite</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>À pied</td><td>Publique et gratuite</td></tr>
     <tr><td>Royal Tulip</td><td>1 km</td><td>À pied</td><td>Privée, entrée payante</td></tr>
     <tr><td>Belle Vue</td><td>2,6 km</td><td>En voiture</td><td>Privée, entrée payante</td></tr>
     <tr><td>La Piscine Beach</td><td>4,9 km</td><td>En voiture</td><td>Privée, entrée payante</td></tr>
@@ -65,7 +65,7 @@ faq:
 
 <h2>La Résidence Oasis : 700 mètres de la mer</h2>
 
-<p>La <strong>Résidence Oasis</strong> est entre Rusica Park et le Royal Tulip, à <strong>700 mètres de la mer</strong>. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> s'étire sur 7 km. La page <a href="/fr/attractions">plages et loisirs</a> donne les autres distances, jusqu'aux plages sauvages.</p>
+<p>La <strong>Résidence Oasis</strong> est entre Rusica Park et le Royal Tulip, à <strong>700 mètres de la mer</strong>. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) s'étire sur 7 km. La page <a href="/fr/attractions">plages et loisirs</a> donne les autres distances, jusqu'aux plages sauvages.</p>
 
 <h3>Sept logements, un même emplacement</h3>
 
@@ -116,7 +116,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Pour une <strong>résidence proche des plages de Skikda</strong>, retenez une distance en mètres et le nom d'une plage, pas une formule. La Résidence Oasis est à 700 mètres de la plage Larbi Ben M'hidi, publique et gratuite. Pour connaître les disponibilités, passez par la <a href="/fr/contact">page contact</a> : téléphone, WhatsApp ou Telegram.</p>
+<p>Pour une <strong>résidence proche des plages de Skikda</strong>, retenez une distance en mètres et le nom d'une plage, pas une formule. La Résidence Oasis est à 700 mètres de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), publique et gratuite. Pour connaître les disponibilités, passez par la <a href="/fr/contact">page contact</a> : téléphone, WhatsApp ou Telegram.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -127,7 +127,7 @@ faq:
 <p class="p2">Pour aller à la plage à pied, <strong>Filfila</strong> : trois plages sont à 1 km ou moins de la résidence. Pour des démarches en ville, le centre. Stora est à 22 km de la résidence, un peu moins de 30 minutes en voiture.</p>
 
 <h3 class="p1">Peut-on aller à la plage à pied depuis Filfila ?</h3>
-<p class="p2">Oui. La plage Larbi Ben M'hidi est à <strong>700 mètres</strong> de la Résidence Oasis, environ 10 minutes de marche. Rusica Park est à 600 m et le Royal Tulip à 1 km, avec une entrée payante.</p>
+<p class="p2">Oui. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 mètres</strong> de la Résidence Oasis, environ 10 minutes de marche. Rusica Park est à 600 m et le Royal Tulip à 1 km, avec une entrée payante.</p>
 
 <h3 class="p1">Les appartements ont-ils une vue sur la mer ?</h3>
 <p class="p2"><strong>Non.</strong> La résidence est dans un quartier, à 700 mètres de la plage. Seul le F3, au 3e étage, a une terrasse privative.</p>

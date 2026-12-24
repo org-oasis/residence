@@ -47,7 +47,7 @@ faq:
 
 <ul>
   <li>The residence, using the address on the <a href="/en/contact">contact page</a></li>
-  <li>Larbi Ben M'hidi beach, 700 m away, about 10 minutes on foot</li>
+  <li>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away, about 10 minutes on foot</li>
   <li>The centre of Skikda, about 20 km away, and Stora, about 22 km</li>
   <li>The arrival airport: Constantine or Annaba, each about 100 km away</li>
   <li>A pharmacy and a petrol station, once on site</li>

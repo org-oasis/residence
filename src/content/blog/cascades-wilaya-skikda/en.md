@@ -10,7 +10,7 @@ faq:
   - q: "Can you swim in a waterfall?"
     a: "No, do not do it. The depth, the current and the rocks are not known, and no supervision is confirmed."
   - q: "Which outing can you choose instead?"
-    a: "Larbi Ben M'hidi beach on foot, Stora at 22 km, Guerbès at 23 km or Collo at 85 km. For a waterfall, the one at Hammam Debagh is in the Guelma wilaya."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) on foot, Stora at 22 km, Guerbès at 23 km or Collo at 85 km. For a waterfall, the one at Hammam Debagh is in the Guelma wilaya."
 ---
 
 <p>No <strong>waterfall in the Skikda wilaya</strong> could be confirmed for this article by an official source or by the national press, so none is named here. Watch the date of your outing too. In 2026, the forests were closed to the public from 1 May to the end of October because of fires.</p>
@@ -39,7 +39,7 @@ faq:
     <tr><th>Outing</th><th>From the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, 7 km long</td><td>700 m, about 10 min on foot</td></tr>
+    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), 7 km long</td><td>700 m, about 10 min on foot</td></tr>
     <tr><td>Stora</td><td>22 km, just under 30 min</td></tr>
     <tr><td><a href="/en/blog/reserve-guerbes-senhadja">Guerbès</a></td><td>23 km, 30 min</td></tr>
     <tr><td><a href="/en/blog/visiter-collo-depuis-skikda">Collo</a></td><td>85 km, 1 h 35</td></tr>
@@ -62,4 +62,4 @@ faq:
 <p class="p2"><strong>No, do not do it.</strong> The depth, the current and the rocks are not known, and no supervision is confirmed.</p>
 
 <h3 class="p1">Which outing can you choose instead?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi beach</strong> on foot, Stora at 22 km, Guerbès at 23 km or Collo at 85 km. For a waterfall, the one at Hammam Debagh is in the Guelma wilaya.</p>
+<p class="p2"><strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side) on foot, Stora at 22 km, Guerbès at 23 km or Collo at 85 km. For a waterfall, the one at Hammam Debagh is in the Guelma wilaya.</p>

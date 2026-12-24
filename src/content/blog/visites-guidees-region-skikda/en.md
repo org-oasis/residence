@@ -28,7 +28,7 @@ faq:
     a: "Half a day is enough for a nearby outing like Stora or downtown Skikda. A full day is needed for Collo or Cap Bougaroun, and a full day is also required for Constantine or Annaba given the distances and airport connections involved. Leaving early in the morning remains the best way to make the most of the program."
 ---
 
-<p><strong>Guided tours</strong> do exist around Skikda, but in a different form than the usual packaged circuits: small local agencies, independent drivers recommended on site, or simply a rental car combined with an itinerary prepared beforehand. Larbi Ben M'hidi beach sits 700 m from Résidence Oasis, a solid base from which to organize onward trips to Stora, Collo, or Cap Bougaroun depending on the format chosen.</p>
+<p><strong>Guided tours</strong> do exist around Skikda, but in a different form than the usual packaged circuits: small local agencies, independent drivers recommended on site, or simply a rental car combined with an itinerary prepared beforehand. Larbi Ben M'hidi beach (Jeanne d'Arc side) sits 700 m from Résidence Oasis, a solid base from which to organize onward trips to Stora, Collo, or Cap Bougaroun depending on the format chosen.</p>
 
 <p>For a traveler preparing a stay in Filfila, the question often comes down to something practical: should you book an organized tour in advance, or is it better to organize things on site as the mood strikes? This article details the options actually available in Skikda province, their respective advantages depending on the type of site visited, and how to smartly combine guided excursions with independent outings during a stay.</p>
 

@@ -23,7 +23,7 @@ faq:
   - q: "Quel est le tarif d'une nuit en F2 avec jacuzzi pour un séjour romantique ?"
     a: "Le tarif de base (reste de l'année) démarre à partir de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA la nuit pour le F2 avec jacuzzi et sauna. Les tarifs varient ensuite selon la saison, la grille complète étant consultable au moment de la réservation directe par WhatsApp."
   - q: "Quelles activités faire en couple autour de Filfila ?"
-    a: "La plage Larbi Ben M'hidi à 700 m de la résidence, une excursion en bateau depuis le port de Stora, un dîner de poisson frais en bord de mer et une sortie coucher de soleil sur les hauteurs de Filfila composent un programme facile à organiser sans voiture pour la plupart des activités de proximité."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence, une excursion en bateau depuis le port de Stora, un dîner de poisson frais en bord de mer et une sortie coucher de soleil sur les hauteurs de Filfila composent un programme facile à organiser sans voiture pour la plupart des activités de proximité."
   - q: "Faut-il réserver longtemps à l'avance pour un séjour romantique en haute saison ?"
     a: "Oui, la F2 jacuzzi étant un appartement unique dans la résidence, elle se réserve plus tôt que les autres formats en juillet-août. Un contact WhatsApp quelques semaines à l'avance reste recommandé pour sécuriser les dates souhaitées, notamment pour un week-end précis."
 ---
@@ -103,7 +103,7 @@ faq:
 
 <h3>La plage à quelques minutes à pied</h3>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, à 700 m de la résidence, permet une baignade en fin de journée ou une marche en soirée sans organiser de trajet. L'eau reste autour de 26 °C en août, ce qui permet de profiter de la mer tard dans la journée sans sensation de fraîcheur.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), à 700 m de la résidence, permet une baignade en fin de journée ou une marche en soirée sans organiser de trajet. L'eau reste autour de 26 °C en août, ce qui permet de profiter de la mer tard dans la journée sans sensation de fraîcheur.</p>
 
 <h3>Un dîner de poisson frais à Stora</h3>
 
@@ -148,7 +148,7 @@ faq:
 <p class="p2">Le tarif de base démarre <strong>à partir de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong> la nuit. Les tarifs varient ensuite selon la saison, la grille complète étant consultable lors de la réservation directe par WhatsApp.</p>
 
 <h3 class="p1">Quelles activités faire en couple autour de Filfila ?</h3>
-<p class="p2">La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> à 700 m, une excursion en bateau depuis <a href="/fr/blog/plage-stora">Stora</a>, un dîner de poisson frais et un <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil</a> sur les hauteurs de Filfila composent un programme facile à organiser, sans voiture sauf pour Stora.</p>
+<p class="p2">La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) à 700 m, une excursion en bateau depuis <a href="/fr/blog/plage-stora">Stora</a>, un dîner de poisson frais et un <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil</a> sur les hauteurs de Filfila composent un programme facile à organiser, sans voiture sauf pour Stora.</p>
 
 <h3 class="p1">Faut-il réserver longtemps à l'avance pour un séjour romantique en haute saison ?</h3>
 <p class="p2">Oui, la <strong>F2 jacuzzi étant unique</strong> dans la résidence, elle se réserve plus tôt que les autres formats en juillet-août. Un contact via la <a href="/fr/contact">page contact et plan d'accès</a> quelques semaines à l'avance reste recommandé.</p>

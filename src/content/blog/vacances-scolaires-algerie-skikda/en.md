@@ -79,7 +79,7 @@ faq:
 
 <h3>Summer: the beach every day</h3>
 
-<p>Larbi Ben M'hidi beach is 700 m from the residence, about ten minutes on foot. The water reaches about 26°C in August. This is the liveliest, most expensive and most popular period. It is best to swim in the marked, supervised zones. For any other beach, first check the <a href="/en/blog/restrictions-baignade-skikda">list of authorised beaches</a>, which changes every summer.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m from the residence, about ten minutes on foot. The water reaches about 26°C in August. This is the liveliest, most expensive and most popular period. It is best to swim in the marked, supervised zones. For any other beach, first check the <a href="/en/blog/restrictions-baignade-skikda">list of authorised beaches</a>, which changes every summer.</p>
 
 <h2>How far ahead to book</h2>
 

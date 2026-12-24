@@ -19,7 +19,7 @@ faq:
   - q: "Quelle est la distance entre Filfila et le centre-ville de Skikda ?"
     a: "Environ 20 km, soit 25 minutes en voiture ou en taxi sans circulation. Prévoir une marge en juillet et en août, surtout en fin de journée."
   - q: "Peut-on se baigner depuis le centre-ville de Skikda ?"
-    a: "Il faut un trajet. Stora est à quelques kilomètres à l'ouest du centre, la Grande Plage plus loin dans la commune d'Aïn Zouit. À Filfila, la plage Larbi Ben M'hidi se rejoint à pied."
+    a: "Il faut un trajet. Stora est à quelques kilomètres à l'ouest du centre, la Grande Plage plus loin dans la commune d'Aïn Zouit. À Filfila, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) se rejoint à pied."
   - q: "Que voir au centre-ville de Skikda depuis Filfila ?"
     a: "Le patrimoine du XIXe siècle, les vestiges de l'ancienne Rusicade, le port et les marchés. Une matinée suffit pour un premier aperçu. Voir le patrimoine de Skikda."
   - q: "Peut-on se passer de voiture à Filfila ?"
@@ -36,7 +36,7 @@ faq:
 
 <h3>Filfila, côté plage</h3>
 
-<p>Filfila se trouve à l'est de Skikda. Sa plage principale, Larbi Ben M'hidi (ex-Jeanne d'Arc), s'étire sur environ 7 km de long ; elle est publique et gratuite. Autour, on trouve des logements meublés et de grands complexes de loisirs. La vie y suit le rythme des baignades, de juin à novembre, avec une eau à environ 26 °C en août.</p>
+<p>Filfila se trouve à l'est de Skikda. Sa plage principale, Larbi Ben M'hidi (côté Jeanne d'Arc), s'étire sur environ 7 km de long ; elle est publique et gratuite. Autour, on trouve des logements meublés et de grands complexes de loisirs. La vie y suit le rythme des baignades, de juin à novembre, avec une eau à environ 26 °C en août.</p>
 
 <h3>Le centre-ville, côté administration et patrimoine</h3>
 
@@ -124,7 +124,7 @@ faq:
 <p class="p2">Environ <strong>20 km</strong>, soit 25 minutes en voiture ou en taxi sans circulation. Prévoir une marge en juillet et en août, surtout en fin de journée.</p>
 
 <h3 class="p1">Peut-on se baigner depuis le centre-ville de Skikda ?</h3>
-<p class="p2">Il faut un <strong>trajet</strong>. Stora est à quelques kilomètres à l'ouest du centre, la Grande Plage plus loin dans la commune d'Aïn Zouit. À Filfila, la plage Larbi Ben M'hidi se rejoint à pied.</p>
+<p class="p2">Il faut un <strong>trajet</strong>. Stora est à quelques kilomètres à l'ouest du centre, la Grande Plage plus loin dans la commune d'Aïn Zouit. À Filfila, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) se rejoint à pied.</p>
 
 <h3 class="p1">Que voir au centre-ville de Skikda depuis Filfila ?</h3>
 <p class="p2">Le <strong>patrimoine du XIXe siècle</strong>, les vestiges de l'ancienne Rusicade, le port et les marchés. Une matinée suffit pour un premier aperçu. Voir le <a href="/fr/blog/patrimoine-skikda">patrimoine de Skikda</a>.</p>

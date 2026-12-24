@@ -64,7 +64,7 @@ faq:
 
 <h2>Juillet-août : la haute saison balnéaire</h2>
 
-<p>Juillet et août concentrent le pic de <strong>fréquentation touristique</strong> à Skikda et dans toute la wilaya. C'est la période où la mer est la plus chaude, où les journées sont les plus longues et où l'ambiance sur les plages, de la plage Larbi Ben M'hidi (ex-Jeanne d'Arc) à la Grande Plage, est la plus animée. En contrepartie, les hébergements se réservent plusieurs semaines à l'avance et les tarifs atteignent leur niveau le plus élevé de l'année.</p>
+<p>Juillet et août concentrent le pic de <strong>fréquentation touristique</strong> à Skikda et dans toute la wilaya. C'est la période où la mer est la plus chaude, où les journées sont les plus longues et où l'ambiance sur les plages, de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à la Grande Plage, est la plus animée. En contrepartie, les hébergements se réservent plusieurs semaines à l'avance et les tarifs atteignent leur niveau le plus élevé de l'année.</p>
 
 <p>Ce créneau convient particulièrement aux familles contraintes par les vacances scolaires et aux voyageurs qui privilégient l'ambiance estivale à la tranquillité. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> est particulièrement demandé sur cette période pour les groupes et familles élargies.</p>
 

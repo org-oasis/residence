@@ -63,7 +63,7 @@ faq:
 
 <h3>To spend time together</h3>
 
-<p>Larbi Ben M'hidi beach is 700 m away. Other <a href="/en/attractions">beaches around the residence</a> are further along the coast. Places to see in town are presented in the guide to the <a href="/en/blog/sites-touristiques-wilaya-skikda">sights of the wilaya of Skikda</a>.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away. Other <a href="/en/attractions">beaches around the residence</a> are further along the coast. Places to see in town are presented in the guide to the <a href="/en/blog/sites-touristiques-wilaya-skikda">sights of the wilaya of Skikda</a>.</p>
 
 <h2>Booking the stay</h2>
 

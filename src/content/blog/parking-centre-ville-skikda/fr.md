@@ -101,7 +101,7 @@ faq:
 
 <h2>Et au retour, à Filfila</h2>
 
-<p>Le stationnement se fait gratuitement dans la rue, en face de la <strong>Résidence Oasis</strong>. Il n'y a ni gardien ni clôture, et les mêmes précautions s'appliquent : rien de visible dans la voiture. Les détails figurent dans l'article sur le <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a>. La plage Larbi Ben M'hidi étant à 700 m, la voiture peut rester sur place les jours de baignade.</p>
+<p>Le stationnement se fait gratuitement dans la rue, en face de la <strong>Résidence Oasis</strong>. Il n'y a ni gardien ni clôture, et les mêmes précautions s'appliquent : rien de visible dans la voiture. Les détails figurent dans l'article sur le <a href="/fr/blog/parking-residence-filfila">parking de la résidence à Filfila</a>. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) étant à 700 m, la voiture peut rester sur place les jours de baignade.</p>
 
 <h2>Conclusion</h2>
 

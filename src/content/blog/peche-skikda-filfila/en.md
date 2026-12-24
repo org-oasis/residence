@@ -1,7 +1,7 @@
 ---
 title: "Where to Fish in Skikda and Filfila? Spots and Tips"
 description: "Fishing in Skikda and Filfila: rocky shoreline, Stora fishing port, best timing and practical tips for a fishing trip during your stay."
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Where to fish in Skikda and Filfila?"
     a: "Two areas stand out. Filfila's rocky shoreline, a few minutes' walk from the residence, suits shore fishing from the rocks early and late in the day. Stora fishing port, about 30 minutes by road, offers more organized access and also serves as the starting point for boat trips along the wilaya's rocky coast."
@@ -27,7 +27,7 @@ faq:
 
 <h3>Filfila's rocky shoreline</h3>
 
-<p>A few minutes' walk from the residence, the rocky areas bordering Larbi Ben M'hidi beach offer simple access to shore fishing. It is the most practical option for a spontaneous trip early or late in the day, with no special organization or car trip needed.</p>
+<p>A few minutes' walk from the residence, the rocky areas bordering Larbi Ben M'hidi beach (Jeanne d'Arc side) offer simple access to shore fishing. It is the most practical option for a spontaneous trip early or late in the day, with no special organization or car trip needed.</p>
 
 <h3>Stora fishing port</h3>
 

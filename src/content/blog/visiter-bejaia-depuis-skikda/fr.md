@@ -88,7 +88,7 @@ faq:
 
 <h2>Organiser l'excursion sans sacrifier le séjour plage à Filfila</h2>
 
-<p>Pour un voyageur logé à Filfila, l'enjeu est d'intégrer l'excursion à Béjaïa sans empiéter sur les journées de plage, l'intérêt principal d'un séjour dans la wilaya de Skikda. La solution la plus pratique reste de positionner cette sortie en milieu ou fin de séjour, après avoir profité de la plage Larbi Ben M'hidi et des environs immédiats de la résidence.</p>
+<p>Pour un voyageur logé à Filfila, l'enjeu est d'intégrer l'excursion à Béjaïa sans empiéter sur les journées de plage, l'intérêt principal d'un séjour dans la wilaya de Skikda. La solution la plus pratique reste de positionner cette sortie en milieu ou fin de séjour, après avoir profité de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et des environs immédiats de la résidence.</p>
 
 <h3>Quelle durée de séjour prévoir pour inclure Béjaïa</h3>
 

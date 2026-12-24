@@ -12,7 +12,7 @@ keywords:
   - activités l'ombre skikda
   - vacances skikda canicule
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Que faire à Skikda pendant une canicule ?"
     a: "Décaler les sorties aux heures fraîches (avant 10 h et après 18 h), privilégier la baignade et les activités nautiques en milieu de journée, et réserver le musée, les souks couverts ou un restaurant climatisé pour les heures les plus chaudes. L'eau de mer à Filfila reste une solution de confort directe, avec une température qui atteint environ 26 °C en août, nettement sous la température de l'air lors d'un pic de chaleur."
@@ -109,7 +109,7 @@ faq:
 
 <h3>Rafraîchissement à proximité : la mer et les parcs aquatiques</h3>
 
-<p>La Résidence Oasis n'a pas de piscine. La plage Larbi Ben M'hidi est à 700 m à pied, et deux parcs aquatiques payants se trouvent dans le quartier : celui du Rusica Park à 600 m et celui du Marina d'Or à 1 km. L'article <a href="/fr/blog/piscine-residence-oasis">piscine et baignade à Filfila</a> détaille ces alternatives.</p>
+<p>La Résidence Oasis n'a pas de piscine. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m à pied, et deux parcs aquatiques payants se trouvent dans le quartier : celui du Rusica Park à 600 m et celui du Marina d'Or à 1 km. L'article <a href="/fr/blog/piscine-residence-oasis">piscine et baignade à Filfila</a> détaille ces alternatives.</p>
 
 <h2>Reconnaître les signes d'un coup de chaleur</h2>
 

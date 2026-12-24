@@ -10,7 +10,7 @@ faq:
   - q: "Are there holiday apartments available in Stora?"
     a: "The tourist accommodation supply there is far more limited than in Filfila. Stora remains structured around its fishing activity and restaurants, not around furnished residences for holidaymakers. Filfila concentrates most of the studios, F2 and F3 units available for seasonal rental in the Skikda region."
   - q: "Can you swim in Stora like in Filfila?"
-    a: "Swimming is possible in Stora, but the beach there is more modest than Filfila's beaches such as Larbi Ben M'hidi. Stora's main appeal lies in its fishing harbour and boat excursions, not in the size of sand available for a day of sunbathing."
+    a: "Swimming is possible in Stora, but the beach there is more modest than Filfila's beaches such as Larbi Ben M'hidi (Jeanne d'Arc side). Stora's main appeal lies in its fishing harbour and boat excursions, not in the size of sand available for a day of sunbathing."
   - q: "How do you combine Filfila and Stora on the same stay?"
     a: "The most common approach is to stay in Filfila, 700 m from the sea, to enjoy the beach every day, then devote half a day to Stora for the harbour atmosphere, a possible boat excursion, and a fresh fish meal before heading back."
   - q: "What budget should you plan depending on the area chosen?"
@@ -43,7 +43,7 @@ faq:
     <tr><td>Nature of the place</td><td>Residential seaside district</td><td>Active fishing harbour</td></tr>
     <tr><td>Distance to the sea</td><td>From 700 m</td><td>Direct access to the harbour</td></tr>
     <tr><td>Accommodation supply</td><td>Many furnished studios, F2, F3</td><td>Very limited, not structured for tourism</td></tr>
-    <tr><td>Beach</td><td>Spacious, around 7 km (Larbi Ben M'hidi)</td><td>Modest</td></tr>
+    <tr><td>Beach</td><td>Spacious, around 7 km (Larbi Ben M'hidi, Jeanne d'Arc side)</td><td>Modest</td></tr>
     <tr><td>Main activity</td><td>Daily swimming, neighbourhood life</td><td>Boat excursion, fish restaurants</td></tr>
     <tr><td>Best suited for</td><td>Main base for the stay</td><td>Half-day outing</td></tr>
   </tbody>
@@ -106,7 +106,7 @@ faq:
   <li>Planning to spend a whole beach day in Stora rather than Filfila</li>
   <li>Underestimating round-trip travel time between the two areas on an already busy day</li>
   <li>Neglecting to book accommodation in Filfila early enough during high season</li>
-  <li>Forgetting that Larbi Ben M'hidi beach, in Filfila, remains the best suited for daily family use</li>
+  <li>Forgetting that Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, remains the best suited for daily family use</li>
 </ul>
 
 <h2>Our recommendation</h2>
@@ -131,7 +131,7 @@ faq:
 <p class="p2">The supply there is far more limited than in Filfila. Stora remains structured around its <strong>fishing activity</strong>, not around furnished residences. Filfila concentrates most of the studios, F2 and F3 units available for seasonal rental in the region.</p>
 
 <h3 class="p1">Can you swim in Stora like in Filfila?</h3>
-<p class="p2">Swimming is possible in Stora, but the beach there is <strong>more modest</strong> than Filfila's beaches such as Larbi Ben M'hidi. Stora's appeal lies mainly in its harbour and boat excursions.</p>
+<p class="p2">Swimming is possible in Stora, but the beach there is <strong>more modest</strong> than Filfila's beaches such as Larbi Ben M'hidi (Jeanne d'Arc side). Stora's appeal lies mainly in its harbour and boat excursions.</p>
 
 <h3 class="p1">How do you combine Filfila and Stora on the same stay?</h3>
 <p class="p2">The most common approach is to stay in Filfila, <strong>700 m from the sea</strong>, then devote half a day to Stora for the harbour atmosphere and a fresh fish meal before heading back.</p>

@@ -38,7 +38,7 @@ faq:
 
 <h3>Matinée : installation et première plage</h3>
 
-<p>Après l'arrivée et l'installation dans l'appartement, direction la plage la plus proche pour une première baignade. La plage Larbi Ben M'hidi (ex-Jeanne d'Arc), à 700 m de la Résidence Oasis, soit 8 à 10 minutes de marche, reste l'option la plus accessible pour une matinée détente sans contrainte d'horaire.</p>
+<p>Après l'arrivée et l'installation dans l'appartement, direction la plage la plus proche pour une première baignade. La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la Résidence Oasis, soit 8 à 10 minutes de marche, reste l'option la plus accessible pour une matinée détente sans contrainte d'horaire.</p>
 
 <h3>Après-midi : Marina d'Or Water Park ou plage prolongée</h3>
 

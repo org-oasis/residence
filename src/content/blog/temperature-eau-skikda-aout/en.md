@@ -102,7 +102,7 @@ faq:
 
 <h2>Where to stay to enjoy August's warm water in Skikda</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from Larbi Ben M'hidi beach (formerly Jeanne d'Arc), allowing frequent trips to the sea during the year's hottest days. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with the air conditioning needed to recover properly between two swimming sessions.</p>
+<p>Résidence Oasis, in Filfila, sits 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), allowing frequent trips to the sea during the year's hottest days. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with the air conditioning needed to recover properly between two swimming sessions.</p>
 
 <h3>Booking and practical terms</h3>
 

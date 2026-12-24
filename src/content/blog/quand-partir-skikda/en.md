@@ -53,7 +53,7 @@ faq:
 
 <h2>July-August: the beach high season</h2>
 
-<p>July and August concentrate the peak of <strong>tourist activity</strong> in Skikda and across the wilaya. This is when the sea is warmest, days are longest, and the atmosphere on the beaches, from Larbi Ben M'hidi beach (formerly Jeanne d'Arc) to Grande Plage, is liveliest. In return, accommodation books up several weeks ahead and rates reach their yearly peak.</p>
+<p>July and August concentrate the peak of <strong>tourist activity</strong> in Skikda and across the wilaya. This is when the sea is warmest, days are longest, and the atmosphere on the beaches, from Larbi Ben M'hidi beach (Jeanne d'Arc side) to Grande Plage, is liveliest. In return, accommodation books up several weeks ahead and rates reach their yearly peak.</p>
 
 <p>This window particularly suits families tied to school holidays and travellers who prefer summer buzz over quiet. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> is especially in demand during this period for groups and extended families.</p>
 

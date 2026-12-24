@@ -96,7 +96,7 @@ faq:
 
 <h3>Moments clés et photos</h3>
 
-<p>La proximité de la plage Larbi Ben M'hidi permet d'intégrer une séance photo du couple en bord de mer dans le programme, en complément des photos prises sur la terrasse pendant la réception. Prévoir ce moment en début ou fin de journée, selon la lumière recherchée, évite de bousculer le reste du déroulé de la cérémonie.</p>
+<p>La proximité de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) permet d'intégrer une séance photo du couple en bord de mer dans le programme, en complément des photos prises sur la terrasse pendant la réception. Prévoir ce moment en début ou fin de journée, selon la lumière recherchée, évite de bousculer le reste du déroulé de la cérémonie.</p>
 
 <h2>Si la réponse est non</h2>
 

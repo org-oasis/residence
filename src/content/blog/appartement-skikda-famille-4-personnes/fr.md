@@ -19,7 +19,7 @@ faq:
   - q: "Un F2 suffit-il pour quatre personnes pendant une semaine ?"
     a: "Oui, par sa capacité. Les F2 ont de 33 à 44 m², une cuisine équipée et un lave-linge. Demandez le nombre de lits et leur répartition avant de réserver. La remise est de 10 % à partir de 7 nuits."
   - q: "Quelle est la distance entre les appartements et la plage ?"
-    a: "La plage Larbi Ben M'hidi est à 700 m, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants."
   - q: "Les appartements conviennent-ils à de jeunes enfants ?"
     a: "Avec la surveillance d'un adulte. Ils sont du 1er au 3e étage, sans ascenseur, et l'escalier a une rampe. La terrasse du F3 a un mur de hauteur normale : un jeune enfant n'y reste jamais seul."
   - q: "Y a-t-il un lit bébé ou une chaise haute ?"
@@ -76,7 +76,7 @@ faq:
 
 <p>L'escalier a une rampe : tenez les jeunes enfants par la main. La terrasse du F3 a un mur de hauteur normale, et un enfant n'y va jamais sans un adulte. Demandez aussi le type de plaque de cuisson avant de réserver.</p>
 
-<p>La plage Larbi Ben M'hidi est publique, gratuite et longue de 7 km. En 2023, la surveillance des plages a duré du 17 juin au 30 septembre, de 9 h à 19 h. En dehors de ces dates et de ces heures, personne ne surveille. Lisez les <a href="/fr/blog/restrictions-baignade-skikda">règles de baignade à Skikda</a> avant de partir vers une autre plage. Les distances sont sur la page <a href="/fr/attractions">plages et attractions</a>. En cas d'urgence, la protection civile répond au 14 ou au 1021.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite et longue de 7 km. En 2023, la surveillance des plages a duré du 17 juin au 30 septembre, de 9 h à 19 h. En dehors de ces dates et de ces heures, personne ne surveille. Lisez les <a href="/fr/blog/restrictions-baignade-skikda">règles de baignade à Skikda</a> avant de partir vers une autre plage. Les distances sont sur la page <a href="/fr/attractions">plages et attractions</a>. En cas d'urgence, la protection civile répond au 14 ou au 1021.</p>
 
 <h2>Combien coûte le logement</h2>
 
@@ -109,7 +109,7 @@ faq:
 <p class="p2"><strong>Oui, par sa capacité.</strong> Les F2 ont de 33 à 44 m², une cuisine équipée et un lave-linge. Demandez le nombre de lits et leur répartition avant de réserver. La remise est de 10 % à partir de 7 nuits.</p>
 
 <h3 class="p1">Quelle est la distance entre les appartements et la plage ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi est à <strong>700 m</strong>, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants.</p>
 
 <h3 class="p1">Les appartements conviennent-ils à de jeunes enfants ?</h3>
 <p class="p2"><strong>Avec la surveillance d'un adulte.</strong> Ils sont du 1er au 3e étage, sans ascenseur, et l'escalier a une rampe. La terrasse du F3 a un mur de hauteur normale : un jeune enfant n'y reste jamais seul.</p>

@@ -42,7 +42,7 @@ faq:
 
 <h3>Juillet et août : le pic de chaleur et d'affluence</h3>
 
-<p>Juillet et août concentrent la plus forte affluence de l'année sur l'ensemble des plages de la wilaya, de la plage Larbi Ben M'hidi à la Grande Plage. L'eau atteint son maximum annuel autour de 26 °C en août, après avoir dépassé les 25 °C dès juillet. Ces deux mois offrent les conditions de baignade les plus stables, au prix d'une fréquentation nettement plus élevée sur le sable et d'un marché locatif tendu.</p>
+<p>Juillet et août concentrent la plus forte affluence de l'année sur l'ensemble des plages de la wilaya, de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à la Grande Plage. L'eau atteint son maximum annuel autour de 26 °C en août, après avoir dépassé les 25 °C dès juillet. Ces deux mois offrent les conditions de baignade les plus stables, au prix d'une fréquentation nettement plus élevée sur le sable et d'un marché locatif tendu.</p>
 
 <h3>Septembre : la transition idéale</h3>
 

@@ -42,7 +42,7 @@ faq:
 
 <h2>La matinée à la plage</h2>
 
-<p>La <strong>plage Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc), qui s'étend sur environ 7 km de sable, offre suffisamment d'espace pour trouver un emplacement moins fréquenté même en pleine saison. La saison de baignade s'étend de <strong>juin à novembre</strong>, avec une eau atteignant environ <strong>26 °C en août</strong>, ce qui rend la baignade agréable sur une large partie de la matinée sans sensation de froid à l'entrée dans l'eau.</p>
+<p>La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), qui s'étend sur environ 7 km de sable, offre suffisamment d'espace pour trouver un emplacement moins fréquenté même en pleine saison. La saison de baignade s'étend de <strong>juin à novembre</strong>, avec une eau atteignant environ <strong>26 °C en août</strong>, ce qui rend la baignade agréable sur une large partie de la matinée sans sensation de froid à l'entrée dans l'eau.</p>
 
 <p>Pour les familles avec de jeunes enfants, le rythme du matin inclut souvent des pauses plus fréquentes à l'ombre et un retour anticipé avant les heures les plus chaudes de la mi-journée.</p>
 

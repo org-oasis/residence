@@ -66,7 +66,7 @@ faq:
   </thead>
   <tbody>
     <tr><td><a href="/ar/blog/rusica-park-filfila">روزيكا بارك</a></td><td>600 م</td><td>فندق ومنتزه مائي وشاطئ خاص، الدخول مدفوع</td></tr>
-    <tr><td><a href="/ar/blog/plage-larbi-ben-mhidi">شاطئ العربي بن مهيدي</a></td><td>700 م</td><td>شاطئ عمومي ومجاني، طوله 7 كلم</td></tr>
+    <tr><td><a href="/ar/blog/plage-larbi-ben-mhidi">شاطئ العربي بن مهيدي</a> (جهة جان دارك)</td><td>700 م</td><td>شاطئ عمومي ومجاني، طوله 7 كلم</td></tr>
     <tr><td>رويال توليب</td><td>1 كلم</td><td>فندق وشاطئ خاص، الدخول مدفوع</td></tr>
   </tbody>
 </table>

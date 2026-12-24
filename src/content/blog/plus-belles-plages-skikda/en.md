@@ -1,12 +1,12 @@
 ---
 title: "What Are the Most Beautiful Beaches in Skikda? 2026 Guide"
 description: "Skikda beaches to choose from: the long public beach of Filfila, private beaches with a fee, Grande Plage, Stora and wild beaches, with distances."
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What are the most beautiful beaches in Skikda?"
-    a: "It depends on what you want: Larbi Ben M'hidi in Filfila for a long public beach within walking distance, the private hotel beaches, Grande Plage in Aïn Zouit, or Stora next to its harbour."
+    a: "It depends on what you want: Larbi Ben M'hidi (Jeanne d'Arc side) in Filfila for a long public beach within walking distance, the private hotel beaches, Grande Plage in Aïn Zouit, or Stora next to its harbour."
   - q: "Which beach is closest to Résidence Oasis?"
-    a: "The private beach of Rusica Park is 600 m away and charges an entrance fee. The public Larbi Ben M'hidi beach, which is free, is 700 m away, about 10 minutes on foot."
+    a: "The private beach of Rusica Park is 600 m away and charges an entrance fee. The public Larbi Ben M'hidi beach (Jeanne d'Arc side), which is free, is 700 m away, about 10 minutes on foot."
   - q: "Are the beaches in Skikda free to access?"
     a: "The public beaches are free, as Algerian law provides. The private hotel beaches, such as those of Rusica Park and the Royal Tulip, charge an entrance fee. Ask for the prices on the spot."
   - q: "What is the best time to enjoy the beaches in Skikda?"
@@ -14,10 +14,10 @@ faq:
   - q: "Are there lifeguard-supervised beaches in Skikda?"
     a: "Yes, in summer, on the authorised beaches. In 2023 lifeguards were on duty from 17 June to 30 September, 9 am to 7 pm. Call the civil protection service on 14 or 1021 to know which beaches are supervised this year."
   - q: "Can you reach several beaches in Skikda without a car?"
-    a: "From the residence, Larbi Ben M'hidi and the private beaches of Rusica Park and the Royal Tulip can be reached on foot. For Stora (22 km) or Grande Plage (33 km), you need a car or a taxi."
+    a: "From the residence, Larbi Ben M'hidi (Jeanne d'Arc side) and the private beaches of Rusica Park and the Royal Tulip can be reached on foot. For Stora (22 km) or Grande Plage (33 km), you need a car or a taxi."
 ---
 
-<p>The <strong>most beautiful beaches in Skikda</strong> depend on what you are looking for: the long public Larbi Ben M'hidi beach in Filfila, the private hotel beaches that charge an entrance fee, Grande Plage in Aïn Zouit, Stora next to its harbour, or the wild beaches to the east and west. Here are their distances from Résidence Oasis and the swimming rules to check.</p>
+<p>The <strong>most beautiful beaches in Skikda</strong> depend on what you are looking for: the long public Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, the private hotel beaches that charge an entrance fee, Grande Plage in Aïn Zouit, Stora next to its harbour, or the wild beaches to the east and west. Here are their distances from Résidence Oasis and the swimming rules to check.</p>
 
 <p>A beach can be attractive and still be closed to swimmers. Every summer an order of the wali sets the authorised and the banned beaches. Before each outing, check this year's list with the civil protection service, on 14 or 1021, or with the municipality.</p>
 
@@ -25,7 +25,7 @@ faq:
 
 <p>The coast of the <strong>wilaya of Skikda</strong> runs on both sides of the town. Filfila is to the east. Stora, Aïn Zouit and Collo are to the west: from Filfila, the road goes past Skikda.</p>
 
-<h3>Filfila and Larbi Ben M'hidi beach</h3>
+<h3>Filfila and Larbi Ben M'hidi beach (Jeanne d'Arc side)</h3>
 
 <p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, formerly Jeanne d'Arc, is a free public sandy beach, 7 km long. It is 700 m from the residence, about 10 minutes on foot. In 2023 swimming was authorised there between the civil protection posts. Stay away from the waste-water outlet reported on this beach.</p>
 
@@ -48,7 +48,7 @@ faq:
     <tr><th>Beach</th><th>Type</th><th>Distance from the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (formerly Jeanne d'Arc)</td><td>Public, free</td><td>700 m, about 10 min on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>Public, free</td><td>700 m, about 10 min on foot</td></tr>
     <tr><td>Rusica Park, Royal Tulip</td><td>Private, entrance fee</td><td>600 m and 1 km</td></tr>
     <tr><td>Belle Vue, La Piscine Beach</td><td>Private, entrance fee</td><td>2.6 km and 4.9 km</td></tr>
     <tr><td>Stora</td><td>Next to the fishing port</td><td>22 km, just under 30 min</td></tr>
@@ -102,22 +102,22 @@ faq:
 
 <ul>
   <li>Bring water, a hat and shade: no facilities are guaranteed outside the private beaches</li>
-  <li>Swim between the rescue posts, during their hours, and away from the waste-water outlet at Larbi Ben M'hidi</li>
+  <li>Swim between the rescue posts, during their hours, and away from the waste-water outlet at Larbi Ben M'hidi (Jeanne d'Arc side)</li>
   <li>Keep children within arm's reach in the water</li>
   <li>Write down the emergency numbers: civil protection 14 or 1021, coast guard 1054</li>
 </ul>
 
 <h2>Conclusion</h2>
 
-<p>For a beach on foot, choose Larbi Ben M'hidi, 700 m from the residence. For paid services, look at the private hotel beaches. For a trip by car, Grande Plage and Stora are west of Skikda, and wild beaches lie east of Filfila. In every case, check the list of authorised beaches each summer. The <a href="/en/gallery">photo gallery</a> shows the apartments and the beach.</p>
+<p>For a beach on foot, choose Larbi Ben M'hidi (Jeanne d'Arc side), 700 m from the residence. For paid services, look at the private hotel beaches. For a trip by car, Grande Plage and Stora are west of Skikda, and wild beaches lie east of Filfila. In every case, check the list of authorised beaches each summer. The <a href="/en/gallery">photo gallery</a> shows the apartments and the beach.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What are the most beautiful beaches in Skikda?</h3>
-<p class="p2">It depends on what you want: <strong>Larbi Ben M'hidi</strong> in Filfila for a long public beach within walking distance, the private hotel beaches, <a href="/en/blog/grande-plage-skikda">Grande Plage</a> in Aïn Zouit, or Stora next to its harbour.</p>
+<p class="p2">It depends on what you want: <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side) in Filfila for a long public beach within walking distance, the private hotel beaches, <a href="/en/blog/grande-plage-skikda">Grande Plage</a> in Aïn Zouit, or Stora next to its harbour.</p>
 
 <h3 class="p1">Which beach is closest to Résidence Oasis?</h3>
-<p class="p2">The private beach of Rusica Park is 600 m away and charges an entrance fee. The public <strong>Larbi Ben M'hidi</strong> beach, which is free, is 700 m away, about 10 minutes on foot.</p>
+<p class="p2">The private beach of Rusica Park is 600 m away and charges an entrance fee. The public <strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side), which is free, is 700 m away, about 10 minutes on foot.</p>
 
 <h3 class="p1">Are the beaches in Skikda free to access?</h3>
 <p class="p2">The <strong>public beaches</strong> are free, as Algerian law provides. The private hotel beaches, such as those of Rusica Park and the Royal Tulip, charge an entrance fee. Ask for the prices on the spot.</p>
@@ -129,4 +129,4 @@ faq:
 <p class="p2">Yes, in summer, on the authorised beaches. In 2023 lifeguards were on duty from 17 June to 30 September, 9 am to 7 pm. Call the civil protection service on <strong>14 or 1021</strong> to know which beaches are supervised this year.</p>
 
 <h3 class="p1">Can you reach several beaches in Skikda without a car?</h3>
-<p class="p2">From the residence, <strong>Larbi Ben M'hidi</strong> and the private beaches of Rusica Park and the Royal Tulip can be reached on foot. For Stora (22 km) or Grande Plage (33 km), you need a car or a taxi.</p>
+<p class="p2">From the residence, <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side) and the private beaches of Rusica Park and the Royal Tulip can be reached on foot. For Stora (22 km) or Grande Plage (33 km), you need a car or a taxi.</p>

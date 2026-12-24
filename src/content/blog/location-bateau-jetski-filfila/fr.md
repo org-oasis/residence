@@ -12,7 +12,7 @@ keywords:
   - activités nautiques filfila
   - bateau plage filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Peut-on louer un jet-ski à Filfila ?"
     a: "Oui, des prestataires locaux proposent la location de jet-ski sur certaines plages de Filfila et de Skikda, surtout en haute saison entre juillet et août. L'offre reste saisonnière et informelle, sans grille tarifaire officielle publiée : il faut négocier sur place et vérifier le matériel et les équipements de sécurité avant de s'engager."
@@ -30,7 +30,7 @@ faq:
 
 <p>Oui, il est possible de <strong>louer un bateau ou un jet-ski à Filfila</strong>, mais l'offre reste saisonnière et portée par des prestataires locaux plutôt que par des enseignes structurées. Elle se concentre entre juin et novembre, période de baignade où la mer atteint environ 26 °C en août, avec un pic de disponibilité en juillet-août sur les plages et au port voisin de Stora.</p>
 
-<p>Pour un voyageur qui prépare un séjour balnéaire à Filfila, la question revient souvent : au-delà de la baignade classique sur la plage Larbi Ben M'hidi, quelles activités motorisées ou nautiques sont réellement accessibles sur place ? Ce guide détaille où chercher une location de bateau ou de jet-ski autour de Filfila, les précautions à prendre avant de s'engager, la saisonnalité de l'offre, et les alternatives plus encadrées pour profiter de la mer sans mauvaise surprise.</p>
+<p>Pour un voyageur qui prépare un séjour balnéaire à Filfila, la question revient souvent : au-delà de la baignade classique sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), quelles activités motorisées ou nautiques sont réellement accessibles sur place ? Ce guide détaille où chercher une location de bateau ou de jet-ski autour de Filfila, les précautions à prendre avant de s'engager, la saisonnalité de l'offre, et les alternatives plus encadrées pour profiter de la mer sans mauvaise surprise.</p>
 
 <h2>La location de jet-ski à Filfila : ce qu'il faut savoir</h2>
 

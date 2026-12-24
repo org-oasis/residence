@@ -14,7 +14,7 @@ faq:
   - q: "What is the best season to go?"
     a: "The water is pleasant from June to November, at about 26 °C in August. No supervision is guaranteed in the coves, and no rescue post is open in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Spring and autumn are better for walking and photos, with fewer people."
   - q: "Are these beaches suitable for young children?"
-    a: "Rarely: shade, shops and lifeguards are not guaranteed. With young children, Larbi Ben M'hidi beach, 700 m away on foot, is much simpler."
+    a: "Rarely: shade, shops and lifeguards are not guaranteed. With young children, Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away on foot, is much simpler."
 ---
 
 <p>The wild coves and beaches closest to Filfila are <strong>Oued Saboune</strong>, 15 km away, <strong>Sophia</strong> and its shipwreck, 19 km away, then <strong>Guerbaz</strong>, 21 km away. The first two are reached by a very winding road. Swimming is not allowed everywhere, so check the current season's list before leaving.</p>
@@ -111,4 +111,4 @@ faq:
 <p class="p2">The water is pleasant from <strong>June to November</strong>, at about 26 °C in August. No supervision is guaranteed in the coves, and no rescue post is open in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Spring and autumn are better for walking and photos, with fewer people.</p>
 
 <h3 class="p1">Are these beaches suitable for young children?</h3>
-<p class="p2">Rarely: shade, shops and lifeguards are not guaranteed. With young children, <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, <strong>700 m away on foot</strong>, is much simpler.</p>
+<p class="p2">Rarely: shade, shops and lifeguards are not guaranteed. With young children, <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), <strong>700 m away on foot</strong>, is much simpler.</p>

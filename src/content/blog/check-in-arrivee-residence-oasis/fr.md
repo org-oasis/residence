@@ -109,7 +109,7 @@ faq:
   <li>Noter les numéros utiles : protection civile 14, police 17, gendarmerie 1055</li>
 </ul>
 
-<p>La plage publique Larbi Ben M'hidi est à 700 m, environ 10 minutes à pied. La page des <a href="/fr/attractions">plages et des sorties autour de la résidence</a> aide à préparer le premier jour.</p>
+<p>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, environ 10 minutes à pied. La page des <a href="/fr/attractions">plages et des sorties autour de la résidence</a> aide à préparer le premier jour.</p>
 
 <h2 class="p3">FAQ</h2>
 

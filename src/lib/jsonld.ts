@@ -256,11 +256,9 @@ export interface RestaurantListInput {
   restaurants: readonly {
     name: string;
     anchor: string;
-    /** In the page's language; empty when the operator does not say. */
+    /** In the page's language. */
     cuisines: readonly string[];
     locality: string;
-    /** Street address. */
-    address?: string;
     /** A café, a snack bar or an ice-cream counter. */
     isLight?: boolean;
     phone?: string;
@@ -287,12 +285,11 @@ export function buildRestaurantList({ name, pathname, restaurants }: RestaurantL
         "@type": restaurant.isLight ? "FoodEstablishment" : "Restaurant",
         name: restaurant.name,
         url: `${url}#${restaurant.anchor}`,
-        ...(restaurant.cuisines.length > 0 && { servesCuisine: restaurant.cuisines }),
+        servesCuisine: restaurant.cuisines,
         ...(restaurant.phone && { telephone: restaurant.phone }),
         ...(restaurant.map && { hasMap: restaurant.map }),
         address: {
           "@type": "PostalAddress",
-          ...(restaurant.address && { streetAddress: restaurant.address }),
           addressLocality: restaurant.locality,
           addressRegion: region,
           addressCountry: countryCode,

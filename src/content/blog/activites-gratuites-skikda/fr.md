@@ -15,24 +15,24 @@ heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 faq:
   - q: "Quelles activités gratuites faire à Skikda et Filfila ?"
-    a: "La plage Larbi Ben M'hidi, une longue marche sur le sable, les plages sauvages à l'est, le port de Stora et une promenade dans le centre de Skikda."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), une longue marche sur le sable, les plages sauvages à l'est, le port de Stora et une promenade dans le centre de Skikda."
   - q: "La plage de Filfila est-elle gratuite ?"
-    a: "La plage Larbi Ben M'hidi est publique et gratuite. Les plages privées des hôtels ont une entrée payante."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est publique et gratuite. Les plages privées des hôtels ont une entrée payante."
   - q: "Peut-on marcher dans la forêt de Filfila ?"
     a: "Pas toute l'année. En 2026, les forêts étaient fermées au public du 1er mai à la fin d'octobre. Demandez à la commune avant de partir."
   - q: "Que faire gratuitement avec des enfants ?"
     a: "La plage, à 700 m à pied, avec un seau et un ballon. Restez toujours à côté d'eux. Rusica Park est à côté, mais l'entrée est payante."
   - q: "Faut-il une voiture pour les sorties gratuites ?"
-    a: "Pas pour la plage Larbi Ben M'hidi. Il en faut une pour Stora, le centre de Skikda, Guerbès et les plages sauvages."
+    a: "Pas pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Il en faut une pour Stora, le centre de Skikda, Guerbès et les plages sauvages."
 ---
 
-<p>Les <strong>activités gratuites à Skikda</strong> commencent par la plage. Larbi Ben M'hidi est publique, longue de 7 km et à 700 m à pied de la Résidence Oasis. En voiture, vous pouvez ajouter des plages sauvages à l'est, le port de Stora à 22 km et une promenade dans le centre de Skikda à 20 km. Aucune de ces sorties ne demande un billet.</p>
+<p>Les <strong>activités gratuites à Skikda</strong> commencent par la plage. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, longue de 7 km et à 700 m à pied de la Résidence Oasis. En voiture, vous pouvez ajouter des plages sauvages à l'est, le port de Stora à 22 km et une promenade dans le centre de Skikda à 20 km. Aucune de ces sorties ne demande un billet.</p>
 
 <p>Cet article classe les sorties selon la distance, dit ce qui est payant à côté, et rappelle les règles de sécurité pour la mer et la forêt.</p>
 
 <h2>À pied depuis la résidence</h2>
 
-<h3>La plage Larbi Ben M'hidi</h3>
+<h3>La plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h3>
 
 <p>C'est l'ancienne plage Jeanne d'Arc. Comptez environ dix minutes de marche. L'entrée est libre. Apportez vos serviettes, votre parasol et de l'eau : la résidence ne prête pas de matériel de plage. Le <a href="/fr/blog/plage-larbi-ben-mhidi">guide de la plage Larbi Ben M'hidi</a> donne plus de détails.</p>
 
@@ -101,10 +101,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quelles activités gratuites faire à Skikda et Filfila ?</h3>
-<p class="p2">La <strong>plage Larbi Ben M'hidi</strong>, une longue marche sur le sable, les plages sauvages à l'est, le port de Stora et une promenade dans le centre de Skikda.</p>
+<p class="p2">La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), une longue marche sur le sable, les plages sauvages à l'est, le port de Stora et une promenade dans le centre de Skikda.</p>
 
 <h3 class="p1">La plage de Filfila est-elle gratuite ?</h3>
-<p class="p2">La plage <strong>Larbi Ben M'hidi</strong> est publique et gratuite. Les plages privées des hôtels ont une entrée payante.</p>
+<p class="p2">La plage <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) est publique et gratuite. Les plages privées des hôtels ont une entrée payante.</p>
 
 <h3 class="p1">Peut-on marcher dans la forêt de Filfila ?</h3>
 <p class="p2">Pas toute l'année. En 2026, les forêts étaient <strong>fermées au public du 1er mai à la fin d'octobre</strong>. Demandez à la commune avant de partir.</p>
@@ -113,4 +113,4 @@ faq:
 <p class="p2">La plage, à <strong>700 m à pied</strong>, avec un seau et un ballon. Restez toujours à côté d'eux. Rusica Park est à côté, mais l'entrée est payante.</p>
 
 <h3 class="p1">Faut-il une voiture pour les sorties gratuites ?</h3>
-<p class="p2">Pas pour la <strong>plage Larbi Ben M'hidi</strong>. Il en faut une pour Stora, le centre de Skikda, Guerbès et les plages sauvages.</p>
+<p class="p2">Pas pour la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc). Il en faut une pour Stora, le centre de Skikda, Guerbès et les plages sauvages.</p>

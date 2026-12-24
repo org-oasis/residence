@@ -12,13 +12,13 @@ keywords:
   - réglementation plage skikda
   - baignade autorisée filfila
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Plage Larbi Ben M'hidi à Filfila vue du ciel, avec ses parasols et la mer bleue"
+heroAlt: "Plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila vue du ciel, avec ses parasols et la mer bleue"
 faq:
   - q: "Existe-t-il des plages interdites à la baignade à Skikda ?"
     a: "Oui. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. La liste publiée en juillet 2023 comptait 30 plages autorisées et 43 interdites. Elle change d'une année à l'autre."
   - q: "Quelles plages étaient interdites ?"
     a: "En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Depuis, Oued El Hdjar a été autorisée en 2025 et le cap de Fer en 2026, et d'autres ont pu changer de statut : vérifiez la liste de l'été en cours."
-  - q: "Peut-on se baigner à la plage Larbi Ben M'hidi ?"
+  - q: "Peut-on se baigner à la plage Larbi Ben M'hidi (côté Jeanne d'Arc) ?"
     a: "En 2023, la baignade y était autorisée entre les postes de la Protection civile, sauf à moins de 150 m du rejet d'eaux usées. Baignez-vous dans la zone balisée et surveillée, à pied depuis Filfila."
   - q: "Comment savoir si une plage est autorisée cet été ?"
     a: "Appelez la Protection civile au 14 ou au 1021, ou la mairie de la commune, et lisez le panneau à l'entrée de la plage. Sans poste de secours ni drapeau, considérez que la plage n'est pas surveillée."
@@ -47,7 +47,7 @@ faq:
     <tr><th>Plage</th><th>Secteur</th><th>Baignade en 2023</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (ex-Jeanne d'Arc)</td><td>Filfila et Skikda</td><td>Autorisée entre les postes de secours, interdite à 150 m du rejet d'eaux usées</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>Filfila et Skikda</td><td>Autorisée entre les postes de secours, interdite à 150 m du rejet d'eaux usées</td></tr>
     <tr><td>Oued Righa</td><td>Filfila</td><td>Autorisée en partie, interdite vers l'embouchure</td></tr>
     <tr><td>Miramar et Château Vert</td><td>Skikda</td><td>Autorisée</td></tr>
     <tr><td>Grande Plage</td><td>Aïn Zouit</td><td>Autorisée</td></tr>
@@ -104,7 +104,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>À Skikda, la baignade est autorisée sur certaines plages et interdite sur d'autres, et la liste change chaque été. Le plus simple reste la plage Larbi Ben M'hidi, à pied depuis Filfila, entre les postes de secours. Pour toute plage sauvage, appelez d'abord le 14 ou le 1021. En cas d'urgence, gardez aussi <a href="/fr/blog/numeros-urgence-skikda">les numéros d'urgence à Skikda</a>.</p>
+<p>À Skikda, la baignade est autorisée sur certaines plages et interdite sur d'autres, et la liste change chaque été. Le plus simple reste la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à pied depuis Filfila, entre les postes de secours. Pour toute plage sauvage, appelez d'abord le 14 ou le 1021. En cas d'urgence, gardez aussi <a href="/fr/blog/numeros-urgence-skikda">les numéros d'urgence à Skikda</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -114,7 +114,7 @@ faq:
 <h3 class="p1">Quelles plages étaient interdites ?</h3>
 <p class="p2">En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Depuis, Oued El Hdjar a été autorisée en 2025 et le cap de Fer en 2026, et d'autres ont pu changer de statut : <strong>vérifiez la liste de l'été en cours</strong>.</p>
 
-<h3 class="p1">Peut-on se baigner à la plage Larbi Ben M'hidi ?</h3>
+<h3 class="p1">Peut-on se baigner à la plage Larbi Ben M'hidi (côté Jeanne d'Arc) ?</h3>
 <p class="p2">En 2023, la baignade y était autorisée entre les postes de la Protection civile, sauf à moins de 150 m du rejet d'eaux usées. Baignez-vous <strong>dans la zone balisée et surveillée</strong>, à pied depuis Filfila.</p>
 
 <h3 class="p1">Comment savoir si une plage est autorisée cet été ?</h3>

@@ -12,10 +12,10 @@ keywords:
   - PMT filfila skikda
   - faune marine filfila
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi à Filfila, avec ses rangées de parasols"
+heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Où faire du snorkeling à Filfila ?"
-    a: "Les meilleures zones se trouvent sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi, à moins de 1 km de la Résidence Oasis, ainsi que vers les criques plus sauvages en direction de Stora. L'eau y est généralement plus claire qu'au centre des zones de sable, avec des fonds rocheux visibles dès 1 à 2 m de profondeur."
+    a: "Les meilleures zones se trouvent sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à moins de 1 km de la Résidence Oasis, ainsi que vers les criques plus sauvages en direction de Stora. L'eau y est généralement plus claire qu'au centre des zones de sable, avec des fonds rocheux visibles dès 1 à 2 m de profondeur."
   - q: "Quel équipement faut-il pour faire du snorkeling à Filfila ?"
     a: "Un masque, un tuba et des palmes (ensemble PMT) suffisent pour l'essentiel. Des chaussons d'eau sont recommandés sur les zones rocheuses pour éviter les coupures sur les oursins ou les rochers coupants. Une crème solaire résistante à l'eau et un tee-shirt anti-UV complètent l'équipement pour les sessions prolongées."
   - q: "Quelle est la meilleure période pour le snorkeling à Skikda ?"
@@ -28,7 +28,7 @@ faq:
     a: "Non, ce sont deux activités complémentaires. Le snorkeling reste accessible sans formation ni matériel lourd et se pratique en surface, alors que la plongée bouteille permet d'explorer des fonds plus profonds avec un encadrement professionnel. Pour un séjour complet, beaucoup de visiteurs combinent une session de snorkeling libre avec une sortie encadrée en plongée."
 ---
 
-<p>Oui, le <strong>snorkeling se pratique bien à Filfila</strong>, à moins de 1 km de la Résidence Oasis : les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi abritent oursins, petits poissons et crabes visibles dès 1 à 2 m de profondeur. La saison la plus favorable est l'été, avec une eau autour de 26 °C en août, idéale pour une première session sans combinaison.</p>
+<p>Oui, le <strong>snorkeling se pratique bien à Filfila</strong>, à moins de 1 km de la Résidence Oasis : les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi (côté Jeanne d'Arc) abritent oursins, petits poissons et crabes visibles dès 1 à 2 m de profondeur. La saison la plus favorable est l'été, avec une eau autour de 26 °C en août, idéale pour une première session sans combinaison.</p>
 
 <p>Contrairement à la plongée bouteille qui demande une formation et un encadrement professionnel, le <strong>snorkeling (ou plongée libre)</strong> reste accessible à toute la famille avec un équipement léger : masque, tuba, palmes. Encore faut-il savoir où aller sur la côte de Skikda pour profiter d'une eau claire et d'un fond rocheux intéressant plutôt que d'une simple étendue de sable sans relief. Cet article détaille les meilleurs spots autour de Filfila, l'équipement à prévoir, la période idéale et les précautions à connaître avant de s'y mettre.</p>
 
@@ -36,9 +36,9 @@ faq:
 
 <p>La côte de Filfila alterne plages de sable et pointes rocheuses, ces dernières étant les plus intéressantes pour observer la vie marine en surface. Les zones purement sablonneuses, idéales pour la baignade familiale, offrent en revanche peu d'intérêt pour le snorkeling faute de relief sous-marin.</p>
 
-<h3>Les pointes rocheuses de Larbi Ben M'hidi</h3>
+<h3>Les pointes rocheuses de Larbi Ben M'hidi (côté Jeanne d'Arc)</h3>
 
-<p>Aux extrémités de la plage <a href="/fr/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a>, les affleurements rocheux créent des petites criques où l'eau reste calme tout en offrant un fond varié : rochers, failles, bancs de petits poissons. C'est la zone la plus pratique depuis la Résidence Oasis, accessible à pied en quelques minutes.</p>
+<p>Aux extrémités de la plage <a href="/fr/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> (côté Jeanne d'Arc), les affleurements rocheux créent des petites criques où l'eau reste calme tout en offrant un fond varié : rochers, failles, bancs de petits poissons. C'est la zone la plus pratique depuis la Résidence Oasis, accessible à pied en quelques minutes.</p>
 
 <h3>Les criques en direction de Stora</h3>
 
@@ -147,12 +147,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le <strong>snorkeling à Filfila</strong> se pratique facilement sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi, à moins d'un kilomètre de la Résidence Oasis, ainsi que sur les criques plus sauvages en direction de Stora. Un équipement léger (masque, tuba, palmes, chaussons d'eau) suffit, à condition de respecter quelques règles de sécurité élémentaires et de choisir un jour de mer calme, en été de préférence. Pour visualiser les environs et comparer les formats d'hébergement, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour.</p>
+<p>Le <strong>snorkeling à Filfila</strong> se pratique facilement sur les pointes rocheuses qui encadrent la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à moins d'un kilomètre de la Résidence Oasis, ainsi que sur les criques plus sauvages en direction de Stora. Un équipement léger (masque, tuba, palmes, chaussons d'eau) suffit, à condition de respecter quelques règles de sécurité élémentaires et de choisir un jour de mer calme, en été de préférence. Pour visualiser les environs et comparer les formats d'hébergement, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où faire du snorkeling à Filfila ?</h3>
-<p class="p2">Les meilleures zones se trouvent sur les pointes rocheuses qui encadrent la plage <a href="/fr/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a>, à moins de 1 km de la Résidence Oasis, ainsi que vers les criques plus sauvages en direction de Stora. L'eau y est généralement plus claire, avec des fonds rocheux visibles dès 1 à 2 m de profondeur.</p>
+<p class="p2">Les meilleures zones se trouvent sur les pointes rocheuses qui encadrent la plage <a href="/fr/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi</a> (côté Jeanne d'Arc), à moins de 1 km de la Résidence Oasis, ainsi que vers les criques plus sauvages en direction de Stora. L'eau y est généralement plus claire, avec des fonds rocheux visibles dès 1 à 2 m de profondeur.</p>
 
 <h3 class="p1">Quel équipement faut-il pour faire du snorkeling à Filfila ?</h3>
 <p class="p2">Un <strong>masque, un tuba et des palmes (ensemble PMT)</strong> suffisent pour l'essentiel. Des chaussons d'eau sont recommandés sur les zones rocheuses pour éviter les coupures. Une crème solaire résistante à l'eau complète l'équipement pour les sessions prolongées.</p>

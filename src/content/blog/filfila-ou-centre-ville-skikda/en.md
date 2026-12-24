@@ -8,7 +8,7 @@ faq:
   - q: "What is the distance between Filfila and downtown Skikda?"
     a: "About 20 km, or 25 minutes by car or taxi without traffic. Allow some margin in July and August, especially in the late afternoon."
   - q: "Can you swim from downtown Skikda?"
-    a: "A drive is needed. Stora is a few kilometres west of the centre, and Grande Plage is further on, in the municipality of Aïn Zouit. In Filfila, Larbi Ben M'hidi beach is within walking distance."
+    a: "A drive is needed. Stora is a few kilometres west of the centre, and Grande Plage is further on, in the municipality of Aïn Zouit. In Filfila, Larbi Ben M'hidi beach (Jeanne d'Arc side) is within walking distance."
   - q: "What is there to see in downtown Skikda from Filfila?"
     a: "The 19th-century heritage, the remains of ancient Rusicade, the port and the markets. One morning is enough for a first look. See the heritage of Skikda."
   - q: "Can you do without a car in Filfila?"
@@ -25,7 +25,7 @@ faq:
 
 <h3>Filfila, the beach side</h3>
 
-<p>Filfila lies to the east of Skikda. Its main beach, Larbi Ben M'hidi (formerly Jeanne d'Arc), is about 7 km long; it is public and free. Around it are furnished apartments and large leisure complexes. Life follows the rhythm of swimming, from June to November, with water at about 26 °C in August.</p>
+<p>Filfila lies to the east of Skikda. Its main beach, Larbi Ben M'hidi (Jeanne d'Arc side), is about 7 km long; it is public and free. Around it are furnished apartments and large leisure complexes. Life follows the rhythm of swimming, from June to November, with water at about 26 °C in August.</p>
 
 <h3>Downtown, the administrative and heritage side</h3>
 
@@ -113,7 +113,7 @@ faq:
 <p class="p2">About <strong>20 km</strong>, or 25 minutes by car or taxi without traffic. Allow some margin in July and August, especially in the late afternoon.</p>
 
 <h3 class="p1">Can you swim from downtown Skikda?</h3>
-<p class="p2">A <strong>drive is needed</strong>. Stora is a few kilometres west of the centre, and Grande Plage is further on, in the municipality of Aïn Zouit. In Filfila, Larbi Ben M'hidi beach is within walking distance.</p>
+<p class="p2">A <strong>drive is needed</strong>. Stora is a few kilometres west of the centre, and Grande Plage is further on, in the municipality of Aïn Zouit. In Filfila, Larbi Ben M'hidi beach (Jeanne d'Arc side) is within walking distance.</p>
 
 <h3 class="p1">What is there to see in downtown Skikda from Filfila?</h3>
 <p class="p2">The <strong>19th-century heritage</strong>, the remains of ancient Rusicade, the port and the markets. One morning is enough for a first look. See the <a href="/en/blog/patrimoine-skikda">heritage of Skikda</a>.</p>

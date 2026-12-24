@@ -12,7 +12,7 @@ keywords:
   - arrive in skikda by ferry
   - skikda port
 heroImage: "/assets/COMMON/05.avif"
-heroAlt: "Larbi Ben M'hidi beach in Filfila seen from above, with its parasols and blue sea"
+heroAlt: "Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila seen from above, with its parasols and blue sea"
 faq:
   - q: "Which companies sail from France to Skikda?"
     a: "Corsica Linea presents Marseille–Skikda and Sète–Skikda. Algérie Ferries counts Skikda among its ports and has published notices about the Marseille line. Websites read on 22 December 2026."

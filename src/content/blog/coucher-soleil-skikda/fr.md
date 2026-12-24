@@ -1,6 +1,6 @@
 ---
 title: "Où voir le coucher de soleil à Skikda et Filfila ?"
-description: "Coucher de soleil à Skikda et Filfila : meilleurs points de vue en bord de mer, plage Larbi Ben M'hidi, hauteurs de Filfila et conseils pratiques."
+description: "Coucher de soleil à Skikda et Filfila : meilleurs points de vue, plage Larbi Ben M'hidi (côté Jeanne d'Arc), hauteurs de Filfila et conseils pratiques."
 datePublished: "2026-08-25"
 dateModified: "2026-12-22"
 cluster: "plages"
@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Plage de sable doré sous un ciel bleu, au bord de la Méditerranée"
 faq:
   - q: "Où voir le plus beau coucher de soleil à Skikda ?"
-    a: "Trois zones se détachent : le front de mer de la plage Larbi Ben M'hidi à Filfila, longue de près de 7 km, les hauteurs rocheuses autour de Filfila avec vue dégagée sur la baie, et le cap Bougaroun plus à l'ouest pour un panorama plus sauvage. Le choix dépend surtout du temps disponible : une balade en fin de journée sur la corniche de Filfila suffit pour un coucher de soleil réussi sans déplacement particulier."
+    a: "Trois zones se détachent : le front de mer de la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, longue de près de 7 km, les hauteurs rocheuses autour de Filfila avec vue dégagée sur la baie, et le cap Bougaroun plus à l'ouest pour un panorama plus sauvage. Le choix dépend surtout du temps disponible : une balade en fin de journée sur la corniche de Filfila suffit pour un coucher de soleil réussi sans déplacement particulier."
   - q: "Quelle est la meilleure saison pour un coucher de soleil réussi à Filfila ?"
     a: "La saison de baignade, de juin à novembre, offre les ciels les plus dégagés et les soirées les plus douces pour profiter d'un coucher de soleil en bord de mer. En août, l'eau reste autour de 26 °C, ce qui permet de prolonger la soirée par une dernière baignade juste avant ou après le coucher du soleil, sans sensation de fraîcheur excessive."
   - q: "Peut-on admirer le coucher de soleil depuis un appartement à Filfila ?"
@@ -24,7 +24,7 @@ faq:
     a: "Le cap Bougaroun se trouve à l'ouest de Filfila et constitue un point de vue naturel sur la côte rocheuse. La route d'accès demande de la prévoyance : mieux vaut partir en milieu d'après-midi pour profiter du site avant la tombée de la nuit et reprendre la route dans de bonnes conditions de visibilité."
   - q: "Faut-il réserver une table pour dîner en admirant le coucher de soleil ?"
     a: "En haute saison estivale, les meilleures tables en terrasse avec vue mer se remplissent vite en fin de journée. Réserver quelques heures à l'avance, ou dès le matin pour un dîner du soir même, reste la solution la plus sûre pour obtenir une place avec vue dégagée sur l'horizon."
-  - q: "La plage Larbi Ben M'hidi est-elle accessible en soirée pour observer le coucher de soleil ?"
+  - q: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est-elle accessible en soirée pour observer le coucher de soleil ?"
     a: "Oui, la plage reste accessible librement en soirée et l'ambiance change nettement après le pic de fréquentation de l'après-midi. C'est souvent le moment le plus agréable pour une marche en bord de mer, avec une lumière plus douce et beaucoup moins de monde qu'en milieu de journée."
 ---
 
@@ -36,9 +36,9 @@ faq:
 
 <p>Filfila concentre plusieurs angles de vue intéressants sur la mer, sans qu'il soit nécessaire de s'éloigner beaucoup du quartier résidentiel. La configuration du littoral, entre plage étendue et reliefs proches, multiplie les possibilités selon l'envie du moment : marche en bord de mer, balcon en hauteur ou promontoire rocheux.</p>
 
-<h3>Le front de mer de la plage Larbi Ben M'hidi</h3>
+<h3>Le front de mer de la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h3>
 
-<p>La <strong>plage Larbi Ben M'hidi</strong> (ex-Jeanne d'Arc), qui s'étend sur près de 7 km, reste l'option la plus simple. En fin d'après-midi, la fréquentation baisse nettement par rapport au pic de la mi-journée, ce qui rend la marche sur le sable ou la promenade en bord de mer plus agréable. La largeur de la plage permet de trouver facilement un endroit dégagé, sans obstacle visuel vers l'horizon marin.</p>
+<p>La <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), qui s'étend sur près de 7 km, reste l'option la plus simple. En fin d'après-midi, la fréquentation baisse nettement par rapport au pic de la mi-journée, ce qui rend la marche sur le sable ou la promenade en bord de mer plus agréable. La largeur de la plage permet de trouver facilement un endroit dégagé, sans obstacle visuel vers l'horizon marin.</p>
 
 <h3>Les hauteurs et reliefs autour de Filfila</h3>
 
@@ -121,14 +121,14 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Le <strong>coucher de soleil à Skikda</strong> ne demande pas d'organisation complexe : la plage Larbi Ben M'hidi, les hauteurs de Filfila, le port de Stora et, pour une sortie plus ambitieuse, le cap Bougaroun offrent chacun une ambiance différente en fin de journée. La saison de baignade, de juin à novembre, reste la période la plus favorable, et un logement bien situé avec balcon ou terrasse permet de profiter du ciel du soir sans même sortir. Pour organiser le reste du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu des espaces extérieurs, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent les plages, excursions et activités de la région.</p>
+<p>Le <strong>coucher de soleil à Skikda</strong> ne demande pas d'organisation complexe : la plage Larbi Ben M'hidi (côté Jeanne d'Arc), les hauteurs de Filfila, le port de Stora et, pour une sortie plus ambitieuse, le cap Bougaroun offrent chacun une ambiance différente en fin de journée. La saison de baignade, de juin à novembre, reste la période la plus favorable, et un logement bien situé avec balcon ou terrasse permet de profiter du ciel du soir sans même sortir. Pour organiser le reste du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu des espaces extérieurs, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent les plages, excursions et activités de la région.</p>
 
 <p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où voir le plus beau coucher de soleil à Skikda ?</h3>
-<p class="p2">Trois zones se détachent : le front de mer de la <strong>plage Larbi Ben M'hidi</strong> à Filfila, longue de près de 7 km, les hauteurs rocheuses autour de Filfila, et le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a> plus à l'ouest pour un panorama plus sauvage. Une balade en fin de journée sur la corniche de Filfila suffit pour un coucher de soleil réussi.</p>
+<p class="p2">Trois zones se détachent : le front de mer de la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) à Filfila, longue de près de 7 km, les hauteurs rocheuses autour de Filfila, et le <a href="/fr/blog/cap-bougaroun-depuis-filfila">cap Bougaroun</a> plus à l'ouest pour un panorama plus sauvage. Une balade en fin de journée sur la corniche de Filfila suffit pour un coucher de soleil réussi.</p>
 
 <h3 class="p1">Quelle est la meilleure saison pour un coucher de soleil réussi à Filfila ?</h3>
 <p class="p2">La <strong>saison de baignade</strong>, de juin à novembre, offre les ciels les plus dégagés. En août, l'eau reste autour de 26 °C, ce qui permet de prolonger la soirée par une dernière baignade juste avant ou après le coucher du soleil.</p>
@@ -142,5 +142,5 @@ faq:
 <h3 class="p1">Faut-il réserver une table pour dîner en admirant le coucher de soleil ?</h3>
 <p class="p2">En haute saison estivale, les meilleures tables en terrasse avec vue mer se remplissent vite. Réserver quelques heures à l'avance, ou dès le matin pour le soir même, reste la solution la plus sûre.</p>
 
-<h3 class="p1">La plage Larbi Ben M'hidi est-elle accessible en soirée pour observer le coucher de soleil ?</h3>
+<h3 class="p1">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est-elle accessible en soirée pour observer le coucher de soleil ?</h3>
 <p class="p2">Oui, la plage reste accessible librement en soirée. L'ambiance change nettement après le pic de fréquentation de l'après-midi, avec une lumière plus douce et beaucoup moins de monde. Voir la <a href="/fr/contact">page contact et plan d'accès</a> pour organiser le séjour.</p>

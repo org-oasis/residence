@@ -77,7 +77,7 @@ faq:
 
 <h2>Planning the excursion without sacrificing the beach stay in Filfila</h2>
 
-<p>For a traveller staying in Filfila, the challenge is fitting the Béjaïa excursion in without cutting into beach days, the main appeal of a stay in Skikda province. The most practical solution is to schedule this outing mid-stay or toward the end, after already enjoying Larbi Ben M'hidi beach and the immediate surroundings of the residence.</p>
+<p>For a traveller staying in Filfila, the challenge is fitting the Béjaïa excursion in without cutting into beach days, the main appeal of a stay in Skikda province. The most practical solution is to schedule this outing mid-stay or toward the end, after already enjoying Larbi Ben M'hidi beach (Jeanne d'Arc side) and the immediate surroundings of the residence.</p>
 
 <h3>How long a stay to plan in order to include Béjaïa</h3>
 

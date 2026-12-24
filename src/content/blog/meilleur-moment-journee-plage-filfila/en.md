@@ -12,7 +12,7 @@ keywords:
   - skikda swimming hours
   - avoid heat filfila beach
 heroImage: "/assets/COMMON/02.avif"
-heroAlt: "Sunset over Larbi Ben M'hidi beach in Filfila, with its rows of parasols"
+heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What's the best time of day to enjoy the beach in Filfila?"
     a: "The 8am-11am window and the 4pm-7pm window remain the most comfortable: soft light, manageable heat, and fewer crowds. Between noon and 4pm, the sun is at its strongest and prolonged exposure becomes risky, especially for children, which is why many families reserve this time slot for a shaded break."
@@ -46,7 +46,7 @@ faq:
 
 <h3>Fewer people, more space</h3>
 
-<p>The beach is generally less crowded in the morning, making it easier to settle in, watch children, and access the best stretches of sand, particularly along the long Larbi Ben M'hidi beach (formerly Jeanne d'Arc), which stretches for about 7 km.</p>
+<p>The beach is generally less crowded in the morning, making it easier to settle in, watch children, and access the best stretches of sand, particularly along the long Larbi Ben M'hidi beach (Jeanne d'Arc side), which stretches for about 7 km.</p>
 
 <h2>Why avoid the noon-to-4pm window in peak season</h2>
 

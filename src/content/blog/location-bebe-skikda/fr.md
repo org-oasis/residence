@@ -25,7 +25,7 @@ faq:
   - q: "Peut-on laver le linge du bébé sur place ?"
     a: "Oui, il y a une machine à laver dans chaque appartement. Les draps et serviettes fournis à l'arrivée ne sont pas changés pendant le séjour."
   - q: "La plage est-elle proche avec une poussette ?"
-    a: "La plage Larbi Ben M'hidi est à 700 m, soit environ dix minutes à pied. Dans le sable, un porte-bébé est plus pratique qu'une poussette."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ dix minutes à pied. Dans le sable, un porte-bébé est plus pratique qu'une poussette."
 ---
 
 <p>Pour une <strong>location avec un bébé à Skikda</strong>, la Résidence Oasis fournit un appartement équipé, mais aucun matériel pour bébé : ni lit, ni chaise haute, ni baignoire, ni barrière. Il faut tout apporter. Sur place, vous trouvez une cuisine, un réfrigérateur, une machine à laver et la climatisation, à 700 m de la mer.</p>
@@ -76,7 +76,7 @@ faq:
 
 <h2>La plage avec un bébé</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> est à 700 m, soit environ dix minutes à pied. Venez le matin ou en fin d'après-midi, avec de l'ombre, un chapeau et de l'eau. La résidence ne prête ni parasol ni matériel de plage. Restez à portée de bras du bébé, même dans très peu d'eau.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est à 700 m, soit environ dix minutes à pied. Venez le matin ou en fin d'après-midi, avec de l'ombre, un chapeau et de l'eau. La résidence ne prête ni parasol ni matériel de plage. Restez à portée de bras du bébé, même dans très peu d'eau.</p>
 
 <p>D'autres plages demandent la voiture : la page des <a href="/fr/attractions">plages autour de la résidence</a> donne les distances et l'état des routes.</p>
 
@@ -117,4 +117,4 @@ faq:
 <p class="p2">Oui, il y a une <strong>machine à laver</strong> dans chaque appartement. Les draps et serviettes fournis à l'arrivée ne sont pas changés pendant le séjour.</p>
 
 <h3 class="p1">La plage est-elle proche avec une poussette ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi est à <strong>700 m</strong>, soit environ dix minutes à pied. Dans le sable, un porte-bébé est plus pratique qu'une poussette.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, soit environ dix minutes à pied. Dans le sable, un porte-bébé est plus pratique qu'une poussette.</p>

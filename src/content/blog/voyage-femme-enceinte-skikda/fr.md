@@ -99,7 +99,7 @@ faq:
 <h3>Activités généralement compatibles</h3>
 
 <ul>
-  <li>Promenade en bord de mer sur la plage Larbi Ben M'hidi, longue de près de 7 km</li>
+  <li>Promenade en bord de mer sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue de près de 7 km</li>
   <li>Baignade tranquille en été, près d'un poste de secours et à ses heures (en 2023, du 17 juin au 30 septembre, de 9 h à 19 h), sans forcer sur la nage sportive</li>
   <li>Découverte du patrimoine local et des marchés traditionnels de Skikda, à rythme tranquille</li>
   <li>Repas au restaurant ou sur la terrasse du logement, en privilégiant une cuisine bien cuite</li>

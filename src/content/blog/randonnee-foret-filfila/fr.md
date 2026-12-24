@@ -25,7 +25,7 @@ faq:
   - q: "Comment se rendre aux sentiers depuis la Résidence Oasis ?"
     a: "Les abords du massif se rejoignent à pied ou en quelques minutes de route depuis le quartier Jeanne d'Arc, selon le point de départ choisi. La résidence dispose d'un parking gratuit, pratique pour un départ matinal en voiture vers les accès les plus éloignés du massif."
   - q: "Peut-on combiner randonnée et plage le même jour à Filfila ?"
-    a: "Oui, quand l'accès à la forêt est autorisé : une marche en matinée dans le massif, puis un retour à la plage Larbi Ben M'hidi l'après-midi. En été, quand la forêt est interdite d'accès, la marche se fait au bord de l'eau, sur cette plage longue de 7 km."
+    a: "Oui, quand l'accès à la forêt est autorisé : une marche en matinée dans le massif, puis un retour à la plage Larbi Ben M'hidi (côté Jeanne d'Arc) l'après-midi. En été, quand la forêt est interdite d'accès, la marche se fait au bord de l'eau, sur cette plage longue de 7 km."
 ---
 
 <p>Le <strong>massif boisé de Filfila</strong>, qui borde le littoral à quelques minutes de la Résidence Oasis, à 700 m de la mer, offre plusieurs possibilités de randonnée entre sentiers côtiers et pistes plus forestières. C'est une activité complémentaire à la plage, accessible sans long trajet, qui convient aussi bien à une courte marche matinale qu'à une sortie nature plus complète. L'accès à la forêt peut toutefois être interdit en été : en 2026, il l'était du 1er mai à la fin octobre à cause du risque d'incendie.</p>
@@ -143,4 +143,4 @@ faq:
 <p class="p2">Les abords du massif se rejoignent à pied ou en quelques minutes de route depuis le quartier Jeanne d'Arc. La résidence dispose d'un <a href="/fr/blog/parking-residence-filfila">parking gratuit</a> pour un départ matinal en voiture.</p>
 
 <h3 class="p1">Peut-on combiner randonnée et plage le même jour à Filfila ?</h3>
-<p class="p2">Oui, quand l'accès à la forêt est autorisé : une <strong>marche en matinée</strong>, puis la plage l'après-midi. En été, quand la forêt est interdite d'accès, la marche se fait au bord de l'eau, sur la plage Larbi Ben M'hidi, longue de 7 km.</p>
+<p class="p2">Oui, quand l'accès à la forêt est autorisé : une <strong>marche en matinée</strong>, puis la plage l'après-midi. En été, quand la forêt est interdite d'accès, la marche se fait au bord de l'eau, sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km.</p>

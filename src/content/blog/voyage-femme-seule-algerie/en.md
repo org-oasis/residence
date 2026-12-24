@@ -39,7 +39,7 @@ faq:
 
 <h3>At the beach</h3>
 
-<p>See what other women are wearing and choose what makes you comfortable. Near the residence, <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> is public and free. Rusica Park and the Royal Tulip have a private beach with an entrance fee. The page on <a href="/en/attractions">beaches around the residence</a> compares the distances.</p>
+<p>See what other women are wearing and choose what makes you comfortable. Near the residence, <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is public and free. Rusica Park and the Royal Tulip have a private beach with an entrance fee. The page on <a href="/en/attractions">beaches around the residence</a> compares the distances.</p>
 
 <h3>In your suitcase</h3>
 
@@ -87,7 +87,7 @@ faq:
 <h3>Three useful distances</h3>
 
 <ul>
-  <li>Larbi Ben M'hidi beach, 700 m away, on foot</li>
+  <li>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away, on foot</li>
   <li>Rusica Park, 600 m away on foot, with an entrance fee</li>
   <li>The harbour of <a href="/en/blog/plage-stora">Stora</a>, 22 km away, just under 30 minutes by car</li>
 </ul>

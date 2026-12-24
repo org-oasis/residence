@@ -54,7 +54,7 @@ faq:
 
 <p>In Skikda, the <strong>water reaches a comfortable temperature</strong> for most visitors from June to November, peaking around 26 °C in the heart of summer. In 2023 the rescue posts were staffed from 17 June to 30 September, from 9 am to 7 pm. In spring, the sea is still in a warming phase: it has stored little heat since winter and stays cool, even in May on a bright sunny day.</p>
 
-<p>This does not mean the coastline loses all interest: the beaches of Filfila, Stora, the Grande Plage or Larbi Ben M'hidi (formerly Jeanne d'Arc) remain superb to visit, walk along or photograph in spring, simply without the prolonged-swimming component that characterizes summer.</p>
+<p>This does not mean the coastline loses all interest: the beaches of Filfila, Stora, the Grande Plage or Larbi Ben M'hidi (Jeanne d'Arc side) remain superb to visit, walk along or photograph in spring, simply without the prolonged-swimming component that characterizes summer.</p>
 
 <h2>Why choose spring for a stay in Skikda</h2>
 

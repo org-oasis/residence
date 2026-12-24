@@ -97,7 +97,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>F2 No. 3 at Résidence Oasis offers a private jacuzzi and sauna in an equipped apartment, ten minutes on foot from <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>. Its price depends mostly on the month you choose. To see the other formats, look at <a href="/en/apartments">the seven apartments</a> or the <a href="/en/gallery">photo gallery</a>.</p>
+<p>F2 No. 3 at Résidence Oasis offers a private jacuzzi and sauna in an equipped apartment, ten minutes on foot from <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side). Its price depends mostly on the month you choose. To see the other formats, look at <a href="/en/apartments">the seven apartments</a> or the <a href="/en/gallery">photo gallery</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
