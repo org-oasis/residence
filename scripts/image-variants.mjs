@@ -73,7 +73,9 @@ export async function buildImageVariants({ publicDir, coverImages, fingerprints 
     }
 
     if (coverImages.has(path)) {
-      await encode(join(dir, `${name}-square-${THUMB_WIDTH}w.avif`), { width: THUMB_WIDTH, height: THUMB_WIDTH });
+      // The covers have the logo in their top right corner. They are not square,
+      // so a square taken from the opposite corner leaves the logo out.
+      await encode(join(dir, `${name}-square-${THUMB_WIDTH}w.avif`), { width: THUMB_WIDTH, height: THUMB_WIDTH, position: "left bottom" });
     }
     images[path] = [width, height, ...candidates];
   };

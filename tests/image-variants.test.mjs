@@ -31,6 +31,21 @@ test("encodes the smaller widths and the square cover of a new photo", async () 
   expect(statSync(join(publicDir, "assets/room/01-square-288w.avif")).size).toBeGreaterThan(0);
 });
 
+test("takes the square cover away from the top right corner, where the logo is", async () => {
+  const logo = await sharp({ create: { width: 80, height: 80, channels: 3, background: "#ffffff" } }).png().toBuffer();
+  const saveCover = (width, height) => sharp({ create: { width, height, channels: 3, background: "#000000" } })
+    .composite([{ input: logo, left: width - 80, top: 0 }])
+    .avif({ effort: 0 })
+    .toFile(join(publicDir, PHOTO));
+
+  for (const [width, height] of [[400, 300], [300, 400]]) {
+    await saveCover(width, height);
+    await build();
+    const { channels: [red] } = await sharp(join(publicDir, "assets/room/01-square-288w.avif")).stats();
+    expect(red.max).toBeLessThan(40);
+  }
+});
+
 test("reuses saved variants when a fresh checkout makes the photo look newer", async () => {
   const first = await build();
   const later = new Date(Date.now() + 60_000);
