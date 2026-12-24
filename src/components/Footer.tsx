@@ -46,7 +46,7 @@ export default function Footer() {
   const currentYear = useSyncExternalStore(noSubscription, visitorYear, builtYear);
 
   return (
-    <footer className="bg-card text-card-foreground pt-16 pb-8 border-t bbar-room">
+    <footer className="bg-card text-card-foreground pt-[calc(var(--section-gap)-var(--shore-above))] pb-8 border-t bbar-room">
       <div className="container">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-8 mb-12">
           <div className="col-span-2 lg:col-span-1">

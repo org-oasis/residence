@@ -137,7 +137,6 @@
 
 /* ---------- Section grounds ---------- */
 
-.kit-section { padding-block: clamp(4.5rem, 9vw, 7.5rem); }
 .band-tint { background: color-mix(in oklab, var(--color-palm) 5%, hsl(var(--background))); }
 .band-palm { background: var(--color-palm); color: var(--color-shell); }
 .band-palm .h-section { color: var(--color-shell); }
@@ -555,7 +554,7 @@ header[data-on-photo] {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  padding-block: 0.85rem;
+  padding-block: calc(1.6rem - var(--shore-above)) calc(1.6rem + var(--shore-below));
   padding-inline-end: clamp(0.75rem, 2vw, 1.5rem);
   background: var(--color-palm);
   color: var(--color-shell);
@@ -719,7 +718,8 @@ header[data-on-photo] {
    the ticker, a thin strip, the swell is lower and the ticker keeps room at
    its foot, so no wave covers its words. */
 :root {
-  --shore-h: clamp(2.25rem, 5vw, 4rem);
+  --shore-h-lg: clamp(2.25rem, 5vw, 4rem);
+  --shore-h: var(--shore-h-lg);
   --shore-h-sm: clamp(1.5rem, 3vw, 2.5rem);
   --shore-front: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 34C60 24 120 24 180 34S300 44 360 34C420 24 480 24 540 34S660 44 720 34C780 24 840 24 900 34S1020 44 1080 34C1140 24 1200 24 1260 34S1380 44 1440 34V80H0Z'/%3E%3C/svg%3E");
   --shore-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 108' preserveAspectRatio='none'%3E%3Cpath fill='%2338a0a9' fill-opacity='.42' d='M0 30C120 14 240 14 360 30S600 46 720 30C840 14 960 14 1080 30S1320 46 1440 30V108H0Z'/%3E%3Cpath fill='%2361bac1' fill-opacity='.5' d='M0 52C80 40 160 40 240 52S400 64 480 52C560 40 640 40 720 52S880 64 960 52C1040 40 1120 40 1200 52S1360 64 1440 52V108H0Z'/%3E%3C/svg%3E");
@@ -732,50 +732,55 @@ header[data-on-photo] {
   main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer
 ) {
   position: relative;
-}
-:is(
-  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker):not(
-    .band-tint + .band-tint, :is(.band-palm, .close-band, .ticker) + :is(.band-palm, .close-band, .ticker), :first-child
-  ),
-  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker, .phero, .hero, .pdp-hero) + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker),
-  main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer
-)::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  bottom: calc(100% - 1px);
-  left: calc(50% - 50vw);
-  width: 200vw;
-  height: calc(var(--shore-h) * 1.35);
-  pointer-events: none;
-  background: var(--shore-back) 0 100% / 50% 100% repeat-x;
-}
-:is(
-  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker):not(
-    .band-tint + .band-tint, :is(.band-palm, .close-band, .ticker) + :is(.band-palm, .close-band, .ticker), :first-child
-  ),
-  main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker, .phero, .hero, .pdp-hero) + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker),
-  main:has(> section:last-child:is(.band-tint, .band-palm, .close-band)) + footer
-)::after {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  bottom: calc(100% - 1px);
-  left: calc(50% - 50vw);
-  width: 200vw;
-  height: var(--shore-h);
-  pointer-events: none;
-  /* The block's own colour; a plain block takes the page's. */
-  background-color: var(--shore-ground, inherit);
-  -webkit-mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
-  mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+  --shore-above: calc(var(--shore-h) * 0.57);
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    bottom: calc(100% - 1px);
+    left: calc(50% - 50vw);
+    width: 200vw;
+    pointer-events: none;
+  }
+  &::before {
+    height: calc(var(--shore-h) * 1.35);
+    background: var(--shore-back) 0 100% / 50% 100% repeat-x;
+  }
+  &::after {
+    height: var(--shore-h);
+    /* The block's own colour; a plain block takes the page's. */
+    background-color: var(--shore-ground, inherit);
+    -webkit-mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+    mask: var(--shore-front) 0 100% / 50% 100% repeat-x;
+  }
 }
 main > :is(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker, .phero, .hero, .pdp-hero) + :is(section, div):not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker) {
   --shore-ground: hsl(var(--background));
 }
 /* The ticker rises low, and the block after it rises low into its foot. */
 main > :is(.ticker, .ticker + *) { --shore-h: var(--shore-h-sm); }
-main > .ticker:not(:last-child) { padding-bottom: calc(var(--shore-h-sm) * 1.2 + 0.85rem); }
+
+/* ---------- The space between two blocks ----------
+   A wave adds its ground above the block it opens (--shore-above) and hides the
+   foot of the block before it (--shore-below). Every block counts both, so its
+   words have the same space above and below, --section-gap. Two blocks on the
+   same ground have no wave between them and stand closer. */
+:root { --section-gap: clamp(2.75rem, 5vw, 4.25rem); }
+:where(main > *, body footer) { --shore-above: 0px; --shore-below: 0px; }
+main > :has(+ :where(section, div)) { --shore-below: calc(var(--section-gap) * -0.35); }
+:is(
+  main > :has(+ :where(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters):where(:not(
+    .band-tint + .band-tint, :is(.band-palm, .close-band, .ticker) + :is(.band-palm, .close-band, .ticker)
+  ))),
+  main > :where(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters):has(+ :where(section, div):where(:not(.band-tint, .band-palm, .close-band, .reviews, .statement, .chapters, .ticker))),
+  main > section:last-child:where(.band-tint, .band-palm, .close-band)
+) { --shore-below: var(--shore-h-lg); }
+main > :is(.ticker:not(:last-child), :has(+ .ticker)) { --shore-below: var(--shore-h-sm); }
+
+:is(.kit-section, .home-section, .chapters, .tips-band > .container) {
+  padding-block: calc(var(--section-gap) - var(--shore-above)) calc(var(--section-gap) + var(--shore-below));
+}
 
 @media (prefers-reduced-motion: no-preference) {
   :is(main > section, main > div, main > aside, body footer)::before { animation: shore-roll 46s linear infinite reverse; animation-play-state: paused; }

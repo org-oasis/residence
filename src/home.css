@@ -11,8 +11,6 @@
 
 /* ---------- Shared ---------- */
 
-.home-section { padding-block: clamp(5rem, 10vw, 8.5rem); }
-.home .home-section { padding-block: clamp(3.5rem, 7.5vw, 6.25rem); }
 
 .h-section {
   font-family: var(--font-display);
@@ -161,7 +159,8 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
   display: grid;
   gap: .8rem clamp(2rem, 6vw, 6rem);
   align-items: center;
-  padding-block: clamp(2.5rem, 5vw, 4.25rem);
+  --words-gap: clamp(1.75rem, 3.5vw, 3rem);
+  padding-block: calc(var(--words-gap) - var(--shore-above)) calc(var(--words-gap) + var(--shore-below));
 }
 .statement__title {
   font-family: var(--font-display);
@@ -278,7 +277,6 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
 /* ---------- Photo chapters ---------- */
 
 .chapters {
-  padding-block: clamp(3rem, 7.5vw, 6rem);
   background: color-mix(in oklab, var(--color-palm) 63%, black);
   color: var(--color-shell);
 }

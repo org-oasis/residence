@@ -90,7 +90,7 @@ export default function Gallery() {
         />
 
         {/* Filters */}
-        <section className="pt-14 pb-20">
+        <section className="kit-section">
           <div className="container">
             <div className="flex flex-wrap justify-center gap-2 mb-8">
               {CATEGORIES.map((category) => (
