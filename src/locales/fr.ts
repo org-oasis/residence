@@ -10,11 +10,11 @@ export const fr = {
   seo: {
     home: {
       title: "Location appartement Skikda, plage à 700 m | Résidence Oasis",
-      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, à 700 m de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
+      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, 700 m de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
     },
     apartments: {
       title: "Appartements à louer à Skikda : studio, F2, F3 | Résidence Oasis",
-      description: `Sept appartements meublés à louer à la nuit à Filfila, Skikda, à 700 m de la plage : studio, F2, F2 avec jacuzzi, F3 avec terrasse. Dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA hors saison.`
+      description: `Appartements à louer à la nuit à Filfila, Skikda, à 700 m de la plage : studio, F2, F2 avec jacuzzi, F3 avec terrasse. Dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA hors saison.`
     },
     gallery: {
       title: "Galerie photos des appartements | Résidence Oasis",
@@ -30,7 +30,7 @@ export const fr = {
     },
     attractions: {
       title: "Plages et attractions autour de Filfila | Résidence Oasis",
-      description: "Plage Jeanne d’Arc à 700 m à pied, Rusica Park et son parc aquatique, Marina d’Or et l’hôtel Royal Tulip, 12 autres plages privées et sauvages près de Filfila."
+      description: "Plage Jeanne d’Arc à 700 m à pied, Rusica Park et son parc aquatique, Marina d’Or et le Royal Tulip, 12 autres plages privées ou sauvages."
     },
     reglement: {
       title: "Règlement intérieur | Résidence Oasis Skikda",

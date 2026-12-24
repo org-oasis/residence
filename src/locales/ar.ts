@@ -10,7 +10,7 @@ export const ar = {
   seo: {
     home: {
       title: "كراء شقق في فلفلة، سكيكدة، على بعد 700 م من البحر | إقامة الواحة",
-      description: `إقامة الواحة: استوديو، F2 بجاكوزي أو F3 بتراس في فلفلة، سكيكدة، على بعد 700 م من الشاطئ. ألياف، مكيف، موقف سيارات. ابتداءً من ${PRICE_DZD_MIN.toLocaleString("fr-FR")} دج لليلة خارج الموسم.`
+      description: `إقامة الواحة: استوديو، F2 بجاكوزي أو F3 بتراس في فلفلة، سكيكدة، 700 م من الشاطئ. ألياف، مكيف، موقف سيارات. ابتداءً من ${PRICE_DZD_MIN.toLocaleString("fr-FR")} دج لليلة خارج الموسم.`
     },
     apartments: {
       title: "شقق للكراء في سكيكدة: استوديو، F2 وF3 | إقامة الواحة",
@@ -47,7 +47,7 @@ export const ar = {
     },
     blogArticleSuffix: "| مدونة إقامة الواحة",
     brandSuffix: "| إقامة الواحة",
-    apartmentMeta: "{label} · {name}، للكراء في فلفلة، سكيكدة: حتى {guests} أشخاص، {size} م²، {floor}، على بعد 700 م من الشاطئ. ابتداءً من {price} خارج الموسم.",
+    apartmentMeta: "{label} · {name}، للكراء في فلفلة، سكيكدة: حتى {guests} أشخاص، {size} م²، {floor}، 700 م من الشاطئ. ابتداءً من {price} خارج الموسم.",
     /** Search titles by kind of apartment: the words people type, then what tells it apart. */
     apartmentTitles: {
       studio: "استوديو للكراء في سكيكدة، {guests} أشخاص (رقم {id})",

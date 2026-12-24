@@ -6,6 +6,11 @@ import { LOCALES, dictFor } from "../src/lib/i18n.ts";
 import { articleTitle, fitTitle, TITLE_BUDGET } from "../src/lib/seo.ts";
 import { meta as apartmentMeta } from "../src/pages/ApartmentDetail.tsx";
 
+/** Longer Latin descriptions than this pass 920 px, where Google cuts them. */
+const PAGE_DESCRIPTION_MAX = 148;
+/** Blog articles keep the wider limit of WRITING.md. */
+const ARTICLE_DESCRIPTION_MAX = 160;
+
 type Descriptor = { title?: string; name?: string; content?: string };
 
 function read(descriptors: unknown) {
@@ -41,7 +46,7 @@ describe("fitTitle", () => {
       const { seo } = dictFor(lang);
       const { home, apartments, gallery, contact, attractions, reglement, about, blog } = seo;
       return [home, apartments, gallery, contact, attractions, reglement, about, blog, ...Object.values(seo.legal)].map(
-        ({ title, description }) => ({ id: `${lang}: ${title}`, title, description }),
+        ({ title, description }) => ({ id: `${lang}: ${title}`, title, description, longest: PAGE_DESCRIPTION_MAX }),
       );
     });
     const articles = BLOG_ARTICLES.map((article) => {
@@ -50,13 +55,18 @@ describe("fitTitle", () => {
         id: `${article.lang}/${article.slug}`,
         title: articleTitle(article.title, [seo.blogArticleSuffix, seo.brandSuffix]),
         description: article.description,
+        longest: ARTICLE_DESCRIPTION_MAX,
       };
     });
     const all = [...pages, ...articles];
     expect(all.filter(({ title }) => title.length > TITLE_BUDGET).map(({ id, title }) => `${id} (${title.length})`)).toEqual([]);
     expect(
-      all.filter(({ description }) => description.length < 70 || description.length > 160).map(({ id, description }) => `${id} (${description.length})`),
+      all.filter(({ description, longest }) => description.length < 70 || description.length > longest).map(({ id, description }) => `${id} (${description.length})`),
     ).toEqual([]);
+  });
+
+  test("the home page title leaves room for the wide letters of Latin text", () => {
+    for (const lang of ["fr", "en"] as const) expect(dictFor(lang).seo.home.title.length).toBeLessThanOrEqual(60);
   });
 
   test("a year tail gives way before the question does", () => {
@@ -77,7 +87,7 @@ describe("apartment snippets", () => {
         const { title, description } = read(apartmentMeta({ params: { lang, slug: apartment.slug } } as never));
         expect(description).not.toContain("{");
         expect(description.length).toBeGreaterThanOrEqual(70);
-        expect(description.length).toBeLessThanOrEqual(160);
+        expect(description.length).toBeLessThanOrEqual(PAGE_DESCRIPTION_MAX);
         expect(title.length).toBeLessThanOrEqual(TITLE_BUDGET);
         expect(title).toMatch(/Skikda|سكيكدة/u);
         expect(title).toContain(dictFor(lang).seo.brandSuffix);

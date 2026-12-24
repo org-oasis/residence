@@ -9,12 +9,12 @@ export const en = {
   beaches: beachesEn,
   seo: {
     home: {
-      title: "Skikda apartments to rent, 700 m from the beach | Résidence Oasis",
-      description: `Résidence Oasis: studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 700 m from the beach. Fibre Wi-Fi, AC, parking. From €${PRICE_EUR_MIN} a night off season.`
+      title: "Skikda apartments to rent near the beach | Résidence Oasis",
+      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 700 m from the beach. Fibre Wi-Fi, AC, parking. From €${PRICE_EUR_MIN} a night off season.`
     },
     apartments: {
       title: "Apartments to rent in Skikda: studio, F2, F3 | Résidence Oasis",
-      description: `Seven furnished apartments to rent by the night in Filfila, Skikda, 700 m from the beach: studio, F2, F2 with jacuzzi, F3 with terrace. From €${PRICE_EUR_MIN} off season.`
+      description: `Seven apartments to rent by the night in Filfila, Skikda, 700 m from the beach: studio, F2, F2 with jacuzzi, F3 with terrace. From €${PRICE_EUR_MIN} off season.`
     },
     gallery: {
       title: "Residence and Apartment Photo Gallery | Résidence Oasis",
@@ -30,7 +30,7 @@ export const en = {
     },
     attractions: {
       title: "Beaches and attractions near Filfila | Résidence Oasis",
-      description: "Jeanne d’Arc beach a 700 m walk away, Rusica Park and its water park, Marina d’Or and the Royal Tulip hotel, and 12 more private and wild beaches near Filfila."
+      description: "Jeanne d’Arc beach 700 m away on foot, Rusica Park and its water park, Marina d’Or and the Royal Tulip, and 12 more private or wild beaches."
     },
     reglement: {
       title: "House Rules | Résidence Oasis Skikda",
@@ -47,7 +47,7 @@ export const en = {
     },
     blogArticleSuffix: "| Résidence Oasis Blog",
     brandSuffix: "| Résidence Oasis",
-    apartmentMeta: "{label} · {name}, to rent by the night in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, 700 m from the beach. From {price} off season.",
+    apartmentMeta: "{label} · {name}, by the night in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, beach 700 m away. From {price} off season.",
     /** Search titles by kind of apartment: the words people type, then what tells it apart. */
     apartmentTitles: {
       studio: "Studio to rent in Skikda, sleeps {guests} (N°{id})",
