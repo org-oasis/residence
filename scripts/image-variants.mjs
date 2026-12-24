@@ -1,12 +1,15 @@
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import { readFile, readdir, stat } from "node:fs/promises";
+import { availableParallelism } from "node:os";
 import { join, parse, relative, resolve, sep } from "node:path";
 import sharp from "sharp";
 
 const VARIANT_WIDTHS = [480, 768, 1280];
 const THUMB_WIDTH = 288;
 const ENCODING = { quality: 60, effort: 6 };
+/** One encode fills one core; half of them leaves the computer usable. */
+const PHOTOS_AT_ONCE = Math.max(1, Math.floor(availableParallelism() / 2));
 const SKIP_DIRS = new Set(["WIP"]);
 const VARIANT_RE = /-\d+w\.avif$/;
 
@@ -38,7 +41,7 @@ export async function buildImageVariants({ publicDir, coverImages, fingerprints 
   let generated = 0;
   let skipped = 0;
 
-  for await (const src of walkAvif(resolve(publicDir, "assets"))) {
+  const encodePhoto = async (src) => {
     const { dir, name } = parse(src);
     const path = `/${relative(publicDir, src).split(sep).join("/")}`;
     const photo = await readFile(src);
@@ -73,7 +76,12 @@ export async function buildImageVariants({ publicDir, coverImages, fingerprints 
       await encode(join(dir, `${name}-square-${THUMB_WIDTH}w.avif`), { width: THUMB_WIDTH, height: THUMB_WIDTH });
     }
     images[path] = [width, height, ...candidates];
-  }
+  };
+
+  const queue = await Array.fromAsync(walkAvif(resolve(publicDir, "assets")));
+  await Promise.all(Array.from({ length: PHOTOS_AT_ONCE }, async () => {
+    while (queue.length > 0) await encodePhoto(queue.shift());
+  }));
 
   return { images, fingerprints: current, generated, skipped };
 }
