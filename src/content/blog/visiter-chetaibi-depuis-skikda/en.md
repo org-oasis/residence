@@ -12,7 +12,7 @@ faq:
   - q: "Can you swim in Chetaïbi?"
     a: "Only where it is authorised this year. The wali of Annaba sets the list every summer. Away from a rescue post, do not swim alone or in a rough sea. Emergency: 14 or 1021."
   - q: "Is Chetaïbi suitable for a family outing with young children?"
-    a: "It is possible, with about 1 hour of driving each way. For a shorter outing, Stora is 22 km away and Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m from the residence."
+    a: "It is possible, with about 1 hour of driving each way. For a shorter outing, Stora is 22 km away and Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m from the residence."
 ---
 
 <p>To visit <strong>Chetaïbi from Skikda</strong>, start from Filfila, east of the town: Résidence Oasis is 53 km from Chetaïbi, about 1 hour by car. Chetaïbi is a fishing port in the wilaya of Annaba, with several beaches. Check on the spot whether swimming is authorised and supervised before you go into the water.</p>
@@ -89,7 +89,7 @@ faq:
 
 <h2>Where to stay</h2>
 
-<p>Résidence Oasis is in Filfila, 700 m from the sea. You head east on the day of the trip and walk to the beach on the other days. The <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people. The table gives the lowest rate of the year, from October to May, and the July and August rate. June and September are in between: see the <a href="/en/blog/difference-prix-saison-residence-oasis">prices by season</a>.</p>
+<p>Résidence Oasis is in Filfila, 600 m from the sea. You head east on the day of the trip and walk to the beach on the other days. The <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people. The table gives the lowest rate of the year, from October to May, and the July and August rate. June and September are in between: see the <a href="/en/blog/difference-prix-saison-residence-oasis">prices by season</a>.</p>
 
 {{PRICING_TABLE}}
 
@@ -118,4 +118,4 @@ faq:
 <p class="p2">Only where it is authorised this year. The <strong>wali of Annaba</strong> sets the list every summer. Away from a rescue post, do not swim alone or in a rough sea. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">Is Chetaïbi suitable for a family outing with young children?</h3>
-<p class="p2">It is possible, with about 1 hour of driving each way. For a shorter outing, <a href="/en/blog/plage-stora">Stora</a> is 22 km away and Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> from the residence.</p>
+<p class="p2">It is possible, with about 1 hour of driving each way. For a shorter outing, <a href="/en/blog/plage-stora">Stora</a> is 22 km away and Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>600 m</strong> from the residence.</p>

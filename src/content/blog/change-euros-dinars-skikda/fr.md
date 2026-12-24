@@ -95,7 +95,7 @@ faq:
 
 <h2>Où loger à Filfila</h2>
 
-<p>La Résidence Oasis est dans le quartier Jeanne d'Arc, à 700 m de la mer. Ses <a href="/fr/apartments">sept appartements</a> accueillent de 3 à 8 personnes. L'article sur <a href="/fr/blog/comment-reserver-appartement-skikda-a-distance">comment réserver un appartement à Skikda à distance</a> décrit les étapes.</p>
+<p>La Résidence Oasis est dans le quartier Jeanne d'Arc, à 600 m de la mer. Ses <a href="/fr/apartments">sept appartements</a> accueillent de 3 à 8 personnes. L'article sur <a href="/fr/blog/comment-reserver-appartement-skikda-a-distance">comment réserver un appartement à Skikda à distance</a> décrit les étapes.</p>
 
 <h2>Conclusion</h2>
 

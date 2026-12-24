@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Toboggans et bassins du parc aquatique de Rusica Park à Filfila, collines en arrière-plan"
 faq:
   - q: "La Résidence Oasis peut-elle accueillir un grand groupe de plus de 8 personnes ?"
-    a: "Oui, en réservant plusieurs logements simultanément. La résidence compte 7 appartements indépendants (un studio, cinq F2 dont un avec jacuzzi, et un F3 avec terrasse), chacun réservable séparément. Un seul logement plafonne à 8 personnes (le F3), mais combiner plusieurs unités permet de loger un groupe bien plus large tout en gardant tout le monde sur le même site, à 700 m de la mer."
+    a: "Oui, en réservant plusieurs logements simultanément. La résidence compte 7 appartements indépendants (un studio, cinq F2 dont un avec jacuzzi, et un F3 avec terrasse), chacun réservable séparément. Un seul logement plafonne à 8 personnes (le F3), mais combiner plusieurs unités permet de loger un groupe bien plus large tout en gardant tout le monde sur le même site, à 600 m de la mer."
   - q: "Combien de personnes peut-on loger au total en réservant toute la résidence ?"
     a: "En cumulant la capacité de base des 7 logements (3 + 4 + 4 + 4 + 4 + 4 + 8), la résidence peut accueillir jusqu'à 31 personnes en capacité standard. Avec la possibilité d'ajouter jusqu'à {{EXTRA_PERSON_MAX}} personnes supplémentaires par appartement moyennant supplément, le total maximal grimpe jusqu'à environ 45 personnes réparties sur les 7 logements."
   - q: "Comment réserver plusieurs appartements en même temps ?"
@@ -34,7 +34,7 @@ faq:
 
 <h2>Une résidence pensée pour accueillir un grand groupe</h2>
 
-<p>La <strong>Résidence Oasis</strong>, à Filfila, à 700 m de la mer, réunit 7 logements meublés sur un même site : un studio, cinq appartements F2 (dont un avec jacuzzi privatif), et un F3 avec terrasse privative. Chaque logement se réserve indépendamment, ce qui permet de composer une combinaison sur mesure selon le nombre de participants et la manière dont le groupe souhaite se répartir.</p>
+<p>La <strong>Résidence Oasis</strong>, à Filfila, à 600 m de la mer, réunit 7 logements meublés sur un même site : un studio, cinq appartements F2 (dont un avec jacuzzi privatif), et un F3 avec terrasse privative. Chaque logement se réserve indépendamment, ce qui permet de composer une combinaison sur mesure selon le nombre de participants et la manière dont le groupe souhaite se répartir.</p>
 
 <h3>Sept logements indépendants sous un même toit</h3>
 
@@ -118,7 +118,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">La Résidence Oasis peut-elle accueillir un grand groupe de plus de 8 personnes ?</h3>
-<p class="p2">Oui, en réservant <strong>plusieurs logements simultanément</strong>. La résidence compte 7 appartements indépendants, chacun réservable séparément, ce qui permet de loger un groupe bien plus large qu'un seul appartement tout en restant sur le même site, à 700 m de la mer.</p>
+<p class="p2">Oui, en réservant <strong>plusieurs logements simultanément</strong>. La résidence compte 7 appartements indépendants, chacun réservable séparément, ce qui permet de loger un groupe bien plus large qu'un seul appartement tout en restant sur le même site, à 600 m de la mer.</p>
 
 <h3 class="p1">Combien de personnes peut-on loger au total en réservant toute la résidence ?</h3>
 <p class="p2">En cumulant la capacité de base des 7 logements (3 + 4 + 4 + 4 + 4 + 4 + 8), la résidence accueille jusqu'à <strong>31 personnes en capacité standard</strong>, et jusqu'à environ <strong>45 personnes</strong> avec les suppléments de {{EXTRA_PERSON_MAX}} personnes par appartement.</p>

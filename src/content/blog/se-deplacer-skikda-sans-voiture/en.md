@@ -19,7 +19,7 @@ faq:
   - q: "How do you travel between Filfila and central Skikda without a car?"
     a: "Taxi remains the most direct option for connecting Filfila to the city centre, about 20 km and 25 minutes away. For a bus or a shared taxi, ask on the spot for the line and the time. Agreeing on the price or checking schedules ahead makes the trip easier, especially in high season."
   - q: "Can you reach the Filfila beaches on foot from the residence?"
-    a: "Yes. Résidence Oasis is 700 m from the sea, a distance easily covered on foot in a few minutes. This is one of the Jeanne d'Arc district's great advantages for travellers who prefer to limit motorised trips during their stay."
+    a: "Yes. Résidence Oasis is 600 m from the sea, a distance easily covered on foot in a few minutes. This is one of the Jeanne d'Arc district's great advantages for travellers who prefer to limit motorised trips during their stay."
   - q: "How do you organise an excursion in the wilaya without a personal car?"
     a: "A taxi negotiated for the day or a private transfer coordinated in advance make it possible to organise an excursion to Stora, Collo, or other sites in the wilaya without owning a vehicle. Letting the residence know via WhatsApp helps steer you towards a suitable solution for the planned programme."
   - q: "Is parking an issue if you choose not to rent a car?"
@@ -58,7 +58,7 @@ faq:
 
 <h2>Getting around Filfila on foot</h2>
 
-<p>The great advantage of the <strong>Jeanne d'Arc district in Filfila</strong> for a traveller without a car lies in its immediate proximity to the sea. Résidence Oasis is 700 m from the sea, a distance easily covered on foot in a few minutes, with no need for motorised transport for most of the daily beach trips.</p>
+<p>The great advantage of the <strong>Jeanne d'Arc district in Filfila</strong> for a traveller without a car lies in its immediate proximity to the sea. Résidence Oasis is 600 m from the sea, a distance easily covered on foot in a few minutes, with no need for motorised transport for most of the daily beach trips.</p>
 
 <h3>What remains accessible on foot</h3>
 
@@ -125,7 +125,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Getting around <strong>Skikda without a car</strong> remains entirely achievable for a stay centred on Filfila, with Résidence Oasis just 700 m from the sea and nearby beaches reachable on foot in a few minutes. Taxi and urban transport cover the needs towards the city centre and slightly further sites, while a transfer coordinated in advance simplifies organising an excursion across the wilaya. A car remains an asset for exploring the region more widely, but never a prerequisite for enjoying the stay. For any question about organising your trips, the residence's <a href="/en/contact">contact page and directions</a> remain available, and <a href="/en/blog">more tips on the blog</a> cover other practical aspects of a stay in Skikda. To picture the stay, <a href="/en/apartments">available studios and F2/F3 units</a> give a full overview of the offering.</p>
+<p>Getting around <strong>Skikda without a car</strong> remains entirely achievable for a stay centred on Filfila, with Résidence Oasis just 600 m from the sea and nearby beaches reachable on foot in a few minutes. Taxi and urban transport cover the needs towards the city centre and slightly further sites, while a transfer coordinated in advance simplifies organising an excursion across the wilaya. A car remains an asset for exploring the region more widely, but never a prerequisite for enjoying the stay. For any question about organising your trips, the residence's <a href="/en/contact">contact page and directions</a> remain available, and <a href="/en/blog">more tips on the blog</a> cover other practical aspects of a stay in Skikda. To picture the stay, <a href="/en/apartments">available studios and F2/F3 units</a> give a full overview of the offering.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -136,7 +136,7 @@ faq:
 <p class="p2"><strong>Taxi</strong> remains the most direct option for connecting Filfila to the city centre, about 20 km and 25 minutes away. For a bus or a shared taxi, ask on the spot for the line and the time. Agreeing on the price or checking schedules ahead makes the trip easier.</p>
 
 <h3 class="p1">Can you reach the Filfila beaches on foot from the residence?</h3>
-<p class="p2">Yes. <strong>Résidence Oasis is 700 m from the sea</strong>, a distance easily covered on foot in a few minutes. This is one of the Jeanne d'Arc district's great advantages for travellers who prefer to limit motorised trips.</p>
+<p class="p2">Yes. <strong>Résidence Oasis is 600 m from the sea</strong>, a distance easily covered on foot in a few minutes. This is one of the Jeanne d'Arc district's great advantages for travellers who prefer to limit motorised trips.</p>
 
 <h3 class="p1">How do you organise an excursion in the wilaya without a personal car?</h3>
 <p class="p2">A <strong>taxi negotiated for the day</strong> or a private transfer coordinated in advance make it possible to organise an excursion to Stora, Collo, or other sites in the wilaya. Letting the residence know via the <a href="/en/contact">contact page and directions</a> helps steer you towards a suitable solution.</p>

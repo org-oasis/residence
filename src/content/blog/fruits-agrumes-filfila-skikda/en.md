@@ -45,7 +45,7 @@ faq:
 
 <h3>The convenience shops of the Jeanne d'Arc district</h3>
 
-<p>For a quick top-up or small quantities, the convenience shops of the Jeanne d'Arc district in Filfila are more than enough, just a few minutes' walk from the residence, 700 m from the sea.</p>
+<p>For a quick top-up or small quantities, the convenience shops of the Jeanne d'Arc district in Filfila are more than enough, just a few minutes' walk from the residence, 600 m from the sea.</p>
 
 <h3>Skikda city centre's traditional market</h3>
 

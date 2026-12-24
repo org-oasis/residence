@@ -23,7 +23,7 @@ faq:
   - q: "Quelle quinzaine choisir pour payer moins cher ?"
     a: "D'octobre à mai, le tarif est le plus bas. Pour se baigner, le début d'octobre convient, mais aucun poste de secours n'est ouvert : jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021."
   - q: "Faut-il louer une voiture pour deux semaines ?"
-    a: "Cela dépend du programme. La plage est à 700 m à pied. Pour plusieurs excursions lointaines (Constantine, Annaba, Collo), comparez un prix de location pour 14 jours avec le total des taxis."
+    a: "Cela dépend du programme. La plage est à 600 m à pied. Pour plusieurs excursions lointaines (Constantine, Annaba, Collo), comparez un prix de location pour 14 jours avec le total des taxis."
   - q: "Quelle avance verser pour deux semaines ?"
     a: "Une seule nuit, par virement CCP, comme pour un séjour plus court. Le reste se règle à l'arrivée, en dinars ou en euros, sans caution."
 ---
@@ -89,7 +89,7 @@ faq:
     <tr><th>Sortie</th><th>Distance</th><th>Durée</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>Environ 10 minutes à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m</td><td>Environ 10 minutes à pied</td></tr>
     <tr><td>Centre de Skikda</td><td>20 km</td><td>25 minutes</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>Un peu moins de 30 minutes</td></tr>
     <tr><td>Constantine</td><td>90 km</td><td>1 h 20</td></tr>
@@ -130,7 +130,7 @@ faq:
 <p class="p2">D'octobre à mai, le tarif est le plus bas. Pour se baigner, <strong>le début d'octobre</strong> convient, mais aucun poste de secours n'est ouvert : jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h3 class="p1">Faut-il louer une voiture pour deux semaines ?</h3>
-<p class="p2">Cela dépend du programme. La plage est à <strong>700 m à pied</strong>. Pour plusieurs excursions lointaines (Constantine, Annaba, Collo), comparez un prix de location pour 14 jours avec le total des taxis.</p>
+<p class="p2">Cela dépend du programme. La plage est à <strong>600 m à pied</strong>. Pour plusieurs excursions lointaines (Constantine, Annaba, Collo), comparez un prix de location pour 14 jours avec le total des taxis.</p>
 
 <h3 class="p1">Quelle avance verser pour deux semaines ?</h3>
 <p class="p2"><strong>Une seule nuit, par virement CCP</strong>, comme pour un séjour plus court. Le reste se règle à l'arrivée, en dinars ou en euros, sans caution.</p>

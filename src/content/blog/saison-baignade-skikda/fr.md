@@ -104,7 +104,7 @@ faq:
 
 <h2>Où loger pour profiter pleinement de la saison de baignade</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, ce qui permet de profiter de la saison de baignade au maximum sans dépendre d'un long trajet quotidien. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec une proximité qui simplifie particulièrement les journées à rallonge en juillet-août.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, ce qui permet de profiter de la saison de baignade au maximum sans dépendre d'un long trajet quotidien. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec une proximité qui simplifie particulièrement les journées à rallonge en juillet-août.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -122,7 +122,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>saison de baignade à Skikda</strong> s'étend sur six mois, de juin à novembre, avec un pic de température autour de 26 °C en août et une affluence qui varie fortement selon la période choisie. Juillet-août conviennent à ceux qui recherchent la chaleur maximale, tandis que juin et septembre offrent un compromis remarquable entre mer agréable et tranquillité sur le sable. Loger à Filfila, à 700 m de la mer, permet de rejoindre la plage à pied, en gardant à l'esprit que les postes de secours ferment fin septembre. Pour visualiser le cadre du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque plage et chaque période plus en profondeur.</p>
+<p>La <strong>saison de baignade à Skikda</strong> s'étend sur six mois, de juin à novembre, avec un pic de température autour de 26 °C en août et une affluence qui varie fortement selon la période choisie. Juillet-août conviennent à ceux qui recherchent la chaleur maximale, tandis que juin et septembre offrent un compromis remarquable entre mer agréable et tranquillité sur le sable. Loger à Filfila, à 600 m de la mer, permet de rejoindre la plage à pied, en gardant à l'esprit que les postes de secours ferment fin septembre. Pour visualiser le cadre du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque plage et chaque période plus en profondeur.</p>
 
 <p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 

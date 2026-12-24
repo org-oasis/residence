@@ -17,7 +17,7 @@ faq:
     a: "No, there is no security deposit. One night is paid in advance by CCP transfer to book, and the balance is paid on arrival, in dinars or euros."
 ---
 
-<p>Yes, there is an <strong>apartment with a jacuzzi in Skikda</strong>: F2 No. 3 at Résidence Oasis in Filfila, 700 m from the beach. It measures 44 m², is on the first floor (one level up) and sleeps 4 guests. The jacuzzi and the sauna are inside the apartment, so only the people staying there use them.</p>
+<p>Yes, there is an <strong>apartment with a jacuzzi in Skikda</strong>: F2 No. 3 at Résidence Oasis in Filfila, 600 m from the beach. It measures 44 m², is on the first floor (one level up) and sleeps 4 guests. The jacuzzi and the sauna are inside the apartment, so only the people staying there use them.</p>
 
 <p>This article says what the apartment contains, what it costs by period and what to ask before booking, here or elsewhere, when a listing mentions a jacuzzi.</p>
 

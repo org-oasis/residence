@@ -57,7 +57,7 @@ faq:
 <h2>Ce qui est pareil en juin et en septembre</h2>
 
 <ul>
-  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est gratuite, à 700 m à pied de la résidence</li>
+  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est gratuite, à 600 m à pied de la résidence</li>
   <li>En 2026, les forêts étaient fermées au public du 1er mai à la fin d'octobre à cause des incendies : pas de promenade, de pique-nique ni de barbecue en forêt</li>
   <li>Les jet-skis, bateaux, paddles et kayaks se louent sur les plages de Filfila. Les dates d'ouverture et les prix se vérifient sur place</li>
   <li>Le parc aquatique du <a href="/fr/blog/rusica-park-filfila">Rusica Park</a> est à 600 m à pied. Demandez-lui ses jours d'ouverture avant de le promettre aux enfants</li>

@@ -25,7 +25,7 @@ faq:
   - q: "Le massif de Filfila convient-il au VTT ?"
     a: "Oui, hors saison des incendies. Ses pistes forestières offrent un profil plus accidenté que la route côtière, adapté à un VTT plutôt qu'à un vélo de route. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts."
   - q: "Peut-on combiner vélo et plage dans la même journée à Filfila ?"
-    a: "Facilement. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi une fois la chaleur installée. C'est une organisation courante pour les voyageurs actifs qui séjournent à Filfila plusieurs jours."
+    a: "Facilement. La Résidence Oasis se situe à 600 m de la mer, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi une fois la chaleur installée. C'est une organisation courante pour les voyageurs actifs qui séjournent à Filfila plusieurs jours."
 ---
 
 <p>Faire du <strong>vélo autour de Filfila et Stora</strong> est possible et agréable pour un cycliste à l'aise sur une route côtière vallonnée. Le trajet qui relie Filfila au port de Stora se parcourt en environ 30 minutes en voiture, ce qui donne une idée du profil d'une sortie à vélo sur cet axe. Le massif boisé voisin ajoute des pistes plus techniques pour qui préfère le VTT à la route.</p>
@@ -121,7 +121,7 @@ faq:
 
 <h2>Où loger pour profiter du vélo à Filfila</h2>
 
-<p>Séjourner dans le quartier Jeanne d'Arc à Filfila place le cycliste au point de départ idéal pour rejoindre à la fois la route côtière vers Stora et les pistes du massif boisé. La Résidence Oasis, à 700 m de la mer, propose <a href="/fr/apartments">studios et F2/F3 disponibles</a> adaptés à un séjour actif, avec un stationnement gratuit en face de la résidence. Pour visualiser les logements avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> présente chaque format en détail.</p>
+<p>Séjourner dans le quartier Jeanne d'Arc à Filfila place le cycliste au point de départ idéal pour rejoindre à la fois la route côtière vers Stora et les pistes du massif boisé. La Résidence Oasis, à 600 m de la mer, propose <a href="/fr/apartments">studios et F2/F3 disponibles</a> adaptés à un séjour actif, avec un stationnement gratuit en face de la résidence. Pour visualiser les logements avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> présente chaque format en détail.</p>
 
 <h3>Réservation et tarifs</h3>
 
@@ -149,4 +149,4 @@ faq:
 <p class="p2">Oui, hors saison des incendies : en 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre. Le profil y est plus accidenté que sur la route côtière, adapté à un <strong>VTT</strong> plutôt qu'à un vélo de route. Voir la <a href="/fr/blog/randonnee-foret-filfila">randonnée dans le massif de Filfila</a> pour le détail des sentiers.</p>
 
 <h3 class="p1">Peut-on combiner vélo et plage dans la même journée à Filfila ?</h3>
-<p class="p2">Facilement. La Résidence Oasis se situe à <strong>700 m de la mer</strong>, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi. Voir les <a href="/fr/apartments">studios et F2/F3 disponibles</a> pour organiser le séjour.</p>
+<p class="p2">Facilement. La Résidence Oasis se situe à <strong>600 m de la mer</strong>, ce qui permet de partir à vélo tôt le matin puis de profiter de la plage l'après-midi. Voir les <a href="/fr/apartments">studios et F2/F3 disponibles</a> pour organiser le séjour.</p>

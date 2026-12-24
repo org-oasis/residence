@@ -28,10 +28,10 @@ describe("beach data", () => {
     expect(beachesBy("wild", "west")).toHaveLength(3);
   });
 
-  test("counts the beaches a walk away on foot, the owner's 600 m and 700 m first", () => {
+  test("counts the beaches a walk away on foot, the owner's two at 600 m first", () => {
     const byId = Object.fromEntries(BEACHES.map((b) => [b.id, b]));
     expect(byId["rusica-park"]).toMatchObject({ km: 0.6, travel: "foot" });
-    expect(byId["jeanne-darc"]).toMatchObject({ km: 0.7, travel: "foot" });
+    expect(byId["jeanne-darc"]).toMatchObject({ km: 0.6, travel: "foot" });
     expect(byId["royal-tulip"]).toMatchObject({ km: 1, travel: "foot" });
     for (const beach of BEACHES) expect(beach.travel === "foot").toBe(beach.km <= 1);
   });
@@ -95,7 +95,7 @@ describe("beach copy", () => {
     expect(formatKm("en", 1.4, dictFor("en").beaches)).toBe("1.4\u00a0km");
     expect(formatKm("ar", 59, dictFor("ar").beaches)).toBe("59\u00a0كم");
     expect(formatKm("fr", 0.6, dictFor("fr").beaches)).toBe("600\u00a0m");
-    expect(formatKm("ar", 0.7, dictFor("ar").beaches)).toBe("700\u00a0م");
+    expect(formatKm("ar", 0.6, dictFor("ar").beaches)).toBe("600\u00a0م");
     expect(formatKm("en", 1, dictFor("en").beaches)).toBe("1\u00a0km");
   });
 });

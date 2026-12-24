@@ -25,7 +25,7 @@ faq:
   - q: "Le matériel de plage est-il inclus dans la location d'un appartement de la Résidence Oasis ?"
     a: "Non, le matériel de plage (parasol, transat, kayak) n'est pas fourni par la résidence et se loue séparément sur place, directement auprès des prestataires saisonniers installés sur les plages de Filfila. La résidence propose en revanche un parking gratuit, ce qui facilite les allers-retours quotidiens vers la plage avec ses propres affaires."
   - q: "À quelle distance des plages se trouve la Résidence Oasis ?"
-    a: "La résidence est à environ 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher ou déposer du matériel loué sur place, sans dépendre entièrement d'un transport motorisé pour chaque aller-retour."
+    a: "La résidence est à environ 600 m de la mer, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher ou déposer du matériel loué sur place, sans dépendre entièrement d'un transport motorisé pour chaque aller-retour."
 ---
 
 <p>À <strong>Filfila</strong>, les plages surveillées comme la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, accueillent des loueurs saisonniers de parasols, transats et parfois de kayaks pendant toute la saison de baignade, de juin à novembre. La location se fait généralement sur place, sans réservation, ce qui évite de voyager avec un équipement encombrant pour un court séjour.</p>
@@ -67,7 +67,7 @@ faq:
     <tr><th>Secteur</th><th>Parasols / transats</th><th>Kayaks / pédalos</th><th>Distance depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc, Filfila)</td><td>Offre la plus dense</td><td>Variable selon la saison</td><td>Environ 700 m, accessible à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc, Filfila)</td><td>Offre la plus dense</td><td>Variable selon la saison</td><td>Environ 600 m, accessible à pied</td></tr>
     <tr><td>Stora</td><td>Offre limitée</td><td>Occasionnelle, liée aux excursions</td><td>Environ 30 minutes en voiture</td></tr>
     <tr><td>Grande Plage (Aïn Zouit) / centre Skikda</td><td>Offre variable</td><td>Occasionnelle</td><td>Environ 33 km / environ 20 km</td></tr>
   </tbody>
@@ -109,7 +109,7 @@ faq:
 
 <h2>Organiser sa journée de plage depuis la Résidence Oasis</h2>
 
-<p>La Résidence Oasis, à environ 700 m de la mer dans le quartier Jeanne d'Arc, permet de rejoindre la plage à pied ou en quelques minutes en voiture. Le <a href="/fr/apartments">F3 avec terrasse privative</a> convient particulièrement bien à une famille qui multiplie les allers-retours plage, grâce à son espace extérieur pour faire sécher serviettes et maillots entre deux sessions. La résidence dispose d'un parking gratuit, ce qui facilite le transport d'un matériel personnel si vous choisissez cette option plutôt que la location sur place.</p>
+<p>La Résidence Oasis, à environ 600 m de la mer dans le quartier Jeanne d'Arc, permet de rejoindre la plage à pied ou en quelques minutes en voiture. Le <a href="/fr/apartments">F3 avec terrasse privative</a> convient particulièrement bien à une famille qui multiplie les allers-retours plage, grâce à son espace extérieur pour faire sécher serviettes et maillots entre deux sessions. La résidence dispose d'un parking gratuit, ce qui facilite le transport d'un matériel personnel si vous choisissez cette option plutôt que la location sur place.</p>
 
 <h3>Combiner plage et sécurité pour les familles</h3>
 
@@ -149,4 +149,4 @@ faq:
 <p class="p2">Non, le matériel de plage n'est pas fourni par la résidence et se loue séparément sur place, auprès des prestataires saisonniers de Filfila. La résidence propose en revanche un <strong>parking gratuit</strong>, ce qui facilite les allers-retours avec ses propres affaires.</p>
 
 <h3 class="p1">À quelle distance des plages se trouve la Résidence Oasis ?</h3>
-<p class="p2">La résidence est à environ <strong>700 m de la mer</strong>, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher du matériel loué sur place.</p>
+<p class="p2">La résidence est à environ <strong>600 m de la mer</strong>, dans le quartier Jeanne d'Arc à Filfila. Cette proximité permet de se rendre à pied à la plage la plus proche et de revenir facilement chercher du matériel loué sur place.</p>

@@ -8,7 +8,7 @@ faq:
   - q: "Is there a ground-floor apartment or a lift?"
     a: "No, there is no ground-floor apartment, and there is no lift. The studio and two F2 units are on the 1st floor, three F2 units on the 2nd and the F3 on the 3rd."
   - q: "Which beach is best with reduced mobility?"
-    a: "Larbi Ben M'hidi (Jeanne d'Arc side), 700 m from the residence. A road follows part of the beach, so a person can be dropped off near the sand. The wild beaches in the area are best avoided."
+    a: "Larbi Ben M'hidi (Jeanne d'Arc side), 600 m from the residence. A road follows part of the beach, so a person can be dropped off near the sand. The wild beaches in the area are best avoided."
   - q: "Can a beach wheelchair be borrowed on site?"
     a: "Nothing of the kind is confirmed in Filfila or elsewhere in the wilaya of Skikda. It is better to bring suitable equipment and ask the municipality of Filfila before the summer."
   - q: "Where can you park near the beach or the residence?"
@@ -17,7 +17,7 @@ faq:
     a: "Ask the seafront hotels, Rusica Park or Royal Tulip, whether they have a step-free room and assisted access to their beach. A precise answer is needed before paying."
 ---
 
-<p>As far as we know, the beaches of Filfila are <strong>not equipped for wheelchairs</strong>: no matting and no confirmed beach wheelchair. The nearest, Larbi Ben M'hidi (Jeanne d'Arc side), is 700 m from Résidence Oasis. A person who walks with some support can enjoy it. A wheelchair user needs a companion and their own equipment.</p>
+<p>As far as we know, the beaches of Filfila are <strong>not equipped for wheelchairs</strong>: no matting and no confirmed beach wheelchair. The nearest, Larbi Ben M'hidi (Jeanne d'Arc side), is 600 m from Résidence Oasis. A person who walks with some support can enjoy it. A wheelchair user needs a companion and their own equipment.</p>
 
 <p>This article states clearly what has been checked and what has not. When it comes to mobility, a vague promise can spoil a whole holiday. A frank answer before booking is better, even when it is not a favourable one.</p>
 
@@ -69,7 +69,7 @@ faq:
     <tr><th>Beach</th><th>Journey from the residence</th><th>For reduced mobility</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side, Filfila)</td><td>700 m</td><td>The simplest: road close by, several access points to compare</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side, Filfila)</td><td>600 m</td><td>The simplest: road close by, several access points to compare</td></tr>
     <tr><td>Stora</td><td>about 22 km, just under 30 min</td><td>Harbour and seafront to enjoy from the car or a bench</td></tr>
     <tr><td>Grande Plage (Aïn Zouit)</td><td>about 33 km, 40 to 45 min</td><td>Mountain road, water soon deep: not recommended</td></tr>
     <tr><td>Oued Saboune and Sophia</td><td>15 and 19 km</td><td>Very winding road, wild beaches: best avoided. Swimming was banned at Oued Saboune in the 2023 list</td></tr>
@@ -117,7 +117,7 @@ faq:
 <p class="p2"><strong>No, there is no ground-floor apartment</strong>, and there is no lift. The studio and two F2 units are on the 1st floor, three F2 units on the 2nd and the F3 on the 3rd.</p>
 
 <h3 class="p1">Which beach is best with reduced mobility?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side), 700 m from the residence. A road follows part of the beach, so a person can be dropped off near the sand. The wild beaches in the area are best avoided.</p>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side), 600 m from the residence. A road follows part of the beach, so a person can be dropped off near the sand. The wild beaches in the area are best avoided.</p>
 
 <h3 class="p1">Can a beach wheelchair be borrowed on site?</h3>
 <p class="p2">Nothing of the kind is confirmed in Filfila or elsewhere in the wilaya of Skikda. It is better to <strong>bring suitable equipment</strong> and ask the municipality of Filfila before the summer.</p>

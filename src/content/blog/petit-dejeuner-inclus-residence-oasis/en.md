@@ -18,7 +18,7 @@ faq:
   - q: "Where can I buy bread or breakfast items near Filfila?"
     a: "The Jeanne d'Arc neighbourhood in Filfila has enough local shops for everyday morning purchases (bread, dairy, fruit). For a wider choice, the market in Skikda city centre, about 20 km away, widens the options, especially in high season."
   - q: "Can you have breakfast outdoors at the F3 with terrace?"
-    a: "Yes. The F3 with private terrace has enough outdoor space to set up a table and enjoy breakfast calmly, with no overlooking neighbours. It's one of the formats most requested by families who want to start the day outdoors before heading to the beach, 700 m from the residence."
+    a: "Yes. The F3 with private terrace has enough outdoor space to set up a table and enjoy breakfast calmly, with no overlooking neighbours. It's one of the formats most requested by families who want to start the day outdoors before heading to the beach, 600 m from the residence."
   - q: "Is a stay without a breakfast plan cheaper than a hotel with half-board?"
     a: "Generally yes, especially for a group or family. A hotel often charges breakfast per person and per day, while the apartment's equipped kitchen lets you prepare meals for the whole group with no extra cost beyond the groceries themselves. A 10% discount also applies from 7 nights onward, which widens the gap further over a week-long stay."
 ---
@@ -110,7 +110,7 @@ faq:
 
 <h2>Breakfast and the daily rhythm in Filfila</h2>
 
-<p>The freedom around breakfast makes full sense once the stay's typical day is in place. Résidence Oasis is <strong>700 m from the sea</strong>, which lets guests take their time in the morning before walking to Larbi Ben M'hidi beach (Jeanne d'Arc side) with no restaurant schedule to follow. During the swimming season, from June to November, with water reaching about 26 °C in August, many travellers prefer a light, quick breakfast before enjoying the best hours at sea, then a fuller meal on return, cooked in the apartment or eaten at a local restaurant.</p>
+<p>The freedom around breakfast makes full sense once the stay's typical day is in place. Résidence Oasis is <strong>600 m from the sea</strong>, which lets guests take their time in the morning before walking to Larbi Ben M'hidi beach (Jeanne d'Arc side) with no restaurant schedule to follow. During the swimming season, from June to November, with water reaching about 26 °C in August, many travellers prefer a light, quick breakfast before enjoying the best hours at sea, then a fuller meal on return, cooked in the apartment or eaten at a local restaurant.</p>
 
 <h3>A rhythm that adapts to each group's composition</h3>
 
@@ -147,7 +147,7 @@ faq:
 <p class="p2">The <strong>Jeanne d'Arc</strong> neighbourhood in Filfila has enough local shops for everyday morning purchases. For a wider choice, see <a href="/en/blog/marche-filfila-produits-frais">where to buy fresh produce in Filfila</a>, including Skikda city centre, about 20 km away.</p>
 
 <h3 class="p1">Can you have breakfast outdoors at the F3 with terrace?</h3>
-<p class="p2">Yes. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has enough outdoor space to set up a table and enjoy breakfast calmly, 700 m from the beach.</p>
+<p class="p2">Yes. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has enough outdoor space to set up a table and enjoy breakfast calmly, 600 m from the beach.</p>
 
 <h3 class="p1">Is a stay without a breakfast plan cheaper than a hotel with half-board?</h3>
 <p class="p2">Generally yes for a group or family, since the equipped kitchen lets you prepare meals for everyone with no extra per-person cost. A <strong>10% discount</strong> also applies from 7 nights onward.</p>

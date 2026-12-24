@@ -1,6 +1,6 @@
 ---
 title: "Quelles activités nautiques faire à Skikda ?"
-description: "Jet-ski, paddle, excursions en bateau, plongée et aquaparc : le tour des activités nautiques à pratiquer à Skikda et Filfila, à 700 m de la mer."
+description: "Jet-ski, paddle, excursions en bateau, plongée et aquaparc : le tour des activités nautiques à pratiquer à Skikda et Filfila, à 600 m de la mer."
 datePublished: "2026-08-24"
 dateModified: "2026-12-22"
 cluster: "que faire"
@@ -25,7 +25,7 @@ faq:
   - q: "Les activités nautiques sont-elles adaptées aux enfants ?"
     a: "Certaines oui, d'autres non. Le paddle encadré, le kayak et la banane tractée conviennent généralement aux enfants à partir d'un certain âge sous supervision, tandis que le jet-ski et la plongée bouteille restent réservés aux plus grands ou aux adultes. Se renseigner directement auprès du prestataire sur les conditions d'âge avant de réserver reste le réflexe le plus sûr."
   - q: "Où loger pour profiter facilement des activités nautiques à Filfila ?"
-    a: "La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, à proximité des zones où se concentrent loueurs de matériel et départs d'excursions. Les formats studio, F2, F2 avec jacuzzi et F3 avec terrasse permettent d'adapter le logement à la taille du groupe qui vient profiter de ces activités."
+    a: "La Résidence Oasis se situe à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, à proximité des zones où se concentrent loueurs de matériel et départs d'excursions. Les formats studio, F2, F2 avec jacuzzi et F3 avec terrasse permettent d'adapter le logement à la taille du groupe qui vient profiter de ces activités."
 ---
 
 <p>Les <strong>activités nautiques à Skikda</strong> couvrent un éventail large pour une destination balnéaire encore peu saturée : jet-ski, paddle, kayak, banane tractée, excursion en bateau, snorkeling et plongée bouteille encadrée. La saison de baignade s'étend de juin à novembre, avec une eau qui atteint environ 26 °C en août, laissant le temps d'enchaîner plusieurs activités durant un même séjour.</p>
@@ -115,7 +115,7 @@ faq:
 
 <h2>Où loger pour profiter des activités nautiques à Filfila</h2>
 
-<p>Pour enchaîner facilement les activités nautiques et les journées de plage classiques, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, avec un accès rapide aux plages de Filfila et une position raisonnable pour rejoindre Stora et ses excursions en bateau. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour 3 personnes au F3 avec terrasse privative pour 8 personnes, avec jusqu'à 2 personnes supplémentaires possibles moyennant un supplément.</p>
+<p>Pour enchaîner facilement les activités nautiques et les journées de plage classiques, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, avec un accès rapide aux plages de Filfila et une position raisonnable pour rejoindre Stora et ses excursions en bateau. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour 3 personnes au F3 avec terrasse privative pour 8 personnes, avec jusqu'à 2 personnes supplémentaires possibles moyennant un supplément.</p>
 
 <p>Pour un groupe d'amis venu profiter du jet-ski et des excursions en bateau, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace le plus adapté. Les tarifs de base démarrent à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio et à partir de {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA pour le F3, hors périodes de haute saison. Une remise de 10 % s'applique à partir de 7 nuits, ce qui permet d'organiser un séjour multi-activités sans alourdir le budget global.</p>
 
@@ -145,4 +145,4 @@ faq:
 <p class="p2">Le paddle encadré, le kayak et la banane tractée conviennent à des enfants sous supervision. Le <strong>jet-ski et la plongée bouteille</strong> restent réservés aux plus grands ou aux adultes.</p>
 
 <h3 class="p1">Où loger pour profiter des activités nautiques à Filfila ?</h3>
-<p class="p2">La Résidence Oasis se situe à <strong>700 m de la mer</strong> dans le quartier Jeanne d'Arc. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>
+<p class="p2">La Résidence Oasis se situe à <strong>600 m de la mer</strong> dans le quartier Jeanne d'Arc. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>

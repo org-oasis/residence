@@ -25,7 +25,7 @@ faq:
   - q: "Quelles précautions prendre pour un covoiturage vers Filfila ?"
     a: "Les mêmes précautions que pour tout trajet partagé avec un inconnu : échanger par message avant de confirmer, partager l'itinéraire avec un proche, privilégier un départ de jour quand c'est possible, et éviter de monter seul si le conducteur ou les autres passagers ne correspondent pas aux informations données initialement. Pour un dernier tronçon depuis la gare routière de Skikda jusqu'à Filfila, un taxi réservé via la résidence reste une option simple."
   - q: "Comment organiser son arrivée à la Résidence Oasis après un covoiturage ?"
-    a: "Il suffit de prévenir la résidence de l'heure approximative d'arrivée par WhatsApp. L'équipe peut indiquer le meilleur point de dépose et orienter vers un taxi local pour le dernier tronçon jusqu'au quartier Jeanne d'Arc, à 700 m de la mer. Aucune réservation de transport n'est gérée directement par la résidence, mais les indications pratiques sont données volontiers avant le départ."
+    a: "Il suffit de prévenir la résidence de l'heure approximative d'arrivée par WhatsApp. L'équipe peut indiquer le meilleur point de dépose et orienter vers un taxi local pour le dernier tronçon jusqu'au quartier Jeanne d'Arc, à 600 m de la mer. Aucune réservation de transport n'est gérée directement par la résidence, mais les indications pratiques sont données volontiers avant le départ."
 ---
 
 <p>Le <strong>covoiturage vers Skikda</strong> est une option valable, surtout depuis Constantine ou Annaba, à une centaine de kilomètres de distance, où il permet de rallier la côte en moins de deux heures après l'avion. Depuis Alger, à environ 470 km, il reste une alternative économique à la voiture personnelle ou au bus, sans réduire le temps de trajet.</p>
@@ -148,4 +148,4 @@ faq:
 <p class="p2">Échanger par message avant de confirmer, <strong>partager l'itinéraire avec un proche</strong>, privilégier un départ de jour, et vérifier que le conducteur correspond aux informations données. Pour le dernier tronçon jusqu'à Filfila, un taxi réservé reste une option simple.</p>
 
 <h3 class="p1">Comment organiser son arrivée à la Résidence Oasis après un covoiturage ?</h3>
-<p class="p2">Il suffit de prévenir la résidence de l'heure approximative d'arrivée par <strong>WhatsApp</strong>. L'équipe indique le meilleur point de dépose et oriente vers un taxi local pour le dernier tronçon jusqu'au quartier Jeanne d'Arc, à 700 m de la mer.</p>
+<p class="p2">Il suffit de prévenir la résidence de l'heure approximative d'arrivée par <strong>WhatsApp</strong>. L'équipe indique le meilleur point de dépose et oriente vers un taxi local pour le dernier tronçon jusqu'au quartier Jeanne d'Arc, à 600 m de la mer.</p>

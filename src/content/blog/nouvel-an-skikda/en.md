@@ -85,7 +85,7 @@ faq:
 
 <h2>How to organise a New Year's stay in Filfila</h2>
 
-<p>Staying in the Jeanne d'Arc district of Filfila, 700 m from the sea, allows for winter coastal walks while staying close to the residence's amenities. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both a couple and a family gathered for the holidays, with an <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suited to a larger group.</p>
+<p>Staying in the Jeanne d'Arc district of Filfila, 600 m from the sea, allows for winter coastal walks while staying close to the residence's amenities. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both a couple and a family gathered for the holidays, with an <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suited to a larger group.</p>
 
 <h3>Booking and practical terms</h3>
 

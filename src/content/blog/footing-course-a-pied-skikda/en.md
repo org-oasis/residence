@@ -14,10 +14,10 @@ faq:
   - q: "Are shoes needed to run on the beach?"
     a: "They are recommended. They protect against shells, glass and wood and are easier on the ankles. Barefoot, it is better to keep to a few minutes on clean sand."
   - q: "Is there a gym at Résidence Oasis?"
-    a: "No. The residence offers equipped apartments, with no gym and no swimming pool. The beach, 700 m away, serves as the training ground."
+    a: "No. The residence offers equipped apartments, with no gym and no swimming pool. The beach, 600 m away, serves as the training ground."
 ---
 
-<p>For <strong>running in Skikda</strong>, the simplest place is Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila. It is 7 km long, flat, public and free, and lies 700 m from Résidence Oasis. In July and August it is better to run before 9 am or after 6 pm because of the heat.</p>
+<p>For <strong>running in Skikda</strong>, the simplest place is Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila. It is 7 km long, flat, public and free, and lies 600 m from Résidence Oasis. In July and August it is better to run before 9 am or after 6 pm because of the heat.</p>
 
 <p>No marked track or measured course could be confirmed in Filfila. Runners make do with what the area offers: a very long beach, a seafront road and forest paths that call for care. Here is how to use each of them without unpleasant surprises.</p>
 
@@ -129,4 +129,4 @@ faq:
 <p class="p2">They are recommended. They protect against <strong>shells, glass and wood</strong> and are easier on the ankles. Barefoot, it is better to keep to a few minutes on clean sand.</p>
 
 <h3 class="p1">Is there a gym at Résidence Oasis?</h3>
-<p class="p2">No. The residence offers <strong>equipped apartments</strong>, with no gym and no swimming pool. The beach, 700 m away, serves as the training ground.</p>
+<p class="p2">No. The residence offers <strong>equipped apartments</strong>, with no gym and no swimming pool. The beach, 600 m away, serves as the training ground.</p>

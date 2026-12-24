@@ -85,7 +85,7 @@ faq:
 
 <h2>Where to stay for peaceful swimming in Filfila</h2>
 
-<p>Staying right by the sea makes it easier to check conditions daily before every swim. Résidence Oasis is located 700 m from the sea in the Jeanne d'Arc district of Filfila, allowing you to reach Larbi Ben M'hidi beach on foot and adjust your swimming schedule based on the sea conditions observed on site rather than a general forecast. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both couples and families looking to easily watch young children, including the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for larger groups.</p>
+<p>Staying right by the sea makes it easier to check conditions daily before every swim. Résidence Oasis is located 600 m from the sea in the Jeanne d'Arc district of Filfila, allowing you to reach Larbi Ben M'hidi beach on foot and adjust your swimming schedule based on the sea conditions observed on site rather than a general forecast. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both couples and families looking to easily watch young children, including the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for larger groups.</p>
 
 <h3>Booking and practical terms</h3>
 

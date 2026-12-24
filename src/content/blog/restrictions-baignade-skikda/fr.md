@@ -96,7 +96,7 @@ faq:
 
 <h2>Où loger pour une baignade sereine à Filfila</h2>
 
-<p>Loger à proximité immédiate de la mer facilite l'observation quotidienne des conditions avant chaque baignade. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied et d'ajuster ses horaires de baignade selon l'état de la mer observé sur place plutôt que sur une prévision générale. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un couple qu'à une famille cherchant à surveiller facilement de jeunes enfants, notamment le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> pour les groupes plus larges.</p>
+<p>Loger à proximité immédiate de la mer facilite l'observation quotidienne des conditions avant chaque baignade. La Résidence Oasis se situe à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied et d'ajuster ses horaires de baignade selon l'état de la mer observé sur place plutôt que sur une prévision générale. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un couple qu'à une famille cherchant à surveiller facilement de jeunes enfants, notamment le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> pour les groupes plus larges.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

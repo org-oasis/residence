@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Que faire à Skikda pendant un week-end ?"
-    a: "Un jour à la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence, et un jour à Stora puis au centre de Skikda, en voiture."
+    a: "Un jour à la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m de la résidence, et un jour à Stora puis au centre de Skikda, en voiture."
   - q: "Faut-il une voiture pour un week-end à Skikda ?"
     a: "Pas pour la plage, qui est à dix minutes à pied. Pour Stora, à 22 km, et le centre, à 20 km, il faut une voiture ou un taxi réservé à l'avance."
   - q: "Où loger pour un week-end à Skikda ?"
@@ -26,7 +26,7 @@ faq:
     a: "C'est difficile. Collo est à 1 h 35 de route et le cap Bougaroun à 2 heures, dans un seul sens. Prévoyez au moins trois jours."
 ---
 
-<p>Pour un <strong>week-end à Skikda</strong>, gardez un programme simple : un jour à la plage de Filfila, un jour en voiture vers Stora et le centre-ville. Depuis la Résidence Oasis, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m à pied, le centre à 25 minutes et Stora à un peu moins de 30 minutes. Deux nuits suffisent.</p>
+<p>Pour un <strong>week-end à Skikda</strong>, gardez un programme simple : un jour à la plage de Filfila, un jour en voiture vers Stora et le centre-ville. Depuis la Résidence Oasis, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m à pied, le centre à 25 minutes et Stora à un peu moins de 30 minutes. Deux nuits suffisent.</p>
 
 <p>En Algérie, le week-end tombe le vendredi et le samedi. Cet article donne un programme avec les vraies distances, une version pour les jours sans baignade, et les heures d'arrivée et de départ à respecter.</p>
 
@@ -37,8 +37,8 @@ faq:
     <tr><th>Moment</th><th>Quoi faire</th><th>Trajet depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Jeudi, après 14 h</td><td>Arrivée, courses, marche jusqu'à la mer</td><td>700 m à pied</td></tr>
-    <tr><td>Vendredi matin</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td></tr>
+    <tr><td>Jeudi, après 14 h</td><td>Arrivée, courses, marche jusqu'à la mer</td><td>600 m à pied</td></tr>
+    <tr><td>Vendredi matin</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m à pied</td></tr>
     <tr><td>Vendredi après-midi</td><td>Rusica Park ou repos</td><td>600 m à pied, entrée payante</td></tr>
     <tr><td>Samedi, avant midi</td><td>Départ de l'appartement</td><td></td></tr>
     <tr><td>Samedi après-midi</td><td>Stora, puis le centre de Skikda</td><td>22 km, puis le centre à 20 km de Filfila</td></tr>
@@ -96,7 +96,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Que faire à Skikda pendant un week-end ?</h3>
-<p class="p2">Un jour à la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à 700 m de la résidence, et un jour à Stora puis au centre de Skikda, en voiture.</p>
+<p class="p2">Un jour à la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à 600 m de la résidence, et un jour à Stora puis au centre de Skikda, en voiture.</p>
 
 <h3 class="p1">Faut-il une voiture pour un week-end à Skikda ?</h3>
 <p class="p2">Pas pour la plage, qui est à <strong>dix minutes à pied</strong>. Pour Stora, à 22 km, et le centre, à 20 km, il faut une voiture ou un taxi réservé à l'avance.</p>

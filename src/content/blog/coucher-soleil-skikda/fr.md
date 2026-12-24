@@ -113,7 +113,7 @@ faq:
 
 <h2>Où loger pour profiter facilement du coucher de soleil</h2>
 
-<p>Pour intégrer le coucher de soleil à la routine du séjour sans organiser une sortie chaque soir, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de rejoindre la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> à pied en fin de journée, aussi bien pour une baignade tardive que pour une simple marche au coucher du soleil. Pour comparer les formats disponibles, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, et la <a href="/fr/blog/meilleure-plage-filfila">meilleure plage de Filfila</a> reste à quelques minutes à pied pour la majorité des logements.</p>
+<p>Pour intégrer le coucher de soleil à la routine du séjour sans organiser une sortie chaque soir, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, ce qui permet de rejoindre la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> à pied en fin de journée, aussi bien pour une baignade tardive que pour une simple marche au coucher du soleil. Pour comparer les formats disponibles, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, et la <a href="/fr/blog/meilleure-plage-filfila">meilleure plage de Filfila</a> reste à quelques minutes à pied pour la majorité des logements.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

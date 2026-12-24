@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 faq:
   - q: "Skikda convient-elle à un séjour senior ?"
-    a: "Oui, pour un voyageur qui recherche un rythme calme plutôt qu'une destination festive. La Résidence Oasis se trouve à 700 m de la mer à Filfila, propose 3 appartements au 1er étage sur ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse (octobre à mai) offre un climat doux avec beaucoup moins d'affluence sur les plages et dans les restaurants."
+    a: "Oui, pour un voyageur qui recherche un rythme calme plutôt qu'une destination festive. La Résidence Oasis se trouve à 600 m de la mer à Filfila, propose 3 appartements au 1er étage sur ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse (octobre à mai) offre un climat doux avec beaucoup moins d'affluence sur les plages et dans les restaurants."
   - q: "Quels appartements de la résidence sont accessibles sans escalier ?"
     a: "Aucun. Les logements les plus bas, le Studio Deluxe, le F2 Classique et le F2 avec jacuzzi privatif, sont au 1er étage, et il n'y a pas d'ascenseur. Demandez le nombre de marches, la largeur des portes et la configuration de la salle de bain par téléphone ou WhatsApp avant de réserver. Une personne qui ne peut pas monter d'escalier doit chercher un autre hébergement."
   - q: "Quelle est la meilleure période pour un senior à Skikda ?"
@@ -28,7 +28,7 @@ faq:
     a: "Non. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit par virement CCP et le solde réglé à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique à partir de 7 nuits, ce qui simplifie un séjour plus long et plus reposé."
 ---
 
-<p><strong>Skikda</strong> convient à un séjour senior pour qui privilégie le calme à l'animation touristique. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, propose 3 appartements au 1er étage parmi ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse d'octobre à mai combine climat doux, tarifs plus accessibles et plages moins fréquentées qu'en plein été.</p>
+<p><strong>Skikda</strong> convient à un séjour senior pour qui privilégie le calme à l'animation touristique. La Résidence Oasis se situe à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, propose 3 appartements au 1er étage parmi ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse d'octobre à mai combine climat doux, tarifs plus accessibles et plages moins fréquentées qu'en plein été.</p>
 
 <p>Pour un voyageur retraité, un couple senior ou une personne en convalescence, la question ne se limite pas à la météo : elle touche l'accessibilité du logement, la proximité d'une pharmacie, la simplicité des démarches de réservation et le rythme général du séjour. Cet article détaille ce qui rend Filfila adaptée à ce profil de voyageur, les critères pratiques à vérifier avant de réserver, et la meilleure période pour profiter de la région sans la contrainte de la foule estivale.</p>
 
@@ -42,7 +42,7 @@ faq:
 
 <h3>La mer à distance de marche, sans long trajet quotidien</h3>
 
-<p>La résidence se trouve à 700 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied, à un rythme tranquille, sans dépendre d'une voiture pour la sortie plage du jour. Ce point compte particulièrement pour un voyageur senior qui préfère limiter les trajets répétés en voiture pendant son séjour.</p>
+<p>La résidence se trouve à 600 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied, à un rythme tranquille, sans dépendre d'une voiture pour la sortie plage du jour. Ce point compte particulièrement pour un voyageur senior qui préfère limiter les trajets répétés en voiture pendant son séjour.</p>
 
 <h2>Quand partir : la saison creuse plutôt que le cœur de l'été</h2>
 
@@ -122,12 +122,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda</strong> et plus précisément Filfila conviennent bien à un séjour senior organisé autour du calme, d'un accès facile à la mer et d'une réservation simplifiée sans caution ni démarche compliquée. Les 3 appartements du 1er étage de la Résidence Oasis, pour qui peut monter un étage d'escalier, la proximité immédiate de la plage à 700 m et la possibilité de choisir la saison creuse pour éviter l'affluence estivale forment une combinaison rare sur cette portion du littoral. Pour visualiser les logements disponibles, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> donnent une vue complète de l'offre, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le climat, le transport et la santé pendant le séjour.</p>
+<p><strong>Skikda</strong> et plus précisément Filfila conviennent bien à un séjour senior organisé autour du calme, d'un accès facile à la mer et d'une réservation simplifiée sans caution ni démarche compliquée. Les 3 appartements du 1er étage de la Résidence Oasis, pour qui peut monter un étage d'escalier, la proximité immédiate de la plage à 600 m et la possibilité de choisir la saison creuse pour éviter l'affluence estivale forment une combinaison rare sur cette portion du littoral. Pour visualiser les logements disponibles, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> donnent une vue complète de l'offre, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le climat, le transport et la santé pendant le séjour.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Skikda convient-elle à un séjour senior ?</h3>
-<p class="p2">Oui, pour un voyageur qui recherche un rythme calme plutôt qu'une destination festive. La <strong>Résidence Oasis</strong> se trouve à 700 m de la mer à Filfila, propose 3 appartements au 1er étage sur ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse (octobre à mai) offre un climat doux avec beaucoup moins d'affluence.</p>
+<p class="p2">Oui, pour un voyageur qui recherche un rythme calme plutôt qu'une destination festive. La <strong>Résidence Oasis</strong> se trouve à 600 m de la mer à Filfila, propose 3 appartements au 1er étage sur ses 7 logements (aucun au rez-de-chaussée, accès par l'escalier), et la saison creuse (octobre à mai) offre un climat doux avec beaucoup moins d'affluence.</p>
 
 <h3 class="p1">Quels appartements de la résidence sont accessibles sans escalier ?</h3>
 <p class="p2">Aucun. Les logements les plus bas, le <strong>Studio Deluxe</strong>, le F2 Classique et le F2 avec jacuzzi privatif, sont au 1er étage, et il n'y a pas d'ascenseur. Une personne qui ne peut pas monter d'escalier doit chercher un autre hébergement. Voir <a href="/fr/blog/appartement-rez-de-chaussee-skikda">l'étage de chaque appartement de la résidence</a> pour le détail complet.</p>

@@ -62,7 +62,7 @@ faq:
     <tr><th>Question</th><th>Answer</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance to the <a href="/en/attractions">beach</a></td><td>700 m, about 10 minutes on foot</td></tr>
+    <tr><td>Distance to the <a href="/en/attractions">beach</a></td><td>600 m, about 10 minutes on foot</td></tr>
     <tr><td>Floor</td><td>1st to 3rd, no lift</td></tr>
     <tr><td>Advance</td><td>One night, by CCP transfer</td></tr>
     <tr><td>Balance</td><td>On arrival, in dinars or euros</td></tr>

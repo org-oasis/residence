@@ -93,7 +93,7 @@ faq:
 
 <h2>Washing machine on-site rather than a laundromat in town</h2>
 
-<p>Having a washing machine directly in the apartment removes the need to search for a laundromat or dry cleaner in town during vacation, a hassle that quickly weighs on the organization of a beach stay. In Filfila, 700 m from the sea, making trips to downtown Skikda, about 20 km away, just for laundry would hardly make sense during a short stay.</p>
+<p>Having a washing machine directly in the apartment removes the need to search for a laundromat or dry cleaner in town during vacation, a hassle that quickly weighs on the organization of a beach stay. In Filfila, 600 m from the sea, making trips to downtown Skikda, about 20 km away, just for laundry would hardly make sense during a short stay.</p>
 
 <table>
   <thead>

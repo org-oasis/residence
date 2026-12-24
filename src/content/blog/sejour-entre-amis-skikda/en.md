@@ -17,13 +17,13 @@ faq:
     a: "Yes, a 10% discount automatically applies from 7 nights onward, regardless of how many people are staying in the apartment. For a group of friends planning a full week in Skikda, this discount noticeably reduces the cost per person once the budget is split among all participants."
 ---
 
-<p>For a <strong>trip with friends to Skikda</strong>, the F3 with private terrace at Résidence Oasis can accommodate up to 8 people at base capacity, and up to 10 with the two extra guests allowed for a surcharge. A single unit is therefore enough for most groups of friends, 700 m from the sea, in the Jeanne d'Arc district in Filfila.</p>
+<p>For a <strong>trip with friends to Skikda</strong>, the F3 with private terrace at Résidence Oasis can accommodate up to 8 people at base capacity, and up to 10 with the two extra guests allowed for a surcharge. A single unit is therefore enough for most groups of friends, 600 m from the sea, in the Jeanne d'Arc district in Filfila.</p>
 
 <p>Organizing a trip with friends raises a recurring question: is a single large apartment better than several separate units, and how do you split the budget without the logistics turning complicated? This article explains why the F3 with terrace particularly suits a group of friends, how booking works, what programme to build on site, and at what group size it becomes more relevant to combine several apartments.</p>
 
 <h2>Why Skikda suits a trip with friends so well</h2>
 
-<p>Filfila, 700 m from the sea, brings together everything a group of friends looks for on holiday: beaches within walking distance, a relaxed seaside atmosphere and a bathing season running from June to November. Unlike a family trip, where priorities often revolve around children, a group of friends generally values flexibility, communal living and immediate proximity to the beach and evening outings.</p>
+<p>Filfila, 600 m from the sea, brings together everything a group of friends looks for on holiday: beaches within walking distance, a relaxed seaside atmosphere and a bathing season running from June to November. Unlike a family trip, where priorities often revolve around children, a group of friends generally values flexibility, communal living and immediate proximity to the beach and evening outings.</p>
 
 <h3>One address for the whole group</h3>
 

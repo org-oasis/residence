@@ -7,7 +7,7 @@ import { SECURITY_SCHEMES, SERVER_METADATA, SIGN_UP_GUIDE, resourceOf } from "./
 import { TOOLS, TOOL_CARDS } from "./tools.js";
 
 const NAME = "Résidence Oasis";
-const SUMMARY = "Seven furnished apartments by the night in Filfila, Skikda, Algeria, 700 m from the beach. Search the site, list the apartments and estimate the price of a stay.";
+const SUMMARY = "Seven furnished apartments by the night in Filfila, Skikda, Algeria, 600 m from the beach. Search the site, list the apartments and estimate the price of a stay.";
 /** A file: the site has it, also when the Worker does not answer. */
 const at = (path) => `${SITE_URL}${path}`;
 /** What only the Worker can answer. */

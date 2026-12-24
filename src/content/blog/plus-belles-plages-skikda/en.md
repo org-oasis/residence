@@ -6,7 +6,7 @@ faq:
   - q: "What are the most beautiful beaches in Skikda?"
     a: "It depends on what you want: Larbi Ben M'hidi (Jeanne d'Arc side) in Filfila for a long public beach within walking distance, the private hotel beaches, Grande Plage in Aïn Zouit, or Stora next to its harbour."
   - q: "Which beach is closest to Résidence Oasis?"
-    a: "The private beach of Rusica Park is 600 m away and charges an entrance fee. The public Larbi Ben M'hidi beach (Jeanne d'Arc side), which is free, is 700 m away, about 10 minutes on foot."
+    a: "The private beach of Rusica Park is 600 m away and charges an entrance fee. The public Larbi Ben M'hidi beach (Jeanne d'Arc side), which is free, is 600 m away, about 10 minutes on foot."
   - q: "Are the beaches in Skikda free to access?"
     a: "The public beaches are free, as Algerian law provides. The private hotel beaches, such as those of Rusica Park and the Royal Tulip, charge an entrance fee. Ask for the prices on the spot."
   - q: "What is the best time to enjoy the beaches in Skikda?"
@@ -27,7 +27,7 @@ faq:
 
 <h3>Filfila and Larbi Ben M'hidi beach (Jeanne d'Arc side)</h3>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, formerly Jeanne d'Arc, is a free public sandy beach, 7 km long. It is 700 m from the residence, about 10 minutes on foot. In 2023 swimming was authorised there between the civil protection posts. Stay away from the waste-water outlet reported on this beach.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, formerly Jeanne d'Arc, is a free public sandy beach, 7 km long. It is 600 m from the residence, about 10 minutes on foot. In 2023 swimming was authorised there between the civil protection posts. Stay away from the waste-water outlet reported on this beach.</p>
 
 <h3>The private hotel beaches</h3>
 
@@ -48,7 +48,7 @@ faq:
     <tr><th>Beach</th><th>Type</th><th>Distance from the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>Public, free</td><td>700 m, about 10 min on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>Public, free</td><td>600 m, about 10 min on foot</td></tr>
     <tr><td>Rusica Park, Royal Tulip</td><td>Private, entrance fee</td><td>600 m and 1 km</td></tr>
     <tr><td>Belle Vue, La Piscine Beach</td><td>Private, entrance fee</td><td>2.6 km and 4.9 km</td></tr>
     <tr><td>Stora</td><td>Next to the fishing port</td><td>22 km, just under 30 min</td></tr>
@@ -79,7 +79,7 @@ faq:
 
 <h2>Where to stay to enjoy Skikda's beaches</h2>
 
-<p>Résidence Oasis is in Filfila, 700 m from the sea. The public beach and two private beaches can be reached on foot. For the others you need a car. The <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people.</p>
+<p>Résidence Oasis is in Filfila, 600 m from the sea. The public beach and two private beaches can be reached on foot. For the others you need a car. The <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people.</p>
 
 <h3>Choosing the format</h3>
 
@@ -109,7 +109,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>For a beach on foot, choose Larbi Ben M'hidi (Jeanne d'Arc side), 700 m from the residence. For paid services, look at the private hotel beaches. For a trip by car, Grande Plage and Stora are west of Skikda, and wild beaches lie east of Filfila. In every case, check the list of authorised beaches each summer. The <a href="/en/gallery">photo gallery</a> shows the apartments and the beach.</p>
+<p>For a beach on foot, choose Larbi Ben M'hidi (Jeanne d'Arc side), 600 m from the residence. For paid services, look at the private hotel beaches. For a trip by car, Grande Plage and Stora are west of Skikda, and wild beaches lie east of Filfila. In every case, check the list of authorised beaches each summer. The <a href="/en/gallery">photo gallery</a> shows the apartments and the beach.</p>
 
 <h2 class="p3">FAQ</h2>
 
@@ -117,7 +117,7 @@ faq:
 <p class="p2">It depends on what you want: <strong>Larbi Ben M'hidi</strong> (Jeanne d'Arc side) in Filfila for a long public beach within walking distance, the private hotel beaches, <a href="/en/blog/grande-plage-skikda">Grande Plage</a> in Aïn Zouit, or Stora next to its harbour.</p>
 
 <h3 class="p1">Which beach is closest to Résidence Oasis?</h3>
-<p class="p2">The private beach of Rusica Park is 600 m away and charges an entrance fee. The public <strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side), which is free, is 700 m away, about 10 minutes on foot.</p>
+<p class="p2">The private beach of Rusica Park is 600 m away and charges an entrance fee. The public <strong>Larbi Ben M'hidi</strong> beach (Jeanne d'Arc side), which is free, is 600 m away, about 10 minutes on foot.</p>
 
 <h3 class="p1">Are the beaches in Skikda free to access?</h3>
 <p class="p2">The <strong>public beaches</strong> are free, as Algerian law provides. The private hotel beaches, such as those of Rusica Park and the Royal Tulip, charge an entrance fee. Ask for the prices on the spot.</p>

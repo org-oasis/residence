@@ -9,12 +9,12 @@ export const fr = {
   beaches: beachesFr,
   seo: {
     home: {
-      title: "Location appartement Skikda, plage à 700 m | Résidence Oasis",
-      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, 700 m de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
+      title: "Location appartement Skikda, plage à 600 m | Résidence Oasis",
+      description: `Studio, F2 avec jacuzzi ou F3 avec terrasse à Filfila, Skikda, 600 m de la plage. Fibre, clim, parking. Réservation WhatsApp, dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA la nuit.`
     },
     apartments: {
       title: "Appartements à louer à Skikda : studio, F2, F3 | Résidence Oasis",
-      description: `Appartements à louer à la nuit à Filfila, Skikda, à 700 m de la plage : studio, F2, F2 avec jacuzzi, F3 avec terrasse. Dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA hors saison.`
+      description: `Appartements à louer à la nuit à Filfila, Skikda, à 600 m de la plage : studio, F2, F2 avec jacuzzi, F3 avec terrasse. Dès ${PRICE_DZD_MIN.toLocaleString("fr-FR")} DA hors saison.`
     },
     gallery: {
       title: "Galerie photos des appartements | Résidence Oasis",
@@ -30,7 +30,7 @@ export const fr = {
     },
     attractions: {
       title: "Plages et attractions à Skikda et Filfila | Résidence Oasis",
-      description: "13 plages, de Jeanne d’Arc à 700 m au cap de Fer, Rusica Park, Marina d’Or, le port de Stora, le théâtre romain : distances et photos."
+      description: "13 plages, de Jeanne d’Arc à 600 m au cap de Fer, Rusica Park, Marina d’Or, le port de Stora, le théâtre romain : distances et photos."
     },
     restaurants: {
       title: "Restaurants à Skikda, Stora et Filfila | Résidence Oasis",
@@ -51,7 +51,7 @@ export const fr = {
     },
     blogArticleSuffix: "| Blog Résidence Oasis",
     brandSuffix: "| Résidence Oasis",
-    apartmentMeta: "{label} · {name}, à louer à la nuit à Filfila, Skikda : {guests} pers., {size} m², {floor}, 700 m de la plage. Dès {price} hors saison.",
+    apartmentMeta: "{label} · {name}, à louer à la nuit à Filfila, Skikda : {guests} pers., {size} m², {floor}, 600 m de la plage. Dès {price} hors saison.",
     /** Search titles by kind of apartment: the words people type, then what tells it apart. */
     apartmentTitles: {
       studio: "Studio à louer à Skikda, {guests} personnes (N°{id})",
@@ -146,7 +146,7 @@ export const fr = {
       },
       place: {
         title: "Où nous sommes",
-        body: "À Filfila, à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Rusica Park est à 600 m et le centre de Skikda à 20 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
+        body: "À Filfila, à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Rusica Park est à 600 m et le centre de Skikda à 20 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
         link: "Voir les plages"
       },
       guides: {
@@ -177,7 +177,7 @@ export const fr = {
     },
   },
   footer: {
-    description: "Sept appartements meublés à Filfila, à 700 m de la plage.",
+    description: "Sept appartements meublés à Filfila, à 600 m de la plage.",
     quickLinks: "Liens Rapides",
     usefulLinks: "Liens Utiles",
     contact: "Contact",
@@ -193,7 +193,7 @@ export const fr = {
       features: {
         beachfront: {
           title: "La plage à pied",
-          description: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, environ 10 minutes à pied."
+          description: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, environ 10 minutes à pied."
         },
         pools: {
           title: "Un parc aquatique à côté",
@@ -278,7 +278,7 @@ export const fr = {
       q2: "Y a-t-il une caution à bloquer ?",
       a2: "Aucune caution. Aucun blocage de carte. Vous payez ce qui est convenu, c'est tout.",
       q3: "Quelle est la distance à la plage ?",
-      a3: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, environ 10 minutes à pied.",
+      a3: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, environ 10 minutes à pied.",
       q4: "Le Wi-Fi est-il rapide ?",
       a4: "Oui, fibre 240 Mbps avec un modem dédié par étage pour une meilleure répartition du signal et un débit stable dans tous les appartements. Idéal pour Zoom, streaming et télétravail.",
       q5: "Acceptez-vous les familles avec enfants ?",
@@ -293,7 +293,7 @@ export const fr = {
   },
   gallery: {
     title: "Galerie Photo",
-    subtitle: "Les sept appartements en photos, et la plage à 700 m",
+    subtitle: "Les sept appartements en photos, et la plage à 600 m",
     place: "Filfila, Skikda",
     filters: {
       all: "Tout",

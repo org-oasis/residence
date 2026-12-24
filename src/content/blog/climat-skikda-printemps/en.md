@@ -107,7 +107,7 @@ faq:
 
 <h2>Where to stay during a spring visit</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea, a practical location whatever the season. The <a href="/en/apartments">available studios and F2/F3 units</a> allow adapting the format to the profile of the stay, from a couple on a getaway to a group of friends coming to explore the region outside the crowds.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea, a practical location whatever the season. The <a href="/en/apartments">available studios and F2/F3 units</a> allow adapting the format to the profile of the stay, from a couple on a getaway to a group of friends coming to explore the region outside the crowds.</p>
 
 <p>For the still-cool evenings of March and April, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> takes on its full meaning after a day of walking along the coast, offering a welcome moment of relaxation before the summer heat makes this kind of equipment less of a priority.</p>
 

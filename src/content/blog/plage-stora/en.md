@@ -93,7 +93,7 @@ faq:
 
 <h2>Where to stay to enjoy Stora and Filfila's beaches</h2>
 
-<p>To easily combine daily beaches in Filfila with an occasional trip to Stora, staying in the Jeanne d'Arc district remains the most practical solution. Résidence Oasis sits 700 m from the sea, letting you reach Larbi Ben M'hidi beach on foot day to day, while staying within reasonable reach of Stora for an occasional excursion. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes.</p>
+<p>To easily combine daily beaches in Filfila with an occasional trip to Stora, staying in the Jeanne d'Arc district remains the most practical solution. Résidence Oasis sits 600 m from the sea, letting you reach Larbi Ben M'hidi beach on foot day to day, while staying within reasonable reach of Stora for an occasional excursion. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes.</p>
 
 <h3>Booking and practical terms</h3>
 

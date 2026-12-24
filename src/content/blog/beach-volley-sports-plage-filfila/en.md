@@ -25,7 +25,7 @@ faq:
   - q: "Are beach sports suitable for children in Filfila?"
     a: "Yes, in an adapted form: ball games, light rackets, and chasing games on the sand work well from about age 5-6 with a lighter ball than the adult version. Full beach volleyball, with a net and complete rules, suits teenagers and adults better."
   - q: "Where to stay to easily reach the beach and play these activities?"
-    a: "Staying in the Jeanne d'Arc neighborhood in Filfila, 700 m from the sea, makes it easy to walk to Larbi Ben M'hidi beach with your gear, without relying on a car trip for every session. Résidence Oasis offers free parking for visitors carrying bulkier equipment."
+    a: "Staying in the Jeanne d'Arc neighborhood in Filfila, 600 m from the sea, makes it easy to walk to Larbi Ben M'hidi beach with your gear, without relying on a car trip for every session. Résidence Oasis offers free parking for visitors carrying bulkier equipment."
 ---
 
 <p><strong>Beach volleyball and beach sports in Filfila</strong> are played freely on Larbi Ben M'hidi beach (Jeanne d'Arc side), about 7 km long, away from supervised swimming zones. No fixed court with a permanent net is guaranteed on-site: groups wanting an organized match usually bring their own portable net, rackets, or ball, with the sand offering plenty of room to improvise a court.</p>
@@ -133,7 +133,7 @@ faq:
 
 <h2>Where to stay to easily reach the beach with your gear</h2>
 
-<p>To easily carry a beach volleyball net, rackets, or a pétanque set to the beach, staying right by the coastline simplifies every session. Résidence Oasis, in the Jeanne d'Arc neighborhood in Filfila, sits 700 m from the sea, making it easy to walk to Larbi Ben M'hidi beach with your gear without relying on a car trip every time.</p>
+<p>To easily carry a beach volleyball net, rackets, or a pétanque set to the beach, staying right by the coastline simplifies every session. Résidence Oasis, in the Jeanne d'Arc neighborhood in Filfila, sits 600 m from the sea, making it easy to walk to Larbi Ben M'hidi beach with your gear without relying on a car trip every time.</p>
 
 <h3>A unit suited to groups and extended families</h3>
 
@@ -165,4 +165,4 @@ faq:
 <p class="p2">Yes, in an adapted form from about <strong>age 5-6</strong> with a lighter ball and simplified rules. Full beach volleyball with a net suits teenagers and adults better.</p>
 
 <h3 class="p1">Where to stay to easily reach the beach and play these activities?</h3>
-<p class="p2">Staying in the Jeanne d'Arc neighborhood in Filfila, <strong>700 m from the sea</strong>, makes it easy to walk to the beach with your gear. Résidence Oasis offers free parking for bulkier equipment.</p>
+<p class="p2">Staying in the Jeanne d'Arc neighborhood in Filfila, <strong>600 m from the sea</strong>, makes it easy to walk to the beach with your gear. Résidence Oasis offers free parking for bulkier equipment.</p>

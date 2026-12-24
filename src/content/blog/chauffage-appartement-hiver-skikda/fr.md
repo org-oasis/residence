@@ -72,7 +72,7 @@ faq:
 
 <h3>L'humidité, le vrai sujet</h3>
 
-<p>À 700 m de la mer, l'air humide accentue la sensation de froid, même quand le thermomètre reste au-dessus de 10 °C. Le linge sèche mal et les vitres se couvrent de buée. Le mode déshumidification de l'appareil (symbole goutte) aide, tout comme dix minutes d'aération en milieu de journée. Le <a href="/fr/blog/lave-linge-appartement-skikda">lave-linge</a> évite au moins d'emporter trop de vêtements.</p>
+<p>À 600 m de la mer, l'air humide accentue la sensation de froid, même quand le thermomètre reste au-dessus de 10 °C. Le linge sèche mal et les vitres se couvrent de buée. Le mode déshumidification de l'appareil (symbole goutte) aide, tout comme dix minutes d'aération en milieu de journée. Le <a href="/fr/blog/lave-linge-appartement-skikda">lave-linge</a> évite au moins d'emporter trop de vêtements.</p>
 
 <h2>Ce qui est compris dans le prix</h2>
 

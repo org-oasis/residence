@@ -23,7 +23,7 @@ faq:
 
 <h2>Which floor each apartment is on</h2>
 
-<p>The residence is in Filfila, 700 m from the sea. Here is the level of each unit.</p>
+<p>The residence is in Filfila, 600 m from the sea. Here is the level of each unit.</p>
 
 <table>
   <thead>

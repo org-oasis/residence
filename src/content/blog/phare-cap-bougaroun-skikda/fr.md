@@ -98,7 +98,7 @@ faq:
 
 <h2>Loger à Filfila avant et après la route</h2>
 
-<p>Après une journée de virages, la plage à 700 m à pied est un vrai repos. La Résidence Oasis loue des <a href="/fr/apartments">studios, F2 et F3</a> pour 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. Tout se règle par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, et une remise de 10 % s'applique à partir de 7 nuits.</p>
+<p>Après une journée de virages, la plage à 600 m à pied est un vrai repos. La Résidence Oasis loue des <a href="/fr/apartments">studios, F2 et F3</a> pour 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. Tout se règle par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, et une remise de 10 % s'applique à partir de 7 nuits.</p>
 
 <h2 class="p3">FAQ</h2>
 

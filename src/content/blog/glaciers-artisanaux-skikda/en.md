@@ -96,7 +96,7 @@ faq:
 
 <h2>Staying in Filfila in summer</h2>
 
-<p>Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. The <a href="/en/apartments">seven apartments</a> sleep from 3 to 8 people and all have air conditioning and an equipped kitchen. The studio is offered from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DA per night in low season; summer costs more. A 10% discount applies from 7 nights.</p>
+<p>Résidence Oasis is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. The <a href="/en/apartments">seven apartments</a> sleep from 3 to 8 people and all have air conditioning and an equipped kitchen. The studio is offered from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DA per night in low season; summer costs more. A 10% discount applies from 7 nights.</p>
 
 <p>Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>: one night in advance by CCP transfer, the rest on arrival in dinars or euros, with no security deposit.</p>
 

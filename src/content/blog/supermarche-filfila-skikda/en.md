@@ -101,7 +101,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>For groceries, Filfila is enough for daily needs and Skikda covers the rest. One big shop before arrival, a cool bag and some cash in dinars solve most of it. The time saved on the road is spent at the beach, 700 m from the residence.</p>
+<p>For groceries, Filfila is enough for daily needs and Skikda covers the rest. One big shop before arrival, a cool bag and some cash in dinars solve most of it. The time saved on the road is spent at the beach, 600 m from the residence.</p>
 
 <h2 class="p3">FAQ</h2>
 

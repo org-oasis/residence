@@ -31,7 +31,7 @@ faq:
     <tr><td>Reception</td><td>Yes: ask the hotel whether it is open 24 hours a day</td><td>No, contact by phone, WhatsApp or Telegram</td></tr>
     <tr><td>Meals</td><td>Restaurant, plan to be checked</td><td>No restaurant and no breakfast, equipped kitchen</td></tr>
     <tr><td>Cleaning during the stay</td><td>Ask the hotel</td><td>No, and no change of linen</td></tr>
-    <tr><td>Pool</td><td>Depends on the hotel</td><td>No, the sea is 700 m away</td></tr>
+    <tr><td>Pool</td><td>Depends on the hotel</td><td>No, the sea is 600 m away</td></tr>
     <tr><td>Space</td><td>A room, or a suite</td><td>From 23 to 132 m², for 3 to 8 guests</td></tr>
     <tr><td>Security deposit</td><td>Ask the hotel</td><td>None</td></tr>
     <tr><td>Lift</td><td>Ask the hotel</td><td>No, floors 1 to 3 by the stairs</td></tr>

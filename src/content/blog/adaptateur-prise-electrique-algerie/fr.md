@@ -115,7 +115,7 @@ faq:
 
 <h2>Où loger à Filfila pour un séjour bien équipé</h2>
 
-<p>Au-delà de la question des prises, la Résidence Oasis propose <a href="/fr/apartments">nos appartements à Filfila</a> avec climatisation, cuisine équipée et Wi-Fi haut débit dans chaque logement, du studio jusqu'au <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>. La résidence se situe à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila, wilaya de Skikda.</p>
+<p>Au-delà de la question des prises, la Résidence Oasis propose <a href="/fr/apartments">nos appartements à Filfila</a> avec climatisation, cuisine équipée et Wi-Fi haut débit dans chaque logement, du studio jusqu'au <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>. La résidence se situe à 600 m de la mer, dans le quartier Jeanne d'Arc à Filfila, wilaya de Skikda.</p>
 
 <h2>Conclusion</h2>
 

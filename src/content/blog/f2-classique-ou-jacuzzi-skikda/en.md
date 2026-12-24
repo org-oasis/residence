@@ -19,7 +19,7 @@ faq:
 
 <p>The <strong>classic F2</strong> and the <strong>F2 with private jacuzzi</strong> at Résidence Oasis in Filfila share the same base capacity of 4 guests, but not the same use. Starting from €{{TIER_F2_EUR}} per night, the classic F2 targets a practical, well-equipped stay; starting from €{{TIER_F2JACUZZI_EUR}} per night, the jacuzzi F2 adds a private jacuzzi and a Norwegian sauna for a stay geared more toward relaxation. The choice between the two depends mainly on budget and the purpose of the stay, not the size of the group.</p>
 
-<p>This question comes up regularly among couples and small families comparing the two formats before booking in Filfila, Jeanne d'Arc district, 700 m from the sea. This article details what each F2 actually offers, the price gap between the two, the traveller profiles best suited to each option, and how to book either one.</p>
+<p>This question comes up regularly among couples and small families comparing the two formats before booking in Filfila, Jeanne d'Arc district, 600 m from the sea. This article details what each F2 actually offers, the price gap between the two, the traveller profiles best suited to each option, and how to book either one.</p>
 
 <h2>Two F2 apartments, one capacity, two different experiences</h2>
 

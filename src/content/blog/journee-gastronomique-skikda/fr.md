@@ -86,7 +86,7 @@ faq:
 
 <h2>Où loger pour organiser facilement cette journée</h2>
 
-<p>Loger à Filfila, quartier Jeanne d'Arc, simplifie l'organisation de cette journée : le marché du centre-ville de Skikda est à environ 25 minutes de route, et Stora se trouve juste après, à une demi-heure de Filfila. La Résidence Oasis, à 700 m de la mer, propose des <a href="/fr/apartments">studios et F2/F3 disponibles</a> avec cuisine équipée, utile pour prolonger la journée avec les produits rapportés du marché. La <a href="/fr/contact">page contact et plan d'accès</a> permet d'organiser directement son séjour par WhatsApp.</p>
+<p>Loger à Filfila, quartier Jeanne d'Arc, simplifie l'organisation de cette journée : le marché du centre-ville de Skikda est à environ 25 minutes de route, et Stora se trouve juste après, à une demi-heure de Filfila. La Résidence Oasis, à 600 m de la mer, propose des <a href="/fr/apartments">studios et F2/F3 disponibles</a> avec cuisine équipée, utile pour prolonger la journée avec les produits rapportés du marché. La <a href="/fr/contact">page contact et plan d'accès</a> permet d'organiser directement son séjour par WhatsApp.</p>
 
 <h2>Adapter la journée hors saison</h2>
 

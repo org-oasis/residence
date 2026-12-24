@@ -23,7 +23,7 @@ faq:
   - q: "Combien de temps faut-il de Filfila à Stora ?"
     a: "Environ 22 km et un peu moins de 30 minutes sans circulation. En juin, il faut donc partir vers 4 h 15 pour être installé avant les premières couleurs."
   - q: "Voit-on le lever de soleil depuis la résidence ?"
-    a: "On voit le ciel s'éclairer, surtout depuis la terrasse du F3. Une vue directe sur le soleil à l'horizon n'est pas garantie. La plage est à 700 m, soit environ 10 minutes à pied."
+    a: "On voit le ciel s'éclairer, surtout depuis la terrasse du F3. Une vue directe sur le soleil à l'horizon n'est pas garantie. La plage est à 600 m, soit environ 10 minutes à pied."
 ---
 
 <p>Depuis la plage de Filfila, le <strong>soleil se lève au-dessus de la mer</strong> seulement de fin mai à fin juillet, entre 5 h 10 et 5 h 35 environ. La côte regarde le nord : le reste de l'année, il sort de derrière le massif de Filfila. Pour le voir monter de l'autre côté du golfe en toute saison, il faut aller à Stora, à environ 22 km.</p>
@@ -84,7 +84,7 @@ faq:
 
 <h2>Depuis un appartement</h2>
 
-<p>La mer se trouve à 700 m de la Résidence Oasis. Seul le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> dispose d'une terrasse, au 3e étage. On y profite du ciel qui s'éclaire avec un café, mais une vue directe sur le soleil qui sort de l'horizon n'est pas garantie. Pour cela, la plage ou Stora restent les bons choix.</p>
+<p>La mer se trouve à 600 m de la Résidence Oasis. Seul le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> dispose d'une terrasse, au 3e étage. On y profite du ciel qui s'éclaire avec un café, mais une vue directe sur le soleil qui sort de l'horizon n'est pas garantie. Pour cela, la plage ou Stora restent les bons choix.</p>
 
 <h2>Réussir la sortie et la photo</h2>
 
@@ -130,4 +130,4 @@ faq:
 <p class="p2">Environ <strong>22 km et un peu moins de 30 minutes</strong> sans circulation. En juin, il faut donc partir vers 4 h 15 pour être installé avant les premières couleurs.</p>
 
 <h3 class="p1">Voit-on le lever de soleil depuis la résidence ?</h3>
-<p class="p2">On voit le ciel s'éclairer, surtout depuis la <strong>terrasse du F3</strong>. Une vue directe sur le soleil à l'horizon n'est pas garantie. La plage est à 700 m, soit environ 10 minutes à pied.</p>
+<p class="p2">On voit le ciel s'éclairer, surtout depuis la <strong>terrasse du F3</strong>. Une vue directe sur le soleil à l'horizon n'est pas garantie. La plage est à 600 m, soit environ 10 minutes à pied.</p>

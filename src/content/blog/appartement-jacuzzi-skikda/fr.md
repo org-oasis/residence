@@ -28,7 +28,7 @@ faq:
     a: "Non, aucune caution. Une nuit se paie à l'avance par virement CCP pour réserver, et le solde se règle à l'arrivée, en dinars ou en euros."
 ---
 
-<p>Oui, il existe un <strong>appartement avec jacuzzi à Skikda</strong> : le F2 N°3 de la Résidence Oasis, à Filfila, à 700 m de la plage. Il fait 44 m², se trouve au 1er étage et accueille 4 personnes. Le jacuzzi et le sauna sont dans l'appartement, donc réservés à ceux qui l'occupent.</p>
+<p>Oui, il existe un <strong>appartement avec jacuzzi à Skikda</strong> : le F2 N°3 de la Résidence Oasis, à Filfila, à 600 m de la plage. Il fait 44 m², se trouve au 1er étage et accueille 4 personnes. Le jacuzzi et le sauna sont dans l'appartement, donc réservés à ceux qui l'occupent.</p>
 
 <p>Cet article dit ce que contient ce logement, ce qu'il coûte selon la période et ce qu'il faut demander avant de réserver, ici ou ailleurs, quand une annonce parle de jacuzzi.</p>
 

@@ -4,20 +4,20 @@ description: "Where to stay in Skikda with a family: Filfila, Stora or the centr
 heroAlt: "Fitted kitchen of the F3 at Résidence Oasis in Filfila, with an oven and a large fridge"
 faq:
   - q: "Where should a family stay in Skikda?"
-    a: "In Filfila if you come for the beach: Résidence Oasis is 700 m from the sea. The centre of Skikda, 20 km away, is a better choice if you come for the city."
+    a: "In Filfila if you come for the beach: Résidence Oasis is 600 m from the sea. The centre of Skikda, 20 km away, is a better choice if you come for the city."
   - q: "Which apartment suits a family of 4 to 6 people?"
     a: "For 4 people, an F2 with a bedroom and a living room. From 5 people, the F3 with terrace, which has two bedrooms and sleeps 8 guests."
   - q: "Do the apartments have an equipped kitchen?"
     a: "Yes, all seven have an oven, a stove, a refrigerator and a freezer. Only the F3 has a microwave and a dishwasher."
   - q: "Does a family need a car to stay in Filfila?"
-    a: "Not for the beach, 700 m away on foot. A car is useful for the centre of Skikda, 20 km away, for Stora and for the other beaches. Parking is free on the street, opposite."
+    a: "Not for the beach, 600 m away on foot. A car is useful for the centre of Skikda, 20 km away, for Stora and for the other beaches. Parking is free on the street, opposite."
   - q: "How much is a night for a family?"
     a: "Outside high season, from October to May: €{{TIER_F2_EUR}} / {{TIER_F2_DZD}} DZD for an F2 and €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DZD for the F3. In July and August: €{{SUMMER_F2_EUR}} / {{SUMMER_F2_DZD}} DZD and €{{SUMMER_F3_EUR}} / {{SUMMER_F3_DZD}} DZD. The discount is 10% from 7 nights."
   - q: "Is there a security deposit, and baby equipment?"
     a: "There is no security deposit. There is no cot and no high chair either: you need to bring them."
 ---
 
-<p>To decide <strong>where to stay in Skikda with a family</strong>, start from what you will do each day. If it is the beach, stay in Filfila: Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). Take an F2 for up to 4 people and an F3 for up to 8. If you mainly come for the city, the centre makes more sense.</p>
+<p>To decide <strong>where to stay in Skikda with a family</strong>, start from what you will do each day. If it is the beach, stay in Filfila: Résidence Oasis is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). Take an F2 for up to 4 people and an F3 for up to 8. If you mainly come for the city, the centre makes more sense.</p>
 
 <p>This article compares the three areas, says which apartment to take for the number of children, and lists what the residence does not provide. You will know what to put in the car.</p>
 
@@ -28,7 +28,7 @@ faq:
     <tr><th>Area</th><th>Distance from Résidence Oasis</th><th>Choose it if</th></tr>
   </thead>
   <tbody>
-    <tr><td>Filfila, Jeanne d'Arc district</td><td>On site, beach 700 m away on foot</td><td>You want to go to the beach without taking the car</td></tr>
+    <tr><td>Filfila, Jeanne d'Arc district</td><td>On site, beach 600 m away on foot</td><td>You want to go to the beach without taking the car</td></tr>
     <tr><td>Centre of Skikda</td><td>20 km, about 25 minutes by car</td><td>You come for the city, the port or an administrative matter</td></tr>
     <tr><td>Stora</td><td>22 km, just under 30 minutes by car</td><td>You want to be near the fishing port</td></tr>
   </tbody>
@@ -99,7 +99,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Where should a family stay in Skikda?</h3>
-<p class="p2">In <strong>Filfila</strong> if you come for the beach: Résidence Oasis is 700 m from the sea. The centre of Skikda, 20 km away, is a better choice if you come for the city.</p>
+<p class="p2">In <strong>Filfila</strong> if you come for the beach: Résidence Oasis is 600 m from the sea. The centre of Skikda, 20 km away, is a better choice if you come for the city.</p>
 
 <h3 class="p1">Which apartment suits a family of 4 to 6 people?</h3>
 <p class="p2">For 4 people, an <strong>F2</strong> with a bedroom and a living room. From 5 people, the <a href="/en/apartments/f3-terrasse-7">F3 with terrace</a>, which has two bedrooms and sleeps 8 guests.</p>
@@ -108,7 +108,7 @@ faq:
 <p class="p2">Yes, all seven have an <strong>oven, a stove, a refrigerator and a freezer</strong>. Only the F3 has a microwave and a dishwasher.</p>
 
 <h3 class="p1">Does a family need a car to stay in Filfila?</h3>
-<p class="p2">Not for the beach, <strong>700 m away on foot</strong>. A car is useful for the centre of Skikda, 20 km away, for Stora and for the other beaches. Parking is free on the street, opposite.</p>
+<p class="p2">Not for the beach, <strong>600 m away on foot</strong>. A car is useful for the centre of Skikda, 20 km away, for Stora and for the other beaches. Parking is free on the street, opposite.</p>
 
 <h3 class="p1">How much is a night for a family?</h3>
 <p class="p2">Outside high season, from October to May: <strong>€{{TIER_F2_EUR}} / {{TIER_F2_DZD}} DZD</strong> for an F2 and €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DZD for the F3. In July and August: €{{SUMMER_F2_EUR}} / {{SUMMER_F2_DZD}} DZD and €{{SUMMER_F3_EUR}} / {{SUMMER_F3_DZD}} DZD. The discount is 10% from 7 nights.</p>

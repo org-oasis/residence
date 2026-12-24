@@ -116,7 +116,7 @@ faq:
 
 <h2>Where to stay to easily organize your souvenir shopping</h2>
 
-<p>Staying in Filfila makes it easy to combine a morning in downtown Skikda, for the market and pastries, and a relaxed return to the accommodation to sort out purchases before departure. Résidence Oasis, 700 m from the sea in the Jeanne d'Arc neighborhood, has a fully equipped kitchen in each of its units, handy for tasting some fresh products bought at the market before deciding which ones to bring home. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both a short stay and an extended one partly devoted to exploring Skikda's markets.</p>
+<p>Staying in Filfila makes it easy to combine a morning in downtown Skikda, for the market and pastries, and a relaxed return to the accommodation to sort out purchases before departure. Résidence Oasis, 600 m from the sea in the Jeanne d'Arc neighborhood, has a fully equipped kitchen in each of its units, handy for tasting some fresh products bought at the market before deciding which ones to bring home. The <a href="/en/apartments">available studios and F2/F3 units</a> suit both a short stay and an extended one partly devoted to exploring Skikda's markets.</p>
 
 <h3>Booking and practical details</h3>
 

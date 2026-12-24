@@ -106,7 +106,7 @@ faq:
 
 <h2>Loger à Filfila pour cuisiner local</h2>
 
-<p>La Résidence Oasis se trouve dans le quartier Jeanne d'Arc, à 700 m de la plage Larbi Ben M'hidi. Les <a href="/fr/apartments">sept appartements</a> vont du studio pour 3 personnes au F3 pour 8 personnes. Le studio est proposé à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit en basse saison, et une remise de 10 % s'applique dès 7 nuits.</p>
+<p>La Résidence Oasis se trouve dans le quartier Jeanne d'Arc, à 600 m de la plage Larbi Ben M'hidi. Les <a href="/fr/apartments">sept appartements</a> vont du studio pour 3 personnes au F3 pour 8 personnes. Le studio est proposé à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit en basse saison, et une remise de 10 % s'applique dès 7 nuits.</p>
 
 <p>La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a> : une nuit d'avance par virement CCP, le reste à l'arrivée en dinars ou en euros, sans caution.</p>
 

@@ -28,7 +28,7 @@ faq:
     a: "La saison de baignade s'étend de juin à novembre, avec une eau qui avoisine 26 °C en août. Juillet-août reste la période la plus demandée car elle coïncide avec les congés scolaires, mais réserver tôt devient alors indispensable pour obtenir le format d'appartement souhaité au moment du pic de la diaspora."
 ---
 
-<p>Des <strong>vacances au bled à Skikda</strong> se préparent comme n'importe quel séjour organisé : choisir son aéroport d'arrivée entre Constantine (environ 100 km) et Annaba (environ 100 km), puisqu'aucun aéroport n'existe à Skikda même, puis arbitrer entre loger chez la famille et réserver un appartement indépendant. De plus en plus de familles de la diaspora combinent les deux, avec un hébergement à Filfila, à 700 m de la mer, pour les jours où l'on veut son propre rythme.</p>
+<p>Des <strong>vacances au bled à Skikda</strong> se préparent comme n'importe quel séjour organisé : choisir son aéroport d'arrivée entre Constantine (environ 100 km) et Annaba (environ 100 km), puisqu'aucun aéroport n'existe à Skikda même, puis arbitrer entre loger chez la famille et réserver un appartement indépendant. De plus en plus de familles de la diaspora combinent les deux, avec un hébergement à Filfila, à 600 m de la mer, pour les jours où l'on veut son propre rythme.</p>
 
 <p>Revenir au pays chaque été pour revoir parents, grands-parents et cousins reste un moment attendu, mais l'organisation matérielle pose souvent les mêmes questions : où dormir sans surcharger une maison familiale déjà pleine, comment calculer le budget d'un séjour qui dure parfois plusieurs semaines, et quel format de logement convient à un groupe qui mélange plusieurs générations. Cet article détaille les repères pratiques pour organiser un retour au bled à Skikda sans mauvaise surprise, de l'arrivée à l'aéroport jusqu'à la réservation de l'appartement.</p>
 
@@ -42,7 +42,7 @@ faq:
 
 <h3>Garder son indépendance sans s'éloigner des proches</h3>
 
-<p>Loger à Filfila ne coupe pas le lien avec la famille installée en ville ou dans un village voisin : la distance se parcourt en voiture en général en moins d'une heure selon le quartier, ce qui laisse la liberté de passer la journée chez les proches et de rentrer dormir dans un logement calme, à 700 m de la mer pour profiter de la plage dès le matin suivant.</p>
+<p>Loger à Filfila ne coupe pas le lien avec la famille installée en ville ou dans un village voisin : la distance se parcourt en voiture en général en moins d'une heure selon le quartier, ce qui laisse la liberté de passer la journée chez les proches et de rentrer dormir dans un logement calme, à 600 m de la mer pour profiter de la plage dès le matin suivant.</p>
 
 <h2>Comment rejoindre Skikda depuis l'étranger : les deux aéroports de référence</h2>
 

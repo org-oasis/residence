@@ -97,7 +97,7 @@ faq:
 
 <h2>Se loger près d'une plage adaptée aux enfants à Filfila</h2>
 
-<p>Loger à proximité immédiate de la mer réduit une partie des risques liés au transport de jeunes enfants fatigués et permet de rentrer rapidement en cas de coup de chaleur ou de besoin urgent. La Résidence Oasis se trouve à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila, avec un accès à pied à la plage Larbi Ben M'hidi.</p>
+<p>Loger à proximité immédiate de la mer réduit une partie des risques liés au transport de jeunes enfants fatigués et permet de rentrer rapidement en cas de coup de chaleur ou de besoin urgent. La Résidence Oasis se trouve à 600 m de la mer, dans le quartier Jeanne d'Arc à Filfila, avec un accès à pied à la plage Larbi Ben M'hidi.</p>
 
 <p>Pour une famille avec plusieurs enfants, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace nécessaire pour organiser les allers-retours plage sans encombrement, sécher le matériel et garder un œil sur les enfants qui jouent en extérieur. L'ensemble des <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la résidence bénéficie de la même proximité avec le littoral.</p>
 

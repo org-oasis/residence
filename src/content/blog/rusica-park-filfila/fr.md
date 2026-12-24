@@ -30,7 +30,7 @@ faq:
 
 <p>Le <strong>Rusica Park</strong> est l'un des repères les plus cités par les voyageurs qui préparent un séjour à Filfila, sans que sa nature exacte soit toujours claire. Ce complexe hôtelier classé 4 étoiles se situe dans le pôle touristique de Filfila, aux côtés du Marina d'Or Water Park et du Royal Tulip 5 étoiles, et sert autant de point d'orientation que de destination en soi pour une sortie en famille.</p>
 
-<p>Pour les voyageurs qui logent à Filfila, à 700 m de la mer, savoir ce que propose réellement le Rusica Park aide à construire un programme de séjour cohérent : faut-il y consacrer une matinée, le comparer au parc aquatique voisin, ou simplement le retenir comme repère géographique pour s'orienter dans le secteur ? Cet article détaille ce que l'on sait du complexe, ses différences avec le Marina d'Or Water Park, et comment l'intégrer intelligemment à un séjour organisé autour des plages de Filfila.</p>
+<p>Pour les voyageurs qui logent à Filfila, à 600 m de la mer, savoir ce que propose réellement le Rusica Park aide à construire un programme de séjour cohérent : faut-il y consacrer une matinée, le comparer au parc aquatique voisin, ou simplement le retenir comme repère géographique pour s'orienter dans le secteur ? Cet article détaille ce que l'on sait du complexe, ses différences avec le Marina d'Or Water Park, et comment l'intégrer intelligemment à un séjour organisé autour des plages de Filfila.</p>
 
 <h2>Qu'est-ce que le Rusica Park exactement</h2>
 

@@ -31,7 +31,7 @@ export const HOME_FAQ: HomeFaqItem[] = [
   {
     question: "Où se trouve la Résidence Oasis exactement ?",
     answer:
-      "La résidence est située à Filfila, à 20 km à l'est de Skikda et à 90 km de Constantine. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, Rusica Park à 600 m et le Royal Tulip à 1 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
+      "La résidence est située à Filfila, à 20 km à l'est de Skikda et à 90 km de Constantine. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, Rusica Park à 600 m et le Royal Tulip à 1 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
   },
   {
     question: "Quels types d'appartements proposez-vous à Filfila ?",
@@ -47,7 +47,7 @@ export const HOME_FAQ: HomeFaqItem[] = [
   },
   {
     question: "Y a-t-il un appartement avec jacuzzi à Skikda ?",
-    answer: `Oui, l'appartement F2 Jacuzzi & Sauna (44 m², ${TIERS.f2jacuzzi.capacity} personnes) propose un jacuzzi privatif et un sauna intégrés à l'appartement. Disponible à Filfila à 700 m de la plage Jeanne d'Arc.`,
+    answer: `Oui, l'appartement F2 Jacuzzi & Sauna (44 m², ${TIERS.f2jacuzzi.capacity} personnes) propose un jacuzzi privatif et un sauna intégrés à l'appartement. Disponible à Filfila à 600 m de la plage Jeanne d'Arc.`,
   },
   {
     question: "Le Wi-Fi est-il rapide pour le télétravail ?",

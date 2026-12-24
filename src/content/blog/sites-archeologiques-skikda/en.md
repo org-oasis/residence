@@ -96,7 +96,7 @@ faq:
 
 <h2>Combining the ancient remains with the rest of a Filfila stay</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from downtown Skikda, a convenient base for a trip combining ancient remains and the rest of the city's heritage without giving up a beach day. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea and about 20 km from downtown Skikda, a convenient base for a trip combining ancient remains and the rest of the city's heritage without giving up a beach day. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DZD / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
 

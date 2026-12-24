@@ -1,6 +1,6 @@
 ---
 title: "Comment organiser une retraite bien-être à Filfila ?"
-description: "Retraite bien-être à Filfila : le F2 n° 3 avec jacuzzi et sauna privatifs, la plage à 700 m, un rythme simple et le choix des dates."
+description: "Retraite bien-être à Filfila : le F2 n° 3 avec jacuzzi et sauna privatifs, la plage à 600 m, un rythme simple et le choix des dates."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "équipements"
@@ -15,7 +15,7 @@ heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Jacuzzi privatif du F2 n° 3 de la Résidence Oasis à Filfila, près de Skikda"
 faq:
   - q: "Comment organiser une retraite bien-être à Filfila ?"
-    a: "En réservant quelques nuits dans le F2 n° 3, le seul appartement de la résidence avec jacuzzi et sauna, à 700 m de la plage. Une marche ou une baignade le matin, une pause au jacuzzi l'après-midi et une soirée calme remplissent la journée."
+    a: "En réservant quelques nuits dans le F2 n° 3, le seul appartement de la résidence avec jacuzzi et sauna, à 600 m de la plage. Une marche ou une baignade le matin, une pause au jacuzzi l'après-midi et une soirée calme remplissent la journée."
   - q: "Faut-il réserver un centre de bien-être pour ce type de séjour ?"
     a: "Non, le jacuzzi et le sauna sont dans l'appartement. En revanche, la résidence ne propose ni massage, ni soins, ni cours. Pour un gommage, demandez sur place un hammam et ses horaires."
   - q: "Quel appartement choisir pour une retraite bien-être en solo ou en couple ?"
@@ -28,7 +28,7 @@ faq:
     a: "Oui, il est compris dans le prix de la nuit et réservé aux occupants de l'appartement. Seule limite : le calme de 22 h à 7 h, donc pas de musique ni de jets bruyants en pleine nuit."
 ---
 
-<p>Une <strong>retraite bien-être à Filfila</strong> s'organise soi-même, sans centre ni programme encadré : quelques nuits dans le F2 n° 3, le seul des sept appartements de la résidence avec jacuzzi et sauna privatifs, et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à <strong>700 m</strong> à pied. La résidence ne propose ni massage, ni soins, ni cours.</p>
+<p>Une <strong>retraite bien-être à Filfila</strong> s'organise soi-même, sans centre ni programme encadré : quelques nuits dans le F2 n° 3, le seul des sept appartements de la résidence avec jacuzzi et sauna privatifs, et la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à <strong>600 m</strong> à pied. La résidence ne propose ni massage, ni soins, ni cours.</p>
 
 <p>Vous avez donc un appartement, un jacuzzi, un sauna et la mer à pied. Le reste dépend de vous. Cet article explique comment construire ce type de séjour, quel appartement choisir et à quelle période venir.</p>
 
@@ -57,7 +57,7 @@ faq:
     <tr><th>Moment de la journée</th><th>Activité type</th><th>Lieu</th></tr>
   </thead>
   <tbody>
-    <tr><td>Matin</td><td>Marche ou baignade avant la chaleur</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m</td></tr>
+    <tr><td>Matin</td><td>Marche ou baignade avant la chaleur</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m</td></tr>
     <tr><td>Milieu de journée</td><td>Repas léger, lecture, sieste</td><td>Séjour climatisé de l'appartement</td></tr>
     <tr><td>Après-midi</td><td>Sauna court, puis jacuzzi</td><td>F2 n° 3</td></tr>
     <tr><td>Soirée</td><td>Marche au coucher du soleil</td><td>Plage</td></tr>
@@ -111,12 +111,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Une retraite bien-être à Filfila tient en peu de choses : le F2 n° 3 pour le jacuzzi et le sauna, une longue plage à 700 m et des journées peu remplies. La <a href="/fr/gallery">galerie photos</a> montre la résidence, et la page des <a href="/fr/apartments">appartements</a> permet de comparer les sept logements avant d'écrire.</p>
+<p>Une retraite bien-être à Filfila tient en peu de choses : le F2 n° 3 pour le jacuzzi et le sauna, une longue plage à 600 m et des journées peu remplies. La <a href="/fr/gallery">galerie photos</a> montre la résidence, et la page des <a href="/fr/apartments">appartements</a> permet de comparer les sept logements avant d'écrire.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Comment organiser une retraite bien-être à Filfila ?</h3>
-<p class="p2">En réservant quelques nuits dans le <a href="/fr/apartments/f2-jacuzzi-3">F2 n° 3</a>, le seul appartement de la résidence avec jacuzzi et sauna, à <strong>700 m de la plage</strong>. Une marche ou une baignade le matin, une pause au jacuzzi l'après-midi et une soirée calme remplissent la journée.</p>
+<p class="p2">En réservant quelques nuits dans le <a href="/fr/apartments/f2-jacuzzi-3">F2 n° 3</a>, le seul appartement de la résidence avec jacuzzi et sauna, à <strong>600 m de la plage</strong>. Une marche ou une baignade le matin, une pause au jacuzzi l'après-midi et une soirée calme remplissent la journée.</p>
 
 <h3 class="p1">Faut-il réserver un centre de bien-être pour ce type de séjour ?</h3>
 <p class="p2">Non, le jacuzzi et le sauna sont dans l'appartement. En revanche, la résidence ne propose <strong>ni massage, ni soins, ni cours</strong>. Pour un gommage, demandez sur place un hammam et ses horaires.</p>

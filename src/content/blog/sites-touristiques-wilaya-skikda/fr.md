@@ -19,16 +19,16 @@ faq:
   - q: "Combien de jours faut-il pour visiter la wilaya de Skikda ?"
     a: "Trois jours permettent de voir la plage de Filfila, Stora avec le centre de Skikda, puis Guerbès ou la Grande Plage. Ajoutez une journée pour Collo, à 1 h 35 de route, et une autre pour le cap Bougaroun, à 2 h."
   - q: "Quelle est la plus belle plage de la wilaya de Skikda ?"
-    a: "C'est une question de goût. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite, longue de 7 km et à 700 m à pied de la résidence. La Grande Plage, à Aïn Zouit, est à 33 km. À l'est, la plage Sophia et la plage Guerbaz n° 1 sont des plages sauvages."
+    a: "C'est une question de goût. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite, longue de 7 km et à 600 m à pied de la résidence. La Grande Plage, à Aïn Zouit, est à 33 km. À l'est, la plage Sophia et la plage Guerbaz n° 1 sont des plages sauvages."
   - q: "Quels sites patrimoniaux visiter dans la wilaya de Skikda ?"
     a: "Skikda occupe l'emplacement de l'antique Rusicade, et les vestiges de son théâtre romain sont au centre de la ville. Les jours d'ouverture du théâtre et du musée ne sont pas confirmés : demandez sur place."
   - q: "Faut-il une voiture pour visiter les sites touristiques de la wilaya ?"
-    a: "Pas pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m à pied de la résidence. Pour Stora, Guerbès, Collo ou le cap Bougaroun, une voiture est utile. En taxi, fixez le prix et l'heure du retour avant le départ."
+    a: "Pas pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m à pied de la résidence. Pour Stora, Guerbès, Collo ou le cap Bougaroun, une voiture est utile. En taxi, fixez le prix et l'heure du retour avant le départ."
   - q: "Où loger pour visiter facilement toute la wilaya de Skikda ?"
     a: "À Filfila, la plage est à pied, le centre de Skikda à 25 min de route et Stora à un peu moins de 30 min. Collo et le cap Bougaroun demandent une journée. La Résidence Oasis y loue sept appartements pour 3 à 8 personnes."
 ---
 
-<p>Les principaux <strong>sites touristiques de la wilaya de Skikda</strong> sont la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, le centre de Skikda et son théâtre romain, le port de Stora, la Grande Plage d'Aïn Zouit, la zone humide de Guerbès, la ville de Collo et le cap Bougaroun. Depuis Filfila, ils vont de 700 m à pied à 2 h de route.</p>
+<p>Les principaux <strong>sites touristiques de la wilaya de Skikda</strong> sont la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, le centre de Skikda et son théâtre romain, le port de Stora, la Grande Plage d'Aïn Zouit, la zone humide de Guerbès, la ville de Collo et le cap Bougaroun. Depuis Filfila, ils vont de 600 m à pied à 2 h de route.</p>
 
 <p>Cet article classe ces lieux selon la distance, propose un programme de trois jours et dit ce qu'il faut vérifier avant de partir.</p>
 
@@ -42,7 +42,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>À pied</td><td>Parc aquatique et plage privée, entrée payante</td></tr>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>Environ 10 min à pied</td><td>Publique et gratuite, longue de 7 km</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m</td><td>Environ 10 min à pied</td><td>Publique et gratuite, longue de 7 km</td></tr>
     <tr><td>Centre de Skikda</td><td>20 km</td><td>25 min</td><td>Ville bâtie sur l'antique Rusicade</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>Un peu moins de 30 min</td><td>Port de pêche, à l'ouest de Skikda</td></tr>
     <tr><td>Guerbès</td><td>23 km</td><td>30 min</td><td>Zone humide, à l'est</td></tr>
@@ -116,7 +116,7 @@ faq:
 
 <p>Une voiture est utile dès que vous quittez Filfila. En taxi, fixez le prix et l'heure du retour avant le départ. Le stationnement est gratuit dans la rue, devant la résidence.</p>
 
-<p>La Résidence Oasis loue sept appartements à Filfila, à 700 m de la plage : des studios pour 3 personnes, des F2 pour 4 et un F3 pour 8. Vous parlez directement avec le propriétaire <a href="/fr/contact">par WhatsApp, Telegram ou téléphone</a>.</p>
+<p>La Résidence Oasis loue sept appartements à Filfila, à 600 m de la plage : des studios pour 3 personnes, des F2 pour 4 et un F3 pour 8. Vous parlez directement avec le propriétaire <a href="/fr/contact">par WhatsApp, Telegram ou téléphone</a>.</p>
 
 <h2>Conclusion</h2>
 
@@ -131,13 +131,13 @@ faq:
 <p class="p2">Trois jours permettent de voir la plage de Filfila, Stora avec le centre de Skikda, puis Guerbès ou la Grande Plage. Ajoutez une journée pour Collo, à 1 h 35 de route, et une autre pour le cap Bougaroun, à 2 h.</p>
 
 <h3 class="p1">Quelle est la plus belle plage de la wilaya de Skikda ?</h3>
-<p class="p2">C'est une question de goût. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite, longue de 7 km et à 700 m à pied de la résidence. La Grande Plage, à Aïn Zouit, est à 33 km. À l'est, la plage Sophia et la plage Guerbaz n° 1 sont des plages sauvages.</p>
+<p class="p2">C'est une question de goût. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, gratuite, longue de 7 km et à 600 m à pied de la résidence. La Grande Plage, à Aïn Zouit, est à 33 km. À l'est, la plage Sophia et la plage Guerbaz n° 1 sont des plages sauvages.</p>
 
 <h3 class="p1">Quels sites patrimoniaux visiter dans la wilaya de Skikda ?</h3>
 <p class="p2">Skikda occupe l'emplacement de l'antique Rusicade, et les vestiges de son théâtre romain sont au centre de la ville. Les jours d'ouverture du théâtre et du musée ne sont pas confirmés : demandez sur place.</p>
 
 <h3 class="p1">Faut-il une voiture pour visiter les sites touristiques de la wilaya ?</h3>
-<p class="p2">Pas pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m à pied de la résidence. Pour Stora, Guerbès, Collo ou le cap Bougaroun, une voiture est utile. En taxi, fixez le prix et l'heure du retour avant le départ.</p>
+<p class="p2">Pas pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m à pied de la résidence. Pour Stora, Guerbès, Collo ou le cap Bougaroun, une voiture est utile. En taxi, fixez le prix et l'heure du retour avant le départ.</p>
 
 <h3 class="p1">Où loger pour visiter facilement toute la wilaya de Skikda ?</h3>
 <p class="p2">À Filfila, la plage est à pied, le centre de Skikda à 25 min de route et Stora à un peu moins de 30 min. Collo et le cap Bougaroun demandent une journée. La Résidence Oasis y loue sept appartements pour 3 à 8 personnes.</p>

@@ -136,7 +136,7 @@ faq:
 
 <h2>Where to stay in Filfila for a comfortable holiday</h2>
 
-<p>For travelers who ultimately choose a furnished apartment, the Jeanne d'Arc district in Filfila, 700 m from the sea, remains one of the most convenient spots in Skikda province. The <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis cover different budgets and group sizes, from a studio for three up to an F3 with a private terrace for eight. The <a href="/en/gallery">residence photo gallery</a> lets you see all the apartments before booking.</p>
+<p>For travelers who ultimately choose a furnished apartment, the Jeanne d'Arc district in Filfila, 600 m from the sea, remains one of the most convenient spots in Skikda province. The <a href="/en/apartments">available studios and F2/F3 units</a> at Résidence Oasis cover different budgets and group sizes, from a studio for three up to an F3 with a private terrace for eight. The <a href="/en/gallery">residence photo gallery</a> lets you see all the apartments before booking.</p>
 
 <h3>Booking and practical terms</h3>
 

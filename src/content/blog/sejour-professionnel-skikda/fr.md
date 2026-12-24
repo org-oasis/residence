@@ -28,7 +28,7 @@ faq:
     a: "Les deux aéroports les plus proches sont Constantine (Mohamed Boudiaf), à environ 100 km, et Annaba (Rabah Bitat), à environ 100 km ; aucun aéroport ne dessert directement Skikda. Un transfert privé réservé à l'avance ou une voiture de location restent les options les plus fiables pour une arrivée professionnelle avec un horaire à respecter."
 ---
 
-<p><strong>Skikda</strong> convient à un séjour professionnel grâce à une offre de logement meublé adaptée aux missions courtes comme aux déplacements prolongés. La Résidence Oasis à Filfila, à 20 km du centre-ville et à 700 m de la mer, propose 7 appartements avec Wi-Fi haut débit, cuisine équipée et climatisation, avec une remise de 10 % dès 7 nuits pour une mission de plusieurs semaines.</p>
+<p><strong>Skikda</strong> convient à un séjour professionnel grâce à une offre de logement meublé adaptée aux missions courtes comme aux déplacements prolongés. La Résidence Oasis à Filfila, à 20 km du centre-ville et à 600 m de la mer, propose 7 appartements avec Wi-Fi haut débit, cuisine équipée et climatisation, avec une remise de 10 % dès 7 nuits pour une mission de plusieurs semaines.</p>
 
 <p>Skikda est une wilaya portuaire et industrielle de l'est algérien, ce qui génère un flux régulier de cadres, techniciens et fournisseurs en déplacement vers la ville et sa périphérie. Pour ce type de séjour, l'hôtel n'est pas toujours la solution la plus pratique ni la plus économique sur la durée. Cet article détaille pourquoi un appartement meublé répond bien aux besoins d'un séjour professionnel, quel format choisir selon la taille de la mission, et comment organiser la réservation et la logistique depuis l'un des deux aéroports desservant la région.</p>
 
@@ -88,7 +88,7 @@ faq:
 
 <h2>Organiser le quotidien pendant une mission de plusieurs semaines</h2>
 
-<p>Au-delà du logement lui-même, un déplacement professionnel prolongé implique une organisation quotidienne différente d'un court séjour touristique. Le lave-linge inclus dans chaque appartement évite de dépendre d'un pressing pour l'entretien du linge de travail sur plusieurs semaines. Les commerces et restaurants de Filfila et du centre de Skikda couvrent les besoins courants, et la proximité de la mer à 700 m permet de décompresser en fin de journée sans devoir organiser une sortie complexe.</p>
+<p>Au-delà du logement lui-même, un déplacement professionnel prolongé implique une organisation quotidienne différente d'un court séjour touristique. Le lave-linge inclus dans chaque appartement évite de dépendre d'un pressing pour l'entretien du linge de travail sur plusieurs semaines. Les commerces et restaurants de Filfila et du centre de Skikda couvrent les besoins courants, et la proximité de la mer à 600 m permet de décompresser en fin de journée sans devoir organiser une sortie complexe.</p>
 
 <h2>Erreurs fréquentes à éviter pour un séjour professionnel</h2>
 

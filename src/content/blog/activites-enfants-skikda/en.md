@@ -119,7 +119,7 @@ faq:
 
 <h2>Where to stay to enjoy children's activities in Skikda</h2>
 
-<p>The choice of accommodation directly affects ease of access to activities. Filfila, 700 m from the sea, lets you reach the beach on foot and sits in the same sector as the Marina d'Or Water Park, cutting daily trips with children. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers enough space for a family with several children, with a terrace useful for extending the day outdoors after the beach.</p>
+<p>The choice of accommodation directly affects ease of access to activities. Filfila, 600 m from the sea, lets you reach the beach on foot and sits in the same sector as the Marina d'Or Water Park, cutting daily trips with children. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers enough space for a family with several children, with a terrace useful for extending the day outdoors after the beach.</p>
 
 <h2>Conclusion</h2>
 

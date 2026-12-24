@@ -96,7 +96,7 @@ faq:
 
 <h2>Where to stay for a successful diving outing</h2>
 
-<p>Filfila, 700 m from the sea, offers a practical position for preparing a diving or snorkeling outing: the nearby coves remain quickly accessible, and Stora, the starting point for excursions towards Cap Bougaroun, is reached by car in a short time. Checking <a href="/en/apartments">our apartments in Filfila</a> makes it easy to compare formats depending on group size, and the <a href="/en/contact">contact page and directions</a> remains the most direct channel for organising a stay around this activity.</p>
+<p>Filfila, 600 m from the sea, offers a practical position for preparing a diving or snorkeling outing: the nearby coves remain quickly accessible, and Stora, the starting point for excursions towards Cap Bougaroun, is reached by car in a short time. Checking <a href="/en/apartments">our apartments in Filfila</a> makes it easy to compare formats depending on group size, and the <a href="/en/contact">contact page and directions</a> remains the most direct channel for organising a stay around this activity.</p>
 
 <h2>Common mistakes to avoid</h2>
 

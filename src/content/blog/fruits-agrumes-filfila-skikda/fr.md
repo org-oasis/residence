@@ -56,7 +56,7 @@ faq:
 
 <h3>Les commerces de proximité du quartier Jeanne d'Arc</h3>
 
-<p>Pour un dépannage rapide ou de petites quantités, les commerces de proximité du quartier Jeanne d'Arc à Filfila suffisent largement, à quelques minutes à pied de la résidence, à 700 m de la mer.</p>
+<p>Pour un dépannage rapide ou de petites quantités, les commerces de proximité du quartier Jeanne d'Arc à Filfila suffisent largement, à quelques minutes à pied de la résidence, à 600 m de la mer.</p>
 
 <h3>Le marché traditionnel du centre-ville de Skikda</h3>
 

@@ -25,12 +25,12 @@ faq:
   - q: "Faut-il louer une voiture uniquement pour ce trajet ?"
     a: "Non, un taxi suffit pour un aller-retour ponctuel. Une voiture devient utile pour plusieurs sorties plus longues, comme Collo, Chetaïbi ou la Grande Plage."
   - q: "La Résidence Oasis est-elle plus proche de la mer ou du centre-ville ?"
-    a: "De la mer : la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied. Le centre-ville de Skikda est à 20 km."
+    a: "De la mer : la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, soit environ 10 minutes à pied. Le centre-ville de Skikda est à 20 km."
   - q: "Passe-t-on par Skikda en arrivant de l'aéroport ?"
     a: "Pas nécessairement. Depuis Constantine comme depuis Annaba, les itinéraires habituels rejoignent Filfila sans traverser le centre-ville. Compter environ 1 h 30 de route sans circulation."
 ---
 
-<p>Le centre-ville de Skikda se trouve à environ <strong>20 km</strong> de Filfila, soit 25 minutes en voiture ou en taxi sans circulation, et plutôt 30 minutes aux heures chargées. Le trajet passe par la voie rapide du bord de mer. La plage Larbi Ben M'hidi (côté Jeanne d'Arc), elle, se rejoint à pied, à 700 m de la résidence.</p>
+<p>Le centre-ville de Skikda se trouve à environ <strong>20 km</strong> de Filfila, soit 25 minutes en voiture ou en taxi sans circulation, et plutôt 30 minutes aux heures chargées. Le trajet passe par la voie rapide du bord de mer. La plage Larbi Ben M'hidi (côté Jeanne d'Arc), elle, se rejoint à pied, à 600 m de la résidence.</p>
 
 <p>Cet article détaille l'itinéraire, les moyens de transport et les autres distances utiles depuis Filfila, de Stora jusqu'aux aéroports de Constantine et d'Annaba.</p>
 
@@ -66,7 +66,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>À pied</td><td>Parc aquatique, billet à prévoir</td></tr>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>Environ 10 min à pied</td><td>Baignade au quotidien</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m</td><td>Environ 10 min à pied</td><td>Baignade au quotidien</td></tr>
     <tr><td>Centre-ville de Skikda</td><td>≈ 20 km</td><td>25 min</td><td>Demi-journée</td></tr>
     <tr><td>Stora</td><td>≈ 22 km</td><td>Un peu moins de 30 min</td><td>Demi-journée</td></tr>
     <tr><td>Guerbes</td><td>≈ 23 km</td><td>30 min</td><td>Demi-journée</td></tr>
@@ -133,7 +133,7 @@ faq:
 <p class="p2">Non, un <strong>taxi suffit</strong> pour un aller-retour ponctuel. Une voiture devient utile pour plusieurs sorties plus longues, comme Collo, Chetaïbi ou la Grande Plage.</p>
 
 <h3 class="p1">La Résidence Oasis est-elle plus proche de la mer ou du centre-ville ?</h3>
-<p class="p2">De la <strong>mer</strong> : la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied. Le centre-ville de Skikda est à 20 km.</p>
+<p class="p2">De la <strong>mer</strong> : la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, soit environ 10 minutes à pied. Le centre-ville de Skikda est à 20 km.</p>
 
 <h3 class="p1">Passe-t-on par Skikda en arrivant de l'aéroport ?</h3>
 <p class="p2">Pas nécessairement. Depuis Constantine comme depuis Annaba, les itinéraires habituels rejoignent Filfila <strong>sans traverser le centre-ville</strong>. Compter environ 1 h 30 de route sans circulation.</p>

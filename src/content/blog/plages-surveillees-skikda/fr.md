@@ -25,7 +25,7 @@ faq:
   - q: "Que faire sur une plage sans surveillance ?"
     a: "Vérifiez d'abord que la baignade n'y est pas interdite. Sinon, restez là où vous avez pied, à plusieurs, sans quitter les enfants des yeux, avec un téléphone chargé."
   - q: "La plage la plus proche de Filfila est-elle surveillée ?"
-    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence, était autorisée en 2023 entre les postes de la Protection civile. Installez-vous près de l'un d'eux."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m de la résidence, était autorisée en 2023 entre les postes de la Protection civile. Installez-vous près de l'un d'eux."
 ---
 
 <p>Oui, <strong>il existe des plages surveillées à Skikda</strong>. Chaque été, la Protection civile tient des postes de secours sur les plages où la baignade est autorisée. En juin 2025, la presse en a annoncé 36 dans la wilaya, réparties sur dix communes côtières. Les autres plages ne sont pas surveillées, et sur beaucoup d'entre elles la baignade est interdite.</p>
@@ -102,7 +102,7 @@ faq:
 
 <h2>Où loger pour profiter des plages en toute sérénité</h2>
 
-<p>Le choix du logement influence indirectement la sécurité perçue du séjour : plus l'hébergement est proche de la mer, moins les trajets sont longs, et plus il est simple de rentrer rapidement en cas de fatigue, de coup de soleil ou de changement météo. La Résidence Oasis se situe à 700 m de la plage Larbi Ben M'hidi, dans le quartier Jeanne d'Arc à Filfila, soit 8 à 10 minutes de marche. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie, et le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> convient particulièrement bien à un séjour familial avec plusieurs sorties plage par jour.</p>
+<p>Le choix du logement influence indirectement la sécurité perçue du séjour : plus l'hébergement est proche de la mer, moins les trajets sont longs, et plus il est simple de rentrer rapidement en cas de fatigue, de coup de soleil ou de changement météo. La Résidence Oasis se situe à 600 m de la plage Larbi Ben M'hidi, dans le quartier Jeanne d'Arc à Filfila, soit 8 à 10 minutes de marche. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie, et le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> convient particulièrement bien à un séjour familial avec plusieurs sorties plage par jour.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -132,4 +132,4 @@ faq:
 <p class="p2">Vérifiez d'abord que la baignade n'y est pas interdite. Sinon, restez <strong>là où vous avez pied</strong>, à plusieurs, sans quitter les enfants des yeux, avec un téléphone chargé.</p>
 
 <h3 class="p1">La plage la plus proche de Filfila est-elle surveillée ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence, était autorisée en 2023 <strong>entre les postes de la Protection civile</strong>. Installez-vous près de l'un d'eux.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m de la résidence, était autorisée en 2023 <strong>entre les postes de la Protection civile</strong>. Installez-vous près de l'un d'eux.</p>

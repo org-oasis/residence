@@ -99,7 +99,7 @@ faq:
 
 <h2>Staying between the sea and the forest</h2>
 
-<p>Résidence Oasis is in the Jeanne d'Arc district, 700 m from the sea. The forest and the wetland are reached by car. The <a href="/en/apartments">studio, F2 and F3 apartments</a> sleep 3 to 8 people, from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+<p>Résidence Oasis is in the Jeanne d'Arc district, 600 m from the sea. The forest and the wetland are reached by car. The <a href="/en/apartments">studio, F2 and F3 apartments</a> sleep 3 to 8 people, from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

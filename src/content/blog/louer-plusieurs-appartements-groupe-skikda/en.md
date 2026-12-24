@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01.avif"
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "Can Résidence Oasis host a large group of more than 8 people?"
-    a: "Yes, by booking several apartments at the same time. The residence has 7 independent apartments (one studio, five F2 units including one with a jacuzzi, and one F3 with a terrace), each bookable separately. A single apartment tops out at 8 people (the F3), but combining several units lets you house a much larger group while keeping everyone on the same site, 700 m from the sea."
+    a: "Yes, by booking several apartments at the same time. The residence has 7 independent apartments (one studio, five F2 units including one with a jacuzzi, and one F3 with a terrace), each bookable separately. A single apartment tops out at 8 people (the F3), but combining several units lets you house a much larger group while keeping everyone on the same site, 600 m from the sea."
   - q: "How many people can you house in total by booking the whole residence?"
     a: "Adding up the base capacity of the 7 apartments (3 + 4 + 4 + 4 + 4 + 4 + 8), the residence can host up to 31 people at standard capacity. With the option to add up to {{EXTRA_PERSON_MAX}} extra guests per apartment for a surcharge, the total maximum climbs to around 45 people spread across the 7 apartments."
   - q: "How do you book several apartments at once?"
@@ -34,7 +34,7 @@ faq:
 
 <h2>A residence built to host a large group</h2>
 
-<p><strong>Résidence Oasis</strong>, in Filfila, 700 m from the sea, brings together 7 furnished apartments on one site: a studio, five F2 apartments (including one with a private jacuzzi), and one F3 with a private terrace. Each apartment is booked independently, making it possible to put together a tailored combination based on the number of guests and how the group wants to be split up.</p>
+<p><strong>Résidence Oasis</strong>, in Filfila, 600 m from the sea, brings together 7 furnished apartments on one site: a studio, five F2 apartments (including one with a private jacuzzi), and one F3 with a private terrace. Each apartment is booked independently, making it possible to put together a tailored combination based on the number of guests and how the group wants to be split up.</p>
 
 <h3>Seven independent apartments under one roof</h3>
 
@@ -118,7 +118,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can Résidence Oasis host a large group of more than 8 people?</h3>
-<p class="p2">Yes, by <strong>booking several apartments at once</strong>. The residence has 7 independent apartments, each bookable separately, allowing a much larger group to stay than a single apartment while remaining on the same site, 700 m from the sea.</p>
+<p class="p2">Yes, by <strong>booking several apartments at once</strong>. The residence has 7 independent apartments, each bookable separately, allowing a much larger group to stay than a single apartment while remaining on the same site, 600 m from the sea.</p>
 
 <h3 class="p1">How many people can you house in total by booking the whole residence?</h3>
 <p class="p2">Adding up the base capacity of the 7 apartments (3 + 4 + 4 + 4 + 4 + 4 + 8), the residence houses up to <strong>31 people at standard capacity</strong>, and up to around <strong>45 people</strong> with the {{EXTRA_PERSON_MAX}}-guest surcharge per apartment.</p>

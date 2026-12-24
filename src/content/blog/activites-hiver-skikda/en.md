@@ -103,7 +103,7 @@ faq:
 
 <h2>Where to stay to enjoy winter in Skikda</h2>
 
-<p>Résidence Oasis, in the Jeanne d'Arc neighborhood of Filfila, sits 700 m from the sea, a location that stays pleasant even outside the swimming season for daily coastal walks. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travelers to extended families visiting for the holidays.</p>
+<p>Résidence Oasis, in the Jeanne d'Arc neighborhood of Filfila, sits 600 m from the sea, a location that stays pleasant even outside the swimming season for daily coastal walks. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travelers to extended families visiting for the holidays.</p>
 
 <h3>The jacuzzi, an obvious winter asset</h3>
 

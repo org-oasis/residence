@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 faq:
   - q: "Y a-t-il des sources thermales directement à Skikda ou à Filfila ?"
-    a: "Non. Le littoral de Skikda et de Filfila ne compte pas de station thermale ni de source chaude aménagée. La mer, à 700 m de la Résidence Oasis, reste l'attraction principale de la zone, complétée par les excursions vers Stora, Collo ou le cap Bougaroun plutôt que par un thermalisme local."
+    a: "Non. Le littoral de Skikda et de Filfila ne compte pas de station thermale ni de source chaude aménagée. La mer, à 600 m de la Résidence Oasis, reste l'attraction principale de la zone, complétée par les excursions vers Stora, Collo ou le cap Bougaroun plutôt que par un thermalisme local."
   - q: "Où se trouvent les sources thermales les plus connues de l'est algérien ?"
     a: "Les sites thermaux les plus réputés de l'est du pays se trouvent dans les wilayas voisines, notamment du côté de Guelma, à environ 89 km et 1 heure 35 de route de Filfila. L'aller-retour dans la journée est possible, comme vers Constantine (environ 90 km, 1 heure 20) ou Annaba (environ 85 km, 1 heure 25)."
   - q: "Peut-on combiner une visite de sources thermales avec un séjour à Filfila ?"
@@ -28,7 +28,7 @@ faq:
     a: "Le printemps et le début de l'automne restent les périodes les plus confortables pour faire la route, hors de la chaleur la plus forte de juillet-août. En été, mieux vaut réserver les journées à la mer et aux excursions courtes autour de Filfila."
 ---
 
-<p>Il n'existe <strong>aucune source thermale aménagée à Skikda ni à Filfila</strong>. La mer, à 700 m de la Résidence Oasis, reste l'attraction principale de la zone. Les sites thermaux réputés de l'est algérien se trouvent dans des wilayas voisines, notamment du côté de Guelma, à environ 89 km et 1 heure 35 de route de Filfila : une excursion à la journée est possible.</p>
+<p>Il n'existe <strong>aucune source thermale aménagée à Skikda ni à Filfila</strong>. La mer, à 600 m de la Résidence Oasis, reste l'attraction principale de la zone. Les sites thermaux réputés de l'est algérien se trouvent dans des wilayas voisines, notamment du côté de Guelma, à environ 89 km et 1 heure 35 de route de Filfila : une excursion à la journée est possible.</p>
 
 <p>La question revient pourtant régulièrement chez les voyageurs qui préparent un séjour à Filfila : existe-t-il un hammam naturel ou une source chaude à proximité de la résidence ? Cet article fait le point honnêtement sur ce que propose réellement la région, où chercher si l'on tient absolument à ce type de sortie, et quelles alternatives bien-être existent sans quitter Filfila.</p>
 
@@ -97,7 +97,7 @@ faq:
 
 <h2>Où loger à Filfila pour ce type de séjour</h2>
 
-<p>La Résidence Oasis se situe à 700 m de la mer, dans le quartier de Filfila, un point de départ pratique aussi bien pour les journées de plage que pour les excursions vers l'intérieur des terres. Les tarifs démarrent à partir de {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € la nuit selon la saison, avec une remise de 10 % à partir de 7 nuits. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans caution demandée.</p>
+<p>La Résidence Oasis se situe à 600 m de la mer, dans le quartier de Filfila, un point de départ pratique aussi bien pour les journées de plage que pour les excursions vers l'intérieur des terres. Les tarifs démarrent à partir de {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € la nuit selon la saison, avec une remise de 10 % à partir de 7 nuits. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans caution demandée.</p>
 
 <h2>Conclusion</h2>
 
@@ -106,7 +106,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Y a-t-il des sources thermales directement à Skikda ou à Filfila ?</h3>
-<p class="p2">Non. Le littoral de Skikda et de Filfila ne compte <strong>pas de station thermale</strong> ni de source chaude aménagée. La mer, à 700 m de la Résidence Oasis, reste l'attraction principale de la zone.</p>
+<p class="p2">Non. Le littoral de Skikda et de Filfila ne compte <strong>pas de station thermale</strong> ni de source chaude aménagée. La mer, à 600 m de la Résidence Oasis, reste l'attraction principale de la zone.</p>
 
 <h3 class="p1">Où se trouvent les sources thermales les plus connues de l'est algérien ?</h3>
 <p class="p2">Les sites thermaux les plus réputés se trouvent dans les <strong>wilayas voisines</strong>, notamment du côté de Guelma, à environ 89 km et <strong>1 heure 35 de route</strong> de Filfila. L'aller-retour dans la journée est possible, comme vers Constantine (environ 90 km, 1 heure 20) ou Annaba (environ 85 km, 1 heure 25).</p>

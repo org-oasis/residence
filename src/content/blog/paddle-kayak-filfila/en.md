@@ -4,7 +4,7 @@ description: "Paddleboarding and kayaking in Filfila, Skikda: where to go, gear 
 heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "Can you paddleboard and kayak in Filfila?"
-    a: "Yes. Filfila's beaches, 700 m from Résidence Oasis, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing."
+    a: "Yes. Filfila's beaches, 600 m from Résidence Oasis, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing."
   - q: "What's the difference between paddleboarding and kayaking for a beginner?"
     a: "Paddleboarding is practised standing on a board and mainly works your balance; it suits a short outing, often solo. Kayaking is practised seated, gives more stability from the first strokes, and lets you cover a longer distance without excessive fatigue, including two-up on a tandem kayak."
   - q: "Where can you rent paddleboard or kayak gear in Filfila?"
@@ -17,7 +17,7 @@ faq:
     a: "Yes, it's a good way to vary an active stay. A morning paddleboard or kayak session near Filfila pairs well with an afternoon boat excursion from Stora harbour, about 30 minutes by car, to discover the rocky coast's coves otherwise unreachable."
 ---
 
-<p>Yes, <strong>paddleboarding and kayaking</strong> are easy to practise along Filfila's beaches, 700 m from Résidence Oasis, in water that is often calm early in the morning and reaches around 26°C in August. The bathing season runs from June to November, leaving a wide window to get started or practise more regularly on this stretch of the Skikda coastline.</p>
+<p>Yes, <strong>paddleboarding and kayaking</strong> are easy to practise along Filfila's beaches, 600 m from Résidence Oasis, in water that is often calm early in the morning and reaches around 26°C in August. The bathing season runs from June to November, leaving a wide window to get started or practise more regularly on this stretch of the Skikda coastline.</p>
 
 <p>For a traveller planning an active stay in Filfila, paddleboarding and kayaking often remain a last-minute discovery rather than a reason to travel in themselves, alongside classic swimming. This article details what these two activities actually offer on the Skikda coast, the practical differences between them, where and how to rent gear, precautions to know as a family, and the best way to combine them with the rest of a programme built around Filfila.</p>
 
@@ -107,7 +107,7 @@ faq:
 
 <h2>Where to stay to enjoy paddleboarding and kayaking in Filfila</h2>
 
-<p>To easily combine a morning paddleboard or kayak session with a classic beach day, staying in the Jeanne d'Arc district in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, with quick access to the area's beaches. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people, with up to {{EXTRA_PERSON_MAX}} extra guests possible for a surcharge of {{EXTRA_PERSON_EUR}} €/night per person.</p>
+<p>To easily combine a morning paddleboard or kayak session with a classic beach day, staying in the Jeanne d'Arc district in Filfila remains the most practical solution. Résidence Oasis sits 600 m from the sea, with quick access to the area's beaches. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people, with up to {{EXTRA_PERSON_MAX}} extra guests possible for a surcharge of {{EXTRA_PERSON_EUR}} €/night per person.</p>
 
 {{PRICING_TABLE}}
 
@@ -124,7 +124,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you paddleboard and kayak in Filfila?</h3>
-<p class="p2">Yes. Filfila's beaches, <strong>700 m from Résidence Oasis</strong>, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing.</p>
+<p class="p2">Yes. Filfila's beaches, <strong>600 m from Résidence Oasis</strong>, often have calm water early in the morning, suited to both paddleboarding and kayaking, with a temperature near 26°C in August. The bathing season runs from June to November. Stay close to shore: paddling all the way to Stora is not a leisure outing.</p>
 
 <h3 class="p1">What's the difference between paddleboarding and kayaking for a beginner?</h3>
 <p class="p2"><strong>Paddleboarding</strong> is practised standing and mainly works your balance, for a short outing. <strong>Kayaking</strong> is practised seated, gives more stability and lets you cover a longer distance, including two-up on a tandem model.</p>

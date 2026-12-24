@@ -113,7 +113,7 @@ faq:
 
 <h2>Où loger pour vivre ces traditions au quotidien</h2>
 
-<p>Loger à Filfila, dans le quartier Jeanne d'Arc, à seulement 700 m de la mer, permet de combiner un séjour balnéaire classique avec des sorties régulières vers le centre-ville historique de Skikda, à environ 20 km, pour observer ces traditions de plus près. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis offrent une base pratique pour organiser ces sorties culturelles à son rythme, entre deux journées de plage.</p>
+<p>Loger à Filfila, dans le quartier Jeanne d'Arc, à seulement 600 m de la mer, permet de combiner un séjour balnéaire classique avec des sorties régulières vers le centre-ville historique de Skikda, à environ 20 km, pour observer ces traditions de plus près. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis offrent une base pratique pour organiser ces sorties culturelles à son rythme, entre deux journées de plage.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

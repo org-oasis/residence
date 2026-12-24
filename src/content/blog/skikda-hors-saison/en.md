@@ -98,7 +98,7 @@ faq:
 
 <h2>Where to stay in Skikda off-season</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea, making it a practical base whatever period you choose. The <a href="/en/apartments">available studios and F2/F3 units</a> offer different formats suited to an off-season stay, from a couple curious about heritage to a family on an excursion. For a cosy stay after a day walking the coastline, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> makes real sense in autumn or winter.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea, making it a practical base whatever period you choose. The <a href="/en/apartments">available studios and F2/F3 units</a> offer different formats suited to an off-season stay, from a couple curious about heritage to a family on an excursion. For a cosy stay after a day walking the coastline, the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> makes real sense in autumn or winter.</p>
 
 <p>To picture the residence before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look at the setting and apartments available year-round.</p>
 
@@ -114,7 +114,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda off-season</strong> clearly deserves a visit for anyone not looking purely for the beach: mild climate, heritage, coastal hikes and noticeably more accessible rates add up to a different but equally valid experience compared with summer. Staying in Filfila, 700 m from the sea, lets you make the most of this quieter period while keeping quick access to the coast on sunny days. To compare available formats and plan an off-season stay, check <a href="/en/apartments">all residence accommodations</a> and <a href="/en/blog">more tips on the blog</a> to plan every step of the trip.</p>
+<p><strong>Skikda off-season</strong> clearly deserves a visit for anyone not looking purely for the beach: mild climate, heritage, coastal hikes and noticeably more accessible rates add up to a different but equally valid experience compared with summer. Staying in Filfila, 600 m from the sea, lets you make the most of this quieter period while keeping quick access to the coast on sunny days. To compare available formats and plan an off-season stay, check <a href="/en/apartments">all residence accommodations</a> and <a href="/en/blog">more tips on the blog</a> to plan every step of the trip.</p>
 
 <h2 class="p3">FAQ</h2>
 

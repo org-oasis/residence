@@ -12,7 +12,7 @@ faq:
   - q: "Which two weeks cost the least?"
     a: "From October to May, the rate is lowest. For swimming, early October works, but no lifeguard post is open: never alone, never in rough seas, never with children in deep water. Emergency: 14 or 1021."
   - q: "Do I need to rent a car for two weeks?"
-    a: "It depends on your plans. The beach is 700 m away on foot. For several distant trips (Constantine, Annaba, Collo), compare a rental price for 14 days with the total of the taxis."
+    a: "It depends on your plans. The beach is 600 m away on foot. For several distant trips (Constantine, Annaba, Collo), compare a rental price for 14 days with the total of the taxis."
   - q: "How much do I pay in advance for two weeks?"
     a: "A single night, by CCP transfer, as for a shorter stay. The rest is paid on arrival, in dinars or euros, with no security deposit."
 ---
@@ -78,7 +78,7 @@ faq:
     <tr><th>Trip</th><th>Distance</th><th>Time</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>About 10 minutes on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m</td><td>About 10 minutes on foot</td></tr>
     <tr><td>Centre of Skikda</td><td>20 km</td><td>25 minutes</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>Just under 30 minutes</td></tr>
     <tr><td>Constantine</td><td>90 km</td><td>1 h 20</td></tr>
@@ -119,7 +119,7 @@ faq:
 <p class="p2">From October to May, the rate is lowest. For swimming, <strong>early October</strong> works, but no lifeguard post is open: never alone, never in rough seas, never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">Do I need to rent a car for two weeks?</h3>
-<p class="p2">It depends on your plans. The beach is <strong>700 m away on foot</strong>. For several distant trips (Constantine, Annaba, Collo), compare a rental price for 14 days with the total of the taxis.</p>
+<p class="p2">It depends on your plans. The beach is <strong>600 m away on foot</strong>. For several distant trips (Constantine, Annaba, Collo), compare a rental price for 14 days with the total of the taxis.</p>
 
 <h3 class="p1">How much do I pay in advance for two weeks?</h3>
 <p class="p2"><strong>A single night, by CCP transfer</strong>, as for a shorter stay. The rest is paid on arrival, in dinars or euros, with no security deposit.</p>

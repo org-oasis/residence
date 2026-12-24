@@ -17,7 +17,7 @@ faq:
     a: "Most traditional oriental pastries are vegetarian, made from semolina, honey, almonds or walnuts. They are generally not vegan, however, since butter, honey and sometimes eggs are part of the classic recipe."
 ---
 
-<p>Eating <strong>vegetarian in Skikda</strong> is possible, but it takes a bit of planning: the offer of dedicated restaurants is limited, as local cuisine stays centred on meat and fish. The most reliable solution for a smooth stay remains cooking for yourself, for instance in one of the <strong>7 equipped apartments</strong> of Résidence Oasis in Filfila, 700 m from the sea, using fresh produce bought on site.</p>
+<p>Eating <strong>vegetarian in Skikda</strong> is possible, but it takes a bit of planning: the offer of dedicated restaurants is limited, as local cuisine stays centred on meat and fish. The most reliable solution for a smooth stay remains cooking for yourself, for instance in one of the <strong>7 equipped apartments</strong> of Résidence Oasis in Filfila, 600 m from the sea, using fresh produce bought on site.</p>
 
 <p>This article looks at the real offer of suitable restaurants, the traditional dishes that are naturally vegetarian, the difference with a strict vegan diet, and the practical solution of cooking in an equipped apartment rather than relying solely on local restaurants.</p>
 
@@ -110,7 +110,7 @@ faq:
 
 <h2>Where to stay to cook easily in Filfila</h2>
 
-<p>To combine home-cooked meals with occasional outings, staying in an apartment with a full kitchen in Filfila remains the most practical solution, just 700 m from the sea. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveller to a family, each with its own equipped kitchen.</p>
+<p>To combine home-cooked meals with occasional outings, staying in an apartment with a full kitchen in Filfila remains the most practical solution, just 600 m from the sea. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveller to a family, each with its own equipped kitchen.</p>
 
 <h3>Booking and practical arrangements</h3>
 

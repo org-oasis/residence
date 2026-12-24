@@ -59,7 +59,7 @@ faq:
 
 <ul>
   <li>La résidence, d'après l'adresse de la <a href="/fr/contact">page de contact</a></li>
-  <li>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m, soit environ 10 minutes à pied</li>
+  <li>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m, soit environ 10 minutes à pied</li>
   <li>Le centre de Skikda, à environ 20 km, et Stora, à environ 22 km</li>
   <li>L'aéroport d'arrivée : Constantine ou Annaba, à environ 100 km chacun</li>
   <li>Une pharmacie et une station-service, une fois sur place</li>

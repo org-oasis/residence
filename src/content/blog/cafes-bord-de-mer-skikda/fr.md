@@ -25,7 +25,7 @@ faq:
   - q: "Un café en bord de mer convient-il pour travailler ou lire tranquillement ?"
     a: "Cela dépend surtout de l'heure et de la saison. Tôt le matin ou hors haute saison, l'ambiance reste calme et propice à la lecture. En pleine saison estivale, l'affluence et l'animation rendent l'expérience plus sociale que studieuse."
   - q: "Peut-on préparer son propre café face à la mer sans sortir ?"
-    a: "Oui, tous les appartements de la Résidence Oasis à Filfila disposent d'une cuisine équipée, ce qui permet de préparer son café ou son thé sur place. La résidence se situe à 700 m de la mer, à quelques minutes à pied d'un balcon ou d'un banc face à l'eau pour le déguster."
+    a: "Oui, tous les appartements de la Résidence Oasis à Filfila disposent d'une cuisine équipée, ce qui permet de préparer son café ou son thé sur place. La résidence se situe à 600 m de la mer, à quelques minutes à pied d'un balcon ou d'un banc face à l'eau pour le déguster."
 ---
 
 <p>Oui, plusieurs <strong>cafés en bord de mer à Skikda</strong> existent, surtout autour de Filfila et du port de Stora, à environ 30 minutes de route l'un de l'autre. L'offre reste concentrée sur ces deux pôles balnéaires plutôt qu'étalée sur toute la côte de la wilaya, avec une carte simple centrée sur le café algérois, le thé à la menthe et la vue sur la Méditerranée.</p>
@@ -114,7 +114,7 @@ faq:
 
 <h2>Où loger pour profiter des cafés en bord de mer</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, à distance de marche des zones les plus tranquilles du littoral, et à environ 30 minutes de route de Stora pour une sortie café-port de pêche. Sept appartements sont disponibles, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, et la <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser l'environnement.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, à distance de marche des zones les plus tranquilles du littoral, et à environ 30 minutes de route de Stora pour une sortie café-port de pêche. Sept appartements sont disponibles, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, et la <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser l'environnement.</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP, solde à l'arrivée en dinars ou en euros, sans aucune caution demandée. Une remise de 10 % s'applique à partir de 7 nuits. Les tarifs de base démarrent à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour un studio hors haute saison ; {{PRICING_TABLE}} détaille l'ensemble des formats. La <a href="/fr/contact">page contact et plan d'accès</a> permet de poser toute question avant de réserver.</p>
 
@@ -140,4 +140,4 @@ faq:
 <p class="p2">Cela dépend de l'heure et de la saison. Tôt le matin ou hors haute saison, l'ambiance reste calme. En pleine saison estivale, l'affluence rend l'expérience plus sociale que studieuse.</p>
 
 <h3 class="p1">Peut-on préparer son propre café face à la mer sans sortir ?</h3>
-<p class="p2">Oui, tous les appartements de la <strong>Résidence Oasis</strong> à Filfila disposent d'une cuisine équipée. La résidence se situe à 700 m de la mer, à quelques minutes à pied d'un point de vue sur l'eau.</p>
+<p class="p2">Oui, tous les appartements de la <strong>Résidence Oasis</strong> à Filfila disposent d'une cuisine équipée. La résidence se situe à 600 m de la mer, à quelques minutes à pied d'un point de vue sur l'eau.</p>

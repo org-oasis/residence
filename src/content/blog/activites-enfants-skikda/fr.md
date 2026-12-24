@@ -130,7 +130,7 @@ faq:
 
 <h2>Où loger pour profiter des activités enfants à Skikda</h2>
 
-<p>Le choix de l'hébergement influence directement la facilité d'accès aux activités. Filfila, à 700 m de la mer, permet de rejoindre la plage à pied et se situe dans le même secteur que le Marina d'Or Water Park, ce qui réduit les trajets quotidiens avec des enfants. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre un espace suffisant pour une famille avec plusieurs enfants, avec une terrasse utile pour prolonger la journée en extérieur après la plage.</p>
+<p>Le choix de l'hébergement influence directement la facilité d'accès aux activités. Filfila, à 600 m de la mer, permet de rejoindre la plage à pied et se situe dans le même secteur que le Marina d'Or Water Park, ce qui réduit les trajets quotidiens avec des enfants. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre un espace suffisant pour une famille avec plusieurs enfants, avec une terrasse utile pour prolonger la journée en extérieur après la plage.</p>
 
 <h2>Conclusion</h2>
 

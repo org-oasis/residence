@@ -19,7 +19,7 @@ faq:
 
 <p><strong>Rusica Park</strong> is one of the landmarks most often mentioned by travellers planning a stay in Filfila, even though what it actually is isn't always clear. This hotel complex, rated 4 stars, sits in Filfila's tourist hub alongside the Marina d'Or Water Park and the 5-star Royal Tulip, and serves as much as an orientation point as a destination in its own right for a family outing.</p>
 
-<p>For travellers staying in Filfila, 700 m from the sea, knowing what Rusica Park actually offers helps build a coherent stay plan: is it worth a morning visit, how does it compare with the neighbouring water park, or is it simply a geographic marker for finding your way around the area? This article details what is known about the complex, how it differs from the Marina d'Or Water Park, and how to fit it sensibly into a stay built around Filfila's beaches.</p>
+<p>For travellers staying in Filfila, 600 m from the sea, knowing what Rusica Park actually offers helps build a coherent stay plan: is it worth a morning visit, how does it compare with the neighbouring water park, or is it simply a geographic marker for finding your way around the area? This article details what is known about the complex, how it differs from the Marina d'Or Water Park, and how to fit it sensibly into a stay built around Filfila's beaches.</p>
 
 <h2>What Rusica Park actually is</h2>
 

@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "Can you go hiking in the Filfila massif?"
-    a: "Yes, outside the closure period. The wooded massif bordering the Filfila coastline offers several walking options, between coastal trails and more forested tracks, just minutes from the residence, 700 m from the sea. In 2026 a decree banned all presence in forests from 1 May to the end of October because of the fire risk: check the current rule with the town hall or the gendarmerie before setting out."
+    a: "Yes, outside the closure period. The wooded massif bordering the Filfila coastline offers several walking options, between coastal trails and more forested tracks, just minutes from the residence, 600 m from the sea. In 2026 a decree banned all presence in forests from 1 May to the end of October because of the fire risk: check the current rule with the town hall or the gendarmerie before setting out."
   - q: "Do you need a guide to hike in Filfila?"
     a: "Not essential for a short walk on the trails closest to the coast, but a guide or a locally recommended resident is useful for a longer forest outing, where waymarking isn't always consistent. Asking the local town hall before setting out is the best approach."
   - q: "What is the best season for hiking around Filfila?"
@@ -28,7 +28,7 @@ faq:
     a: "Yes, when forest access is allowed: a morning walk in the massif, then an afternoon back at Larbi Ben M'hidi beach (Jeanne d'Arc side). In summer, when the forest is closed, walk by the water instead, on this beach that is 7 km long."
 ---
 
-<p>The <strong>wooded Filfila massif</strong>, bordering the coastline just minutes from Résidence Oasis, 700 m from the sea, offers several hiking options between coastal trails and more forested tracks. It's a natural complement to the beach, easy to reach without a long trip, suited both to a short morning walk and a fuller nature outing. Forest access can be banned in summer, however: in 2026 it was banned from 1 May to the end of October because of the fire risk.</p>
+<p>The <strong>wooded Filfila massif</strong>, bordering the coastline just minutes from Résidence Oasis, 600 m from the sea, offers several hiking options between coastal trails and more forested tracks. It's a natural complement to the beach, easy to reach without a long trip, suited both to a short morning walk and a fuller nature outing. Forest access can be banned in summer, however: in 2026 it was banned from 1 May to the end of October because of the fire risk.</p>
 
 <p>For a traveler on a beach stay in Filfila, hiking is often a last-minute discovery rather than a reason for the trip itself. This article details what the Filfila massif actually offers for walking, the best way to prepare the outing, the most comfortable season, and how to combine this activity with the rest of a stay built around the beach.</p>
 
@@ -117,7 +117,7 @@ faq:
 
 <h2>Where to stay in Filfila to enjoy the massif and the beach</h2>
 
-<p>Résidence Oasis sits 700 m from the sea, in the heart of the Jeanne d'Arc neighborhood, minutes from the access points to the wooded Filfila massif. <a href="/en/apartments">Our apartments in Filfila</a> cover different group sizes, practical both for a couple on a nature getaway and for a family alternating hiking with beach days.</p>
+<p>Résidence Oasis sits 600 m from the sea, in the heart of the Jeanne d'Arc neighborhood, minutes from the access points to the wooded Filfila massif. <a href="/en/apartments">Our apartments in Filfila</a> cover different group sizes, practical both for a couple on a nature getaway and for a family alternating hiking with beach days.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no security deposit required. The <a href="/en/contact">contact page and directions</a> lets you ask about access to the massif before booking.</p>
 
@@ -128,7 +128,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you go hiking in the Filfila massif?</h3>
-<p class="p2">Yes, outside the closure period. The <strong>wooded Filfila massif</strong> offers several coastal and forest trails, minutes from the residence, 700 m from the sea. In 2026 all presence in forests was banned from 1 May to the end of October: check the current rule before setting out.</p>
+<p class="p2">Yes, outside the closure period. The <strong>wooded Filfila massif</strong> offers several coastal and forest trails, minutes from the residence, 600 m from the sea. In 2026 all presence in forests was banned from 1 May to the end of October: check the current rule before setting out.</p>
 
 <h3 class="p1">Do you need a guide to hike in Filfila?</h3>
 <p class="p2">Not essential for a short walk near the coast, but a <strong>guide or a recommended local</strong> is useful for a longer outing, since waymarking isn't always consistent.</p>

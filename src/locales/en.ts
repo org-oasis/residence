@@ -10,11 +10,11 @@ export const en = {
   seo: {
     home: {
       title: "Skikda apartments to rent near the beach | Résidence Oasis",
-      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 700 m from the beach. Fibre Wi-Fi, AC, parking. From €${PRICE_EUR_MIN} a night off season.`
+      description: `Studio, F2 with jacuzzi or F3 with terrace in Filfila, Skikda, 600 m from the beach. Fibre Wi-Fi, AC, parking. From €${PRICE_EUR_MIN} a night off season.`
     },
     apartments: {
       title: "Apartments to rent in Skikda: studio, F2, F3 | Résidence Oasis",
-      description: `Seven apartments to rent by the night in Filfila, Skikda, 700 m from the beach: studio, F2, F2 with jacuzzi, F3 with terrace. From €${PRICE_EUR_MIN} off season.`
+      description: `Seven apartments to rent by the night in Filfila, Skikda, 600 m from the beach: studio, F2, F2 with jacuzzi, F3 with terrace. From €${PRICE_EUR_MIN} off season.`
     },
     gallery: {
       title: "Residence and Apartment Photo Gallery | Résidence Oasis",
@@ -30,7 +30,7 @@ export const en = {
     },
     attractions: {
       title: "Beaches and attractions in Skikda, Filfila | Résidence Oasis",
-      description: "13 beaches, from Jeanne d’Arc 700 m away to Cap de Fer, Rusica Park, Marina d’Or, Stora harbour, the Roman theatre: distances and photos."
+      description: "13 beaches, from Jeanne d’Arc 600 m away to Cap de Fer, Rusica Park, Marina d’Or, Stora harbour, the Roman theatre: distances and photos."
     },
     restaurants: {
       title: "Restaurants in Skikda, Stora and Filfila | Résidence Oasis",
@@ -51,7 +51,7 @@ export const en = {
     },
     blogArticleSuffix: "| Résidence Oasis Blog",
     brandSuffix: "| Résidence Oasis",
-    apartmentMeta: "{label} · {name}, by the night in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, beach 700 m away. From {price} off season.",
+    apartmentMeta: "{label} · {name}, by the night in Filfila, Skikda: sleeps {guests}, {size} m², {floor}, beach 600 m away. From {price} off season.",
     /** Search titles by kind of apartment: the words people type, then what tells it apart. */
     apartmentTitles: {
       studio: "Studio to rent in Skikda, sleeps {guests} (N°{id})",
@@ -146,7 +146,7 @@ export const en = {
       },
       place: {
         title: "Where we are",
-        body: "In Filfila, 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). Rusica Park is 600 m away and the centre of Skikda 20 km away. The last 200 to 300 metres of the road are not paved.",
+        body: "In Filfila, 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side). Rusica Park is 600 m away and the centre of Skikda 20 km away. The last 200 to 300 metres of the road are not paved.",
         link: "See the beaches"
       },
       guides: {
@@ -177,7 +177,7 @@ export const en = {
     },
   },
   footer: {
-    description: "Seven furnished apartments in Filfila, 700 m from the beach.",
+    description: "Seven furnished apartments in Filfila, 600 m from the beach.",
     quickLinks: "Quick Links",
     usefulLinks: "Useful Links",
     contact: "Contact",
@@ -193,7 +193,7 @@ export const en = {
       features: {
         beachfront: {
           title: "The beach on foot",
-          description: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot."
+          description: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot."
         },
         pools: {
           title: "A water park next door",
@@ -278,7 +278,7 @@ export const en = {
       q2: "Is there a security hold?",
       a2: "No security hold. No card blocking. You pay only what is agreed.",
       q3: "How far is the beach?",
-      a3: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot.",
+      a3: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot.",
       q4: "Is the Wi-Fi fast?",
       a4: "Yes, 240 Mbps fibre with a dedicated modem per floor for better signal distribution and stable speed in every apartment. Ideal for Zoom, streaming and remote work.",
       q5: "Do you accept families with children?",
@@ -293,7 +293,7 @@ export const en = {
   },
   gallery: {
     title: "Photo Gallery",
-    subtitle: "The seven apartments in photos, and the beach 700 m away",
+    subtitle: "The seven apartments in photos, and the beach 600 m away",
     place: "Filfila, Skikda",
     filters: {
       all: "All",

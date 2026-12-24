@@ -92,7 +92,7 @@ faq:
 
 <p>Une demi-journée suffit : départ en fin de matinée, déjeuner debout en ville, promenade, puis retour à la plage. Le trajet prend environ 25 minutes dans chaque sens, davantage en juillet et en août. Pour un repas assis, le guide des <a href="/fr/blog/meilleurs-restaurants-skikda">meilleurs restaurants de Skikda</a> prend le relais.</p>
 
-<p>La Résidence Oasis, à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), compte 7 <a href="/fr/apartments">appartements avec cuisine équipée</a>. On peut donc rapporter des fraises ou du poisson et préparer le dîner soi-même. Le studio est proposé à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit en basse saison, avec 10 % de remise dès 7 nuits. La <a href="/fr/contact">réservation</a> se fait par WhatsApp, Telegram ou téléphone.</p>
+<p>La Résidence Oasis, à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), compte 7 <a href="/fr/apartments">appartements avec cuisine équipée</a>. On peut donc rapporter des fraises ou du poisson et préparer le dîner soi-même. Le studio est proposé à partir de <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong> la nuit en basse saison, avec 10 % de remise dès 7 nuits. La <a href="/fr/contact">réservation</a> se fait par WhatsApp, Telegram ou téléphone.</p>
 
 <h2 class="p3">FAQ</h2>
 

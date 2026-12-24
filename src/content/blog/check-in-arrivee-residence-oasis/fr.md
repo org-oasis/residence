@@ -53,7 +53,7 @@ faq:
 
 <h2>Venir jusqu'à Filfila</h2>
 
-<p>La résidence se trouve dans le quartier Jeanne d'Arc, à 700 m de la mer. Skikda n'a pas d'aéroport. Ceux de Constantine et d'Annaba sont chacun à environ 100 km. Les durées sont mesurées par la route, sans circulation.</p>
+<p>La résidence se trouve dans le quartier Jeanne d'Arc, à 600 m de la mer. Skikda n'a pas d'aéroport. Ceux de Constantine et d'Annaba sont chacun à environ 100 km. Les durées sont mesurées par la route, sans circulation.</p>
 
 <table>
   <thead>
@@ -109,7 +109,7 @@ faq:
   <li>Noter les numéros utiles : protection civile 14, police 17, gendarmerie 1055</li>
 </ul>
 
-<p>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, environ 10 minutes à pied. La page des <a href="/fr/attractions">plages et des sorties autour de la résidence</a> aide à préparer le premier jour.</p>
+<p>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, environ 10 minutes à pied. La page des <a href="/fr/attractions">plages et des sorties autour de la résidence</a> aide à préparer le premier jour.</p>
 
 <h2 class="p3">FAQ</h2>
 

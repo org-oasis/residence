@@ -128,7 +128,7 @@ faq:
 
 <p>Un vol qui atterrit en journée laisse plus de marge pour une pause. L'article <a href="/fr/blog/quel-aeroport-pour-skikda">quel aéroport choisir pour Skikda</a> compare les deux arrivées, et celui sur le <a href="/fr/blog/transfert-aeroport-filfila">transfert aéroport vers Filfila</a> présente les façons de faire la route. Avec un chauffeur, signaler dès la réservation qu'un passager est sensible et qu'une pause est prévue.</p>
 
-<p>À la <strong>Résidence Oasis</strong>, l'entrée se fait à partir de 14 h. Communiquer l'heure d'arrivée par WhatsApp, Telegram ou téléphone, et prévenir si une pause retarde le trajet. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> sont climatisés, et la plage est à 700 m pour marcher un peu une fois reposé.</p>
+<p>À la <strong>Résidence Oasis</strong>, l'entrée se fait à partir de 14 h. Communiquer l'heure d'arrivée par WhatsApp, Telegram ou téléphone, et prévenir si une pause retarde le trajet. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> sont climatisés, et la plage est à 600 m pour marcher un peu une fois reposé.</p>
 
 <h2>Conclusion</h2>
 

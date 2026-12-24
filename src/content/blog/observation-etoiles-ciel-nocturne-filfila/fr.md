@@ -21,7 +21,7 @@ faq:
   - q: "Faut-il du matériel pour observer les étoiles à Filfila ?"
     a: "Non, l'essentiel se voit à l'œil nu : la Voie lactée par nuit sans lune, les principales constellations et les planètes les plus brillantes comme Vénus ou Jupiter. Une paire de jumelles classique suffit déjà à distinguer davantage de détails, notamment les amas d'étoiles. Un petit télescope reste un plus pour les curieux mais n'est en rien nécessaire pour une première soirée d'observation réussie."
   - q: "Où observer les étoiles depuis la Résidence Oasis ?"
-    a: "La terrasse privative d'un F3 offre le confort le plus simple, sans sortir du logement, à 700 m seulement de la mer. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) en début de soirée, une fois les baigneurs partis, dégage un large horizon dégagé sur le large. Les abords du massif de Filfila sont encore plus sombres, mais la forêt est fermée au public pendant la saison des incendies : mieux vaut rester sur la plage ou la terrasse."
+    a: "La terrasse privative d'un F3 offre le confort le plus simple, sans sortir du logement, à 600 m seulement de la mer. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) en début de soirée, une fois les baigneurs partis, dégage un large horizon dégagé sur le large. Les abords du massif de Filfila sont encore plus sombres, mais la forêt est fermée au public pendant la saison des incendies : mieux vaut rester sur la plage ou la terrasse."
   - q: "Est-il prudent de sortir observer les étoiles la nuit à Filfila ?"
     a: "Sur la plage ou la terrasse du logement, oui, sans précaution particulière au-delà du bon sens habituel en soirée. Le massif boisé, en revanche, est à éviter après la tombée de la nuit. En 2026, l'accès aux forêts a été interdit au public du 1er mai à la fin octobre à cause du risque d'incendie : les dates de l'année se vérifient auprès de la commune ou de la Conservation des forêts. L'observation se pratique plus simplement depuis la plage ou le logement."
   - q: "Peut-on voir la Voie lactée depuis Filfila ?"
@@ -69,7 +69,7 @@ faq:
     <tr><th>Spot</th><th>Avantage</th><th>À prévoir</th></tr>
   </thead>
   <tbody>
-    <tr><td>Terrasse privative d'un F3</td><td>Confort total, aucun déplacement, à 700 m de la mer</td><td>Rien de particulier</td></tr>
+    <tr><td>Terrasse privative d'un F3</td><td>Confort total, aucun déplacement, à 600 m de la mer</td><td>Rien de particulier</td></tr>
     <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc) en soirée</td><td>Horizon dégagé sur la mer, obscurité rapide après le coucher du soleil</td><td>Une natte ou un plaid, lampe torche pour le trajet</td></tr>
     <tr><td>Abords du massif de Filfila</td><td>Ciel encore plus sombre, loin des rares lumières résidentielles</td><td>Forêt fermée au public pendant la saison des incendies ; plage ou terrasse plus simples</td></tr>
     <tr><td>Hauteurs proches du cap Bougaroun</td><td>Panorama large et isolement plus marqué</td><td>Trajet à organiser de jour, retour anticipé</td></tr>
@@ -128,7 +128,7 @@ faq:
 
 <h2>Où loger pour profiter du ciel nocturne à Filfila</h2>
 
-<p>Pour combiner facilement plage de jour et observation du ciel en soirée, loger directement dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de rejoindre la plage à pied en fin de journée sans dépendre d'un trajet en voiture. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats, du studio pour un couple au F3 avec terrasse privative pour une famille souhaitant profiter du ciel sans quitter le logement.</p>
+<p>Pour combiner facilement plage de jour et observation du ciel en soirée, loger directement dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, ce qui permet de rejoindre la plage à pied en fin de journée sans dépendre d'un trajet en voiture. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats, du studio pour un couple au F3 avec terrasse privative pour une famille souhaitant profiter du ciel sans quitter le logement.</p>
 
 {{PRICING_TABLE}}
 
@@ -154,7 +154,7 @@ faq:
 <p class="p2">Non, l'essentiel se voit <strong>à l'œil nu</strong> : Voie lactée, principales constellations et planètes les plus brillantes. Une paire de jumelles suffit déjà à distinguer davantage de détails ; un télescope reste un plus, jamais une nécessité.</p>
 
 <h3 class="p1">Où observer les étoiles depuis la Résidence Oasis ?</h3>
-<p class="p2">La <a href="/fr/apartments/f3-terrasse-7">terrasse privative du F3</a> offre le confort le plus simple, à <strong>700 m de la mer</strong>. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) en début de soirée dégage aussi un large horizon une fois les baigneurs rentrés.</p>
+<p class="p2">La <a href="/fr/apartments/f3-terrasse-7">terrasse privative du F3</a> offre le confort le plus simple, à <strong>600 m de la mer</strong>. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) en début de soirée dégage aussi un large horizon une fois les baigneurs rentrés.</p>
 
 <h3 class="p1">Est-il prudent de sortir observer les étoiles la nuit à Filfila ?</h3>
 <p class="p2">Sur la plage ou la terrasse, oui, sans précaution particulière. Le <strong>massif boisé</strong> est à éviter la nuit, et fermé au public pendant la saison des incendies (en 2026, du 1er mai à la fin octobre). Pour une sortie de jour, voir la <a href="/fr/blog/randonnee-foret-filfila">randonnée dans le massif de Filfila</a>.</p>

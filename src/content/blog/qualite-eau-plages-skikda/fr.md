@@ -25,7 +25,7 @@ faq:
   - q: "Faut-il se méfier de l'eau après la pluie ?"
     a: "Oui. Après une forte pluie, le ruissellement peut entraîner de la terre et des déchets vers la mer, surtout près des oueds. Attendez que l'eau redevienne claire et demandez au poste de secours."
   - q: "Où loger pour aller à la plage à pied ?"
-    a: "La Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, soit environ 10 minutes à pied. Voir la page contact pour demander les dates libres."
+    a: "La Résidence Oasis est à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, soit environ 10 minutes à pied. Voir la page contact pour demander les dates libres."
 ---
 
 <p>La <strong>qualité de l'eau des plages de Skikda</strong> ne peut pas être garantie par cet article : nous n'avons trouvé aucun résultat d'analyse récent publié en ligne. La loi algérienne prévoit des analyses régulières et l'information des baigneurs. Avant de vous baigner, demandez si la plage est autorisée cette année et restez loin des rejets et des embouchures.</p>
@@ -55,7 +55,7 @@ faq:
     <tr><th>Secteur</th><th>Ce qui est confirmé</th><th>À faire</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence</td><td>Plage de sable de 7 km, avec un rejet d'eaux usées signalé en 2023</td><td>Se baigner entre les postes de secours, loin du rejet</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m de la résidence</td><td>Plage de sable de 7 km, avec un rejet d'eaux usées signalé en 2023</td><td>Se baigner entre les postes de secours, loin du rejet</td></tr>
     <tr><td>Stora, à 22 km</td><td>Port de pêche à côté de la plage</td><td>Rester loin des quais et des bateaux</td></tr>
     <tr><td>Plages sauvages</td><td>Aucun équipement, plusieurs plages interdites en 2023</td><td>Vérifier la liste avant de partir</td></tr>
   </tbody>
@@ -94,7 +94,7 @@ faq:
 
 <h2>Loger à Filfila</h2>
 
-<p>La Résidence Oasis est à 700 m de la mer, dans le quartier Jeanne d'Arc. La plage se rejoint à pied en 10 minutes environ : on peut aller voir l'état de l'eau et revenir plus tard. D'autres <a href="/fr/attractions">plages autour de la résidence</a> sont listées avec leur distance. Les <a href="/fr/apartments">appartements</a> accueillent de 3 à 8 personnes.</p>
+<p>La Résidence Oasis est à 600 m de la mer, dans le quartier Jeanne d'Arc. La plage se rejoint à pied en 10 minutes environ : on peut aller voir l'état de l'eau et revenir plus tard. D'autres <a href="/fr/attractions">plages autour de la résidence</a> sont listées avec leur distance. Les <a href="/fr/apartments">appartements</a> accueillent de 3 à 8 personnes.</p>
 
 <h3>Réserver</h3>
 
@@ -122,4 +122,4 @@ faq:
 <p class="p2">Oui. Après une <strong>forte pluie</strong>, le ruissellement peut entraîner de la terre et des déchets vers la mer, surtout près des oueds. Attendez que l'eau redevienne claire et demandez au poste de secours.</p>
 
 <h3 class="p1">Où loger pour aller à la plage à pied ?</h3>
-<p class="p2">La <strong>Résidence Oasis</strong> est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, soit environ 10 minutes à pied. Voir la <a href="/fr/contact">page contact</a> pour demander les dates libres.</p>
+<p class="p2">La <strong>Résidence Oasis</strong> est à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila, soit environ 10 minutes à pied. Voir la <a href="/fr/contact">page contact</a> pour demander les dates libres.</p>

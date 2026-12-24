@@ -136,7 +136,7 @@ faq:
 
 <h2>Où loger à Filfila pour un séjour confortable</h2>
 
-<p>Pour les voyageurs qui optent finalement pour l'appartement meublé, le quartier Jeanne d'Arc à Filfila, à 700 m de la mer, reste l'un des emplacements les plus pratiques de la wilaya de Skikda. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> à la Résidence Oasis couvrent différents budgets et tailles de groupe, du studio pour trois personnes au F3 avec terrasse privative pour huit. La <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser l'ensemble des logements avant de réserver.</p>
+<p>Pour les voyageurs qui optent finalement pour l'appartement meublé, le quartier Jeanne d'Arc à Filfila, à 600 m de la mer, reste l'un des emplacements les plus pratiques de la wilaya de Skikda. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> à la Résidence Oasis couvrent différents budgets et tailles de groupe, du studio pour trois personnes au F3 avec terrasse privative pour huit. La <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser l'ensemble des logements avant de réserver.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

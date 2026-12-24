@@ -28,7 +28,7 @@ faq:
     a: "La remise standard de 10 % s'applique à partir de 7 nuits par logement réservé, comme pour tout séjour à la résidence. Pour un séminaire plus court (2 à 4 nuits), ce palier n'est pas atteint, mais le tarif de base hors haute saison reste déjà avantageux comparé à un hôtel équivalent en centre-ville de Skikda."
 ---
 
-<p>Un <strong>séminaire d'entreprise à Filfila</strong> qui réunit tout le groupe à la Résidence Oasis, pour une plénière, un repas commun ou une soirée, n'est possible qu'avec l'accord préalable du propriétaire. Loger l'équipe suit en revanche la réservation habituelle : 7 appartements, 31 personnes en capacité de base, à 700 m de la mer. Cet article détaille cette demande, les capacités réelles, l'organisation et les limites à connaître.</p>
+<p>Un <strong>séminaire d'entreprise à Filfila</strong> qui réunit tout le groupe à la Résidence Oasis, pour une plénière, un repas commun ou une soirée, n'est possible qu'avec l'accord préalable du propriétaire. Loger l'équipe suit en revanche la réservation habituelle : 7 appartements, 31 personnes en capacité de base, à 600 m de la mer. Cet article détaille cette demande, les capacités réelles, l'organisation et les limites à connaître.</p>
 
 <p>Entre les salles de conférence standardisées des hôtels d'affaires et le cadre figé d'un centre de séminaire classique, de plus en plus d'entreprises cherchent un format hybride : un hébergement confortable, un espace extérieur pour les pauses et les ateliers informels, et une ambiance qui sort du cadre habituel sans sacrifier le travail effectif. La côte de Filfila, dans la wilaya de Skikda, répond à ce besoin pour les équipes qui acceptent de troquer un peu de logistique contre un cadre de bord de mer. Cet article détaille ce que propose concrètement la Résidence Oasis pour ce type de séjour, ses limites, et comment organiser la réservation pour un groupe.</p>
 
@@ -102,7 +102,7 @@ faq:
 
 <h2>Le volet team building et détente</h2>
 
-<p>La proximité immédiate de la mer, à <strong>700 m</strong> de la résidence, et des sites naturels de Filfila constitue l'atout principal pour le volet cohésion d'équipe d'un séminaire. Entre les sessions de travail, une marche jusqu'à la plage ou une sortie pêche à proximité suffit souvent à casser la routine d'un séminaire classique en salle fermée. Ces sorties se font hors de la résidence et ne demandent pas d'accord.</p>
+<p>La proximité immédiate de la mer, à <strong>600 m</strong> de la résidence, et des sites naturels de Filfila constitue l'atout principal pour le volet cohésion d'équipe d'un séminaire. Entre les sessions de travail, une marche jusqu'à la plage ou une sortie pêche à proximité suffit souvent à casser la routine d'un séminaire classique en salle fermée. Ces sorties se font hors de la résidence et ne demandent pas d'accord.</p>
 
 <h3>Activités de groupe à proximité</h3>
 

@@ -38,7 +38,7 @@ faq:
 
 <h3>Une chaleur atténuée par la proximité de la mer</h3>
 
-<p>La situation littorale de Filfila, à 700 m de la mer, atténue partiellement l'effet d'une canicule par rapport à l'intérieur des terres. La brise marine apporte un peu de fraîcheur en fin de journée et pendant la nuit, ce qui reste appréciable comparé à des zones plus continentales de la wilaya, où l'air stagne davantage une fois la chaleur installée.</p>
+<p>La situation littorale de Filfila, à 600 m de la mer, atténue partiellement l'effet d'une canicule par rapport à l'intérieur des terres. La brise marine apporte un peu de fraîcheur en fin de journée et pendant la nuit, ce qui reste appréciable comparé à des zones plus continentales de la wilaya, où l'air stagne davantage une fois la chaleur installée.</p>
 
 <h3>Des pics généralement limités à quelques jours</h3>
 
@@ -109,7 +109,7 @@ faq:
 
 <h3>Rafraîchissement à proximité : la mer et les parcs aquatiques</h3>
 
-<p>La Résidence Oasis n'a pas de piscine. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m à pied, et deux parcs aquatiques payants se trouvent dans le quartier : celui du Rusica Park à 600 m et celui du Marina d'Or à 1 km. L'article <a href="/fr/blog/piscine-residence-oasis">piscine et baignade à Filfila</a> détaille ces alternatives.</p>
+<p>La Résidence Oasis n'a pas de piscine. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m à pied, et deux parcs aquatiques payants se trouvent dans le quartier : celui du Rusica Park à 600 m et celui du Marina d'Or à 1 km. L'article <a href="/fr/blog/piscine-residence-oasis">piscine et baignade à Filfila</a> détaille ces alternatives.</p>
 
 <h2>Reconnaître les signes d'un coup de chaleur</h2>
 
@@ -131,7 +131,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Une <strong>canicule à Skikda</strong> se gère sans renoncer à l'essentiel du séjour : décaler les sorties aux heures fraîches, s'appuyer sur la mer à 26 °C en août pour se rafraîchir, et garder en réserve une activité climatisée ou à l'ombre pour le pic de chaleur entre 12 h et 17 h. Les appartements climatisés de la Résidence Oasis offrent un repli confortable à 700 m de la plage, ce qui permet d'ajuster le rythme de la journée sans quitter le quartier Jeanne d'Arc. Pour organiser le reste du séjour, <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent le climat saisonnier et les activités disponibles, et la <a href="/fr/contact">page contact et plan d'accès</a> reste disponible pour toute question avant de réserver.</p>
+<p>Une <strong>canicule à Skikda</strong> se gère sans renoncer à l'essentiel du séjour : décaler les sorties aux heures fraîches, s'appuyer sur la mer à 26 °C en août pour se rafraîchir, et garder en réserve une activité climatisée ou à l'ombre pour le pic de chaleur entre 12 h et 17 h. Les appartements climatisés de la Résidence Oasis offrent un repli confortable à 600 m de la plage, ce qui permet d'ajuster le rythme de la journée sans quitter le quartier Jeanne d'Arc. Pour organiser le reste du séjour, <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent le climat saisonnier et les activités disponibles, et la <a href="/fr/contact">page contact et plan d'accès</a> reste disponible pour toute question avant de réserver.</p>
 
 <h2 class="p3">FAQ</h2>
 

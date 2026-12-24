@@ -63,7 +63,7 @@ faq:
 
 <h3>La proximité de la mer pour les photos du couple</h3>
 
-<p>Filfila se trouve à 700 m de la mer, ce qui permet d'intégrer facilement une séance photo en bord de plage dans le programme de la journée, avant ou après la cérémonie elle-même. C'est un avantage que n'offre pas une salle de réception classique en centre-ville, généralement éloignée du littoral.</p>
+<p>Filfila se trouve à 600 m de la mer, ce qui permet d'intégrer facilement une séance photo en bord de plage dans le programme de la journée, avant ou après la cérémonie elle-même. C'est un avantage que n'offre pas une salle de réception classique en centre-ville, généralement éloignée du littoral.</p>
 
 <h2>Quel appartement choisir pour une khotba</h2>
 
@@ -141,7 +141,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Une <strong>fête de fiançailles ou une khotba à la Résidence Oasis</strong> demande d'abord l'accord préalable du propriétaire, obtenu par écrit. Avec cet accord, le F3 et sa terrasse conviennent à deux petites familles en journée. Si la réponse est non, la cérémonie se tient dans une salle ou un restaurant, et les proches dorment dans les appartements de la résidence, à 700 m de la mer. <a href="/fr/apartments">Tous les hébergements</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> aident à choisir, et la <a href="/fr/contact">page contact et plan d'accès</a> permet d'envoyer la demande.</p>
+<p>Une <strong>fête de fiançailles ou une khotba à la Résidence Oasis</strong> demande d'abord l'accord préalable du propriétaire, obtenu par écrit. Avec cet accord, le F3 et sa terrasse conviennent à deux petites familles en journée. Si la réponse est non, la cérémonie se tient dans une salle ou un restaurant, et les proches dorment dans les appartements de la résidence, à 600 m de la mer. <a href="/fr/apartments">Tous les hébergements</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> aident à choisir, et la <a href="/fr/contact">page contact et plan d'accès</a> permet d'envoyer la demande.</p>
 
 <h2 class="p3">FAQ</h2>
 

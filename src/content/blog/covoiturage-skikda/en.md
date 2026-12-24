@@ -14,7 +14,7 @@ faq:
   - q: "What precautions should I take for a ride-share to Filfila?"
     a: "The same precautions as for any shared trip with a stranger: exchange messages before confirming, share the itinerary with someone close to you, favour a daytime departure when possible, and avoid getting in if the driver or other passengers do not match the information given beforehand. For the last stretch from Skikda's bus station to Filfila, a taxi booked through the residence remains a simple option."
   - q: "How do I organise my arrival at Résidence Oasis after a ride-share?"
-    a: "Simply let the residence know your approximate arrival time via WhatsApp. The team can point to the best drop-off spot and direct you to a local taxi for the last stretch to the Jeanne d'Arc neighbourhood, 700 m from the sea. The residence does not book transport directly, but is happy to share practical guidance before departure."
+    a: "Simply let the residence know your approximate arrival time via WhatsApp. The team can point to the best drop-off spot and direct you to a local taxi for the last stretch to the Jeanne d'Arc neighbourhood, 600 m from the sea. The residence does not book transport directly, but is happy to share practical guidance before departure."
 ---
 
 <p><strong>Ride-sharing to Skikda</strong> is a valid option, especially from Constantine or Annaba, about a hundred kilometres away, where it gets you to the coast in under two hours after a flight. From Algiers, about 470 km away, it mainly helps share the cost of a long road trip rather than shorten it.</p>
@@ -137,4 +137,4 @@ faq:
 <p class="p2">Exchange messages before confirming, <strong>share the itinerary with someone close to you</strong>, favour a daytime departure, and check that the driver matches the information given. For the last stretch to Filfila, a booked taxi remains a simple option.</p>
 
 <h3 class="p1">How do I organise my arrival at Résidence Oasis after a ride-share?</h3>
-<p class="p2">Simply let the residence know your approximate arrival time via <strong>WhatsApp</strong>. The team points to the best drop-off spot and directs you to a local taxi for the last stretch to the Jeanne d'Arc neighbourhood, 700 m from the sea.</p>
+<p class="p2">Simply let the residence know your approximate arrival time via <strong>WhatsApp</strong>. The team points to the best drop-off spot and directs you to a local taxi for the last stretch to the Jeanne d'Arc neighbourhood, 600 m from the sea.</p>

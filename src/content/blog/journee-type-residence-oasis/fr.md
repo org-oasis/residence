@@ -1,6 +1,6 @@
 ---
 title: "Comment se passe une journée type à la Résidence Oasis ?"
-description: "Réveil face à la mer, plage à 700 m, déjeuner sur place ou au restaurant, sieste et coucher de soleil : une journée type à la Résidence Oasis, Filfila."
+description: "Réveil face à la mer, plage à 600 m, déjeuner sur place ou au restaurant, sieste et coucher de soleil : une journée type à la Résidence Oasis, Filfila."
 datePublished: "2026-09-06"
 dateModified: "2026-09-06"
 cluster: "où loger"
@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 faq:
   - q: "Comment se passe une journée type à la Résidence Oasis ?"
-    a: "Le rythme suit en général quatre temps : réveil et petit-déjeuner dans l'appartement, matinée plage à 700 m de la résidence, déjeuner sur place ou au restaurant, puis après-midi de détente, jacuzzi ou excursion selon le format loué, avant un coucher de soleil sur la corniche et un dîner calme. Ce déroulé s'adapte facilement à un couple, une famille ou un groupe."
+    a: "Le rythme suit en général quatre temps : réveil et petit-déjeuner dans l'appartement, matinée plage à 600 m de la résidence, déjeuner sur place ou au restaurant, puis après-midi de détente, jacuzzi ou excursion selon le format loué, avant un coucher de soleil sur la corniche et un dîner calme. Ce déroulé s'adapte facilement à un couple, une famille ou un groupe."
   - q: "Faut-il sortir manger tous les jours pendant le séjour ?"
     a: "Non. Chaque appartement dispose d'une cuisine entièrement équipée (plaque, four, réfrigérateur), ce qui permet d'alterner librement entre repas préparés sur place et sorties au restaurant. Beaucoup de voyageurs réservent le restaurant pour un déjeuner de poisson frais ponctuel et cuisinent le reste du temps, notamment le petit-déjeuner et le dîner."
   - q: "À quelle heure faut-il aller à la plage pour éviter la foule ?"
@@ -28,7 +28,7 @@ faq:
     a: "La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits."
 ---
 
-<p>Une <strong>journée type à la Résidence Oasis</strong> suit un rythme simple, organisé autour de la proximité de la mer, à seulement <strong>700 m</strong> de la résidence : réveil et petit-déjeuner dans l'appartement, matinée plage, déjeuner sur place ou au restaurant, après-midi de détente ou d'excursion, puis coucher de soleil et dîner calme. Ce déroulé laisse une large place à l'improvisation tout en gardant une structure claire.</p>
+<p>Une <strong>journée type à la Résidence Oasis</strong> suit un rythme simple, organisé autour de la proximité de la mer, à seulement <strong>600 m</strong> de la résidence : réveil et petit-déjeuner dans l'appartement, matinée plage, déjeuner sur place ou au restaurant, après-midi de détente ou d'excursion, puis coucher de soleil et dîner calme. Ce déroulé laisse une large place à l'improvisation tout en gardant une structure claire.</p>
 
 <p>Pour un voyageur qui hésite encore entre plusieurs hébergements à Filfila, se projeter dans le déroulé concret d'une journée aide souvent plus que la liste des équipements. Cet article détaille heure par heure ce à quoi ressemble une journée de séjour à la résidence, les variantes selon le format d'appartement réservé, et la façon dont la réservation et le règlement s'organisent en amont.</p>
 
@@ -36,9 +36,9 @@ faq:
 
 <p>La matinée démarre généralement sans réveil forcé : la plupart des voyageurs en vacances à Filfila lèvent le rythme progressivement, profitant de la climatisation et du calme du quartier Jeanne d'Arc. Chaque appartement dispose d'une <strong>cuisine entièrement équipée</strong> (plaque, four, réfrigérateur, cafetière), ce qui permet de préparer un petit-déjeuner sur place plutôt que de dépendre d'un service extérieur.</p>
 
-<h3>700 m jusqu'à la mer</h3>
+<h3>600 m jusqu'à la mer</h3>
 
-<p>La résidence se trouve à <strong>700 m de la mer</strong>, ce qui rend le trajet vers la plage accessible à pied en quelques minutes, sans dépendre d'un véhicule pour la sortie du matin. Ce point pèse concrètement sur le rythme de la journée : il devient facile de faire l'aller-retour plusieurs fois plutôt que de s'installer pour la journée entière dès 9 h du matin.</p>
+<p>La résidence se trouve à <strong>600 m de la mer</strong>, ce qui rend le trajet vers la plage accessible à pied en quelques minutes, sans dépendre d'un véhicule pour la sortie du matin. Ce point pèse concrètement sur le rythme de la journée : il devient facile de faire l'aller-retour plusieurs fois plutôt que de s'installer pour la journée entière dès 9 h du matin.</p>
 
 <h2>La matinée à la plage</h2>
 
@@ -82,7 +82,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>8 h – 9 h 30</td><td>Réveil, petit-déjeuner dans l'appartement</td><td>Cuisine équipée, rythme libre</td></tr>
-    <tr><td>9 h 30 – 12 h 30</td><td>Plage à pied (700 m)</td><td>Baignade, lecture, jeux pour les enfants</td></tr>
+    <tr><td>9 h 30 – 12 h 30</td><td>Plage à pied (600 m)</td><td>Baignade, lecture, jeux pour les enfants</td></tr>
     <tr><td>13 h – 14 h 30</td><td>Déjeuner sur place ou au restaurant</td><td>Alternance selon l'envie du jour</td></tr>
     <tr><td>14 h 30 – 17 h</td><td>Sieste, jacuzzi ou excursion</td><td>Variable selon le format et le groupe</td></tr>
     <tr><td>17 h – 19 h</td><td>Retour plage ou balade sur la corniche</td><td>Créneau plus calme, coucher de soleil</td></tr>
@@ -112,12 +112,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Une <strong>journée type à la Résidence Oasis</strong> repose sur un principe simple : la proximité de la mer à 700 m libère du temps et de la souplesse pour le reste de la journée, qu'il s'agisse de cuisiner sur place, de sortir au restaurant, de profiter d'un jacuzzi privatif ou de partir en excursion. Ce rythme s'adapte aussi bien à un couple qu'à une famille élargie selon le format d'appartement choisi. Pour comparer les formats disponibles avant de réserver, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> donnent un aperçu complet, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque activité mentionnée dans ce programme.</p>
+<p>Une <strong>journée type à la Résidence Oasis</strong> repose sur un principe simple : la proximité de la mer à 600 m libère du temps et de la souplesse pour le reste de la journée, qu'il s'agisse de cuisiner sur place, de sortir au restaurant, de profiter d'un jacuzzi privatif ou de partir en excursion. Ce rythme s'adapte aussi bien à un couple qu'à une famille élargie selon le format d'appartement choisi. Pour comparer les formats disponibles avant de réserver, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> et la <a href="/fr/gallery">galerie photos de la résidence</a> donnent un aperçu complet, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque activité mentionnée dans ce programme.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Comment se passe une journée type à la Résidence Oasis ?</h3>
-<p class="p2">Le rythme suit en général quatre temps : réveil et petit-déjeuner dans l'appartement, <strong>matinée plage à 700 m</strong> de la résidence, déjeuner sur place ou au restaurant, puis après-midi de détente ou d'excursion, avant un coucher de soleil et un dîner calme.</p>
+<p class="p2">Le rythme suit en général quatre temps : réveil et petit-déjeuner dans l'appartement, <strong>matinée plage à 600 m</strong> de la résidence, déjeuner sur place ou au restaurant, puis après-midi de détente ou d'excursion, avant un coucher de soleil et un dîner calme.</p>
 
 <h3 class="p1">Faut-il sortir manger tous les jours pendant le séjour ?</h3>
 <p class="p2">Non. Chaque appartement dispose d'une <strong>cuisine entièrement équipée</strong>, ce qui permet d'alterner librement entre repas préparés sur place et sorties au restaurant selon l'envie du jour.</p>

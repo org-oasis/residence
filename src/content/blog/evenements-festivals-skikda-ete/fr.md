@@ -82,7 +82,7 @@ faq:
 
 <p>L'ambiance estivale de Skikda convient particulièrement bien à un voyageur qui apprécie une vie de front de mer conviviale et informelle, plutôt qu'à celui qui cherche un grand festival international structuré autour d'une programmation fixe et de billets réservés à l'avance. Les familles y trouvent une ambiance chaleureuse et sécurisante, les couples des soirées en terrasse agréables, et les groupes d'amis une vie nocturne modérée mais bien réelle sur le front de mer.</p>
 
-<p>Pour un séjour qui combine plage le jour et ambiance estivale le soir, se loger à Filfila, à seulement 700 m de la mer, permet de profiter du meilleur des deux, avec un accès rapide au front de mer sans dépendre entièrement d'un véhicule.</p>
+<p>Pour un séjour qui combine plage le jour et ambiance estivale le soir, se loger à Filfila, à seulement 600 m de la mer, permet de profiter du meilleur des deux, avec un accès rapide au front de mer sans dépendre entièrement d'un véhicule.</p>
 
 <h2>Où loger pour profiter de l'ambiance estivale</h2>
 
@@ -102,7 +102,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>vie estivale de Skikda</strong> se vit avant tout au quotidien : front de mer animé, terrasses tardives, animations ponctuelles dans les complexes touristiques et ambiance particulière autour des fêtes nationales de juillet. Plutôt que de chercher un unique grand festival, mieux vaut arriver avec l'esprit ouvert et se renseigner sur place pour capter les meilleures soirées de la semaine. Se loger à Filfila, à 700 m de la mer, facilite l'accès quotidien au front de mer et à ses animations. Pour explorer d'autres aspects du séjour, consulter <a href="/fr/apartments">tous les hébergements de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> pour préparer chaque étape du voyage.</p>
+<p>La <strong>vie estivale de Skikda</strong> se vit avant tout au quotidien : front de mer animé, terrasses tardives, animations ponctuelles dans les complexes touristiques et ambiance particulière autour des fêtes nationales de juillet. Plutôt que de chercher un unique grand festival, mieux vaut arriver avec l'esprit ouvert et se renseigner sur place pour capter les meilleures soirées de la semaine. Se loger à Filfila, à 600 m de la mer, facilite l'accès quotidien au front de mer et à ses animations. Pour explorer d'autres aspects du séjour, consulter <a href="/fr/apartments">tous les hébergements de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> pour préparer chaque étape du voyage.</p>
 
 <h2 class="p3">FAQ</h2>
 

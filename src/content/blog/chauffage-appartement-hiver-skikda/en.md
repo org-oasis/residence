@@ -72,7 +72,7 @@ faq:
 
 <h3>Damp, the real issue</h3>
 
-<p>At 700 m from the sea, damp air makes it feel colder, even when the thermometer stays above 10 °C. Laundry dries slowly and windows mist up. The unit's dehumidifying mode (drop symbol) helps, and so does ten minutes of airing around midday. The <a href="/en/blog/lave-linge-appartement-skikda">washing machine</a> at least saves you from packing too many clothes.</p>
+<p>At 600 m from the sea, damp air makes it feel colder, even when the thermometer stays above 10 °C. Laundry dries slowly and windows mist up. The unit's dehumidifying mode (drop symbol) helps, and so does ten minutes of airing around midday. The <a href="/en/blog/lave-linge-appartement-skikda">washing machine</a> at least saves you from packing too many clothes.</p>
 
 <h2>What the rate includes</h2>
 

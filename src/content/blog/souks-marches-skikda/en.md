@@ -111,7 +111,7 @@ faq:
 
 <h2>Where to stay in Filfila to explore Skikda's markets</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from downtown Skikda, a practical base for a half-day market outing without giving up the rest of a beach stay. <a href="/en/apartments">Our apartments in Filfila</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> gives a preview of the setting, between beach and cultural outings.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea and about 20 km from downtown Skikda, a practical base for a half-day market outing without giving up the rest of a beach stay. <a href="/en/apartments">Our apartments in Filfila</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> gives a preview of the setting, between beach and cultural outings.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance paid on arrival in dinars or euros, with no security deposit required. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 

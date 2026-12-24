@@ -106,7 +106,7 @@ faq:
 
 <h2>Where to stay to cook your own meals easily</h2>
 
-<p>Staying in an apartment with an equipped kitchen rather than a hotel noticeably simplifies managing a gluten-free diet or food allergy throughout the stay. <a href="/en/apartments">All residence accommodations</a> have a full kitchen (stovetop, oven, fridge, freezer), 700 m from the sea in Filfila, which lets you mix home-cooked meals with restaurant outings as needed, without depending solely on local options for every meal.</p>
+<p>Staying in an apartment with an equipped kitchen rather than a hotel noticeably simplifies managing a gluten-free diet or food allergy throughout the stay. <a href="/en/apartments">All residence accommodations</a> have a full kitchen (stovetop, oven, fridge, freezer), 600 m from the sea in Filfila, which lets you mix home-cooked meals with restaurant outings as needed, without depending solely on local options for every meal.</p>
 
 <h3>Booking and practical details</h3>
 

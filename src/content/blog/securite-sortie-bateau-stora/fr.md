@@ -103,7 +103,7 @@ faq:
 
 <p>Le trajet jusqu'à Stora fait environ 22 km et prend un peu moins de 30 minutes sans circulation. Une demi-journée convient bien : la mer le matin, puis la <a href="/fr/blog/plage-stora">plage de Stora</a> ou la corniche. Pour aller plus loin, l'article sur les <a href="/fr/blog/grottes-marines-skikda">grottes marines de Skikda</a> explique ce qui se voit à Collo.</p>
 
-<p>La Résidence Oasis se trouve à Filfila, à 700 m de la mer. Les <a href="/fr/apartments">studios, F2 et F3</a> sont proposés à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
+<p>La Résidence Oasis se trouve à Filfila, à 600 m de la mer. Les <a href="/fr/apartments">studios, F2 et F3</a> sont proposés à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

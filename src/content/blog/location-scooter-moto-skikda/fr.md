@@ -23,7 +23,7 @@ faq:
   - q: "Le scooter est-il pratique entre Filfila et Skikda ?"
     a: "Le trajet fait environ 20 km, en partie sur une voie rapide. Un 50 cm³ y est peu adapté ; un 125 cm³ convient mieux, de jour et par temps sec. Pour Collo ou le cap Bougaroun, préférer une voiture ou une vraie moto."
   - q: "Quelles solutions sans scooter ?"
-    a: "La location de voiture pour les excursions, le taxi pour un trajet ponctuel et la marche pour la plage, à 700 m de la résidence."
+    a: "La location de voiture pour les excursions, le taxi pour un trajet ponctuel et la marche pour la plage, à 600 m de la résidence."
   - q: "Où se garer avec un deux-roues à la Résidence Oasis ?"
     a: "Dans la rue, en face de la résidence, gratuitement. Il n'y a ni gardien ni clôture : prévoir un antivol solide et une housse."
 ---
@@ -102,7 +102,7 @@ faq:
     <tr><td>Taxi</td><td>Aucune démarche</td><td>Prix à convenir à chaque trajet</td></tr>
     <tr><td>Taxi à la journée</td><td>Plusieurs arrêts dans la wilaya</td><td>À réserver la veille</td></tr>
     <tr><td>Vélo personnel</td><td>Sorties courtes et calmes</td><td>Éviter la voie rapide</td></tr>
-    <tr><td>Marche</td><td>Plage à 700 m, Rusica Park à 600 m</td><td>Autour de la résidence seulement</td></tr>
+    <tr><td>Marche</td><td>Plage à 600 m, Rusica Park à 600 m</td><td>Autour de la résidence seulement</td></tr>
   </tbody>
 </table>
 
@@ -131,7 +131,7 @@ faq:
 <p class="p2">Le trajet fait environ <strong>20 km</strong>, en partie sur une voie rapide. Un 50 cm³ y est peu adapté ; un 125 cm³ convient mieux, de jour et par temps sec. Pour Collo ou le cap Bougaroun, préférer une voiture ou une vraie moto.</p>
 
 <h3 class="p1">Quelles solutions sans scooter ?</h3>
-<p class="p2">La <a href="/fr/blog/location-voiture-skikda">location de voiture</a> pour les excursions, le <strong>taxi</strong> pour un trajet ponctuel et la marche pour la plage, à 700 m de la résidence.</p>
+<p class="p2">La <a href="/fr/blog/location-voiture-skikda">location de voiture</a> pour les excursions, le <strong>taxi</strong> pour un trajet ponctuel et la marche pour la plage, à 600 m de la résidence.</p>
 
 <h3 class="p1">Où se garer avec un deux-roues à la Résidence Oasis ?</h3>
 <p class="p2">Dans la <strong>rue, en face de la résidence</strong>, gratuitement. Il n'y a ni gardien ni clôture : prévoir un antivol solide et une housse.</p>

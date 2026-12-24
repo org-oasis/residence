@@ -17,7 +17,7 @@ faq:
   - q: "Y a-t-il vraiment un risque de feux de forêt à Skikda en été ?"
     a: "Oui, chaque été. En 2026, des feux ont été signalés dans la wilaya en juillet, en août et en septembre. Filfila figurait parmi les communes touchées entre le 26 et le 28 août, selon la protection civile. La vigilance s'impose les jours de forte chaleur et de vent."
   - q: "La Résidence Oasis se trouve-t-elle en zone boisée exposée ?"
-    a: "Elle se trouve dans le quartier construit Jeanne d'Arc, à 700 m de la plage, et non en forêt. La commune de Filfila compte toutefois des massifs boisés et a été touchée fin août 2026. La fumée ou une route coupée peuvent concerner le secteur : aucune adresse ne peut être présentée comme sans risque."
+    a: "Elle se trouve dans le quartier construit Jeanne d'Arc, à 600 m de la plage, et non en forêt. La commune de Filfila compte toutefois des massifs boisés et a été touchée fin août 2026. La fumée ou une route coupée peuvent concerner le secteur : aucune adresse ne peut être présentée comme sans risque."
   - q: "Quels mois sont les plus concernés par ce risque ?"
     a: "En 2026, les feux signalés vont de juillet à la fin de septembre, avec un pic du 26 au 28 août. L'interdiction d'accès aux forêts courait jusqu'à la fin du mois d'octobre. La chaleur, la sécheresse et le vent comptent plus que la date exacte."
   - q: "Que faire en cas de feu ou de fumée pendant le séjour ?"
@@ -71,7 +71,7 @@ faq:
 
 <h2>Où se situe la résidence</h2>
 
-<p>La Résidence Oasis se trouve dans le quartier Jeanne d'Arc, un quartier construit, à 700 m de la plage Larbi Ben M'hidi. Ce n'est pas un logement isolé en forêt. Cela ne constitue pas pour autant une garantie : la commune de Filfila compte des massifs boisés, elle a été touchée fin août 2026, et la fumée ou une route coupée peuvent concerner tout le secteur.</p>
+<p>La Résidence Oasis se trouve dans le quartier Jeanne d'Arc, un quartier construit, à 600 m de la plage Larbi Ben M'hidi. Ce n'est pas un logement isolé en forêt. Cela ne constitue pas pour autant une garantie : la commune de Filfila compte des massifs boisés, elle a été touchée fin août 2026, et la fumée ou une route coupée peuvent concerner tout le secteur.</p>
 
 <h2>Que faire en cas de feu ou de fumée</h2>
 
@@ -125,7 +125,7 @@ faq:
 <p class="p2">Oui, chaque été. En 2026, des feux ont été signalés dans la wilaya en juillet, en août et en septembre. <strong>Filfila figurait parmi les communes touchées</strong> entre le 26 et le 28 août, selon la protection civile. La vigilance s'impose les jours de forte chaleur et de vent.</p>
 
 <h3 class="p1">La Résidence Oasis se trouve-t-elle en zone boisée exposée ?</h3>
-<p class="p2">Elle se trouve dans le <strong>quartier construit Jeanne d'Arc</strong>, à 700 m de la plage, et non en forêt. La commune de Filfila compte toutefois des massifs boisés et a été touchée fin août 2026. La fumée ou une route coupée peuvent concerner le secteur : aucune adresse ne peut être présentée comme sans risque.</p>
+<p class="p2">Elle se trouve dans le <strong>quartier construit Jeanne d'Arc</strong>, à 600 m de la plage, et non en forêt. La commune de Filfila compte toutefois des massifs boisés et a été touchée fin août 2026. La fumée ou une route coupée peuvent concerner le secteur : aucune adresse ne peut être présentée comme sans risque.</p>
 
 <h3 class="p1">Quels mois sont les plus concernés par ce risque ?</h3>
 <p class="p2">En 2026, les feux signalés vont <strong>de juillet à la fin de septembre</strong>, avec un pic du 26 au 28 août. L'interdiction d'accès aux forêts courait jusqu'à la fin du mois d'octobre. La chaleur, la sécheresse et le vent comptent plus que la date exacte.</p>

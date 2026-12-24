@@ -4,7 +4,7 @@ description: "Filfila or downtown Skikda: beach, travel times, heritage and budg
 heroAlt: "Sandy beach near Filfila, wilaya of Skikda"
 faq:
   - q: "Should you stay in Filfila or downtown Skikda?"
-    a: "In Filfila for a beach stay, 700 m from the sea. Downtown for a short stop, work or several days of errands. The two areas are 25 minutes apart without traffic."
+    a: "In Filfila for a beach stay, 600 m from the sea. Downtown for a short stop, work or several days of errands. The two areas are 25 minutes apart without traffic."
   - q: "What is the distance between Filfila and downtown Skikda?"
     a: "About 20 km, or 25 minutes by car or taxi without traffic. Allow some margin in July and August, especially in the late afternoon."
   - q: "Can you swim from downtown Skikda?"
@@ -17,7 +17,7 @@ faq:
     a: "Stay in Filfila and keep half a day for the city, leaving early. Grouping sightseeing, shopping and errands in one trip avoids going back and forth."
 ---
 
-<p>For a beach stay, Filfila is the best choice: Larbi Ben M'hidi beach is <strong>700 m</strong> from the Jeanne d'Arc district, about 10 minutes on foot. Downtown Skikda, 20 km and 25 minutes away without traffic, suits several days of errands or work in the city better.</p>
+<p>For a beach stay, Filfila is the best choice: Larbi Ben M'hidi beach is <strong>600 m</strong> from the Jeanne d'Arc district, about 10 minutes on foot. Downtown Skikda, 20 km and 25 minutes away without traffic, suits several days of errands or work in the city better.</p>
 
 <p>The two areas complete each other more than they compete. This article compares them on the beach, travel, type of accommodation and budget.</p>
 
@@ -38,7 +38,7 @@ faq:
     <tr><th>Criterion</th><th>Filfila</th><th>Downtown Skikda</th></tr>
   </thead>
   <tbody>
-    <tr><td>Beach</td><td>700 m on foot from the Jeanne d'Arc district</td><td>A drive is needed, to Stora or the east</td></tr>
+    <tr><td>Beach</td><td>600 m on foot from the Jeanne d'Arc district</td><td>A drive is needed, to Stora or the east</td></tr>
     <tr><td>Errands and public offices</td><td>25 min by road</td><td>On the spot</td></tr>
     <tr><td>Heritage and markets</td><td>Half-day outing</td><td>Within walking distance</td></tr>
     <tr><td>Parking</td><td>Easier, on the street</td><td>Hard in the late morning</td></tr>
@@ -107,7 +107,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Should you stay in Filfila or downtown Skikda?</h3>
-<p class="p2">In <strong>Filfila</strong> for a beach stay, 700 m from the sea. Downtown for a short stop, work or several days of errands. The two areas are 25 minutes apart without traffic.</p>
+<p class="p2">In <strong>Filfila</strong> for a beach stay, 600 m from the sea. Downtown for a short stop, work or several days of errands. The two areas are 25 minutes apart without traffic.</p>
 
 <h3 class="p1">What is the distance between Filfila and downtown Skikda?</h3>
 <p class="p2">About <strong>20 km</strong>, or 25 minutes by car or taxi without traffic. Allow some margin in July and August, especially in the late afternoon.</p>

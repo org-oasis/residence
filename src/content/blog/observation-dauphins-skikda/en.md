@@ -14,7 +14,7 @@ faq:
   - q: "Is dolphin watching suitable for a family outing?"
     a: "Yes, provided children's expectations are set before departure: not seeing dolphins shouldn't spoil the trip, which remains worthwhile for cruising along the rocky coast, the coves and possible sea caves. Life jackets for every child remain essential regardless of the wildlife encountered."
   - q: "Where to stay to easily organise a sea trip in Skikda?"
-    a: "Filfila, 700 m from the sea, offers a practical starting point for reaching the port of Stora in about thirty minutes by car. Staying nearby simplifies organising a morning excursion, the most favourable time both for calm seas and for a possible dolphin sighting."
+    a: "Filfila, 600 m from the sea, offers a practical starting point for reaching the port of Stora in about thirty minutes by car. Staying nearby simplifies organising a morning excursion, the most favourable time both for calm seas and for a possible dolphin sighting."
 ---
 
 <p>Yes, it is possible to spot <strong>dolphins off the coast of Skikda</strong>, but nothing guarantees it. The common dolphin and the striped dolphin frequent the wilaya's Mediterranean waters, and occasional sightings are reported by fishermen and excursion pilots departing from the port of Stora, about 30 minutes from Filfila. The best chances lie early in the morning, in calm seas, between June and September.</p>
@@ -103,7 +103,7 @@ faq:
 
 <h2>Where to stay to easily organise a sea trip</h2>
 
-<p>Staying in Filfila, 700 m from the sea, makes it easy to organise a morning excursion toward Stora, the most favourable time to hope for a sighting. The accommodation's proximity allows an early departure without depending on a long road trip before even boarding. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a couple to an extended family.</p>
+<p>Staying in Filfila, 600 m from the sea, makes it easy to organise a morning excursion toward Stora, the most favourable time to hope for a sighting. The accommodation's proximity allows an early departure without depending on a long road trip before even boarding. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a couple to an extended family.</p>
 
 <p>For a family wanting to combine a morning sea trip with a relaxing afternoon, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to rest after an excursion, while a couple will appreciate the quiet of the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> on return. The <a href="/en/gallery">residence photo gallery</a> gives a sense of how close the accommodation is to the coast.</p>
 
@@ -133,4 +133,4 @@ faq:
 <p class="p2">Yes, provided children's expectations are set before departure. The trip remains worthwhile for cruising along the coast, the coves and possible sea caves. <strong>Life jackets</strong> for every child remain essential regardless of the wildlife encountered.</p>
 
 <h3 class="p1">Where to stay to easily organise a sea trip in Skikda?</h3>
-<p class="p2">Filfila, <strong>700 m from the sea</strong>, offers a practical starting point for reaching the port of Stora in about thirty minutes. Staying nearby simplifies organising a morning excursion, the most favourable time for a possible sighting.</p>
+<p class="p2">Filfila, <strong>600 m from the sea</strong>, offers a practical starting point for reaching the port of Stora in about thirty minutes. Staying nearby simplifies organising a morning excursion, the most favourable time for a possible sighting.</p>

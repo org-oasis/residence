@@ -25,7 +25,7 @@ faq:
   - q: "Quelle est la meilleure période pour ce circuit de 3 jours ?"
     a: "La saison de baignade court de juin à novembre, avec une eau autour de 26 °C en août. Juin et septembre offrent le meilleur compromis entre météo agréable et affluence réduite, ce qui facilite aussi la réservation d'une excursion en bateau à Stora sans délai d'attente important."
   - q: "Où loger pour optimiser cet itinéraire de 3 jours ?"
-    a: "Filfila reste la base la plus pratique : à 700 mètres de la mer et à proximité des complexes Rusica Park 4★ et Royal Tulip 5★, le secteur permet de rayonner facilement vers Stora et les sites de la wilaya tout en profitant chaque soir d'un retour rapide à l'hébergement après une journée d'excursion."
+    a: "Filfila reste la base la plus pratique : à 600 mètres de la mer et à proximité des complexes Rusica Park 4★ et Royal Tulip 5★, le secteur permet de rayonner facilement vers Stora et les sites de la wilaya tout en profitant chaque soir d'un retour rapide à l'hébergement après une journée d'excursion."
 ---
 
 <p>Un <strong>itinéraire de 3 jours à Skikda</strong> équilibré combine plages, patrimoine côtier et une excursion plus large vers les alentours de la wilaya. La formule la plus efficace consacre le premier jour à Filfila et à ses plages, le deuxième jour à Stora et à une sortie en mer, et le troisième jour à une excursion vers Collo ou les principaux sites touristiques de la région. Ce découpage limite les trajets quotidiens tout en laissant chaque jour un vrai temps de plage, essentiel pour un séjour balnéaire réussi.</p>
@@ -38,7 +38,7 @@ faq:
 
 <h3>Matinée : installation et première plage</h3>
 
-<p>Après l'arrivée et l'installation dans l'appartement, direction la plage la plus proche pour une première baignade. La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la Résidence Oasis, soit 8 à 10 minutes de marche, reste l'option la plus accessible pour une matinée détente sans contrainte d'horaire.</p>
+<p>Après l'arrivée et l'installation dans l'appartement, direction la plage la plus proche pour une première baignade. La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m de la Résidence Oasis, soit 8 à 10 minutes de marche, reste l'option la plus accessible pour une matinée détente sans contrainte d'horaire.</p>
 
 <h3>Après-midi : Marina d'Or Water Park ou plage prolongée</h3>
 
@@ -127,7 +127,7 @@ faq:
 
 <h2>Où loger pour ce circuit de 3 jours</h2>
 
-<p>Filfila reste la base la plus cohérente pour cet itinéraire : à 700 mètres de la mer, entre les complexes Rusica Park 4★ et Royal Tulip 5★, le secteur permet un accès rapide aux plages du premier jour et un trajet raisonnable vers Stora et le reste de la wilaya les deux jours suivants. Réserver en direct par WhatsApp reste le canal le plus rapide pour confirmer les dates, avec un acompte d'une nuit par virement et le solde réglé à l'arrivée en dinars ou en euros, sans caution demandée. Pour comparer les formats disponibles selon la taille du groupe, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent l'ensemble des besoins, du couple à la famille élargie.</p>
+<p>Filfila reste la base la plus cohérente pour cet itinéraire : à 600 mètres de la mer, entre les complexes Rusica Park 4★ et Royal Tulip 5★, le secteur permet un accès rapide aux plages du premier jour et un trajet raisonnable vers Stora et le reste de la wilaya les deux jours suivants. Réserver en direct par WhatsApp reste le canal le plus rapide pour confirmer les dates, avec un acompte d'une nuit par virement et le solde réglé à l'arrivée en dinars ou en euros, sans caution demandée. Pour comparer les formats disponibles selon la taille du groupe, les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent l'ensemble des besoins, du couple à la famille élargie.</p>
 
 <h2>Conclusion</h2>
 
@@ -151,4 +151,4 @@ faq:
 <p class="p2">La saison de baignade court de <strong>juin à novembre</strong>, avec une eau autour de 26 °C en août. Juin et septembre offrent le meilleur compromis entre météo agréable et affluence réduite, ce qui facilite aussi la réservation d'une excursion en bateau à Stora.</p>
 
 <h3 class="p1">Où loger pour optimiser cet itinéraire de 3 jours ?</h3>
-<p class="p2">Filfila reste la base la plus pratique : à <strong>700 mètres de la mer</strong> et à proximité des complexes Rusica Park 4★ et Royal Tulip 5★, le secteur permet de rayonner facilement vers Stora et les sites de la wilaya. Voir <a href="/fr/apartments">tous les hébergements de la résidence</a>.</p>
+<p class="p2">Filfila reste la base la plus pratique : à <strong>600 mètres de la mer</strong> et à proximité des complexes Rusica Park 4★ et Royal Tulip 5★, le secteur permet de rayonner facilement vers Stora et les sites de la wilaya. Voir <a href="/fr/apartments">tous les hébergements de la résidence</a>.</p>

@@ -80,7 +80,7 @@ faq:
 
 <h2>Staying at Résidence Oasis during Ramadan</h2>
 
-<p>Résidence Oasis, in Filfila, 700 m from the sea, offers seven apartments each with a full kitchen, from the studio to the F3 with private terrace. This setup suits a Ramadan stay well: the ability to prepare suhoor and iftar on site, air conditioning for the hottest hours of the day, and Wi-Fi to stay in touch with family back home during the shared evening moments.</p>
+<p>Résidence Oasis, in Filfila, 600 m from the sea, offers seven apartments each with a full kitchen, from the studio to the F3 with private terrace. This setup suits a Ramadan stay well: the ability to prepare suhoor and iftar on site, air conditioning for the hottest hours of the day, and Wi-Fi to stay in touch with family back home during the shared evening moments.</p>
 
 {{PRICING_TABLE}}
 

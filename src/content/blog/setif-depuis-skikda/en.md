@@ -84,7 +84,7 @@ faq:
 
 <h2>Staying in Filfila before or after Sétif</h2>
 
-<p>Résidence Oasis is 700 m from the sea, with free street parking opposite. Check-in starts at 14:00, which leaves time to visit Sétif in the morning when coming from the west. The <a href="/en/apartments">studio, F2 and F3 apartments</a> start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+<p>Résidence Oasis is 600 m from the sea, with free street parking opposite. Check-in starts at 14:00, which leaves time to visit Sétif in the morning when coming from the west. The <a href="/en/apartments">studio, F2 and F3 apartments</a> start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

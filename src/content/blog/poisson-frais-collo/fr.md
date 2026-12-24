@@ -25,7 +25,7 @@ faq:
   - q: "Peut-on combiner Collo avec une journée à la plage ?"
     a: "Oui, mais mieux vaut considérer Collo comme une excursion à part plutôt que comme une étape rapide. La route aller-retour occupe déjà une bonne partie de la journée, ce qui laisse peu de temps pour une vraie session de baignade le même jour en plus du déjeuner."
   - q: "Où loger pour organiser une sortie gastronomique vers Collo ?"
-    a: "Le quartier Jeanne d'Arc à Filfila reste le point de départ le plus pratique, à 700 m de la mer et avec un accès direct à la route vers l'ouest de la wilaya. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et excursions gastronomiques ponctuelles."
+    a: "Le quartier Jeanne d'Arc à Filfila reste le point de départ le plus pratique, à 600 m de la mer et avec un accès direct à la route vers l'ouest de la wilaya. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et excursions gastronomiques ponctuelles."
 ---
 
 <p>Le <strong>poisson frais à Collo</strong> se mange dans les petits restaurants du village, à environ 1 heure 35 de route de Filfila, sur le littoral ouest de la wilaya de Skikda. L'offre y est plus modeste qu'à Stora, mais le poisson provient directement de la pêche locale, dans une ambiance de village encore largement préservée du tourisme balnéaire.</p>
@@ -108,7 +108,7 @@ faq:
 
 <h2>Où loger pour organiser facilement une sortie vers Collo</h2>
 
-<p>Pour combiner les plages du quotidien et une excursion ponctuelle vers Collo, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, avec un accès direct à la route vers l'ouest de la wilaya. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>Pour combiner les plages du quotidien et une excursion ponctuelle vers Collo, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, avec un accès direct à la route vers l'ouest de la wilaya. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -136,4 +136,4 @@ faq:
 <p class="p2">Oui, mais mieux vaut considérer Collo comme une <strong>excursion à part</strong>. La route aller-retour occupe déjà une bonne partie de la journée, ce qui laisse peu de temps pour une vraie session de baignade le même jour.</p>
 
 <h3 class="p1">Où loger pour organiser une sortie gastronomique vers Collo ?</h3>
-<p class="p2">Le quartier Jeanne d'Arc à Filfila reste le point de départ le plus pratique, à <strong>700 m de la mer</strong>. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et excursions gastronomiques.</p>
+<p class="p2">Le quartier Jeanne d'Arc à Filfila reste le point de départ le plus pratique, à <strong>600 m de la mer</strong>. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et excursions gastronomiques.</p>

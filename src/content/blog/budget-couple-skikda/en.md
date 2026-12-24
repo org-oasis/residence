@@ -14,7 +14,7 @@ faq:
   - q: "Does a couple have to show a document?"
     a: "Yes, the family booklet or the marriage certificate. Every couple is asked for it."
   - q: "Do we need a car?"
-    a: "Not for the beach, 700 m away on foot. For Stora, Skikda or Constantine, plan a car or a taxi, and ask for the price before you leave."
+    a: "Not for the beach, 600 m away on foot. For Stora, Skikda or Constantine, plan a car or a taxi, and ask for the price before you leave."
 ---
 
 <p>For a <strong>stay for two in Skikda</strong>, the choice of apartment sets most of the accommodation price. From October to May, a night costs from €{{TIER_STUDIO_EUR}} in the studio, €{{TIER_F2_EUR}} in an F2 and €{{TIER_F2JACUZZI_EUR}} in the F2 with jacuzzi. In July and August, count €{{SUMMER_STUDIO_EUR}}, €{{SUMMER_F2_EUR}} and €{{SUMMER_F2JACUZZI_EUR}}. Meals and outings are extra.</p>
@@ -70,7 +70,7 @@ faq:
 <h2>Outings for two</h2>
 
 <ul>
-  <li>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side), free, 700 m away, about 10 minutes on foot</li>
+  <li>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side), free, 600 m away, about 10 minutes on foot</li>
   <li>A walk on that beach at the end of the day, in any season</li>
   <li>Stora, 22 km away, just under 30 minutes by road</li>
   <li>Constantine, 90 km away, 1 h 20, for a full day</li>
@@ -107,4 +107,4 @@ faq:
 <p class="p2">Yes, <strong>the family booklet or the marriage certificate</strong>. Every couple is asked for it.</p>
 
 <h3 class="p1">Do we need a car?</h3>
-<p class="p2">Not for the beach, <strong>700 m away on foot</strong>. For Stora, Skikda or Constantine, plan a car or a taxi, and ask for the price before you leave.</p>
+<p class="p2">Not for the beach, <strong>600 m away on foot</strong>. For Stora, Skikda or Constantine, plan a car or a taxi, and ask for the price before you leave.</p>

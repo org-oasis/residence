@@ -38,7 +38,7 @@ faq:
 
 <h3>Heat softened by the sea's proximity</h3>
 
-<p>Filfila's coastal location, 700 m from the sea, partly softens the effect of a heatwave compared to inland areas. The sea breeze brings a bit of relief in the late afternoon and overnight, which is noticeable compared to more inland parts of the province, where the air stays warmer once the heat sets in.</p>
+<p>Filfila's coastal location, 600 m from the sea, partly softens the effect of a heatwave compared to inland areas. The sea breeze brings a bit of relief in the late afternoon and overnight, which is noticeable compared to more inland parts of the province, where the air stays warmer once the heat sets in.</p>
 
 <h3>Peaks usually limited to a few days</h3>
 
@@ -109,7 +109,7 @@ faq:
 
 <h3>Cooling off nearby: the sea and the water parks</h3>
 
-<p>Résidence Oasis has no swimming pool. Larbi Ben M'hidi beach (Jeanne d'Arc side) is a 700 m walk away, and the neighborhood has two paid water parks: Rusica Park at 600 m and Marina d'Or at 1 km. The article on <a href="/en/blog/piscine-residence-oasis">a pool at Résidence Oasis</a> covers these alternatives.</p>
+<p>Résidence Oasis has no swimming pool. Larbi Ben M'hidi beach (Jeanne d'Arc side) is a 600 m walk away, and the neighborhood has two paid water parks: Rusica Park at 600 m and Marina d'Or at 1 km. The article on <a href="/en/blog/piscine-residence-oasis">a pool at Résidence Oasis</a> covers these alternatives.</p>
 
 <h2>Recognizing the signs of heat exhaustion</h2>
 
@@ -131,7 +131,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>heatwave in Skikda</strong> can be managed without giving up the heart of the stay: shift outings to the cooler hours, rely on the sea at around 26°C in August to cool down, and keep an air-conditioned or shaded activity in reserve for the noon-to-5pm peak. The air-conditioned apartments at Résidence Oasis offer a comfortable retreat 700 m from the beach, making it easy to adjust the day's pace without leaving the Jeanne d'Arc neighborhood. To plan the rest of the stay, <a href="/en/blog">more tips on the blog</a> cover seasonal climate and available activities, and the <a href="/en/contact">contact page and directions</a> remain available for any question before booking.</p>
+<p>A <strong>heatwave in Skikda</strong> can be managed without giving up the heart of the stay: shift outings to the cooler hours, rely on the sea at around 26°C in August to cool down, and keep an air-conditioned or shaded activity in reserve for the noon-to-5pm peak. The air-conditioned apartments at Résidence Oasis offer a comfortable retreat 600 m from the beach, making it easy to adjust the day's pace without leaving the Jeanne d'Arc neighborhood. To plan the rest of the stay, <a href="/en/blog">more tips on the blog</a> cover seasonal climate and available activities, and the <a href="/en/contact">contact page and directions</a> remain available for any question before booking.</p>
 
 <h2 class="p3">FAQ</h2>
 

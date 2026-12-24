@@ -1,6 +1,6 @@
 ---
 title: "Comment organiser un séjour déconnexion à Filfila ?"
-description: "Séjour nature à Filfila : 7 km de plage à 700 m de l'appartement, zone humide de Guerbes, ciel étoilé et marche en forêt hors saison des feux."
+description: "Séjour nature à Filfila : 7 km de plage à 600 m de l'appartement, zone humide de Guerbes, ciel étoilé et marche en forêt hors saison des feux."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "excursions"
@@ -17,16 +17,16 @@ faq:
   - q: "Qu'est-ce qu'un séjour nature et déconnexion à Filfila ?"
     a: "C'est un séjour organisé autour de la plage de 7 km, de la zone humide de Guerbes-Senhadja et du ciel étoilé, plutôt que de sorties en ville. Les journées restent simples : marcher, se baigner, cuisiner, lire, avec le téléphone laissé à l'appartement."
   - q: "Quelles activités nature peut-on faire sans voiture à Filfila ?"
-    a: "La marche et la baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m à pied, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi."
+    a: "La marche et la baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m à pied, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi."
   - q: "Peut-on marcher dans la forêt de Filfila toute l'année ?"
     a: "Non. En 2026, l'accès aux forêts était interdit dans tout le pays du 1er mai à la fin octobre à cause des incendies. Pour 2027, la règle doit être vérifiée avant le départ. De novembre à avril, une marche courte convient à un débutant bien chaussé."
   - q: "Quel est le meilleur moment pour un séjour déconnexion à Filfila ?"
     a: "Septembre et octobre pour la mer sans la foule, novembre à avril pour la forêt et les oiseaux. Juillet et août sont les mois les plus animés et les plus chers. En octobre, aucun poste de secours n'est ouvert : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021."
   - q: "Où loger pour un séjour nature calme à Filfila ?"
-    a: "Dans un appartement du quartier Jeanne d'Arc, à 700 m de la plage. La résidence impose le calme de 22 h à 7 h. Le studio suffit pour une ou deux personnes, les F2 et le F3 pour une famille."
+    a: "Dans un appartement du quartier Jeanne d'Arc, à 600 m de la plage. La résidence impose le calme de 22 h à 7 h. Le studio suffit pour une ou deux personnes, les F2 et le F3 pour une famille."
 ---
 
-<p>Un <strong>séjour nature et déconnexion à Filfila</strong> se construit autour de la plage Larbi Ben M'hidi, longue de <strong>7 km</strong> et à 700 m à pied du quartier Jeanne d'Arc, d'une sortie dans la zone humide de Guerbes-Senhadja, à 30 minutes de route, et de soirées sous les étoiles. La forêt s'ajoute au programme de novembre à avril.</p>
+<p>Un <strong>séjour nature et déconnexion à Filfila</strong> se construit autour de la plage Larbi Ben M'hidi, longue de <strong>7 km</strong> et à 600 m à pied du quartier Jeanne d'Arc, d'une sortie dans la zone humide de Guerbes-Senhadja, à 30 minutes de route, et de soirées sous les étoiles. La forêt s'ajoute au programme de novembre à avril.</p>
 
 <p>Pour un voyageur en quête d'un rythme plus lent, les questions sont pratiques : que faire sans voiture, quand venir, quelles sorties choisir et où dormir au calme. Cet article y répond, avec une règle que beaucoup de guides oublient : l'accès aux forêts est limité pendant la saison des incendies.</p>
 
@@ -39,7 +39,7 @@ faq:
     <tr><th>Lieu</th><th>Distance depuis Filfila</th><th>Ce qu'on y fait</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td><td>Marche toute l'année, baignade en été près des postes de secours</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m à pied</td><td>Marche toute l'année, baignade en été près des postes de secours</td></tr>
     <tr><td>Forêt récréative d'Oued Saboune</td><td>15 km, route très sinueuse</td><td>Pause en forêt, hors période d'interdiction</td></tr>
     <tr><td>Zone humide de Guerbes-Senhadja</td><td>Environ 23 km, 30 min</td><td>Observation des oiseaux</td></tr>
     <tr><td>Collo</td><td>85 km, 1 h 35</td><td>Côte boisée, port de pêche</td></tr>
@@ -130,7 +130,7 @@ faq:
 <p class="p2">C'est un séjour organisé autour de la <strong>plage de 7 km</strong>, de la zone humide de Guerbes-Senhadja et du ciel étoilé, plutôt que de sorties en ville. Les journées restent simples : marcher, se baigner, cuisiner, lire, avec le téléphone laissé à l'appartement.</p>
 
 <h3 class="p1">Quelles activités nature peut-on faire sans voiture à Filfila ?</h3>
-<p class="p2">La marche et la baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à <strong>700 m à pied</strong>, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi.</p>
+<p class="p2">La marche et la baignade sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à <strong>600 m à pied</strong>, et l'observation du ciel le soir. Guerbes-Senhadja, Oued Saboune, Collo et le cap Bougaroun demandent une voiture ou un taxi.</p>
 
 <h3 class="p1">Peut-on marcher dans la forêt de Filfila toute l'année ?</h3>
 <p class="p2">Non. En 2026, l'accès aux forêts était interdit dans tout le pays <strong>du 1er mai à la fin octobre</strong> à cause des incendies. Pour 2027, la règle doit être vérifiée avant le départ. De novembre à avril, une marche courte convient à un débutant bien chaussé.</p>
@@ -139,4 +139,4 @@ faq:
 <p class="p2"><strong>Septembre et octobre</strong> pour la mer sans la foule, novembre à avril pour la forêt et les oiseaux. Juillet et août sont les mois les plus animés et les plus chers. En octobre, aucun poste de secours n'est ouvert : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021.</p>
 
 <h3 class="p1">Où loger pour un séjour nature calme à Filfila ?</h3>
-<p class="p2">Dans un appartement du quartier Jeanne d'Arc, à 700 m de la plage. La résidence impose <strong>le calme de 22 h à 7 h</strong>. Le <a href="/fr/apartments/studio-deluxe-1">studio</a> suffit pour une ou deux personnes, les F2 et le F3 pour une famille.</p>
+<p class="p2">Dans un appartement du quartier Jeanne d'Arc, à 600 m de la plage. La résidence impose <strong>le calme de 22 h à 7 h</strong>. Le <a href="/fr/apartments/studio-deluxe-1">studio</a> suffit pour une ou deux personnes, les F2 et le F3 pour une famille.</p>

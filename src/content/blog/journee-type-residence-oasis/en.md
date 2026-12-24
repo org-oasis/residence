@@ -1,6 +1,6 @@
 ---
 title: "What does a typical day at Résidence Oasis look like?"
-description: "Wake up near the sea, beach 700 m away, lunch in or out, an afternoon nap and sunset: a typical day at Résidence Oasis, Filfila."
+description: "Wake up near the sea, beach 600 m away, lunch in or out, an afternoon nap and sunset: a typical day at Résidence Oasis, Filfila."
 datePublished: "2026-09-06"
 dateModified: "2026-09-06"
 cluster: "where to stay"
@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Algerian flag planted in the sand of a beach, facing the sea"
 faq:
   - q: "What does a typical day at Résidence Oasis look like?"
-    a: "The rhythm generally follows four phases: waking up and breakfast in the apartment, a beach morning 700 m from the residence, lunch in or at a restaurant, then an afternoon of rest, jacuzzi time or an excursion depending on the unit booked, followed by sunset on the seafront and a quiet dinner. This flow adapts easily to a couple, a family or a group."
+    a: "The rhythm generally follows four phases: waking up and breakfast in the apartment, a beach morning 600 m from the residence, lunch in or at a restaurant, then an afternoon of rest, jacuzzi time or an excursion depending on the unit booked, followed by sunset on the seafront and a quiet dinner. This flow adapts easily to a couple, a family or a group."
   - q: "Do you need to eat out every day during the stay?"
     a: "No. Every apartment has a fully equipped kitchen (stove, oven, refrigerator), which makes it easy to switch freely between home-cooked meals and restaurant outings. Many guests reserve the restaurant for an occasional fresh-fish lunch and cook the rest of the time, especially breakfast and dinner."
   - q: "What time should you go to the beach to avoid the crowds?"
@@ -28,7 +28,7 @@ faq:
     a: "Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates. The balance is settled on arrival, in dinars or euros, with no security deposit required. A 10% discount automatically applies from 7 nights."
 ---
 
-<p>A <strong>typical day at Résidence Oasis</strong> follows a simple rhythm built around the closeness of the sea, only <strong>700 m</strong> from the residence: waking up and breakfast in the apartment, a beach morning, lunch in or at a restaurant, an afternoon of rest or an excursion, then sunset and a quiet dinner. This flow leaves plenty of room for spontaneity while keeping a clear structure.</p>
+<p>A <strong>typical day at Résidence Oasis</strong> follows a simple rhythm built around the closeness of the sea, only <strong>600 m</strong> from the residence: waking up and breakfast in the apartment, a beach morning, lunch in or at a restaurant, an afternoon of rest or an excursion, then sunset and a quiet dinner. This flow leaves plenty of room for spontaneity while keeping a clear structure.</p>
 
 <p>For a traveller still weighing up different places to stay in Filfila, picturing the concrete flow of a day often helps more than a list of amenities. This article walks through, hour by hour, what a stay at the residence looks like, the variations depending on the apartment booked, and how booking and payment are organised beforehand.</p>
 
@@ -36,9 +36,9 @@ faq:
 
 <p>Mornings usually start without a forced wake-up: most guests on holiday in Filfila ease into the day, enjoying the air conditioning and the quiet of the Jeanne d'Arc neighbourhood. Every apartment has a <strong>fully equipped kitchen</strong> (stove, oven, refrigerator, coffee maker), making it easy to prepare breakfast on site rather than relying on an outside service.</p>
 
-<h3>700 m to the sea</h3>
+<h3>600 m to the sea</h3>
 
-<p>The residence sits <strong>700 m from the sea</strong>, which makes the walk to the beach only a few minutes long, with no need for a car for the morning outing. This detail directly shapes the rhythm of the day: it becomes easy to go back and forth several times rather than settling in for the whole day starting at 9 am.</p>
+<p>The residence sits <strong>600 m from the sea</strong>, which makes the walk to the beach only a few minutes long, with no need for a car for the morning outing. This detail directly shapes the rhythm of the day: it becomes easy to go back and forth several times rather than settling in for the whole day starting at 9 am.</p>
 
 <h2>Morning at the beach</h2>
 
@@ -82,7 +82,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>8:00 – 9:30</td><td>Wake up, breakfast in the apartment</td><td>Equipped kitchen, flexible pace</td></tr>
-    <tr><td>9:30 – 12:30</td><td>Beach on foot (700 m)</td><td>Swimming, reading, games for children</td></tr>
+    <tr><td>9:30 – 12:30</td><td>Beach on foot (600 m)</td><td>Swimming, reading, games for children</td></tr>
     <tr><td>1:00 – 2:30 pm</td><td>Lunch in or at a restaurant</td><td>Alternating by the day's mood</td></tr>
     <tr><td>2:30 – 5:00 pm</td><td>Nap, jacuzzi or excursion</td><td>Varies by apartment and group</td></tr>
     <tr><td>5:00 – 7:00 pm</td><td>Back to the beach or a seafront walk</td><td>Quieter slot, sunset</td></tr>
@@ -112,12 +112,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A <strong>typical day at Résidence Oasis</strong> rests on a simple principle: the sea being just 700 m away frees up time and flexibility for the rest of the day, whether that means cooking on site, eating out, enjoying a private jacuzzi, or heading off on an excursion. This rhythm suits both a couple and an extended family, depending on the apartment chosen. To compare the available units before booking, the <a href="/en/apartments">available studios and F2/F3 units</a> and the <a href="/en/gallery">residence photo gallery</a> give a full overview, and <a href="/en/blog">more tips on the blog</a> cover every activity mentioned in this program.</p>
+<p>A <strong>typical day at Résidence Oasis</strong> rests on a simple principle: the sea being just 600 m away frees up time and flexibility for the rest of the day, whether that means cooking on site, eating out, enjoying a private jacuzzi, or heading off on an excursion. This rhythm suits both a couple and an extended family, depending on the apartment chosen. To compare the available units before booking, the <a href="/en/apartments">available studios and F2/F3 units</a> and the <a href="/en/gallery">residence photo gallery</a> give a full overview, and <a href="/en/blog">more tips on the blog</a> cover every activity mentioned in this program.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What does a typical day at Résidence Oasis look like?</h3>
-<p class="p2">The rhythm generally follows four phases: waking up and breakfast in the apartment, a <strong>beach morning 700 m</strong> from the residence, lunch in or out, then an afternoon of rest or an excursion, followed by sunset and a quiet dinner.</p>
+<p class="p2">The rhythm generally follows four phases: waking up and breakfast in the apartment, a <strong>beach morning 600 m</strong> from the residence, lunch in or out, then an afternoon of rest or an excursion, followed by sunset and a quiet dinner.</p>
 
 <h3 class="p1">Do you need to eat out every day during the stay?</h3>
 <p class="p2">No. Every apartment has a <strong>fully equipped kitchen</strong>, making it easy to switch freely between home-cooked meals and restaurant outings depending on the day's mood.</p>

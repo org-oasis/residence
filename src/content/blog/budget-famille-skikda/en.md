@@ -17,7 +17,7 @@ faq:
     a: "Yes, from 7 nights, for every apartment and with no other tier. It applies to the apartment price; the surcharge per extra person is worked out separately."
 ---
 
-<p>A <strong>family in Skikda</strong> can stay from €{{TIER_F2_EUR}} a night off season in an F2 for 4 people, or from €{{TIER_F3_EUR}} in an F3 for 8. The beach is public, free and a 700 m walk away, and every apartment has a kitchen, so the number of people and the dates decide most of the budget.</p>
+<p>A <strong>family in Skikda</strong> can stay from €{{TIER_F2_EUR}} a night off season in an F2 for 4 people, or from €{{TIER_F3_EUR}} in an F3 for 8. The beach is public, free and a 600 m walk away, and every apartment has a kitchen, so the number of people and the dates decide most of the budget.</p>
 
 <p>This guide works by family size: which apartment to compare with which, which school holidays fall at the base rate, and what to add when travelling with children. The detail of a 7-night stay, item by item, is in <a href="/en/blog/budget-semaine-skikda">the budget for a week in Skikda</a>; for two people, see <a href="/en/blog/budget-couple-skikda">the budget for a couple's stay</a>.</p>
 
@@ -69,7 +69,7 @@ faq:
 <h2>Activities: what is free and what is paid</h2>
 
 <ul>
-  <li><strong>Free</strong>: the public Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away, about 10 minutes on foot, 7 km long. Do not count on lifeguards: an adult should watch children in the water. The choice of spots is covered in <a href="/en/blog/plages-enfants-skikda">beaches suited to children</a>.</li>
+  <li><strong>Free</strong>: the public Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m away, about 10 minutes on foot, 7 km long. Do not count on lifeguards: an adult should watch children in the water. The choice of spots is covered in <a href="/en/blog/plages-enfants-skikda">beaches suited to children</a>.</li>
   <li><strong>Free</strong>: street parking opposite the residence, with no attendant.</li>
   <li><strong>Paid</strong>: the water parks at Rusica Park, 600 m away, and Marina d'Or, 1 km away. Ask them for opening days and prices before telling the children.</li>
   <li><strong>Paid</strong>: transport. Stora is about 22 km away, just under 30 minutes; Constantine about 90 km, 1 h 20; Annaba 85 km, 1 h 25.</li>

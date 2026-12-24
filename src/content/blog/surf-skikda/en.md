@@ -17,7 +17,7 @@ faq:
     a: "Paddleboarding or kayaking early in the morning, snorkelling at an authorised beach or a long walk on the beach. Rentals must be checked on the spot, especially outside the season."
 ---
 
-<p><strong>Surfing in Skikda</strong> is possible but occasional: it takes a north or north-west wind, mostly from October to March, and a board of your own. No school or rental could be confirmed in the wilaya. In summer the sea is usually too calm. Filfila beach, 7 km long, is 700 m from Résidence Oasis.</p>
+<p><strong>Surfing in Skikda</strong> is possible but occasional: it takes a north or north-west wind, mostly from October to March, and a board of your own. No school or rental could be confirmed in the wilaya. In summer the sea is usually too calm. Filfila beach, 7 km long, is 600 m from Résidence Oasis.</p>
 
 <p>For anyone used to Atlantic waves, an honest answer before leaving is better. Here is why the Mediterranean works differently, when to try your luck, which risks to take seriously and which activities to choose when the sea is flat.</p>
 

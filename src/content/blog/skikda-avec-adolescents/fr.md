@@ -89,7 +89,7 @@ faq:
 
 <h3>Laisser un peu d'autonomie aux plus grands</h3>
 
-<p>Un séjour réussi avec des adolescents intègre généralement quelques moments d'autonomie encadrée : une sortie à deux ou trois ados sur le front de mer pendant que les parents restent à proximité, ou un accès libre à la plage à quelques centaines de mètres du logement. Un hébergement proche des plages, comme les résidences de Filfila à 700 m de la mer, facilite ce type d'autonomie sans dépendre systématiquement d'un trajet en voiture.</p>
+<p>Un séjour réussi avec des adolescents intègre généralement quelques moments d'autonomie encadrée : une sortie à deux ou trois ados sur le front de mer pendant que les parents restent à proximité, ou un accès libre à la plage à quelques centaines de mètres du logement. Un hébergement proche des plages, comme les résidences de Filfila à 600 m de la mer, facilite ce type d'autonomie sans dépendre systématiquement d'un trajet en voiture.</p>
 
 <h2>Où loger pour un séjour avec des adolescents</h2>
 

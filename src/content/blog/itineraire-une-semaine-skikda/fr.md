@@ -30,7 +30,7 @@ faq:
 
 <p>Un <strong>itinéraire d'une semaine à Skikda</strong> tient en sept nuits : trois jours de plage et de repos à Filfila, une journée à Stora, une vers Collo ou le cap Bougaroun, une à Constantine et une au centre de Skikda. La route la plus longue est celle du cap : 105 km et 2 h à l'aller.</p>
 
-<p>Le programme part de Filfila, à 700 m de la mer. Les temps de route sont ceux d'un trajet sans circulation : en juillet et août, il faut prévoir une marge. Les deux grandes excursions sont séparées par un jour de repos, et chaque journée peut être échangée selon la météo.</p>
+<p>Le programme part de Filfila, à 600 m de la mer. Les temps de route sont ceux d'un trajet sans circulation : en juillet et août, il faut prévoir une marge. Les deux grandes excursions sont séparées par un jour de repos, et chaque journée peut être échangée selon la météo.</p>
 
 <h2>Le programme en un coup d'œil</h2>
 
@@ -40,7 +40,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>1</td><td>Arrivée à partir de 14 h, courses, première baignade</td><td>À pied</td></tr>
-    <tr><td>2</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td></tr>
+    <tr><td>2</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m à pied</td></tr>
     <tr><td>3</td><td>Stora : port, corniche, bateau si la mer le permet</td><td>22 km, un peu moins de 30 min</td></tr>
     <tr><td>4</td><td>Collo ou cap Bougaroun</td><td>85 km, 1 h 35, ou 105 km, 2 h</td></tr>
     <tr><td>5</td><td>Repos : plage ou parc aquatique</td><td>À pied</td></tr>
@@ -69,7 +69,7 @@ faq:
 
 <h2>Jour 5 : une vraie journée de repos</h2>
 
-<p>Après la route, rien d'obligatoire. La plage est à 700 m, et le <a href="/fr/blog/rusica-park-filfila">Rusica Park</a> à 600 m à pied. Le Marina d'Or, à 1 km, a aussi son parc aquatique. Les deux sont payants : il faut vérifier les jours d'ouverture et les tarifs auprès d'eux. Ceux qui veulent bouger peuvent aller voir les plages sauvages de l'est, comme Guerbaz, à 21 km. La baignade n'y est pas autorisée partout : les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade</a> se vérifient avant de partir.</p>
+<p>Après la route, rien d'obligatoire. La plage est à 600 m, et le <a href="/fr/blog/rusica-park-filfila">Rusica Park</a> à 600 m à pied. Le Marina d'Or, à 1 km, a aussi son parc aquatique. Les deux sont payants : il faut vérifier les jours d'ouverture et les tarifs auprès d'eux. Ceux qui veulent bouger peuvent aller voir les plages sauvages de l'est, comme Guerbaz, à 21 km. La baignade n'y est pas autorisée partout : les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade</a> se vérifient avant de partir.</p>
 
 <h2>Jour 6 : Constantine</h2>
 

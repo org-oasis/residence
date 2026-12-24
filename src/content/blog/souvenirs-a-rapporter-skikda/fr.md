@@ -116,7 +116,7 @@ faq:
 
 <h2>Où loger pour organiser facilement ses achats de souvenirs</h2>
 
-<p>Loger à Filfila permet de combiner facilement une matinée dans le centre-ville de Skikda, pour le marché et les pâtisseries, et un retour tranquille à l'hébergement pour organiser les achats avant le départ. La Résidence Oasis, à 700 m de la mer dans le quartier Jeanne d'Arc, dispose d'une cuisine équipée dans chacun de ses logements, pratique pour goûter certains produits frais achetés au marché avant de décider lesquels rapporter. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un séjour court qu'à un séjour prolongé consacré en partie à la découverte des marchés de Skikda.</p>
+<p>Loger à Filfila permet de combiner facilement une matinée dans le centre-ville de Skikda, pour le marché et les pâtisseries, et un retour tranquille à l'hébergement pour organiser les achats avant le départ. La Résidence Oasis, à 600 m de la mer dans le quartier Jeanne d'Arc, dispose d'une cuisine équipée dans chacun de ses logements, pratique pour goûter certains produits frais achetés au marché avant de décider lesquels rapporter. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un séjour court qu'à un séjour prolongé consacré en partie à la découverte des marchés de Skikda.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

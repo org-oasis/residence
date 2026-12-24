@@ -28,8 +28,8 @@ export const beachesPageEn: typeof beachesPageFr = {
   },
   nextDoor: {
     title: "First, the beach next door",
-    text: "No car needed for the first swim: Jeanne d’Arc beach is 700 m from the door, a ten-minute walk.",
-    stat: "700\u00a0m",
+    text: "No car needed for the first swim: Jeanne d’Arc beach is 600 m from the door, a ten-minute walk.",
+    stat: "600\u00a0m",
     statLabel: "on foot",
     link: "Read the Jeanne d’Arc beach guide",
   },

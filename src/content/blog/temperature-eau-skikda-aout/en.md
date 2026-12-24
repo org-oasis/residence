@@ -102,7 +102,7 @@ faq:
 
 <h2>Where to stay to enjoy August's warm water in Skikda</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), allowing frequent trips to the sea during the year's hottest days. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with the air conditioning needed to recover properly between two swimming sessions.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), allowing frequent trips to the sea during the year's hottest days. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with the air conditioning needed to recover properly between two swimming sessions.</p>
 
 <h3>Booking and practical terms</h3>
 
@@ -110,7 +110,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>water temperature in Skikda in August</strong>, around 26 °C, makes it the most comfortable month of the year for swimming, with no adjustment period needed. This warmth stays stable throughout the month and partly carries into September, offering a wide window to fully enjoy the sea. Staying in Filfila, 700 m from the beach, lets you multiply swimming sessions with no travel hassle. To picture the setting of the stay, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each month and beach in more depth.</p>
+<p>The <strong>water temperature in Skikda in August</strong>, around 26 °C, makes it the most comfortable month of the year for swimming, with no adjustment period needed. This warmth stays stable throughout the month and partly carries into September, offering a wide window to fully enjoy the sea. Staying in Filfila, 600 m from the beach, lets you multiply swimming sessions with no travel hassle. To picture the setting of the stay, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each month and beach in more depth.</p>
 
 <h2 class="p3">FAQ</h2>
 

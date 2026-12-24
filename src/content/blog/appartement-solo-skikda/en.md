@@ -1,10 +1,10 @@
 ---
 title: "Which apartment for a solo trip to Skikda?"
-description: "Travelling alone to Skikda: the 23 m² Studio Deluxe in Filfila, 700 m from the sea. Equipment, price by period, arrival and booking, no security deposit."
+description: "Travelling alone to Skikda: the 23 m² Studio Deluxe in Filfila, 600 m from the sea. Equipment, price by period, arrival and booking, no security deposit."
 heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
 faq:
   - q: "Which apartment should I choose for a solo stay in Skikda?"
-    a: "The Studio Deluxe at Résidence Oasis: 23 m² on the first floor, with a kitchen and a bathroom, 700 m from the sea in Filfila. It is the least expensive of the seven."
+    a: "The Studio Deluxe at Résidence Oasis: 23 m² on the first floor, with a kitchen and a bathroom, 600 m from the sea in Filfila. It is the least expensive of the seven."
   - q: "How much is a night in the studio for a solo traveller?"
     a: "Outside high season, from October to May, a night is {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA. In July and August it is {{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA. The price is the same for one, two or three guests. The discount is 10% from 7 nights."
   - q: "Can someone join me during the stay?"
@@ -17,7 +17,7 @@ faq:
     a: "Contact the owner by WhatsApp, Telegram or phone. One night is paid in advance by CCP transfer, and the balance is paid on arrival, in dinars or euros. No security deposit is requested."
 ---
 
-<p>For a <strong>solo stay in Skikda</strong>, the Studio Deluxe at Résidence Oasis is the smallest and least expensive of the seven apartments. It measures 23 m², is on the first floor (one level up) and is 700 m from the sea, in Filfila. A night starts at {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA outside high season, from October to May.</p>
+<p>For a <strong>solo stay in Skikda</strong>, the Studio Deluxe at Résidence Oasis is the smallest and least expensive of the seven apartments. It measures 23 m², is on the first floor (one level up) and is 600 m from the sea, in Filfila. A night starts at {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA outside high season, from October to May.</p>
 
 <p>The price does not change with the number of guests: you pay for the apartment, not for a place in it. When you are alone, it is worth choosing the right size. This article says what the studio contains, when an F2 is a better choice, and how to prepare an arrival with nobody to help.</p>
 
@@ -84,7 +84,7 @@ faq:
 
 <h2>What to do on foot from the studio</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 700 m away, about ten minutes on foot. It is 7 km long, which leaves plenty of room to walk in any season. Rusica Park is 600 m away and Marina d'Or 1 km. The page on the <a href="/en/attractions">beaches around the residence</a> gives the other distances.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 600 m away, about ten minutes on foot. It is 7 km long, which leaves plenty of room to walk in any season. Rusica Park is 600 m away and Marina d'Or 1 km. The page on the <a href="/en/attractions">beaches around the residence</a> gives the other distances.</p>
 
 <h2>Booking the studio</h2>
 
@@ -97,7 +97,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Which apartment should I choose for a solo stay in Skikda?</h3>
-<p class="p2">The <strong>Studio Deluxe</strong> at Résidence Oasis: 23 m² on the first floor, with a kitchen and a bathroom, 700 m from the sea in Filfila. It is the least expensive of the seven.</p>
+<p class="p2">The <strong>Studio Deluxe</strong> at Résidence Oasis: 23 m² on the first floor, with a kitchen and a bathroom, 600 m from the sea in Filfila. It is the least expensive of the seven.</p>
 
 <h3 class="p1">How much is a night in the studio for a solo traveller?</h3>
 <p class="p2">Outside high season, from October to May, a night is <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong>. In July and August it is <strong>{{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA</strong>. The price is the same for one, two or three guests. The discount is 10% from 7 nights.</p>

@@ -28,7 +28,7 @@ faq:
     a: "Une demi-journée suffit pour une sortie proche comme Stora ou le centre-ville de Skikda. Une journée complète est nécessaire pour Collo ou le cap Bougaroun, et il faut compter une journée entière également pour Constantine ou Annaba, aéroports et distances obligent. Partir tôt le matin reste la meilleure façon de profiter pleinement du programme."
 ---
 
-<p>Des <strong>visites guidées</strong> existent bel et bien autour de Skikda, mais sous une forme différente des circuits packagés habituels : petites agences locales, chauffeurs indépendants recommandés sur place, ou simple voiture de location combinée à un itinéraire préparé en amont. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) se trouve à 700 m de la Résidence Oasis, ce qui laisse une bonne base pour organiser ensuite des sorties vers Stora, Collo ou le cap Bougaroun selon la formule choisie.</p>
+<p>Des <strong>visites guidées</strong> existent bel et bien autour de Skikda, mais sous une forme différente des circuits packagés habituels : petites agences locales, chauffeurs indépendants recommandés sur place, ou simple voiture de location combinée à un itinéraire préparé en amont. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) se trouve à 600 m de la Résidence Oasis, ce qui laisse une bonne base pour organiser ensuite des sorties vers Stora, Collo ou le cap Bougaroun selon la formule choisie.</p>
 
 <p>Pour un voyageur qui prépare son séjour à Filfila, la question se pose souvent en des termes pratiques : faut-il réserver une visite organisée à l'avance, ou vaut-il mieux s'organiser sur place au fil des envies ? Cet article détaille les options réellement disponibles dans la wilaya de Skikda, leurs avantages respectifs selon le type de site visé, et comment combiner intelligemment excursions guidées et sorties en autonomie pendant un séjour.</p>
 
@@ -118,7 +118,7 @@ faq:
 
 <h2>Où loger pour organiser facilement ses excursions</h2>
 
-<p>Filfila, à 700 m de la mer et à 20 km de Skikda, constitue une base pratique pour organiser aussi bien des sorties de proximité que des excursions plus lointaines vers Collo, Constantine ou Annaba. La Résidence Oasis propose <a href="/fr/apartments">studios et F2/F3 disponibles</a>, avec un parking gratuit sur place qui facilite les départs matinaux en voiture de location. L'équipe, jointe directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, peut également orienter vers un chauffeur ou une agence locale déjà recommandés par d'autres séjournants.</p>
+<p>Filfila, à 600 m de la mer et à 20 km de Skikda, constitue une base pratique pour organiser aussi bien des sorties de proximité que des excursions plus lointaines vers Collo, Constantine ou Annaba. La Résidence Oasis propose <a href="/fr/apartments">studios et F2/F3 disponibles</a>, avec un parking gratuit sur place qui facilite les départs matinaux en voiture de location. L'équipe, jointe directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, peut également orienter vers un chauffeur ou une agence locale déjà recommandés par d'autres séjournants.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

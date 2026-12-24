@@ -93,7 +93,7 @@ faq:
 
 <h2>Lave-linge sur place plutôt qu'une laverie en ville</h2>
 
-<p>Avoir un lave-linge directement dans l'appartement évite de chercher une laverie automatique ou un pressing en ville pendant les vacances, une contrainte qui pèse vite sur l'organisation d'un séjour balnéaire. À Filfila, à 700 m de la mer, faire des allers-retours vers le centre-ville de Skikda, à environ 20 km, uniquement pour une lessive n'aurait guère de sens sur un court séjour.</p>
+<p>Avoir un lave-linge directement dans l'appartement évite de chercher une laverie automatique ou un pressing en ville pendant les vacances, une contrainte qui pèse vite sur l'organisation d'un séjour balnéaire. À Filfila, à 600 m de la mer, faire des allers-retours vers le centre-ville de Skikda, à environ 20 km, uniquement pour une lessive n'aurait guère de sens sur un court séjour.</p>
 
 <table>
   <thead>

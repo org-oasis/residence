@@ -20,7 +20,7 @@ faq:
   - q: "Is beach equipment included with an apartment rental at Résidence Oasis?"
     a: "No, beach equipment (parasol, sunlounger, kayak) is not provided by the residence and is rented separately on site, directly from seasonal vendors set up on Filfila's beaches. The residence does offer free parking, which makes daily trips to the beach with your own gear easier."
   - q: "How far is Résidence Oasis from the beaches?"
-    a: "The residence is about 700 m from the sea, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up or drop off equipment rented on site, without depending entirely on a car for each trip."
+    a: "The residence is about 600 m from the sea, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up or drop off equipment rented on site, without depending entirely on a car for each trip."
 ---
 
 <p>In <strong>Filfila</strong>, supervised beaches such as Larbi Ben M'hidi beach (Jeanne d'Arc side), roughly 7 km long, host seasonal vendors renting parasols, sunloungers and sometimes kayaks throughout the swimming season, from June to November. Rental usually happens on site, with no booking needed, which saves you from traveling with bulky equipment for a short stay.</p>
@@ -62,7 +62,7 @@ faq:
     <tr><th>Area</th><th>Parasols / sunloungers</th><th>Kayaks / pedal boats</th><th>Distance from the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side, Filfila)</td><td>Densest supply</td><td>Varies by season</td><td>About 700 m, walkable</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side, Filfila)</td><td>Densest supply</td><td>Varies by season</td><td>About 600 m, walkable</td></tr>
     <tr><td>Stora</td><td>Limited supply</td><td>Occasional, tied to excursions</td><td>About 30 minutes by car</td></tr>
     <tr><td>Grande Plage (Aïn Zouit) / downtown Skikda</td><td>Variable supply</td><td>Occasional</td><td>About 33 km / about 20 km</td></tr>
   </tbody>
@@ -104,7 +104,7 @@ faq:
 
 <h2>Planning a beach day from Résidence Oasis</h2>
 
-<p>Résidence Oasis, about 700 m from the sea in the Jeanne d'Arc district, lets you reach the beach on foot or within a few minutes by car. The <a href="/en/apartments">F3 with private terrace</a> is particularly well suited to a family making frequent beach trips, thanks to its outdoor space for drying towels and swimwear between sessions. The residence has free parking, which makes it easier to transport your own gear if you choose that option over renting on site.</p>
+<p>Résidence Oasis, about 600 m from the sea in the Jeanne d'Arc district, lets you reach the beach on foot or within a few minutes by car. The <a href="/en/apartments">F3 with private terrace</a> is particularly well suited to a family making frequent beach trips, thanks to its outdoor space for drying towels and swimwear between sessions. The residence has free parking, which makes it easier to transport your own gear if you choose that option over renting on site.</p>
 
 <h3>Combining beach time and safety for families</h3>
 
@@ -144,4 +144,4 @@ faq:
 <p class="p2">No, beach equipment is not provided by the residence and is rented separately on site, from seasonal vendors in Filfila. The residence does offer <strong>free parking</strong>, which makes trips with your own gear easier.</p>
 
 <h3 class="p1">How far is Résidence Oasis from the beaches?</h3>
-<p class="p2">The residence is about <strong>700 m from the sea</strong>, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up equipment rented on site.</p>
+<p class="p2">The residence is about <strong>600 m from the sea</strong>, in the Jeanne d'Arc district of Filfila. This proximity makes it possible to walk to the nearest beach and easily come back to pick up equipment rented on site.</p>

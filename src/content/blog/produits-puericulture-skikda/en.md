@@ -111,7 +111,7 @@ faq:
 
 <h2>Where to stay with a baby in Filfila</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea, limiting daily car trips in the heat with a baby. The <a href="/en/apartments">available studios and F2/F3 units</a> all include a fully equipped kitchen, useful for preparing meals and bottles without relying exclusively on local shops.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea, limiting daily car trips in the heat with a baby. The <a href="/en/apartments">available studios and F2/F3 units</a> all include a fully equipped kitchen, useful for preparing meals and bottles without relying exclusively on local shops.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights onward, useful for an extended stay while the baby adjusts. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer, balance settled on arrival in dinars or euros, no deposit required. The <a href="/en/contact">contact page and directions</a> let you detail specific needs before booking.</p>
 

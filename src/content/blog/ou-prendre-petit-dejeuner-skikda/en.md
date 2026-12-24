@@ -103,7 +103,7 @@ faq:
 
 <h2>Where to stay to combine café outings and home breakfasts</h2>
 
-<p>Staying in Filfila, in the Jeanne d'Arc district, lets you enjoy a home breakfast daily while still allowing for an occasional trip to a café downtown or by the sea. Résidence Oasis sits 700 m from the sea, with an equipped kitchen in each of its seven apartments, from the studio to the F3 with terrace. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and a 10% discount from 7 nights.</p>
+<p>Staying in Filfila, in the Jeanne d'Arc district, lets you enjoy a home breakfast daily while still allowing for an occasional trip to a café downtown or by the sea. Résidence Oasis sits 600 m from the sea, with an equipped kitchen in each of its seven apartments, from the studio to the F3 with terrace. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and a 10% discount from 7 nights.</p>
 
 <h2>Conclusion</h2>
 

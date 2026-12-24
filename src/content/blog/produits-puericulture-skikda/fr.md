@@ -111,7 +111,7 @@ faq:
 
 <h2>Où loger avec un bébé à Filfila</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, ce qui limite les trajets quotidiens en voiture par forte chaleur avec un bébé. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> proposent tous une cuisine équipée, utile pour préparer repas et biberons sans dépendre exclusivement des commerces locaux.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, ce qui limite les trajets quotidiens en voiture par forte chaleur avec un bébé. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> proposent tous une cuisine équipée, utile pour préparer repas et biberons sans dépendre exclusivement des commerces locaux.</p>
 
 <p>Les tarifs démarrent à partir de {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € la nuit selon la saison, avec une remise de 10 % à partir de 7 nuits, utile pour un séjour prolongé le temps que le bébé s'adapte. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP, solde à l'arrivée en dinars ou en euros, sans caution demandée. La <a href="/fr/contact">page contact et plan d'accès</a> permet de détailler les besoins précis avant la réservation.</p>
 

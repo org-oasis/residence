@@ -17,7 +17,7 @@ faq:
     a: "Ask for the agreement first by phone, WhatsApp or Telegram, with the date, the hours, the number of guests, the music and the caterer. After the written answer, a one-night deposit by CCP transfer confirms the booking, with no security deposit. A paid booking is not an agreement."
 ---
 
-<p>A <strong>wedding reception at Résidence Oasis</strong> is possible only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed. The request is made by phone, WhatsApp or Telegram, before paying for the deposit, the caterer or the invitations. Housing relatives for a wedding held elsewhere, on the other hand, follows the usual booking process, in seven apartments 700 m from the sea.</p>
+<p>A <strong>wedding reception at Résidence Oasis</strong> is possible only with the owner's prior agreement. Without it, parties, evening events and gatherings are not allowed. The request is made by phone, WhatsApp or Telegram, before paying for the deposit, the caterer or the invitations. Housing relatives for a wedding held elsewhere, on the other hand, follows the usual booking process, in seven apartments 600 m from the sea.</p>
 
 <p>An Algerian wedding traditionally spans several days and often brings together relatives who have traveled far. Two questions then come up, and it is better to keep them apart: where to hold the reception, and where to house the family. This article explains how to ask for the owner's agreement, what still applies even with that agreement, which apartment to choose, what budget to plan and what to do if the answer is no.</p>
 
@@ -53,7 +53,7 @@ faq:
 
 <h3>The sea nearby for the couple's photos</h3>
 
-<p>Filfila sits 700 m from the sea, making it easy to fit a beachside photo session into the wedding program, before or after the ceremony. The newlyweds get a natural backdrop that is hard to find from a classic reception hall in a city center, typically further from the coast.</p>
+<p>Filfila sits 600 m from the sea, making it easy to fit a beachside photo session into the wedding program, before or after the ceremony. The newlyweds get a natural backdrop that is hard to find from a classic reception hall in a city center, typically further from the coast.</p>
 
 <h2>Which apartment to choose depending on the wedding size</h2>
 

@@ -6,7 +6,7 @@ faq:
   - q: "Can an apartment at Résidence Oasis be rented for a photo shoot?"
     a: "Yes, with the owner's prior agreement, requested before booking. State the use, the number of people, the equipment and the duration. A deposit that has been paid is not an agreement."
   - q: "What settings are available in the residence for a shoot?"
-    a: "The F3 and its private terrace, F2 no. 3 with jacuzzi and sauna, a studio and four other furnished F2 apartments. The beach is 700 m away, with no sea view from the units."
+    a: "The F3 and its private terrace, F2 no. 3 with jacuzzi and sauna, a studio and four other furnished F2 apartments. The beach is 600 m away, with no sea view from the units."
   - q: "Is a specific permit needed to film inside the residence?"
     a: "The owner's agreement is mandatory for any session in the residence. For the beach or the street, ask the local authorities: the owner cannot authorise a shoot in a public place."
   - q: "How many people can accompany a film crew?"
@@ -17,7 +17,7 @@ faq:
     a: "No rate for shoots is published. The prices on the site are those of a stay, per night. Ask the owner for the price of your session. Arrival is from 2 pm and departure before noon: a full day needs two nights."
 ---
 
-<p>A <strong>photo or video shoot at Résidence Oasis</strong> needs the owner's prior agreement, obtained before booking. The seven apartments offer furnished interiors, a jacuzzi and a sauna in F2 no. 3, and a private terrace in the F3. The beach is 700 m away. Here are the settings, the rules and the times to know.</p>
+<p>A <strong>photo or video shoot at Résidence Oasis</strong> needs the owner's prior agreement, obtained before booking. The seven apartments offer furnished interiors, a jacuzzi and a sauna in F2 no. 3, and a private terrace in the F3. The beach is 600 m away. Here are the settings, the rules and the times to know.</p>
 
 <h2>Settings available in the residence</h2>
 
@@ -47,7 +47,7 @@ faq:
 
 <h2>Light and nearby outdoor locations</h2>
 
-<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about 10 minutes on foot. It is 7 km long. Other beaches on the coast are listed on the page <a href="/en/attractions">beaches and sights around the residence</a>. To film on a beach or in another public place, ask the local authorities first whether a permit is needed: the owner can only agree to a shoot in the residence.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>600 m</strong> away, about 10 minutes on foot. It is 7 km long. Other beaches on the coast are listed on the page <a href="/en/attractions">beaches and sights around the residence</a>. To film on a beach or in another public place, ask the local authorities first whether a permit is needed: the owner can only agree to a shoot in the residence.</p>
 
 <h3>Best times for natural light</h3>
 
@@ -93,7 +93,7 @@ faq:
 <p class="p2">Yes, with the <strong>owner's prior agreement</strong>, requested before booking. State the use, the number of people, the equipment and the duration. A deposit that has been paid is not an agreement.</p>
 
 <h3 class="p1">What settings are available in the residence for a shoot?</h3>
-<p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3 and its private terrace</a>, <a href="/en/blog/appartement-jacuzzi-skikda">F2 no. 3 with jacuzzi and sauna</a>, a studio and four other furnished F2 apartments. The beach is 700 m away, with no sea view from the units.</p>
+<p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3 and its private terrace</a>, <a href="/en/blog/appartement-jacuzzi-skikda">F2 no. 3 with jacuzzi and sauna</a>, a studio and four other furnished F2 apartments. The beach is 600 m away, with no sea view from the units.</p>
 
 <h3 class="p1">Is a specific permit needed to film inside the residence?</h3>
 <p class="p2">The <strong>owner's agreement</strong> is mandatory for any session in the residence. For the beach or the street, ask the local authorities: the owner cannot authorise a shoot in a public place.</p>

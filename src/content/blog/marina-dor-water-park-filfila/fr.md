@@ -77,7 +77,7 @@ faq:
   </thead>
   <tbody>
     <tr><td><a href="/fr/blog/rusica-park-filfila">Rusica Park</a></td><td>600 m</td><td>Hôtel, parc aquatique et plage privée, entrée payante</td></tr>
-    <tr><td><a href="/fr/blog/plage-larbi-ben-mhidi">Plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc)</td><td>700 m</td><td>Plage publique et gratuite, longue de 7 km</td></tr>
+    <tr><td><a href="/fr/blog/plage-larbi-ben-mhidi">Plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc)</td><td>600 m</td><td>Plage publique et gratuite, longue de 7 km</td></tr>
     <tr><td>Royal Tulip</td><td>1 km</td><td>Hôtel et plage privée, entrée payante</td></tr>
   </tbody>
 </table>
@@ -96,7 +96,7 @@ faq:
 
 <h2>Parc aquatique ou plage</h2>
 
-<p>La plage publique est gratuite et à 700 m. Un parc aquatique ajoute des toboggans, contre un prix d'entrée à vérifier. Gardez le parc pour un jour où la mer est agitée, si vous avez confirmé qu'il est ouvert.</p>
+<p>La plage publique est gratuite et à 600 m. Un parc aquatique ajoute des toboggans, contre un prix d'entrée à vérifier. Gardez le parc pour un jour où la mer est agitée, si vous avez confirmé qu'il est ouvert.</p>
 
 <h3>Avec un bébé</h3>
 

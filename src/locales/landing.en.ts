@@ -1,6 +1,6 @@
 /**
  * Home page copy (English). Every fact here comes from the owner's own data:
- * the 700 m and 10 minutes, 240 Mbps, the one-night CCP deposit, the 10 % from
+ * the 600 m and 10 minutes, 240 Mbps, the one-night CCP deposit, the 10 % from
  * 7 nights, 20 km to Skikda and 90 km to Constantine. Prices and the Google
  * rating are read from src/data at render time, never written here.
  */
@@ -10,7 +10,7 @@ export const landingEn = {
     lead: "Résidence Oasis: seven furnished apartments, from a studio to a two-bedroom F3 with a terrace, ten minutes on foot from the beach.",
     book: "Book on WhatsApp",
     browse: "See the apartments",
-    beachValue: "700 m",
+    beachValue: "600 m",
     beachLabel: "to the beach",
     ratingLabel: "on Google",
     fromLabel: "a night, off season",
@@ -79,7 +79,7 @@ export const landingEn = {
   },
   where: {
     title: "Filfila, between Skikda and the sea",
-    lead: "A quiet residential district, 700 m from the beach and 20 km from the centre of Skikda.",
+    lead: "A quiet residential district, 600 m from the beach and 20 km from the centre of Skikda.",
     arrival: "Arrival from 2 pm",
     departure: "Departure before noon",
     address: "Address",

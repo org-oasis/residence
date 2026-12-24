@@ -94,7 +94,7 @@ faq:
 
 <h2>Loger à Filfila pour cette excursion</h2>
 
-<p>Filfila sert de base pour toute la côte, avec la plage à 700 m à pied les jours sans route. La Résidence Oasis propose des <a href="/fr/apartments">studios, F2 et F3</a> pour 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, avec une nuit payée d'avance par virement CCP et le reste à l'arrivée.</p>
+<p>Filfila sert de base pour toute la côte, avec la plage à 600 m à pied les jours sans route. La Résidence Oasis propose des <a href="/fr/apartments">studios, F2 et F3</a> pour 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, avec une nuit payée d'avance par virement CCP et le reste à l'arrivée.</p>
 
 <h2 class="p3">FAQ</h2>
 

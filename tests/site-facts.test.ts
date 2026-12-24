@@ -36,7 +36,7 @@ const matches = (pattern: RegExp) => TEXTS.filter(([, text]) => pattern.test(tex
 
 describe("the site makes no claim that the owner did not confirm", () => {
   const CLAIMS: Array<[string, RegExp, string]> = [
-    ["the residence is 700 m from the beach, not on it", /en bord de mer|bord de mer (?:à )?filfila|beachfront|by the sea\b|seaside|على البحر|على شاطئ البحر/iu, "Appartements meublés en bord de mer"],
+    ["the residence is 600 m from the beach, not on it", /en bord de mer|bord de mer (?:à )?filfila|beachfront|by the sea\b|seaside|على البحر|على شاطئ البحر/iu, "Appartements meublés en bord de mer"],
     ["there is no reception desk", /24\s?h?\/(?:24|7)|^24h$|heures de réception|reception hours|ساعات الاستقبال/iu, "Réception 24h/24"],
     ["no transfer is offered", /transferts?\b|transfers\b|النقل\./iu, "FAQ check-in, parking, transferts"],
     ["nobody dated the air conditioning or the building", /climatisation neuve|new air conditioning|تكييف جديد|résidence récente|recent, |إقامة حديثة/iu, "Climatisation neuve"],

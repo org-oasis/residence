@@ -17,7 +17,7 @@ faq:
     a: "It is an option to handle with caution for young children, given the lack of reliable sanitation, exposure to insects and nighttime temperature swings, and uncertainty over the legality of the chosen site. For a predictable family stay, a fixed accommodation with a private bathroom remains a safer everyday solution."
 ---
 
-<p><strong>Wild camping</strong> is not uniformly allowed along the Skikda coastline: the rules depend on the plot's status, whether it falls under the public maritime domain, forest land like the hills of Filfila, or private land. At 700 m from the sea, the Filfila area concentrates exactly this kind of sensitive terrain, which means checking locally before pitching a tent rather than trusting the look of open access.</p>
+<p><strong>Wild camping</strong> is not uniformly allowed along the Skikda coastline: the rules depend on the plot's status, whether it falls under the public maritime domain, forest land like the hills of Filfila, or private land. At 600 m from the sea, the Filfila area concentrates exactly this kind of sensitive terrain, which means checking locally before pitching a tent rather than trusting the look of open access.</p>
 
 <p>For a French-speaking traveller, someone on a tight budget, or a camping enthusiast planning a stay on the Algerian coast, the question comes up regularly: can you freely pitch a tent near the beaches of the Skikda region, or is it better to avoid this option? This article details the real status of the coastline's different terrains, the concrete risks of unsupervised camping, the few managed alternatives, and why fixed accommodation often remains the more predictable solution for a stay planned in advance.</p>
 
@@ -114,7 +114,7 @@ faq:
 
 <h2>For a predictable stay in Filfila</h2>
 
-<p>For travellers who prefer to avoid the uncertainty of wild camping while keeping a controlled budget, fixed accommodation in Filfila, 700 m from the sea, lets you enjoy the same beaches and the same proximity to the wooded hills, without the hazards of an unverified plot. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveller to an extended family.</p>
+<p>For travellers who prefer to avoid the uncertainty of wild camping while keeping a controlled budget, fixed accommodation in Filfila, 600 m from the sea, lets you enjoy the same beaches and the same proximity to the wooded hills, without the hazards of an unverified plot. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveller to an extended family.</p>
 
 <h3>Booking and terms</h3>
 

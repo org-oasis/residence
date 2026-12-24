@@ -84,7 +84,7 @@ faq:
 
 <h2>Where to stay in Filfila before or after the trip</h2>
 
-<p>Résidence Oasis, in Filfila, is located 700 m from the sea, a convenient starting point for a trip inland without complicating the rest of the beach stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families; for a family planning this trip, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the most comfortable space on return from a day on the road.</p>
+<p>Résidence Oasis, in Filfila, is located 600 m from the sea, a convenient starting point for a trip inland without complicating the rest of the beach stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families; for a family planning this trip, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the most comfortable space on return from a day on the road.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DZD / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
 

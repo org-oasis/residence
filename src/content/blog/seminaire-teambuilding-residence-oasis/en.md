@@ -16,7 +16,7 @@ faq:
     a: "The standard 10% discount applies from 7 nights per booked unit, as for any stay at the residence. For a shorter seminar (2 to 4 nights), this threshold is not reached, but the off-peak base rate already compares favourably with an equivalent hotel in central Skikda."
 ---
 
-<p>A <strong>corporate seminar in Filfila</strong> that brings the whole group together at Résidence Oasis, for a plenary session, a shared meal or an evening, is possible only with the owner's prior agreement. Housing the team, on the other hand, follows the usual booking process: 7 apartments, 31 people at base capacity, 700 m from the sea. This article covers that request, the actual capacity, the logistics and the limits to know.</p>
+<p>A <strong>corporate seminar in Filfila</strong> that brings the whole group together at Résidence Oasis, for a plenary session, a shared meal or an evening, is possible only with the owner's prior agreement. Housing the team, on the other hand, follows the usual booking process: 7 apartments, 31 people at base capacity, 600 m from the sea. This article covers that request, the actual capacity, the logistics and the limits to know.</p>
 
 <p>Between the standardized conference rooms of business hotels and the fixed setting of a classic seminar centre, more and more companies are looking for a hybrid format: comfortable lodging, an outdoor space for breaks and informal workshops, and an atmosphere that breaks from routine without sacrificing actual work. The Filfila coast, in the Skikda wilaya, meets this need for teams willing to trade some logistics for a seaside setting. This article details what Résidence Oasis concretely offers for this type of stay, its limits, and how to organize the booking for a group.</p>
 
@@ -90,7 +90,7 @@ faq:
 
 <h2>The team-building and downtime side</h2>
 
-<p>The sea's immediate proximity, <strong>700 m</strong> from the residence, and Filfila's natural sites are the main asset for the team-cohesion side of a seminar. Between work sessions, a walk to the beach or a fishing trip nearby is often enough to break the routine of a classic seminar held in a closed room. These outings take place away from the residence and need no agreement.</p>
+<p>The sea's immediate proximity, <strong>600 m</strong> from the residence, and Filfila's natural sites are the main asset for the team-cohesion side of a seminar. Between work sessions, a walk to the beach or a fishing trip nearby is often enough to break the routine of a classic seminar held in a closed room. These outings take place away from the residence and need no agreement.</p>
 
 <h3>Nearby group activities</h3>
 

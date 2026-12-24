@@ -106,7 +106,7 @@ faq:
 
 <h2>Séjourner à Filfila pendant la période de Yennayer</h2>
 
-<p>La mi-janvier correspond au cœur de l'hiver à Skikda : climat méditerranéen doux mais pluvieux, sans baignade possible puisque la saison de baignade s'étend de juin à novembre. C'est en revanche une période très calme, avec les tarifs de base valables toute l'année hors dates estivales, et une disponibilité large dans <a href="/fr/apartments">nos appartements</a> à Filfila, à 700 m de la mer.</p>
+<p>La mi-janvier correspond au cœur de l'hiver à Skikda : climat méditerranéen doux mais pluvieux, sans baignade possible puisque la saison de baignade s'étend de juin à novembre. C'est en revanche une période très calme, avec les tarifs de base valables toute l'année hors dates estivales, et une disponibilité large dans <a href="/fr/apartments">nos appartements</a> à Filfila, à 600 m de la mer.</p>
 
 <h3>Un format adapté à un séjour hivernal cocooning</h3>
 

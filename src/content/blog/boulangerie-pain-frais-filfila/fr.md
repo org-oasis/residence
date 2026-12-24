@@ -108,7 +108,7 @@ faq:
 
 <h2>Loger près des commerces et de la plage</h2>
 
-<p>La Résidence Oasis se trouve dans le quartier Jeanne d'Arc, à 700 m de la plage Larbi Ben M'hidi. Les <a href="/fr/apartments">sept appartements</a> ont tous une cuisine équipée. Le studio est proposé à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit en basse saison, avec une remise de 10 % dès 7 nuits.</p>
+<p>La Résidence Oasis se trouve dans le quartier Jeanne d'Arc, à 600 m de la plage Larbi Ben M'hidi. Les <a href="/fr/apartments">sept appartements</a> ont tous une cuisine équipée. Le studio est proposé à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit en basse saison, avec une remise de 10 % dès 7 nuits.</p>
 
 <p>La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a> : une nuit d'avance par virement CCP, le reste à l'arrivée en dinars ou en euros, sans caution.</p>
 

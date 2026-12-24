@@ -109,7 +109,7 @@ faq:
 
 <h2>Where to stay in Filfila to combine beach and shopping trips</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from downtown Skikda, a practical starting point for a half-day shopping trip without giving up the rest of the beach holiday. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> gives an overview of the setting, between beach and cultural outings.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea and about 20 km from downtown Skikda, a practical starting point for a half-day shopping trip without giving up the rest of the beach holiday. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> gives an overview of the setting, between beach and cultural outings.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights onward. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer to confirm the dates, balance settled on arrival in dinars or euros, no deposit required. The <a href="/en/contact">contact page and directions</a> let you ask any questions before booking.</p>
 

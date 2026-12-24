@@ -107,7 +107,7 @@ faq:
 
 <h2>Where to stay for an easy trip to the Stora coastal road</h2>
 
-<p>To combine beach days in Filfila with an occasional outing on the Stora coastal road, staying in the Jeanne d'Arc neighborhood remains convenient. Résidence Oasis sits 700 m from the sea, letting you enjoy the beaches daily while staying a reasonable distance from the start of the coastal road, about 30 minutes' drive away.</p>
+<p>To combine beach days in Filfila with an occasional outing on the Stora coastal road, staying in the Jeanne d'Arc neighborhood remains convenient. Résidence Oasis sits 600 m from the sea, letting you enjoy the beaches daily while staying a reasonable distance from the start of the coastal road, about 30 minutes' drive away.</p>
 
 <p>The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the solo traveler to the extended family planning a joint outing to Stora and its coastal road.</p>
 

@@ -23,12 +23,12 @@ faq:
   - q: "Peut-on se baigner à Stora comme à Filfila ?"
     a: "La baignade est possible à Stora, mais la plage y est plus modeste que les plages de Filfila comme Larbi Ben M'hidi (côté Jeanne d'Arc). L'intérêt principal de Stora tient à son port de pêche et à ses excursions en bateau, pas à l'étendue de sable disponible pour une journée de farniente."
   - q: "Comment combiner Filfila et Stora sur un même séjour ?"
-    a: "La formule la plus courante consiste à loger à Filfila, à 700 m de la mer, pour profiter de la plage chaque jour, puis à consacrer une demi-journée à Stora pour l'ambiance du port, une éventuelle excursion en bateau et un repas de poisson frais avant de rentrer."
+    a: "La formule la plus courante consiste à loger à Filfila, à 600 m de la mer, pour profiter de la plage chaque jour, puis à consacrer une demi-journée à Stora pour l'ambiance du port, une éventuelle excursion en bateau et un repas de poisson frais avant de rentrer."
   - q: "Quel budget prévoir selon le secteur choisi ?"
     a: "Les tarifs d'hébergement se comparent surtout à Filfila, où l'offre meublée est structurée par format : studio, F2, F2 avec jacuzzi ou F3 avec terrasse. {{PRICING_TABLE}} {{EXTRA_PERSON_NOTE}} Une remise de 10 % s'applique à partir de 7 nuits, quel que soit le format choisi."
 ---
 
-<p>Entre <strong>Stora et Filfila</strong>, le choix se tranche vite une fois les usages clarifiés : Filfila est le secteur résidentiel et balnéaire de la wilaya de Skikda, à 700 m de la mer, pensé pour un séjour au quotidien ; Stora est un port de pêche actif, à environ 30 minutes de route, pensé pour une sortie d'une demi-journée. Les deux se complètent, mais ne jouent pas le même rôle dans un séjour.</p>
+<p>Entre <strong>Stora et Filfila</strong>, le choix se tranche vite une fois les usages clarifiés : Filfila est le secteur résidentiel et balnéaire de la wilaya de Skikda, à 600 m de la mer, pensé pour un séjour au quotidien ; Stora est un port de pêche actif, à environ 30 minutes de route, pensé pour une sortie d'une demi-journée. Les deux se complètent, mais ne jouent pas le même rôle dans un séjour.</p>
 
 <p>Pour un voyageur qui prépare ses vacances à Skikda, la question « où loger » revient souvent sous cette forme précise : Filfila ou Stora ? Cet article compare les deux secteurs sur les critères qui comptent réellement — ambiance, distance à la mer, offre d'hébergement, restaurants et budget — pour aider à choisir sans se fier uniquement aux photos d'une annonce.</p>
 
@@ -52,7 +52,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Nature du lieu</td><td>Quartier balnéaire résidentiel</td><td>Port de pêche actif</td></tr>
-    <tr><td>Distance à la mer</td><td>À partir de 700 m</td><td>Accès direct au port</td></tr>
+    <tr><td>Distance à la mer</td><td>À partir de 600 m</td><td>Accès direct au port</td></tr>
     <tr><td>Offre d'hébergement</td><td>Nombreux studios, F2, F3 meublés</td><td>Très limitée, non structurée pour le tourisme</td></tr>
     <tr><td>Plage</td><td>Étendue, environ 7 km (Larbi Ben M'hidi, côté Jeanne d'Arc)</td><td>Modeste</td></tr>
     <tr><td>Activité phare</td><td>Baignade quotidienne, vie de quartier</td><td>Excursion en bateau, restaurants de poisson</td></tr>
@@ -128,7 +128,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Entre <strong>Stora et Filfila</strong>, il ne s'agit pas vraiment d'un choix exclusif mais d'une répartition des rôles : Filfila comme base de séjour à 700 m de la mer, Stora comme sortie ponctuelle pour son ambiance de port et ses restaurants de poisson. Les <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> conviennent bien aux groupes ou familles élargies qui veulent profiter de Filfila au quotidien tout en gardant la liberté d'organiser une journée à Stora. Pour toute question sur la disponibilité ou les modalités de réservation, la <a href="/fr/contact">page contact et plan d'accès</a> reste le point d'entrée le plus direct.</p>
+<p>Entre <strong>Stora et Filfila</strong>, il ne s'agit pas vraiment d'un choix exclusif mais d'une répartition des rôles : Filfila comme base de séjour à 600 m de la mer, Stora comme sortie ponctuelle pour son ambiance de port et ses restaurants de poisson. Les <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> conviennent bien aux groupes ou familles élargies qui veulent profiter de Filfila au quotidien tout en gardant la liberté d'organiser une journée à Stora. Pour toute question sur la disponibilité ou les modalités de réservation, la <a href="/fr/contact">page contact et plan d'accès</a> reste le point d'entrée le plus direct.</p>
 
 <p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
@@ -147,7 +147,7 @@ faq:
 <p class="p2">La baignade est possible à Stora, mais la plage y est <strong>plus modeste</strong> que les plages de Filfila comme Larbi Ben M'hidi (côté Jeanne d'Arc). L'intérêt de Stora tient surtout à son port et à ses excursions en bateau.</p>
 
 <h3 class="p1">Comment combiner Filfila et Stora sur un même séjour ?</h3>
-<p class="p2">La formule la plus courante consiste à loger à Filfila, à <strong>700 m de la mer</strong>, puis à consacrer une demi-journée à Stora pour l'ambiance du port et un repas de poisson frais avant de rentrer.</p>
+<p class="p2">La formule la plus courante consiste à loger à Filfila, à <strong>600 m de la mer</strong>, puis à consacrer une demi-journée à Stora pour l'ambiance du port et un repas de poisson frais avant de rentrer.</p>
 
 <h3 class="p1">Quel budget prévoir selon le secteur choisi ?</h3>
 <p class="p2">{{PRICING_TABLE}} {{EXTRA_PERSON_NOTE}} Une <strong>remise de 10 %</strong> s'applique à partir de 7 nuits, quel que soit le format choisi à Filfila.</p>

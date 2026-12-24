@@ -14,7 +14,7 @@ faq:
   - q: "Is the Filfila massif suited to mountain biking?"
     a: "Yes, outside the fire season. Its forest trails offer a rougher profile than the coastal road, suited to a mountain bike rather than a road bike. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts)."
   - q: "Can you combine cycling and the beach in the same day at Filfila?"
-    a: "Easily. Résidence Oasis sits 700 m from the sea, letting you head out early for a ride then enjoy the beach in the afternoon once the heat sets in. It's a common arrangement for active travellers staying in Filfila for several days."
+    a: "Easily. Résidence Oasis sits 600 m from the sea, letting you head out early for a ride then enjoy the beach in the afternoon once the heat sets in. It's a common arrangement for active travellers staying in Filfila for several days."
 ---
 
 <p><strong>Cycling around Filfila and Stora</strong> is possible and enjoyable for a cyclist comfortable on a hilly coastal road. The route linking Filfila to Stora harbour is covered in about 30 minutes by car, which gives an idea of the profile for a bike ride along this stretch. The nearby wooded massif adds more technical trails for those who prefer mountain biking to road cycling.</p>
@@ -110,7 +110,7 @@ faq:
 
 <h2>Where to stay to enjoy cycling in Filfila</h2>
 
-<p>Staying in the Jeanne d'Arc district in Filfila places cyclists at the ideal starting point to reach both the coastal road to Stora and the trails of the wooded massif. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> suited to an active stay, with free parking opposite the residence. To picture the accommodation before booking, the <a href="/en/gallery">residence photo gallery</a> presents each format in detail.</p>
+<p>Staying in the Jeanne d'Arc district in Filfila places cyclists at the ideal starting point to reach both the coastal road to Stora and the trails of the wooded massif. Résidence Oasis, 600 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> suited to an active stay, with free parking opposite the residence. To picture the accommodation before booking, the <a href="/en/gallery">residence photo gallery</a> presents each format in detail.</p>
 
 <h3>Booking and rates</h3>
 
@@ -138,4 +138,4 @@ faq:
 <p class="p2">Yes, outside the fire season: in 2026, forests were closed to the public from 1 May to the end of October. The profile is rougher than on the coastal road, suited to a <strong>mountain bike</strong> rather than a road bike. See <a href="/en/blog/randonnee-foret-filfila">hiking the Filfila massif</a> for trail details.</p>
 
 <h3 class="p1">Can you combine cycling and the beach in the same day at Filfila?</h3>
-<p class="p2">Easily. Résidence Oasis sits <strong>700 m from the sea</strong>, letting you head out for a ride early then enjoy the beach in the afternoon. See the <a href="/en/apartments">available studios and F2/F3 units</a> to plan the stay.</p>
+<p class="p2">Easily. Résidence Oasis sits <strong>600 m from the sea</strong>, letting you head out for a ride early then enjoy the beach in the afternoon. See the <a href="/en/apartments">available studios and F2/F3 units</a> to plan the stay.</p>

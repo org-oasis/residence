@@ -109,7 +109,7 @@ faq:
 
 <h2>Où loger à Filfila pour combiner plage et sorties shopping</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer et à environ 20 km du centre-ville de Skikda, un point de départ pratique pour une sortie shopping en demi-journée sans renoncer au reste du séjour balnéaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de groupe, et la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plage et sorties culturelles.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer et à environ 20 km du centre-ville de Skikda, un point de départ pratique pour une sortie shopping en demi-journée sans renoncer au reste du séjour balnéaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de groupe, et la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de départ, entre plage et sorties culturelles.</p>
 
 <p>Les tarifs démarrent à partir de {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € la nuit selon la saison, avec une remise de 10 % à partir de 7 nuits. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans caution demandée. La <a href="/fr/contact">page contact et plan d'accès</a> permet de poser toute question avant la réservation.</p>
 

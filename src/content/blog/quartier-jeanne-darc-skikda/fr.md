@@ -1,6 +1,6 @@
 ---
 title: "Qu'est-ce que le quartier Jeanne d'Arc à Skikda ?"
-description: "Quartier Jeanne d'Arc à Filfila, wilaya de Skikda : situation, plage Larbi Ben M'hidi, distances et hébergement à 700 m de la mer."
+description: "Quartier Jeanne d'Arc à Filfila, wilaya de Skikda : situation, plage Larbi Ben M'hidi, distances et hébergement à 600 m de la mer."
 datePublished: "2026-10-04"
 dateModified: "2026-12-22"
 cluster: "culture"
@@ -19,16 +19,16 @@ faq:
   - q: "Pourquoi le quartier et la plage n'ont-ils pas le même nom ?"
     a: "La plage s'appelait autrefois Jeanne d'Arc et porte aujourd'hui le nom de Larbi Ben M'hidi. L'ancien nom sert encore pour le quartier. Sur une carte, cherchez les deux noms."
   - q: "À quelle distance de la mer se trouve le quartier Jeanne d'Arc ?"
-    a: "Cela dépend de l'adresse exacte. La Résidence Oasis est à 700 m de la plage, soit environ 10 minutes à pied. Elle n'est pas en front de mer. Voir les appartements."
+    a: "Cela dépend de l'adresse exacte. La Résidence Oasis est à 600 m de la plage, soit environ 10 minutes à pied. Elle n'est pas en front de mer. Voir les appartements."
   - q: "Comment se rendre au quartier Jeanne d'Arc depuis Skikda ou les aéroports ?"
     a: "Le centre de Skikda est à 20 km, soit 25 minutes sans circulation. Skikda n'a pas d'aéroport : ceux de Constantine et d'Annaba sont à environ 100 km chacun."
   - q: "Que trouve-t-on près du quartier Jeanne d'Arc ?"
-    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence, Rusica Park à 600 m et le Royal Tulip à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m de la résidence, Rusica Park à 600 m et le Royal Tulip à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver."
   - q: "Le quartier Jeanne d'Arc convient-il à un premier séjour à Skikda ?"
     a: "Oui, si la plage est la priorité : elle est à environ 10 minutes à pied de la résidence. Pour visiter la ville et ses sites archéologiques, prévoyez 20 km de route."
 ---
 
-<p>Le <strong>quartier Jeanne d'Arc</strong> se trouve à Filfila, dans la wilaya de Skikda, à 20 km à l'est du centre-ville. Il partage son nom avec la plage voisine, qui s'appelle aujourd'hui plage Larbi Ben M'hidi et qui est longue de 7 km. La Résidence Oasis se trouve dans ce quartier, à 700 m de la mer.</p>
+<p>Le <strong>quartier Jeanne d'Arc</strong> se trouve à Filfila, dans la wilaya de Skikda, à 20 km à l'est du centre-ville. Il partage son nom avec la plage voisine, qui s'appelle aujourd'hui plage Larbi Ben M'hidi et qui est longue de 7 km. La Résidence Oasis se trouve dans ce quartier, à 600 m de la mer.</p>
 
 <p>Les deux noms peuvent surprendre un visiteur qui prépare son séjour. Cet article explique où se trouve le quartier, d'où viennent ces noms, à quelle distance sont les lieux utiles et comment s'y rendre.</p>
 
@@ -44,7 +44,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>à pied</td></tr>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>environ 10 min à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m</td><td>environ 10 min à pied</td></tr>
     <tr><td>Royal Tulip, Marina d'Or</td><td>1 km</td><td>à pied</td></tr>
     <tr><td>Centre de Skikda</td><td>20 km</td><td>25 min</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>un peu moins de 30 min</td></tr>
@@ -68,7 +68,7 @@ faq:
 
 <h2>Se loger dans le quartier Jeanne d'Arc</h2>
 
-<p>La <strong>Résidence Oasis</strong> propose sept appartements à 700 m de la mer, en quatre formats, du 1<sup>er</sup> au 3<sup>e</sup> étage, sans ascenseur. Le tableau donne le tarif le plus bas de l'année, d'octobre à mai, et le tarif de juillet et août. Juin et septembre se situent entre les deux : voir les <a href="/fr/blog/difference-prix-saison-residence-oasis">prix par saison</a>.</p>
+<p>La <strong>Résidence Oasis</strong> propose sept appartements à 600 m de la mer, en quatre formats, du 1<sup>er</sup> au 3<sup>e</sup> étage, sans ascenseur. Le tableau donne le tarif le plus bas de l'année, d'octobre à mai, et le tarif de juillet et août. Juin et septembre se situent entre les deux : voir les <a href="/fr/blog/difference-prix-saison-residence-oasis">prix par saison</a>.</p>
 
 {{PRICING_TABLE}}
 
@@ -116,13 +116,13 @@ faq:
 <p class="p2">La plage s'appelait autrefois Jeanne d'Arc et porte aujourd'hui le nom de <strong>Larbi Ben M'hidi</strong>. L'ancien nom sert encore pour le quartier. Sur une carte, cherchez les deux noms.</p>
 
 <h3 class="p1">À quelle distance de la mer se trouve le quartier Jeanne d'Arc ?</h3>
-<p class="p2">Cela dépend de l'adresse exacte. La <strong>Résidence Oasis</strong> est à 700 m de la plage, soit environ 10 minutes à pied. Elle n'est pas en front de mer. Voir les <a href="/fr/apartments">appartements</a>.</p>
+<p class="p2">Cela dépend de l'adresse exacte. La <strong>Résidence Oasis</strong> est à 600 m de la plage, soit environ 10 minutes à pied. Elle n'est pas en front de mer. Voir les <a href="/fr/apartments">appartements</a>.</p>
 
 <h3 class="p1">Comment se rendre au quartier Jeanne d'Arc depuis Skikda ou les aéroports ?</h3>
 <p class="p2">Le centre de Skikda est à <strong>20 km</strong>, soit 25 minutes sans circulation. Skikda n'a pas d'aéroport : ceux de <strong>Constantine</strong> et d'<strong>Annaba</strong> sont à environ 100 km chacun.</p>
 
 <h3 class="p1">Que trouve-t-on près du quartier Jeanne d'Arc ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence, <strong>Rusica Park</strong> à 600 m et le <strong>Royal Tulip</strong> à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m de la résidence, <strong>Rusica Park</strong> à 600 m et le <strong>Royal Tulip</strong> à 1 km. Pour un commerce ou une pharmacie, posez la question au propriétaire avant d'arriver.</p>
 
 <h3 class="p1">Le quartier Jeanne d'Arc convient-il à un premier séjour à Skikda ?</h3>
 <p class="p2">Oui, si la plage est la priorité : elle est à environ 10 minutes à pied de la résidence. Pour visiter la ville et ses <a href="/fr/blog/sites-archeologiques-skikda">sites archéologiques</a>, prévoyez 20 km de route.</p>

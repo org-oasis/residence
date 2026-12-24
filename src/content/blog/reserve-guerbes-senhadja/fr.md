@@ -115,7 +115,7 @@ faq:
 
 <h2>Où loger pour explorer l'est de la wilaya de Skikda</h2>
 
-<p>Pour combiner une sortie nature à Guerbès-Senhadja avec un séjour balnéaire confortable le reste du temps, loger à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, dans le quartier Jeanne d'Arc, du côté est de Skikda, à environ une demi-heure de route de Guerbès. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo au séjour en famille élargie.</p>
+<p>Pour combiner une sortie nature à Guerbès-Senhadja avec un séjour balnéaire confortable le reste du temps, loger à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, dans le quartier Jeanne d'Arc, du côté est de Skikda, à environ une demi-heure de route de Guerbès. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo au séjour en famille élargie.</p>
 
 {{PRICING_TABLE}}
 

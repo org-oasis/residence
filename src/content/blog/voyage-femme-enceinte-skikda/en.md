@@ -137,7 +137,7 @@ faq:
 
 <h2>Where to stay for a comfortable stay in Filfila</h2>
 
-<p>For a relaxed stay during pregnancy, staying in the Jeanne d'Arc district in Filfila, 700 m from the sea, means enjoying the beach without a long daily commute. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a studio for a light trip to a F3 with terrace for an extended family stay.</p>
+<p>For a relaxed stay during pregnancy, staying in the Jeanne d'Arc district in Filfila, 600 m from the sea, means enjoying the beach without a long daily commute. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a studio for a light trip to a F3 with terrace for an extended family stay.</p>
 
 {{PRICING_TABLE}}
 

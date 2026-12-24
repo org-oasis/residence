@@ -28,7 +28,7 @@ faq:
     a: "La plupart des pâtisseries orientales traditionnelles sont végétariennes, à base de semoule, de miel, d'amandes ou de noix. Elles ne sont toutefois généralement pas véganes, car beurre, miel et parfois œufs entrent dans leur composition classique."
 ---
 
-<p>Manger <strong>végétarien à Skikda</strong> reste possible, mais demande un peu d'organisation : l'offre de restaurants dédiés est limitée, la cuisine locale restant centrée sur la viande et le poisson. La solution la plus fiable pour un séjour serein reste de cuisiner soi-même, par exemple dans l'un des <strong>7 appartements équipés</strong> de la Résidence Oasis à Filfila, à 700 m de la mer, à partir de produits frais achetés sur place.</p>
+<p>Manger <strong>végétarien à Skikda</strong> reste possible, mais demande un peu d'organisation : l'offre de restaurants dédiés est limitée, la cuisine locale restant centrée sur la viande et le poisson. La solution la plus fiable pour un séjour serein reste de cuisiner soi-même, par exemple dans l'un des <strong>7 appartements équipés</strong> de la Résidence Oasis à Filfila, à 600 m de la mer, à partir de produits frais achetés sur place.</p>
 
 <p>Cet article fait le point sur l'offre réelle de restaurants adaptés, les plats traditionnels naturellement végétariens à repérer, la différence avec un régime végane strict, et la solution pratique qui consiste à cuisiner dans un appartement équipé plutôt que de dépendre uniquement des restaurants locaux.</p>
 
@@ -121,7 +121,7 @@ faq:
 
 <h2>Où loger pour cuisiner facilement à Filfila</h2>
 
-<p>Pour combiner repas maison et sorties ponctuelles, loger dans un appartement équipé d'une cuisine complète à Filfila reste la solution la plus pratique, à seulement 700 m de la mer. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur seul à la famille, chacun avec sa propre cuisine équipée.</p>
+<p>Pour combiner repas maison et sorties ponctuelles, loger dans un appartement équipé d'une cuisine complète à Filfila reste la solution la plus pratique, à seulement 600 m de la mer. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur seul à la famille, chacun avec sa propre cuisine équipée.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

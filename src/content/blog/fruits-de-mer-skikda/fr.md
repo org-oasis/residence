@@ -108,7 +108,7 @@ faq:
 
 <h2>Où loger pour profiter des fruits de mer de la côte</h2>
 
-<p>Loger à Filfila, dans le quartier Jeanne d'Arc, place à égale distance raisonnable le port de Stora et le centre-ville de Skikda, ce qui facilite les sorties repas tout au long du séjour. La Résidence Oasis se situe à 700 m de la mer, avec une cuisine équipée dans chacun de ses sept appartements. La réservation se fait directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, avec un acompte d'une nuit par virement CCP et une remise de 10 % à partir de 7 nuits, ce qui permet d'organiser plusieurs sorties fruits de mer sans alourdir le budget du séjour.</p>
+<p>Loger à Filfila, dans le quartier Jeanne d'Arc, place à égale distance raisonnable le port de Stora et le centre-ville de Skikda, ce qui facilite les sorties repas tout au long du séjour. La Résidence Oasis se situe à 600 m de la mer, avec une cuisine équipée dans chacun de ses sept appartements. La réservation se fait directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, avec un acompte d'une nuit par virement CCP et une remise de 10 % à partir de 7 nuits, ce qui permet d'organiser plusieurs sorties fruits de mer sans alourdir le budget du séjour.</p>
 
 <h2>Conclusion</h2>
 

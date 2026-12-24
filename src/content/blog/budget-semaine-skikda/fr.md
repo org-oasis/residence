@@ -23,7 +23,7 @@ faq:
   - q: "Quel budget prévoir pour les repas ?"
     a: "Aucun montant fiable ne peut être donné ici. La cuisine de l'appartement permet de préparer ses repas. Fixez d'avance le nombre de repas dehors, puis relevez les prix le premier jour."
   - q: "Faut-il une voiture pour une semaine ?"
-    a: "Pas pour la plage : elle est à 700 m à pied. Pour Constantine, Annaba ou Collo, comparez le prix d'une location à celui d'un taxi avant de choisir."
+    a: "Pas pour la plage : elle est à 600 m à pied. Pour Constantine, Annaba ou Collo, comparez le prix d'une location à celui d'un taxi avant de choisir."
   - q: "Qu'est-ce qui est gratuit à Filfila ?"
     a: "La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) et le stationnement dans la rue en face de la résidence. Les plages privées et le parc aquatique sont payants."
 ---
@@ -64,7 +64,7 @@ faq:
 
 <h2>Les trajets</h2>
 
-<p>À pied, vous avez la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m, le Rusica Park à 600 m et le Royal Tulip à 1 km. Une semaine à la plage peut donc se passer sans voiture. Pour les excursions, comptez les kilomètres depuis Filfila :</p>
+<p>À pied, vous avez la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m, le Rusica Park à 600 m et le Royal Tulip à 1 km. Une semaine à la plage peut donc se passer sans voiture. Pour les excursions, comptez les kilomètres depuis Filfila :</p>
 
 <table>
   <thead>
@@ -84,7 +84,7 @@ faq:
 <h2>Les sorties</h2>
 
 <ul>
-  <li><strong>Gratuit</strong> : la plage publique, à 700 m. La page des <a href="/fr/attractions">plages autour de la résidence</a> indique lesquelles sont publiques ou privées</li>
+  <li><strong>Gratuit</strong> : la plage publique, à 600 m. La page des <a href="/fr/attractions">plages autour de la résidence</a> indique lesquelles sont publiques ou privées</li>
   <li><strong>Payant</strong> : l'entrée des plages privées et le parc aquatique du <a href="/fr/blog/rusica-park-filfila">Rusica Park</a>. Demandez le tarif de l'année</li>
   <li><strong>À vérifier sur place</strong> : la location d'un jet-ski, d'un bateau, d'un paddle ou d'un kayak sur les plages de Filfila. Demandez le prix, la durée et le gilet avant de payer</li>
 </ul>
@@ -135,7 +135,7 @@ faq:
 <p class="p2">Aucun montant fiable ne peut être donné ici. La cuisine de l'appartement permet de préparer ses repas. <strong>Fixez d'avance le nombre de repas dehors</strong>, puis relevez les prix le premier jour.</p>
 
 <h3 class="p1">Faut-il une voiture pour une semaine ?</h3>
-<p class="p2">Pas pour la plage : elle est à <strong>700 m à pied</strong>. Pour Constantine, Annaba ou Collo, comparez le prix d'une location à celui d'un taxi avant de choisir.</p>
+<p class="p2">Pas pour la plage : elle est à <strong>600 m à pied</strong>. Pour Constantine, Annaba ou Collo, comparez le prix d'une location à celui d'un taxi avant de choisir.</p>
 
 <h3 class="p1">Qu'est-ce qui est gratuit à Filfila ?</h3>
 <p class="p2"><strong>La plage publique Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) et le stationnement dans la rue en face de la résidence. Les plages privées et le parc aquatique sont payants.</p>

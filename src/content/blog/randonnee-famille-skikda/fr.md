@@ -50,7 +50,7 @@ faq:
 
 <h2>Les sentiers du massif de Filfila : proximité et flexibilité</h2>
 
-<p>Le <strong>massif boisé de Filfila</strong>, à quelques minutes de la résidence, à 700 m de la mer, offre plusieurs possibilités de marche entre sentiers côtiers proches du littoral et pistes plus forestières à l'intérieur du massif. Contrairement à Stora - Carrière, la longueur de la sortie se module facilement selon l'endurance du groupe, ce qui en fait une option plus souple pour une famille.</p>
+<p>Le <strong>massif boisé de Filfila</strong>, à quelques minutes de la résidence, à 600 m de la mer, offre plusieurs possibilités de marche entre sentiers côtiers proches du littoral et pistes plus forestières à l'intérieur du massif. Contrairement à Stora - Carrière, la longueur de la sortie se module facilement selon l'endurance du groupe, ce qui en fait une option plus souple pour une famille.</p>
 
 <h3>Ce qui convient aux familles</h3>
 
@@ -97,7 +97,7 @@ faq:
 
 <h2>Où loger pour faciliter les sorties en famille</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer et à quelques minutes des sentiers du massif de Filfila, un emplacement pratique pour combiner randonnée courte et retour rapide à la plage ou à l'appartement en cas de besoin. Pour une famille nombreuse, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>, dimensionné pour 8 personnes, offre l'espace nécessaire après une matinée active en extérieur.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer et à quelques minutes des sentiers du massif de Filfila, un emplacement pratique pour combiner randonnée courte et retour rapide à la plage ou à l'appartement en cas de besoin. Pour une famille nombreuse, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>, dimensionné pour 8 personnes, offre l'espace nécessaire après une matinée active en extérieur.</p>
 
 <p>D'autres articles du blog détaillent les aspects pratiques d'un séjour en famille : <a href="/fr/blog/skikda-famille-enfants">Skikda est-elle adaptée aux familles avec enfants</a>, <a href="/fr/blog/aires-de-jeux-skikda">les aires de jeux disponibles</a>, et <a href="/fr/blog/plages-securisees-enfants-skikda">la sécurité des plages pour les enfants</a> complètent utilement le choix d'une randonnée familiale.</p>
 

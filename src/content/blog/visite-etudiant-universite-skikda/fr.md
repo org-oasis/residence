@@ -1,6 +1,6 @@
 ---
 title: "Visiter un étudiant à Skikda : où loger ?"
-description: "Parents en visite à l'université de Skikda : loger à Filfila, à 20 km du centre-ville et 700 m de la plage. Trajet, appartements, tarifs et réservation."
+description: "Parents en visite à l'université de Skikda : loger à Filfila, à 20 km du centre-ville et 600 m de la plage. Trajet, appartements, tarifs et réservation."
 datePublished: "2026-10-14"
 dateModified: "2026-12-22"
 cluster: "où loger"
@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/03.avif"
 heroAlt: "Parc aquatique vu du ciel à Filfila, avec ses toboggans colorés et ses bassins"
 faq:
   - q: "Où loger pour visiter un étudiant à l'université de Skikda ?"
-    a: "En ville, pour réduire le trajet, ou à Filfila, à 20 km du centre, pour un appartement avec cuisine à 700 m de la plage. Le bon choix dépend du temps passé au campus."
+    a: "En ville, pour réduire le trajet, ou à Filfila, à 20 km du centre, pour un appartement avec cuisine à 600 m de la plage. Le bon choix dépend du temps passé au campus."
   - q: "Quelle distance entre la Résidence Oasis et l'université de Skikda ?"
     a: "Le centre de Skikda est à 20 km, soit 25 minutes sans circulation. L'université donne comme adresse la route d'El Hadaiek. La distance exacte jusqu'au campus est à vérifier sur une carte."
   - q: "Quel appartement choisir pour une courte visite en solo ou en couple ?"
@@ -23,12 +23,12 @@ faq:
   - q: "Peut-on réserver pour quelques jours seulement, le temps d'un examen ou d'une rentrée ?"
     a: "Les tarifs sont à la nuit. Donnez vos dates au propriétaire par téléphone ou WhatsApp : il confirme si l'appartement est libre pour un séjour court."
   - q: "Est-il plus simple de loger en ville ou en bord de mer près de Filfila ?"
-    a: "La ville rapproche du campus. Filfila ajoute environ 25 minutes de route jusqu'au centre de Skikda, mais la plage est à 700 m de l'appartement."
+    a: "La ville rapproche du campus. Filfila ajoute environ 25 minutes de route jusqu'au centre de Skikda, mais la plage est à 600 m de l'appartement."
   - q: "Comment réserver un séjour pour accompagner un étudiant à Skikda ?"
     a: "Par téléphone, WhatsApp ou Telegram, avec les dates et le nombre de personnes. Une nuit versée d'avance par virement CCP confirme la réservation. Le solde se paie à l'arrivée, sans caution."
 ---
 
-<p>Pour visiter un étudiant à l'<strong>université de Skikda</strong>, il est possible de loger à Filfila, à <strong>20 km</strong> du centre-ville, soit environ 25 minutes de route sans circulation. La résidence est à 700 m de la plage et propose sept appartements de 3 à 8 personnes. Pour aller à pied au campus chaque jour, mieux vaut un logement en ville.</p>
+<p>Pour visiter un étudiant à l'<strong>université de Skikda</strong>, il est possible de loger à Filfila, à <strong>20 km</strong> du centre-ville, soit environ 25 minutes de route sans circulation. La résidence est à 600 m de la plage et propose sept appartements de 3 à 8 personnes. Pour aller à pied au campus chaque jour, mieux vaut un logement en ville.</p>
 
 <p>L'<strong>Université 20 Août 1955</strong> donne comme adresse la route d'El Hadaiek, à Skikda. Demandez à l'étudiant l'adresse exacte de sa faculté ou de sa résidence universitaire avant de calculer le trajet. Voici comment choisir l'appartement, organiser les allers-retours et réserver.</p>
 
@@ -74,7 +74,7 @@ faq:
 
 <h3>Pour passer du temps ensemble</h3>
 
-<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m. D'autres <a href="/fr/attractions">plages autour de la résidence</a> se trouvent plus loin sur la côte. Les lieux à voir en ville sont présentés dans le guide des <a href="/fr/blog/sites-touristiques-wilaya-skikda">sites de la wilaya de Skikda</a>.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m. D'autres <a href="/fr/attractions">plages autour de la résidence</a> se trouvent plus loin sur la côte. Les lieux à voir en ville sont présentés dans le guide des <a href="/fr/blog/sites-touristiques-wilaya-skikda">sites de la wilaya de Skikda</a>.</p>
 
 <h2>Réserver le séjour</h2>
 
@@ -96,12 +96,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Filfila convient à une visite de quelques jours avec une voiture : le centre de Skikda est à <strong>20 km</strong>, la plage à 700 m, et les appartements vont du <a href="/fr/apartments/studio-deluxe-1">studio</a> au <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse</a>. Pour être chaque matin au campus à pied, choisissez la ville. Les <a href="/fr/apartments">sept appartements</a> sont décrits sur le site.</p>
+<p>Filfila convient à une visite de quelques jours avec une voiture : le centre de Skikda est à <strong>20 km</strong>, la plage à 600 m, et les appartements vont du <a href="/fr/apartments/studio-deluxe-1">studio</a> au <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse</a>. Pour être chaque matin au campus à pied, choisissez la ville. Les <a href="/fr/apartments">sept appartements</a> sont décrits sur le site.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Où loger pour visiter un étudiant à l'université de Skikda ?</h3>
-<p class="p2">En ville, pour réduire le trajet, ou à <a href="/fr/blog/ou-dormir-skikda-famille">Filfila</a>, à 20 km du centre, pour un appartement avec cuisine à 700 m de la plage. Le bon choix dépend du temps passé au campus.</p>
+<p class="p2">En ville, pour réduire le trajet, ou à <a href="/fr/blog/ou-dormir-skikda-famille">Filfila</a>, à 20 km du centre, pour un appartement avec cuisine à 600 m de la plage. Le bon choix dépend du temps passé au campus.</p>
 
 <h3 class="p1">Quelle distance entre la Résidence Oasis et l'université de Skikda ?</h3>
 <p class="p2">Le centre de Skikda est à <strong>20 km</strong>, soit 25 minutes sans circulation. L'université donne comme adresse la route d'El Hadaiek. La distance exacte jusqu'au campus est à vérifier sur une carte.</p>
@@ -113,7 +113,7 @@ faq:
 <p class="p2">Les tarifs sont à la nuit. Donnez vos dates au propriétaire par téléphone ou WhatsApp : il confirme si l'appartement est libre pour un séjour court.</p>
 
 <h3 class="p1">Est-il plus simple de loger en ville ou en bord de mer près de Filfila ?</h3>
-<p class="p2">La ville rapproche du campus. <a href="/fr/blog/residence-proche-plage-skikda">Filfila</a> ajoute environ 25 minutes de route jusqu'au centre de Skikda, mais la plage est à 700 m de l'appartement.</p>
+<p class="p2">La ville rapproche du campus. <a href="/fr/blog/residence-proche-plage-skikda">Filfila</a> ajoute environ 25 minutes de route jusqu'au centre de Skikda, mais la plage est à 600 m de l'appartement.</p>
 
 <h3 class="p1">Comment réserver un séjour pour accompagner un étudiant à Skikda ?</h3>
 <p class="p2">Par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>, avec les dates et le nombre de personnes. Une nuit versée d'avance par virement CCP confirme la réservation. Le solde se paie à l'arrivée, <strong>sans caution</strong>.</p>

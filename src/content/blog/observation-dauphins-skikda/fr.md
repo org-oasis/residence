@@ -25,7 +25,7 @@ faq:
   - q: "L'observation de dauphins convient-elle à une sortie en famille ?"
     a: "Oui, à condition d'ajuster les attentes des enfants avant le départ : l'absence d'observation ne doit pas gâcher la sortie, qui reste intéressante pour la navigation le long de la côte rocheuse, les criques et les éventuelles grottes marines. Prévoir des gilets de sauvetage pour chaque enfant reste indispensable, quelle que soit la faune croisée."
   - q: "Où loger pour organiser facilement une sortie en mer à Skikda ?"
-    a: "Filfila, à 700 m de la mer, offre un point de départ pratique pour rejoindre le port de Stora en une demi-heure en voiture. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable à la fois pour la mer calme et pour une éventuelle observation de dauphins."
+    a: "Filfila, à 600 m de la mer, offre un point de départ pratique pour rejoindre le port de Stora en une demi-heure en voiture. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable à la fois pour la mer calme et pour une éventuelle observation de dauphins."
 ---
 
 <p>Oui, il est possible d'apercevoir des <strong>dauphins au large de Skikda</strong>, mais rien ne le garantit. Le dauphin commun et le dauphin bleu et blanc fréquentent les eaux méditerranéennes de la wilaya, et des observations occasionnelles sont rapportées par des pêcheurs et des pilotes d'excursion au départ du port de Stora, à environ 30 minutes de Filfila. Les meilleures chances se situent tôt le matin, en mer calme, entre juin et septembre.</p>
@@ -114,7 +114,7 @@ faq:
 
 <h2>Où loger pour organiser facilement une sortie en mer</h2>
 
-<p>Loger à Filfila, à 700 m de la mer, facilite l'organisation d'une excursion matinale vers Stora, le moment le plus favorable pour espérer une observation. La proximité de l'hébergement permet de partir tôt sans dépendre d'un long trajet routier avant même d'embarquer. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>Loger à Filfila, à 600 m de la mer, facilite l'organisation d'une excursion matinale vers Stora, le moment le plus favorable pour espérer une observation. La proximité de l'hébergement permet de partir tôt sans dépendre d'un long trajet routier avant même d'embarquer. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <p>Pour une famille souhaitant combiner une sortie en mer matinale et un après-midi de détente, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace nécessaire pour se reposer après une excursion, tandis qu'un couple appréciera la tranquillité du <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> au retour. La <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu de la proximité entre l'hébergement et la côte.</p>
 
@@ -144,4 +144,4 @@ faq:
 <p class="p2">Oui, à condition d'ajuster les attentes des enfants avant le départ. La sortie reste intéressante pour la navigation le long de la côte, les criques et les éventuelles grottes marines. Des <strong>gilets de sauvetage</strong> pour chaque enfant restent indispensables, quelle que soit la faune croisée.</p>
 
 <h3 class="p1">Où loger pour organiser facilement une sortie en mer à Skikda ?</h3>
-<p class="p2">Filfila, à <strong>700 m de la mer</strong>, offre un point de départ pratique pour rejoindre le port de Stora en une demi-heure. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable pour une éventuelle observation.</p>
+<p class="p2">Filfila, à <strong>600 m de la mer</strong>, offre un point de départ pratique pour rejoindre le port de Stora en une demi-heure. Résider sur place simplifie l'organisation d'une excursion matinale, moment le plus favorable pour une éventuelle observation.</p>

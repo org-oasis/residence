@@ -14,7 +14,7 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 faq:
   - q: "Quelles sont les meilleures randonnées à Skikda ?"
-    a: "La marche confirmée est celle de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km et située à 700 m de la résidence. Aucun sentier balisé n'a pu être confirmé dans la wilaya : il faut se renseigner sur place."
+    a: "La marche confirmée est celle de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km et située à 600 m de la résidence. Aucun sentier balisé n'a pu être confirmé dans la wilaya : il faut se renseigner sur place."
   - q: "Peut-on marcher en forêt autour de Skikda ?"
     a: "Pas toute l'année. En 2026, les forêts étaient fermées au public du 1er mai à la fin octobre à cause des incendies. La règle de l'année en cours se vérifie auprès de la commune ou de la gendarmerie (1055)."
   - q: "Combien de temps dure la marche entre Stora et la Carrière ?"
@@ -22,10 +22,10 @@ faq:
   - q: "Quelle marche choisir avec des enfants ?"
     a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à environ 10 minutes à pied de la résidence. On fait demi-tour quand on veut. Les enfants doivent rester près d'un adulte au bord de l'eau."
   - q: "Faut-il une voiture pour ces sorties ?"
-    a: "Pas pour la plage, à 700 m à pied. Il en faut une pour aller à Stora (22 km), à Guerbès (23 km) ou à Collo (85 km)."
+    a: "Pas pour la plage, à 600 m à pied. Il en faut une pour aller à Stora (22 km), à Guerbès (23 km) ou à Collo (85 km)."
 ---
 
-<p>Pour une <strong>randonnée à Skikda</strong>, la marche confirmée est celle de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km et située à 700 m de la Résidence Oasis. Aucun sentier balisé n'a pu être confirmé dans la wilaya. En 2026, les forêts étaient fermées au public du 1er mai à la fin octobre.</p>
+<p>Pour une <strong>randonnée à Skikda</strong>, la marche confirmée est celle de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km et située à 600 m de la Résidence Oasis. Aucun sentier balisé n'a pu être confirmé dans la wilaya. En 2026, les forêts étaient fermées au public du 1er mai à la fin octobre.</p>
 
 <h2>Ce qui est confirmé, et ce qui ne l'est pas</h2>
 
@@ -36,7 +36,7 @@ faq:
     <tr><th>Lieu</th><th>Depuis la résidence</th><th>Ce que l'on sait pour la marche</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m, environ 10 min à pied</td><td>Plage de sable, longue de 7 km</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m, environ 10 min à pied</td><td>Plage de sable, longue de 7 km</td></tr>
     <tr><td>Stora</td><td>22 km, un peu moins de 30 min en voiture</td><td>Chemin vers la Carrière non confirmé</td></tr>
     <tr><td>Guerbès</td><td>23 km, 30 min en voiture</td><td>Aucun sentier confirmé</td></tr>
     <tr><td>Collo</td><td>85 km, 1 h 35 en voiture</td><td>Aucun sentier confirmé</td></tr>
@@ -92,14 +92,14 @@ faq:
 
 <p>Avant de partir, il faut dire à un proche où l'on va et à quelle heure on pense revenir. Mieux vaut ne pas marcher seul sur un chemin inconnu. En été, le début de matinée et la fin de journée évitent les heures les plus chaudes.</p>
 
-<h2>Loger à 700 m de la plage</h2>
+<h2>Loger à 600 m de la plage</h2>
 
 <p>Les <a href="/fr/apartments">sept appartements de la Résidence Oasis</a> ont tous une cuisine, pratique pour préparer un repas à emporter. Le stationnement est gratuit dans la rue, en face. La réservation demande une nuit d'avance par virement CCP, puis le solde à l'arrivée en dinars ou en euros, sans caution. Une remise de 10 % s'applique à partir de 7 nuits. Les questions se posent par téléphone, WhatsApp ou Telegram, depuis la <a href="/fr/contact">page contact</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quelles sont les meilleures randonnées à Skikda ?</h3>
-<p class="p2">La marche confirmée est celle de la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), longue de 7 km et située à 700 m de la résidence. Aucun sentier balisé n'a pu être confirmé dans la wilaya : il faut se renseigner sur place.</p>
+<p class="p2">La marche confirmée est celle de la <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), longue de 7 km et située à 600 m de la résidence. Aucun sentier balisé n'a pu être confirmé dans la wilaya : il faut se renseigner sur place.</p>
 
 <h3 class="p1">Peut-on marcher en forêt autour de Skikda ?</h3>
 <p class="p2">Pas toute l'année. En 2026, les forêts étaient fermées au public du 1er mai à la fin octobre à cause des incendies. La règle de l'année en cours se vérifie auprès de la commune ou de la gendarmerie (1055).</p>
@@ -111,4 +111,4 @@ faq:
 <p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à environ 10 minutes à pied de la résidence. On fait demi-tour quand on veut. Les enfants doivent rester près d'un adulte au bord de l'eau.</p>
 
 <h3 class="p1">Faut-il une voiture pour ces sorties ?</h3>
-<p class="p2">Pas pour la plage, à 700 m à pied. Il en faut une pour aller à Stora (22 km), à Guerbès (23 km) ou à Collo (85 km).</p>
+<p class="p2">Pas pour la plage, à 600 m à pied. Il en faut une pour aller à Stora (22 km), à Guerbès (23 km) ou à Collo (85 km).</p>

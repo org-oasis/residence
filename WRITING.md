@@ -41,7 +41,7 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 ### The residence (owner)
 
 - The residence has welcomed guests since 2025. Sid-Ali is one of its owners.
-- Seven apartments in the Jeanne d'Arc district of Filfila, wilaya of Skikda, 700 m from the sea. Sizes, floors, capacities and equipment are in `src/data/appData.ts`. Only name equipment that is listed there for that apartment.
+- Seven apartments in the Jeanne d'Arc district of Filfila, wilaya of Skikda, 600 m from the sea. Sizes, floors, capacities and equipment are in `src/data/appData.ts`. Only name equipment that is listed there for that apartment.
 - The apartments are on floors 1 to 3. None is on the ground floor. There is no lift. The staircase has a handrail. The number of steps, the door widths and the bathroom layout are not known: tell guests to ask.
 - Only the F3 (3rd floor) has a private terrace. Its wall is of normal height. Never call it safe for children, and never write "compliant".
 - Bed sheets and bath towels are provided on arrival and are not changed during the stay, whatever its length. Every apartment has a washing machine. Extra towels for the jacuzzi and sauna: on request only. Do not promise bathrobes or beach towels.
@@ -87,7 +87,7 @@ Never quote the prices of other businesses. Never compare our price with a platf
 | Place | Distance | Time |
 |---|---|---|
 | Rusica Park | 600 m | on foot |
-| Larbi Ben M'hidi beach (Jeanne d'Arc side) | 700 m | about 10 min on foot |
+| Larbi Ben M'hidi beach (Jeanne d'Arc side) | 600 m | about 10 min on foot |
 | Royal Tulip, Marina d'Or | 1 km | on foot |
 | Centre of Skikda | 20 km | 25 min |
 | Stora | 22 km | just under 30 min |
@@ -136,7 +136,7 @@ Of the owner's photos, `COMMON/01` and `COMMON/04` show Rusica Park, `COMMON/03`
 
 ### Claims that were published by mistake
 
-Never write them again: waterfalls in the wilaya (none could be confirmed; only `cascades-wilaya-skikda` speaks of them, to say so), a "Filfila nature reserve", a market in Filfila, Stora 20 minutes away, Grande Plage in the town centre, a ground-floor apartment, a lift, guarded or closed parking, fixed times for the return of the boats at Stora, swimming allowed everywhere, a reception "without any formality", a bank transfer, a commission of 15 to 20 % saved by booking direct, a direct price lower than Airbnb, a residence on the seafront (it is 700 m from the beach), a sea view, a 24-hour reception (guests reach the owner by phone or WhatsApp), pets accepted, a terrace of 132 m² (that is the whole F3), an occupancy rate, a number of weeks to book ahead, a loyalty discount, a sofa bed, new bedding.
+Never write them again: waterfalls in the wilaya (none could be confirmed; only `cascades-wilaya-skikda` speaks of them, to say so), a "Filfila nature reserve", a market in Filfila, Stora 20 minutes away, Grande Plage in the town centre, a ground-floor apartment, a lift, guarded or closed parking, fixed times for the return of the boats at Stora, swimming allowed everywhere, a reception "without any formality", a bank transfer, a commission of 15 to 20 % saved by booking direct, a direct price lower than Airbnb, a residence on the seafront (it is 600 m from the beach), a sea view, a 24-hour reception (guests reach the owner by phone or WhatsApp), pets accepted, a terrace of 132 m² (that is the whole F3), an occupancy rate, a number of weeks to book ahead, a loyalty discount, a sofa bed, new bedding.
 
 ## Form
 

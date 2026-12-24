@@ -39,7 +39,7 @@ faq:
     <tr><th>Outing</th><th>From the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), 7 km long</td><td>700 m, about 10 min on foot</td></tr>
+    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), 7 km long</td><td>600 m, about 10 min on foot</td></tr>
     <tr><td>Stora</td><td>22 km, just under 30 min</td></tr>
     <tr><td><a href="/en/blog/reserve-guerbes-senhadja">Guerbès</a></td><td>23 km, 30 min</td></tr>
     <tr><td><a href="/en/blog/visiter-collo-depuis-skikda">Collo</a></td><td>85 km, 1 h 35</td></tr>

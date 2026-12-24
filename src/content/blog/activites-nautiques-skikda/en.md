@@ -1,6 +1,6 @@
 ---
 title: "What Water Activities Can You Do in Skikda?"
-description: "Jet-ski, paddleboarding, boat trips, diving and a water park: a full tour of water activities in Skikda and Filfila, just 700 m from the sea."
+description: "Jet-ski, paddleboarding, boat trips, diving and a water park: a full tour of water activities in Skikda and Filfila, just 600 m from the sea."
 heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What water activities can you do in Skikda?"
@@ -14,7 +14,7 @@ faq:
   - q: "Are water activities suitable for children?"
     a: "Some are, some aren't. Supervised paddleboarding, kayaking and tubing generally suit children above a certain age under supervision, while jet-skiing and scuba diving stay reserved for older teens or adults. Checking age conditions directly with the operator before booking is the safest approach."
   - q: "Where should you stay to easily enjoy water activities in Filfila?"
-    a: "Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc district of Filfila, close to where rental operators and excursion departures concentrate. Studio, F2, F2 with jacuzzi and F3 with terrace formats let you match the accommodation to your group size."
+    a: "Résidence Oasis sits 600 m from the sea in the Jeanne d'Arc district of Filfila, close to where rental operators and excursion departures concentrate. Studio, F2, F2 with jacuzzi and F3 with terrace formats let you match the accommodation to your group size."
 ---
 
 <p><strong>Water activities in Skikda</strong> cover a fairly wide range for a beach destination that still feels uncrowded: jet-skiing, paddleboarding, kayaking, tubing, boat excursions to the coves, snorkelling and guided scuba diving. The swimming season runs from June to November, with water reaching about 26°C in August, giving plenty of room to fit several of these activities into one stay.</p>
@@ -104,7 +104,7 @@ faq:
 
 <h2>Where to stay to enjoy water activities in Filfila</h2>
 
-<p>To easily combine water activities with regular beach days, staying in the Jeanne d'Arc district of Filfila remains the most practical option. Résidence Oasis sits 700 m from the sea, with quick access to Filfila's beaches and a reasonable distance to Stora and its boat excursions. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people, with up to 2 extra guests possible for a surcharge.</p>
+<p>To easily combine water activities with regular beach days, staying in the Jeanne d'Arc district of Filfila remains the most practical option. Résidence Oasis sits 600 m from the sea, with quick access to Filfila's beaches and a reasonable distance to Stora and its boat excursions. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people, with up to 2 extra guests possible for a surcharge.</p>
 
 <p>For a group of friends coming to enjoy jet-skiing and boat excursions, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the most suitable space. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio and from {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA for the F3, outside peak season. A 10% discount applies from 7 nights, which helps keep a multi-activity stay within budget.</p>
 
@@ -134,4 +134,4 @@ faq:
 <p class="p2">Supervised paddleboarding, kayaking and tubing suit children under supervision. <strong>Jet-skiing and scuba diving</strong> stay reserved for older teens or adults.</p>
 
 <h3 class="p1">Where to stay to enjoy water activities in Filfila?</h3>
-<p class="p2">Résidence Oasis sits <strong>700 m from the sea</strong> in the Jeanne d'Arc district. See <a href="/en/contact">WhatsApp, Telegram and phone</a> to plan your stay.</p>
+<p class="p2">Résidence Oasis sits <strong>600 m from the sea</strong> in the Jeanne d'Arc district. See <a href="/en/contact">WhatsApp, Telegram and phone</a> to plan your stay.</p>

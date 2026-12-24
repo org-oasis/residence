@@ -99,7 +99,7 @@ faq:
 
 <h2>Réserver le logement à Filfila</h2>
 
-<p>La résidence compte sept appartements, à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Le studio, pour 3 personnes, est proposé à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit en basse saison. Une nuit versée par virement CCP confirme les dates ; le reste se règle à l'arrivée, en dinars ou en euros, sans caution. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> présentent chaque logement.</p>
+<p>La résidence compte sept appartements, à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Le studio, pour 3 personnes, est proposé à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit en basse saison. Une nuit versée par virement CCP confirme les dates ; le reste se règle à l'arrivée, en dinars ou en euros, sans caution. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> présentent chaque logement.</p>
 
 <h2>Conclusion</h2>
 

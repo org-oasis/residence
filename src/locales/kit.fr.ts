@@ -14,12 +14,12 @@ export const kitFr: typeof kitEn = {
     next: "Appartement suivant",
     lines: [
       "Une nuit d'acompte, le reste à l'arrivée",
-      "À 700 m de la plage Jeanne d’Arc",
+      "À 600 m de la plage Jeanne d’Arc",
       "Réservation directe avec le propriétaire",
     ],
   },
   detail: {
-    chipBeach: "700 m de la mer",
+    chipBeach: "600 m de la mer",
     rating: "{rating} sur Google",
     guests: "Jusqu'à {n} personnes",
     guestsMax: "≤ {n} personnes",
@@ -50,8 +50,8 @@ export const kitFr: typeof kitEn = {
     beforeComing: "Avant de venir : les 200 à 300 derniers mètres de route ne sont pas goudronnés. Les couples présentent leur livret de famille ou un acte de mariage.",
     essentials: "L'essentiel",
     beachTitle: "La plage est à dix minutes.",
-    beachText: "Laissez la voiture où elle est. La plage Larbi Ben M’hidi (côté Jeanne d’Arc) est à 700 m de la porte et s’étend sur 7 km.",
-    beachStat: "700 m",
+    beachText: "Laissez la voiture où elle est. La plage Larbi Ben M’hidi (côté Jeanne d’Arc) est à 600 m de la porte et s’étend sur 7 km.",
+    beachStat: "600 m",
     beachStatLabel: "de la plage, 10 minutes à pied",
     pricesTitle: "Les prix selon la saison",
     pricesLead: "Un tarif par nuit pour tout l'appartement. Dès 7 nuits, 10 % de remise.",
@@ -98,7 +98,7 @@ export const kitFr: typeof kitEn = {
   ticker: {
     label: "Les points forts de la résidence",
     items: [
-      "À 700 m de la plage Jeanne d’Arc",
+      "À 600 m de la plage Jeanne d’Arc",
       "Wi-Fi fibre 240 Mbps",
       "Climatisation réversible",
       "Parking gratuit",
@@ -114,7 +114,7 @@ export const kitFr: typeof kitEn = {
     published: "Publié le {date}",
     updated: "Mis à jour le {date}",
     title: "Vous venez à Skikda ?",
-    text: "Résidence Oasis : sept appartements meublés à Filfila, à 700 m de la plage. Envoyez vos dates et le nombre de personnes, nous vous donnons le prix total.",
+    text: "Résidence Oasis : sept appartements meublés à Filfila, à 600 m de la plage. Envoyez vos dates et le nombre de personnes, nous vous donnons le prix total.",
     ask: "Demander le prix sur WhatsApp",
     see: "Voir les appartements",
     guidesTitle: "À lire aussi",

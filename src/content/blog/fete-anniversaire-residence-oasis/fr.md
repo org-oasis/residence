@@ -102,7 +102,7 @@ faq:
 
 <h3>Si la réponse est non</h3>
 
-<p>La fête se tient alors ailleurs : une table au restaurant, une salle, ou un goûter en famille sur la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m. La résidence sert à loger tout le monde avant et après, au calme.</p>
+<p>La fête se tient alors ailleurs : une table au restaurant, une salle, ou un goûter en famille sur la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m. La résidence sert à loger tout le monde avant et après, au calme.</p>
 
 <h2>Bonnes pratiques quand la fête est acceptée</h2>
 

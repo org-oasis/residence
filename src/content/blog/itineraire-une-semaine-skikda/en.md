@@ -19,7 +19,7 @@ faq:
 
 <p>A <strong>one-week itinerary in Skikda</strong> fits into seven nights: three days of beach and rest in Filfila, one day in Stora, one towards Collo or Cap Bougaroun, one in Constantine and one in the centre of Skikda. The longest drive is the one to the cape: 105 km and 2 hours each way.</p>
 
-<p>The programme starts from Filfila, 700 m from the sea. Driving times are for a trip without traffic: in July and August, allow a margin. The two big excursions are separated by a rest day, and any day can be swapped depending on the weather.</p>
+<p>The programme starts from Filfila, 600 m from the sea. Driving times are for a trip without traffic: in July and August, allow a margin. The two big excursions are separated by a rest day, and any day can be swapped depending on the weather.</p>
 
 <h2>The programme at a glance</h2>
 
@@ -29,7 +29,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>1</td><td>Arrival from 14:00, shopping, first swim</td><td>On foot</td></tr>
-    <tr><td>2</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m on foot</td></tr>
+    <tr><td>2</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m on foot</td></tr>
     <tr><td>3</td><td>Stora: harbour, coast road, boat if the sea allows</td><td>22 km, just under 30 min</td></tr>
     <tr><td>4</td><td>Collo or Cap Bougaroun</td><td>85 km, 1 h 35, or 105 km, 2 h</td></tr>
     <tr><td>5</td><td>Rest: beach or water park</td><td>On foot</td></tr>
@@ -58,7 +58,7 @@ faq:
 
 <h2>Day 5: a real rest day</h2>
 
-<p>After the drive, nothing is compulsory. The beach is 700 m away, and <a href="/en/blog/rusica-park-filfila">Rusica Park</a> is 600 m away on foot. Marina d'Or, 1 km away, also has its own water park. Both charge for entry: check opening days and prices with them. Those who want to move can visit the wild beaches to the east, such as Guerbaz, 21 km away. Swimming is not allowed everywhere there: check the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions</a> before leaving.</p>
+<p>After the drive, nothing is compulsory. The beach is 600 m away, and <a href="/en/blog/rusica-park-filfila">Rusica Park</a> is 600 m away on foot. Marina d'Or, 1 km away, also has its own water park. Both charge for entry: check opening days and prices with them. Those who want to move can visit the wild beaches to the east, such as Guerbaz, 21 km away. Swimming is not allowed everywhere there: check the <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions</a> before leaving.</p>
 
 <h2>Day 6: Constantine</h2>
 

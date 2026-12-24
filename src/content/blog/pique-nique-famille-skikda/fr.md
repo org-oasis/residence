@@ -34,7 +34,7 @@ faq:
 
 <h2>Les plages de Filfila, le cadre le plus simple pour un pique-nique</h2>
 
-<p>Pour une famille logée à Filfila, la plage reste l'option la plus immédiate : accessible à pied depuis la plupart des résidences, à 700 m de la mer, elle ne demande aucun déplacement en voiture pour combiner baignade et pique-nique dans la même sortie.</p>
+<p>Pour une famille logée à Filfila, la plage reste l'option la plus immédiate : accessible à pied depuis la plupart des résidences, à 600 m de la mer, elle ne demande aucun déplacement en voiture pour combiner baignade et pique-nique dans la même sortie.</p>
 
 <h3>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), un grand espace pour s'installer</h3>
 
@@ -125,7 +125,7 @@ faq:
 
 <h2>Où loger pour faciliter les sorties pique-nique en famille</h2>
 
-<p>Loger à proximité immédiate de la plage et de la forêt simplifie beaucoup l'organisation d'un pique-nique improvisé. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, ce qui permet de rejoindre la plage à pied avec la glacière et le matériel, tout en restant à quelques minutes de la forêt de Filfila et à un peu moins de 30 minutes en voiture du sentier Stora - Carrière pour les sorties plus organisées. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, avec un parking gratuit pratique pour les familles qui préfèrent transporter leur matériel en voiture.</p>
+<p>Loger à proximité immédiate de la plage et de la forêt simplifie beaucoup l'organisation d'un pique-nique improvisé. La Résidence Oasis se situe à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, ce qui permet de rejoindre la plage à pied avec la glacière et le matériel, tout en restant à quelques minutes de la forêt de Filfila et à un peu moins de 30 minutes en voiture du sentier Stora - Carrière pour les sorties plus organisées. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, avec un parking gratuit pratique pour les familles qui préfèrent transporter leur matériel en voiture.</p>
 
 <h2>Conclusion</h2>
 

@@ -120,7 +120,7 @@ faq:
 
 <h2>La Résidence Oasis et la sécurité au quotidien</h2>
 
-<p>La Résidence Oasis, à 700 m de la mer à Filfila, se trouve dans un quartier résidentiel facile à indiquer aux secours, entre Rusica Park et Royal Tulip. L'équipe reste joignable directement pendant le séjour et peut indiquer sans délai l'établissement de santé ou la pharmacie de garde la plus proche du moment. Pour toute question avant l'arrivée, la <a href="/fr/contact">page contact et plan d'accès</a> permet d'échanger par WhatsApp, Telegram ou téléphone.</p>
+<p>La Résidence Oasis, à 600 m de la mer à Filfila, se trouve dans un quartier résidentiel facile à indiquer aux secours, entre Rusica Park et Royal Tulip. L'équipe reste joignable directement pendant le séjour et peut indiquer sans délai l'établissement de santé ou la pharmacie de garde la plus proche du moment. Pour toute question avant l'arrivée, la <a href="/fr/contact">page contact et plan d'accès</a> permet d'échanger par WhatsApp, Telegram ou téléphone.</p>
 
 <p>Réserver directement auprès de la résidence, sans passer par une plateforme tierce, permet aussi d'obtenir plus facilement des informations pratiques et à jour sur les services de proximité, un point souvent négligé lors d'une première visite dans la région. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un séjour en solo qu'à un séjour en famille, avec un accès simplifié aux informations pratiques dès la réservation.</p>
 

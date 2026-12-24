@@ -141,7 +141,7 @@ faq:
 
 <h2>Où loger pour combiner plage et hammam à Skikda</h2>
 
-<p>Loger à Filfila permet de profiter du quotidien balnéaire tout en restant à une distance raisonnable du centre-ville de Skikda pour une sortie hammam occasionnelle. La Résidence Oasis, à 700 m de la mer, propose <a href="/fr/apartments">studios et F2/F3 disponibles</a> adaptés à tous les profils de voyageurs, seuls, en couple ou en famille. La <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser chaque format avant de réserver.</p>
+<p>Loger à Filfila permet de profiter du quotidien balnéaire tout en restant à une distance raisonnable du centre-ville de Skikda pour une sortie hammam occasionnelle. La Résidence Oasis, à 600 m de la mer, propose <a href="/fr/apartments">studios et F2/F3 disponibles</a> adaptés à tous les profils de voyageurs, seuls, en couple ou en famille. La <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser chaque format avant de réserver.</p>
 
 <h3>Réservation et tarifs</h3>
 

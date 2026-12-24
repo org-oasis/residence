@@ -12,7 +12,7 @@ import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/li
 import { buildAboutPage, buildBreadcrumbList } from "@/lib/jsonld";
 import { buildMeta } from "@/lib/seo";
 
-/** Hero photograph: Larbi Ben M'hidi beach, 700 m from the residence. */
+/** Hero photograph: Larbi Ben M'hidi beach, 600 m from the residence. */
 const HERO_PHOTO = "/assets/COMMON/05.avif";
 
 const SECTIONS = [

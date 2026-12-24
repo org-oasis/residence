@@ -106,7 +106,7 @@ faq:
 
 <h2>Où loger pour profiter de Stora et des plages de Filfila</h2>
 
-<p>Pour combiner facilement les plages du quotidien à Filfila et une sortie ponctuelle à Stora, loger dans le quartier Jeanne d'Arc reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied au jour le jour, tout en restant à une distance raisonnable de Stora pour une excursion occasionnelle. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe.</p>
+<p>Pour combiner facilement les plages du quotidien à Filfila et une sortie ponctuelle à Stora, loger dans le quartier Jeanne d'Arc reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied au jour le jour, tout en restant à une distance raisonnable de Stora pour une excursion occasionnelle. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

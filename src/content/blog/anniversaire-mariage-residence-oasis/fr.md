@@ -1,6 +1,6 @@
 ---
 title: "Anniversaire de mariage à deux à Filfila : quel séjour ?"
-description: "Anniversaire de mariage en couple à Filfila : F2 avec jacuzzi et sauna, coucher de soleil à 700 m, dîner à Stora, budget et règles à connaître."
+description: "Anniversaire de mariage en couple à Filfila : F2 avec jacuzzi et sauna, coucher de soleil à 600 m, dîner à Stora, budget et règles à connaître."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "où loger"
@@ -28,7 +28,7 @@ faq:
     a: "Dès que la date est connue : il n'existe qu'un seul F2 avec jacuzzi. Une nuit payée d'avance par virement CCP bloque les dates. En juillet et août, plusieurs semaines d'avance sont préférables."
 ---
 
-<p>Un <strong>anniversaire de mariage à deux</strong> à Filfila se réserve comme un séjour de couple ; une réception avec des invités, elle, n'est possible qu'avec l'accord préalable du propriétaire. Pour un couple, le logement le plus adapté est le F2 n° 3 : 44 m², un jacuzzi et un sauna privatifs, la plage à 700 m à pied pour le coucher du soleil.</p>
+<p>Un <strong>anniversaire de mariage à deux</strong> à Filfila se réserve comme un séjour de couple ; une réception avec des invités, elle, n'est possible qu'avec l'accord préalable du propriétaire. Pour un couple, le logement le plus adapté est le F2 n° 3 : 44 m², un jacuzzi et un sauna privatifs, la plage à 600 m à pied pour le coucher du soleil.</p>
 
 <p>Mieux vaut le savoir avant de réserver : sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés à la Résidence Oasis. Cet article propose un programme simple à deux, explique comment demander l'accord, compare les appartements et rappelle les documents à emporter.</p>
 

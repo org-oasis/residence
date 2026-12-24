@@ -122,7 +122,7 @@ faq:
 
 <h2>Où loger pour découvrir la pâtisserie de Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer et à environ 20 km du centre de Skikda, un emplacement pratique pour rayonner vers les pâtisseries traditionnelles du centre-ville tout en profitant des plages au quotidien. Sept appartements sont disponibles, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes, tous équipés d'une cuisine complète. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, et la <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser les cuisines équipées.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer et à environ 20 km du centre de Skikda, un emplacement pratique pour rayonner vers les pâtisseries traditionnelles du centre-ville tout en profitant des plages au quotidien. Sept appartements sont disponibles, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes, tous équipés d'une cuisine complète. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, et la <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser les cuisines équipées.</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP, solde à l'arrivée en dinars ou en euros, sans aucune caution demandée. Une remise de 10 % s'applique à partir de 7 nuits. Les tarifs de base démarrent à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour un studio hors haute saison ; {{PRICING_TABLE}} détaille l'ensemble des formats. La <a href="/fr/contact">page contact et plan d'accès</a> permet de poser toute question avant de réserver.</p>
 

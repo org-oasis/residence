@@ -8,7 +8,7 @@ faq:
   - q: "How big is the F3 terrace?"
     a: "Its size is not published. The 132 m² are those of the whole apartment. Ask the owner for the dimensions and a photo before booking."
   - q: "Can you see the sea from the F3 terrace?"
-    a: "No sea view is promised. The residence is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot."
+    a: "No sea view is promised. The residence is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot."
   - q: "Can children be left on the terrace?"
     a: "Only with an adult beside them. The terrace is on the 3rd floor, with a wall of normal height. Place the table and chairs away from the wall and close the door when nobody is watching."
   - q: "How many people can the F3 with terrace accommodate?"
@@ -17,7 +17,7 @@ faq:
     a: "From October to May, outside high season, €{{TIER_F3_EUR}} / {{TIER_F3_DZD}} DA. In July and August, €{{SUMMER_F3_EUR}} / {{SUMMER_F3_DZD}} DA. June and September are in between. The discount is 10% from 7 nights."
 ---
 
-<p><strong>Yes, Résidence Oasis rents an F3 with a private terrace</strong> in Filfila, in the wilaya of Skikda. It is apartment No. 7: 132 m², 8 people, on the 3rd floor with no lift. The terrace has a table and chairs. Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot.</p>
+<p><strong>Yes, Résidence Oasis rents an F3 with a private terrace</strong> in Filfila, in the wilaya of Skikda. It is apartment No. 7: 132 m², 8 people, on the 3rd floor with no lift. The terrace has a table and chairs. Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot.</p>
 
 <p>This article says what the apartment offers, what it does not offer and what to ask before booking. The nearby beaches are on the page <a href="/en/attractions">beaches and attractions around Filfila</a>.</p>
 
@@ -40,7 +40,7 @@ faq:
 
 <h3>What is not promised</h3>
 
-<p>No sea view is promised: the residence is 700 m from the beach. The size of the terrace and the hours of sun are not published. If they matter to you, ask for a recent photo and the dimensions before booking.</p>
+<p>No sea view is promised: the residence is 600 m from the beach. The size of the terrace and the hours of sun are not published. If they matter to you, ask for a recent photo and the dimensions before booking.</p>
 
 <h3>The rules outside</h3>
 
@@ -92,7 +92,7 @@ faq:
 <p class="p2">Its size is <strong>not published</strong>. The 132 m² are those of the whole apartment. Ask the owner for the dimensions and a photo before booking.</p>
 
 <h3 class="p1">Can you see the sea from the F3 terrace?</h3>
-<p class="p2"><strong>No sea view is promised.</strong> The residence is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot.</p>
+<p class="p2"><strong>No sea view is promised.</strong> The residence is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot.</p>
 
 <h3 class="p1">Can children be left on the terrace?</h3>
 <p class="p2"><strong>Only with an adult beside them.</strong> The terrace is on the 3rd floor, with a wall of normal height. Place the table and chairs away from the wall and close the door when nobody is watching.</p>

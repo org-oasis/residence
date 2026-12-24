@@ -4,7 +4,7 @@ description: "Are there hot springs in Skikda? What the region actually offers, 
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Are there hot springs directly in Skikda or Filfila?"
-    a: "No. The Skikda and Filfila coastline has no developed thermal resort or hot spring. The sea, 700 m from Résidence Oasis, remains the area's main draw, complemented by trips to Stora, Collo or Cap Bougaroun rather than local thermal springs."
+    a: "No. The Skikda and Filfila coastline has no developed thermal resort or hot spring. The sea, 600 m from Résidence Oasis, remains the area's main draw, complemented by trips to Stora, Collo or Cap Bougaroun rather than local thermal springs."
   - q: "Where are the best-known hot springs in eastern Algeria?"
     a: "The most famous thermal sites in eastern Algeria are in neighboring provinces, particularly around Guelma, about 89 km and 1 hour 35 minutes' drive from Filfila. A same-day round trip is possible, as with Constantine (about 90 km, 1 hour 20 minutes) or Annaba (about 85 km, 1 hour 25 minutes)."
   - q: "Can a hot springs visit be combined with a stay in Filfila?"
@@ -17,7 +17,7 @@ faq:
     a: "Spring and early autumn remain the most comfortable periods for the drive, away from the strongest heat of July-August. In summer, it is better to keep days for the sea and short excursions around Filfila."
 ---
 
-<p>There is <strong>no developed hot spring in Skikda or Filfila</strong>. The sea, 700 m from Résidence Oasis, remains the area's main draw. The well-known thermal sites of eastern Algeria are in neighboring provinces, particularly around Guelma, about 89 km and 1 hour 35 minutes' drive from Filfila: a day trip is possible.</p>
+<p>There is <strong>no developed hot spring in Skikda or Filfila</strong>. The sea, 600 m from Résidence Oasis, remains the area's main draw. The well-known thermal sites of eastern Algeria are in neighboring provinces, particularly around Guelma, about 89 km and 1 hour 35 minutes' drive from Filfila: a day trip is possible.</p>
 
 <p>The question still comes up regularly among travelers planning a stay in Filfila: is there a natural hammam or hot spring near the residence? This article gives an honest answer about what the region actually offers, where to look if you're set on this kind of outing, and what wellness alternatives exist without leaving Filfila.</p>
 
@@ -86,7 +86,7 @@ faq:
 
 <h2>Where to stay in Filfila for this kind of trip</h2>
 
-<p>Résidence Oasis is located 700 m from the sea, in the Filfila area, a convenient starting point for both beach days and trips inland. Rates start from {{TIER_STUDIO_DZD}} DZD / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
+<p>Résidence Oasis is located 600 m from the sea, in the Filfila area, a convenient starting point for both beach days and trips inland. Rates start from {{TIER_STUDIO_DZD}} DZD / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
 
 <h2>Conclusion</h2>
 
@@ -95,7 +95,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Are there hot springs directly in Skikda or Filfila?</h3>
-<p class="p2">No. The Skikda and Filfila coastline has <strong>no thermal resort</strong> or developed hot spring. The sea, 700 m from Résidence Oasis, remains the area's main draw.</p>
+<p class="p2">No. The Skikda and Filfila coastline has <strong>no thermal resort</strong> or developed hot spring. The sea, 600 m from Résidence Oasis, remains the area's main draw.</p>
 
 <h3 class="p1">Where are the best-known hot springs in eastern Algeria?</h3>
 <p class="p2">The most reputed thermal sites are in <strong>neighboring provinces</strong>, particularly around Guelma, about 89 km and <strong>1 hour 35 minutes' drive</strong> from Filfila. A same-day round trip is possible, as with Constantine (about 90 km, 1 hour 20 minutes) or Annaba (about 85 km, 1 hour 25 minutes).</p>

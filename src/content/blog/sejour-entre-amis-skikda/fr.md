@@ -28,13 +28,13 @@ faq:
     a: "Oui, une remise de 10 % s'applique automatiquement à partir de 7 nuits, quel que soit le nombre de personnes logées dans l'appartement. Pour un groupe d'amis qui prévoit une semaine complète à Skikda, cette remise réduit sensiblement le coût par personne une fois le budget partagé entre tous les participants."
 ---
 
-<p>Pour un <strong>séjour entre amis à Skikda</strong>, le F3 avec terrasse privative de la Résidence Oasis peut accueillir jusqu'à 8 personnes en capacité de base, et jusqu'à 10 avec les deux personnes supplémentaires autorisées moyennant supplément. Un seul logement suffit donc pour la plupart des groupes d'amis, à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila.</p>
+<p>Pour un <strong>séjour entre amis à Skikda</strong>, le F3 avec terrasse privative de la Résidence Oasis peut accueillir jusqu'à 8 personnes en capacité de base, et jusqu'à 10 avec les deux personnes supplémentaires autorisées moyennant supplément. Un seul logement suffit donc pour la plupart des groupes d'amis, à 600 m de la mer, dans le quartier Jeanne d'Arc à Filfila.</p>
 
 <p>Organiser des vacances entre amis pose une question récurrente : faut-il un grand appartement unique ou plusieurs logements séparés, et comment répartir le budget sans que la logistique devienne compliquée. Cet article détaille pourquoi le F3 avec terrasse convient particulièrement à un groupe d'amis, comment fonctionne la réservation, quel programme construire sur place, et à partir de quelle taille de groupe il devient plus pertinent de combiner plusieurs appartements.</p>
 
 <h2>Pourquoi Skikda se prête bien à un séjour entre amis</h2>
 
-<p>Filfila, à 700 m de la mer, réunit tout ce que recherche un groupe d'amis en vacances : des plages accessibles à pied, une ambiance balnéaire décontractée et une saison de baignade qui court de juin à novembre. Contrairement à un séjour en famille, où les priorités tournent souvent autour des enfants, un groupe d'amis privilégie généralement la flexibilité, la vie collective et la proximité immédiate de la plage et des sorties du soir.</p>
+<p>Filfila, à 600 m de la mer, réunit tout ce que recherche un groupe d'amis en vacances : des plages accessibles à pied, une ambiance balnéaire décontractée et une saison de baignade qui court de juin à novembre. Contrairement à un séjour en famille, où les priorités tournent souvent autour des enfants, un groupe d'amis privilégie généralement la flexibilité, la vie collective et la proximité immédiate de la plage et des sorties du soir.</p>
 
 <h3>Une seule adresse pour tout le groupe</h3>
 

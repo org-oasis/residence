@@ -97,7 +97,7 @@ faq:
 
 <h2>Where to stay to enjoy the coast's seafood</h2>
 
-<p>Staying in Filfila, in the Jeanne d'Arc district, places you at a reasonable distance from both Stora harbour and downtown Skikda, making it easy to go out for meals throughout the stay. Résidence Oasis sits 700 m from the sea, with an equipped kitchen in each of its seven apartments. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and a 10% discount from 7 nights, which makes it possible to plan several seafood outings without weighing down the stay's budget.</p>
+<p>Staying in Filfila, in the Jeanne d'Arc district, places you at a reasonable distance from both Stora harbour and downtown Skikda, making it easy to go out for meals throughout the stay. Résidence Oasis sits 600 m from the sea, with an equipped kitchen in each of its seven apartments. Booking is done directly via <a href="/en/contact">WhatsApp, Telegram and phone</a>, with a one-night deposit by CCP transfer and a 10% discount from 7 nights, which makes it possible to plan several seafood outings without weighing down the stay's budget.</p>
 
 <h2>Conclusion</h2>
 

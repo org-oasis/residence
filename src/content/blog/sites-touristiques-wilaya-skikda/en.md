@@ -8,16 +8,16 @@ faq:
   - q: "How many days does it take to visit the Skikda region?"
     a: "Three days let you see the beach in Filfila, Stora with the centre of Skikda, then Guerbès or Grande Plage. Add a day for Collo, a drive of 1 h 35, and another for Cap Bougaroun, 2 hours away."
   - q: "What is the most beautiful beach in the Skikda region?"
-    a: "It is a matter of taste. Larbi Ben M'hidi (Jeanne d'Arc side) is public, free, 7 km long and 700 m on foot from the residence. Grande Plage, in Aïn Zouit, is 33 km away. To the east, Sophia beach and Guerbaz beach no. 1 are wild beaches."
+    a: "It is a matter of taste. Larbi Ben M'hidi (Jeanne d'Arc side) is public, free, 7 km long and 600 m on foot from the residence. Grande Plage, in Aïn Zouit, is 33 km away. To the east, Sophia beach and Guerbaz beach no. 1 are wild beaches."
   - q: "What heritage sites can be visited in the Skikda region?"
     a: "Skikda stands on the site of ancient Rusicade, and the remains of its Roman theatre are in the town centre. The opening days of the theatre and of the museum are not confirmed: ask on site."
   - q: "Do you need a car to visit the region's tourist sites?"
-    a: "Not for Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m on foot from the residence. For Stora, Guerbès, Collo or Cap Bougaroun, a car is useful. With a taxi, agree on the price and the time of return before you set off."
+    a: "Not for Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m on foot from the residence. For Stora, Guerbès, Collo or Cap Bougaroun, a car is useful. With a taxi, agree on the price and the time of return before you set off."
   - q: "Where to stay to easily visit the whole Skikda region?"
     a: "In Filfila, the beach is within walking distance, the centre of Skikda is a 25-minute drive and Stora just under 30 minutes. Collo and Cap Bougaroun take a day. Résidence Oasis rents seven apartments there for 3 to 8 people."
 ---
 
-<p>The main <strong>tourist sites in the Skikda region</strong> are Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, the centre of Skikda and its Roman theatre, Stora harbour, Grande Plage in Aïn Zouit, the Guerbès wetland, the town of Collo and Cap Bougaroun. From Filfila, they range from 700 m on foot to a 2-hour drive.</p>
+<p>The main <strong>tourist sites in the Skikda region</strong> are Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, the centre of Skikda and its Roman theatre, Stora harbour, Grande Plage in Aïn Zouit, the Guerbès wetland, the town of Collo and Cap Bougaroun. From Filfila, they range from 600 m on foot to a 2-hour drive.</p>
 
 <p>This article sorts these places by distance, suggests a three-day plan and says what to check before you leave.</p>
 
@@ -31,7 +31,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>On foot</td><td>Water park and private beach, paid entry</td></tr>
-    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>About 10 min on foot</td><td>Public and free, 7 km long</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m</td><td>About 10 min on foot</td><td>Public and free, 7 km long</td></tr>
     <tr><td>Centre of Skikda</td><td>20 km</td><td>25 min</td><td>Town built on ancient Rusicade</td></tr>
     <tr><td>Stora</td><td>22 km</td><td>Just under 30 min</td><td>Fishing harbour, west of Skikda</td></tr>
     <tr><td>Guerbès</td><td>23 km</td><td>30 min</td><td>Wetland, to the east</td></tr>
@@ -105,7 +105,7 @@ faq:
 
 <p>A car is useful as soon as you leave Filfila. With a taxi, agree on the price and the time of return before you set off. Parking is free in the street, in front of the residence.</p>
 
-<p>Résidence Oasis rents seven apartments in Filfila, 700 m from the beach: studios for 3 people, F2s (one bedroom) for 4 and one F3 (two bedrooms) for 8. You speak directly with the owner <a href="/en/contact">by WhatsApp, Telegram or phone</a>.</p>
+<p>Résidence Oasis rents seven apartments in Filfila, 600 m from the beach: studios for 3 people, F2s (one bedroom) for 4 and one F3 (two bedrooms) for 8. You speak directly with the owner <a href="/en/contact">by WhatsApp, Telegram or phone</a>.</p>
 
 <h2>Conclusion</h2>
 
@@ -120,13 +120,13 @@ faq:
 <p class="p2">Three days let you see the beach in Filfila, Stora with the centre of Skikda, then Guerbès or Grande Plage. Add a day for Collo, a drive of 1 h 35, and another for Cap Bougaroun, 2 hours away.</p>
 
 <h3 class="p1">What is the most beautiful beach in the Skikda region?</h3>
-<p class="p2">It is a matter of taste. Larbi Ben M'hidi (Jeanne d'Arc side) is public, free, 7 km long and 700 m on foot from the residence. Grande Plage, in Aïn Zouit, is 33 km away. To the east, Sophia beach and Guerbaz beach no. 1 are wild beaches.</p>
+<p class="p2">It is a matter of taste. Larbi Ben M'hidi (Jeanne d'Arc side) is public, free, 7 km long and 600 m on foot from the residence. Grande Plage, in Aïn Zouit, is 33 km away. To the east, Sophia beach and Guerbaz beach no. 1 are wild beaches.</p>
 
 <h3 class="p1">What heritage sites can be visited in the Skikda region?</h3>
 <p class="p2">Skikda stands on the site of ancient Rusicade, and the remains of its Roman theatre are in the town centre. The opening days of the theatre and of the museum are not confirmed: ask on site.</p>
 
 <h3 class="p1">Do you need a car to visit the region's tourist sites?</h3>
-<p class="p2">Not for Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m on foot from the residence. For Stora, Guerbès, Collo or Cap Bougaroun, a car is useful. With a taxi, agree on the price and the time of return before you set off.</p>
+<p class="p2">Not for Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m on foot from the residence. For Stora, Guerbès, Collo or Cap Bougaroun, a car is useful. With a taxi, agree on the price and the time of return before you set off.</p>
 
 <h3 class="p1">Where to stay to easily visit the whole Skikda region?</h3>
 <p class="p2">In Filfila, the beach is within walking distance, the centre of Skikda is a 25-minute drive and Stora just under 30 minutes. Collo and Cap Bougaroun take a day. Résidence Oasis rents seven apartments there for 3 to 8 people.</p>

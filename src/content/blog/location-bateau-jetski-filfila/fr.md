@@ -115,7 +115,7 @@ faq:
 
 <h2>Où loger pour profiter de ces activités au quotidien</h2>
 
-<p>Loger directement à Filfila simplifie l'accès quotidien aux plages et aux prestataires de jet-ski et de bateau installés en haute saison. La Résidence Oasis se situe à 700 m de la mer, dans le quartier Jeanne d'Arc, ce qui permet de rejoindre la plage à pied avant de négocier une session sur place. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>Loger directement à Filfila simplifie l'accès quotidien aux plages et aux prestataires de jet-ski et de bateau installés en haute saison. La Résidence Oasis se situe à 600 m de la mer, dans le quartier Jeanne d'Arc, ce qui permet de rejoindre la plage à pied avant de négocier une session sur place. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <h3>Réservation pratique</h3>
 

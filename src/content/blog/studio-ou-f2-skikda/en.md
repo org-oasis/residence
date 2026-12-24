@@ -58,7 +58,7 @@ faq:
 
 <h3>What is identical in both</h3>
 
-<p>Reversible air conditioning, a kitchen with hob, oven, fridge and freezer, a washing machine, television and 240 Mbps fibre Wi-Fi. Water and electricity are included, and no security deposit is required. Parking is free in the street opposite the residence. The beach is 700 m away on foot.</p>
+<p>Reversible air conditioning, a kitchen with hob, oven, fridge and freezer, a washing machine, television and 240 Mbps fibre Wi-Fi. Water and electricity are included, and no security deposit is required. Parking is free in the street opposite the residence. The beach is 600 m away on foot.</p>
 
 <h2>Which format for which travellers</h2>
 

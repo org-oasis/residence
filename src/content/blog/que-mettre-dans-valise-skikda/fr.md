@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/03-background.avif"
 heroAlt: "Longue plage de sable bordée de palmiers et d'immeubles, avec des montagnes au fond"
 faq:
   - q: "Que mettre dans sa valise pour un séjour à Skikda ?"
-    a: "L'essentiel tient en quatre familles : vêtements légers et maillots de bain pour la saison de baignade qui s'étend de juin à novembre, une trousse de plage, ses documents de voyage, et un adaptateur électrique si l'on vient d'un pays hors zone européenne. Les appartements de la Résidence Oasis, à 700 m de la mer, fournissent déjà la climatisation, la cuisine équipée et le linge de maison, ce qui allège nettement le contenu du bagage."
+    a: "L'essentiel tient en quatre familles : vêtements légers et maillots de bain pour la saison de baignade qui s'étend de juin à novembre, une trousse de plage, ses documents de voyage, et un adaptateur électrique si l'on vient d'un pays hors zone européenne. Les appartements de la Résidence Oasis, à 600 m de la mer, fournissent déjà la climatisation, la cuisine équipée et le linge de maison, ce qui allège nettement le contenu du bagage."
   - q: "Faut-il emporter un adaptateur électrique pour Skikda ?"
     a: "Cela dépend du pays de départ. L'Algérie utilise des prises de type C/E identiques à celles de la France, de la Belgique ou de la majorité de l'Europe continentale, avec un courant à 230 volts. Un voyageur venant du Royaume-Uni, des États-Unis ou du Canada doit en revanche prévoir un adaptateur adapté, voire un convertisseur de tension pour certains petits appareils."
   - q: "Quels vêtements prévoir en été à Skikda ?"
@@ -28,7 +28,7 @@ faq:
     a: "Climatisation réversible, cuisine équipée, Wi-Fi haut débit, réfrigérateur, lave-linge et linge de maison font partie du socle inclus dans chaque appartement, du studio au F3 avec terrasse. Il n'est donc pas nécessaire d'emporter serviettes de bain, draps ou petit électroménager de cuisine pour un séjour à Filfila."
 ---
 
-<p>Préparer sa <strong>valise pour Skikda</strong> se résume à quatre priorités : des vêtements adaptés à la saison de baignade qui s'étend de juin à novembre, une trousse de plage, ses documents de voyage, et un adaptateur électrique selon le pays de départ. La Résidence Oasis, à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, fournit déjà la climatisation, la cuisine équipée et le linge de maison, ce qui simplifie beaucoup le contenu du bagage.</p>
+<p>Préparer sa <strong>valise pour Skikda</strong> se résume à quatre priorités : des vêtements adaptés à la saison de baignade qui s'étend de juin à novembre, une trousse de plage, ses documents de voyage, et un adaptateur électrique selon le pays de départ. La Résidence Oasis, à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, fournit déjà la climatisation, la cuisine équipée et le linge de maison, ce qui simplifie beaucoup le contenu du bagage.</p>
 
 <p>Entre la chaleur de l'été, les pluies plus fréquentes de l'hiver méditerranéen et les habitudes différentes d'un voyageur européen, d'un membre de la diaspora ou d'un visiteur venant d'un pays hors zone euro, la question de la valise revient systématiquement dans la préparation d'un séjour à Skikda. Cet article détaille ce qu'il faut réellement emporter selon la saison, ce qui est déjà fourni dans les appartements de la résidence, et les erreurs classiques qui alourdissent un bagage sans nécessité.</p>
 
@@ -80,7 +80,7 @@ faq:
 
 <h2>La trousse de plage et de mer</h2>
 
-<p>La Résidence Oasis se trouve à seulement <strong>700 m de la mer</strong>, ce qui rend les allers-retours à la plage quotidiens pour la plupart des séjours. Quelques accessoires simples méritent une place dans la valise, même s'ils ne sont pas indispensables :</p>
+<p>La Résidence Oasis se trouve à seulement <strong>600 m de la mer</strong>, ce qui rend les allers-retours à la plage quotidiens pour la plupart des séjours. Quelques accessoires simples méritent une place dans la valise, même s'ils ne sont pas indispensables :</p>
 
 <ul>
   <li>Une serviette de plage personnelle par voyageur</li>
@@ -127,7 +127,7 @@ faq:
 
 <h2>Où loger une fois la valise bouclée</h2>
 
-<p>Une fois le bagage prêt, il reste à confirmer le logement pour le séjour. <a href="/fr/apartments">Nos appartements à Filfila</a> couvrent toutes les tailles de groupe, du studio jusqu'au F3 avec terrasse privative, tous situés à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP et un solde payable à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui permet d'organiser un séjour prolongé sans alourdir le budget global.</p>
+<p>Une fois le bagage prêt, il reste à confirmer le logement pour le séjour. <a href="/fr/apartments">Nos appartements à Filfila</a> couvrent toutes les tailles de groupe, du studio jusqu'au F3 avec terrasse privative, tous situés à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP et un solde payable à l'arrivée en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, ce qui permet d'organiser un séjour prolongé sans alourdir le budget global.</p>
 
 <h2>Conclusion</h2>
 
@@ -136,7 +136,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Que mettre dans sa valise pour un séjour à Skikda ?</h3>
-<p class="p2">L'essentiel tient en quatre familles : vêtements légers et maillots de bain pour la saison de baignade qui s'étend de <strong>juin à novembre</strong>, une trousse de plage, ses documents de voyage, et un adaptateur électrique si nécessaire. Les appartements de la résidence, à <strong>700 m de la mer</strong>, fournissent déjà la climatisation et le linge de maison.</p>
+<p class="p2">L'essentiel tient en quatre familles : vêtements légers et maillots de bain pour la saison de baignade qui s'étend de <strong>juin à novembre</strong>, une trousse de plage, ses documents de voyage, et un adaptateur électrique si nécessaire. Les appartements de la résidence, à <strong>600 m de la mer</strong>, fournissent déjà la climatisation et le linge de maison.</p>
 
 <h3 class="p1">Faut-il emporter un adaptateur électrique pour Skikda ?</h3>
 <p class="p2">Cela dépend du pays de départ. L'Algérie utilise des prises de <strong>type C/E</strong> identiques à la France ou la Belgique, avec un courant à 230 volts. Un voyageur venant du Royaume-Uni, des États-Unis ou du Canada doit prévoir un adaptateur. Voir <a href="/fr/blog/adaptateur-prise-electrique-algerie">le guide complet sur l'adaptateur électrique</a>.</p>

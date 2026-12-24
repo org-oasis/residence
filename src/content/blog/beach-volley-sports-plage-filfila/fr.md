@@ -25,7 +25,7 @@ faq:
   - q: "Les sports de plage sont-ils adaptés aux enfants à Filfila ?"
     a: "Oui, en version adaptée : ballon, raquettes légères et jeux de poursuite sur le sable conviennent dès 5-6 ans avec un ballon plus léger qu'en pratique adulte. Le beach-volley avec filet et règles complètes reste davantage pensé pour les adolescents et les adultes."
   - q: "Où loger pour accéder facilement à la plage et pratiquer ces activités ?"
-    a: "Loger dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer, permet de rejoindre la plage Larbi Ben M'hidi à pied avec le matériel de jeu, sans dépendre d'un trajet en voiture à chaque session. La Résidence Oasis propose un parking gratuit pour les visiteurs qui préfèrent transporter du matériel plus volumineux."
+    a: "Loger dans le quartier Jeanne d'Arc à Filfila, à 600 m de la mer, permet de rejoindre la plage Larbi Ben M'hidi à pied avec le matériel de jeu, sans dépendre d'un trajet en voiture à chaque session. La Résidence Oasis propose un parking gratuit pour les visiteurs qui préfèrent transporter du matériel plus volumineux."
 ---
 
 <p>Le <strong>beach-volley et les sports de plage à Filfila</strong> se pratiquent librement sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc), longue d'environ 7 km, en dehors des zones de baignade surveillées. Aucun terrain fixe avec filet permanent n'est garanti sur place : les groupes qui veulent une partie organisée apportent généralement leur propre filet portable, leurs raquettes ou leur ballon, le sable offrant largement l'espace nécessaire pour improviser un terrain.</p>
@@ -133,7 +133,7 @@ faq:
 
 <h2>Où loger pour accéder facilement à la plage avec son matériel</h2>
 
-<p>Pour transporter facilement un filet de beach-volley, des raquettes ou un jeu de pétanque jusqu'à la plage, loger à proximité immédiate du littoral simplifie chaque session. La Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, se situe à 700 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied avec son matériel sans dépendre d'un trajet en voiture à chaque sortie.</p>
+<p>Pour transporter facilement un filet de beach-volley, des raquettes ou un jeu de pétanque jusqu'à la plage, loger à proximité immédiate du littoral simplifie chaque session. La Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, se situe à 600 m de la mer, ce qui permet de rejoindre la plage Larbi Ben M'hidi à pied avec son matériel sans dépendre d'un trajet en voiture à chaque sortie.</p>
 
 <h3>Un format adapté aux groupes et familles élargies</h3>
 
@@ -165,4 +165,4 @@ faq:
 <p class="p2">Oui, en version adaptée dès <strong>5-6 ans</strong> avec un ballon léger et des règles simplifiées. Le beach-volley complet avec filet reste davantage pensé pour les adolescents et les adultes.</p>
 
 <h3 class="p1">Où loger pour accéder facilement à la plage et pratiquer ces activités ?</h3>
-<p class="p2">Loger dans le quartier Jeanne d'Arc à Filfila, à <strong>700 m de la mer</strong>, permet de rejoindre la plage à pied avec son matériel. La Résidence Oasis propose un parking gratuit pour le matériel plus volumineux.</p>
+<p class="p2">Loger dans le quartier Jeanne d'Arc à Filfila, à <strong>600 m de la mer</strong>, permet de rejoindre la plage à pied avec son matériel. La Résidence Oasis propose un parking gratuit pour le matériel plus volumineux.</p>

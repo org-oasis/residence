@@ -107,7 +107,7 @@ faq:
 
 <h2>Où loger pour une sortie facile vers la corniche de Stora</h2>
 
-<p>Pour combiner les journées de plage à Filfila avec une sortie ponctuelle sur la corniche de Stora, loger dans le quartier Jeanne d'Arc reste pratique. La Résidence Oasis se situe à 700 m de la mer, ce qui permet de profiter des plages au quotidien tout en restant à une distance raisonnable du départ de la corniche, à environ 30 minutes de route.</p>
+<p>Pour combiner les journées de plage à Filfila avec une sortie ponctuelle sur la corniche de Stora, loger dans le quartier Jeanne d'Arc reste pratique. La Résidence Oasis se situe à 600 m de la mer, ce qui permet de profiter des plages au quotidien tout en restant à une distance raisonnable du départ de la corniche, à environ 30 minutes de route.</p>
 
 <p>Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo à la famille élargie qui souhaite organiser une sortie commune vers Stora et sa corniche.</p>
 

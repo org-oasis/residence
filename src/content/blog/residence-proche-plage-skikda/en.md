@@ -1,6 +1,6 @@
 ---
 title: "Where to find a residence close to the beach in Skikda?"
-description: "Residence close to the beach in Skikda: Résidence Oasis is 700 m from the sea, in Filfila. Distances to the beaches and what to check before you book."
+description: "Residence close to the beach in Skikda: Résidence Oasis is 600 m from the sea, in Filfila. Distances to the beaches and what to check before you book."
 datePublished: "2026-07-12"
 dateModified: "2026-12-22"
 cluster: "where to stay"
@@ -15,20 +15,20 @@ heroImage: "/assets/COMMON/00-background.avif"
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "How far from the sea is Résidence Oasis?"
-    a: "700 metres, about 10 minutes on foot from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila. The residence is not on the beach and has no sea view."
+    a: "600 metres, about 10 minutes on foot from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila. The residence is not on the beach and has no sea view."
   - q: "Is it better to stay in Filfila, Stora, or central Skikda?"
     a: "To walk to the beach, Filfila: three beaches are 1 km or less from the residence. For paperwork in town, the centre. Stora is 22 km from the residence, just under 30 minutes by car."
   - q: "Can you walk to the beach from Filfila?"
-    a: "Yes. Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 metres from Résidence Oasis, about a 10-minute walk. Rusica Park is 600 m away and the Royal Tulip 1 km, both with an entrance fee."
+    a: "Yes. Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 metres from Résidence Oasis, about a 10-minute walk. Rusica Park is 600 m away and the Royal Tulip 1 km, both with an entrance fee."
   - q: "Do the apartments have a sea view?"
-    a: "No. The residence is in a residential district, 700 metres from the beach. Only the F3, on the third floor, has a private terrace."
+    a: "No. The residence is in a residential district, 600 metres from the beach. Only the F3, on the third floor, has a private terrace."
   - q: "What should you ask a host who says “close to the beach”?"
     a: "The distance in metres by road, the name of the beach, whether swimming is authorised there this year and whether there is an entrance fee. Also ask where you can park."
   - q: "When should you book?"
     a: "As soon as you know your dates. Check availability by phone, WhatsApp or Telegram before paying the deposit."
 ---
 
-<p>For a <strong>residence close to Skikda's beaches</strong>, look at Filfila, east of the town. Résidence Oasis is 700 metres from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. It is not on the beach and has no sea view. For any other address, ask for the distance in metres and the name of the beach.</p>
+<p>For a <strong>residence close to Skikda's beaches</strong>, look at Filfila, east of the town. Résidence Oasis is 600 metres from Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. It is not on the beach and has no sea view. For any other address, ask for the distance in metres and the name of the beach.</p>
 
 <p>This article gives the distances measured from our residence, then the questions to ask any host before you book. We do not rank other residences: we have not checked them.</p>
 
@@ -56,16 +56,16 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>On foot</td><td>Private, entrance fee</td></tr>
-    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>700 m</td><td>On foot</td><td>Public and free</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>600 m</td><td>On foot</td><td>Public and free</td></tr>
     <tr><td>Royal Tulip</td><td>1 km</td><td>On foot</td><td>Private, entrance fee</td></tr>
     <tr><td>Belle Vue</td><td>2.6 km</td><td>By car</td><td>Private, entrance fee</td></tr>
     <tr><td>La Piscine Beach</td><td>4.9 km</td><td>By car</td><td>Private, entrance fee</td></tr>
   </tbody>
 </table>
 
-<h2>Résidence Oasis: 700 metres from the sea</h2>
+<h2>Résidence Oasis: 600 metres from the sea</h2>
 
-<p><strong>Résidence Oasis</strong> is between Rusica Park and the Royal Tulip, <strong>700 metres from the sea</strong>. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 7 km long. The <a href="/en/attractions">beaches and leisure</a> page gives the other distances, including the wild beaches.</p>
+<p><strong>Résidence Oasis</strong> is between Rusica Park and the Royal Tulip, <strong>600 metres from the sea</strong>. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 7 km long. The <a href="/en/attractions">beaches and leisure</a> page gives the other distances, including the wild beaches.</p>
 
 <h3>Seven units, one location</h3>
 
@@ -116,21 +116,21 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>For a <strong>residence close to Skikda's beaches</strong>, rely on a distance in metres and the name of a beach, not on a slogan. Résidence Oasis is 700 metres from Larbi Ben M'hidi beach (Jeanne d'Arc side), which is public and free. To check availability, use the <a href="/en/contact">contact page</a>: phone, WhatsApp or Telegram.</p>
+<p>For a <strong>residence close to Skikda's beaches</strong>, rely on a distance in metres and the name of a beach, not on a slogan. Résidence Oasis is 600 metres from Larbi Ben M'hidi beach (Jeanne d'Arc side), which is public and free. To check availability, use the <a href="/en/contact">contact page</a>: phone, WhatsApp or Telegram.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How far from the sea is Résidence Oasis?</h3>
-<p class="p2"><strong>700 metres</strong>, about 10 minutes on foot from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila. The residence is not on the beach and has no sea view.</p>
+<p class="p2"><strong>600 metres</strong>, about 10 minutes on foot from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila. The residence is not on the beach and has no sea view.</p>
 
 <h3 class="p1">Is it better to stay in Filfila, Stora, or central Skikda?</h3>
 <p class="p2">To walk to the beach, <strong>Filfila</strong>: three beaches are 1 km or less from the residence. For paperwork in town, the centre. Stora is 22 km from the residence, just under 30 minutes by car.</p>
 
 <h3 class="p1">Can you walk to the beach from Filfila?</h3>
-<p class="p2">Yes. Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 metres</strong> from Résidence Oasis, about a 10-minute walk. Rusica Park is 600 m away and the Royal Tulip 1 km, both with an entrance fee.</p>
+<p class="p2">Yes. Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>600 metres</strong> from Résidence Oasis, about a 10-minute walk. Rusica Park is 600 m away and the Royal Tulip 1 km, both with an entrance fee.</p>
 
 <h3 class="p1">Do the apartments have a sea view?</h3>
-<p class="p2"><strong>No.</strong> The residence is in a residential district, 700 metres from the beach. Only the F3, on the third floor, has a private terrace.</p>
+<p class="p2"><strong>No.</strong> The residence is in a residential district, 600 metres from the beach. Only the F3, on the third floor, has a private terrace.</p>
 
 <h3 class="p1">What should you ask a host who says “close to the beach”?</h3>
 <p class="p2">The <strong>distance in metres by road</strong>, the name of the beach, whether swimming is authorised there this year and whether there is an entrance fee. Also ask where you can park.</p>

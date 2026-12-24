@@ -128,7 +128,7 @@ faq:
 
 <p>For a family gathering around Eid, the accommodation question plays out differently from a typical beach stay: it often means bringing several households together while keeping a minimum of privacy for each. <a href="/en/blog/louer-plusieurs-appartements-groupe-skikda">Renting several apartments as a group in Skikda</a> answers this need well, with units close to each other within the same residence.</p>
 
-<p>Résidence Oasis, in Filfila, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a>, including the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, particularly well suited to large family meals thanks to its equipped kitchen and outdoor space. A 10% discount applies from 7 nights, which fits well with a stay covering several holiday and visiting days. The free parking opposite the residence also makes it easier for relatives to come and go during the visiting days.</p>
+<p>Résidence Oasis, in Filfila, 600 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a>, including the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a>, particularly well suited to large family meals thanks to its equipped kitchen and outdoor space. A 10% discount applies from 7 nights, which fits well with a stay covering several holiday and visiting days. The free parking opposite the residence also makes it easier for relatives to come and go during the visiting days.</p>
 
 <h2>Conclusion</h2>
 

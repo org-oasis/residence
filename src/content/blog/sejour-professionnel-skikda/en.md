@@ -17,7 +17,7 @@ faq:
     a: "The two nearest airports are Constantine (Mohamed Boudiaf), about 100 km away, and Annaba (Rabah Bitat), about 100 km away; no airport serves Skikda directly. A private transfer booked in advance or a rental car remain the most reliable options for a business arrival with a schedule to keep."
 ---
 
-<p><strong>Skikda</strong> suits a business trip thanks to a furnished accommodation offer adapted to short assignments as well as extended stays. Résidence Oasis in Filfila, 20 km from the city centre and 700 m from the sea, offers 7 apartments with high-speed Wi-Fi, a fitted kitchen and air conditioning, with a 10% discount from 7 nights onward for a multi-week assignment.</p>
+<p><strong>Skikda</strong> suits a business trip thanks to a furnished accommodation offer adapted to short assignments as well as extended stays. Résidence Oasis in Filfila, 20 km from the city centre and 600 m from the sea, offers 7 apartments with high-speed Wi-Fi, a fitted kitchen and air conditioning, with a 10% discount from 7 nights onward for a multi-week assignment.</p>
 
 <p>Skikda is a port and industrial wilaya in eastern Algeria, which generates a steady flow of managers, technicians and suppliers travelling to the city and its surrounding area. For this type of stay, a hotel is not always the most practical or the most economical solution over time. This article details why a furnished apartment answers business-trip needs well, which format to choose depending on the size of the assignment, and how to organise booking and logistics from either of the two airports serving the region.</p>
 
@@ -77,7 +77,7 @@ faq:
 
 <h2>Organising daily life during a multi-week assignment</h2>
 
-<p>Beyond the accommodation itself, an extended business trip involves a different daily organisation than a short tourist stay. The washing machine included in every apartment avoids depending on a laundry service for work clothes over several weeks. Shops and restaurants in Filfila and central Skikda cover everyday needs, and the sea 700 m away allows for unwinding at the end of the day without organising a complex outing.</p>
+<p>Beyond the accommodation itself, an extended business trip involves a different daily organisation than a short tourist stay. The washing machine included in every apartment avoids depending on a laundry service for work clothes over several weeks. Shops and restaurants in Filfila and central Skikda cover everyday needs, and the sea 600 m away allows for unwinding at the end of the day without organising a complex outing.</p>
 
 <h2>Common mistakes to avoid for a business trip</h2>
 

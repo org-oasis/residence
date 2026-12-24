@@ -14,7 +14,7 @@ faq:
   - q: "What is the best period for this 3-day circuit?"
     a: "The swimming season runs from June to November, with water around 26°C in August. June and September offer the best balance between pleasant weather and lighter crowds, which also makes booking a Stora boat excursion easier without a long wait."
   - q: "Where to stay to optimise this 3-day itinerary?"
-    a: "Filfila remains the most practical base: 700 metres from the sea and close to the Rusica Park 4★ and Royal Tulip 5★ complexes, the area allows easy access to the day-one beaches and a reasonable drive to Stora and the rest of the wilaya on the following days."
+    a: "Filfila remains the most practical base: 600 metres from the sea and close to the Rusica Park 4★ and Royal Tulip 5★ complexes, the area allows easy access to the day-one beaches and a reasonable drive to Stora and the rest of the wilaya on the following days."
 ---
 
 <p>A well-balanced <strong>3-day itinerary in Skikda</strong> combines beaches, coastal heritage and a wider excursion into the surrounding wilaya. The most efficient formula devotes the first day to Filfila and its beaches, the second day to Stora and a boat trip, and the third day to an excursion toward Collo or the wilaya's main tourist sites. This split limits daily travel while leaving real beach time each day, essential for a successful seaside stay.</p>
@@ -27,7 +27,7 @@ faq:
 
 <h3>Morning: settling in and first beach</h3>
 
-<p>After arrival and check-in, head to the nearest beach for a first swim. Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m from Résidence Oasis, an 8 to 10-minute walk, remains the most accessible option for a relaxed, unhurried morning.</p>
+<p>After arrival and check-in, head to the nearest beach for a first swim. Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m from Résidence Oasis, an 8 to 10-minute walk, remains the most accessible option for a relaxed, unhurried morning.</p>
 
 <h3>Afternoon: Marina d'Or Water Park or extended beach time</h3>
 
@@ -116,7 +116,7 @@ faq:
 
 <h2>Where to stay for this 3-day circuit</h2>
 
-<p>Filfila remains the most coherent base for this itinerary: 700 metres from the sea, between the Rusica Park 4★ and Royal Tulip 5★ complexes, the area allows quick access to day-one beaches and a reasonable drive to Stora and the rest of the wilaya over the following two days. Booking directly via WhatsApp remains the fastest channel to confirm dates, with a one-night deposit by transfer and the balance settled on arrival in dinars or euros, no deposit required. To compare available formats based on group size, the <a href="/en/apartments">available studios and F2/F3 units</a> cover the full range of needs, from couples to extended families.</p>
+<p>Filfila remains the most coherent base for this itinerary: 600 metres from the sea, between the Rusica Park 4★ and Royal Tulip 5★ complexes, the area allows quick access to day-one beaches and a reasonable drive to Stora and the rest of the wilaya over the following two days. Booking directly via WhatsApp remains the fastest channel to confirm dates, with a one-night deposit by transfer and the balance settled on arrival in dinars or euros, no deposit required. To compare available formats based on group size, the <a href="/en/apartments">available studios and F2/F3 units</a> cover the full range of needs, from couples to extended families.</p>
 
 <h2>Conclusion</h2>
 
@@ -140,4 +140,4 @@ faq:
 <p class="p2">The swimming season runs from <strong>June to November</strong>, with water around 26°C in August. June and September offer the best balance between pleasant weather and lighter crowds, which also makes booking a Stora boat excursion easier.</p>
 
 <h3 class="p1">Where to stay to optimise this 3-day itinerary?</h3>
-<p class="p2">Filfila remains the most practical base: <strong>700 metres from the sea</strong> and close to the Rusica Park 4★ and Royal Tulip 5★ complexes, the area allows easy access to Stora and the wilaya's sites. See <a href="/en/apartments">all residence accommodations</a>.</p>
+<p class="p2">Filfila remains the most practical base: <strong>600 metres from the sea</strong> and close to the Rusica Park 4★ and Royal Tulip 5★ complexes, the area allows easy access to Stora and the wilaya's sites. See <a href="/en/apartments">all residence accommodations</a>.</p>

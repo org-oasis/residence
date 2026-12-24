@@ -19,7 +19,7 @@ faq:
   - q: "Quelle est la taille de la terrasse du F3 ?"
     a: "Sa surface n'est pas publiée. Les 132 m² sont ceux de tout l'appartement. Demandez les dimensions et une photo au propriétaire avant de réserver."
   - q: "Peut-on voir la mer depuis la terrasse du F3 ?"
-    a: "Aucune vue sur la mer n'est promise. La résidence est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied."
+    a: "Aucune vue sur la mer n'est promise. La résidence est à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied."
   - q: "Peut-on laisser des enfants sur la terrasse ?"
     a: "Seulement avec un adulte à côté d'eux. La terrasse est au 3e étage, avec un mur de hauteur normale. Placez la table et les chaises loin du mur et fermez la porte quand personne ne surveille."
   - q: "Combien de personnes peut accueillir le F3 avec terrasse ?"
@@ -28,7 +28,7 @@ faq:
     a: "D'octobre à mai, hors haute saison, {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA. En juillet et en août, {{SUMMER_F3_EUR}} € / {{SUMMER_F3_DZD}} DA. Juin et septembre sont entre les deux. La remise est de 10 % à partir de 7 nuits."
 ---
 
-<p><strong>Oui, la Résidence Oasis loue un F3 avec terrasse privative</strong> à Filfila, dans la wilaya de Skikda. C'est l'appartement N°7 : 132 m², 8 personnes, au 3e étage sans ascenseur. Sa terrasse a une table et des chaises. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied.</p>
+<p><strong>Oui, la Résidence Oasis loue un F3 avec terrasse privative</strong> à Filfila, dans la wilaya de Skikda. C'est l'appartement N°7 : 132 m², 8 personnes, au 3e étage sans ascenseur. Sa terrasse a une table et des chaises. La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, soit environ 10 minutes à pied.</p>
 
 <p>Cet article dit ce que ce logement offre, ce qu'il n'offre pas et ce qu'il faut demander avant de réserver. Les plages voisines sont sur la page <a href="/fr/attractions">plages et attractions autour de Filfila</a>.</p>
 
@@ -51,7 +51,7 @@ faq:
 
 <h3>Ce qui n'est pas promis</h3>
 
-<p>Aucune vue sur la mer n'est promise : la résidence est à 700 m de la plage. La surface de la terrasse et son exposition au soleil ne sont pas publiées. Si elles comptent pour vous, demandez une photo récente et les dimensions avant de réserver.</p>
+<p>Aucune vue sur la mer n'est promise : la résidence est à 600 m de la plage. La surface de la terrasse et son exposition au soleil ne sont pas publiées. Si elles comptent pour vous, demandez une photo récente et les dimensions avant de réserver.</p>
 
 <h3>Les règles à respecter dehors</h3>
 
@@ -103,7 +103,7 @@ faq:
 <p class="p2">Sa surface n'est <strong>pas publiée</strong>. Les 132 m² sont ceux de tout l'appartement. Demandez les dimensions et une photo au propriétaire avant de réserver.</p>
 
 <h3 class="p1">Peut-on voir la mer depuis la terrasse du F3 ?</h3>
-<p class="p2"><strong>Aucune vue sur la mer n'est promise.</strong> La résidence est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied.</p>
+<p class="p2"><strong>Aucune vue sur la mer n'est promise.</strong> La résidence est à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied.</p>
 
 <h3 class="p1">Peut-on laisser des enfants sur la terrasse ?</h3>
 <p class="p2"><strong>Seulement avec un adulte à côté d'eux.</strong> La terrasse est au 3e étage, avec un mur de hauteur normale. Placez la table et les chaises loin du mur et fermez la porte quand personne ne surveille.</p>

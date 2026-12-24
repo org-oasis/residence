@@ -103,7 +103,7 @@ faq:
 
 <h2>Where to stay in Filfila to explore this history</h2>
 
-<p>Résidence Oasis, in Filfila, is located 700 m from the sea and about 20 km from downtown Skikda, a convenient starting point for both beach days and a cultural trip into town. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>Résidence Oasis, in Filfila, is located 600 m from the sea and about 20 km from downtown Skikda, a convenient starting point for both beach days and a cultural trip into town. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <p>Rates start from {{TIER_STUDIO_DZD}} DZD / {{TIER_STUDIO_EUR}} € per night depending on the season, with a 10% discount from 7 nights. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates, the balance paid on arrival in dinars or euros, with no security deposit required.</p>
 

@@ -103,7 +103,7 @@ faq:
 
 <h2>Où loger pour profiter de l'hiver à Skikda</h2>
 
-<p>La Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, se situe à 700 m de la mer, un emplacement qui reste agréable même hors saison de baignade pour les promenades côtières quotidiennes. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo à la famille élargie en visite pour les fêtes.</p>
+<p>La Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, se situe à 600 m de la mer, un emplacement qui reste agréable même hors saison de baignade pour les promenades côtières quotidiennes. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo à la famille élargie en visite pour les fêtes.</p>
 
 <h3>Le jacuzzi, atout hivernal évident</h3>
 

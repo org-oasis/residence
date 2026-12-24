@@ -19,7 +19,7 @@ faq:
   - q: "Y a-t-il un appartement au rez-de-chaussée ou un ascenseur ?"
     a: "Non, aucun appartement n'est au rez-de-chaussée et il n'y a pas d'ascenseur. Le studio et deux F2 sont au 1er étage, trois F2 au 2e et le F3 au 3e."
   - q: "Quelle plage choisir avec une mobilité réduite ?"
-    a: "Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m de la résidence. Une route longe une partie de la plage, ce qui permet de déposer une personne près du sable. Les plages sauvages de la région sont à éviter."
+    a: "Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m de la résidence. Une route longe une partie de la plage, ce qui permet de déposer une personne près du sable. Les plages sauvages de la région sont à éviter."
   - q: "Peut-on emprunter un fauteuil de plage sur place ?"
     a: "Rien de tel n'est confirmé à Filfila ni dans la wilaya de Skikda. Mieux vaut apporter son matériel et interroger la commune de Filfila avant l'été."
   - q: "Où se garer près de la plage ou de la résidence ?"
@@ -28,7 +28,7 @@ faq:
     a: "Demander aux hôtels du front de mer, Rusica Park ou Royal Tulip, s'ils ont une chambre accessible sans marche et un accès aidé à leur plage. Il faut une réponse précise avant de payer."
 ---
 
-<p>Les plages de Filfila ne sont <strong>pas équipées pour les fauteuils roulants</strong>, à notre connaissance : ni tapis, ni fauteuil de baignade confirmé. La plus proche, Larbi Ben M'hidi (côté Jeanne d'Arc), est à 700 m de la Résidence Oasis. Une personne qui marche avec une aide peut en profiter. Pour un fauteuil, il faut un accompagnant et du matériel personnel.</p>
+<p>Les plages de Filfila ne sont <strong>pas équipées pour les fauteuils roulants</strong>, à notre connaissance : ni tapis, ni fauteuil de baignade confirmé. La plus proche, Larbi Ben M'hidi (côté Jeanne d'Arc), est à 600 m de la Résidence Oasis. Une personne qui marche avec une aide peut en profiter. Pour un fauteuil, il faut un accompagnant et du matériel personnel.</p>
 
 <p>Cet article dit clairement ce qui est vérifié et ce qui ne l'est pas. En matière de mobilité, une promesse vague gâche des vacances entières. Mieux vaut une réponse franche avant de réserver, y compris quand elle n'est pas favorable.</p>
 
@@ -80,7 +80,7 @@ faq:
     <tr><th>Plage</th><th>Trajet depuis la résidence</th><th>Pour une mobilité réduite</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc, Filfila)</td><td>700 m</td><td>La plus simple : route proche, plusieurs accès à comparer</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc, Filfila)</td><td>600 m</td><td>La plus simple : route proche, plusieurs accès à comparer</td></tr>
     <tr><td>Stora</td><td>environ 22 km, un peu moins de 30 min</td><td>Port et front de mer à voir depuis la voiture ou un banc</td></tr>
     <tr><td>Grande Plage (Aïn Zouit)</td><td>environ 33 km, 40 à 45 min</td><td>Route de montagne, eau vite profonde : déconseillée</td></tr>
     <tr><td>Oued Saboune et Sophia</td><td>15 et 19 km</td><td>Route très sinueuse, plages sauvages : à éviter. Baignade interdite à Oued Saboune dans la liste de 2023</td></tr>
@@ -128,7 +128,7 @@ faq:
 <p class="p2"><strong>Non, aucun appartement n'est au rez-de-chaussée</strong> et il n'y a pas d'ascenseur. Le studio et deux F2 sont au 1er étage, trois F2 au 2e et le F3 au 3e.</p>
 
 <h3 class="p1">Quelle plage choisir avec une mobilité réduite ?</h3>
-<p class="p2"><strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à 700 m de la résidence. Une route longe une partie de la plage, ce qui permet de déposer une personne près du sable. Les plages sauvages de la région sont à éviter.</p>
+<p class="p2"><strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à 600 m de la résidence. Une route longe une partie de la plage, ce qui permet de déposer une personne près du sable. Les plages sauvages de la région sont à éviter.</p>
 
 <h3 class="p1">Peut-on emprunter un fauteuil de plage sur place ?</h3>
 <p class="p2">Rien de tel n'est confirmé à Filfila ni dans la wilaya de Skikda. Mieux vaut <strong>apporter son matériel</strong> et interroger la commune de Filfila avant l'été.</p>

@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/01-background.avif"
 heroAlt: "Drapeau algérien planté dans le sable d'une plage, face à la mer"
 faq:
   - q: "Peut-on randonner dans le massif de Filfila ?"
-    a: "Oui, hors période d'interdiction. Le massif boisé qui borde le littoral de Filfila offre plusieurs possibilités de marche, entre sentiers côtiers et pistes plus forestières, à quelques minutes seulement de la résidence, à 700 m de la mer. En 2026, un décret a interdit toute présence en forêt du 1er mai à la fin octobre à cause du risque d'incendie : vérifier la règle en cours auprès de la commune ou de la gendarmerie avant de partir."
+    a: "Oui, hors période d'interdiction. Le massif boisé qui borde le littoral de Filfila offre plusieurs possibilités de marche, entre sentiers côtiers et pistes plus forestières, à quelques minutes seulement de la résidence, à 600 m de la mer. En 2026, un décret a interdit toute présence en forêt du 1er mai à la fin octobre à cause du risque d'incendie : vérifier la règle en cours auprès de la commune ou de la gendarmerie avant de partir."
   - q: "Faut-il un guide pour randonner à Filfila ?"
     a: "Ce n'est pas indispensable pour une marche courte sur les sentiers les plus proches du littoral, mais un guide ou un habitant recommandé sur place reste utile pour une sortie plus longue en forêt, où le balisage n'est pas toujours systématique. Se renseigner auprès de la commune avant de partir est la meilleure approche."
   - q: "Quelle est la meilleure saison pour randonner autour de Filfila ?"
@@ -28,7 +28,7 @@ faq:
     a: "Oui, quand l'accès à la forêt est autorisé : une marche en matinée dans le massif, puis un retour à la plage Larbi Ben M'hidi (côté Jeanne d'Arc) l'après-midi. En été, quand la forêt est interdite d'accès, la marche se fait au bord de l'eau, sur cette plage longue de 7 km."
 ---
 
-<p>Le <strong>massif boisé de Filfila</strong>, qui borde le littoral à quelques minutes de la Résidence Oasis, à 700 m de la mer, offre plusieurs possibilités de randonnée entre sentiers côtiers et pistes plus forestières. C'est une activité complémentaire à la plage, accessible sans long trajet, qui convient aussi bien à une courte marche matinale qu'à une sortie nature plus complète. L'accès à la forêt peut toutefois être interdit en été : en 2026, il l'était du 1er mai à la fin octobre à cause du risque d'incendie.</p>
+<p>Le <strong>massif boisé de Filfila</strong>, qui borde le littoral à quelques minutes de la Résidence Oasis, à 600 m de la mer, offre plusieurs possibilités de randonnée entre sentiers côtiers et pistes plus forestières. C'est une activité complémentaire à la plage, accessible sans long trajet, qui convient aussi bien à une courte marche matinale qu'à une sortie nature plus complète. L'accès à la forêt peut toutefois être interdit en été : en 2026, il l'était du 1er mai à la fin octobre à cause du risque d'incendie.</p>
 
 <p>Pour un voyageur en séjour balnéaire à Filfila, la randonnée reste souvent une découverte de dernière minute plutôt qu'un motif de voyage en soi. Cet article détaille ce que propose concrètement le massif de Filfila pour la marche, la meilleure façon de préparer la sortie, la saison la plus confortable, et comment combiner cette activité avec le reste d'un séjour organisé autour de la plage.</p>
 
@@ -117,7 +117,7 @@ faq:
 
 <h2>Où loger à Filfila pour profiter du massif et de la plage</h2>
 
-<p>La Résidence Oasis se situe à 700 m de la mer, au cœur du quartier Jeanne d'Arc, à quelques minutes des accès au massif boisé de Filfila. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de groupe, pratiques aussi bien pour un couple en escapade nature que pour une famille alternant randonnée et journées de plage.</p>
+<p>La Résidence Oasis se situe à 600 m de la mer, au cœur du quartier Jeanne d'Arc, à quelques minutes des accès au massif boisé de Filfila. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de groupe, pratiques aussi bien pour un couple en escapade nature que pour une famille alternant randonnée et journées de plage.</p>
 
 <p>Les tarifs démarrent à partir de {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € la nuit selon la saison, avec une remise de 10 % à partir de 7 nuits. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans caution demandée. La <a href="/fr/contact">page contact et plan d'accès</a> permet de se renseigner sur les accès au massif avant la réservation.</p>
 
@@ -128,7 +128,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on randonner dans le massif de Filfila ?</h3>
-<p class="p2">Oui, hors période d'interdiction. Le <strong>massif boisé de Filfila</strong> offre plusieurs sentiers côtiers et forestiers, à quelques minutes de la résidence, à 700 m de la mer. En 2026, toute présence en forêt était interdite du 1er mai à la fin octobre : vérifier la règle en cours avant de partir.</p>
+<p class="p2">Oui, hors période d'interdiction. Le <strong>massif boisé de Filfila</strong> offre plusieurs sentiers côtiers et forestiers, à quelques minutes de la résidence, à 600 m de la mer. En 2026, toute présence en forêt était interdite du 1er mai à la fin octobre : vérifier la règle en cours avant de partir.</p>
 
 <h3 class="p1">Faut-il un guide pour randonner à Filfila ?</h3>
 <p class="p2">Ce n'est pas indispensable pour une marche courte près du littoral, mais un <strong>guide ou un habitant recommandé</strong> reste utile pour une sortie plus longue, le balisage n'étant pas toujours systématique.</p>

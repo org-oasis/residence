@@ -118,7 +118,7 @@ faq:
 
 <h2>Staying nearby to make the most of the best time slots</h2>
 
-<p>Staying within walking distance of the beach makes it easy to enjoy the morning and late-afternoon slots fully without depending on a car trip for every outing. Résidence Oasis is located 700 m from the sea, in the Jeanne d'Arc district of Filfila, making a quick morning outing or a late-afternoon return to the beach easy without time constraints. The <a href="/en/apartments">available studios and F2/F3 units</a> suit every type of stay, from couples to extended families.</p>
+<p>Staying within walking distance of the beach makes it easy to enjoy the morning and late-afternoon slots fully without depending on a car trip for every outing. Résidence Oasis is located 600 m from the sea, in the Jeanne d'Arc district of Filfila, making a quick morning outing or a late-afternoon return to the beach easy without time constraints. The <a href="/en/apartments">available studios and F2/F3 units</a> suit every type of stay, from couples to extended families.</p>
 
 <p>For a shaded break during the hottest hours, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> makes it easy to pop back between two beach sessions without losing time, while the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> offers a relaxing midday alternative for a couple.</p>
 

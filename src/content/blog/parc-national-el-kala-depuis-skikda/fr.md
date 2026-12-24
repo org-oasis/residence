@@ -94,7 +94,7 @@ faq:
 
 <h2>Où loger pour organiser cette excursion depuis la Résidence Oasis</h2>
 
-<p>La Résidence Oasis, à seulement 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, constitue une base pratique pour organiser une excursion aussi longue que celle vers El Kala : départ matinal facilité, parking gratuit en face de la résidence, et retour en fin de journée pour profiter encore d'une soirée en bord de mer. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>La Résidence Oasis, à seulement 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, constitue une base pratique pour organiser une excursion aussi longue que celle vers El Kala : départ matinal facilité, parking gratuit en face de la résidence, et retour en fin de journée pour profiter encore d'une soirée en bord de mer. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <h3>Tarifs et réservation</h3>
 

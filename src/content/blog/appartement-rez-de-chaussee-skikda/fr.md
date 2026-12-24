@@ -34,7 +34,7 @@ faq:
 
 <h2>À quel étage se trouve chaque appartement</h2>
 
-<p>La résidence se trouve à Filfila, à 700 m de la mer. Voici le niveau de chaque logement.</p>
+<p>La résidence se trouve à Filfila, à 600 m de la mer. Voici le niveau de chaque logement.</p>
 
 <table>
   <thead>

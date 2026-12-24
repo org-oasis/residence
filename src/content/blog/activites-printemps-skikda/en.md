@@ -53,7 +53,7 @@ faq:
 
 <h3>The beach without the crowds</h3>
 
-<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is 7 km long and lies 700 m from Résidence Oasis. In March or April, it is possible to walk for a long time and meet very few people. Children play in the sand and photographers enjoy softer light than in summer.</p>
+<p>Larbi Ben M'hidi beach (Jeanne d'Arc side) is 7 km long and lies 600 m from Résidence Oasis. In March or April, it is possible to walk for a long time and meet very few people. Children play in the sand and photographers enjoy softer light than in summer.</p>
 
 <h2>Exploring the city of Skikda</h2>
 

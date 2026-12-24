@@ -5,7 +5,7 @@ export const beachesEn: typeof beachesFr = {
   m: "{n}\u00a0m",
   by: { foot: "on foot", road: "by road" },
   home: {
-    title: "The long beach 700\u00a0m away, and twelve more around",
+    title: "The long beach 600\u00a0m away, and twelve more around",
     privateStat: "under 5\u00a0km",
     wildStat: "15 to 59\u00a0km",
     privateLabel: "private beaches",

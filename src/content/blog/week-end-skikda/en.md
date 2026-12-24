@@ -4,7 +4,7 @@ description: "A weekend in Skikda from Filfila: arrival and departure times, one
 heroAlt: "Sunset over Larbi Ben M'hidi beach (Jeanne d'Arc side) in Filfila, with its rows of parasols"
 faq:
   - q: "What is there to do in Skikda over a weekend?"
-    a: "One day at Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m from the residence, and one day in Stora and then the centre of Skikda, by car."
+    a: "One day at Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m from the residence, and one day in Stora and then the centre of Skikda, by car."
   - q: "Do I need a car for a weekend in Skikda?"
     a: "Not for the beach, which is ten minutes away on foot. For Stora, 22 km away, and the centre, 20 km away, you need a car or a taxi booked in advance."
   - q: "Where should I stay for a weekend in Skikda?"
@@ -15,7 +15,7 @@ faq:
     a: "It is difficult. Collo is 1 hour 35 away by road and Cap Bougaroun 2 hours, one way. Plan at least three days."
 ---
 
-<p>For a <strong>weekend in Skikda</strong>, keep the plan simple: one day at the beach in Filfila, one day by car to Stora and the city centre. From Résidence Oasis, Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away on foot, the centre 25 minutes by car and Stora just under 30 minutes. Two nights are enough.</p>
+<p>For a <strong>weekend in Skikda</strong>, keep the plan simple: one day at the beach in Filfila, one day by car to Stora and the city centre. From Résidence Oasis, Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away on foot, the centre 25 minutes by car and Stora just under 30 minutes. Two nights are enough.</p>
 
 <p>In Algeria, the weekend is Friday and Saturday. This article gives a plan with the real distances, a version for days when you do not swim, and the arrival and departure times to respect.</p>
 
@@ -26,8 +26,8 @@ faq:
     <tr><th>When</th><th>What to do</th><th>Distance from the residence</th></tr>
   </thead>
   <tbody>
-    <tr><td>Thursday, after 14:00</td><td>Arrival, shopping, walk to the sea</td><td>700 m on foot</td></tr>
-    <tr><td>Friday morning</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m on foot</td></tr>
+    <tr><td>Thursday, after 14:00</td><td>Arrival, shopping, walk to the sea</td><td>600 m on foot</td></tr>
+    <tr><td>Friday morning</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m on foot</td></tr>
     <tr><td>Friday afternoon</td><td>Rusica Park or rest</td><td>600 m on foot, paid entry</td></tr>
     <tr><td>Saturday, before 12:00</td><td>Leave the apartment</td><td></td></tr>
     <tr><td>Saturday afternoon</td><td>Stora, then the centre of Skikda</td><td>22 km, then the centre, 20 km from Filfila</td></tr>
@@ -85,7 +85,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">What is there to do in Skikda over a weekend?</h3>
-<p class="p2">One day at <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), 700 m from the residence, and one day in Stora and then the centre of Skikda, by car.</p>
+<p class="p2">One day at <strong>Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), 600 m from the residence, and one day in Stora and then the centre of Skikda, by car.</p>
 
 <h3 class="p1">Do I need a car for a weekend in Skikda?</h3>
 <p class="p2">Not for the beach, which is <strong>ten minutes away on foot</strong>. For Stora, 22 km away, and the centre, 20 km away, you need a car or a taxi booked in advance.</p>

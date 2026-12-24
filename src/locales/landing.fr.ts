@@ -2,7 +2,7 @@ import type { landingEn } from "./landing.en";
 
 /**
  * Textes de la page d'accueil (français). Chaque fait vient des données du
- * propriétaire : 700 m et 10 minutes, 240 Mbps, l'acompte d'une nuit par CCP,
+ * propriétaire : 600 m et 10 minutes, 240 Mbps, l'acompte d'une nuit par CCP,
  * les 10 % dès 7 nuits, 20 km de Skikda et 90 km de Constantine. Les prix et
  * la note Google sont lus dans src/data au rendu, jamais écrits ici.
  */
@@ -12,7 +12,7 @@ export const landingFr: typeof landingEn = {
     lead: "Résidence Oasis : sept appartements meublés, du studio au F3 avec terrasse, à dix minutes à pied de la plage.",
     book: "Réserver sur WhatsApp",
     browse: "Voir les appartements",
-    beachValue: "700\u00a0m",
+    beachValue: "600\u00a0m",
     beachLabel: "de la plage",
     ratingLabel: "sur Google",
     fromLabel: "la nuit, hors saison",
@@ -81,7 +81,7 @@ export const landingFr: typeof landingEn = {
   },
   where: {
     title: "Filfila, entre Skikda et la mer",
-    lead: "Un quartier résidentiel calme, à 700\u00a0m de la plage et à 20\u00a0km du centre de Skikda.",
+    lead: "Un quartier résidentiel calme, à 600\u00a0m de la plage et à 20\u00a0km du centre de Skikda.",
     arrival: "Arrivée dès 14\u00a0h",
     departure: "Départ avant midi",
     address: "Adresse",

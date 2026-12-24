@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Coucher de soleil sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à Filfila, avec ses rangées de parasols"
 faq:
   - q: "Peut-on faire du paddle et du kayak à Filfila ?"
-    a: "Oui. Les plages de Filfila, à 700 m de la Résidence Oasis, ont souvent une eau calme tôt le matin, qui se prête au paddle comme au kayak, avec une température proche de 26 °C en août. La saison de baignade s'étend de juin à novembre. Restez près du bord : rejoindre Stora à la pagaie n'est pas une sortie de loisir."
+    a: "Oui. Les plages de Filfila, à 600 m de la Résidence Oasis, ont souvent une eau calme tôt le matin, qui se prête au paddle comme au kayak, avec une température proche de 26 °C en août. La saison de baignade s'étend de juin à novembre. Restez près du bord : rejoindre Stora à la pagaie n'est pas une sortie de loisir."
   - q: "Quelle différence entre le paddle et le kayak pour un débutant ?"
     a: "Le paddle se pratique debout sur une planche et sollicite surtout l'équilibre ; il convient à une sortie courte, souvent en solo. Le kayak se pratique assis, procure plus de stabilité dès les premiers coups de pagaie et permet de couvrir une plus grande distance sans fatigue excessive, y compris à deux sur un kayak biplace."
   - q: "Où louer du matériel de paddle ou de kayak à Filfila ?"
@@ -28,7 +28,7 @@ faq:
     a: "Oui, c'est une bonne façon de varier un séjour actif. Une session de paddle ou de kayak en matinée près de Filfila se combine bien avec une excursion en bateau l'après-midi au départ du port de Stora, à environ 30 minutes en voiture, pour découvrir les criques de la côte rocheuse inaccessibles autrement."
 ---
 
-<p>Oui, le <strong>paddle et le kayak</strong> se pratiquent facilement le long des plages de Filfila, à 700 m de la Résidence Oasis, dans une eau souvent calme tôt le matin, qui atteint environ 26 °C en août. La saison de baignade s'étend de juin à novembre, ce qui laisse une large fenêtre pour s'initier ou pratiquer plus régulièrement sur ce tronçon du littoral de la wilaya de Skikda.</p>
+<p>Oui, le <strong>paddle et le kayak</strong> se pratiquent facilement le long des plages de Filfila, à 600 m de la Résidence Oasis, dans une eau souvent calme tôt le matin, qui atteint environ 26 °C en août. La saison de baignade s'étend de juin à novembre, ce qui laisse une large fenêtre pour s'initier ou pratiquer plus régulièrement sur ce tronçon du littoral de la wilaya de Skikda.</p>
 
 <p>Pour un voyageur qui prépare un séjour actif à Filfila, le paddle et le kayak restent souvent une découverte de dernière minute plutôt qu'un motif de voyage en soi, à côté de la baignade classique. Cet article détaille ce que ces deux activités permettent concrètement sur la côte de Skikda, les différences pratiques entre elles, où et comment louer du matériel, les précautions à connaître en famille, et la meilleure façon de les combiner avec le reste d'un programme organisé autour de Filfila.</p>
 
@@ -118,7 +118,7 @@ faq:
 
 <h2>Où loger pour profiter du paddle et du kayak à Filfila</h2>
 
-<p>Pour enchaîner facilement une session de paddle ou de kayak matinale et une journée de plage classique, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 700 m de la mer, avec un accès rapide aux plages du secteur. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour 3 personnes au F3 avec terrasse privative pour 8 personnes, avec jusqu'à {{EXTRA_PERSON_MAX}} personnes supplémentaires possibles moyennant un supplément de {{EXTRA_PERSON_EUR}} €/nuit par personne.</p>
+<p>Pour enchaîner facilement une session de paddle ou de kayak matinale et une journée de plage classique, loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique. La Résidence Oasis se situe à 600 m de la mer, avec un accès rapide aux plages du secteur. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour 3 personnes au F3 avec terrasse privative pour 8 personnes, avec jusqu'à {{EXTRA_PERSON_MAX}} personnes supplémentaires possibles moyennant un supplément de {{EXTRA_PERSON_EUR}} €/nuit par personne.</p>
 
 {{PRICING_TABLE}}
 
@@ -135,7 +135,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on faire du paddle et du kayak à Filfila ?</h3>
-<p class="p2">Oui. Les plages de Filfila, à <strong>700 m de la Résidence Oasis</strong>, ont souvent une eau calme tôt le matin, qui se prête au paddle comme au kayak, avec une température proche de 26 °C en août. La saison de baignade s'étend de juin à novembre. Restez près du bord : rejoindre Stora à la pagaie n'est pas une sortie de loisir.</p>
+<p class="p2">Oui. Les plages de Filfila, à <strong>600 m de la Résidence Oasis</strong>, ont souvent une eau calme tôt le matin, qui se prête au paddle comme au kayak, avec une température proche de 26 °C en août. La saison de baignade s'étend de juin à novembre. Restez près du bord : rejoindre Stora à la pagaie n'est pas une sortie de loisir.</p>
 
 <h3 class="p1">Quelle différence entre le paddle et le kayak pour un débutant ?</h3>
 <p class="p2">Le <strong>paddle</strong> se pratique debout et sollicite surtout l'équilibre, pour une sortie courte. Le <strong>kayak</strong> se pratique assis, procure plus de stabilité et permet de couvrir une plus grande distance, y compris à deux sur un modèle biplace.</p>

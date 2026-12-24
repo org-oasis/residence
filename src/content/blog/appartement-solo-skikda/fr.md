@@ -1,6 +1,6 @@
 ---
 title: "Quel appartement pour un séjour en solo à Skikda ?"
-description: "Voyager seul à Skikda : le Studio Deluxe de 23 m² à Filfila, à 700 m de la mer. Équipement, prix selon la période, arrivée et réservation sans caution."
+description: "Voyager seul à Skikda : le Studio Deluxe de 23 m² à Filfila, à 600 m de la mer. Équipement, prix selon la période, arrivée et réservation sans caution."
 datePublished: "2026-09-13"
 dateModified: "2026-12-22"
 cluster: "équipements"
@@ -15,7 +15,7 @@ heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
 faq:
   - q: "Quel appartement choisir pour un séjour en solo à Skikda ?"
-    a: "Le Studio Deluxe de la Résidence Oasis : 23 m² au 1er étage, avec cuisine et salle de bain, à 700 m de la mer à Filfila. C'est le format le moins cher des sept."
+    a: "Le Studio Deluxe de la Résidence Oasis : 23 m² au 1er étage, avec cuisine et salle de bain, à 600 m de la mer à Filfila. C'est le format le moins cher des sept."
   - q: "Combien coûte une nuit en studio pour un voyageur seul ?"
     a: "Hors saison, d'octobre à mai, la nuit est à {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA. En juillet et en août, elle est à {{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA. Le prix est le même pour une, deux ou trois personnes. La remise est de 10 % à partir de 7 nuits."
   - q: "Quelqu'un peut-il me rejoindre pendant le séjour ?"
@@ -28,7 +28,7 @@ faq:
     a: "Contactez le propriétaire par WhatsApp, Telegram ou téléphone. Une nuit se paie à l'avance par virement CCP, et le solde se règle à l'arrivée, en dinars ou en euros. Aucune caution n'est demandée."
 ---
 
-<p>Pour un <strong>séjour en solo à Skikda</strong>, le Studio Deluxe de la Résidence Oasis est le format le plus petit et le moins cher des sept appartements. Il fait 23 m², se trouve au 1er étage et à 700 m de la mer, à Filfila. La nuit est à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA hors saison, d'octobre à mai.</p>
+<p>Pour un <strong>séjour en solo à Skikda</strong>, le Studio Deluxe de la Résidence Oasis est le format le plus petit et le moins cher des sept appartements. Il fait 23 m², se trouve au 1er étage et à 600 m de la mer, à Filfila. La nuit est à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA hors saison, d'octobre à mai.</p>
 
 <p>Le prix ne change pas avec le nombre de voyageurs : vous payez l'appartement, pas une place. Seul, mieux vaut donc choisir la bonne taille. Cet article dit ce que contient le studio, quand prendre plutôt un F2, et comment préparer une arrivée sans aide.</p>
 
@@ -95,7 +95,7 @@ faq:
 
 <h2>Que faire à pied depuis le studio</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est à 700 m, soit environ dix minutes de marche. Elle est longue de 7 km, ce qui laisse de quoi marcher en toute saison. Rusica Park est à 600 m et Marina d'Or à 1 km. La page des <a href="/fr/attractions">plages autour de la résidence</a> donne les autres distances.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est à 600 m, soit environ dix minutes de marche. Elle est longue de 7 km, ce qui laisse de quoi marcher en toute saison. Rusica Park est à 600 m et Marina d'Or à 1 km. La page des <a href="/fr/attractions">plages autour de la résidence</a> donne les autres distances.</p>
 
 <h2>Réserver le studio</h2>
 
@@ -108,7 +108,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Quel appartement choisir pour un séjour en solo à Skikda ?</h3>
-<p class="p2">Le <strong>Studio Deluxe</strong> de la Résidence Oasis : 23 m² au 1er étage, avec cuisine et salle de bain, à 700 m de la mer à Filfila. C'est le format le moins cher des sept.</p>
+<p class="p2">Le <strong>Studio Deluxe</strong> de la Résidence Oasis : 23 m² au 1er étage, avec cuisine et salle de bain, à 600 m de la mer à Filfila. C'est le format le moins cher des sept.</p>
 
 <h3 class="p1">Combien coûte une nuit en studio pour un voyageur seul ?</h3>
 <p class="p2">Hors saison, d'octobre à mai, la nuit est à <strong>{{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA</strong>. En juillet et en août, elle est à <strong>{{SUMMER_STUDIO_EUR}} € / {{SUMMER_STUDIO_DZD}} DA</strong>. Le prix est le même pour une, deux ou trois personnes. La remise est de 10 % à partir de 7 nuits.</p>

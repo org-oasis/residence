@@ -68,7 +68,7 @@ test("keeps prose that refers to a pricing table and places the table after the 
 });
 
 test("frames every table in a named scroller that the keyboard can reach", () => {
-  const table = "| Plage | Distance |\n| --- | --- |\n| Filfila | 700 m |";
+  const table = "| Plage | Distance |\n| --- | --- |\n| Filfila | 600 m |";
   const html = renderBlogBody(`${table}\n\nTexte\n\n${table}`, "fr");
   expect(html.match(/<table>/g)).toHaveLength(2);
   expect(html.match(/<div class="table-scroll" role="group" tabindex="0" aria-label="Tableau[^"]*"><table>/g)).toHaveLength(2);

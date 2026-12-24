@@ -117,7 +117,7 @@ faq:
 
 <h2>Où loger pour cuisiner facilement ses propres repas</h2>
 
-<p>Loger dans un appartement avec cuisine équipée plutôt qu'à l'hôtel simplifie nettement la gestion d'un régime sans gluten ou d'une allergie alimentaire pendant tout le séjour. <a href="/fr/apartments">Tous les hébergements de la résidence</a> disposent d'une cuisine complète (plaque, four, réfrigérateur, congélateur), à 700 m de la mer à Filfila, ce qui permet de combiner repas faits maison et sorties au restaurant selon les besoins du moment, sans dépendre uniquement de l'offre locale pour chaque repas.</p>
+<p>Loger dans un appartement avec cuisine équipée plutôt qu'à l'hôtel simplifie nettement la gestion d'un régime sans gluten ou d'une allergie alimentaire pendant tout le séjour. <a href="/fr/apartments">Tous les hébergements de la résidence</a> disposent d'une cuisine complète (plaque, four, réfrigérateur, congélateur), à 600 m de la mer à Filfila, ce qui permet de combiner repas faits maison et sorties au restaurant selon les besoins du moment, sans dépendre uniquement de l'offre locale pour chaque repas.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

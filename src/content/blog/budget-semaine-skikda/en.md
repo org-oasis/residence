@@ -12,7 +12,7 @@ faq:
   - q: "What budget should I plan for meals?"
     a: "No reliable amount can be given here. The kitchen of the apartment lets you prepare your meals. Fix the number of meals out in advance, then note the prices on the first day."
   - q: "Do I need a car for a week?"
-    a: "Not for the beach: it is 700 m away on foot. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose."
+    a: "Not for the beach: it is 600 m away on foot. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose."
   - q: "What is free in Filfila?"
     a: "The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) and parking in the street opposite the residence. The private beaches and the water park charge an entry fee."
 ---
@@ -53,7 +53,7 @@ faq:
 
 <h2>Travel</h2>
 
-<p>On foot, you have the public beach of Larbi Ben M'hidi (Jeanne d'Arc side) 700 m away, Rusica Park 600 m away and the Royal Tulip 1 km away. A week at the beach can therefore go by without a car. For day trips, count the kilometres from Filfila:</p>
+<p>On foot, you have the public beach of Larbi Ben M'hidi (Jeanne d'Arc side) 600 m away, Rusica Park 600 m away and the Royal Tulip 1 km away. A week at the beach can therefore go by without a car. For day trips, count the kilometres from Filfila:</p>
 
 <table>
   <thead>
@@ -73,7 +73,7 @@ faq:
 <h2>Outings</h2>
 
 <ul>
-  <li><strong>Free</strong>: the public beach, 700 m away. The page on the <a href="/en/attractions">beaches around the residence</a> shows which ones are public or private</li>
+  <li><strong>Free</strong>: the public beach, 600 m away. The page on the <a href="/en/attractions">beaches around the residence</a> shows which ones are public or private</li>
   <li><strong>Paid</strong>: entry to the private beaches and the water park of <a href="/en/blog/rusica-park-filfila">Rusica Park</a>. Ask for this year's rate</li>
   <li><strong>To check on the spot</strong>: renting a jet ski, a boat, a paddle board or a kayak on the beaches of Filfila. Ask about the price, the duration and the life jacket before you pay</li>
 </ul>
@@ -124,7 +124,7 @@ faq:
 <p class="p2">No reliable amount can be given here. The kitchen of the apartment lets you prepare your meals. <strong>Fix the number of meals out in advance</strong>, then note the prices on the first day.</p>
 
 <h3 class="p1">Do I need a car for a week?</h3>
-<p class="p2">Not for the beach: it is <strong>700 m away on foot</strong>. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose.</p>
+<p class="p2">Not for the beach: it is <strong>600 m away on foot</strong>. For Constantine, Annaba or Collo, compare the price of a rental with that of a taxi before you choose.</p>
 
 <h3 class="p1">What is free in Filfila?</h3>
 <p class="p2"><strong>The public beach of Larbi Ben M'hidi</strong> (Jeanne d'Arc side) and parking in the street opposite the residence. The private beaches and the water park charge an entry fee.</p>

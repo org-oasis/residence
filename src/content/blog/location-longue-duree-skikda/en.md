@@ -28,7 +28,7 @@ faq:
     a: "Yes, provided you check Wi-Fi stability before fixing the dates, especially outside the swimming season (June to November) when footfall drops and the connection is generally more stable. An F2 or F3 offers a separate space to set up a workstation without encroaching on the rest of the household's living space."
 ---
 
-<p>Renting an <strong>apartment in Skikda for an extended stay</strong> is entirely possible: the furnished studios, F2 and F3 units in Filfila aren't reserved for short weekends. A 10% discount applies automatically from 7 nights, whatever the format chosen, and booking is handled directly over WhatsApp, with no agency or standard lease. This article details the actual terms, the formats best suited to longer stays, and the logistics of a stay of several weeks 700 m from the sea.</p>
+<p>Renting an <strong>apartment in Skikda for an extended stay</strong> is entirely possible: the furnished studios, F2 and F3 units in Filfila aren't reserved for short weekends. A 10% discount applies automatically from 7 nights, whatever the format chosen, and booking is handled directly over WhatsApp, with no agency or standard lease. This article details the actual terms, the formats best suited to longer stays, and the logistics of a stay of several weeks 600 m from the sea.</p>
 
 <p>Whether it's a multi-week homecoming for the diaspora, an extended family summer stay, or a need for calm remote work near the sea, the same question comes up: is seasonal rental in Skikda suited to a long stay, and at what rate? This guide covers the discount rules, the most relevant formats by number of travelers, the payment method, and the practical points worth planning before blocking off several weeks of rental.</p>
 
@@ -101,7 +101,7 @@ faq:
 
 <h3>Pacing the weeks between beach and excursions</h3>
 
-<p>Over a stay of several weeks, alternating beach days and outings helps avoid boredom. The residence is 700 m from the sea, with quick access to the beaches of Filfila. To vary outings over time, the article <a href="/en/blog/excursion-une-journee-skikda">a day trip from Skikda</a> suggests several outing ideas to fit between beach days.</p>
+<p>Over a stay of several weeks, alternating beach days and outings helps avoid boredom. The residence is 600 m from the sea, with quick access to the beaches of Filfila. To vary outings over time, the article <a href="/en/blog/excursion-une-journee-skikda">a day trip from Skikda</a> suggests several outing ideas to fit between beach days.</p>
 
 <h2>Who chooses an extended stay in Skikda</h2>
 

@@ -122,7 +122,7 @@ faq:
 
 <h2>Where to stay to discover Skikda's pastry scene</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea and about 20 km from central Skikda, a convenient spot for reaching central Skikda's traditional pastry shops while enjoying the beach every day. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people, all with a full kitchen. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> lets you see the equipped kitchens.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea and about 20 km from central Skikda, a convenient spot for reaching central Skikda's traditional pastry shops while enjoying the beach every day. Seven apartments are available, from a 3-person studio to an F3 with terrace for up to 8 people, all with a full kitchen. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/gallery">residence photo gallery</a> lets you see the equipped kitchens.</p>
 
 <p>Booking is handled directly via WhatsApp, with a one-night deposit paid by CCP transfer, the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights. Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for a studio outside peak season; {{PRICING_TABLE}} details every format. The <a href="/en/contact">contact page and directions</a> lets you ask any question before booking.</p>
 

@@ -55,7 +55,7 @@ faq:
 
 <h3>Swimming</h3>
 
-<p>The sea stays warm enough for swimming until November. In 2023, lifeguard posts were open from 17 June to 30 September. In October and November, nobody is on duty: never alone, never in rough seas. Emergency: 14 or 1021. The public beach is 700 m away, and the others are on the page of <a href="/en/attractions">beaches and outings</a>.</p>
+<p>The sea stays warm enough for swimming until November. In 2023, lifeguard posts were open from 17 June to 30 September. In October and November, nobody is on duty: never alone, never in rough seas. Emergency: 14 or 1021. The public beach is 600 m away, and the others are on the page of <a href="/en/attractions">beaches and outings</a>.</p>
 
 <h3>The forest</h3>
 

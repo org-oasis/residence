@@ -16,7 +16,7 @@ faq:
   - q: "Quelle zone choisir pour aller à la plage à pied ?"
     a: "Filfila, dans le quartier Jeanne d'Arc : la plage publique Larbi Ben M'hidi, longue de 7 km, se rejoint à pied. Pour le centre de Skikda ou Stora, demandez la distance exacte selon l'adresse."
   - q: "À quelle distance de la plage se trouve la Résidence Oasis ?"
-    a: "À 700 m, soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau et ne promet pas de vue sur la mer."
+    a: "À 600 m, soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau et ne promet pas de vue sur la mer."
   - q: "Faut-il choisir un hôtel ou un appartement ?"
     a: "L'hôtel convient pour une plage privée et des services hôteliers. L'appartement convient pour cuisiner, laver son linge et loger jusqu'à 8 personnes ensemble. Comparez le prix total pour les mêmes dates."
   - q: "Quelle taille d'appartement choisir ?"
@@ -27,7 +27,7 @@ faq:
     a: "Le stationnement est gratuit dans la rue en face, sans gardien ni clôture. Il n'y a pas de réception : le propriétaire répond par téléphone, WhatsApp ou Telegram. Pour une arrivée le soir ou la nuit, convenez de l'heure avant le voyage."
 ---
 
-<p>Pour <strong>loger à Skikda près de la mer</strong>, regardez d'abord Filfila si vous voulez aller à la plage à pied. Deux hôtels y ont une plage privée, à entrée payante. La Résidence Oasis se trouve à 700 m de la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau.</p>
+<p>Pour <strong>loger à Skikda près de la mer</strong>, regardez d'abord Filfila si vous voulez aller à la plage à pied. Deux hôtels y ont une plage privée, à entrée payante. La Résidence Oasis se trouve à 600 m de la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau.</p>
 
 <p>Cet article compare Filfila, le centre de Skikda et Stora, puis l'hôtel et l'appartement. Il ne donne ni prix ni classement des autres établissements : leurs tarifs se demandent sur place ou par téléphone.</p>
 
@@ -65,7 +65,7 @@ faq:
   <li><strong>L'appartement convient</strong> si vous voulez cuisiner, laver votre linge et loger jusqu'à 8 personnes ensemble</li>
 </ul>
 
-<h2>La Résidence Oasis, à 700 m de la plage</h2>
+<h2>La Résidence Oasis, à 600 m de la plage</h2>
 
 <p>La résidence compte sept <a href="/fr/apartments">appartements</a> : un studio de 23 m², cinq F2 de 33 à 44 m² et un F3 de 132 m² avec terrasse privative. Chacun a une cuisine équipée, un lave-linge, une climatisation réversible et le Wi-Fi. Ils sont du 1er au 3e étage, sans ascenseur. La résidence n'a ni piscine ni restaurant, et ne promet pas de vue sur la mer.</p>
 
@@ -93,7 +93,7 @@ faq:
 <p class="p2"><strong>Filfila</strong>, dans le quartier Jeanne d'Arc : la plage publique Larbi Ben M'hidi, longue de 7 km, se rejoint à pied. Pour le centre de Skikda ou Stora, demandez la distance exacte selon l'adresse.</p>
 
 <h3 class="p1">À quelle distance de la plage se trouve la Résidence Oasis ?</h3>
-<p class="p2">À <strong>700 m</strong>, soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau et ne promet pas de vue sur la mer.</p>
+<p class="p2">À <strong>600 m</strong>, soit environ 10 minutes à pied. Elle n'est pas au bord de l'eau et ne promet pas de vue sur la mer.</p>
 
 <h3 class="p1">Faut-il choisir un hôtel ou un appartement ?</h3>
 <p class="p2"><strong>L'hôtel</strong> convient pour une plage privée et des services hôteliers. <strong>L'appartement</strong> convient pour cuisiner, laver son linge et loger jusqu'à 8 personnes ensemble. Comparez le prix total pour les mêmes dates.</p>

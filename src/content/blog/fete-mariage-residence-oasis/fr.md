@@ -28,7 +28,7 @@ faq:
     a: "Demander d'abord l'accord par téléphone, WhatsApp ou Telegram, avec la date, les horaires, le nombre d'invités, la musique et le traiteur. Après la réponse écrite, un acompte d'une nuit par virement CCP confirme la réservation, sans caution. Une réservation payée ne vaut pas accord."
 ---
 
-<p>Une <strong>fête de mariage à la Résidence Oasis</strong> n'est possible qu'avec l'accord préalable du propriétaire. Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés. La demande se fait par téléphone, WhatsApp ou Telegram, avant de payer l'acompte, le traiteur ou les invitations. Loger les proches d'un mariage célébré ailleurs suit au contraire la réservation habituelle, dans sept appartements à 700 m de la mer.</p>
+<p>Une <strong>fête de mariage à la Résidence Oasis</strong> n'est possible qu'avec l'accord préalable du propriétaire. Sans cet accord, les fêtes, les soirées et les rassemblements ne sont pas autorisés. La demande se fait par téléphone, WhatsApp ou Telegram, avant de payer l'acompte, le traiteur ou les invitations. Loger les proches d'un mariage célébré ailleurs suit au contraire la réservation habituelle, dans sept appartements à 600 m de la mer.</p>
 
 <p>Le mariage algérien se déroule traditionnellement sur plusieurs jours et rassemble souvent des proches venus de loin. Deux questions se posent alors, et mieux vaut les séparer : où tenir la réception, et où loger la famille. Cet article explique comment demander l'accord du propriétaire, ce qui reste valable même avec cet accord, quel appartement choisir, quel budget prévoir et quelle solution retenir si la réponse est non.</p>
 
@@ -64,7 +64,7 @@ faq:
 
 <h3>La proximité de la mer pour les photos du couple</h3>
 
-<p>Filfila se trouve à 700 m de la mer, ce qui permet d'intégrer facilement une séance photo en bord de plage dans le programme du mariage, avant ou après la cérémonie. Les mariés profitent ainsi d'un décor naturel difficile à obtenir depuis une salle de réception classique en centre-ville, généralement éloignée du littoral.</p>
+<p>Filfila se trouve à 600 m de la mer, ce qui permet d'intégrer facilement une séance photo en bord de plage dans le programme du mariage, avant ou après la cérémonie. Les mariés profitent ainsi d'un décor naturel difficile à obtenir depuis une salle de réception classique en centre-ville, généralement éloignée du littoral.</p>
 
 <h2>Quel appartement choisir selon la taille de la noce</h2>
 

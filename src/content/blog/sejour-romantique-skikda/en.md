@@ -15,7 +15,7 @@ heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Private jacuzzi in the F2 Suite at Résidence Oasis, ideal for a romantic getaway in Filfila"
 faq:
   - q: "Is Résidence Oasis good for a romantic getaway?"
-    a: "Yes. The residence is 700 m from the sea in Filfila and offers an F2 with private jacuzzi and Norwegian sauna, sized for 4 people but especially suited to a couple wanting an intimate space with wellness equipment included in the nightly rate."
+    a: "Yes. The residence is 600 m from the sea in Filfila and offers an F2 with private jacuzzi and Norwegian sauna, sized for 4 people but especially suited to a couple wanting an intimate space with wellness equipment included in the nightly rate."
   - q: "Which apartment should a couple choose at Résidence Oasis?"
     a: "The F2 with jacuzzi and sauna is the most romantic-oriented choice thanks to its private wellness equipment. A studio or a classic F2 also suit a couple who prioritise proximity to the sea and a more accessible rate, without a jacuzzi or sauna."
   - q: "Is the jacuzzi really private or shared with other apartments?"
@@ -23,18 +23,18 @@ faq:
   - q: "What is the nightly rate for an F2 with jacuzzi for a romantic stay?"
     a: "The base rate (rest of the year) starts from €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA per night for the F2 with jacuzzi and sauna. Rates then vary by season, with the full grid available when booking directly by WhatsApp."
   - q: "What romantic activities can a couple do around Filfila?"
-    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) 700 m from the residence, a boat trip from Stora harbour, a fresh fish dinner by the sea, and a sunset outing on the Filfila hills make up an easy programme, mostly reachable without a car for the nearby activities."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) 600 m from the residence, a boat trip from Stora harbour, a fresh fish dinner by the sea, and a sunset outing on the Filfila hills make up an easy programme, mostly reachable without a car for the nearby activities."
   - q: "Should a couple book far in advance for a romantic stay in peak season?"
     a: "Yes, since the F2 jacuzzi is a unique apartment in the residence, it books up earlier than the other formats in July-August. Reaching out by WhatsApp a few weeks ahead is recommended to secure the desired dates, especially for a specific weekend."
 ---
 
-<p><strong>Résidence Oasis</strong> suits a romantic getaway well: the F2 with private jacuzzi and Norwegian sauna, sized for 4 people, offers an intimate space 700 m from the sea in Filfila, with wellness equipment included in the nightly rate and no deposit required on arrival. The other formats, studio or classic F2, also suit a couple who prioritise proximity to the beach at a more accessible rate.</p>
+<p><strong>Résidence Oasis</strong> suits a romantic getaway well: the F2 with private jacuzzi and Norwegian sauna, sized for 4 people, offers an intimate space 600 m from the sea in Filfila, with wellness equipment included in the nightly rate and no deposit required on arrival. The other formats, studio or classic F2, also suit a couple who prioritise proximity to the beach at a more accessible rate.</p>
 
 <p>For a couple planning a weekend or a week away in Skikda, the question goes beyond the jacuzzi: it also covers apartment size, seasonal rates, nearby activities, and the mistakes to avoid so a stay meant to be restful doesn't turn into a race against the clock. This article covers the options available at Résidence Oasis for a couple's stay, how to choose between formats, and a romantic activity programme mostly doable without a car.</p>
 
 <h2>Why Filfila for a romantic getaway</h2>
 
-<p>Filfila, in the Jeanne d'Arc district of Skikda, combines direct sea access with a calmer atmosphere than the city centre. The proximity of the beach, 700 m from the residence, allows an evening outing to be improvised without organising a trip, which matters for a couple mainly looking to unwind without logistical constraints.</p>
+<p>Filfila, in the Jeanne d'Arc district of Skikda, combines direct sea access with a calmer atmosphere than the city centre. The proximity of the beach, 600 m from the residence, allows an evening outing to be improvised without organising a trip, which matters for a couple mainly looking to unwind without logistical constraints.</p>
 
 <h3>A more intimate seaside resort than the city centre</h3>
 
@@ -103,7 +103,7 @@ faq:
 
 <h3>The beach a few minutes' walk away</h3>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), 700 m from the residence, allows for a late-afternoon swim or an evening walk without organising a trip. The water stays around 26 °C in August, making it possible to enjoy the sea late in the day without feeling any chill.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side), 600 m from the residence, allows for a late-afternoon swim or an evening walk without organising a trip. The water stays around 26 °C in August, making it possible to enjoy the sea late in the day without feeling any chill.</p>
 
 <h3>A fresh fish dinner in Stora</h3>
 
@@ -131,12 +131,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Résidence Oasis suits a romantic getaway</strong> in Skikda well, mainly thanks to the F2 with private jacuzzi and Norwegian sauna, but also thanks to the general proximity of the sea and the calm of the Filfila district, whatever format is chosen. Between a beach 700 m away, a fresh fish dinner in Stora and a seaside sunset, the programme for a couple's stay comes together easily, mostly without a car. To view the available apartments, the <a href="/en/gallery">residence photo gallery</a> and the <a href="/en/apartments">available studios and F2/F3 units</a> give a full view of what's on offer, and the <a href="/en/contact">contact page and directions</a> allow the booking to be organised directly.</p>
+<p><strong>Résidence Oasis suits a romantic getaway</strong> in Skikda well, mainly thanks to the F2 with private jacuzzi and Norwegian sauna, but also thanks to the general proximity of the sea and the calm of the Filfila district, whatever format is chosen. Between a beach 600 m away, a fresh fish dinner in Stora and a seaside sunset, the programme for a couple's stay comes together easily, mostly without a car. To view the available apartments, the <a href="/en/gallery">residence photo gallery</a> and the <a href="/en/apartments">available studios and F2/F3 units</a> give a full view of what's on offer, and the <a href="/en/contact">contact page and directions</a> allow the booking to be organised directly.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is Résidence Oasis good for a romantic getaway?</h3>
-<p class="p2">Yes. The residence is <strong>700 m from the sea</strong> in Filfila and offers an <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> and Norwegian sauna, sized for 4 people, especially suited to a couple.</p>
+<p class="p2">Yes. The residence is <strong>600 m from the sea</strong> in Filfila and offers an <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> and Norwegian sauna, sized for 4 people, especially suited to a couple.</p>
 
 <h3 class="p1">Which apartment should a couple choose at Résidence Oasis?</h3>
 <p class="p2">The <strong>F2 with jacuzzi and sauna</strong> is the most romantic-oriented choice. A studio or a classic F2 also suit a couple who prioritise proximity to the sea at a more accessible rate.</p>
@@ -148,7 +148,7 @@ faq:
 <p class="p2">The base rate starts <strong>from €{{TIER_F2JACUZZI_EUR}} / {{TIER_F2JACUZZI_DZD}} DA</strong> per night. Rates then vary by season, with the full grid available when booking directly by WhatsApp.</p>
 
 <h3 class="p1">What romantic activities can a couple do around Filfila?</h3>
-<p class="p2"><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) 700 m away, a boat trip from <a href="/en/blog/plage-stora">Stora</a>, a fresh fish dinner, and a <a href="/en/blog/coucher-soleil-skikda">sunset</a> on the Filfila hills make up an easy programme, without a car except for Stora.</p>
+<p class="p2"><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) 600 m away, a boat trip from <a href="/en/blog/plage-stora">Stora</a>, a fresh fish dinner, and a <a href="/en/blog/coucher-soleil-skikda">sunset</a> on the Filfila hills make up an easy programme, without a car except for Stora.</p>
 
 <h3 class="p1">Should a couple book far in advance for a romantic stay in peak season?</h3>
 <p class="p2">Yes, since the <strong>F2 jacuzzi is unique</strong> in the residence, it books up earlier than the other formats in July-August. Reaching out via the <a href="/en/contact">contact page and directions</a> a few weeks ahead is recommended.</p>

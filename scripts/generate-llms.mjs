@@ -88,7 +88,7 @@ const { street, locality, postalCode, region, country } = contactInfo.address;
 
 const content = `# ${siteConfig.name}
 
-> ${siteConfig.name} — location d'appartements meublés à la nuit à Filfila, wilaya de Skikda, Algérie, à 700 m de la plage. ${allApartments.length} appartements : studio, F2, F2 avec jacuzzi et sauna, F3 avec terrasse privative. Rusica Park est à 600 m, Marina d'Or à 1 km.
+> ${siteConfig.name} — location d'appartements meublés à la nuit à Filfila, wilaya de Skikda, Algérie, à 600 m de la plage. ${allApartments.length} appartements : studio, F2, F2 avec jacuzzi et sauna, F3 avec terrasse privative. Rusica Park est à 600 m, Marina d'Or à 1 km.
 
 Site trilingue : [français](${SITE}/fr/) (par défaut), [anglais](${SITE}/en/), [arabe](${SITE}/ar/). Chaque page existe aussi en markdown : ajoutez .md à son URL.
 
@@ -98,7 +98,7 @@ Capacités disponibles : ${capacities.join(", ")} personnes par appartement (+ j
 
 - [Accueil](${SITE}/fr/) : présentation de la résidence, carte du site
 - [Liste des appartements](${SITE}/fr/apartments/) : ${allApartments.length} logements meublés — filtres par type, étage et prix
-- [Plages et attractions autour de Filfila](${SITE}/fr/attractions/) : la plage publique Jeanne d'Arc à 700 m à pied, 4 plages privées, 8 plages sauvages et 2 complexes avec hôtel et parc aquatique (Rusica Park ; Marina d'Or, hôtel Royal Tulip), avec leur distance depuis la résidence, à pied pour les plus proches et par la route pour les autres ; et ${SIGHTS.length} lieux à voir, dont le théâtre romain de Rusicade, le port de Stora, l'île Srigina et la zone humide de Guerbès-Sanhadja
+- [Plages et attractions autour de Filfila](${SITE}/fr/attractions/) : la plage publique Jeanne d'Arc à 600 m à pied, 4 plages privées, 8 plages sauvages et 2 complexes avec hôtel et parc aquatique (Rusica Park ; Marina d'Or, hôtel Royal Tulip), avec leur distance depuis la résidence, à pied pour les plus proches et par la route pour les autres ; et ${SIGHTS.length} lieux à voir, dont le théâtre romain de Rusicade, le port de Stora, l'île Srigina et la zone humide de Guerbès-Sanhadja
 - [Restaurants à Skikda, Stora et Filfila](${SITE}/fr/restaurants/) : ${RESTAURANTS.length} adresses relevées en décembre 2026, de Rusica Park (600 m à pied) au port de Stora (22 km), avec leur spécialité, et le téléphone quand l'établissement le publie
 - [Galerie photos](${SITE}/fr/gallery/) : images des appartements, de la terrasse, du jacuzzi et des plages proches
 - [Blog](${SITE}/fr/blog/) : guides pratiques sur Skikda, réservation, tarifs, règles de vie

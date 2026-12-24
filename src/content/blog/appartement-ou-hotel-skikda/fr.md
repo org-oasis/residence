@@ -42,7 +42,7 @@ faq:
     <tr><td>Réception</td><td>Oui : demandez à l'hôtel si elle est ouverte 24 h/24</td><td>Non, contact par téléphone, WhatsApp ou Telegram</td></tr>
     <tr><td>Repas</td><td>Restaurant, formule à vérifier</td><td>Pas de restaurant ni de petit-déjeuner, cuisine équipée</td></tr>
     <tr><td>Ménage pendant le séjour</td><td>À demander à l'hôtel</td><td>Non, ni changement de linge</td></tr>
-    <tr><td>Piscine</td><td>Selon l'hôtel</td><td>Non, la mer est à 700 m</td></tr>
+    <tr><td>Piscine</td><td>Selon l'hôtel</td><td>Non, la mer est à 600 m</td></tr>
     <tr><td>Espace</td><td>Une chambre, ou une suite</td><td>De 23 à 132 m², pour 3 à 8 personnes</td></tr>
     <tr><td>Caution</td><td>À demander à l'hôtel</td><td>Aucune</td></tr>
     <tr><td>Ascenseur</td><td>À demander à l'hôtel</td><td>Non, du 1er au 3e étage par l'escalier</td></tr>

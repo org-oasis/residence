@@ -25,10 +25,10 @@ faq:
   - q: "Faut-il des chaussures pour courir sur la plage ?"
     a: "C'est préférable. Elles protègent des coquillages, du verre et du bois et ménagent les chevilles. Pieds nus, mieux vaut se limiter à quelques minutes sur du sable propre."
   - q: "Y a-t-il une salle de sport à la Résidence Oasis ?"
-    a: "Non. La résidence propose des appartements équipés, sans salle de sport ni piscine. La plage, à 700 m, sert de terrain d'entraînement."
+    a: "Non. La résidence propose des appartements équipés, sans salle de sport ni piscine. La plage, à 600 m, sert de terrain d'entraînement."
 ---
 
-<p>Pour un <strong>footing à Skikda</strong>, le terrain le plus simple est la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila. Elle fait 7 km de long, elle est plate, publique et gratuite, et se trouve à 700 m de la Résidence Oasis. En juillet et août, il vaut mieux courir avant 9 h ou après 18 h, à cause de la chaleur.</p>
+<p>Pour un <strong>footing à Skikda</strong>, le terrain le plus simple est la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila. Elle fait 7 km de long, elle est plate, publique et gratuite, et se trouve à 600 m de la Résidence Oasis. En juillet et août, il vaut mieux courir avant 9 h ou après 18 h, à cause de la chaleur.</p>
 
 <p>Aucune piste balisée ni parcours mesuré n'a pu être confirmé à Filfila. Les coureurs s'organisent donc avec ce que le terrain offre : une très longue plage, une route de bord de mer et des chemins forestiers à aborder avec prudence. Voici comment utiliser chacun sans mauvaise surprise.</p>
 
@@ -140,4 +140,4 @@ faq:
 <p class="p2">C'est préférable. Elles protègent des <strong>coquillages, du verre et du bois</strong> et ménagent les chevilles. Pieds nus, mieux vaut se limiter à quelques minutes sur du sable propre.</p>
 
 <h3 class="p1">Y a-t-il une salle de sport à la Résidence Oasis ?</h3>
-<p class="p2">Non. La résidence propose des <strong>appartements équipés</strong>, sans salle de sport ni piscine. La plage, à 700 m, sert de terrain d'entraînement.</p>
+<p class="p2">Non. La résidence propose des <strong>appartements équipés</strong>, sans salle de sport ni piscine. La plage, à 600 m, sert de terrain d'entraînement.</p>

@@ -103,7 +103,7 @@ faq:
 
 <h2>La Résidence Oasis : un hébergement pensé pour la sécurité du séjour</h2>
 
-<p>La Résidence Oasis, à 700 m de la mer à Filfila, se trouve dans un quartier résidentiel calme, avec un stationnement gratuit dans la rue, en face du bâtiment. L'équipe reste joignable par WhatsApp pendant tout le séjour. Aucune caution n'est demandée à la réservation, et le règlement s'effectue simplement : acompte d'une nuit par virement pour confirmer les dates, solde à l'arrivée en dinars ou en euros.</p>
+<p>La Résidence Oasis, à 600 m de la mer à Filfila, se trouve dans un quartier résidentiel calme, avec un stationnement gratuit dans la rue, en face du bâtiment. L'équipe reste joignable par WhatsApp pendant tout le séjour. Aucune caution n'est demandée à la réservation, et le règlement s'effectue simplement : acompte d'une nuit par virement pour confirmer les dates, solde à l'arrivée en dinars ou en euros.</p>
 
 <p>Pour visualiser le cadre avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret des <a href="/fr/apartments">studios et F2/F3 disponibles</a>, adaptés aussi bien aux couples qu'aux familles en quête d'un séjour tranquille.</p>
 
@@ -119,7 +119,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda reste une destination sûre pour les vacances</strong>, à condition d'appliquer les précautions de bon sens valables pour tout séjour touristique : vigilance sur les plages, prudence sur la route, hébergement sécurisé et attention habituelle aux affaires personnelles. Filfila, avec son ambiance familiale et son quartier résidentiel à 700 m de la mer, offre un cadre particulièrement rassurant pour un premier séjour dans la région. Pour préparer sereinement son voyage, la <a href="/fr/contact">page contact et plan d'accès</a> permet d'échanger directement avec l'équipe avant la réservation, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des questions pratiques du séjour.</p>
+<p><strong>Skikda reste une destination sûre pour les vacances</strong>, à condition d'appliquer les précautions de bon sens valables pour tout séjour touristique : vigilance sur les plages, prudence sur la route, hébergement sécurisé et attention habituelle aux affaires personnelles. Filfila, avec son ambiance familiale et son quartier résidentiel à 600 m de la mer, offre un cadre particulièrement rassurant pour un premier séjour dans la région. Pour préparer sereinement son voyage, la <a href="/fr/contact">page contact et plan d'accès</a> permet d'échanger directement avec l'équipe avant la réservation, et <a href="/fr/blog">d'autres conseils sur le blog</a> couvrent le reste des questions pratiques du séjour.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -28,7 +28,7 @@ faq:
     a: "Du paddle ou du kayak tôt le matin, du snorkeling sur une plage autorisée ou une longue marche sur la plage. Les locations sont à vérifier sur place, surtout hors saison."
 ---
 
-<p>Le <strong>surf à Skikda</strong> est possible mais occasionnel : il faut du vent de nord ou de nord-ouest, surtout d'octobre à mars, et sa propre planche. Aucune école ni location n'a pu être confirmée dans la wilaya. En été, la mer est le plus souvent trop calme. La plage de Filfila, longue de 7 km, se trouve à 700 m de la Résidence Oasis.</p>
+<p>Le <strong>surf à Skikda</strong> est possible mais occasionnel : il faut du vent de nord ou de nord-ouest, surtout d'octobre à mars, et sa propre planche. Aucune école ni location n'a pu être confirmée dans la wilaya. En été, la mer est le plus souvent trop calme. La plage de Filfila, longue de 7 km, se trouve à 600 m de la Résidence Oasis.</p>
 
 <p>Pour qui connaît les vagues de l'Atlantique, mieux vaut une réponse honnête avant le départ. Voici pourquoi la Méditerranée fonctionne autrement, quand tenter sa chance, quels risques prendre au sérieux et quelles activités choisir quand la mer est plate.</p>
 

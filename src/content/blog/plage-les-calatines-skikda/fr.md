@@ -41,7 +41,7 @@ faq:
     <tr><th>Plage</th><th>Depuis Filfila</th><th>Baignade sur la liste de 2023</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m à pied</td><td>Autorisée entre les postes de secours</td></tr>
+    <tr><td>Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m à pied</td><td>Autorisée entre les postes de secours</td></tr>
     <tr><td>Les Calatines</td><td>Environ 31 km par la route</td><td>Interdite</td></tr>
     <tr><td>Grande Plage</td><td>Environ 33 km par la route</td><td>Autorisée</td></tr>
   </tbody>
@@ -83,7 +83,7 @@ faq:
 
 <h2>Où loger</h2>
 
-<p>La Résidence Oasis est à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila. Les <a href="/fr/apartments">studios, F2 et F3</a> conviennent à un couple comme à une famille. On réserve par WhatsApp, Telegram ou téléphone, avec un acompte d'une nuit par virement CCP et sans caution. Une remise de 10 % s'applique à partir de 7 nuits. La <a href="/fr/contact">page contact et plan d'accès</a> donne l'itinéraire.</p>
+<p>La Résidence Oasis est à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), à Filfila. Les <a href="/fr/apartments">studios, F2 et F3</a> conviennent à un couple comme à une famille. On réserve par WhatsApp, Telegram ou téléphone, avec un acompte d'une nuit par virement CCP et sans caution. Une remise de 10 % s'applique à partir de 7 nuits. La <a href="/fr/contact">page contact et plan d'accès</a> donne l'itinéraire.</p>
 
 <h2>Conclusion</h2>
 

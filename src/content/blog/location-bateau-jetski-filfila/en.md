@@ -115,7 +115,7 @@ faq:
 
 <h2>Where to stay to enjoy these activities daily</h2>
 
-<p>Staying directly in Filfila simplifies daily access to the beaches and to jet-ski and boat operators set up during peak season. Résidence Oasis is located 700 m from the sea, in the Jeanne d'Arc neighbourhood, allowing you to walk to the beach before negotiating a session on site. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a couple to an extended family.</p>
+<p>Staying directly in Filfila simplifies daily access to the beaches and to jet-ski and boat operators set up during peak season. Résidence Oasis is located 600 m from the sea, in the Jeanne d'Arc neighbourhood, allowing you to walk to the beach before negotiating a session on site. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a couple to an extended family.</p>
 
 <h3>Practical booking</h3>
 

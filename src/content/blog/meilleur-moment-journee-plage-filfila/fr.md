@@ -118,7 +118,7 @@ faq:
 
 <h2>Se loger à proximité pour profiter des meilleurs créneaux</h2>
 
-<p>Loger à distance de marche de la plage permet de profiter pleinement des créneaux matin et fin d'après-midi sans dépendre d'un trajet en voiture à chaque aller-retour. La Résidence Oasis se situe à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila, ce qui facilite une sortie matinale rapide ou un retour à la plage en fin de journée sans contrainte d'horaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent à tous les profils de séjour, du couple à la famille élargie.</p>
+<p>Loger à distance de marche de la plage permet de profiter pleinement des créneaux matin et fin d'après-midi sans dépendre d'un trajet en voiture à chaque aller-retour. La Résidence Oasis se situe à 600 m de la mer, dans le quartier Jeanne d'Arc à Filfila, ce qui facilite une sortie matinale rapide ou un retour à la plage en fin de journée sans contrainte d'horaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent à tous les profils de séjour, du couple à la famille élargie.</p>
 
 <p>Pour une pause à l'ombre pendant les heures les plus chaudes, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> permet de rentrer facilement entre deux sessions de plage sans perdre de temps, tandis que le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> offre une alternative détente en milieu de journée pour un couple.</p>
 

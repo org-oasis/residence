@@ -23,7 +23,7 @@ faq:
   - q: "Où acheter du pain frais ou des produits pour le petit-déjeuner près de Filfila ?"
     a: "Le quartier Jeanne d'Arc à Filfila regroupe des commerces de proximité suffisants pour les achats courants du matin (pain, laitages, fruits). Pour un choix plus large, le marché du centre-ville de Skikda, à environ 20 km, élargit les options, notamment en haute saison."
   - q: "Le F3 avec terrasse permet-il de prendre son petit-déjeuner en extérieur ?"
-    a: "Oui. Le F3 avec terrasse privative dispose d'un espace extérieur suffisant pour installer une table et prendre son petit-déjeuner au calme, sans vis-à-vis. C'est l'un des formats les plus demandés par les familles qui souhaitent démarrer la journée à l'extérieur avant de rejoindre la plage, à 700 m de la résidence."
+    a: "Oui. Le F3 avec terrasse privative dispose d'un espace extérieur suffisant pour installer une table et prendre son petit-déjeuner au calme, sans vis-à-vis. C'est l'un des formats les plus demandés par les familles qui souhaitent démarrer la journée à l'extérieur avant de rejoindre la plage, à 600 m de la résidence."
   - q: "Un séjour sans formule petit-déjeuner revient-il moins cher qu'un hôtel avec demi-pension ?"
     a: "Généralement oui, surtout pour un groupe ou une famille. Un hôtel facture souvent le petit-déjeuner par personne et par jour, alors que la cuisine équipée de l'appartement permet de préparer les repas pour tout le groupe sans coût supplémentaire au-delà des courses elles-mêmes. Une remise de 10 % s'applique en plus à partir de 7 nuits, ce qui accentue l'écart sur un séjour d'une semaine."
 ---
@@ -115,7 +115,7 @@ faq:
 
 <h2>Petit-déjeuner et rythme des journées à Filfila</h2>
 
-<p>La liberté du petit-déjeuner prend tout son sens une fois la journée type du séjour installée. La Résidence Oasis se trouve à <strong>700 m de la mer</strong>, ce qui permet de prendre son temps le matin puis de rejoindre la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied sans contrainte d'horaire de restaurant. Pendant la saison de baignade, de juin à novembre, avec une eau qui atteint environ 26 °C en août, beaucoup de voyageurs préfèrent un petit-déjeuner léger et rapide avant de profiter des heures les plus agréables en mer, puis un repas plus complet au retour, préparé dans la cuisine de l'appartement ou pris dans un restaurant local.</p>
+<p>La liberté du petit-déjeuner prend tout son sens une fois la journée type du séjour installée. La Résidence Oasis se trouve à <strong>600 m de la mer</strong>, ce qui permet de prendre son temps le matin puis de rejoindre la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à pied sans contrainte d'horaire de restaurant. Pendant la saison de baignade, de juin à novembre, avec une eau qui atteint environ 26 °C en août, beaucoup de voyageurs préfèrent un petit-déjeuner léger et rapide avant de profiter des heures les plus agréables en mer, puis un repas plus complet au retour, préparé dans la cuisine de l'appartement ou pris dans un restaurant local.</p>
 
 <h3>Un rythme qui s'adapte à chaque composition de groupe</h3>
 
@@ -152,7 +152,7 @@ faq:
 <p class="p2">Le quartier <strong>Jeanne d'Arc</strong> à Filfila regroupe des commerces de proximité suffisants pour les achats courants du matin. Pour un choix plus large, voir <a href="/fr/blog/marche-filfila-produits-frais">où acheter des produits frais à Filfila</a>, notamment au centre-ville de Skikda, à environ 20 km.</p>
 
 <h3 class="p1">Le F3 avec terrasse permet-il de prendre son petit-déjeuner en extérieur ?</h3>
-<p class="p2">Oui. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> dispose d'un espace extérieur suffisant pour installer une table et prendre son petit-déjeuner au calme, à 700 m de la plage.</p>
+<p class="p2">Oui. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> dispose d'un espace extérieur suffisant pour installer une table et prendre son petit-déjeuner au calme, à 600 m de la plage.</p>
 
 <h3 class="p1">Un séjour sans formule petit-déjeuner revient-il moins cher qu'un hôtel avec demi-pension ?</h3>
 <p class="p2">Généralement oui pour un groupe ou une famille, car la cuisine équipée permet de préparer les repas pour tout le monde sans coût supplémentaire par personne. Une <strong>remise de 10 %</strong> s'applique en plus à partir de 7 nuits.</p>

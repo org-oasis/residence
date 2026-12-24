@@ -135,7 +135,7 @@ faq:
 
 <h2>Où loger pour profiter du snorkeling à Filfila</h2>
 
-<p>Pour multiplier facilement les sessions de snorkeling sans dépendre d'un transport quotidien, loger à proximité immédiate de la mer change concrètement l'organisation du séjour. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc, ce qui permet de rejoindre les pointes rocheuses de la plage Larbi Ben M'hidi à pied, matériel PMT sous le bras, sans contrainte d'horaire.</p>
+<p>Pour multiplier facilement les sessions de snorkeling sans dépendre d'un transport quotidien, loger à proximité immédiate de la mer change concrètement l'organisation du séjour. La Résidence Oasis se situe à 600 m de la mer dans le quartier Jeanne d'Arc, ce qui permet de rejoindre les pointes rocheuses de la plage Larbi Ben M'hidi à pied, matériel PMT sous le bras, sans contrainte d'horaire.</p>
 
 <p>Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe : un studio pour une personne seule ou un couple, un F2 pour une petite famille, ou un F3 avec terrasse privative pour un groupe plus large qui souhaite partager le matériel de snorkeling et les sorties à la journée.</p>
 

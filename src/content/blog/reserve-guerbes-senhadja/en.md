@@ -104,7 +104,7 @@ faq:
 
 <h2>Where to stay to explore the east of the Skikda region</h2>
 
-<p>To combine a nature trip to Guerbès-Senhadja with a comfortable beach stay the rest of the time, staying in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc district, on the eastern side of Skikda, about half an hour by road from Guerbès. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to extended family stays.</p>
+<p>To combine a nature trip to Guerbès-Senhadja with a comfortable beach stay the rest of the time, staying in Filfila remains the most practical solution. Résidence Oasis sits 600 m from the sea, in the Jeanne d'Arc district, on the eastern side of Skikda, about half an hour by road from Guerbès. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to extended family stays.</p>
 
 {{PRICING_TABLE}}
 

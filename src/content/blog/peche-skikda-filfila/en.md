@@ -125,7 +125,7 @@ faq:
 
 <h2>Where to stay to fish easily from Filfila</h2>
 
-<p>Staying close to the shoreline greatly simplifies a spontaneous fishing trip at dawn. Résidence Oasis is located 700 m from the sea in the Jeanne d'Arc neighborhood of Filfila, allowing the rocky shoreline to be reached on foot before breakfast, while staying a reasonable distance from Stora port for a more organized trip. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, with free parking that makes trips to Stora easier.</p>
+<p>Staying close to the shoreline greatly simplifies a spontaneous fishing trip at dawn. Résidence Oasis is located 600 m from the sea in the Jeanne d'Arc neighborhood of Filfila, allowing the rocky shoreline to be reached on foot before breakfast, while staying a reasonable distance from Stora port for a more organized trip. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, with free parking that makes trips to Stora easier.</p>
 
 <h2>Conclusion</h2>
 

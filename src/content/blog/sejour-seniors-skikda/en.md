@@ -4,7 +4,7 @@ description: "Senior stay in Skikda: first-floor apartments, mild off-season cli
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Is Skikda suitable for a senior stay?"
-    a: "Yes, for a traveller who prefers a calm pace over a lively destination. Résidence Oasis sits 700 m from the sea in Filfila, offers 3 first-floor apartments out of its 7 units (none on the ground floor, access by the stairs), and the low season (October to May) brings a mild climate with far less crowding on beaches and in restaurants."
+    a: "Yes, for a traveller who prefers a calm pace over a lively destination. Résidence Oasis sits 600 m from the sea in Filfila, offers 3 first-floor apartments out of its 7 units (none on the ground floor, access by the stairs), and the low season (October to May) brings a mild climate with far less crowding on beaches and in restaurants."
   - q: "Which apartments at the residence are accessible without stairs?"
     a: "None. The lowest units, the Deluxe Studio, the Classic F2 and the F2 with private jacuzzi, are on the first floor, and there is no lift. Ask for the number of steps, the door width and the bathroom layout by phone or WhatsApp before booking. Anyone who cannot climb stairs should look for another place to stay."
   - q: "What is the best time of year for a senior trip to Skikda?"
@@ -17,7 +17,7 @@ faq:
     a: "No. Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance settled on arrival in dinars or euros, with no deposit required. A 10% discount applies from 7 nights onward, which simplifies a longer, more relaxed stay."
 ---
 
-<p><strong>Skikda</strong> suits a senior stay for travellers who favour calm over tourist buzz. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc quarter of Filfila, offers 3 first-floor apartments out of its 7 units (none on the ground floor, access by the stairs), and the low season from October to May combines a mild climate, more affordable rates and quieter beaches than in the middle of summer.</p>
+<p><strong>Skikda</strong> suits a senior stay for travellers who favour calm over tourist buzz. Résidence Oasis sits 600 m from the sea in the Jeanne d'Arc quarter of Filfila, offers 3 first-floor apartments out of its 7 units (none on the ground floor, access by the stairs), and the low season from October to May combines a mild climate, more affordable rates and quieter beaches than in the middle of summer.</p>
 
 <p>For a retired traveller, a senior couple or someone recovering from an illness, the question goes beyond the weather: it touches on the accommodation's accessibility, proximity to a pharmacy, how simple the booking process is, and the overall pace of the stay. This article details what makes Filfila well suited to this type of traveller, the practical criteria to check before booking, and the best period to enjoy the region without the pressure of the summer crowds.</p>
 
@@ -31,7 +31,7 @@ faq:
 
 <h3>The sea within walking distance, no daily long trip</h3>
 
-<p>The residence sits 700 m from the sea, which makes it possible to reach Larbi Ben M'hidi beach (Jeanne d'Arc side) on foot, at an unhurried pace, without depending on a car for the day's beach outing. This matters particularly for a senior traveller who prefers to limit repeated car trips during the stay.</p>
+<p>The residence sits 600 m from the sea, which makes it possible to reach Larbi Ben M'hidi beach (Jeanne d'Arc side) on foot, at an unhurried pace, without depending on a car for the day's beach outing. This matters particularly for a senior traveller who prefers to limit repeated car trips during the stay.</p>
 
 <h2>When to go: the low season rather than the height of summer</h2>
 
@@ -111,12 +111,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda</strong>, and Filfila in particular, suits a senior stay built around calm, easy access to the sea and a simplified booking process with no deposit or complicated paperwork. Résidence Oasis's 3 first-floor apartments, for those who can climb one floor of stairs, the immediate proximity of the beach at 700 m, and the option to choose the low season to avoid the summer crowds form a rare combination on this stretch of coast. To view the available units, <a href="/en/apartments">available studios and F2/F3 units</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> cover climate, transport and health during the stay.</p>
+<p><strong>Skikda</strong>, and Filfila in particular, suits a senior stay built around calm, easy access to the sea and a simplified booking process with no deposit or complicated paperwork. Résidence Oasis's 3 first-floor apartments, for those who can climb one floor of stairs, the immediate proximity of the beach at 600 m, and the option to choose the low season to avoid the summer crowds form a rare combination on this stretch of coast. To view the available units, <a href="/en/apartments">available studios and F2/F3 units</a> and the <a href="/en/gallery">residence photo gallery</a> give a full view of the offer, and <a href="/en/blog">more tips on the blog</a> cover climate, transport and health during the stay.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is Skikda suitable for a senior stay?</h3>
-<p class="p2">Yes, for a traveller who prefers a calm pace over a lively destination. <strong>Résidence Oasis</strong> sits 700 m from the sea in Filfila, offers 3 first-floor apartments out of its 7 units (none on the ground floor, access by the stairs), and the low season (October to May) brings a mild climate with far less crowding.</p>
+<p class="p2">Yes, for a traveller who prefers a calm pace over a lively destination. <strong>Résidence Oasis</strong> sits 600 m from the sea in Filfila, offers 3 first-floor apartments out of its 7 units (none on the ground floor, access by the stairs), and the low season (October to May) brings a mild climate with far less crowding.</p>
 
 <h3 class="p1">Which apartments at the residence are accessible without stairs?</h3>
 <p class="p2">None. The lowest units, the <strong>Deluxe Studio</strong>, the Classic F2 and the F2 with private jacuzzi, are on the first floor, and there is no lift. Anyone who cannot climb stairs should look for another place to stay. See <a href="/en/blog/appartement-rez-de-chaussee-skikda">the floor of each apartment in the residence</a> for full detail.</p>

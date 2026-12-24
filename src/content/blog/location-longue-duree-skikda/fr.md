@@ -28,7 +28,7 @@ faq:
     a: "Oui, à condition de vérifier la stabilité du Wi-Fi avant de fixer les dates, en particulier hors saison de baignade (juin à novembre) lorsque la fréquentation baisse et que la connexion est généralement plus stable. Un F2 ou un F3 offre un espace séparé pour installer un poste de travail sans empiéter sur l'espace de vie du reste du foyer."
 ---
 
-<p>Louer un <strong>appartement à Skikda pour un long séjour</strong> est tout à fait possible : les studios, F2 et F3 meublés de Filfila ne sont pas réservés aux courts week-ends. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, quel que soit le format retenu, et la réservation se traite en direct par WhatsApp, sans agence ni contrat de bail classique. Cet article détaille les conditions réelles, les formats adaptés et la logistique d'un séjour de plusieurs semaines à 700 m de la mer.</p>
+<p>Louer un <strong>appartement à Skikda pour un long séjour</strong> est tout à fait possible : les studios, F2 et F3 meublés de Filfila ne sont pas réservés aux courts week-ends. Une remise de 10 % s'applique automatiquement à partir de 7 nuits, quel que soit le format retenu, et la réservation se traite en direct par WhatsApp, sans agence ni contrat de bail classique. Cet article détaille les conditions réelles, les formats adaptés et la logistique d'un séjour de plusieurs semaines à 600 m de la mer.</p>
 
 <p>Qu'il s'agisse d'un retour au pays de plusieurs semaines pour la diaspora, d'un séjour familial estival prolongé ou d'un besoin de télétravail au calme près de la mer, la question revient souvent : la location saisonnière à Skikda est-elle adaptée à un séjour long, et à quel tarif ? Ce guide reprend les règles de remise, les formats les plus pertinents selon le nombre de voyageurs, le mode de paiement et les points pratiques à anticiper avant de bloquer plusieurs semaines de location.</p>
 
@@ -101,7 +101,7 @@ faq:
 
 <h3>Rythmer les semaines entre plage et excursions</h3>
 
-<p>Sur un séjour de plusieurs semaines, alterner journées de plage et sorties permet d'éviter la lassitude. La résidence se trouve à 700 m de la mer, avec un accès rapide aux plages de Filfila. Pour varier les sorties sur la durée, l'article <a href="/fr/blog/excursion-une-journee-skikda">excursion d'une journée depuis Skikda</a> propose plusieurs idées de sorties à intégrer entre deux journées de plage.</p>
+<p>Sur un séjour de plusieurs semaines, alterner journées de plage et sorties permet d'éviter la lassitude. La résidence se trouve à 600 m de la mer, avec un accès rapide aux plages de Filfila. Pour varier les sorties sur la durée, l'article <a href="/fr/blog/excursion-une-journee-skikda">excursion d'une journée depuis Skikda</a> propose plusieurs idées de sorties à intégrer entre deux journées de plage.</p>
 
 <h2>Qui choisit un long séjour à Skikda</h2>
 

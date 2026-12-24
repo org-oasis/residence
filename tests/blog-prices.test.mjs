@@ -97,7 +97,7 @@ describe("nobody sits at a reception desk around the clock", () => {
   });
 });
 
-describe("the residence is 700 m from the beach, not on it", () => {
+describe("the residence is 600 m from the beach, not on it", () => {
   const SEAFRONT = {
     fr: /(?:nos appartements|la résidence oasis|appartements? de la résidence)[^.|]{0,20} (?:en|de) (?:bord de mer|front de mer)/iu,
     en: /\bour (?:beachfront|seafront|seaside)|(?:Oasis Residence|Résidence Oasis)[^.|]{0,20} (?:beachfront|seafront)/iu,

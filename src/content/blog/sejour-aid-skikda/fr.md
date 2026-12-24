@@ -128,7 +128,7 @@ faq:
 
 <p>Pour un rassemblement familial autour de l'Aïd, la question du logement se pose différemment d'un séjour balnéaire classique : il faut souvent regrouper plusieurs foyers tout en gardant un minimum d'intimité pour chacun. <a href="/fr/blog/louer-plusieurs-appartements-groupe-skikda">Louer plusieurs appartements en groupe à Skikda</a> permet de répondre à ce besoin, avec des logements proches les uns des autres dans la même résidence.</p>
 
-<p>La Résidence Oasis, à Filfila, à 700 m de la mer, propose des <a href="/fr/apartments">studios et F2/F3 disponibles</a>, dont le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>, particulièrement adapté aux repas familiaux nombreux grâce à sa cuisine équipée et à son espace extérieur. Une remise de 10 % s'applique à partir de 7 nuits, ce qui convient bien à un séjour couvrant plusieurs jours de fête et de visites. Le stationnement gratuit en face de la résidence facilite par ailleurs les allées et venues des proches pendant les journées de visite.</p>
+<p>La Résidence Oasis, à Filfila, à 600 m de la mer, propose des <a href="/fr/apartments">studios et F2/F3 disponibles</a>, dont le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a>, particulièrement adapté aux repas familiaux nombreux grâce à sa cuisine équipée et à son espace extérieur. Une remise de 10 % s'applique à partir de 7 nuits, ce qui convient bien à un séjour couvrant plusieurs jours de fête et de visites. Le stationnement gratuit en face de la résidence facilite par ailleurs les allées et venues des proches pendant les journées de visite.</p>
 
 <h2>Conclusion</h2>
 

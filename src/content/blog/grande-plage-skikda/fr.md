@@ -27,7 +27,7 @@ faq:
   - q: "Peut-on aller à la Grande Plage sans voiture ?"
     a: "C'est difficile. Aucune ligne régulière vérifiée ne part de Filfila. Un taxi est possible si le prix et l'heure du retour sont fixés avant le départ."
   - q: "Vaut-il mieux loger à Filfila ou près de la Grande Plage ?"
-    a: "Filfila est plus pratique au quotidien : la mer est à 700 m à pied et les commerces du quartier sont proches. La Grande Plage se visite très bien en une journée. Voir les appartements disponibles."
+    a: "Filfila est plus pratique au quotidien : la mer est à 600 m à pied et les commerces du quartier sont proches. La Grande Plage se visite très bien en une journée. Voir les appartements disponibles."
 ---
 
 <p>La <strong>Grande Plage de Skikda</strong> se trouve à l'ouest de la ville, dans la commune d'Aïn Zouit, après Stora. Ce n'est pas une plage du centre-ville. Depuis Filfila, compter environ 33 km et 40 à 45 minutes de route sans circulation, dont une dernière partie en lacets au-dessus de la mer.</p>
@@ -95,7 +95,7 @@ faq:
   <tbody>
     <tr><td>Situation</td><td>Ouest de Skikda, après Stora</td><td>Quartier Jeanne d'Arc</td></tr>
     <tr><td>Longueur</td><td>environ 1,4 km</td><td>7 km de long</td></tr>
-    <tr><td>Accès depuis la résidence</td><td>33 km, 40 à 45 min en voiture</td><td>700 m, environ 10 min à pied</td></tr>
+    <tr><td>Accès depuis la résidence</td><td>33 km, 40 à 45 min en voiture</td><td>600 m, environ 10 min à pied</td></tr>
     <tr><td>Cadre</td><td>Anse au pied des montagnes</td><td>Longue plage ouverte, commerces du quartier</td></tr>
     <tr><td>Usage conseillé</td><td>Sortie d'une journée</td><td>Baignade de tous les jours, dans les zones balisées</td></tr>
   </tbody>
@@ -129,7 +129,7 @@ faq:
 
 <h2>Où loger pour voir les deux plages</h2>
 
-<p>Une base à Filfila évite de faire la route de montagne tous les jours. La Résidence Oasis se trouve à 700 m de la mer, avec un stationnement gratuit dans la rue en face. Les <a href="/fr/apartments">studios, F2 et F3</a> accueillent de 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, avec une nuit d'avance par virement CCP et le reste à l'arrivée, sans caution.</p>
+<p>Une base à Filfila évite de faire la route de montagne tous les jours. La Résidence Oasis se trouve à 600 m de la mer, avec un stationnement gratuit dans la rue en face. Les <a href="/fr/apartments">studios, F2 et F3</a> accueillent de 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>, avec une nuit d'avance par virement CCP et le reste à l'arrivée, sans caution.</p>
 
 <p>Les distances de toutes les plages sont sur la page <a href="/fr/attractions">plages et attractions</a>.</p>
 
@@ -154,4 +154,4 @@ faq:
 <p class="p2">C'est difficile. Aucune ligne régulière vérifiée ne part de Filfila. Un <strong>taxi</strong> est possible si le prix et l'heure du retour sont fixés avant le départ.</p>
 
 <h3 class="p1">Vaut-il mieux loger à Filfila ou près de la Grande Plage ?</h3>
-<p class="p2">Filfila est plus pratique au quotidien : la mer est à <strong>700 m à pied</strong> et les commerces du quartier sont proches. La Grande Plage se visite très bien en une journée. Voir les <a href="/fr/apartments">appartements disponibles</a>.</p>
+<p class="p2">Filfila est plus pratique au quotidien : la mer est à <strong>600 m à pied</strong> et les commerces du quartier sont proches. La Grande Plage se visite très bien en une journée. Voir les <a href="/fr/apartments">appartements disponibles</a>.</p>

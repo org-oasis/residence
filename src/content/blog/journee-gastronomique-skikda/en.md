@@ -75,7 +75,7 @@ faq:
 
 <h2>Where to stay to plan this day easily</h2>
 
-<p>Staying in Filfila, Jeanne d'Arc district, simplifies planning this day: the market in central Skikda is about 25 minutes' drive away, and Stora is just beyond it, about half an hour from Filfila. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> with equipped kitchens, useful for extending the day with produce brought back from the market. The <a href="/en/contact">contact page and directions</a> lets you organise your stay directly via WhatsApp.</p>
+<p>Staying in Filfila, Jeanne d'Arc district, simplifies planning this day: the market in central Skikda is about 25 minutes' drive away, and Stora is just beyond it, about half an hour from Filfila. Résidence Oasis, 600 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> with equipped kitchens, useful for extending the day with produce brought back from the market. The <a href="/en/contact">contact page and directions</a> lets you organise your stay directly via WhatsApp.</p>
 
 <h2>Adapting the day off-season</h2>
 

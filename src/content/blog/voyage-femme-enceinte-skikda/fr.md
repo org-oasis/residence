@@ -137,7 +137,7 @@ faq:
 
 <h2>Où loger pour un séjour confortable à Filfila</h2>
 
-<p>Pour un séjour serein pendant la grossesse, loger dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer, permet de profiter de la plage sans long trajet quotidien. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour un déplacement léger au F3 avec terrasse pour un séjour familial élargi.</p>
+<p>Pour un séjour serein pendant la grossesse, loger dans le quartier Jeanne d'Arc à Filfila, à 600 m de la mer, permet de profiter de la plage sans long trajet quotidien. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour un déplacement léger au F3 avec terrasse pour un séjour familial élargi.</p>
 
 {{PRICING_TABLE}}
 

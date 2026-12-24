@@ -73,7 +73,7 @@ faq:
     <tr><th>Question</th><th>Réponse</th></tr>
   </thead>
   <tbody>
-    <tr><td>Distance de la <a href="/fr/attractions">plage</a></td><td>700 m, environ 10 minutes à pied</td></tr>
+    <tr><td>Distance de la <a href="/fr/attractions">plage</a></td><td>600 m, environ 10 minutes à pied</td></tr>
     <tr><td>Étage</td><td>Du 1er au 3e, sans ascenseur</td></tr>
     <tr><td>Avance</td><td>Une nuit, par virement CCP</td></tr>
     <tr><td>Solde</td><td>À l'arrivée, en dinars ou en euros</td></tr>

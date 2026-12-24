@@ -42,7 +42,7 @@ faq:
 
 <h2>Getting to Filfila</h2>
 
-<p>The residence is in the Jeanne d'Arc district, 700 m from the sea. Skikda has no airport. Those of Constantine and Annaba are each about 100 km away. The times are measured by road, without traffic.</p>
+<p>The residence is in the Jeanne d'Arc district, 600 m from the sea. Skikda has no airport. Those of Constantine and Annaba are each about 100 km away. The times are measured by road, without traffic.</p>
 
 <table>
   <thead>
@@ -98,7 +98,7 @@ faq:
   <li>Note the useful numbers: civil protection 14, police 17, gendarmerie 1055</li>
 </ul>
 
-<p>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot. The page on the <a href="/en/attractions">beaches and outings around the residence</a> helps you prepare the first day.</p>
+<p>The public beach of Larbi Ben M'hidi (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot. The page on the <a href="/en/attractions">beaches and outings around the residence</a> helps you prepare the first day.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -1,6 +1,6 @@
 ---
 title: "Which Apartments in Skikda Suit a Family of 4?"
-description: "Family of 4 in Skikda: F2 of 33 to 44 m² or F3 of 132 m² in Filfila. Floor, equipment, beach at 700 m, rates by season and questions to ask."
+description: "Family of 4 in Skikda: F2 of 33 to 44 m² or F3 of 132 m² in Filfila. Floor, equipment, beach at 600 m, rates by season and questions to ask."
 heroAlt: "Golden sandy beach under a blue sky, on the Mediterranean"
 faq:
   - q: "Which format should a family of 4 choose in Skikda?"
@@ -8,7 +8,7 @@ faq:
   - q: "Is an F2 enough for four people for a week?"
     a: "Yes, by its capacity. The F2 apartments measure 33 to 44 m² and have an equipped kitchen and a washing machine. Ask for the number of beds and where they are before booking. The discount is 10% from 7 nights."
   - q: "How far are the apartments from the beach?"
-    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot. Allow more time with young children."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot. Allow more time with young children."
   - q: "Are the apartments suitable for young children?"
     a: "With an adult watching. They are on the 1st to 3rd floors, with no lift, and the staircase has a handrail. The F3 terrace has a wall of normal height: a young child is never left there alone."
   - q: "Is there a cot or a high chair?"
@@ -17,7 +17,7 @@ faq:
     a: "In July or August, seven nights cost €{{SUMMER_WEEK_F2_EUR}} / {{SUMMER_WEEK_F2_DZD}} DA in an F2 without jacuzzi and €{{SUMMER_WEEK_F3_EUR}} / {{SUMMER_WEEK_F3_DZD}} DA in the F3, with the 10% discount included. These amounts cover the accommodation only."
 ---
 
-<p>For a <strong>family of 4 in Skikda</strong>, an F2 has the right capacity: Résidence Oasis has five of them in Filfila, from 33 to 44 m², all meant for 4 people. The 132 m² F3, meant for 8, adds space and a private terrace. The beach is 700 m away, about 10 minutes on foot.</p>
+<p>For a <strong>family of 4 in Skikda</strong>, an F2 has the right capacity: Résidence Oasis has five of them in Filfila, from 33 to 44 m², all meant for 4 people. The 132 m² F3, meant for 8, adds space and a private terrace. The beach is 600 m away, about 10 minutes on foot.</p>
 
 <p>This article compares these two formats, then says what the family finds on site, what it has to bring and what to ask before booking.</p>
 
@@ -98,7 +98,7 @@ faq:
 <p class="p2"><strong>Yes, by its capacity.</strong> The F2 apartments measure 33 to 44 m² and have an equipped kitchen and a washing machine. Ask for the number of beds and where they are before booking. The discount is 10% from 7 nights.</p>
 
 <h3 class="p1">How far are the apartments from the beach?</h3>
-<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about 10 minutes on foot. Allow more time with young children.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>600 m</strong> away, about 10 minutes on foot. Allow more time with young children.</p>
 
 <h3 class="p1">Are the apartments suitable for young children?</h3>
 <p class="p2"><strong>With an adult watching.</strong> They are on the 1st to 3rd floors, with no lift, and the staircase has a handrail. The F3 terrace has a wall of normal height: a young child is never left there alone.</p>

@@ -78,7 +78,7 @@ faq:
 
 <h3>Leaving the older ones some autonomy</h3>
 
-<p>A successful stay with teenagers generally includes a few moments of guided autonomy: a couple of teens heading to the seafront while parents stay nearby, or free access to the beach a few hundred metres from the apartment. Accommodation close to the beaches, such as the Filfila residences 700 m from the sea, makes this kind of autonomy easier without systematically relying on a car trip.</p>
+<p>A successful stay with teenagers generally includes a few moments of guided autonomy: a couple of teens heading to the seafront while parents stay nearby, or free access to the beach a few hundred metres from the apartment. Accommodation close to the beaches, such as the Filfila residences 600 m from the sea, makes this kind of autonomy easier without systematically relying on a car trip.</p>
 
 <h2>Where to stay for a trip with teenagers</h2>
 

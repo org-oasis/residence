@@ -20,9 +20,9 @@ export const site = {
     { slug: "studio-deluxe-1", number: 1, names: { fr: "Studio", en: "Studio", ar: "استوديو" }, type: "Studio", tier: "studio", sizeM2: 23, beds: 2, floor: 1, guests: 3, features: ["TV"], airbnb: "https://example.test/1" },
   ],
   pages: [
-    page("/fr/attractions/", "Plages près de Filfila", "La plage Jeanne d'Arc à 700 m"),
+    page("/fr/attractions/", "Plages près de Filfila", "La plage Jeanne d'Arc à 600 m"),
     page("/fr/blog/ete/", "Un été à Skikda", "Que faire sur la plage"),
-    page("/en/attractions/", "Beaches near Filfila", "Jeanne d'Arc beach, 700 m away"),
+    page("/en/attractions/", "Beaches near Filfila", "Jeanne d'Arc beach, 600 m away"),
     page("/ar/attractions/", "شواطئ فلفلة", "شاطئ جان دارك"),
   ],
 };

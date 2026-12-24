@@ -83,7 +83,7 @@ faq:
 
 <h2>Staying in Filfila for this trip</h2>
 
-<p>Filfila works as a base for the whole coast, with the beach 700 m away on foot on the days without driving. Résidence Oasis has <a href="/en/apartments">studio, F2 and F3 apartments</a> for 3 to 8 people, from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>, with one night paid in advance by CCP transfer and the rest on arrival.</p>
+<p>Filfila works as a base for the whole coast, with the beach 600 m away on foot on the days without driving. Résidence Oasis has <a href="/en/apartments">studio, F2 and F3 apartments</a> for 3 to 8 people, from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>, with one night paid in advance by CCP transfer and the rest on arrival.</p>
 
 <h2 class="p3">FAQ</h2>
 

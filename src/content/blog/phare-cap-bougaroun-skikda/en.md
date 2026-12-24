@@ -87,7 +87,7 @@ faq:
 
 <h2>Staying in Filfila before and after the drive</h2>
 
-<p>After a day of bends, a beach 700 m away on foot is a real rest. Résidence Oasis rents <a href="/en/apartments">studio, F2 and F3 apartments</a> for 3 to 8 people, from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Everything is arranged by <a href="/en/contact">WhatsApp, Telegram or phone</a>, and a 10% discount applies from 7 nights.</p>
+<p>After a day of bends, a beach 600 m away on foot is a real rest. Résidence Oasis rents <a href="/en/apartments">studio, F2 and F3 apartments</a> for 3 to 8 people, from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Everything is arranged by <a href="/en/contact">WhatsApp, Telegram or phone</a>, and a 10% discount applies from 7 nights.</p>
 
 <h2 class="p3">FAQ</h2>
 

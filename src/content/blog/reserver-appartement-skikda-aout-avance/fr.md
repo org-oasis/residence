@@ -86,7 +86,7 @@ faq:
 
 <ul>
   <li>La mer est à environ 26 °C</li>
-  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est gratuite, à 700 m à pied. Les autres sont sur la page des <a href="/fr/attractions">plages</a></li>
+  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est gratuite, à 600 m à pied. Les autres sont sur la page des <a href="/fr/attractions">plages</a></li>
   <li>En 2023, les postes de secours étaient ouverts de 9 h à 19 h. Le soir, personne ne surveille</li>
   <li>En 2026, les forêts étaient fermées au public du 1er mai à la fin d'octobre à cause des incendies : pas de pique-nique ni de barbecue en forêt</li>
   <li>Tous les appartements ont la climatisation</li>

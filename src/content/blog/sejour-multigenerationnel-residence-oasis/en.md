@@ -91,7 +91,7 @@ faq:
 <p>Beyond the accommodation, a successful multi-generational stay also depends on the pace set for the days. Grandparents generally appreciate calm mornings and a nearby beach, while children need more active afternoon activities.</p>
 
 <ul>
-  <li>Morning at Filfila beach, 700 m from the residence, before the strongest heat</li>
+  <li>Morning at Filfila beach, 600 m from the residence, before the strongest heat</li>
   <li>Midday meal together on the F3 terrace, practical for gathering the whole group around one table</li>
   <li>A quieter afternoon for the elders, while part of the group heads out on an excursion to Stora or Collo</li>
   <li>Evenings on the terrace once the heat drops, usually the moment most appreciated across all generations</li>

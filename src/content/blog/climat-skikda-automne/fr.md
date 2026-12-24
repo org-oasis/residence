@@ -111,7 +111,7 @@ faq:
 
 <h2>Où loger pendant un séjour d'automne à Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, un emplacement pratique pour profiter de la plage en octobre comme d'une sortie patrimoniale en novembre. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> permettent d'adapter le format au profil du séjour, du couple curieux de patrimoine à la famille profitant d'une plage moins fréquentée.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, un emplacement pratique pour profiter de la plage en octobre comme d'une sortie patrimoniale en novembre. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> permettent d'adapter le format au profil du séjour, du couple curieux de patrimoine à la famille profitant d'une plage moins fréquentée.</p>
 
 <p>Pour les soirées déjà fraîches de novembre, le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> prend tout son sens après une journée d'excursion, offrant un moment de détente bienvenu alors que les longues soirées en terrasse deviennent moins évidentes.</p>
 

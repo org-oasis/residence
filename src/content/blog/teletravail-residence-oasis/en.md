@@ -1,6 +1,6 @@
 ---
 title: "Can you work remotely from Résidence Oasis?"
-description: "Remote work in Filfila: Wi-Fi included in all 7 units, a quiet studio 700 m from the sea, F3 with terrace for longer stays, direct booking."
+description: "Remote work in Filfila: Wi-Fi included in all 7 units, a quiet studio 600 m from the sea, F3 with terrace for longer stays, direct booking."
 datePublished: "2026-09-25"
 dateModified: "2026-09-25"
 cluster: "équipements"
@@ -15,7 +15,7 @@ heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio at Résidence Oasis in Filfila, with a bed, a bench seat and a coffee table"
 faq:
   - q: "Can you work remotely from Résidence Oasis?"
-    a: "Yes. All 7 apartments at the residence have Wi-Fi, air conditioning and a space to set up a laptop, 700 m from the sea in the Jeanne d'Arc neighborhood of Filfila. The studio suits a solo remote worker, the F2 a couple, and the F3 with terrace a family combining work and remote schooling over several weeks."
+    a: "Yes. All 7 apartments at the residence have Wi-Fi, air conditioning and a space to set up a laptop, 600 m from the sea in the Jeanne d'Arc neighborhood of Filfila. The studio suits a solo remote worker, the F2 a couple, and the F3 with terrace a family combining work and remote schooling over several weeks."
   - q: "Is Wi-Fi included in every unit?"
     a: "Yes, Wi-Fi is part of the amenities shared across every unit at the residence, alongside air conditioning, TV, fridge and washing machine. No extra fee is charged for the internet connection."
   - q: "Which format should a solo remote worker choose?"
@@ -28,13 +28,13 @@ faq:
     a: "Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer to confirm the dates, then the balance paid on arrival in dinars or euros, with no security deposit required."
 ---
 
-<p>Yes, working remotely from Résidence Oasis in Filfila is possible: all <strong>7 apartments</strong> at the residence have Wi-Fi, air conditioning and a space to set up a laptop, <strong>700 m from the sea</strong>. The studio suits a solo remote worker, the F2 a couple, the F3 with terrace a family combining remote work and vacation over several weeks.</p>
+<p>Yes, working remotely from Résidence Oasis in Filfila is possible: all <strong>7 apartments</strong> at the residence have Wi-Fi, air conditioning and a space to set up a laptop, <strong>600 m from the sea</strong>. The studio suits a solo remote worker, the F2 a couple, the F3 with terrace a family combining remote work and vacation over several weeks.</p>
 
 <p>More and more travelers look to extend a stay in Skikda by working a few hours a day from their apartment, before or after the beach. This article details what a remote-work stay in Filfila actually involves: connection quality, the apartment format best suited to your situation, how to organize a typical day, and the practical points to check before booking a multi-week stay.</p>
 
 <h2>Why Filfila suits remote work</h2>
 
-<p>Filfila, the Jeanne d'Arc neighborhood of Skikda province, combines a quiet setting outside the peak of summer with a location 700 m from the sea, making it easy to switch between a work session and a beach break. The site sits around 20 km from downtown Skikda, giving simple access to shops and services without the daily bustle of a city center.</p>
+<p>Filfila, the Jeanne d'Arc neighborhood of Skikda province, combines a quiet setting outside the peak of summer with a location 600 m from the sea, making it easy to switch between a work session and a beach break. The site sits around 20 km from downtown Skikda, giving simple access to shops and services without the daily bustle of a city center.</p>
 
 <h3>An internet connection included in every unit</h3>
 
@@ -62,7 +62,7 @@ faq:
 
 <h2>Organizing your days between work and a beach break</h2>
 
-<p>The sea, 700 m from the units, makes it possible to organize a typical day combining focused work in the morning and a break in the late afternoon, during the swimming season from June to November, with water reaching around 26°C in August. Many remote workers on extended stays schedule their focused work or calls early in the morning or late in the day, to enjoy the sea at the most pleasant hours.</p>
+<p>The sea, 600 m from the units, makes it possible to organize a typical day combining focused work in the morning and a break in the late afternoon, during the swimming season from June to November, with water reaching around 26°C in August. Many remote workers on extended stays schedule their focused work or calls early in the morning or late in the day, to enjoy the sea at the most pleasant hours.</p>
 
 <h3>A climate that stays workable year-round</h3>
 
@@ -100,12 +100,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Working remotely from Résidence Oasis in Filfila is entirely possible: Wi-Fi included across all 7 units, air conditioning, and a choice of formats from a studio for a solo traveler to an F3 with terrace for an extended family stay, all 700 m from the sea. The 10% discount from 7 nights makes a multi-week stay more affordable than a series of short bookings. The <a href="/en/gallery">residence photo gallery</a> lets you picture each format, and <a href="/en/blog">more tips on the blog</a> cover budget, amenities and local activities.</p>
+<p>Working remotely from Résidence Oasis in Filfila is entirely possible: Wi-Fi included across all 7 units, air conditioning, and a choice of formats from a studio for a solo traveler to an F3 with terrace for an extended family stay, all 600 m from the sea. The 10% discount from 7 nights makes a multi-week stay more affordable than a series of short bookings. The <a href="/en/gallery">residence photo gallery</a> lets you picture each format, and <a href="/en/blog">more tips on the blog</a> cover budget, amenities and local activities.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Can you work remotely from Résidence Oasis?</h3>
-<p class="p2">Yes. All <strong>7 apartments</strong> at the residence have Wi-Fi, air conditioning and a space to set up a laptop, <strong>700 m from the sea</strong> in the Jeanne d'Arc neighborhood of Filfila. The studio suits a solo worker, the F2 a couple, the F3 with terrace a family on an extended stay.</p>
+<p class="p2">Yes. All <strong>7 apartments</strong> at the residence have Wi-Fi, air conditioning and a space to set up a laptop, <strong>600 m from the sea</strong> in the Jeanne d'Arc neighborhood of Filfila. The studio suits a solo worker, the F2 a couple, the F3 with terrace a family on an extended stay.</p>
 
 <h3 class="p1">Is Wi-Fi included in every unit?</h3>
 <p class="p2">Yes, Wi-Fi is part of the <strong>shared amenities</strong> across every unit at the residence, alongside air conditioning, TV and washing machine. No extra fee is charged for the internet connection.</p>

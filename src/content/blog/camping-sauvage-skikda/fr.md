@@ -28,7 +28,7 @@ faq:
     a: "C'est une option à manier avec prudence pour de jeunes enfants, en raison de l'absence de sanitaires fiables, de l'exposition aux insectes et aux variations de température nocturne, et de l'incertitude sur la légalité du site choisi. Pour un séjour familial prévisible, un hébergement fixe avec salle de bain privée reste une solution plus sûre au quotidien."
 ---
 
-<p>Le <strong>camping sauvage</strong> n'est pas uniformément autorisé sur le littoral de Skikda : les règles dépendent du statut du terrain, qu'il s'agisse du domaine public maritime, du domaine forestier comme les hauteurs de Filfila, ou d'une parcelle privée. À 700 m de la mer, le secteur de Filfila concentre justement une partie des terrains sensibles, ce qui impose de se renseigner localement avant d'installer une tente plutôt que de se fier à l'apparence d'un accès libre.</p>
+<p>Le <strong>camping sauvage</strong> n'est pas uniformément autorisé sur le littoral de Skikda : les règles dépendent du statut du terrain, qu'il s'agisse du domaine public maritime, du domaine forestier comme les hauteurs de Filfila, ou d'une parcelle privée. À 600 m de la mer, le secteur de Filfila concentre justement une partie des terrains sensibles, ce qui impose de se renseigner localement avant d'installer une tente plutôt que de se fier à l'apparence d'un accès libre.</p>
 
 <p>Pour un voyageur francophone, un budget serré ou un amateur de bivouac qui prépare un séjour sur la côte algérienne, la question revient régulièrement : peut-on planter une tente librement près des plages de la wilaya de Skikda, ou vaut-il mieux éviter cette option ? Cet article détaille le statut réel des différents terrains du littoral, les risques concrets du camping non encadré, les quelques alternatives aménagées, et pourquoi un hébergement fixe reste souvent la solution la plus prévisible pour un séjour organisé à l'avance.</p>
 
@@ -127,7 +127,7 @@ faq:
 
 <h2>Pour un séjour prévisible à Filfila</h2>
 
-<p>Pour les voyageurs qui préfèrent éviter l'incertitude du camping sauvage tout en gardant un budget maîtrisé, un hébergement fixe à Filfila, à 700 m de la mer, permet de profiter des mêmes plages et de la même proximité avec les collines boisées, sans les aléas d'un terrain non vérifié. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur seul à la famille élargie.</p>
+<p>Pour les voyageurs qui préfèrent éviter l'incertitude du camping sauvage tout en gardant un budget maîtrisé, un hébergement fixe à Filfila, à 600 m de la mer, permet de profiter des mêmes plages et de la même proximité avec les collines boisées, sans les aléas d'un terrain non vérifié. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur seul à la famille élargie.</p>
 
 <h3>Réservation et modalités</h3>
 

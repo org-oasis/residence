@@ -1,6 +1,6 @@
 ---
 title: "How to plan a nature and digital-detox stay in Filfila?"
-description: "Nature stay in Filfila: a 7 km beach 700 m from the apartment, the Guerbes wetland, starry skies and forest walks outside the wildfire season."
+description: "Nature stay in Filfila: a 7 km beach 600 m from the apartment, the Guerbes wetland, starry skies and forest walks outside the wildfire season."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "excursions"
@@ -17,16 +17,16 @@ faq:
   - q: "What is a nature and digital-detox stay in Filfila?"
     a: "It is a stay built around the 7 km beach, the Guerbes-Senhadja wetland and the starry sky rather than outings in town. Days stay simple: walking, swimming, cooking, reading, with the phone left in the apartment."
   - q: "What nature activities can you do without a car in Filfila?"
-    a: "Walking and swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away on foot, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi."
+    a: "Walking and swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m away on foot, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi."
   - q: "Can you walk in the Filfila forest all year round?"
     a: "No. In 2026, access to forests was banned across the whole country from 1 May to the end of October because of wildfires. For 2027, check the rule before you leave. From November to April, a short walk suits a beginner with proper shoes."
   - q: "When is the best time for a digital-detox stay in Filfila?"
     a: "September and October for the sea without the crowds, November to April for the forest and the birds. July and August are the busiest and most expensive months. In October no rescue post is open: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021."
   - q: "Where should you stay for a quiet nature stay in Filfila?"
-    a: "In an apartment in the Jeanne d'Arc district, 700 m from the beach. The residence enforces quiet hours from 10 pm to 7 am. The studio is enough for one or two people, the F2 units and the F3 suit families."
+    a: "In an apartment in the Jeanne d'Arc district, 600 m from the beach. The residence enforces quiet hours from 10 pm to 7 am. The studio is enough for one or two people, the F2 units and the F3 suit families."
 ---
 
-<p>A <strong>nature and digital-detox stay in Filfila</strong> is built around Larbi Ben M'hidi beach, <strong>7 km</strong> long and a 700 m walk from the Jeanne d'Arc district, a trip to the Guerbes-Senhadja wetland, 30 minutes away by road, and evenings under the stars. The forest joins the programme from November to April.</p>
+<p>A <strong>nature and digital-detox stay in Filfila</strong> is built around Larbi Ben M'hidi beach, <strong>7 km</strong> long and a 600 m walk from the Jeanne d'Arc district, a trip to the Guerbes-Senhadja wetland, 30 minutes away by road, and evenings under the stars. The forest joins the programme from November to April.</p>
 
 <p>For anyone looking for a slower pace, the questions are practical: what to do without a car, when to come, which outings to choose and where to sleep in peace. This article answers them, with one rule many guides forget: access to forests is restricted during the wildfire season.</p>
 
@@ -39,7 +39,7 @@ faq:
     <tr><th>Place</th><th>Distance from Filfila</th><th>What to do there</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m on foot</td><td>Walking all year, swimming in summer near the rescue posts</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m on foot</td><td>Walking all year, swimming in summer near the rescue posts</td></tr>
     <tr><td>Oued Saboune recreational forest</td><td>15 km, very winding road</td><td>A break in the forest, outside the ban period</td></tr>
     <tr><td>Guerbes-Senhadja wetland</td><td>About 23 km, 30 min</td><td>Birdwatching</td></tr>
     <tr><td>Collo</td><td>85 km, 1 h 35</td><td>Wooded coast, fishing port</td></tr>
@@ -130,7 +130,7 @@ faq:
 <p class="p2">It is a stay built around the <strong>7 km beach</strong>, the Guerbes-Senhadja wetland and the starry sky rather than outings in town. Days stay simple: walking, swimming, cooking, reading, with the phone left in the apartment.</p>
 
 <h3 class="p1">What nature activities can you do without a car in Filfila?</h3>
-<p class="p2">Walking and swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), <strong>700 m away on foot</strong>, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi.</p>
+<p class="p2">Walking and swimming at Larbi Ben M'hidi beach (Jeanne d'Arc side), <strong>600 m away on foot</strong>, and watching the sky in the evening. Guerbes-Senhadja, Oued Saboune, Collo and Cap Bougaroun need a car or a taxi.</p>
 
 <h3 class="p1">Can you walk in the Filfila forest all year round?</h3>
 <p class="p2">No. In 2026, access to forests was banned across the whole country <strong>from 1 May to the end of October</strong> because of wildfires. For 2027, check the rule before you leave. From November to April, a short walk suits a beginner with proper shoes.</p>
@@ -139,4 +139,4 @@ faq:
 <p class="p2"><strong>September and October</strong> for the sea without the crowds, November to April for the forest and the birds. July and August are the busiest and most expensive months. In October no rescue post is open: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021.</p>
 
 <h3 class="p1">Where should you stay for a quiet nature stay in Filfila?</h3>
-<p class="p2">In an apartment in the Jeanne d'Arc district, 700 m from the beach. The residence enforces <strong>quiet hours from 10 pm to 7 am</strong>. The <a href="/en/apartments/studio-deluxe-1">studio</a> is enough for one or two people, the F2 units and the F3 suit families.</p>
+<p class="p2">In an apartment in the Jeanne d'Arc district, 600 m from the beach. The residence enforces <strong>quiet hours from 10 pm to 7 am</strong>. The <a href="/en/apartments/studio-deluxe-1">studio</a> is enough for one or two people, the F2 units and the F3 suit families.</p>

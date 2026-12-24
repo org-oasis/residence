@@ -107,7 +107,7 @@ faq:
 
 <h2>Où loger pour une sortie plongée réussie</h2>
 
-<p>Filfila, à 700 m de la mer, offre une position pratique pour préparer une sortie plongée ou snorkeling : les criques proches restent accessibles rapidement, et Stora, point de départ des excursions vers le cap Bougaroun, se rejoint en voiture en peu de temps. Consulter <a href="/fr/apartments">nos appartements à Filfila</a> permet de comparer les formats selon la taille du groupe, et la <a href="/fr/contact">page contact et plan d'accès</a> reste le canal le plus direct pour organiser son séjour autour de cette activité.</p>
+<p>Filfila, à 600 m de la mer, offre une position pratique pour préparer une sortie plongée ou snorkeling : les criques proches restent accessibles rapidement, et Stora, point de départ des excursions vers le cap Bougaroun, se rejoint en voiture en peu de temps. Consulter <a href="/fr/apartments">nos appartements à Filfila</a> permet de comparer les formats selon la taille du groupe, et la <a href="/fr/contact">page contact et plan d'accès</a> reste le canal le plus direct pour organiser son séjour autour de cette activité.</p>
 
 <h2>Erreurs fréquentes à éviter</h2>
 

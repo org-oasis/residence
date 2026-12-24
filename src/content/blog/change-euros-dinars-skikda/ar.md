@@ -84,7 +84,7 @@ faq:
 
 <h2>أين تقيم في فلفلة</h2>
 
-<p>تقع إقامة الواحة في حي جان دارك، على بعد 700 م من البحر. تتسع <a href="/ar/apartments">شققها السبع</a> من 3 إلى 8 أشخاص. يصف مقال <a href="/ar/blog/comment-reserver-appartement-skikda-a-distance">كيفية حجز شقة في سكيكدة عن بُعد</a> الخطوات.</p>
+<p>تقع إقامة الواحة في حي جان دارك، على بعد 600 م من البحر. تتسع <a href="/ar/apartments">شققها السبع</a> من 3 إلى 8 أشخاص. يصف مقال <a href="/ar/blog/comment-reserver-appartement-skikda-a-distance">كيفية حجز شقة في سكيكدة عن بُعد</a> الخطوات.</p>
 
 <h2>خاتمة</h2>
 

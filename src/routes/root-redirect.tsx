@@ -29,7 +29,7 @@ import { HOME_FAQ } from "./root-redirect-faq";
 const TITLE =
   "Résidence Oasis Skikda | Appartements meublés à Filfila";
 const DESCRIPTION =
-  "Résidence Oasis : 7 appartements meublés (studio, F2, F2 jacuzzi, F3 terrasse) à Filfila, Skikda, à 700 m de la plage. Wi-Fi fibre, climatisation, parking. Réservation par WhatsApp.";
+  "Résidence Oasis : 7 appartements meublés (studio, F2, F2 jacuzzi, F3 terrasse) à Filfila, Skikda, à 600 m de la plage. Wi-Fi fibre, climatisation, parking. Réservation par WhatsApp.";
 
 export const meta: MetaFunction = () => buildMeta({
   lang: DEFAULT_LANG,
@@ -76,8 +76,8 @@ export default function RootRedirect() {
           Résidence Oasis Skikda
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          Sept appartements meublés à Filfila, Skikda, à 700 m de la plage.
-          Furnished apartments, 700 m from the beach. شقق مفروشة على بعد 700 متر من الشاطئ.
+          Sept appartements meublés à Filfila, Skikda, à 600 m de la plage.
+          Furnished apartments, 600 m from the beach. شقق مفروشة على بعد 600 متر من الشاطئ.
         </p>
       </header>
 
@@ -162,7 +162,7 @@ export default function RootRedirect() {
             F2, F2 avec jacuzzi privatif, F3 avec terrasse) à Filfila, à 20 km
             de Skikda et 90 km de Constantine. Wi-Fi fibre 240 Mbps,
             climatisation réversible, cuisine équipée, parking de rue gratuit.
-            Plage Jeanne d'Arc à 700 m, Rusica Park à 600 m et Royal Tulip
+            Plage Jeanne d'Arc à 600 m, Rusica Park à 600 m et Royal Tulip
             à 1 km. Réservation directe par WhatsApp, acompte CCP d'une
             nuit, solde à l'arrivée en DA ou euros.
           </p>
@@ -174,7 +174,7 @@ export default function RootRedirect() {
             with private jacuzzi, F3 with terrace) in Filfila, 20 km from
             Skikda and 90 km from Constantine. 240 Mbps fibre Wi-Fi, reversible
             air conditioning, equipped kitchen, free street parking. Jeanne
-            d'Arc beach 700 m away, Rusica Park 600 m away and the Royal Tulip
+            d'Arc beach 600 m away, Rusica Park 600 m away and the Royal Tulip
             1 km away. Direct booking via WhatsApp, one-night CCP deposit,
             balance on arrival in DZD or EUR.
           </p>
@@ -185,7 +185,7 @@ export default function RootRedirect() {
             إقامة الواحة سبع شقق مفروشة (ستوديو، F2، F2 مع جاكوزي خاص، F3
             مع تراس) في فلفلة على بعد 20 كم من سكيكدة و90 كم من قسنطينة.
             واي فاي ألياف بصرية 240 ميغابت، مكيف للتبريد والتدفئة، مطبخ مجهز،
-            موقف سيارات مجاني في الشارع. شاطئ جان دارك على بعد 700 متر، وروسيكا بارك على بعد
+            موقف سيارات مجاني في الشارع. شاطئ جان دارك على بعد 600 متر، وروسيكا بارك على بعد
             600 متر، ورويال توليب على بعد 1 كم. الحجز المباشر عبر واتساب،
             عربون ليلة واحدة عبر CCP، والباقي عند الوصول.
           </p>

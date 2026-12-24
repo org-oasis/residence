@@ -90,7 +90,7 @@ faq:
 
 <h3>Été : la plage tous les jours</h3>
 
-<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) se trouve à 700 m de la résidence, soit environ dix minutes à pied. L'eau atteint environ 26 °C en août. C'est la période la plus animée, la plus chère et la plus demandée. Mieux vaut nager dans les zones balisées et surveillées. Pour une autre plage, vérifier d'abord la <a href="/fr/blog/restrictions-baignade-skikda">liste des plages autorisées</a>, qui change chaque été.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) se trouve à 600 m de la résidence, soit environ dix minutes à pied. L'eau atteint environ 26 °C en août. C'est la période la plus animée, la plus chère et la plus demandée. Mieux vaut nager dans les zones balisées et surveillées. Pour une autre plage, vérifier d'abord la <a href="/fr/blog/restrictions-baignade-skikda">liste des plages autorisées</a>, qui change chaque été.</p>
 
 <h2>Combien de temps à l'avance réserver</h2>
 

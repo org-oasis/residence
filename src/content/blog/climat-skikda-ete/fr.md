@@ -114,7 +114,7 @@ faq:
 
 <h2>Où loger pendant l'été à Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, un emplacement pratique pour multiplier les allers-retours à la plage sans dépendre d'un long trajet en voiture pendant les journées les plus chaudes. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents besoins, du couple au groupe élargi, avec une climatisation dans chaque logement pour les heures les plus chaudes de la journée.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, un emplacement pratique pour multiplier les allers-retours à la plage sans dépendre d'un long trajet en voiture pendant les journées les plus chaudes. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents besoins, du couple au groupe élargi, avec une climatisation dans chaque logement pour les heures les plus chaudes de la journée.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

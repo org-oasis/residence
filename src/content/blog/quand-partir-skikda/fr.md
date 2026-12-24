@@ -108,7 +108,7 @@ faq:
 
 <h2>Où loger selon la période choisie</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, ce qui en fait une base pratique quelle que soit la période retenue. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec une grille tarifaire qui varie sensiblement selon la saison choisie.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, ce qui en fait une base pratique quelle que soit la période retenue. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec une grille tarifaire qui varie sensiblement selon la saison choisie.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -126,7 +126,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>meilleure période pour partir à Skikda</strong> dépend avant tout des priorités du voyageur : chaleur maximale et ambiance estivale en juillet-août, meilleur compromis météo-tranquillité en juin et septembre, ou budget et authenticité en basse saison. Dans tous les cas, loger à Filfila, à 700 m de la mer, permet de profiter pleinement du séjour quelle que soit la période retenue. Pour visualiser le cadre de la résidence avant de choisir ses dates, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque saison et chaque activité plus en profondeur.</p>
+<p>La <strong>meilleure période pour partir à Skikda</strong> dépend avant tout des priorités du voyageur : chaleur maximale et ambiance estivale en juillet-août, meilleur compromis météo-tranquillité en juin et septembre, ou budget et authenticité en basse saison. Dans tous les cas, loger à Filfila, à 600 m de la mer, permet de profiter pleinement du séjour quelle que soit la période retenue. Pour visualiser le cadre de la résidence avant de choisir ses dates, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque saison et chaque activité plus en profondeur.</p>
 
 <h2 class="p3">FAQ</h2>
 

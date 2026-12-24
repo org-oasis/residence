@@ -1,7 +1,7 @@
 /**
  * Beaches around the residence, and how far each one is from its door. The
  * three a short walk away carry their walking distance: the owner's own
- * measure for Rusica Park (600 m) and Jeanne d'Arc (700 m), OpenStreetMap foot
+ * measure for Rusica Park and Jeanne d'Arc (600 m each), OpenStreetMap foot
  * routing for the Royal Tulip. Every other beach carries its road distance on
  * OpenStreetMap car routing (re-measured Dec 2026), rounded to 0.1 km under
  * 10 km and to the kilometre beyond. No position is published, only how far
@@ -69,7 +69,7 @@ export interface Beach {
 
 export const BEACHES: readonly Beach[] = [
   { id: "rusica-park", kind: "private", side: "west", km: 0.6, travel: "foot", road: "fee", extras: ["aquapark"], glyph: "parasol", photo: "/assets/COMMON/04.avif", guide: "rusica-park-filfila" },
-  { id: "jeanne-darc", kind: "public", side: "west", km: 0.7, travel: "foot", road: "paved", extras: [], glyph: "parasol", photo: "/assets/COMMON/05.avif", guide: "plage-larbi-ben-mhidi" },
+  { id: "jeanne-darc", kind: "public", side: "west", km: 0.6, travel: "foot", road: "paved", extras: [], glyph: "parasol", photo: "/assets/COMMON/05.avif", guide: "plage-larbi-ben-mhidi" },
   { id: "royal-tulip", kind: "private", side: "east", km: 1, travel: "foot", road: "fee", extras: [], glyph: "parasol", photo: "/assets/COMMON/03.avif" },
   { id: "belle-vue", kind: "private", side: "east", km: 2.6, travel: "road", road: "fee", extras: [], glyph: "parasol" },
   { id: "la-piscine", kind: "private", side: "west", km: 4.9, travel: "road", road: "fee", extras: ["pool"], glyph: "pool" },

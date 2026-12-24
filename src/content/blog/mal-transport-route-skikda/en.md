@@ -117,7 +117,7 @@ faq:
 
 <p>A flight that lands during the day leaves more room for a break. The article on <a href="/en/blog/quel-aeroport-pour-skikda">which airport to choose for Skikda</a> compares the two arrivals, and the one on the <a href="/en/blog/transfert-aeroport-filfila">airport transfer to Filfila</a> presents the ways to make the drive. With a driver, mention when booking that a passenger is sensitive and that a break is planned.</p>
 
-<p>At <strong>Résidence Oasis</strong>, check-in starts at 14:00. Share the arrival time by WhatsApp, Telegram or phone, and send word if a break delays the trip. The <a href="/en/apartments">available studios and F2/F3 units</a> are air-conditioned, and the beach is 700 m away for a short walk once rested.</p>
+<p>At <strong>Résidence Oasis</strong>, check-in starts at 14:00. Share the arrival time by WhatsApp, Telegram or phone, and send word if a break delays the trip. The <a href="/en/apartments">available studios and F2/F3 units</a> are air-conditioned, and the beach is 600 m away for a short walk once rested.</p>
 
 <h2>Conclusion</h2>
 

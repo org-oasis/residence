@@ -111,7 +111,7 @@ faq:
 
 <h2>Où loger pour bien manger pendant son séjour à Skikda</h2>
 
-<p>Loger à Filfila permet de combiner facilement les trois zones culinaires de la wilaya : repas de proximité au quotidien, sortie poisson frais à Stora à environ 30 minutes, et soirée en centre-ville à environ 20 km. La Résidence Oasis se situe à 700 m de la mer dans le quartier Jeanne d'Arc, avec des <a href="/fr/apartments">studios et F2/F3 disponibles</a> équipés d'une cuisine complète, idéal pour alterner restaurant et repas maison selon les jours.</p>
+<p>Loger à Filfila permet de combiner facilement les trois zones culinaires de la wilaya : repas de proximité au quotidien, sortie poisson frais à Stora à environ 30 minutes, et soirée en centre-ville à environ 20 km. La Résidence Oasis se situe à 600 m de la mer dans le quartier Jeanne d'Arc, avec des <a href="/fr/apartments">studios et F2/F3 disponibles</a> équipés d'une cuisine complète, idéal pour alterner restaurant et repas maison selon les jours.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

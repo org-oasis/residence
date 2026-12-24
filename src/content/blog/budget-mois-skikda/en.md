@@ -25,7 +25,7 @@ faq:
   - q: "Are water and electricity charged on top?"
     a: "No, water, electricity and Wi-Fi are included in the nightly price, and no security deposit is asked for. Only people above the capacity lead to a surcharge of €{{EXTRA_PERSON_EUR}} a night each."
   - q: "Do I need a car for a month in Filfila?"
-    a: "Not for the beach, a 700 m walk away. The centre of Skikda is about 20 km away and Stora 22 km: with several outings a week, compare a monthly rental price with the cost of taxis."
+    a: "Not for the beach, a 600 m walk away. The centre of Skikda is about 20 km away and Stora 22 km: with several outings a week, compare a monthly rental price with the cost of taxis."
 ---
 
 <p>A <strong>month in Skikda</strong> is budgeted around accommodation first: from €{{TIER_STUDIO_EUR}} a night for a studio at the base rate, with 10% off from 7 nights. Thirty nights therefore cost the price of 27. Water, electricity and Wi-Fi are included; meals and transport make the rest of the budget go up or down.</p>
@@ -91,7 +91,7 @@ faq:
     <tr><th>Trip from Filfila</th><th>Distance</th><th>Time without traffic</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>about 10 minutes on foot</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m</td><td>about 10 minutes on foot</td></tr>
     <tr><td>Centre of Skikda</td><td>about 20 km</td><td>25 minutes by car</td></tr>
     <tr><td>Stora</td><td>about 22 km</td><td>just under 30 minutes</td></tr>
     <tr><td>Annaba</td><td>85 km</td><td>1 h 25</td></tr>
@@ -137,4 +137,4 @@ faq:
 <p class="p2">No, <strong>water, electricity and Wi-Fi are included</strong> in the nightly price, and no security deposit is asked for. Only people above the capacity lead to a surcharge of €{{EXTRA_PERSON_EUR}} a night each.</p>
 
 <h3 class="p1">Do I need a car for a month in Filfila?</h3>
-<p class="p2">Not for the beach, a <strong>700 m walk away</strong>. The centre of Skikda is about 20 km away and Stora 22 km: with several outings a week, compare a monthly rental price with the cost of taxis.</p>
+<p class="p2">Not for the beach, a <strong>600 m walk away</strong>. The centre of Skikda is about 20 km away and Stora 22 km: with several outings a week, compare a monthly rental price with the cost of taxis.</p>

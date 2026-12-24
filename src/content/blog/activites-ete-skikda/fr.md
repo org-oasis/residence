@@ -1,6 +1,6 @@
 ---
 title: "Quelles activités faire à Skikda en été ? Guide 2026"
-description: "Que faire à Skikda en été : plage à 700 m, jet ski et paddle, Rusica Park, Stora et sorties en voiture. Surveillance, forêts fermées et prix de l'été."
+description: "Que faire à Skikda en été : plage à 600 m, jet ski et paddle, Rusica Park, Stora et sorties en voiture. Surveillance, forêts fermées et prix de l'été."
 datePublished: "2026-07-22"
 dateModified: "2026-12-22"
 cluster: "que faire"
@@ -28,7 +28,7 @@ faq:
     a: "Non, si l'accès est fermé. En 2026, les forêts étaient interdites au public du 1er mai à la fin d'octobre."
 ---
 
-<p>Les <strong>activités à Skikda en été</strong> tournent autour de la mer. À Filfila, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m de la Résidence Oasis. Sur les plages de Filfila, on loue des jet skis, des bateaux, des paddles et des kayaks. Rusica Park et son parc aquatique sont à 600 m à pied. En voiture, Stora est à 22 km et le centre de Skikda à 20 km.</p>
+<p>Les <strong>activités à Skikda en été</strong> tournent autour de la mer. À Filfila, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m de la Résidence Oasis. Sur les plages de Filfila, on loue des jet skis, des bateaux, des paddles et des kayaks. Rusica Park et son parc aquatique sont à 600 m à pied. En voiture, Stora est à 22 km et le centre de Skikda à 20 km.</p>
 
 <p>Cet article classe ces sorties, dit ce qui est payant, et donne les règles d'été à connaître : plages autorisées, heures de surveillance et forêts fermées.</p>
 
@@ -39,7 +39,7 @@ faq:
     <tr><th>Activité</th><th>Où</th><th>Prix</th></tr>
   </thead>
   <tbody>
-    <tr><td>Baignade, jeux de sable</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc), 700 m à pied</td><td>Gratuit</td></tr>
+    <tr><td>Baignade, jeux de sable</td><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc), 600 m à pied</td><td>Gratuit</td></tr>
     <tr><td>Parc aquatique</td><td>Rusica Park, 600 m à pied</td><td>Payant, à demander</td></tr>
     <tr><td>Plages privées</td><td>Rusica Park à 600 m, Royal Tulip à 1 km</td><td>Payant, à demander</td></tr>
     <tr><td>Jet ski, bateau, paddle, kayak</td><td>Plages de Filfila</td><td>Payant, à demander sur place</td></tr>

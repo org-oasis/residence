@@ -110,7 +110,7 @@ faq:
 
 <h2>Where to stay once the documents are in order</h2>
 
-<p>Once these documents are ready, all that's left is choosing accommodation. Résidence Oasis, 700 m from the sea in the Jeanne d'Arc district in Filfila, offers <a href="/en/apartments">our apartments in Filfila</a> from the studio up to the F3 with terrace. Booking is done directly via WhatsApp, with no intermediary and no deposit, which limits the number of documents needed at the time of confirmation. For any question before leaving, the <a href="/en/contact">contact page and directions</a> centralises exchanges via WhatsApp, Telegram or phone.</p>
+<p>Once these documents are ready, all that's left is choosing accommodation. Résidence Oasis, 600 m from the sea in the Jeanne d'Arc district in Filfila, offers <a href="/en/apartments">our apartments in Filfila</a> from the studio up to the F3 with terrace. Booking is done directly via WhatsApp, with no intermediary and no deposit, which limits the number of documents needed at the time of confirmation. For any question before leaving, the <a href="/en/contact">contact page and directions</a> centralises exchanges via WhatsApp, Telegram or phone.</p>
 
 <h2>Conclusion</h2>
 

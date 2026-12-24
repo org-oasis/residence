@@ -15,7 +15,7 @@ heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Jacuzzi privatif de la F2 Suite à la Résidence Oasis, idéal pour un séjour romantique à Filfila"
 faq:
   - q: "La Résidence Oasis convient-elle pour un séjour romantique ?"
-    a: "Oui. La résidence se situe à 700 m de la mer à Filfila et propose un F2 avec jacuzzi privatif et sauna norvégien, calibré pour 4 personnes mais particulièrement adapté à un couple qui souhaite un espace intime avec équipements bien-être inclus dans le tarif de la nuit."
+    a: "Oui. La résidence se situe à 600 m de la mer à Filfila et propose un F2 avec jacuzzi privatif et sauna norvégien, calibré pour 4 personnes mais particulièrement adapté à un couple qui souhaite un espace intime avec équipements bien-être inclus dans le tarif de la nuit."
   - q: "Quel appartement choisir pour un couple à la Résidence Oasis ?"
     a: "Le F2 avec jacuzzi et sauna reste le choix le plus orienté séjour romantique grâce à ses équipements bien-être privatifs. Un studio ou un F2 classique conviennent aussi très bien à un couple qui privilégie la proximité de la mer et un tarif plus accessible, sans jacuzzi ni sauna."
   - q: "Le jacuzzi est-il vraiment privatif ou partagé avec d'autres appartements ?"
@@ -23,18 +23,18 @@ faq:
   - q: "Quel est le tarif d'une nuit en F2 avec jacuzzi pour un séjour romantique ?"
     a: "Le tarif de base (reste de l'année) démarre à partir de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA la nuit pour le F2 avec jacuzzi et sauna. Les tarifs varient ensuite selon la saison, la grille complète étant consultable au moment de la réservation directe par WhatsApp."
   - q: "Quelles activités faire en couple autour de Filfila ?"
-    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m de la résidence, une excursion en bateau depuis le port de Stora, un dîner de poisson frais en bord de mer et une sortie coucher de soleil sur les hauteurs de Filfila composent un programme facile à organiser sans voiture pour la plupart des activités de proximité."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m de la résidence, une excursion en bateau depuis le port de Stora, un dîner de poisson frais en bord de mer et une sortie coucher de soleil sur les hauteurs de Filfila composent un programme facile à organiser sans voiture pour la plupart des activités de proximité."
   - q: "Faut-il réserver longtemps à l'avance pour un séjour romantique en haute saison ?"
     a: "Oui, la F2 jacuzzi étant un appartement unique dans la résidence, elle se réserve plus tôt que les autres formats en juillet-août. Un contact WhatsApp quelques semaines à l'avance reste recommandé pour sécuriser les dates souhaitées, notamment pour un week-end précis."
 ---
 
-<p>La <strong>Résidence Oasis</strong> convient bien à un séjour romantique : le F2 avec jacuzzi privatif et sauna norvégien, calibré pour 4 personnes, offre un espace intime à 700 m de la mer à Filfila, avec des équipements bien-être inclus dans le tarif de la nuit et aucune caution demandée à l'arrivée. Les autres formats, studio ou F2 classique, conviennent aussi à un couple qui privilégie la proximité de la plage à un tarif plus accessible.</p>
+<p>La <strong>Résidence Oasis</strong> convient bien à un séjour romantique : le F2 avec jacuzzi privatif et sauna norvégien, calibré pour 4 personnes, offre un espace intime à 600 m de la mer à Filfila, avec des équipements bien-être inclus dans le tarif de la nuit et aucune caution demandée à l'arrivée. Les autres formats, studio ou F2 classique, conviennent aussi à un couple qui privilégie la proximité de la plage à un tarif plus accessible.</p>
 
 <p>Pour un couple qui prépare un week-end ou une semaine en amoureux à Skikda, la question ne se limite pas au jacuzzi : elle porte aussi sur la taille de l'appartement, les tarifs selon la saison, les activités possibles à proximité et les erreurs à éviter pour ne pas transformer un séjour censé être reposant en course contre la montre. Cet article détaille les options disponibles à la Résidence Oasis pour un séjour en couple, la manière de choisir entre les formats, et un programme d'activités romantiques réalisable sans voiture pour l'essentiel.</p>
 
 <h2>Pourquoi Filfila pour un séjour romantique</h2>
 
-<p>Filfila, quartier Jeanne d'Arc à Skikda, combine un accès direct à la mer et une ambiance plus calme que le centre-ville. La proximité de la plage, à 700 m de la résidence, permet d'improviser une sortie en fin de journée sans organiser de trajet, ce qui compte pour un couple qui cherche avant tout à souffler sans contraintes logistiques.</p>
+<p>Filfila, quartier Jeanne d'Arc à Skikda, combine un accès direct à la mer et une ambiance plus calme que le centre-ville. La proximité de la plage, à 600 m de la résidence, permet d'improviser une sortie en fin de journée sans organiser de trajet, ce qui compte pour un couple qui cherche avant tout à souffler sans contraintes logistiques.</p>
 
 <h3>Une station balnéaire plus intime que le centre-ville</h3>
 
@@ -103,7 +103,7 @@ faq:
 
 <h3>La plage à quelques minutes à pied</h3>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), à 700 m de la résidence, permet une baignade en fin de journée ou une marche en soirée sans organiser de trajet. L'eau reste autour de 26 °C en août, ce qui permet de profiter de la mer tard dans la journée sans sensation de fraîcheur.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), à 600 m de la résidence, permet une baignade en fin de journée ou une marche en soirée sans organiser de trajet. L'eau reste autour de 26 °C en août, ce qui permet de profiter de la mer tard dans la journée sans sensation de fraîcheur.</p>
 
 <h3>Un dîner de poisson frais à Stora</h3>
 
@@ -131,12 +131,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>Résidence Oasis convient bien à un séjour romantique</strong> à Skikda, principalement grâce au F2 avec jacuzzi privatif et sauna norvégien, mais aussi grâce à la proximité générale de la mer et au calme du quartier de Filfila, quel que soit le format choisi. Entre plage à 700 m, dîner de poisson frais à Stora et coucher de soleil en bord de mer, le programme d'un séjour en couple se construit facilement sans voiture pour l'essentiel. Pour visualiser les appartements disponibles, la <a href="/fr/gallery">galerie photos de la résidence</a> et les <a href="/fr/apartments">studios et F2/F3 disponibles</a> donnent une vue complète de l'offre, et la <a href="/fr/contact">page contact et plan d'accès</a> permet d'organiser la réservation directement.</p>
+<p>La <strong>Résidence Oasis convient bien à un séjour romantique</strong> à Skikda, principalement grâce au F2 avec jacuzzi privatif et sauna norvégien, mais aussi grâce à la proximité générale de la mer et au calme du quartier de Filfila, quel que soit le format choisi. Entre plage à 600 m, dîner de poisson frais à Stora et coucher de soleil en bord de mer, le programme d'un séjour en couple se construit facilement sans voiture pour l'essentiel. Pour visualiser les appartements disponibles, la <a href="/fr/gallery">galerie photos de la résidence</a> et les <a href="/fr/apartments">studios et F2/F3 disponibles</a> donnent une vue complète de l'offre, et la <a href="/fr/contact">page contact et plan d'accès</a> permet d'organiser la réservation directement.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">La Résidence Oasis convient-elle pour un séjour romantique ?</h3>
-<p class="p2">Oui. La résidence se situe à <strong>700 m de la mer</strong> à Filfila et propose un <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> et sauna norvégien, calibré pour 4 personnes, particulièrement adapté à un couple.</p>
+<p class="p2">Oui. La résidence se situe à <strong>600 m de la mer</strong> à Filfila et propose un <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> et sauna norvégien, calibré pour 4 personnes, particulièrement adapté à un couple.</p>
 
 <h3 class="p1">Quel appartement choisir pour un couple à la Résidence Oasis ?</h3>
 <p class="p2">Le <strong>F2 avec jacuzzi et sauna</strong> reste le choix le plus orienté séjour romantique. Un studio ou un F2 classique conviennent aussi très bien à un couple qui privilégie la proximité de la mer à un tarif plus accessible.</p>
@@ -148,7 +148,7 @@ faq:
 <p class="p2">Le tarif de base démarre <strong>à partir de {{TIER_F2JACUZZI_EUR}} € / {{TIER_F2JACUZZI_DZD}} DA</strong> la nuit. Les tarifs varient ensuite selon la saison, la grille complète étant consultable lors de la réservation directe par WhatsApp.</p>
 
 <h3 class="p1">Quelles activités faire en couple autour de Filfila ?</h3>
-<p class="p2">La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) à 700 m, une excursion en bateau depuis <a href="/fr/blog/plage-stora">Stora</a>, un dîner de poisson frais et un <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil</a> sur les hauteurs de Filfila composent un programme facile à organiser, sans voiture sauf pour Stora.</p>
+<p class="p2">La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) à 600 m, une excursion en bateau depuis <a href="/fr/blog/plage-stora">Stora</a>, un dîner de poisson frais et un <a href="/fr/blog/coucher-soleil-skikda">coucher de soleil</a> sur les hauteurs de Filfila composent un programme facile à organiser, sans voiture sauf pour Stora.</p>
 
 <h3 class="p1">Faut-il réserver longtemps à l'avance pour un séjour romantique en haute saison ?</h3>
 <p class="p2">Oui, la <strong>F2 jacuzzi étant unique</strong> dans la résidence, elle se réserve plus tôt que les autres formats en juillet-août. Un contact via la <a href="/fr/contact">page contact et plan d'accès</a> quelques semaines à l'avance reste recommandé.</p>

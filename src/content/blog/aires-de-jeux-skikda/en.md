@@ -12,7 +12,7 @@ faq:
   - q: "What can be done to keep children busy on a day without beach or water park?"
     a: "A comfortable living space in the rented apartment, with games or craft activities brought by the family, allows for a calmer day without frustration. An outing to central Skikda for a change of scenery is another option when the weather is not favourable."
   - q: "Are playgrounds or children's spaces accessible on foot from Filfila?"
-    a: "The beach is accessible on foot from most Filfila residences, about 700 m from the sea. Marina d'Or Water Park is also in the area. For other, more distant outings, a car or taxi makes travel with young children easier."
+    a: "The beach is accessible on foot from most Filfila residences, about 600 m from the sea. Marina d'Or Water Park is also in the area. For other, more distant outings, a car or taxi makes travel with young children easier."
   - q: "Which age best suits the play spaces available in Skikda?"
     a: "Gently sloping beaches and the water park's shallow pools suit children from age 2-3 with close supervision. The water park's bigger slides and ball games on a wide beach become more interesting from age 5-6."
 ---
@@ -76,7 +76,7 @@ faq:
     <tr><td>Fixed structures</td><td>Slides, climbing structures</td><td>None, replaced by sand and water</td></tr>
     <tr><td>Available shade</td><td>Variable depending on layout</td><td>To organise yourself (parasol)</td></tr>
     <tr><td>Water activity</td><td>None</td><td>Supervised swimming in shallow zones</td></tr>
-    <tr><td>Access from Filfila</td><td>Rare in the area</td><td>On foot, about 700 m from the residence</td></tr>
+    <tr><td>Access from Filfila</td><td>Rare in the area</td><td>On foot, about 600 m from the residence</td></tr>
     <tr><td>Cost</td><td>Generally free</td><td>Free, aside from personal equipment</td></tr>
   </tbody>
 </table>
@@ -109,7 +109,7 @@ faq:
 
 <h2>Where to stay for easy access to play spaces</h2>
 
-<p>The location of the accommodation directly affects how easily families can reach places to play with children. Filfila, 700 m from the sea, allows the beach to be reached on foot from the residence and sits in the same area as Marina d'Or Water Park, significantly reducing daily trips with young children and their gear. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers enough space for a family with several children, with a practical terrace to extend outdoor play after the beach, without relying solely on public spaces.</p>
+<p>The location of the accommodation directly affects how easily families can reach places to play with children. Filfila, 600 m from the sea, allows the beach to be reached on foot from the residence and sits in the same area as Marina d'Or Water Park, significantly reducing daily trips with young children and their gear. The <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers enough space for a family with several children, with a practical terrace to extend outdoor play after the beach, without relying solely on public spaces.</p>
 
 <h2>Conclusion</h2>
 
@@ -130,7 +130,7 @@ faq:
 <p class="p2">A <strong>comfortable living space</strong> in the rented apartment, with games or craft activities brought by the family, allows for a calmer day. An outing to central Skikda is another option.</p>
 
 <h3 class="p1">Are playgrounds or children's spaces accessible on foot from Filfila?</h3>
-<p class="p2">The beach is accessible on foot from most Filfila residences, about <strong>700 m from the sea</strong>. Marina d'Or Water Park is also in the area.</p>
+<p class="p2">The beach is accessible on foot from most Filfila residences, about <strong>600 m from the sea</strong>. Marina d'Or Water Park is also in the area.</p>
 
 <h3 class="p1">Which age best suits the play spaces available in Skikda?</h3>
 <p class="p2">Gently sloping beaches and the water park's <strong>shallow pools</strong> suit children from age 2-3 with close supervision. Bigger slides and ball games become more interesting from age 5-6.</p>

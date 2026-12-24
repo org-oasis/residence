@@ -1,6 +1,6 @@
 ---
 title: "Quels appartements à Skikda pour une famille de 4 ?"
-description: "Famille de 4 à Skikda : F2 de 33 à 44 m² ou F3 de 132 m² à Filfila. Étage, équipements, plage à 700 m, tarifs par saison et questions à poser."
+description: "Famille de 4 à Skikda : F2 de 33 à 44 m² ou F3 de 132 m² à Filfila. Étage, équipements, plage à 600 m, tarifs par saison et questions à poser."
 datePublished: "2026-05-12"
 dateModified: "2026-12-22"
 cluster: "famille"
@@ -19,7 +19,7 @@ faq:
   - q: "Un F2 suffit-il pour quatre personnes pendant une semaine ?"
     a: "Oui, par sa capacité. Les F2 ont de 33 à 44 m², une cuisine équipée et un lave-linge. Demandez le nombre de lits et leur répartition avant de réserver. La remise est de 10 % à partir de 7 nuits."
   - q: "Quelle est la distance entre les appartements et la plage ?"
-    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants."
+    a: "La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants."
   - q: "Les appartements conviennent-ils à de jeunes enfants ?"
     a: "Avec la surveillance d'un adulte. Ils sont du 1er au 3e étage, sans ascenseur, et l'escalier a une rampe. La terrasse du F3 a un mur de hauteur normale : un jeune enfant n'y reste jamais seul."
   - q: "Y a-t-il un lit bébé ou une chaise haute ?"
@@ -28,7 +28,7 @@ faq:
     a: "En juillet ou en août, sept nuits coûtent {{SUMMER_WEEK_F2_EUR}} € / {{SUMMER_WEEK_F2_DZD}} DA dans un F2 sans jacuzzi et {{SUMMER_WEEK_F3_EUR}} € / {{SUMMER_WEEK_F3_DZD}} DA dans le F3, remise de 10 % comprise. Ces montants couvrent le logement seul."
 ---
 
-<p>Pour une <strong>famille de 4 personnes à Skikda</strong>, un F2 convient par sa capacité : la Résidence Oasis en a cinq à Filfila, de 33 à 44 m², tous prévus pour 4 personnes. Le F3 de 132 m², prévu pour 8, ajoute de la place et une terrasse privative. La plage est à 700 m, environ 10 minutes à pied.</p>
+<p>Pour une <strong>famille de 4 personnes à Skikda</strong>, un F2 convient par sa capacité : la Résidence Oasis en a cinq à Filfila, de 33 à 44 m², tous prévus pour 4 personnes. Le F3 de 132 m², prévu pour 8, ajoute de la place et une terrasse privative. La plage est à 600 m, environ 10 minutes à pied.</p>
 
 <p>Cet article compare ces deux formats, puis dit ce que la famille trouve sur place, ce qu'elle doit apporter et ce qu'il faut demander avant de réserver.</p>
 
@@ -109,7 +109,7 @@ faq:
 <p class="p2"><strong>Oui, par sa capacité.</strong> Les F2 ont de 33 à 44 m², une cuisine équipée et un lave-linge. Demandez le nombre de lits et leur répartition avant de réserver. La remise est de 10 % à partir de 7 nuits.</p>
 
 <h3 class="p1">Quelle est la distance entre les appartements et la plage ?</h3>
-<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants.</p>
+<p class="p2">La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>600 m</strong>, soit environ 10 minutes à pied. Comptez plus de temps avec de jeunes enfants.</p>
 
 <h3 class="p1">Les appartements conviennent-ils à de jeunes enfants ?</h3>
 <p class="p2"><strong>Avec la surveillance d'un adulte.</strong> Ils sont du 1er au 3e étage, sans ascenseur, et l'escalier a une rampe. La terrasse du F3 a un mur de hauteur normale : un jeune enfant n'y reste jamais seul.</p>

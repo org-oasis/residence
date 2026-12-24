@@ -23,7 +23,7 @@ faq:
   - q: "Que faire pour occuper des enfants un jour sans plage ni parc aquatique ?"
     a: "Un espace de vie confortable dans l'appartement loué, avec jeux ou activités manuelles apportés par la famille, permet de passer une journée plus calme sans frustration. Une sortie vers le centre de Skikda pour changer de décor reste une autre option en cas de météo peu favorable."
   - q: "Les aires de jeux ou espaces enfants sont-ils accessibles à pied depuis Filfila ?"
-    a: "La plage est accessible à pied depuis la plupart des résidences de Filfila, à environ 700 m de la mer. Le Marina d'Or Water Park se trouve également dans le secteur. Pour d'autres sorties plus éloignées, un véhicule ou un taxi simplifie le trajet avec de jeunes enfants."
+    a: "La plage est accessible à pied depuis la plupart des résidences de Filfila, à environ 600 m de la mer. Le Marina d'Or Water Park se trouve également dans le secteur. Pour d'autres sorties plus éloignées, un véhicule ou un taxi simplifie le trajet avec de jeunes enfants."
   - q: "Quel âge convient le mieux aux espaces de jeux disponibles à Skikda ?"
     a: "Les plages à pente douce et les bassins peu profonds du parc aquatique conviennent dès 2-3 ans avec surveillance rapprochée. Les toboggans plus grands du parc aquatique et les jeux de ballon sur une plage large deviennent plus intéressants à partir de 5-6 ans."
 ---
@@ -87,7 +87,7 @@ faq:
     <tr><td>Structures fixes</td><td>Toboggans, structures de grimpe</td><td>Aucune, remplacées par le sable et l'eau</td></tr>
     <tr><td>Ombre disponible</td><td>Variable selon l'aménagement</td><td>À organiser soi-même (parasol)</td></tr>
     <tr><td>Activité aquatique</td><td>Absente</td><td>Baignade encadrée dans les zones peu profondes</td></tr>
-    <tr><td>Accès depuis Filfila</td><td>Rare dans le secteur</td><td>À pied, environ 700 m depuis la résidence</td></tr>
+    <tr><td>Accès depuis Filfila</td><td>Rare dans le secteur</td><td>À pied, environ 600 m depuis la résidence</td></tr>
     <tr><td>Coût</td><td>Généralement gratuit</td><td>Gratuit, hors équipement personnel</td></tr>
   </tbody>
 </table>
@@ -120,7 +120,7 @@ faq:
 
 <h2>Où loger pour un accès facile aux espaces de jeux</h2>
 
-<p>L'emplacement du logement influence directement la facilité d'accès aux espaces où jouer avec les enfants. Filfila, à 700 m de la mer, permet de rejoindre la plage à pied depuis la résidence et se situe dans le même secteur que le Marina d'Or Water Park, ce qui réduit sensiblement les trajets quotidiens avec de jeunes enfants et leur matériel. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre un espace suffisant pour une famille avec plusieurs enfants, avec une terrasse pratique pour prolonger les jeux en extérieur après la plage, sans dépendre uniquement des espaces publics.</p>
+<p>L'emplacement du logement influence directement la facilité d'accès aux espaces où jouer avec les enfants. Filfila, à 600 m de la mer, permet de rejoindre la plage à pied depuis la résidence et se situe dans le même secteur que le Marina d'Or Water Park, ce qui réduit sensiblement les trajets quotidiens avec de jeunes enfants et leur matériel. Le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre un espace suffisant pour une famille avec plusieurs enfants, avec une terrasse pratique pour prolonger les jeux en extérieur après la plage, sans dépendre uniquement des espaces publics.</p>
 
 <h2>Conclusion</h2>
 
@@ -141,7 +141,7 @@ faq:
 <p class="p2">Un <strong>espace de vie confortable</strong> dans l'appartement loué, avec jeux ou activités manuelles apportés par la famille, permet de passer une journée plus calme. Une sortie vers le centre de Skikda reste une autre option.</p>
 
 <h3 class="p1">Les aires de jeux ou espaces enfants sont-ils accessibles à pied depuis Filfila ?</h3>
-<p class="p2">La plage est accessible à pied depuis la plupart des résidences de Filfila, à environ <strong>700 m de la mer</strong>. Le Marina d'Or Water Park se trouve également dans le secteur.</p>
+<p class="p2">La plage est accessible à pied depuis la plupart des résidences de Filfila, à environ <strong>600 m de la mer</strong>. Le Marina d'Or Water Park se trouve également dans le secteur.</p>
 
 <h3 class="p1">Quel âge convient le mieux aux espaces de jeux disponibles à Skikda ?</h3>
 <p class="p2">Les <strong>plages à pente douce</strong> et les bassins peu profonds du parc aquatique conviennent dès 2-3 ans avec surveillance rapprochée. Les toboggans plus grands et les jeux de ballon deviennent plus intéressants à partir de 5-6 ans.</p>

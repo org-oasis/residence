@@ -69,7 +69,7 @@ faq:
 
 <h3>Un quatrième jour pour souffler</h3>
 
-<p>Garder une journée sans moto, pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m ou pour décaler une étape en cas de pluie ou de vent.</p>
+<p>Garder une journée sans moto, pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m ou pour décaler une étape en cas de pluie ou de vent.</p>
 
 <h2>Quelle moto, quel équipement ?</h2>
 
@@ -97,7 +97,7 @@ faq:
 
 <h2>Dormir à Filfila et garer la moto</h2>
 
-<p>La <strong>Résidence Oasis</strong> se trouve à 700 m de la plage. Le stationnement est gratuit dans la rue, en face, sans gardien ni clôture : prévoir un antivol solide, un point d'attache si possible et une housse, et rentrer les bagages chaque soir. Le silence est demandé de 22 h à 7 h, donc pas de moteur qui tourne sous les fenêtres.</p>
+<p>La <strong>Résidence Oasis</strong> se trouve à 600 m de la plage. Le stationnement est gratuit dans la rue, en face, sans gardien ni clôture : prévoir un antivol solide, un point d'attache si possible et une housse, et rentrer les bagages chaque soir. Le silence est demandé de 22 h à 7 h, donc pas de moteur qui tourne sous les fenêtres.</p>
 
 <p>Pour un groupe, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> accueille jusqu'à 8 personnes, avec 2 chambres et de la place pour les casques et les vestes. Il est proposé à partir de {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA la nuit en basse saison. Pour deux à quatre personnes, un F2 démarre à {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA. Chaque appartement a un lave-linge, utile après trois jours de route.</p>
 

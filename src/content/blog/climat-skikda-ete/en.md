@@ -103,7 +103,7 @@ faq:
 
 <h2>Where to stay during summer in Skikda</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea, a practical location for multiple trips to the beach without relying on a long car ride during the hottest days. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different needs, from couples to larger groups, with air conditioning in every unit for the hottest hours of the day.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea, a practical location for multiple trips to the beach without relying on a long car ride during the hottest days. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different needs, from couples to larger groups, with air conditioning in every unit for the hottest hours of the day.</p>
 
 <h3>Booking and practical terms</h3>
 

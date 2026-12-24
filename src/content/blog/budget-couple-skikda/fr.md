@@ -25,7 +25,7 @@ faq:
   - q: "Un couple doit-il présenter un document ?"
     a: "Oui, le livret de famille ou l'acte de mariage. Il est demandé à tous les couples."
   - q: "Faut-il une voiture ?"
-    a: "Pas pour la plage, à 700 m à pied. Pour Stora, Skikda ou Constantine, prévoyez une voiture ou un taxi, et demandez le prix avant de partir."
+    a: "Pas pour la plage, à 600 m à pied. Pour Stora, Skikda ou Constantine, prévoyez une voiture ou un taxi, et demandez le prix avant de partir."
 ---
 
 <p>Pour un <strong>séjour à deux à Skikda</strong>, le choix de l'appartement fixe l'essentiel du prix du logement. D'octobre à mai, la nuit coûte à partir de {{TIER_STUDIO_EUR}} € en studio, {{TIER_F2_EUR}} € en F2 et {{TIER_F2JACUZZI_EUR}} € en F2 avec jacuzzi. En juillet et en août, comptez {{SUMMER_STUDIO_EUR}} €, {{SUMMER_F2_EUR}} € et {{SUMMER_F2JACUZZI_EUR}} €. Les repas et les sorties s'ajoutent.</p>
@@ -81,7 +81,7 @@ faq:
 <h2>Les sorties à deux</h2>
 
 <ul>
-  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), gratuite, à 700 m, environ 10 minutes à pied</li>
+  <li>La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), gratuite, à 600 m, environ 10 minutes à pied</li>
   <li>Une marche sur cette plage en fin de journée, en toute saison</li>
   <li>Stora, à 22 km, un peu moins de 30 minutes par la route</li>
   <li>Constantine, à 90 km, 1 h 20, pour une journée entière</li>
@@ -118,4 +118,4 @@ faq:
 <p class="p2">Oui, <strong>le livret de famille ou l'acte de mariage</strong>. Il est demandé à tous les couples.</p>
 
 <h3 class="p1">Faut-il une voiture ?</h3>
-<p class="p2">Pas pour la plage, à <strong>700 m à pied</strong>. Pour Stora, Skikda ou Constantine, prévoyez une voiture ou un taxi, et demandez le prix avant de partir.</p>
+<p class="p2">Pas pour la plage, à <strong>600 m à pied</strong>. Pour Stora, Skikda ou Constantine, prévoyez une voiture ou un taxi, et demandez le prix avant de partir.</p>

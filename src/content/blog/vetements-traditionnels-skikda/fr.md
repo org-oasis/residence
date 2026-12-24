@@ -126,7 +126,7 @@ faq:
 
 <h2>Où loger pour organiser cette sortie depuis la côte</h2>
 
-<p>La Résidence Oasis, à Filfila, à 700 m de la mer et à environ 20 km du centre de Skikda, offre une base pratique pour alterner séjour balnéaire et sorties culturelles ou shopping vers le centre-ville. Sept appartements sont disponibles, du studio au F3 avec terrasse, avec des tarifs de base à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour un studio hors haute saison. La réservation se fait directement par WhatsApp, acompte d'une nuit par virement CCP, solde à l'arrivée sans aucune caution demandée. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> permettent de choisir le format adapté à la durée du séjour.</p>
+<p>La Résidence Oasis, à Filfila, à 600 m de la mer et à environ 20 km du centre de Skikda, offre une base pratique pour alterner séjour balnéaire et sorties culturelles ou shopping vers le centre-ville. Sept appartements sont disponibles, du studio au F3 avec terrasse, avec des tarifs de base à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour un studio hors haute saison. La réservation se fait directement par WhatsApp, acompte d'une nuit par virement CCP, solde à l'arrivée sans aucune caution demandée. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> permettent de choisir le format adapté à la durée du séjour.</p>
 
 <h2>Conclusion</h2>
 

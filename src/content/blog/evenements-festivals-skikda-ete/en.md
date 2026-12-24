@@ -71,7 +71,7 @@ faq:
 
 <p>Skikda's summer atmosphere particularly suits a traveller who enjoys a friendly, informal seafront life, rather than one looking for a large, internationally structured festival built around a fixed programme and advance ticketing. Families find a warm, safe atmosphere, couples enjoy pleasant terrace evenings, and groups of friends find a moderate but very real nightlife along the seafront.</p>
 
-<p>For a stay that combines daytime beach and evening summer atmosphere, staying in Filfila, just 700 m from the sea, lets you enjoy the best of both, with quick access to the seafront without depending entirely on a vehicle.</p>
+<p>For a stay that combines daytime beach and evening summer atmosphere, staying in Filfila, just 600 m from the sea, lets you enjoy the best of both, with quick access to the seafront without depending entirely on a vehicle.</p>
 
 <h2>Where to stay to enjoy the summer atmosphere</h2>
 
@@ -91,7 +91,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda's summer life</strong> is above all a daily experience: a lively seafront, late terraces, occasional entertainment at tourist complexes and a particular atmosphere around July's national holidays. Rather than looking for a single major festival, it's better to arrive with an open mind and ask around locally to catch the best evenings of the week. Staying in Filfila, 700 m from the sea, makes daily access to the seafront and its entertainment easy. To explore other aspects of the stay, check <a href="/en/apartments">all residence accommodations</a> and <a href="/en/blog">more tips on the blog</a> to plan every step of the trip.</p>
+<p><strong>Skikda's summer life</strong> is above all a daily experience: a lively seafront, late terraces, occasional entertainment at tourist complexes and a particular atmosphere around July's national holidays. Rather than looking for a single major festival, it's better to arrive with an open mind and ask around locally to catch the best evenings of the week. Staying in Filfila, 600 m from the sea, makes daily access to the seafront and its entertainment easy. To explore other aspects of the stay, check <a href="/en/apartments">all residence accommodations</a> and <a href="/en/blog">more tips on the blog</a> to plan every step of the trip.</p>
 
 <h2 class="p3">FAQ</h2>
 

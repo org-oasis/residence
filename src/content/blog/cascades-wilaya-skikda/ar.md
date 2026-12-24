@@ -39,7 +39,7 @@ faq:
     <tr><th>الخرجة</th><th>من الإقامة</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/ar/blog/plage-larbi-ben-mhidi">شاطئ العربي بن مهيدي</a> (جهة جان دارك)، وطوله 7 كم</td><td>700 م، حوالي 10 دقائق مشيًا</td></tr>
+    <tr><td><a href="/ar/blog/plage-larbi-ben-mhidi">شاطئ العربي بن مهيدي</a> (جهة جان دارك)، وطوله 7 كم</td><td>600 م، حوالي 10 دقائق مشيًا</td></tr>
     <tr><td>ستورة</td><td>22 كم، أقل بقليل من 30 دقيقة</td></tr>
     <tr><td><a href="/ar/blog/reserve-guerbes-senhadja">قرباز</a></td><td>23 كم، 30 دقيقة</td></tr>
     <tr><td><a href="/ar/blog/visiter-collo-depuis-skikda">القل</a></td><td>85 كم، ساعة و35 دقيقة</td></tr>

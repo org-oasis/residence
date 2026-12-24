@@ -113,7 +113,7 @@ faq:
 
 <h2>Où loger pour profiter de l'eau chaude d'août à Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), ce qui permet des allers-retours fréquents vers la mer pendant les journées les plus chaudes de l'année. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec la climatisation nécessaire pour bien récupérer entre deux sessions de baignade.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), ce qui permet des allers-retours fréquents vers la mer pendant les journées les plus chaudes de l'année. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de séjour, du couple à la famille élargie, avec la climatisation nécessaire pour bien récupérer entre deux sessions de baignade.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -121,7 +121,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>La <strong>température de l'eau à Skikda en août</strong>, autour de 26 °C, en fait le mois le plus confortable de l'année pour la baignade, sans aucune période d'adaptation nécessaire. Cette chaleur reste stable tout au long du mois et se prolonge en partie jusqu'en septembre, offrant une large fenêtre pour profiter pleinement de la mer. Loger à Filfila, à 700 m de la plage, permet de multiplier les sessions de baignade sans contrainte de déplacement. Pour visualiser le cadre du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque mois et chaque plage plus en profondeur.</p>
+<p>La <strong>température de l'eau à Skikda en août</strong>, autour de 26 °C, en fait le mois le plus confortable de l'année pour la baignade, sans aucune période d'adaptation nécessaire. Cette chaleur reste stable tout au long du mois et se prolonge en partie jusqu'en septembre, offrant une large fenêtre pour profiter pleinement de la mer. Loger à Filfila, à 600 m de la plage, permet de multiplier les sessions de baignade sans contrainte de déplacement. Pour visualiser le cadre du séjour, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent chaque mois et chaque plage plus en profondeur.</p>
 
 <h2 class="p3">FAQ</h2>
 

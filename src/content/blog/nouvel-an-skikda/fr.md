@@ -85,7 +85,7 @@ faq:
 
 <h2>Comment organiser un séjour de Nouvel An à Filfila</h2>
 
-<p>Loger dans le quartier Jeanne d'Arc à Filfila, à 700 m de la mer, permet de profiter des promenades côtières hivernales tout en restant proche des commodités de la résidence. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent aussi bien un couple qu'une famille réunie pour les fêtes, avec un <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> adapté à un groupe plus large.</p>
+<p>Loger dans le quartier Jeanne d'Arc à Filfila, à 600 m de la mer, permet de profiter des promenades côtières hivernales tout en restant proche des commodités de la résidence. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent aussi bien un couple qu'une famille réunie pour les fêtes, avec un <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> adapté à un groupe plus large.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

@@ -58,7 +58,7 @@ faq:
 
 <h3>Ce qui est identique dans les deux</h3>
 
-<p>Climatisation réversible, cuisine avec plaque, four, réfrigérateur et congélateur, lave-linge, télévision et Wi-Fi fibre à 240 Mbps. L'eau et l'électricité sont comprises, aucune caution n'est demandée. Le stationnement est gratuit dans la rue, en face de la résidence. La plage est à 700 m à pied.</p>
+<p>Climatisation réversible, cuisine avec plaque, four, réfrigérateur et congélateur, lave-linge, télévision et Wi-Fi fibre à 240 Mbps. L'eau et l'électricité sont comprises, aucune caution n'est demandée. Le stationnement est gratuit dans la rue, en face de la résidence. La plage est à 600 m à pied.</p>
 
 <h2>Quel format selon les voyageurs</h2>
 

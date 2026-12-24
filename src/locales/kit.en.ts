@@ -1,7 +1,7 @@
 /**
  * Copy of the shared immersive kit (English): the booking bar on every page,
  * the apartment page laid out as a product page, and the comparison table.
- * Facts only from the owner's data: 700 m and 10 minutes to the beach, one
+ * Facts only from the owner's data: 600 m and 10 minutes to the beach, one
  * night's deposit with the rest on arrival, 10 % from 7 nights. Prices and the
  * Google rating are read from src/data at render time, never written here.
  * kit.fr.ts and kit.ar.ts are typed from this object.
@@ -20,12 +20,12 @@ export const kitEn = {
     next: "Next apartment",
     lines: [
       "One night's deposit, the rest on arrival",
-      "700 m from Jeanne d’Arc beach",
+      "600 m from Jeanne d’Arc beach",
       "Booked direct with the owner",
     ],
   },
   detail: {
-    chipBeach: "700 m from the sea",
+    chipBeach: "600 m from the sea",
     rating: "{rating} on Google",
     guests: "Up to {n} guests",
     /** The same on a card, where the row has to fit one line of a phone. */
@@ -57,8 +57,8 @@ export const kitEn = {
     beforeComing: "Before you come: the last 200 to 300 metres of road are not paved. Couples show their family record book or a marriage certificate.",
     essentials: "The essentials",
     beachTitle: "The beach is ten minutes away.",
-    beachText: "Leave the car where it is. Larbi Ben M’hidi beach (Jeanne d’Arc side) is 700 m from the door and 7 km long.",
-    beachStat: "700 m",
+    beachText: "Leave the car where it is. Larbi Ben M’hidi beach (Jeanne d’Arc side) is 600 m from the door and 7 km long.",
+    beachStat: "600 m",
     beachStatLabel: "to the beach, 10 minutes on foot",
     pricesTitle: "Prices through the year",
     pricesLead: "One rate a night for the whole apartment. From 7 nights, 10 % off.",
@@ -105,7 +105,7 @@ export const kitEn = {
   ticker: {
     label: "Residence highlights",
     items: [
-      "700 m from Jeanne d’Arc beach",
+      "600 m from Jeanne d’Arc beach",
       "240 Mbps fibre Wi-Fi",
       "Reversible air conditioning",
       "Free parking",
@@ -122,7 +122,7 @@ export const kitEn = {
     published: "Published on {date}",
     updated: "Updated on {date}",
     title: "Coming to Skikda?",
-    text: "Résidence Oasis: seven furnished apartments in Filfila, 700 m from the beach. Send your dates and the number of people, and we will give you the total price.",
+    text: "Résidence Oasis: seven furnished apartments in Filfila, 600 m from the beach. Send your dates and the number of people, and we will give you the total price.",
     ask: "Ask for the price on WhatsApp",
     see: "See the apartments",
     guidesTitle: "Read next",

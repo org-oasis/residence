@@ -130,7 +130,7 @@ faq:
 
 <h2>Where to stay to combine beach and hammam in Skikda</h2>
 
-<p>Staying in Filfila lets you enjoy daily beach life while remaining a reasonable distance from Skikda town centre for an occasional hammam outing. Résidence Oasis, 700 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> suited to all types of travellers, solo, as a couple or as a family. The <a href="/en/gallery">residence photo gallery</a> lets you picture each format before booking.</p>
+<p>Staying in Filfila lets you enjoy daily beach life while remaining a reasonable distance from Skikda town centre for an occasional hammam outing. Résidence Oasis, 600 m from the sea, offers <a href="/en/apartments">available studios and F2/F3 units</a> suited to all types of travellers, solo, as a couple or as a family. The <a href="/en/gallery">residence photo gallery</a> lets you picture each format before booking.</p>
 
 <h3>Booking and rates</h3>
 

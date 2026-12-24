@@ -23,7 +23,7 @@ faq:
   - q: "Quels jours tombe le week-end en Algérie ?"
     a: "Le vendredi et le samedi. Si vos dates sont libres, essayez la plage du dimanche au jeudi."
   - q: "Peut-on aller à la plage à pied depuis la Résidence Oasis ?"
-    a: "Oui. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m, soit environ 10 minutes à pied."
+    a: "Oui. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m, soit environ 10 minutes à pied."
   - q: "Quand réserver pour juin ou septembre ?"
     a: "Dès que vos dates sont connues, par téléphone, WhatsApp ou Telegram. Une nuit versée d'avance par virement CCP confirme la réservation. Une remise de 10 % s'applique à partir de 7 nuits."
 ---
@@ -85,7 +85,7 @@ faq:
 
 <h3>Larbi Ben M'hidi (côté Jeanne d'Arc), à pied</h3>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est publique, gratuite et longue de 7 km. Elle est à 700 m de la résidence. En 2023, la baignade y était autorisée entre les postes de la protection civile et interdite à moins de 150 m du rejet d'eaux usées.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) est publique, gratuite et longue de 7 km. Elle est à 600 m de la résidence. En 2023, la baignade y était autorisée entre les postes de la protection civile et interdite à moins de 150 m du rejet d'eaux usées.</p>
 
 <h3>Les plages privées et les plages sauvages</h3>
 
@@ -99,7 +99,7 @@ faq:
 
 <p>Quand la plage est à 10 minutes à pied, vous pouvez y passer tôt, rentrer aux heures chaudes et y retourner le soir, sans chercher où vous garer.</p>
 
-<p>La Résidence Oasis est à 700 m de la mer, à Filfila. Ses <a href="/fr/apartments">sept appartements</a> accueillent de 3 à 8 personnes et ont tous la climatisation, une cuisine équipée et un lave-linge.</p>
+<p>La Résidence Oasis est à 600 m de la mer, à Filfila. Ses <a href="/fr/apartments">sept appartements</a> accueillent de 3 à 8 personnes et ont tous la climatisation, une cuisine équipée et un lave-linge.</p>
 
 <h3>Réserver</h3>
 
@@ -133,7 +133,7 @@ faq:
 <p class="p2">Le <strong>vendredi et le samedi</strong>. Si vos dates sont libres, essayez la plage du dimanche au jeudi.</p>
 
 <h3 class="p1">Peut-on aller à la plage à pied depuis la Résidence Oasis ?</h3>
-<p class="p2">Oui. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, soit environ 10 minutes à pied.</p>
+<p class="p2">Oui. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>600 m</strong>, soit environ 10 minutes à pied.</p>
 
 <h3 class="p1">Quand réserver pour juin ou septembre ?</h3>
 <p class="p2">Dès que vos dates sont connues, par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>. Une nuit versée d'avance par virement CCP confirme la réservation. Une <strong>remise de 10 %</strong> s'applique à partir de 7 nuits.</p>

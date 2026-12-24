@@ -14,7 +14,7 @@ faq:
   - q: "What should you do on an unsupervised beach?"
     a: "First check that swimming is not banned there. If it is not, stay within your depth, with other people, keep your eyes on the children and carry a charged phone."
   - q: "Is the beach nearest to Filfila supervised?"
-    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m from the residence, was authorised in 2023 between the civil protection posts. Settle near one of them."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m from the residence, was authorised in 2023 between the civil protection posts. Settle near one of them."
 ---
 
 <p>Yes, <strong>there are lifeguarded beaches in Skikda</strong>. Each summer the civil protection service runs rescue posts on the beaches where swimming is authorised. In June 2025 the press announced 36 of them in the province, across ten coastal communes. The other beaches are not supervised, and on many of them swimming is banned.</p>
@@ -91,7 +91,7 @@ faq:
 
 <h2>Where to stay to enjoy the beaches with peace of mind</h2>
 
-<p>Choosing accommodation indirectly affects perceived safety during a stay: the closer it is to the sea, the shorter the trips, and the easier it is to head back quickly in case of tiredness, sunburn or changing weather. Résidence Oasis sits 700 m from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila, an 8 to 10-minute walk. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families, and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits a family planning several beach outings a day particularly well.</p>
+<p>Choosing accommodation indirectly affects perceived safety during a stay: the closer it is to the sea, the shorter the trips, and the easier it is to head back quickly in case of tiredness, sunburn or changing weather. Résidence Oasis sits 600 m from Larbi Ben M'hidi beach, in the Jeanne d'Arc district of Filfila, an 8 to 10-minute walk. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families, and the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> suits a family planning several beach outings a day particularly well.</p>
 
 <h3>Booking and practical terms</h3>
 
@@ -121,4 +121,4 @@ faq:
 <p class="p2">First check that swimming is not banned there. If it is not, stay <strong>within your depth</strong>, with other people, keep your eyes on the children and carry a charged phone.</p>
 
 <h3 class="p1">Is the beach nearest to Filfila supervised?</h3>
-<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m from the residence, was authorised in 2023 <strong>between the civil protection posts</strong>. Settle near one of them.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m from the residence, was authorised in 2023 <strong>between the civil protection posts</strong>. Settle near one of them.</p>

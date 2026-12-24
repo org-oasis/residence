@@ -120,7 +120,7 @@ faq:
 
 <h2>Où loger pour explorer la gastronomie de Skikda</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer et à environ 20 km du centre de Skikda, un emplacement central pour rayonner vers les adresses gastronomiques de la wilaya. Sept appartements sont disponibles, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes, en passant par les F2 et le F2 avec jacuzzi. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer et à environ 20 km du centre de Skikda, un emplacement central pour rayonner vers les adresses gastronomiques de la wilaya. Sept appartements sont disponibles, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes, en passant par les F2 et le F2 avec jacuzzi. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe.</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP, solde à l'arrivée en dinars ou en euros, sans aucune caution demandée. Une remise de 10 % s'applique à partir de 7 nuits, ce qui convient bien à un séjour découverte culinaire prolongé. Les tarifs de base démarrent à partir de {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA la nuit pour un F2 hors haute saison ; {{PRICING_TABLE}} détaille l'ensemble des formats. La <a href="/fr/contact">page contact et plan d'accès</a> permet de poser toute question avant de réserver.</p>
 

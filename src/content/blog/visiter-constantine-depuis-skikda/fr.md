@@ -95,7 +95,7 @@ faq:
 
 <h2>Où loger à Filfila avant ou après l'excursion</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, un point de départ pratique pour une excursion vers l'intérieur des terres sans compliquer le reste du séjour balnéaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de groupe, du couple à la famille élargie ; pour une famille qui prépare cette excursion, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace le plus confortable au retour d'une journée de route.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, un point de départ pratique pour une excursion vers l'intérieur des terres sans compliquer le reste du séjour balnéaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents formats de groupe, du couple à la famille élargie ; pour une famille qui prépare cette excursion, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace le plus confortable au retour d'une journée de route.</p>
 
 <p>Les tarifs démarrent à partir de {{TIER_STUDIO_DZD}} DA / {{TIER_STUDIO_EUR}} € la nuit selon la saison, avec une remise de 10 % à partir de 7 nuits. La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans caution demandée.</p>
 

@@ -117,7 +117,7 @@ faq:
 
 <h2>Où loger pour faciliter les courses de produits frais</h2>
 
-<p>Loger dans le quartier Jeanne d'Arc à Filfila permet de combiner facilement les commerces de proximité au quotidien, une sortie poisson frais à Stora à une demi-heure, et une excursion courses vers le centre-ville de Skikda pour un séjour plus long. La Résidence Oasis se situe à 700 m de la mer, avec <a href="/fr/apartments">nos appartements à Filfila</a> tous équipés d'une cuisine complète pour cuisiner facilement les produits achetés localement.</p>
+<p>Loger dans le quartier Jeanne d'Arc à Filfila permet de combiner facilement les commerces de proximité au quotidien, une sortie poisson frais à Stora à une demi-heure, et une excursion courses vers le centre-ville de Skikda pour un séjour plus long. La Résidence Oasis se situe à 600 m de la mer, avec <a href="/fr/apartments">nos appartements à Filfila</a> tous équipés d'une cuisine complète pour cuisiner facilement les produits achetés localement.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

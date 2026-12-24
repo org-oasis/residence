@@ -62,7 +62,7 @@ faq:
 
 <h2>Se déplacer seule</h2>
 
-<p>Préparez vos trajets pour les faire de jour. La plage publique est à 700 m de la résidence, soit environ 10 minutes à pied. Le centre de Skikda est à 20 km, soit environ 25 minutes en voiture.</p>
+<p>Préparez vos trajets pour les faire de jour. La plage publique est à 600 m de la résidence, soit environ 10 minutes à pied. Le centre de Skikda est à 20 km, soit environ 25 minutes en voiture.</p>
 
 <h3>En taxi ou en voiture</h3>
 
@@ -98,7 +98,7 @@ faq:
 <h3>Trois distances utiles</h3>
 
 <ul>
-  <li>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 700 m, à pied</li>
+  <li>La plage Larbi Ben M'hidi (côté Jeanne d'Arc), à 600 m, à pied</li>
   <li>Rusica Park, à 600 m à pied, avec une entrée payante</li>
   <li>Le port de <a href="/fr/blog/plage-stora">Stora</a>, à 22 km, un peu moins de 30 minutes en voiture</li>
 </ul>
@@ -117,7 +117,7 @@ faq:
 
 <h2>Séjourner seule à la Résidence Oasis</h2>
 
-<p>La résidence compte sept appartements dans le quartier Jeanne d'Arc, à Filfila, à 700 m de la mer. Pour une personne, le <a href="/fr/apartments/studio-deluxe-1">studio</a> de 23 m² suffit : il est au premier étage et accueille jusqu'à 3 personnes. Tous les logements ont le Wi-Fi, une cuisine équipée et un lave-linge.</p>
+<p>La résidence compte sept appartements dans le quartier Jeanne d'Arc, à Filfila, à 600 m de la mer. Pour une personne, le <a href="/fr/apartments/studio-deluxe-1">studio</a> de 23 m² suffit : il est au premier étage et accueille jusqu'à 3 personnes. Tous les logements ont le Wi-Fi, une cuisine équipée et un lave-linge.</p>
 
 <p>La réservation se fait par <a href="/fr/contact">téléphone, WhatsApp ou Telegram</a>. Une nuit versée d'avance par virement CCP confirme les dates. Le solde se règle à l'arrivée, en dinars ou en euros, sans caution. L'arrivée se fait à partir de 14h. Si vous arrivez le soir, convenez de l'heure avec le propriétaire avant de prendre la route.</p>
 

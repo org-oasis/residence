@@ -127,7 +127,7 @@ faq:
 
 <h2>Booking the right format to cook in Skikda</h2>
 
-<p>Résidence Oasis, 700 m from the sea in Filfila, offers 7 equipped apartments, from the 3-person studio to the F3 with terrace for up to 8 people. {{PRICING_TABLE}} shows every format and its capacity. Listed rates are net, with no deposit or hidden fees, and a 10% discount from 7 nights. {{EXTRA_PERSON_NOTE}}</p>
+<p>Résidence Oasis, 600 m from the sea in Filfila, offers 7 equipped apartments, from the 3-person studio to the F3 with terrace for up to 8 people. {{PRICING_TABLE}} shows every format and its capacity. Listed rates are net, with no deposit or hidden fees, and a 10% discount from 7 nights. {{EXTRA_PERSON_NOTE}}</p>
 
 <p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP transfer and the balance paid on arrival, in dinars or euros. To compare kitchens by format, <a href="/en/apartments">all residence accommodations</a> present each apartment in detail, and the <a href="/en/contact">contact page and directions</a> let you ask any question before booking.</p>
 

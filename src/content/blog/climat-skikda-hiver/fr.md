@@ -28,7 +28,7 @@ faq:
     a: "Cela dépend de l'objectif du séjour. L'automne et le printemps offrent un compromis intéressant entre météo clémente et, côté automne, une mer encore douce mais sans surveillance. L'hiver, lui, cible un séjour sans baignade, centré sur le calme, la culture et le tarif le plus bas de l'année. Aucune de ces trois saisons ne convient à un voyageur venu uniquement pour la plage."
 ---
 
-<p>En hiver, de décembre à février, Skikda connaît un climat méditerranéen doux mais nettement plus humide qu'en été : la wilaya sort de sa <strong>saison de baignade, qui court de juin à novembre</strong>, pour entrer dans une période de calme, de pluies intermittentes et de tarifs au plus bas de l'année. Filfila, à seulement 700 m de la mer, garde son charme côtier même sans plage active.</p>
+<p>En hiver, de décembre à février, Skikda connaît un climat méditerranéen doux mais nettement plus humide qu'en été : la wilaya sort de sa <strong>saison de baignade, qui court de juin à novembre</strong>, pour entrer dans une période de calme, de pluies intermittentes et de tarifs au plus bas de l'année. Filfila, à seulement 600 m de la mer, garde son charme côtier même sans plage active.</p>
 
 <p>Pour un voyageur qui hésite entre un séjour estival classique et une escapade hors saison, comprendre ce que réserve réellement l'hiver à Skikda évite les déceptions : ni farniente en maillot, ni foule sur les plages, mais une wilaya plus authentique, moins chère, et des activités différentes à privilégier. Cet article détaille le climat hivernal, la question de la baignade, ce qu'il reste à faire sur place, et les tarifs applicables à cette période de l'année.</p>
 
@@ -79,7 +79,7 @@ faq:
 
 <h2>Où loger à Skikda en hiver</h2>
 
-<p>Filfila reste une base pratique toute l'année, y compris hors saison. La Résidence Oasis se situe à <strong>700 m de la mer</strong>, dans le quartier Jeanne d'Arc, avec un accès simple aux commodités du quartier même quand la plage n'est pas l'objectif principal du séjour. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents besoins, du séjour en solo à la famille élargie, et le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> prend tout son sens en hiver, lorsque les soirées fraîches se prêtent particulièrement bien à ce type d'équipement bien-être.</p>
+<p>Filfila reste une base pratique toute l'année, y compris hors saison. La Résidence Oasis se situe à <strong>600 m de la mer</strong>, dans le quartier Jeanne d'Arc, avec un accès simple aux commodités du quartier même quand la plage n'est pas l'objectif principal du séjour. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différents besoins, du séjour en solo à la famille élargie, et le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> prend tout son sens en hiver, lorsque les soirées fraîches se prêtent particulièrement bien à ce type d'équipement bien-être.</p>
 
 <h3>Réservation et conditions</h3>
 
@@ -118,7 +118,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>L'hiver à Skikda n'est pas une saison morte : c'est une fenêtre différente, hors baignade, mais riche en culture, en nature et en tranquillité, à des tarifs de base toute l'année. Pour un voyageur qui ne cherche pas la plage mais un séjour au calme entre décembre et février, Filfila reste une base confortable, à 700 m de la mer, avec une réservation simple par WhatsApp et sans caution. Pour comparer avec les autres saisons ou visualiser le logement, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour.</p>
+<p>L'hiver à Skikda n'est pas une saison morte : c'est une fenêtre différente, hors baignade, mais riche en culture, en nature et en tranquillité, à des tarifs de base toute l'année. Pour un voyageur qui ne cherche pas la plage mais un séjour au calme entre décembre et février, Filfila reste une base confortable, à 600 m de la mer, avec une réservation simple par WhatsApp et sans caution. Pour comparer avec les autres saisons ou visualiser le logement, la <a href="/fr/gallery">galerie photos de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> complètent utilement la préparation du séjour.</p>
 
 <h2 class="p3">FAQ</h2>
 

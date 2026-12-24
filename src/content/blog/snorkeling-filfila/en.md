@@ -135,7 +135,7 @@ faq:
 
 <h2>Where to stay for easy snorkeling in Filfila</h2>
 
-<p>To fit in snorkeling sessions easily without relying on daily transport, staying right next to the sea changes the whole logistics of the trip. Résidence Oasis sits 700 m from the sea in the Jeanne d'Arc neighborhood, letting you reach the rocky points of Larbi Ben M'hidi beach on foot, snorkeling gear in hand, with no schedule constraints.</p>
+<p>To fit in snorkeling sessions easily without relying on daily transport, staying right next to the sea changes the whole logistics of the trip. Résidence Oasis sits 600 m from the sea in the Jeanne d'Arc neighborhood, letting you reach the rocky points of Larbi Ben M'hidi beach on foot, snorkeling gear in hand, with no schedule constraints.</p>
 
 <p>The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes: a studio for a solo traveler or couple, an F2 for a small family, or an F3 with private terrace for a larger group that wants to share snorkeling gear and day trips.</p>
 

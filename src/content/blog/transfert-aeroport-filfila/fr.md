@@ -25,7 +25,7 @@ faq:
   - q: "Comment faire si mon vol arrive la nuit ?"
     a: "Réservez un chauffeur et convenez de l'heure avec le propriétaire avant le voyage. Prévenez les deux en cas de retard."
   - q: "Faut-il louer une voiture pour le séjour ?"
-    a: "Pas pour la plage, à 700 m à pied. Une voiture est utile pour le centre de Skikda, Stora et les autres plages."
+    a: "Pas pour la plage, à 600 m à pied. Une voiture est utile pour le centre de Skikda, Stora et les autres plages."
 ---
 
 <p>Le <strong>transfert de l'aéroport vers Filfila</strong> se fait par la route, sur environ 100 km, depuis Constantine comme depuis Annaba. La Résidence Oasis n'a pas de navette. Vous avez quatre solutions : un taxi, un chauffeur réservé à l'avance, une voiture de location ou un proche. Choisissez avant le vol, avec un prix convenu.</p>
@@ -124,4 +124,4 @@ faq:
 <p class="p2">Réservez un chauffeur et <strong>convenez de l'heure avec le propriétaire</strong> avant le voyage. Prévenez les deux en cas de retard.</p>
 
 <h3 class="p1">Faut-il louer une voiture pour le séjour ?</h3>
-<p class="p2">Pas pour la plage, à <strong>700 m à pied</strong>. Une voiture est utile pour le centre de Skikda, Stora et les autres plages.</p>
+<p class="p2">Pas pour la plage, à <strong>600 m à pied</strong>. Une voiture est utile pour le centre de Skikda, Stora et les autres plages.</p>

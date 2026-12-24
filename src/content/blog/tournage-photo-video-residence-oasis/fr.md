@@ -17,7 +17,7 @@ faq:
   - q: "Peut-on louer un appartement de la Résidence Oasis pour un shooting photo ?"
     a: "Oui, avec l'accord préalable du propriétaire, demandé avant la réservation. Précisez l'usage, le nombre de personnes, le matériel et la durée. Un acompte payé ne vaut pas accord."
   - q: "Quels décors sont disponibles dans la résidence pour un tournage ?"
-    a: "Le F3 et sa terrasse privative, le F2 n° 3 avec jacuzzi et sauna, un studio et quatre autres F2 meublés. La plage est à 700 m, sans vue sur la mer depuis les logements."
+    a: "Le F3 et sa terrasse privative, le F2 n° 3 avec jacuzzi et sauna, un studio et quatre autres F2 meublés. La plage est à 600 m, sans vue sur la mer depuis les logements."
   - q: "Faut-il une autorisation spécifique pour filmer dans la résidence ?"
     a: "L'accord du propriétaire est obligatoire pour toute séance dans la résidence. Pour la plage ou la rue, renseignez-vous auprès des autorités locales : le propriétaire ne peut pas autoriser un tournage dans un lieu public."
   - q: "Combien de personnes peuvent accompagner une équipe de tournage ?"
@@ -28,7 +28,7 @@ faq:
     a: "Aucun tarif de tournage n'est publié. Les prix du site sont ceux d'un séjour, à la nuit. Demandez au propriétaire le prix de votre séance. L'arrivée est à partir de 14h et le départ avant midi : une journée entière demande deux nuits."
 ---
 
-<p>Un <strong>shooting photo ou vidéo à la Résidence Oasis</strong> demande l'accord préalable du propriétaire, à obtenir avant de réserver. Les sept appartements offrent des intérieurs meublés, un jacuzzi et un sauna dans le F2 n° 3, et une terrasse privative au F3. La plage est à 700 m. Voici les décors, les règles et les horaires à connaître.</p>
+<p>Un <strong>shooting photo ou vidéo à la Résidence Oasis</strong> demande l'accord préalable du propriétaire, à obtenir avant de réserver. Les sept appartements offrent des intérieurs meublés, un jacuzzi et un sauna dans le F2 n° 3, et une terrasse privative au F3. La plage est à 600 m. Voici les décors, les règles et les horaires à connaître.</p>
 
 <h2>Les décors disponibles dans la résidence</h2>
 
@@ -58,7 +58,7 @@ faq:
 
 <h2>Lumière et extérieurs à proximité</h2>
 
-<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>700 m</strong>, environ 10 minutes à pied. Elle est longue de 7 km. D'autres plages de la côte sont listées sur la page <a href="/fr/attractions">plages et sites autour de la résidence</a>. Pour filmer sur une plage ou dans un autre lieu public, demandez d'abord aux autorités locales si une autorisation est nécessaire : le propriétaire ne peut donner son accord que pour la résidence.</p>
+<p>La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à <strong>600 m</strong>, environ 10 minutes à pied. Elle est longue de 7 km. D'autres plages de la côte sont listées sur la page <a href="/fr/attractions">plages et sites autour de la résidence</a>. Pour filmer sur une plage ou dans un autre lieu public, demandez d'abord aux autorités locales si une autorisation est nécessaire : le propriétaire ne peut donner son accord que pour la résidence.</p>
 
 <h3>Meilleurs moments pour la lumière naturelle</h3>
 
@@ -104,7 +104,7 @@ faq:
 <p class="p2">Oui, avec l'<strong>accord préalable du propriétaire</strong>, demandé avant la réservation. Précisez l'usage, le nombre de personnes, le matériel et la durée. Un acompte payé ne vaut pas accord.</p>
 
 <h3 class="p1">Quels décors sont disponibles dans la résidence pour un tournage ?</h3>
-<p class="p2">Le <a href="/fr/apartments/f3-terrasse-7">F3 et sa terrasse privative</a>, le <a href="/fr/blog/appartement-jacuzzi-skikda">F2 n° 3 avec jacuzzi et sauna</a>, un studio et quatre autres F2 meublés. La plage est à 700 m, sans vue sur la mer depuis les logements.</p>
+<p class="p2">Le <a href="/fr/apartments/f3-terrasse-7">F3 et sa terrasse privative</a>, le <a href="/fr/blog/appartement-jacuzzi-skikda">F2 n° 3 avec jacuzzi et sauna</a>, un studio et quatre autres F2 meublés. La plage est à 600 m, sans vue sur la mer depuis les logements.</p>
 
 <h3 class="p1">Faut-il une autorisation spécifique pour filmer dans la résidence ?</h3>
 <p class="p2">L'<strong>accord du propriétaire</strong> est obligatoire pour toute séance dans la résidence. Pour la plage ou la rue, renseignez-vous auprès des autorités locales : le propriétaire ne peut pas autoriser un tournage dans un lieu public.</p>

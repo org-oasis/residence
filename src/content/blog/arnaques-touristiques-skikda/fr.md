@@ -67,7 +67,7 @@ faq:
 
 <h2>La plage : ce qui est gratuit et ce qui ne l'est pas</h2>
 
-<p>L'accès aux plages publiques est gratuit. En juin 2024, la presse locale a rapporté le rappel des autorités de la wilaya : l'entrée des plages autorisées à la baignade ne se paie pas. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, à 700 m du quartier Jeanne d'Arc, est publique et longue de 7 km.</p>
+<p>L'accès aux plages publiques est gratuit. En juin 2024, la presse locale a rapporté le rappel des autorités de la wilaya : l'entrée des plages autorisées à la baignade ne se paie pas. La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a>, à 600 m du quartier Jeanne d'Arc, est publique et longue de 7 km.</p>
 
 <p>Louer un parasol, une table ou une place de parking peut en revanche être payant. Demander le prix avant de s'installer, ainsi que le ticket ou l'autorisation de la commune. Poser sa propre serviette sur une plage publique ne donne lieu à aucun paiement. Les plages privées des hôtels, elles, sont payantes, et leurs conditions se demandent à l'entrée.</p>
 

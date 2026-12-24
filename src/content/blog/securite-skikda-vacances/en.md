@@ -92,7 +92,7 @@ faq:
 
 <h2>Résidence Oasis: accommodation designed with safety in mind</h2>
 
-<p>Résidence Oasis, 700 m from the sea in Filfila, is in a quiet residential district, with free parking in the street opposite the building. The team stays reachable on WhatsApp throughout the stay. No deposit is required at booking, and payment is simple: a one-night deposit by transfer to confirm the dates, the balance on arrival in dinars or euros.</p>
+<p>Résidence Oasis, 600 m from the sea in Filfila, is in a quiet residential district, with free parking in the street opposite the building. The team stays reachable on WhatsApp throughout the stay. No deposit is required at booking, and payment is simple: a one-night deposit by transfer to confirm the dates, the balance on arrival in dinars or euros.</p>
 
 <p>To picture the setting before booking, the <a href="/en/gallery">residence photo gallery</a> gives a concrete view of the <a href="/en/apartments">available studios and F2/F3 units</a>, suited to couples and families alike looking for a peaceful stay.</p>
 
@@ -108,7 +108,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda remains a safe destination for a holiday</strong>, provided common-sense precautions valid for any tourist stay are applied: care on the beach, caution on the road, secure accommodation, and the usual attention to personal belongings. Filfila, with its family atmosphere and residential district 700 m from the sea, offers a particularly reassuring setting for a first stay in the region. To plan your trip with peace of mind, the <a href="/en/contact">contact page and directions</a> lets you talk directly with the team before booking, and <a href="/en/blog">more tips on the blog</a> cover the rest of the practical stay questions.</p>
+<p><strong>Skikda remains a safe destination for a holiday</strong>, provided common-sense precautions valid for any tourist stay are applied: care on the beach, caution on the road, secure accommodation, and the usual attention to personal belongings. Filfila, with its family atmosphere and residential district 600 m from the sea, offers a particularly reassuring setting for a first stay in the region. To plan your trip with peace of mind, the <a href="/en/contact">contact page and directions</a> lets you talk directly with the team before booking, and <a href="/en/blog">more tips on the blog</a> cover the rest of the practical stay questions.</p>
 
 <h2 class="p3">FAQ</h2>
 

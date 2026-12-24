@@ -17,7 +17,7 @@ faq:
     a: "A summary of the stay (dates, apartment format, amount paid) can be requested directly on the WhatsApp conversation used for the booking, before or after departure. It is the same channel that handled the deposit and balance, which avoids opening a new file or looking for a different contact once back home."
 ---
 
-<p>Check-out from an apartment at <strong>Résidence Oasis</strong> in Filfila comes down to one simple step: letting the team know the departure time and handing over the keys, with no formal inspection and no deposit to reclaim, across the residence's 7 apartments located 700 m from the sea.</p>
+<p>Check-out from an apartment at <strong>Résidence Oasis</strong> in Filfila comes down to one simple step: letting the team know the departure time and handing over the keys, with no formal inspection and no deposit to reclaim, across the residence's 7 apartments located 600 m from the sea.</p>
 
 <p>After a stay in Skikda, departure logistics often get little attention during planning, even though they shape the end of the stay and sometimes the start of a journey to one of the region's two airports. This article details exactly how check-out works, what is and isn't required, the timing options, and the practical points worth anticipating before leaving Filfila.</p>
 

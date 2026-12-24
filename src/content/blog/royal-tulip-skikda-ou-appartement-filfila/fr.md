@@ -15,9 +15,9 @@ heroImage: "/assets/7-F3/01.avif"
 heroAlt: "Cuisine équipée du F3 de la Résidence Oasis à Filfila, avec four et grand réfrigérateur"
 faq:
   - q: "Vaut-il mieux réserver le Royal Tulip ou un appartement à Filfila ?"
-    a: "Cela dépend du séjour. Le Royal Tulip, hôtel 5 étoiles en front de mer, convient pour être servi et rester sur place. Un appartement meublé, à 1 km de l'hôtel et à 700 m de la plage publique, convient mieux pour cuisiner, rester une semaine ou loger jusqu'à 8 personnes ensemble."
+    a: "Cela dépend du séjour. Le Royal Tulip, hôtel 5 étoiles en front de mer, convient pour être servi et rester sur place. Un appartement meublé, à 1 km de l'hôtel et à 600 m de la plage publique, convient mieux pour cuisiner, rester une semaine ou loger jusqu'à 8 personnes ensemble."
   - q: "À quelle distance de la Résidence Oasis se trouve le Royal Tulip ?"
-    a: "À 1 km, à pied. Le parc aquatique Marina d'Or se trouve juste à côté de l'hôtel. Le Rusica Park est à 600 m de la résidence, et la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m, soit une dizaine de minutes de marche."
+    a: "À 1 km, à pied. Le parc aquatique Marina d'Or se trouve juste à côté de l'hôtel. Le Rusica Park est à 600 m de la résidence, et la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m, soit une dizaine de minutes de marche."
   - q: "Peut-on aller à la plage du Royal Tulip sans dormir à l'hôtel ?"
     a: "L'hôtel a une plage privée payante. Le prix, les jours d'ouverture et les conditions se demandent directement à l'établissement. Les restaurants sont ouverts à tous, même sans dormir à l'hôtel. Pour le spa et les piscines, l'accès des visiteurs n'est pas confirmé. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km, reste gratuite."
   - q: "Quelle option convient mieux à une famille nombreuse ?"
@@ -28,7 +28,7 @@ faq:
     a: "Non. La résidence n'a ni piscine, ni restaurant, ni petit-déjeuner. Chaque appartement a une cuisine équipée. Pour une journée piscine, les parcs aquatiques de Rusica Park, à 600 m, et de Marina d'Or, à 1 km, sont ouverts aux visiteurs contre paiement, selon la saison."
 ---
 
-<p>Le <strong>Royal Tulip Skikda</strong>, hôtel 5 étoiles du front de mer de Filfila, convient à qui veut des services hôteliers et la mer au pied de l'hôtel. Un <strong>appartement meublé</strong>, à 1 km à pied de l'hôtel et à 700 m de la plage publique, convient mieux pour cuisiner, laver son linge et loger jusqu'à 8 personnes.</p>
+<p>Le <strong>Royal Tulip Skikda</strong>, hôtel 5 étoiles du front de mer de Filfila, convient à qui veut des services hôteliers et la mer au pied de l'hôtel. Un <strong>appartement meublé</strong>, à 1 km à pied de l'hôtel et à 600 m de la plage publique, convient mieux pour cuisiner, laver son linge et loger jusqu'à 8 personnes.</p>
 
 <p>Les deux adresses sont dans le même secteur : le choix ne porte donc pas sur la région à visiter, mais sur la façon de vivre le séjour. Cet article compare ce que chaque formule apporte, dit clairement ce qu'un appartement n'offre pas, et indique ce qu'un visiteur extérieur peut utiliser autour de l'hôtel.</p>
 
@@ -67,7 +67,7 @@ faq:
     <tr><th>Critère</th><th>Royal Tulip Skikda</th><th>Appartement à la Résidence Oasis</th></tr>
   </thead>
   <tbody>
-    <tr><td>Mer</td><td>En front de mer, plage privée payante</td><td>700 m à pied, plage publique gratuite</td></tr>
+    <tr><td>Mer</td><td>En front de mer, plage privée payante</td><td>600 m à pied, plage publique gratuite</td></tr>
     <tr><td>Repas</td><td>Restauration dans l'hôtel</td><td>Cuisine équipée, courses à faire</td></tr>
     <tr><td>Piscine</td><td>Annoncée, ouverture à confirmer</td><td>Aucune</td></tr>
     <tr><td>Accueil</td><td>Réception d'hôtel</td><td>Équipe joignable par WhatsApp, Telegram ou téléphone</td></tr>
@@ -86,7 +86,7 @@ faq:
   <li><strong>Royal Tulip</strong>, à 1 km : plage privée, accès payant</li>
   <li><strong>Marina d'Or</strong>, à 1 km, à côté de l'hôtel : <a href="/fr/blog/marina-dor-water-park-filfila">parc aquatique</a>, entrée payante</li>
   <li><strong>Rusica Park</strong>, à 600 m : <a href="/fr/blog/rusica-park-filfila">parc aquatique, piscines et plage privée</a>, accès payant</li>
-  <li><strong>Plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à 700 m : <a href="/fr/blog/plage-larbi-ben-mhidi">plage publique de 7 km de long</a>, gratuite</li>
+  <li><strong>Plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), à 600 m : <a href="/fr/blog/plage-larbi-ben-mhidi">plage publique de 7 km de long</a>, gratuite</li>
 </ul>
 
 <p>Les jours d'ouverture et les prix se vérifient auprès de chaque établissement, car ils varient avec la saison. Les <a href="/fr/restaurants">restaurants du Royal Tulip</a> sont ouverts à tous. Pour le spa ou les piscines, l'accès des personnes qui ne dorment pas à l'hôtel n'est pas confirmé : téléphoner avant de se déplacer.</p>
@@ -143,10 +143,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Vaut-il mieux réserver le Royal Tulip ou un appartement à Filfila ?</h3>
-<p class="p2">Cela dépend du séjour. Le <strong>Royal Tulip</strong>, hôtel 5 étoiles en front de mer, convient pour être servi et rester sur place. Un <strong>appartement meublé</strong>, à 1 km de l'hôtel et à 700 m de la plage publique, convient mieux pour cuisiner, rester une semaine ou loger jusqu'à 8 personnes ensemble.</p>
+<p class="p2">Cela dépend du séjour. Le <strong>Royal Tulip</strong>, hôtel 5 étoiles en front de mer, convient pour être servi et rester sur place. Un <strong>appartement meublé</strong>, à 1 km de l'hôtel et à 600 m de la plage publique, convient mieux pour cuisiner, rester une semaine ou loger jusqu'à 8 personnes ensemble.</p>
 
 <h3 class="p1">À quelle distance de la Résidence Oasis se trouve le Royal Tulip ?</h3>
-<p class="p2">À <strong>1 km, à pied</strong>. Le parc aquatique Marina d'Or se trouve juste à côté de l'hôtel. Le Rusica Park est à 600 m de la résidence, et la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 700 m, soit une dizaine de minutes de marche.</p>
+<p class="p2">À <strong>1 km, à pied</strong>. Le parc aquatique Marina d'Or se trouve juste à côté de l'hôtel. Le Rusica Park est à 600 m de la résidence, et la plage publique Larbi Ben M'hidi (côté Jeanne d'Arc) à 600 m, soit une dizaine de minutes de marche.</p>
 
 <h3 class="p1">Peut-on aller à la plage du Royal Tulip sans dormir à l'hôtel ?</h3>
 <p class="p2">L'hôtel a une <strong>plage privée payante</strong>. Le prix, les jours d'ouverture et les conditions se demandent directement à l'établissement. Les restaurants sont ouverts à tous, même sans dormir à l'hôtel. Pour le spa et les piscines, l'accès des visiteurs n'est pas confirmé. La plage publique Larbi Ben M'hidi (côté Jeanne d'Arc), longue de 7 km, reste gratuite.</p>

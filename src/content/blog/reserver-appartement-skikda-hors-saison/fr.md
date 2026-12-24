@@ -66,7 +66,7 @@ faq:
 
 <h3>La baignade</h3>
 
-<p>La mer reste assez chaude pour se baigner jusqu'en novembre. En 2023, les postes de secours étaient ouverts du 17 juin au 30 septembre. En octobre et en novembre, personne ne surveille : jamais seul, jamais par mer agitée. Urgence : 14 ou 1021. La plage publique est à 700 m, et les autres sont sur la page des <a href="/fr/attractions">plages et sorties</a>.</p>
+<p>La mer reste assez chaude pour se baigner jusqu'en novembre. En 2023, les postes de secours étaient ouverts du 17 juin au 30 septembre. En octobre et en novembre, personne ne surveille : jamais seul, jamais par mer agitée. Urgence : 14 ou 1021. La plage publique est à 600 m, et les autres sont sur la page des <a href="/fr/attractions">plages et sorties</a>.</p>
 
 <h3>La forêt</h3>
 

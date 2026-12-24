@@ -12,7 +12,7 @@ faq:
   - q: "Is a scooter practical between Filfila and Skikda?"
     a: "The trip is about 20 km, partly on an expressway. A 50 cc scooter is poorly suited to it; a 125 cc copes better, in daylight and dry weather. For Collo or Cap Bougaroun, choose a car or a real motorbike."
   - q: "What are the options without a scooter?"
-    a: "Car rental for excursions, a taxi for a single trip and walking for the beach, 700 m from the residence."
+    a: "Car rental for excursions, a taxi for a single trip and walking for the beach, 600 m from the residence."
   - q: "Where can you park a two-wheeler at Résidence Oasis?"
     a: "On the street opposite the residence, free of charge. There is no attendant and no fence, so bring a strong lock and a cover."
 ---
@@ -91,7 +91,7 @@ faq:
     <tr><td>Taxi</td><td>No formalities</td><td>Fare to agree for each trip</td></tr>
     <tr><td>Taxi for the day</td><td>Several stops in the wilaya</td><td>Book the day before</td></tr>
     <tr><td>Own bicycle</td><td>Short, quiet rides</td><td>Avoid the expressway</td></tr>
-    <tr><td>Walking</td><td>Beach 700 m away, Rusica Park 600 m</td><td>Only around the residence</td></tr>
+    <tr><td>Walking</td><td>Beach 600 m away, Rusica Park 600 m</td><td>Only around the residence</td></tr>
   </tbody>
 </table>
 
@@ -120,7 +120,7 @@ faq:
 <p class="p2">The trip is about <strong>20 km</strong>, partly on an expressway. A 50 cc scooter is poorly suited to it; a 125 cc copes better, in daylight and dry weather. For Collo or Cap Bougaroun, choose a car or a real motorbike.</p>
 
 <h3 class="p1">What are the options without a scooter?</h3>
-<p class="p2"><a href="/en/blog/location-voiture-skikda">Car rental</a> for excursions, a <strong>taxi</strong> for a single trip and walking for the beach, 700 m from the residence.</p>
+<p class="p2"><a href="/en/blog/location-voiture-skikda">Car rental</a> for excursions, a <strong>taxi</strong> for a single trip and walking for the beach, 600 m from the residence.</p>
 
 <h3 class="p1">Where can you park a two-wheeler at Résidence Oasis?</h3>
 <p class="p2">On the <strong>street opposite the residence</strong>, free of charge. There is no attendant and no fence, so bring a strong lock and a cover.</p>

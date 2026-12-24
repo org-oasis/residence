@@ -91,7 +91,7 @@ faq:
 <p>Au-delà du logement, un séjour multigénérationnel réussi tient aussi au rythme imposé aux journées. Les grands-parents apprécient généralement des matinées calmes et une plage proche, pendant que les enfants ont besoin d'activités plus actives dans l'après-midi.</p>
 
 <ul>
-  <li>Matinée à la plage de Filfila, à 700 m de la résidence, avant la chaleur la plus forte</li>
+  <li>Matinée à la plage de Filfila, à 600 m de la résidence, avant la chaleur la plus forte</li>
   <li>Repas de midi en commun sur la terrasse du F3, pratique pour réunir tout le groupe autour d'une même table</li>
   <li>Après-midi plus calme pour les aînés, pendant qu'une partie du groupe part en excursion vers Stora ou Collo</li>
   <li>Soirée en terrasse une fois la chaleur retombée, moment généralement le plus apprécié par toutes les générations réunies</li>

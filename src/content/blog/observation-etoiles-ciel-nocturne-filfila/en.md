@@ -21,7 +21,7 @@ faq:
   - q: "Do you need equipment to stargaze in Filfila?"
     a: "No, the essentials are visible to the naked eye: the Milky Way on a moonless night, the main constellations and the brightest planets such as Venus or Jupiter. A regular pair of binoculars already reveals more detail, especially in star clusters. A small telescope is a nice bonus for enthusiasts but is in no way necessary for a first, satisfying night of observation."
   - q: "Where can you stargaze from Résidence Oasis?"
-    a: "A F3's private terrace offers the simplest comfort, without leaving the apartment, just 700 m from the sea. Larbi Ben M'hidi beach (Jeanne d'Arc side) in the early evening, once swimmers have left, opens up a wide, unobstructed horizon over the sea. The edges of the Filfila massif are darker still, but the forest is closed to the public during the fire season: it is better to stay on the beach or the terrace."
+    a: "A F3's private terrace offers the simplest comfort, without leaving the apartment, just 600 m from the sea. Larbi Ben M'hidi beach (Jeanne d'Arc side) in the early evening, once swimmers have left, opens up a wide, unobstructed horizon over the sea. The edges of the Filfila massif are darker still, but the forest is closed to the public during the fire season: it is better to stay on the beach or the terrace."
   - q: "Is it safe to go stargazing at night in Filfila?"
     a: "On the beach or the terrace, yes, with no particular precaution beyond ordinary evening common sense. The wooded massif, on the other hand, is best avoided after dark. In 2026, forests were closed to the public from 1 May to the end of October because of the fire risk: check the year's dates with the municipality or the forestry service (Conservation des forêts). Stargazing is simpler from the beach or the apartment."
   - q: "Can you see the Milky Way from Filfila?"
@@ -69,7 +69,7 @@ faq:
     <tr><th>Spot</th><th>Advantage</th><th>What to bring</th></tr>
   </thead>
   <tbody>
-    <tr><td>F3 private terrace</td><td>Total comfort, no travel, 700 m from the sea</td><td>Nothing special</td></tr>
+    <tr><td>F3 private terrace</td><td>Total comfort, no travel, 600 m from the sea</td><td>Nothing special</td></tr>
     <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side) at dusk</td><td>Open horizon over the sea, darkness sets in fast after sunset</td><td>A mat or blanket, a torch for the walk</td></tr>
     <tr><td>Edges of the Filfila massif</td><td>Even darker sky, away from the rare residential lights</td><td>Forest closed to the public during the fire season; beach or terrace simpler</td></tr>
     <tr><td>Heights near Cap Bougaroun</td><td>Wide panorama and greater isolation</td><td>Plan the trip during the day, return early</td></tr>
@@ -128,7 +128,7 @@ faq:
 
 <h2>Where to stay to enjoy Filfila's night sky</h2>
 
-<p>To easily combine daytime beach time with evening stargazing, staying directly in the Jeanne d'Arc district in Filfila is the most practical option. Résidence Oasis is located 700 m from the sea, allowing you to reach the beach on foot at the end of the day without relying on a car. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a studio for a couple to a F3 with private terrace for a family wanting to enjoy the sky without leaving the apartment.</p>
+<p>To easily combine daytime beach time with evening stargazing, staying directly in the Jeanne d'Arc district in Filfila is the most practical option. Résidence Oasis is located 600 m from the sea, allowing you to reach the beach on foot at the end of the day without relying on a car. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different formats, from a studio for a couple to a F3 with private terrace for a family wanting to enjoy the sky without leaving the apartment.</p>
 
 {{PRICING_TABLE}}
 
@@ -154,7 +154,7 @@ faq:
 <p class="p2">No, the essentials are visible <strong>to the naked eye</strong>: Milky Way, main constellations and the brightest planets. A pair of binoculars already reveals more detail; a telescope is a nice bonus, never a requirement.</p>
 
 <h3 class="p1">Where can you stargaze from Résidence Oasis?</h3>
-<p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3's private terrace</a> offers the simplest comfort, <strong>700 m from the sea</strong>. Larbi Ben M'hidi beach (Jeanne d'Arc side) in the early evening also opens up a wide horizon once swimmers have left.</p>
+<p class="p2">The <a href="/en/apartments/f3-terrasse-7">F3's private terrace</a> offers the simplest comfort, <strong>600 m from the sea</strong>. Larbi Ben M'hidi beach (Jeanne d'Arc side) in the early evening also opens up a wide horizon once swimmers have left.</p>
 
 <h3 class="p1">Is it safe to go stargazing at night in Filfila?</h3>
 <p class="p2">On the beach or the terrace, yes, with no particular precaution. The <strong>wooded massif</strong> is best avoided at night, and closed to the public during the fire season (in 2026, from 1 May to the end of October). For a daytime outing, see the <a href="/en/blog/randonnee-foret-filfila">hike in the Filfila massif</a>.</p>

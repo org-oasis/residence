@@ -112,7 +112,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Pour les courses, Filfila suffit au quotidien et Skikda au reste. Une grande course avant l'arrivée, un sac isotherme et quelques billets en dinars règlent l'essentiel. Le temps gagné sur la route se passe à la plage, à 700 m de la résidence.</p>
+<p>Pour les courses, Filfila suffit au quotidien et Skikda au reste. Une grande course avant l'arrivée, un sac isotherme et quelques billets en dinars règlent l'essentiel. Le temps gagné sur la route se passe à la plage, à 600 m de la résidence.</p>
 
 <h2 class="p3">FAQ</h2>
 

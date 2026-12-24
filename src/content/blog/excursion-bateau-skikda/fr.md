@@ -121,7 +121,7 @@ faq:
 
 <h2>Combiner excursion en bateau et séjour à Filfila</h2>
 
-<p>Loger à Filfila, à 700 m de la mer, facilite l'organisation d'une excursion en bateau depuis Stora, accessible en une demi-heure en voiture. Après une matinée en mer, se reposer dans un appartement climatisé ou profiter du F2 avec jacuzzi privatif complète agréablement la journée. Pour les familles, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace nécessaire pour étendre le linge de bain et se reposer après une sortie en mer.</p>
+<p>Loger à Filfila, à 600 m de la mer, facilite l'organisation d'une excursion en bateau depuis Stora, accessible en une demi-heure en voiture. Après une matinée en mer, se reposer dans un appartement climatisé ou profiter du F2 avec jacuzzi privatif complète agréablement la journée. Pour les familles, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace nécessaire pour étendre le linge de bain et se reposer après une sortie en mer.</p>
 
 <p>Pour combiner l'excursion avec d'autres activités nautiques de la région, la plage Larbi Ben M'hidi (côté Jeanne d'Arc) et la plage de Stora restent des points de repère faciles à intégrer dans un programme de plusieurs jours. La <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu de la proximité entre l'hébergement et la côte.</p>
 

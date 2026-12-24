@@ -28,7 +28,7 @@ faq:
     a: "The swimming season runs from June to November, with water reaching around 26°C in August. July-August remains the most requested period because it matches school holidays, but booking early becomes essential since that is also the peak period for diaspora returns."
 ---
 
-<p>A <strong>homeland holiday in Skikda</strong> is planned like any organised trip: choosing an arrival airport between Constantine (about 100 km away) and Annaba (about 100 km away), since no airport serves Skikda itself, then deciding between staying with family and booking an independent apartment. More and more diaspora families combine both, with accommodation in Filfila, 700 m from the sea, for the days they want their own pace.</p>
+<p>A <strong>homeland holiday in Skikda</strong> is planned like any organised trip: choosing an arrival airport between Constantine (about 100 km away) and Annaba (about 100 km away), since no airport serves Skikda itself, then deciding between staying with family and booking an independent apartment. More and more diaspora families combine both, with accommodation in Filfila, 600 m from the sea, for the days they want their own pace.</p>
 
 <p>Coming back every summer to see parents, grandparents and cousins is always a moment to look forward to, but the practical organisation often raises the same questions: where to sleep without overcrowding a family home that is already full, how to budget for a stay that can last several weeks, and which apartment size suits a group spanning several generations. This article covers the practical markers for organising a homeland trip to Skikda without surprises, from the airport arrival to booking the apartment.</p>
 
@@ -42,7 +42,7 @@ faq:
 
 <h3>Staying independent without moving away from relatives</h3>
 
-<p>Staying in Filfila does not cut you off from family settled in town or a nearby village: the distance is generally covered by car in under an hour depending on the neighbourhood, which leaves the freedom to spend the day with relatives and come back to sleep in a quiet place, 700 m from the sea, ready for the beach the next morning.</p>
+<p>Staying in Filfila does not cut you off from family settled in town or a nearby village: the distance is generally covered by car in under an hour depending on the neighbourhood, which leaves the freedom to spend the day with relatives and come back to sleep in a quiet place, 600 m from the sea, ready for the beach the next morning.</p>
 
 <h2>How to reach Skikda from abroad: the two reference airports</h2>
 

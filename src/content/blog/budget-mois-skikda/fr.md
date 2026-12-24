@@ -25,7 +25,7 @@ faq:
   - q: "L'eau et l'électricité sont-elles à payer en plus ?"
     a: "Non, l'eau, l'électricité et le Wi-Fi sont compris dans le prix de la nuit, et aucune caution n'est demandée. Seules les personnes au-delà de la capacité donnent lieu à un supplément de {{EXTRA_PERSON_EUR}} € par nuit chacune."
   - q: "Faut-il une voiture pour un mois à Filfila ?"
-    a: "Pas pour la plage, à 700 m à pied. Le centre de Skikda est à environ 20 km et Stora à 22 km : avec plusieurs sorties par semaine, il faut comparer un prix de location au mois avec le prix des taxis."
+    a: "Pas pour la plage, à 600 m à pied. Le centre de Skikda est à environ 20 km et Stora à 22 km : avec plusieurs sorties par semaine, il faut comparer un prix de location au mois avec le prix des taxis."
 ---
 
 <p>Un <strong>mois à Skikda</strong> se budgète d'abord sur le logement : à partir de {{TIER_STUDIO_EUR}} € la nuit pour un studio au tarif de base, avec 10 % de remise dès 7 nuits. Trente nuits reviennent donc au prix de 27. L'eau, l'électricité et le Wi-Fi sont compris ; les repas et les trajets font varier le reste.</p>
@@ -91,7 +91,7 @@ faq:
     <tr><th>Trajet depuis Filfila</th><th>Distance</th><th>Durée sans circulation</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>700 m</td><td>environ 10 minutes à pied</td></tr>
+    <tr><td>Plage Larbi Ben M'hidi (côté Jeanne d'Arc)</td><td>600 m</td><td>environ 10 minutes à pied</td></tr>
     <tr><td>Centre de Skikda</td><td>environ 20 km</td><td>25 minutes en voiture</td></tr>
     <tr><td>Stora</td><td>environ 22 km</td><td>un peu moins de 30 minutes</td></tr>
     <tr><td>Annaba</td><td>85 km</td><td>1 h 25</td></tr>
@@ -137,4 +137,4 @@ faq:
 <p class="p2">Non, <strong>l'eau, l'électricité et le Wi-Fi sont compris</strong> dans le prix de la nuit, et aucune caution n'est demandée. Seules les personnes au-delà de la capacité donnent lieu à un supplément de {{EXTRA_PERSON_EUR}} € par nuit chacune.</p>
 
 <h3 class="p1">Faut-il une voiture pour un mois à Filfila ?</h3>
-<p class="p2">Pas pour la plage, à <strong>700 m à pied</strong>. Le centre de Skikda est à environ 20 km et Stora à 22 km : avec plusieurs sorties par semaine, il faut comparer un prix de location au mois avec le prix des taxis.</p>
+<p class="p2">Pas pour la plage, à <strong>600 m à pied</strong>. Le centre de Skikda est à environ 20 km et Stora à 22 km : avec plusieurs sorties par semaine, il faut comparer un prix de location au mois avec le prix des taxis.</p>

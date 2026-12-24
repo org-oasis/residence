@@ -97,7 +97,7 @@ faq:
 
 <h2>Where to stay depending on the period chosen</h2>
 
-<p>Résidence Oasis, in Filfila, sits 700 m from the sea, making it a practical base whatever period you choose. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with a rate grid that varies noticeably depending on the season chosen.</p>
+<p>Résidence Oasis, in Filfila, sits 600 m from the sea, making it a practical base whatever period you choose. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different stay formats, from couples to extended families, with a rate grid that varies noticeably depending on the season chosen.</p>
 
 <h3>Booking and practical terms</h3>
 
@@ -115,7 +115,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>The <strong>best time to visit Skikda</strong> depends mostly on the traveller's priorities: maximum warmth and summer buzz in July-August, the best weather-quiet balance in June and September, or budget and authenticity in low season. In every case, staying in Filfila, 700 m from the sea, lets you make the most of the stay whatever period you choose. To picture the residence before choosing your dates, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each season and activity in more depth.</p>
+<p>The <strong>best time to visit Skikda</strong> depends mostly on the traveller's priorities: maximum warmth and summer buzz in July-August, the best weather-quiet balance in June and September, or budget and authenticity in low season. In every case, staying in Filfila, 600 m from the sea, lets you make the most of the stay whatever period you choose. To picture the residence before choosing your dates, the <a href="/en/gallery">residence photo gallery</a> gives a concrete look, and <a href="/en/blog">more tips on the blog</a> cover each season and activity in more depth.</p>
 
 <h2 class="p3">FAQ</h2>
 

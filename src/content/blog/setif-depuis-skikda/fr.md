@@ -95,7 +95,7 @@ faq:
 
 <h2>Loger à Filfila avant ou après Sétif</h2>
 
-<p>La Résidence Oasis est à 700 m de la mer, avec un stationnement gratuit dans la rue en face. L'arrivée se fait à partir de 14 h, ce qui laisse le temps de visiter Sétif le matin en venant de l'ouest. Les <a href="/fr/apartments">studios, F2 et F3</a> sont proposés à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
+<p>La Résidence Oasis est à 600 m de la mer, avec un stationnement gratuit dans la rue en face. L'arrivée se fait à partir de 14 h, ce qui laisse le temps de visiter Sétif le matin en venant de l'ouest. Les <a href="/fr/apartments">studios, F2 et F3</a> sont proposés à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

@@ -25,7 +25,7 @@ faq:
   - q: "What if my flight lands at night?"
     a: "Book a driver and agree the time with the owner before the journey. Tell both of them if there is a delay."
   - q: "Should I rent a car for the stay?"
-    a: "Not for the beach, 700 m away on foot. A car is useful for the centre of Skikda, Stora and the other beaches."
+    a: "Not for the beach, 600 m away on foot. A car is useful for the centre of Skikda, Stora and the other beaches."
 ---
 
 <p>The <strong>airport transfer to Filfila</strong> is by road, over about 100 km, from Constantine as well as from Annaba. Résidence Oasis has no shuttle. You have four options: a taxi, a driver booked in advance, a rental car or a relative. Choose before the flight, with an agreed price.</p>
@@ -124,4 +124,4 @@ faq:
 <p class="p2">Book a driver and <strong>agree the time with the owner</strong> before the journey. Tell both of them if there is a delay.</p>
 
 <h3 class="p1">Should I rent a car for the stay?</h3>
-<p class="p2">Not for the beach, <strong>700 m away on foot</strong>. A car is useful for the centre of Skikda, Stora and the other beaches.</p>
+<p class="p2">Not for the beach, <strong>600 m away on foot</strong>. A car is useful for the centre of Skikda, Stora and the other beaches.</p>

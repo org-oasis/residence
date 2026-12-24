@@ -10,7 +10,7 @@ faq:
   - q: "Are Skikda's beaches supervised in summer?"
     a: "Yes, at the beaches where swimming is authorised, where the civil protection service sets up its posts in summer. In 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm. Elsewhere, or outside those hours, do not count on a lifeguard. Even near a post, an adult should keep the children in sight."
   - q: "How far is Résidence Oasis from family-friendly beaches?"
-    a: "Résidence Oasis sits 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children."
+    a: "Résidence Oasis sits 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children."
   - q: "What gear should you bring to the beach with young children?"
     a: "A hat, high-SPF sunscreen, armbands or an age-appropriate float, water shoes for rocky areas, a parasol or beach tent, and enough water. A waterproof bag for wet items makes the trip back to the apartment easier."
   - q: "What is the best time to take children to the beach in Skikda?"
@@ -101,7 +101,7 @@ faq:
 
 <h2>Staying near Filfila's family-friendly beaches</h2>
 
-<p>Staying close to the sea greatly simplifies organising a trip with young children: less driving with beach gear, an easy option to head back for a nap, and the flexibility to cut a session short if a child gets tired. Résidence Oasis, 700 m from the sea in the Jeanne d'Arc district of Filfila, directly addresses this need.</p>
+<p>Staying close to the sea greatly simplifies organising a trip with young children: less driving with beach gear, an easy option to head back for a nap, and the flexibility to cut a session short if a child gets tired. Résidence Oasis, 600 m from the sea in the Jeanne d'Arc district of Filfila, directly addresses this need.</p>
 
 <p>For a family of 4 to 8, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to lay out towels, dry beach gear and watch children playing outside without leaving the apartment. The equipped kitchen also makes it easy to quickly prepare a meal or snack between swimming sessions, a real asset for pacing the day with children. All the residence's <a href="/en/apartments">available studios and F2/F3 units</a> sit at the same distance from the sea, for smaller families.</p>
 
@@ -127,7 +127,7 @@ faq:
 <p class="p2">Yes, at the beaches where swimming is authorised, where the civil protection service sets up its posts <strong>in summer</strong>. In 2023 they were staffed from 17 June to 30 September, from 9 am to 7 pm. Elsewhere, or outside those hours, do not count on a lifeguard.</p>
 
 <h3 class="p1">How far is Résidence Oasis from family-friendly beaches?</h3>
-<p class="p2">Résidence Oasis sits <strong>700 m from Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
+<p class="p2">Résidence Oasis sits <strong>600 m from Larbi Ben M'hidi beach</strong> (Jeanne d'Arc side), in the Jeanne d'Arc district of Filfila: an 8 to 10-minute walk, a little more with young children. See the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> for a family stay.</p>
 
 <h3 class="p1">What gear should you bring to the beach with young children?</h3>
 <p class="p2">A hat, <strong>high-SPF sunscreen</strong>, armbands or an age-appropriate float, water shoes for rocky areas, a parasol or beach tent, and enough water. A waterproof bag for wet items makes the trip back easier.</p>

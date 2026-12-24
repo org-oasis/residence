@@ -14,7 +14,7 @@ faq:
   - q: "Can you combine Collo with a day at the beach?"
     a: "Yes, but it's better to treat Collo as a separate excursion rather than a quick stop. The round trip already takes up a good part of the day, leaving little time for a proper swim the same day on top of lunch."
   - q: "Where should you stay to plan a food trip to Collo?"
-    a: "The Jeanne d'Arc district in Filfila remains the most practical starting point, 700 m from the sea and with direct access to the road heading west. Résidence Oasis offers seven apartments there, from studio to F3 with terrace, to combine daily beach time with occasional food excursions."
+    a: "The Jeanne d'Arc district in Filfila remains the most practical starting point, 600 m from the sea and with direct access to the road heading west. Résidence Oasis offers seven apartments there, from studio to F3 with terrace, to combine daily beach time with occasional food excursions."
 ---
 
 <p><strong>Fresh fish in Collo</strong> is best eaten at the small restaurants of the village, about 1 hour 35 minutes' drive from Filfila, on the western coast of the Skikda region. The choice there is more modest than in Stora, but the fish comes straight from local fishing, in a village atmosphere still largely untouched by beach tourism.</p>
@@ -95,7 +95,7 @@ faq:
 
 <h2>Where to stay to easily plan a trip to Collo</h2>
 
-<p>To combine daily beaches with an occasional trip to Collo, staying in the Jeanne d'Arc district in Filfila remains the most practical solution. Résidence Oasis sits 700 m from the sea, with direct access to the road heading west. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>To combine daily beaches with an occasional trip to Collo, staying in the Jeanne d'Arc district in Filfila remains the most practical solution. Résidence Oasis sits 600 m from the sea, with direct access to the road heading west. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <h3>Booking and practical terms</h3>
 
@@ -123,4 +123,4 @@ faq:
 <p class="p2">Yes, but it's better to treat Collo as a <strong>separate excursion</strong>. The round trip already takes up a good part of the day, leaving little time for a proper swim the same day.</p>
 
 <h3 class="p1">Where should you stay to plan a food trip to Collo?</h3>
-<p class="p2">The Jeanne d'Arc district in Filfila remains the most practical starting point, <strong>700 m from the sea</strong>. Résidence Oasis offers seven apartments there, from studio to F3 with terrace, to combine daily beach time with food excursions.</p>
+<p class="p2">The Jeanne d'Arc district in Filfila remains the most practical starting point, <strong>600 m from the sea</strong>. Résidence Oasis offers seven apartments there, from studio to F3 with terrace, to combine daily beach time with food excursions.</p>

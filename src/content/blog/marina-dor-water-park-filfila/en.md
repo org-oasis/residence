@@ -66,7 +66,7 @@ faq:
   </thead>
   <tbody>
     <tr><td><a href="/en/blog/rusica-park-filfila">Rusica Park</a></td><td>600 m</td><td>Hotel, water park and private beach, entrance fee</td></tr>
-    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side)</td><td>700 m</td><td>Free public beach, 7 km long</td></tr>
+    <tr><td><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side)</td><td>600 m</td><td>Free public beach, 7 km long</td></tr>
     <tr><td>Royal Tulip</td><td>1 km</td><td>Hotel and private beach, entrance fee</td></tr>
   </tbody>
 </table>
@@ -85,7 +85,7 @@ faq:
 
 <h2>Water park or beach</h2>
 
-<p>The public beach is free and 700 m away. A water park adds slides, for an entry price that you should check. Keep the park for a day when the sea is rough, once you have confirmed that it is open.</p>
+<p>The public beach is free and 600 m away. A water park adds slides, for an entry price that you should check. Keep the park for a day when the sea is rough, once you have confirmed that it is open.</p>
 
 <h3>With a baby</h3>
 

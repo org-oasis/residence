@@ -143,7 +143,7 @@ describe("parking is free street parking, with no guard and no fence", () => {
   });
 });
 
-describe("Larbi Ben M'hidi, the former Jeanne d'Arc beach, is 700 m away on foot", () => {
+describe("Larbi Ben M'hidi, the former Jeanne d'Arc beach, is 600 m away on foot", () => {
   // 7 km is how long the beach is, never how far it is.
   const PATTERNS = {
     fr: /à (?:environ )?7 km|\(~7 km\)|2 km des (?:premières )?plages/giu,
@@ -169,8 +169,8 @@ describe("Larbi Ben M'hidi, the former Jeanne d'Arc beach, is 700 m away on foot
   const unexplained = (text) => text.split("\n").filter((line) => BEACH.test(line) && !FORMER_NAME.test(line) && !EXEMPT.test(line));
 
   test("no paragraph names it without the Jeanne d'Arc side", () => {
-    expect(unexplained("La plage Larbi Ben M'hidi est à 700 m.")).toHaveLength(1);
-    expect(unexplained("La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 700 m.")).toEqual([]);
+    expect(unexplained("La plage Larbi Ben M'hidi est à 600 m.")).toHaveLength(1);
+    expect(unexplained("La plage Larbi Ben M'hidi (côté Jeanne d'Arc) est à 600 m.")).toEqual([]);
     expect(ARTICLES.filter(({ text }) => unexplained(text).length > 0).map(({ id }) => id)).toEqual([]);
     const locales = join(import.meta.dir, "../src/locales");
     expect(readdirSync(locales).filter((file) => unexplained(readFileSync(join(locales, file), "utf8")).length > 0)).toEqual([]);

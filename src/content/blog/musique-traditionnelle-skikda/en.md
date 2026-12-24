@@ -84,7 +84,7 @@ faq:
 
 <h2>Organizing your stay to enjoy local culture</h2>
 
-<p>Staying in Filfila, 700 m from the sea, keeps you close to the beaches while giving easy access to Skikda town centre, 20 km away, where most craft shops and any occasional cultural events are concentrated. The <a href="/en/gallery">residence photo gallery</a> gives a sense of the stay's setting, best complemented by a trip to the town centre for the cultural side of the journey.</p>
+<p>Staying in Filfila, 600 m from the sea, keeps you close to the beaches while giving easy access to Skikda town centre, 20 km away, where most craft shops and any occasional cultural events are concentrated. The <a href="/en/gallery">residence photo gallery</a> gives a sense of the stay's setting, best complemented by a trip to the town centre for the cultural side of the journey.</p>
 
 <h3>Booking and practical terms</h3>
 

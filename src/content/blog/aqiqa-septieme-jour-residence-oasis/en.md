@@ -46,7 +46,7 @@ faq:
 
 <p>The aqiqa is a tradition widespread among Muslim families, marking a child's birth with a family meal and, depending on each family's customs, a ritual sacrifice around the seventh day after birth. It's a gathering rather than a formal reception, often limited to close parents, grandparents, and a few members of the extended family.</p>
 
-<p>For a family staying in Filfila, or choosing this moment to bring together relatives from afar, the residence offers seven independent apartments on the same site, 700 m from the sea. Housing the family follows the usual booking process. The aqiqa meal, however, comes under the same rule as the <a href="/en/blog/fete-fiancailles-residence-oasis">khotba</a> or the <a href="/en/blog/fete-mariage-residence-oasis">wedding</a>: the owner's agreement first.</p>
+<p>For a family staying in Filfila, or choosing this moment to bring together relatives from afar, the residence offers seven independent apartments on the same site, 600 m from the sea. Housing the family follows the usual booking process. The aqiqa meal, however, comes under the same rule as the <a href="/en/blog/fete-fiancailles-residence-oasis">khotba</a> or the <a href="/en/blog/fete-mariage-residence-oasis">wedding</a>: the owner's agreement first.</p>
 
 <h2>Is There a Fixed Date to Respect for the Ceremony?</h2>
 

@@ -58,7 +58,7 @@ faq:
 
 <h3>A fourth day to rest</h3>
 
-<p>Keep one day without the bike, for Larbi Ben M'hidi beach (Jeanne d'Arc side) 700 m away, or to move a stage in case of rain or wind.</p>
+<p>Keep one day without the bike, for Larbi Ben M'hidi beach (Jeanne d'Arc side) 600 m away, or to move a stage in case of rain or wind.</p>
 
 <h2>Which motorbike, which equipment?</h2>
 
@@ -86,7 +86,7 @@ faq:
 
 <h2>Staying in Filfila and parking the motorbike</h2>
 
-<p><strong>Résidence Oasis</strong> is 700 m from the beach. Vehicles are left free of charge on the street opposite, with no attendant and no fence: bring a strong lock, use an anchor point if possible, add a cover, and take the luggage in every evening. Silence is requested from 22:00 to 7:00, so no engine idling under the windows.</p>
+<p><strong>Résidence Oasis</strong> is 600 m from the beach. Vehicles are left free of charge on the street opposite, with no attendant and no fence: bring a strong lock, use an anchor point if possible, add a cover, and take the luggage in every evening. Silence is requested from 22:00 to 7:00, so no engine idling under the windows.</p>
 
 <p>For a group, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> sleeps up to 8 people, with 2 bedrooms and space for helmets and jackets. It starts from {{TIER_F3_EUR}} € / {{TIER_F3_DZD}} DA per night in low season. For two to four people, an F2 starts from {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA. Every apartment has a washing machine, handy after three days on the road.</p>
 

@@ -19,7 +19,7 @@ faq:
   - q: "Quelle plage privilégier pour la tranquillité ?"
     a: "Le plus simple est de rester sur Larbi Ben M'hidi (côté Jeanne d'Arc) et de s'éloigner des accès principaux : la plage s'étend sur environ 7 km, et l'affluence y baisse nettement tôt le matin et en fin de journée. Pour se baigner, mieux vaut rester entre les postes de secours. La Grande Plage, à Aïn Zouit, offre aussi beaucoup d'espace, mais elle demande un trajet d'environ 33 km en voiture."
   - q: "Quelle plage est la plus proche de la Résidence Oasis ?"
-    a: "La Résidence Oasis se trouve à 700 m de la mer, dans le quartier Jeanne d'Arc, ce qui place la plage Larbi Ben M'hidi comme option la plus proche et la plus rapide d'accès, à pied ou en quelques minutes en voiture."
+    a: "La Résidence Oasis se trouve à 600 m de la mer, dans le quartier Jeanne d'Arc, ce qui place la plage Larbi Ben M'hidi comme option la plus proche et la plus rapide d'accès, à pied ou en quelques minutes en voiture."
   - q: "Les plages de Filfila sont-elles adaptées aux enfants ?"
     a: "Oui globalement, la plupart des plages de Filfila présentent une pente douce et une eau peu profonde sur les premiers mètres, ce qui convient aux familles. Il reste toutefois recommandé de surveiller les enfants en permanence et de privilégier les zones les moins fréquentées par les embarcations."
   - q: "Quelle est la saison de baignade à Filfila ?"
@@ -34,7 +34,7 @@ faq:
 
 <h2>Larbi Ben M'hidi (côté Jeanne d'Arc) : la plage de référence à Filfila</h2>
 
-<p>La <strong>plage Larbi Ben M'hidi</strong>, connue historiquement sous le nom de plage Jeanne d'Arc, constitue le cœur balnéaire du quartier. Elle bénéficie d'un sable fin, d'une pente douce à l'entrée de l'eau et d'un accès direct depuis les résidences meublées du secteur, dont la Résidence Oasis à 700 m.</p>
+<p>La <strong>plage Larbi Ben M'hidi</strong>, connue historiquement sous le nom de plage Jeanne d'Arc, constitue le cœur balnéaire du quartier. Elle bénéficie d'un sable fin, d'une pente douce à l'entrée de l'eau et d'un accès direct depuis les résidences meublées du secteur, dont la Résidence Oasis à 600 m.</p>
 
 <h3>Pourquoi elle reste le choix par défaut</h3>
 
@@ -109,7 +109,7 @@ faq:
 
 <h2>Se loger près des plages de Filfila</h2>
 
-<p>Loger directement à Filfila simplifie considérablement l'accès aux plages, notamment à Larbi Ben M'hidi. La Résidence Oasis, à 700 m de la mer dans le quartier Jeanne d'Arc, permet de rejoindre le sable à pied en quelques minutes, matin comme soir, sans dépendre d'un véhicule pour l'essentiel du séjour.</p>
+<p>Loger directement à Filfila simplifie considérablement l'accès aux plages, notamment à Larbi Ben M'hidi. La Résidence Oasis, à 600 m de la mer dans le quartier Jeanne d'Arc, permet de rejoindre le sable à pied en quelques minutes, matin comme soir, sans dépendre d'un véhicule pour l'essentiel du séjour.</p>
 
 <p>Pour une famille souhaitant profiter des plages tout en gardant de l'espace pour se reposer, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre une terrasse pour faire sécher les affaires de plage et prolonger la soirée en extérieur. Pour un couple, le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> permet de combiner journée à la plage et détente en fin d'après-midi. L'ensemble des <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la résidence se trouve à la même distance de la mer.</p>
 
@@ -128,7 +128,7 @@ faq:
 <p class="p2">Le plus simple est de rester sur <strong>Larbi Ben M'hidi</strong> (côté Jeanne d'Arc) et de s'éloigner des accès principaux : la plage s'étend sur environ 7 km, et l'affluence y baisse tôt le matin et en fin de journée. Pour se baigner, mieux vaut rester entre les postes de secours. La Grande Plage, à Aïn Zouit, est à environ 33 km en voiture.</p>
 
 <h3 class="p1">Quelle plage est la plus proche de la Résidence Oasis ?</h3>
-<p class="p2">La Résidence Oasis se trouve à <strong>700 m de la mer</strong>, dans le quartier Jeanne d'Arc, ce qui place la plage Larbi Ben M'hidi comme option la plus proche et la plus rapide d'accès, à pied ou en quelques minutes en voiture.</p>
+<p class="p2">La Résidence Oasis se trouve à <strong>600 m de la mer</strong>, dans le quartier Jeanne d'Arc, ce qui place la plage Larbi Ben M'hidi comme option la plus proche et la plus rapide d'accès, à pied ou en quelques minutes en voiture.</p>
 
 <h3 class="p1">Les plages de Filfila sont-elles adaptées aux enfants ?</h3>
 <p class="p2">Oui globalement, la plupart des plages de Filfila présentent une <strong>pente douce et une eau peu profonde</strong> sur les premiers mètres, ce qui convient aux familles. Il reste recommandé de surveiller les enfants en permanence.</p>

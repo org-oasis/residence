@@ -34,7 +34,7 @@ faq:
 
 <h2>On Larbi Ben M'hidi beach (Jeanne d'Arc side)</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is within walking distance of the district: 700 m, about ten minutes. The firm sand just above the wet strip holds better underfoot than the dry, soft sand higher up.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is within walking distance of the district: 600 m, about ten minutes. The firm sand just above the wet strip holds better underfoot than the dry, soft sand higher up.</p>
 
 <h3>Choosing your spot</h3>
 

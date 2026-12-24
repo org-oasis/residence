@@ -16,7 +16,7 @@ faq:
   - q: "Can you get to Grande Plage without a car?"
     a: "It is difficult. No regular line from Filfila could be confirmed. A taxi is possible if the fare and the return time are agreed before leaving."
   - q: "Is it better to stay in Filfila or near Grande Plage?"
-    a: "Filfila is more practical day to day: the sea is 700 m away on foot and the neighbourhood shops are close. Grande Plage works very well as a day trip. See the available apartments."
+    a: "Filfila is more practical day to day: the sea is 600 m away on foot and the neighbourhood shops are close. Grande Plage works very well as a day trip. See the available apartments."
 ---
 
 <p><strong>Skikda's Grande Plage</strong> lies west of the city, in the commune of Aïn Zouit, beyond Stora. It is not a town-centre beach. From Filfila, allow about 33 km and 40 to 45 minutes by road without traffic, with a final stretch of hairpin bends high above the sea.</p>
@@ -84,7 +84,7 @@ faq:
   <tbody>
     <tr><td>Location</td><td>West of Skikda, after Stora</td><td>Jeanne d'Arc district</td></tr>
     <tr><td>Length</td><td>about 1.4 km</td><td>7 km long</td></tr>
-    <tr><td>Access from the residence</td><td>33 km, 40 to 45 min by car</td><td>700 m, about 10 min on foot</td></tr>
+    <tr><td>Access from the residence</td><td>33 km, 40 to 45 min by car</td><td>600 m, about 10 min on foot</td></tr>
     <tr><td>Setting</td><td>Bay below the mountains</td><td>Long open beach, neighbourhood shops</td></tr>
     <tr><td>Best for</td><td>A day trip</td><td>Everyday swimming, in the marked zones</td></tr>
   </tbody>
@@ -118,7 +118,7 @@ faq:
 
 <h2>Where to stay to see both beaches</h2>
 
-<p>A base in Filfila avoids driving the mountain road every day. Résidence Oasis is 700 m from the sea, with free street parking opposite. The <a href="/en/apartments">studio, F2 and F3 apartments</a> sleep 3 to 8 people, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night for the studio in low season. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>, with one night paid in advance by CCP transfer and the rest on arrival, with no security deposit.</p>
+<p>A base in Filfila avoids driving the mountain road every day. Résidence Oasis is 600 m from the sea, with free street parking opposite. The <a href="/en/apartments">studio, F2 and F3 apartments</a> sleep 3 to 8 people, from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DZD a night for the studio in low season. Booking is by <a href="/en/contact">WhatsApp, Telegram or phone</a>, with one night paid in advance by CCP transfer and the rest on arrival, with no security deposit.</p>
 
 <p>The distances to every beach are on the <a href="/en/attractions">beaches and attractions</a> page.</p>
 
@@ -143,4 +143,4 @@ faq:
 <p class="p2">It is difficult. No regular line from Filfila could be confirmed. A <strong>taxi</strong> is possible if the fare and the return time are agreed before leaving.</p>
 
 <h3 class="p1">Is it better to stay in Filfila or near Grande Plage?</h3>
-<p class="p2">Filfila is more practical day to day: the sea is <strong>700 m away on foot</strong> and the neighbourhood shops are close. Grande Plage works very well as a day trip. See the <a href="/en/apartments">available apartments</a>.</p>
+<p class="p2">Filfila is more practical day to day: the sea is <strong>600 m away on foot</strong> and the neighbourhood shops are close. Grande Plage works very well as a day trip. See the <a href="/en/apartments">available apartments</a>.</p>

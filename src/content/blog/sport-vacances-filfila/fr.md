@@ -66,7 +66,7 @@ faq:
 
 <h2>Existe-t-il une salle de sport à la Résidence Oasis ?</h2>
 
-<p>Non, la Résidence Oasis ne propose pas de salle de sport équipée en intérieur. Ce choix s'explique par le positionnement de la résidence, centré sur des appartements meublés confortables plutôt que sur des équipements sportifs indoor peu utilisés compte tenu de l'environnement extérieur disponible toute l'année. L'accès direct au littoral, à 700 m de la mer, compense largement l'absence de salle fermée pour un séjour actif basé sur la course, le vélo, la natation et la randonnée.</p>
+<p>Non, la Résidence Oasis ne propose pas de salle de sport équipée en intérieur. Ce choix s'explique par le positionnement de la résidence, centré sur des appartements meublés confortables plutôt que sur des équipements sportifs indoor peu utilisés compte tenu de l'environnement extérieur disponible toute l'année. L'accès direct au littoral, à 600 m de la mer, compense largement l'absence de salle fermée pour un séjour actif basé sur la course, le vélo, la natation et la randonnée.</p>
 
 <h2>Tableau récapitulatif des activités sportives à Filfila</h2>
 
@@ -97,7 +97,7 @@ faq:
 
 <h2>Où loger pour profiter des activités sportives à Filfila</h2>
 
-<p>Pour combiner course à pied, vélo, natation et randonnée sans dépendre d'un véhicule au quotidien, loger à 700 m de la mer dans le quartier Jeanne d'Arc reste la solution la plus pratique. La Résidence Oasis permet de rejoindre la plage à pied pour une sortie matinale, et les cyclistes entraînés peuvent viser Stora, à environ 22 km par la route. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo au séjour en famille.</p>
+<p>Pour combiner course à pied, vélo, natation et randonnée sans dépendre d'un véhicule au quotidien, loger à 600 m de la mer dans le quartier Jeanne d'Arc reste la solution la plus pratique. La Résidence Oasis permet de rejoindre la plage à pied pour une sortie matinale, et les cyclistes entraînés peuvent viser Stora, à environ 22 km par la route. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur solo au séjour en famille.</p>
 
 <h3>Récupérer après l'effort</h3>
 

@@ -15,9 +15,9 @@ heroImage: "/assets/COMMON/04.avif"
 heroAlt: "Vue aérienne du front de mer de Filfila, avec Rusica Park et la route côtière"
 faq:
   - q: "Skikda est-elle une bonne destination pour des vacances en famille ?"
-    a: "Oui. Skikda combine des plages à pente douce, une saison de baignade longue (juin à novembre), un parc aquatique à Filfila et des hébergements meublés avec cuisine équipée, ce qui simplifie le rythme d'une famille avec enfants. Le quartier de Filfila, à 700 m de la mer, concentre l'essentiel des résidences pensées pour les séjours familiaux."
+    a: "Oui. Skikda combine des plages à pente douce, une saison de baignade longue (juin à novembre), un parc aquatique à Filfila et des hébergements meublés avec cuisine équipée, ce qui simplifie le rythme d'une famille avec enfants. Le quartier de Filfila, à 600 m de la mer, concentre l'essentiel des résidences pensées pour les séjours familiaux."
   - q: "Quel quartier choisir à Skikda pour un séjour en famille ?"
-    a: "Filfila est le choix le plus adapté : quartier résidentiel calme, à 700 m de la plage, loin du trafic et de l'animation du centre-ville. Le centre de Skikda et Stora restent des options valables mais davantage tournées vers un rythme urbain, moins compatible avec les siestes et les horaires des jeunes enfants."
+    a: "Filfila est le choix le plus adapté : quartier résidentiel calme, à 600 m de la plage, loin du trafic et de l'animation du centre-ville. Le centre de Skikda et Stora restent des options valables mais davantage tournées vers un rythme urbain, moins compatible avec les siestes et les horaires des jeunes enfants."
   - q: "Quelles activités faire à Skikda avec des enfants ?"
     a: "La plage reste l'activité centrale, complétée par le Marina d'Or Water Park de Filfila pour les journées de vent ou pour varier les plaisirs. Une excursion en bateau, une balade sur le front de mer de Stora ou une sortie au cap Bougaroun conviennent aux enfants un peu plus grands capables de supporter un trajet plus long."
   - q: "Les plages de Skikda sont-elles sûres pour de jeunes enfants ?"
@@ -28,7 +28,7 @@ faq:
     a: "Ce n'est pas indispensable pour un séjour centré sur Filfila et ses plages proches, accessibles à pied. Une voiture devient utile pour varier les sorties (Stora, excursions, restaurants) et éviter les trajets longs avec de jeunes enfants fatigués en fin de journée."
 ---
 
-<p>Oui, <strong>Skikda est adaptée aux familles avec enfants</strong>, à condition de bien choisir son quartier d'hébergement et de connaître les options disponibles sur place. La wilaya combine des plages à pente douce faciles d'accès, une saison de baignade longue de juin à novembre, des hébergements meublés avec cuisine équipée et un parc aquatique familial à Filfila. Le quartier de Filfila, à 700 m de la mer, concentre l'essentiel des résidences récentes pensées pour un rythme familial plutôt que pour des nuitées de passage.</p>
+<p>Oui, <strong>Skikda est adaptée aux familles avec enfants</strong>, à condition de bien choisir son quartier d'hébergement et de connaître les options disponibles sur place. La wilaya combine des plages à pente douce faciles d'accès, une saison de baignade longue de juin à novembre, des hébergements meublés avec cuisine équipée et un parc aquatique familial à Filfila. Le quartier de Filfila, à 600 m de la mer, concentre l'essentiel des résidences récentes pensées pour un rythme familial plutôt que pour des nuitées de passage.</p>
 
 <p>Pour les familles algériennes, la diaspora et les voyageurs francophones qui hésitent encore sur la destination, cet article détaille ce qui rend Skikda accueillante pour les enfants, les points de vigilance à connaître, le choix du quartier et de l'hébergement, les activités adaptées par tranche d'âge, et le budget à prévoir pour un séjour serein.</p>
 
@@ -54,7 +54,7 @@ faq:
 
 <h3>Filfila, l'option la plus adaptée</h3>
 
-<p>Filfila est un quartier résidentiel à l'est de Skikda, à 700 m de la mer. Le trafic y reste limité, l'ambiance calme le soir facilite le coucher des enfants, et la concentration de résidences meublées récentes offre un choix de formats (studio, F2, F3) selon la taille de la famille. C'est aussi le secteur qui regroupe le Marina d'Or Water Park et plusieurs complexes hôteliers.</p>
+<p>Filfila est un quartier résidentiel à l'est de Skikda, à 600 m de la mer. Le trafic y reste limité, l'ambiance calme le soir facilite le coucher des enfants, et la concentration de résidences meublées récentes offre un choix de formats (studio, F2, F3) selon la taille de la famille. C'est aussi le secteur qui regroupe le Marina d'Or Water Park et plusieurs complexes hôteliers.</p>
 
 <h3>Le centre-ville et Stora, moins adaptés au rythme des enfants</h3>
 
@@ -65,7 +65,7 @@ faq:
     <tr><th>Quartier</th><th>Distance mer</th><th>Ambiance</th><th>Adapté famille</th></tr>
   </thead>
   <tbody>
-    <tr><td>Filfila</td><td>700 m - 2 km</td><td>Calme, résidentiel</td><td>Très adapté</td></tr>
+    <tr><td>Filfila</td><td>600 m - 2 km</td><td>Calme, résidentiel</td><td>Très adapté</td></tr>
     <tr><td>Centre-ville Skikda</td><td>Variable</td><td>Animé, urbain</td><td>Moyennement adapté</td></tr>
     <tr><td>Stora</td><td>Front de mer</td><td>Touristique, animé le soir</td><td>Adapté aux ados</td></tr>
   </tbody>
@@ -175,10 +175,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Skikda est-elle une bonne destination pour des vacances en famille ?</h3>
-<p class="p2">Oui. Skikda combine des plages à pente douce, une <strong>saison de baignade longue</strong> (juin à novembre), un parc aquatique à Filfila et des hébergements meublés avec cuisine équipée. Le quartier de Filfila, à 700 m de la mer, concentre l'essentiel des résidences pensées pour les séjours familiaux.</p>
+<p class="p2">Oui. Skikda combine des plages à pente douce, une <strong>saison de baignade longue</strong> (juin à novembre), un parc aquatique à Filfila et des hébergements meublés avec cuisine équipée. Le quartier de Filfila, à 600 m de la mer, concentre l'essentiel des résidences pensées pour les séjours familiaux.</p>
 
 <h3 class="p1">Quel quartier choisir à Skikda pour un séjour en famille ?</h3>
-<p class="p2"><strong>Filfila</strong> est le choix le plus adapté : quartier résidentiel calme, à 700 m de la plage, loin du trafic du centre-ville. Le centre de Skikda et Stora restent valables mais davantage tournés vers un rythme urbain, moins compatible avec les horaires des jeunes enfants.</p>
+<p class="p2"><strong>Filfila</strong> est le choix le plus adapté : quartier résidentiel calme, à 600 m de la plage, loin du trafic du centre-ville. Le centre de Skikda et Stora restent valables mais davantage tournés vers un rythme urbain, moins compatible avec les horaires des jeunes enfants.</p>
 
 <h3 class="p1">Quelles activités faire à Skikda avec des enfants ?</h3>
 <p class="p2">La plage reste l'activité centrale, complétée par le <strong>Marina d'Or Water Park</strong> de Filfila pour les journées de vent. Une excursion en bateau, une balade sur le front de mer de Stora ou une sortie au cap Bougaroun conviennent aux enfants plus grands.</p>

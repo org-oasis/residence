@@ -80,7 +80,7 @@ faq:
 
 <h2>Loger à la Résidence Oasis pendant le Ramadan</h2>
 
-<p>La Résidence Oasis, à Filfila, à 700 m de la mer, propose sept logements équipés d'une cuisine complète, du studio au F3 avec terrasse privative. Cette configuration convient bien à un séjour pendant le Ramadan : possibilité de préparer le suhoor et l'iftar sur place, climatisation pour les heures chaudes de la journée, et Wi-Fi pour rester en contact avec la famille restée au pays d'origine pendant les moments partagés du soir.</p>
+<p>La Résidence Oasis, à Filfila, à 600 m de la mer, propose sept logements équipés d'une cuisine complète, du studio au F3 avec terrasse privative. Cette configuration convient bien à un séjour pendant le Ramadan : possibilité de préparer le suhoor et l'iftar sur place, climatisation pour les heures chaudes de la journée, et Wi-Fi pour rester en contact avec la famille restée au pays d'origine pendant les moments partagés du soir.</p>
 
 {{PRICING_TABLE}}
 

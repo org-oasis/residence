@@ -109,7 +109,7 @@ faq:
 
 <h2>Où loger à Skikda hors saison</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, ce qui en fait une base pratique quelle que soit la période choisie. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> offrent différents formats adaptés à un séjour hors saison, du couple curieux de patrimoine à la famille en excursion. Pour un séjour cocooning après une journée de marche sur le littoral, le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> prend tout son sens en automne ou en hiver.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, ce qui en fait une base pratique quelle que soit la période choisie. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> offrent différents formats adaptés à un séjour hors saison, du couple curieux de patrimoine à la famille en excursion. Pour un séjour cocooning après une journée de marche sur le littoral, le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> prend tout son sens en automne ou en hiver.</p>
 
 <p>Pour se projeter avant de réserver, la <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu concret du cadre et des appartements disponibles toute l'année.</p>
 
@@ -125,7 +125,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p><strong>Skikda hors saison</strong> mérite clairement le détour pour qui ne cherche pas uniquement la plage : climat doux, patrimoine, randonnées côtières et tarifs nettement plus accessibles composent une expérience différente mais tout aussi valable que l'été. Se loger à Filfila, à 700 m de la mer, permet de profiter pleinement de cette période plus calme tout en gardant un accès rapide au littoral les jours ensoleillés. Pour comparer les formats disponibles et organiser un séjour hors saison, consulter <a href="/fr/apartments">tous les hébergements de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> pour préparer chaque étape du voyage.</p>
+<p><strong>Skikda hors saison</strong> mérite clairement le détour pour qui ne cherche pas uniquement la plage : climat doux, patrimoine, randonnées côtières et tarifs nettement plus accessibles composent une expérience différente mais tout aussi valable que l'été. Se loger à Filfila, à 600 m de la mer, permet de profiter pleinement de cette période plus calme tout en gardant un accès rapide au littoral les jours ensoleillés. Pour comparer les formats disponibles et organiser un séjour hors saison, consulter <a href="/fr/apartments">tous les hébergements de la résidence</a> et <a href="/fr/blog">d'autres conseils sur le blog</a> pour préparer chaque étape du voyage.</p>
 
 <h2 class="p3">FAQ</h2>
 

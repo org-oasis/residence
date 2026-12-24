@@ -14,7 +14,7 @@ faq:
   - q: "How long is the drive from Constantine or Annaba airport to Filfila?"
     a: "Allow generally one to two hours from either airport, for around a hundred kilometres in both cases: about 100 km from Constantine, about 100 km from Annaba. The actual duration depends on traffic, the season and the flight's arrival time, coastal traffic noticeably lengthening the trip in high summer."
   - q: "Do you really need a car for a stay in Filfila?"
-    a: "Not necessarily, for a stay centred on the beach and the Jeanne d'Arc district, where everything is reachable on foot from accommodation 700 m from the sea. A car becomes a real asset, however, for exploring the wider region, notably Stora, Collo or Cap Bougaroun, where public transport links remain limited."
+    a: "Not necessarily, for a stay centred on the beach and the Jeanne d'Arc district, where everything is reachable on foot from accommodation 600 m from the sea. A car becomes a real asset, however, for exploring the wider region, notably Stora, Collo or Cap Bougaroun, where public transport links remain limited."
 ---
 
 <p>Yes, <strong>driving in Skikda</strong> remains accessible to a foreign visitor used to driving in Europe or elsewhere, with a few local adjustments. No airport serves Skikda city directly: the nearest, Constantine's, sits about 100 km away, meaning a first drive by car or taxi is needed right on arrival to reach Filfila.</p>
@@ -68,7 +68,7 @@ faq:
 
 <h2>Do you really need a car for a stay in Filfila?</h2>
 
-<p>Not necessarily. For a stay centred on the beach and the Jeanne d'Arc district, everything is reachable on foot from accommodation 700 m from the sea, with no need to drive daily. A car becomes a real asset, however, for exploring the wider Skikda region, notably Stora, Collo or Cap Bougaroun, where public transport links remain limited. The article on <a href="/en/blog/se-deplacer-skikda-sans-voiture">getting around Skikda without a car</a> details the available alternatives for visitors who'd rather not drive.</p>
+<p>Not necessarily. For a stay centred on the beach and the Jeanne d'Arc district, everything is reachable on foot from accommodation 600 m from the sea, with no need to drive daily. A car becomes a real asset, however, for exploring the wider Skikda region, notably Stora, Collo or Cap Bougaroun, where public transport links remain limited. The article on <a href="/en/blog/se-deplacer-skikda-sans-voiture">getting around Skikda without a car</a> details the available alternatives for visitors who'd rather not drive.</p>
 
 <table>
   <thead>
@@ -98,7 +98,7 @@ faq:
 
 <h2>Where to stay to limit car trips</h2>
 
-<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical solution for limiting daily car trips. Résidence Oasis sits 700 m from the sea, with free street parking right opposite, which simplifies parking for those arriving with a personal or rented vehicle. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people.</p>
+<p>Staying in the Jeanne d'Arc district in Filfila remains the most practical solution for limiting daily car trips. Résidence Oasis sits 600 m from the sea, with free street parking right opposite, which simplifies parking for those arriving with a personal or rented vehicle. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from the 3-person studio to the F3 with private terrace for 8 people.</p>
 
 <p>Base rates start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio and from {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA for an F2, outside high-season periods. A 10% discount applies from 7 nights onward.</p>
 
@@ -128,4 +128,4 @@ faq:
 <p class="p2">Allow <strong>one to two hours</strong> from Constantine (about 100 km) or Annaba (about 100 km). See <a href="/en/blog/quel-aeroport-pour-skikda">which airport for Skikda</a> for the full comparison.</p>
 
 <h3 class="p1">Do you really need a car for a stay in Filfila?</h3>
-<p class="p2">Not necessarily, for a stay centred on the beach, <strong>700 m from the sea</strong> from the residence. It becomes useful to explore Stora, Collo or Cap Bougaroun. See <a href="/en/contact">contact page and directions</a> to organise the stay.</p>
+<p class="p2">Not necessarily, for a stay centred on the beach, <strong>600 m from the sea</strong> from the residence. It becomes useful to explore Stora, Collo or Cap Bougaroun. See <a href="/en/contact">contact page and directions</a> to organise the stay.</p>

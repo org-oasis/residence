@@ -111,7 +111,7 @@ faq:
 
 <h2>Where to stay to enjoy autumn in Skikda</h2>
 
-<p>Résidence Oasis, in the Jeanne d'Arc neighborhood of Filfila, sits 700 m from the sea, a handy location for combining a morning walk on the beach with an afternoon heritage outing. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
+<p>Résidence Oasis, in the Jeanne d'Arc neighborhood of Filfila, sits 600 m from the sea, a handy location for combining a morning walk on the beach with an afternoon heritage outing. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from couples to extended families.</p>
 
 <h3>A unit matched to the stay's profile</h3>
 

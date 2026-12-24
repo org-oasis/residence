@@ -23,7 +23,7 @@ faq:
   - q: "Which days are the weekend in Algeria?"
     a: "Friday and Saturday. If your dates are flexible, try the beach from Sunday to Thursday."
   - q: "Can I walk to the beach from Résidence Oasis?"
-    a: "Yes. The public Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot."
+    a: "Yes. The public Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot."
   - q: "When should I book for June or September?"
     a: "As soon as you know your dates, by phone, WhatsApp or Telegram. One night paid in advance by CCP transfer confirms the booking. A 10 % discount applies from 7 nights."
 ---
@@ -85,7 +85,7 @@ faq:
 
 <h3>Larbi Ben M'hidi (Jeanne d'Arc side), on foot</h3>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is public, free and 7 km long. It is 700 m from the residence. In 2023 swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is public, free and 7 km long. It is 600 m from the residence. In 2023 swimming was authorised between the civil protection posts and banned within 150 m of the waste-water outlet.</p>
 
 <h3>Private beaches and wild beaches</h3>
 
@@ -99,7 +99,7 @@ faq:
 
 <p>When the beach is 10 minutes away on foot, you can go early, come home for the hot hours and go back in the evening, without looking for a parking space.</p>
 
-<p>Résidence Oasis is 700 m from the sea, in Filfila. Its <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people, and all have air conditioning, a fitted kitchen and a washing machine.</p>
+<p>Résidence Oasis is 600 m from the sea, in Filfila. Its <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people, and all have air conditioning, a fitted kitchen and a washing machine.</p>
 
 <h3>Booking</h3>
 
@@ -133,7 +133,7 @@ faq:
 <p class="p2"><strong>Friday and Saturday</strong>. If your dates are flexible, try the beach from Sunday to Thursday.</p>
 
 <h3 class="p1">Can I walk to the beach from Résidence Oasis?</h3>
-<p class="p2">Yes. The public Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about 10 minutes on foot.</p>
+<p class="p2">Yes. The public Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>600 m</strong> away, about 10 minutes on foot.</p>
 
 <h3 class="p1">When should I book for June or September?</h3>
 <p class="p2">As soon as you know your dates, by <a href="/en/contact">phone, WhatsApp or Telegram</a>. One night paid in advance by CCP transfer confirms the booking. A <strong>10 % discount</strong> applies from 7 nights.</p>

@@ -117,7 +117,7 @@ faq:
 
 <h2>Where to stay to make fresh-produce shopping easier</h2>
 
-<p>Staying in the Jeanne d'Arc neighborhood in Filfila makes it easy to combine everyday local shopping, a fresh-fish trip to Stora about thirty minutes away, and a shopping excursion downtown to Skikda for a longer stay. Résidence Oasis sits 700 m from the sea, with <a href="/en/apartments">our apartments in Filfila</a> all equipped with a full kitchen for easily cooking locally bought produce.</p>
+<p>Staying in the Jeanne d'Arc neighborhood in Filfila makes it easy to combine everyday local shopping, a fresh-fish trip to Stora about thirty minutes away, and a shopping excursion downtown to Skikda for a longer stay. Résidence Oasis sits 600 m from the sea, with <a href="/en/apartments">our apartments in Filfila</a> all equipped with a full kitchen for easily cooking locally bought produce.</p>
 
 <h3>Booking and practical terms</h3>
 

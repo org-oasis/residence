@@ -117,7 +117,7 @@ faq:
 
 <h2>Où loger pour une baignade sereine à Filfila</h2>
 
-<p>La Résidence Oasis se situe à 700 m de la mer, dans le quartier Jeanne d'Arc à Filfila, à proximité immédiate de plages accessibles à pied au quotidien. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un couple qu'à une famille élargie, avec un parking gratuit sur place qui facilite les allers-retours vers d'autres plages de la wilaya en cas de besoin. Pour toute question avant l'arrivée, l'équipe reste joignable via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
+<p>La Résidence Oasis se situe à 600 m de la mer, dans le quartier Jeanne d'Arc à Filfila, à proximité immédiate de plages accessibles à pied au quotidien. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> conviennent aussi bien à un couple qu'à une famille élargie, avec un parking gratuit sur place qui facilite les allers-retours vers d'autres plages de la wilaya en cas de besoin. Pour toute question avant l'arrivée, l'équipe reste joignable via <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

@@ -1,6 +1,6 @@
 ---
 title: "Wedding anniversary for two in Filfila: which stay?"
-description: "Wedding anniversary as a couple in Filfila: F2 with jacuzzi and sauna, sunset 700 m away, dinner in Stora, budget and house rules to know."
+description: "Wedding anniversary as a couple in Filfila: F2 with jacuzzi and sauna, sunset 600 m away, dinner in Stora, budget and house rules to know."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "where to stay"
@@ -28,7 +28,7 @@ faq:
     a: "As soon as you know the date: there is only one F2 with a jacuzzi. One night paid in advance by CCP postal transfer holds the dates. In July and August, several weeks ahead is preferable."
 ---
 
-<p>A <strong>wedding anniversary for two</strong> in Filfila is booked like any couple's stay; a reception with guests, however, is possible only with the owner's prior agreement. For a couple, the best-suited unit is the F2 no. 3: 44 m², a private jacuzzi and sauna, and the beach 700 m away on foot for the sunset.</p>
+<p>A <strong>wedding anniversary for two</strong> in Filfila is booked like any couple's stay; a reception with guests, however, is possible only with the owner's prior agreement. For a couple, the best-suited unit is the F2 no. 3: 44 m², a private jacuzzi and sauna, and the beach 600 m away on foot for the sunset.</p>
 
 <p>It is better to know this before booking: without that agreement, parties, evening events and gatherings are not allowed at Résidence Oasis. This article suggests a simple programme for two, explains how to ask for the agreement, compares the apartments and lists the documents to bring.</p>
 

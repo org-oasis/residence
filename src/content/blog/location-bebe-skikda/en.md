@@ -14,10 +14,10 @@ faq:
   - q: "Can I wash the baby's clothes on site?"
     a: "Yes, there is a washing machine in every apartment. The sheets and towels provided on arrival are not changed during the stay."
   - q: "Is the beach close enough with a stroller?"
-    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about ten minutes on foot. On the sand, a baby carrier is more practical than a stroller."
+    a: "Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about ten minutes on foot. On the sand, a baby carrier is more practical than a stroller."
 ---
 
-<p>For a <strong>rental with a baby in Skikda</strong>, Résidence Oasis provides an equipped apartment, but no baby equipment: no cot, no high chair, no baby bath and no safety gate. You need to bring everything. On site you have a kitchen, a refrigerator, a washing machine and air conditioning, 700 m from the sea.</p>
+<p>For a <strong>rental with a baby in Skikda</strong>, Résidence Oasis provides an equipped apartment, but no baby equipment: no cot, no high chair, no baby bath and no safety gate. You need to bring everything. On site you have a kitchen, a refrigerator, a washing machine and air conditioning, 600 m from the sea.</p>
 
 <p>It is better to know this before you pack. This article separates what the apartment has from what it does not have, then lists the safety points to check when you arrive.</p>
 
@@ -65,7 +65,7 @@ faq:
 
 <h2>The beach with a baby</h2>
 
-<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 700 m away, about ten minutes on foot. Go in the morning or late in the afternoon, with shade, a hat and water. The residence does not lend parasols or beach equipment. Stay within arm's reach of the baby, even in very shallow water.</p>
+<p><a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> (Jeanne d'Arc side) is 600 m away, about ten minutes on foot. Go in the morning or late in the afternoon, with shade, a hat and water. The residence does not lend parasols or beach equipment. Stay within arm's reach of the baby, even in very shallow water.</p>
 
 <p>Other beaches need a car: the page on the <a href="/en/attractions">beaches around the residence</a> gives the distances and the state of the roads.</p>
 
@@ -106,4 +106,4 @@ faq:
 <p class="p2">Yes, there is a <strong>washing machine</strong> in every apartment. The sheets and towels provided on arrival are not changed during the stay.</p>
 
 <h3 class="p1">Is the beach close enough with a stroller?</h3>
-<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>700 m</strong> away, about ten minutes on foot. On the sand, a baby carrier is more practical than a stroller.</p>
+<p class="p2">Larbi Ben M'hidi beach (Jeanne d'Arc side) is <strong>600 m</strong> away, about ten minutes on foot. On the sand, a baby carrier is more practical than a stroller.</p>

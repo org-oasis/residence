@@ -1,6 +1,6 @@
 ---
 title: "How to plan a wellness retreat in Filfila?"
-description: "Wellness retreat in Filfila: F2 no. 3 with its own jacuzzi and sauna, the beach 700 m away, a simple daily rhythm and how to choose your dates."
+description: "Wellness retreat in Filfila: F2 no. 3 with its own jacuzzi and sauna, the beach 600 m away, a simple daily rhythm and how to choose your dates."
 datePublished: "2026-12-22"
 dateModified: "2026-12-22"
 cluster: "amenities"
@@ -15,7 +15,7 @@ heroImage: "/assets/3-F2/01.avif"
 heroAlt: "Private jacuzzi of the F2 no. 3 at Résidence Oasis in Filfila, near Skikda"
 faq:
   - q: "How to plan a wellness retreat in Filfila?"
-    a: "Book a few nights in F2 no. 3, the only apartment in the residence with a jacuzzi and sauna, 700 m from the beach. A walk or a swim in the morning, a jacuzzi break in the afternoon and a quiet evening fill the day."
+    a: "Book a few nights in F2 no. 3, the only apartment in the residence with a jacuzzi and sauna, 600 m from the beach. A walk or a swim in the morning, a jacuzzi break in the afternoon and a quiet evening fill the day."
   - q: "Does this type of stay require booking a wellness centre?"
     a: "No, the jacuzzi and sauna are inside the apartment. However, the residence offers no massage, no treatments and no classes. For a body scrub, ask locally for a hammam and its opening hours."
   - q: "Which apartment to choose for a solo or couple wellness retreat?"
@@ -28,7 +28,7 @@ faq:
     a: "Yes, it is included in the nightly rate and reserved for the apartment's guests. The only limit is the quiet hours from 10 pm to 7 am, so no music or noisy jets in the middle of the night."
 ---
 
-<p>A <strong>wellness retreat in Filfila</strong> is something you arrange yourself, with no centre and no guided programme: a few nights in F2 no. 3, the only one of the residence's seven apartments with a private jacuzzi and sauna, and Larbi Ben M'hidi beach (Jeanne d'Arc side) <strong>700 m</strong> away on foot. The residence offers no massage, no treatments and no classes.</p>
+<p>A <strong>wellness retreat in Filfila</strong> is something you arrange yourself, with no centre and no guided programme: a few nights in F2 no. 3, the only one of the residence's seven apartments with a private jacuzzi and sauna, and Larbi Ben M'hidi beach (Jeanne d'Arc side) <strong>600 m</strong> away on foot. The residence offers no massage, no treatments and no classes.</p>
 
 <p>So you have an apartment, a jacuzzi, a sauna and the sea within walking distance. The rest is up to you. This article explains how to build this kind of stay, which apartment to choose and when to come.</p>
 
@@ -57,7 +57,7 @@ faq:
     <tr><th>Time of day</th><th>Typical activity</th><th>Place</th></tr>
   </thead>
   <tbody>
-    <tr><td>Morning</td><td>Walk or swim before the heat</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away</td></tr>
+    <tr><td>Morning</td><td>Walk or swim before the heat</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m away</td></tr>
     <tr><td>Midday</td><td>Light meal, reading, nap</td><td>Air-conditioned living room</td></tr>
     <tr><td>Afternoon</td><td>Short sauna, then the jacuzzi</td><td>F2 no. 3</td></tr>
     <tr><td>Evening</td><td>Sunset walk</td><td>Beach</td></tr>
@@ -111,12 +111,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>A wellness retreat in Filfila takes very little: F2 no. 3 for its jacuzzi and sauna, a long beach 700 m away and days left light. The <a href="/en/gallery">photo gallery</a> shows the residence, and the <a href="/en/apartments">apartments</a> page lets you compare all seven units before writing.</p>
+<p>A wellness retreat in Filfila takes very little: F2 no. 3 for its jacuzzi and sauna, a long beach 600 m away and days left light. The <a href="/en/gallery">photo gallery</a> shows the residence, and the <a href="/en/apartments">apartments</a> page lets you compare all seven units before writing.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">How to plan a wellness retreat in Filfila?</h3>
-<p class="p2">Book a few nights in <a href="/en/apartments/f2-jacuzzi-3">F2 no. 3</a>, the only apartment in the residence with a jacuzzi and sauna, <strong>700 m from the beach</strong>. A walk or a swim in the morning, a jacuzzi break in the afternoon and a quiet evening fill the day.</p>
+<p class="p2">Book a few nights in <a href="/en/apartments/f2-jacuzzi-3">F2 no. 3</a>, the only apartment in the residence with a jacuzzi and sauna, <strong>600 m from the beach</strong>. A walk or a swim in the morning, a jacuzzi break in the afternoon and a quiet evening fill the day.</p>
 
 <h3 class="p1">Does this type of stay require booking a wellness centre?</h3>
 <p class="p2">No, the jacuzzi and sauna are inside the apartment. However, the residence offers <strong>no massage, no treatments and no classes</strong>. For a body scrub, ask locally for a hammam and its opening hours.</p>

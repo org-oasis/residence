@@ -51,7 +51,7 @@ faq:
 
 <h2>Getting around alone</h2>
 
-<p>Plan your journeys so that you make them in daylight. The public beach is 700 m from the residence, about 10 minutes on foot. Central Skikda is 20 km away, about 25 minutes by car.</p>
+<p>Plan your journeys so that you make them in daylight. The public beach is 600 m from the residence, about 10 minutes on foot. Central Skikda is 20 km away, about 25 minutes by car.</p>
 
 <h3>By taxi or by car</h3>
 
@@ -87,7 +87,7 @@ faq:
 <h3>Three useful distances</h3>
 
 <ul>
-  <li>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m away, on foot</li>
+  <li>Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m away, on foot</li>
   <li>Rusica Park, 600 m away on foot, with an entrance fee</li>
   <li>The harbour of <a href="/en/blog/plage-stora">Stora</a>, 22 km away, just under 30 minutes by car</li>
 </ul>
@@ -106,7 +106,7 @@ faq:
 
 <h2>Staying alone at Résidence Oasis</h2>
 
-<p>The residence has seven apartments in the Jeanne d'Arc district of Filfila, 700 m from the sea. For one person, the 23 m² <a href="/en/apartments/studio-deluxe-1">studio</a> is enough: it is on the first floor and sleeps up to 3 people. All units have Wi-Fi, a fitted kitchen and a washing machine.</p>
+<p>The residence has seven apartments in the Jeanne d'Arc district of Filfila, 600 m from the sea. For one person, the 23 m² <a href="/en/apartments/studio-deluxe-1">studio</a> is enough: it is on the first floor and sleeps up to 3 people. All units have Wi-Fi, a fitted kitchen and a washing machine.</p>
 
 <p>Booking is by <a href="/en/contact">phone, WhatsApp or Telegram</a>. One night paid in advance by CCP transfer confirms the dates. The balance is paid on arrival, in dinars or euros, with no security deposit. Arrival is from 2 pm. If you arrive in the evening, agree on the time with the owner before you set off.</p>
 

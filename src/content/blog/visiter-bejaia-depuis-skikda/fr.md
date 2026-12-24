@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/02-background.avif"
 heroAlt: "Plage de sable au pied de montagnes boisées, au bord de la Méditerranée"
 faq:
   - q: "Vaut-il le coup de visiter Béjaïa depuis Skikda ?"
-    a: "Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel, et la route longe le littoral à partir de Jijel. Pour un séjour basé à Filfila, à 700 m de la mer, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place, plutôt qu'une sortie courte."
+    a: "Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel, et la route longe le littoral à partir de Jijel. Pour un séjour basé à Filfila, à 600 m de la mer, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place, plutôt qu'une sortie courte."
   - q: "Par où passe la route entre Skikda et Béjaïa ?"
     a: "L'itinéraire classique passe par l'intérieur des terres jusqu'à Jijel, puis longe la côte jusqu'à Béjaïa. C'est un trajet plus long qu'une excursion vers Collo ou le cap Bougaroun, mais le paysage côtier reste l'un des attraits du voyage. Prévoir une journée complète de route aller-retour si l'objectif est de revenir dormir à Filfila le même jour."
   - q: "Que voir à Béjaïa en une journée ?"
@@ -28,7 +28,7 @@ faq:
     a: "Oui, la réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP et le solde à l'arrivée, en dinars ou en euros, sans caution demandée. Une remise de 10 % s'applique à partir de 7 nuits, ce qui convient bien à un séjour combinant plusieurs jours de plage à Filfila et une excursion ponctuelle vers l'ouest de la wilaya."
 ---
 
-<p>Visiter <strong>Béjaïa depuis Skikda</strong> vaut le coup pour qui aime les routes côtières et les villes portuaires adossées à la montagne, mais ce n'est pas une sortie à prendre à la légère : il faut une journée complète de route aller-retour, voire une nuit sur place. Pour un voyageur logé à Filfila, à 700 m de la mer, la question se pose souvent après avoir déjà exploré les sites plus proches de la wilaya de Skikda, comme Collo ou le cap Bougaroun.</p>
+<p>Visiter <strong>Béjaïa depuis Skikda</strong> vaut le coup pour qui aime les routes côtières et les villes portuaires adossées à la montagne, mais ce n'est pas une sortie à prendre à la légère : il faut une journée complète de route aller-retour, voire une nuit sur place. Pour un voyageur logé à Filfila, à 600 m de la mer, la question se pose souvent après avoir déjà exploré les sites plus proches de la wilaya de Skikda, comme Collo ou le cap Bougaroun.</p>
 
 <p>Cet article détaille l'itinéraire, ce qu'il y a à voir sur place, la meilleure façon de fractionner le trajet en passant par Jijel, et comment organiser cette excursion sans sacrifier le reste du séjour balnéaire à Filfila.</p>
 
@@ -118,7 +118,7 @@ faq:
 
 <h2>Où loger pour organiser cette excursion depuis la wilaya de Skikda</h2>
 
-<p>Loger à Filfila, dans le quartier Jeanne d'Arc, à 700 m de la mer, reste pratique pour organiser une excursion vers Béjaïa sans renoncer au reste du séjour balnéaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur seul à la famille élargie, pour un séjour combinant plage et excursions dans la région.</p>
+<p>Loger à Filfila, dans le quartier Jeanne d'Arc, à 600 m de la mer, reste pratique pour organiser une excursion vers Béjaïa sans renoncer au reste du séjour balnéaire. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du voyageur seul à la famille élargie, pour un séjour combinant plage et excursions dans la région.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 
@@ -131,7 +131,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Vaut-il le coup de visiter Béjaïa depuis Skikda ?</h3>
-<p class="p2">Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel. Pour un séjour basé à Filfila, à <strong>700 m de la mer</strong>, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place.</p>
+<p class="p2">Oui, à condition de prévoir plus qu'un aller-retour dans la journée. Béjaïa se trouve loin à l'ouest de Skikda, au-delà de Jijel. Pour un séjour basé à Filfila, à <strong>600 m de la mer</strong>, mieux vaut considérer Béjaïa comme une excursion d'une journée complète, voire une nuit sur place.</p>
 
 <h3 class="p1">Par où passe la route entre Skikda et Béjaïa ?</h3>
 <p class="p2">L'itinéraire classique passe par l'intérieur des terres jusqu'à <strong>Jijel</strong>, puis longe la côte jusqu'à Béjaïa. Prévoir une journée complète de route aller-retour si l'objectif est de revenir dormir à Filfila le même jour.</p>

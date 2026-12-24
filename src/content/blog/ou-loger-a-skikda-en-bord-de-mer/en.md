@@ -6,7 +6,7 @@ faq:
   - q: "Which area should you choose to walk to the beach?"
     a: "Filfila, in the Jeanne d'Arc district: the public Larbi Ben M'hidi beach, 7 km long, can be reached on foot. For the centre of Skikda or Stora, ask for the exact distance from the address."
   - q: "How far is Résidence Oasis from the beach?"
-    a: "700 m, about 10 minutes on foot. It is not at the water's edge and does not promise a sea view."
+    a: "600 m, about 10 minutes on foot. It is not at the water's edge and does not promise a sea view."
   - q: "Should you choose a hotel or an apartment?"
     a: "The hotel is right for a private beach and hotel services. The apartment is right for cooking, washing clothes and housing up to 8 people together. Compare the total price for the same dates."
   - q: "Which apartment size should you choose?"
@@ -17,7 +17,7 @@ faq:
     a: "Parking is free in the street opposite, with no guard and no fence. There is no reception desk: the owner answers by phone, WhatsApp or Telegram. For an arrival in the evening or at night, agree the time before the journey."
 ---
 
-<p>To <strong>stay near the sea in Skikda</strong>, look at Filfila first if you want to walk to the beach. Two hotels there have a private beach with an entrance fee. Résidence Oasis is 700 m from the public Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. It is not at the water's edge.</p>
+<p>To <strong>stay near the sea in Skikda</strong>, look at Filfila first if you want to walk to the beach. Two hotels there have a private beach with an entrance fee. Résidence Oasis is 600 m from the public Larbi Ben M'hidi beach (Jeanne d'Arc side), about 10 minutes on foot. It is not at the water's edge.</p>
 
 <p>This article compares Filfila, the centre of Skikda and Stora, then the hotel and the apartment. It gives no prices and no ranking of other establishments: ask them for their rates on the spot or by phone.</p>
 
@@ -55,7 +55,7 @@ faq:
   <li><strong>The apartment is right</strong> if you want to cook, wash your clothes and house up to 8 people together</li>
 </ul>
 
-<h2>Résidence Oasis, 700 m from the beach</h2>
+<h2>Résidence Oasis, 600 m from the beach</h2>
 
 <p>The residence has seven <a href="/en/apartments">apartments</a>: a 23 m² studio, five F2 of 33 to 44 m² and a 132 m² F3 with a private terrace. Each has an equipped kitchen, a washing machine, reversible air conditioning and Wi-Fi. They are on the 1st to 3rd floors, with no lift. The residence has no pool and no restaurant, and does not promise a sea view.</p>
 
@@ -83,7 +83,7 @@ faq:
 <p class="p2"><strong>Filfila</strong>, in the Jeanne d'Arc district: the public Larbi Ben M'hidi beach, 7 km long, can be reached on foot. For the centre of Skikda or Stora, ask for the exact distance from the address.</p>
 
 <h3 class="p1">How far is Résidence Oasis from the beach?</h3>
-<p class="p2"><strong>700 m</strong>, about 10 minutes on foot. It is not at the water's edge and does not promise a sea view.</p>
+<p class="p2"><strong>600 m</strong>, about 10 minutes on foot. It is not at the water's edge and does not promise a sea view.</p>
 
 <h3 class="p1">Should you choose a hotel or an apartment?</h3>
 <p class="p2"><strong>The hotel</strong> is right for a private beach and hotel services. <strong>The apartment</strong> is right for cooking, washing clothes and housing up to 8 people together. Compare the total price for the same dates.</p>

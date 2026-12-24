@@ -95,7 +95,7 @@ faq:
 
 <h3>Staying in Filfila to enjoy both</h3>
 
-<p>Staying in Filfila, 700 m from the sea, allows guests to enjoy the beaches daily while staying a reasonable distance from Stora harbour for an occasional seafood outing. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveler to an extended family.</p>
+<p>Staying in Filfila, 600 m from the sea, allows guests to enjoy the beaches daily while staying a reasonable distance from Stora harbour for an occasional seafood outing. Résidence Oasis's <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a solo traveler to an extended family.</p>
 
 <h3>Booking and practical arrangements</h3>
 

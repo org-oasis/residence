@@ -28,7 +28,7 @@ faq:
     a: "Un récapitulatif du séjour (dates, format d'appartement, montant réglé) peut être demandé directement sur la conversation WhatsApp utilisée pour la réservation, avant ou après le départ. C'est le même canal qui a servi à confirmer l'acompte et le solde, ce qui évite d'ouvrir un nouveau dossier ou de chercher un contact différent une fois rentré chez soi."
 ---
 
-<p>Le check-out d'un appartement de la <strong>Résidence Oasis</strong> à Filfila tient en une étape simple : prévenir l'équipe de l'heure de départ, restituer les clés, sans état des lieux formel ni caution à récupérer, pour les 7 appartements de la résidence situés à 700 m de la mer.</p>
+<p>Le check-out d'un appartement de la <strong>Résidence Oasis</strong> à Filfila tient en une étape simple : prévenir l'équipe de l'heure de départ, restituer les clés, sans état des lieux formel ni caution à récupérer, pour les 7 appartements de la résidence situés à 600 m de la mer.</p>
 
 <p>Après un séjour à Skikda, la question du départ reste souvent secondaire dans la préparation, alors qu'elle conditionne la fin du séjour et parfois le début d'un trajet vers l'un des deux aéroports de la région. Cet article détaille le déroulé exact du check-out, ce qui est demandé ou non, les horaires possibles et les points pratiques à anticiper avant de quitter Filfila.</p>
 

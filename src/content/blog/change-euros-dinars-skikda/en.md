@@ -84,7 +84,7 @@ faq:
 
 <h2>Where to stay in Filfila</h2>
 
-<p>Résidence Oasis is in the Jeanne d'Arc district, 700 m from the sea. Its <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people. The article on <a href="/en/blog/comment-reserver-appartement-skikda-a-distance">how to book an apartment in Skikda remotely</a> describes the steps.</p>
+<p>Résidence Oasis is in the Jeanne d'Arc district, 600 m from the sea. Its <a href="/en/apartments">seven apartments</a> sleep 3 to 8 people. The article on <a href="/en/blog/comment-reserver-appartement-skikda-a-distance">how to book an apartment in Skikda remotely</a> describes the steps.</p>
 
 <h2>Conclusion</h2>
 

@@ -52,7 +52,7 @@ faq:
 
 <h3>The nearby sea for the couple's photos</h3>
 
-<p>Filfila sits 700 m from the sea, which makes it easy to fit a beachside photo session into the day's program, before or after the ceremony itself. That's an advantage a classic downtown reception hall doesn't offer, being generally far from the shoreline.</p>
+<p>Filfila sits 600 m from the sea, which makes it easy to fit a beachside photo session into the day's program, before or after the ceremony itself. That's an advantage a classic downtown reception hall doesn't offer, being generally far from the shoreline.</p>
 
 <h2>Which apartment to choose for a khotba</h2>
 
@@ -130,7 +130,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>An <strong>engagement party or khotba at Résidence Oasis</strong> first needs the owner's prior agreement, obtained in writing. With it, the F3 and its terrace suit two small families during the day. If the answer is no, the ceremony is held in a hall or a restaurant, and relatives sleep in the residence's apartments, 700 m from the sea. <a href="/en/apartments">All residence accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> help with the choice, and the <a href="/en/contact">contact page and directions</a> are the place to send the request.</p>
+<p>An <strong>engagement party or khotba at Résidence Oasis</strong> first needs the owner's prior agreement, obtained in writing. With it, the F3 and its terrace suit two small families during the day. If the answer is no, the ceremony is held in a hall or a restaurant, and relatives sleep in the residence's apartments, 600 m from the sea. <a href="/en/apartments">All residence accommodations</a> and the <a href="/en/gallery">residence photo gallery</a> help with the choice, and the <a href="/en/contact">contact page and directions</a> are the place to send the request.</p>
 
 <h2 class="p3">FAQ</h2>
 

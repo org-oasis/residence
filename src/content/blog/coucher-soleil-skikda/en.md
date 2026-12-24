@@ -113,7 +113,7 @@ faq:
 
 <h2>Where to stay to easily enjoy the sunset</h2>
 
-<p>To make the sunset part of the daily routine without organising an outing every evening, staying in the Jeanne d'Arc district in Filfila remains the most practical option. Résidence Oasis is 700 m from the sea, making it possible to reach <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> on foot in the late afternoon, both for a late swim and for a simple sunset walk. To compare the available formats, the <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/blog/meilleure-plage-filfila">best beach in Filfila</a> stays within a few minutes' walk of most apartments.</p>
+<p>To make the sunset part of the daily routine without organising an outing every evening, staying in the Jeanne d'Arc district in Filfila remains the most practical option. Résidence Oasis is 600 m from the sea, making it possible to reach <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a> on foot in the late afternoon, both for a late swim and for a simple sunset walk. To compare the available formats, the <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, and the <a href="/en/blog/meilleure-plage-filfila">best beach in Filfila</a> stays within a few minutes' walk of most apartments.</p>
 
 <h3>Booking and practical arrangements</h3>
 

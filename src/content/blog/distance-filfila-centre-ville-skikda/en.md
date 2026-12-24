@@ -14,12 +14,12 @@ faq:
   - q: "Is it worth renting a car just for this trip?"
     a: "No, a taxi is enough for a single return trip. A car becomes useful for several longer outings, such as Collo, Chetaïbi or Grande Plage."
   - q: "Is Résidence Oasis closer to the sea or to the city centre?"
-    a: "To the sea: Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot. Downtown Skikda is 20 km away."
+    a: "To the sea: Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot. Downtown Skikda is 20 km away."
   - q: "Do you go through Skikda when coming from the airport?"
     a: "Not necessarily. From both Constantine and Annaba, the usual routes reach Filfila without crossing the city centre. Allow about 1 h 30 by road without traffic."
 ---
 
-<p>Downtown Skikda is about <strong>20 km</strong> from Filfila, or 25 minutes by car or taxi without traffic, and closer to 30 minutes at busy times. The trip follows the seafront expressway. Larbi Ben M'hidi beach (Jeanne d'Arc side), on the other hand, is within walking distance, 700 m from the residence.</p>
+<p>Downtown Skikda is about <strong>20 km</strong> from Filfila, or 25 minutes by car or taxi without traffic, and closer to 30 minutes at busy times. The trip follows the seafront expressway. Larbi Ben M'hidi beach (Jeanne d'Arc side), on the other hand, is within walking distance, 600 m from the residence.</p>
 
 <p>This article details the route, the transport options and the other useful distances from Filfila, from Stora to the airports of Constantine and Annaba.</p>
 
@@ -55,7 +55,7 @@ faq:
   </thead>
   <tbody>
     <tr><td>Rusica Park</td><td>600 m</td><td>On foot</td><td>Water park, ticket needed</td></tr>
-    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>700 m</td><td>About 10 min on foot</td><td>Everyday swimming</td></tr>
+    <tr><td>Larbi Ben M'hidi beach (Jeanne d'Arc side)</td><td>600 m</td><td>About 10 min on foot</td><td>Everyday swimming</td></tr>
     <tr><td>Skikda city centre</td><td>≈ 20 km</td><td>25 min</td><td>Half a day</td></tr>
     <tr><td>Stora</td><td>≈ 22 km</td><td>Just under 30 min</td><td>Half a day</td></tr>
     <tr><td>Guerbes</td><td>≈ 23 km</td><td>30 min</td><td>Half a day</td></tr>
@@ -122,7 +122,7 @@ faq:
 <p class="p2">No, a <strong>taxi is enough</strong> for a single return trip. A car becomes useful for several longer outings, such as Collo, Chetaïbi or Grande Plage.</p>
 
 <h3 class="p1">Is Résidence Oasis closer to the sea or to the city centre?</h3>
-<p class="p2">To the <strong>sea</strong>: Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m away, about 10 minutes on foot. Downtown Skikda is 20 km away.</p>
+<p class="p2">To the <strong>sea</strong>: Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m away, about 10 minutes on foot. Downtown Skikda is 20 km away.</p>
 
 <h3 class="p1">Do you go through Skikda when coming from the airport?</h3>
 <p class="p2">Not necessarily. From both Constantine and Annaba, the usual routes reach Filfila <strong>without crossing the city centre</strong>. Allow about 1 h 30 by road without traffic.</p>

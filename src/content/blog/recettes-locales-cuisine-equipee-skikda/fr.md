@@ -127,7 +127,7 @@ faq:
 
 <h2>Réserver le bon format pour cuisiner à Skikda</h2>
 
-<p>La Résidence Oasis, à 700 m de la mer à Filfila, propose 7 appartements équipés, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes. {{PRICING_TABLE}} présente l'ensemble des formats et de leurs capacités. Les tarifs affichés sont nets, sans caution ni frais caché, avec une remise de 10 % à partir de 7 nuits. {{EXTRA_PERSON_NOTE}}</p>
+<p>La Résidence Oasis, à 600 m de la mer à Filfila, propose 7 appartements équipés, du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes. {{PRICING_TABLE}} présente l'ensemble des formats et de leurs capacités. Les tarifs affichés sont nets, sans caution ni frais caché, avec une remise de 10 % à partir de 7 nuits. {{EXTRA_PERSON_NOTE}}</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP et le solde à l'arrivée, en dinars ou en euros. Pour comparer les cuisines selon le format, <a href="/fr/apartments">tous les hébergements de la résidence</a> présentent chaque appartement en détail, et la <a href="/fr/contact">page contact et plan d'accès</a> permet de poser toute question avant de réserver.</p>
 

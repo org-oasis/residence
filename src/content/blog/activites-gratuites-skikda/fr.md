@@ -1,6 +1,6 @@
 ---
 title: "Quelles activités gratuites faire à Skikda et Filfila ?"
-description: "Sorties gratuites autour de Filfila : plage publique à 700 m, plages sauvages, port de Stora, centre de Skikda. Les distances, et ce qui reste payant."
+description: "Sorties gratuites autour de Filfila : plage publique à 600 m, plages sauvages, port de Stora, centre de Skikda. Les distances, et ce qui reste payant."
 datePublished: "2026-09-12"
 dateModified: "2026-12-22"
 cluster: "que faire"
@@ -21,12 +21,12 @@ faq:
   - q: "Peut-on marcher dans la forêt de Filfila ?"
     a: "Pas toute l'année. En 2026, les forêts étaient fermées au public du 1er mai à la fin d'octobre. Demandez à la commune avant de partir."
   - q: "Que faire gratuitement avec des enfants ?"
-    a: "La plage, à 700 m à pied, avec un seau et un ballon. Restez toujours à côté d'eux. Rusica Park est à côté, mais l'entrée est payante."
+    a: "La plage, à 600 m à pied, avec un seau et un ballon. Restez toujours à côté d'eux. Rusica Park est à côté, mais l'entrée est payante."
   - q: "Faut-il une voiture pour les sorties gratuites ?"
     a: "Pas pour la plage Larbi Ben M'hidi (côté Jeanne d'Arc). Il en faut une pour Stora, le centre de Skikda, Guerbès et les plages sauvages."
 ---
 
-<p>Les <strong>activités gratuites à Skikda</strong> commencent par la plage. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, longue de 7 km et à 700 m à pied de la Résidence Oasis. En voiture, vous pouvez ajouter des plages sauvages à l'est, le port de Stora à 22 km et une promenade dans le centre de Skikda à 20 km. Aucune de ces sorties ne demande un billet.</p>
+<p>Les <strong>activités gratuites à Skikda</strong> commencent par la plage. Larbi Ben M'hidi (côté Jeanne d'Arc) est publique, longue de 7 km et à 600 m à pied de la Résidence Oasis. En voiture, vous pouvez ajouter des plages sauvages à l'est, le port de Stora à 22 km et une promenade dans le centre de Skikda à 20 km. Aucune de ces sorties ne demande un billet.</p>
 
 <p>Cet article classe les sorties selon la distance, dit ce qui est payant à côté, et rappelle les règles de sécurité pour la mer et la forêt.</p>
 
@@ -110,7 +110,7 @@ faq:
 <p class="p2">Pas toute l'année. En 2026, les forêts étaient <strong>fermées au public du 1er mai à la fin d'octobre</strong>. Demandez à la commune avant de partir.</p>
 
 <h3 class="p1">Que faire gratuitement avec des enfants ?</h3>
-<p class="p2">La plage, à <strong>700 m à pied</strong>, avec un seau et un ballon. Restez toujours à côté d'eux. Rusica Park est à côté, mais l'entrée est payante.</p>
+<p class="p2">La plage, à <strong>600 m à pied</strong>, avec un seau et un ballon. Restez toujours à côté d'eux. Rusica Park est à côté, mais l'entrée est payante.</p>
 
 <h3 class="p1">Faut-il une voiture pour les sorties gratuites ?</h3>
 <p class="p2">Pas pour la <strong>plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc). Il en faut une pour Stora, le centre de Skikda, Guerbès et les plages sauvages.</p>

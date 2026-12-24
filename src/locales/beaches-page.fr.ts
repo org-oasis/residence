@@ -30,8 +30,8 @@ export const beachesPageFr = {
   },
   nextDoor: {
     title: "D’abord, la plage d’à côté",
-    text: "Pas besoin de voiture pour le premier bain : la plage Jeanne d’Arc est à 700 m de la porte, dix minutes à pied.",
-    stat: "700\u00a0m",
+    text: "Pas besoin de voiture pour le premier bain : la plage Jeanne d’Arc est à 600 m de la porte, dix minutes à pied.",
+    stat: "600\u00a0m",
     statLabel: "à pied",
     link: "Lire le guide de la plage Jeanne d’Arc",
   },

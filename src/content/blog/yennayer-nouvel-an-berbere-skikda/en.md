@@ -95,7 +95,7 @@ faq:
 
 <h2>Staying in Filfila during the Yennayer period</h2>
 
-<p>Mid-January falls in the heart of Skikda's winter: a mild but rainy Mediterranean climate, with no swimming possible since the bathing season runs from June to November. It is, however, a very quiet period, with base rates valid year-round outside summer dates, and wide availability across <a href="/en/apartments">our apartments</a> in Filfila, 700 m from the sea.</p>
+<p>Mid-January falls in the heart of Skikda's winter: a mild but rainy Mediterranean climate, with no swimming possible since the bathing season runs from June to November. It is, however, a very quiet period, with base rates valid year-round outside summer dates, and wide availability across <a href="/en/apartments">our apartments</a> in Filfila, 600 m from the sea.</p>
 
 <h3>A format suited to a cocooning winter stay</h3>
 

@@ -95,7 +95,7 @@ faq:
 
 <h2>Where to stay for a local food outing</h2>
 
-<p>Résidence Oasis is in Filfila, in the Jeanne d'Arc district, 700 m from Larbi Ben M'hidi beach. The <a href="/en/apartments">seven apartments</a> sleep from 3 to 8 people. The studio is offered from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DA per night in low season, with a 10% discount from 7 nights.</p>
+<p>Résidence Oasis is in Filfila, in the Jeanne d'Arc district, 600 m from Larbi Ben M'hidi beach. The <a href="/en/apartments">seven apartments</a> sleep from 3 to 8 people. The studio is offered from €{{TIER_STUDIO_EUR}} / {{TIER_STUDIO_DZD}} DA per night in low season, with a 10% discount from 7 nights.</p>
 
 <p>Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>: one night in advance by CCP transfer, the rest on arrival in dinars or euros, with no security deposit.</p>
 

@@ -106,7 +106,7 @@ faq:
 
 <h3>Loger à Filfila pour profiter des deux</h3>
 
-<p>Loger à Filfila, à 700 m de la mer, permet de profiter des plages au quotidien tout en restant à une distance raisonnable du port de Stora pour une sortie poisson occasionnelle. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent différentes tailles de groupe, de la personne seule à la famille élargie.</p>
+<p>Loger à Filfila, à 600 m de la mer, permet de profiter des plages au quotidien tout en restant à une distance raisonnable du port de Stora pour une sortie poisson occasionnelle. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent différentes tailles de groupe, de la personne seule à la famille élargie.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

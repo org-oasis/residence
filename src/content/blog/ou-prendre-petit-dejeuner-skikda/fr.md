@@ -114,7 +114,7 @@ faq:
 
 <h2>Où loger pour combiner café en ville et petit-déjeuner maison</h2>
 
-<p>Loger à Filfila, dans le quartier Jeanne d'Arc, permet de profiter à la fois d'un petit-déjeuner maison au quotidien et d'une sortie occasionnelle vers un café du centre-ville ou du bord de mer. La Résidence Oasis se situe à 700 m de la mer, avec une cuisine équipée dans chacun de ses sept appartements, du studio au F3 avec terrasse. La réservation se fait directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, avec un acompte d'une nuit par virement CCP et une remise de 10 % à partir de 7 nuits.</p>
+<p>Loger à Filfila, dans le quartier Jeanne d'Arc, permet de profiter à la fois d'un petit-déjeuner maison au quotidien et d'une sortie occasionnelle vers un café du centre-ville ou du bord de mer. La Résidence Oasis se situe à 600 m de la mer, avec une cuisine équipée dans chacun de ses sept appartements, du studio au F3 avec terrasse. La réservation se fait directement par <a href="/fr/contact">WhatsApp, Telegram et téléphone</a>, avec un acompte d'une nuit par virement CCP et une remise de 10 % à partir de 7 nuits.</p>
 
 <h2>Conclusion</h2>
 

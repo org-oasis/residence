@@ -34,7 +34,7 @@ faq:
 
 <h2>Sur la plage Larbi Ben M'hidi (côté Jeanne d'Arc)</h2>
 
-<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) se rejoint à pied depuis le quartier : 700 m, une dizaine de minutes. Le sable tassé, juste au-dessus de la zone mouillée, tient mieux sous les pieds que le sable sec et mou du haut de plage.</p>
+<p>La <a href="/fr/blog/plage-larbi-ben-mhidi">plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc) se rejoint à pied depuis le quartier : 600 m, une dizaine de minutes. Le sable tassé, juste au-dessus de la zone mouillée, tient mieux sous les pieds que le sable sec et mou du haut de plage.</p>
 
 <h3>Choisir son emplacement</h3>
 

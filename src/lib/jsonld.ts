@@ -24,7 +24,7 @@ const RESIDENCE_AMENITIES = [
   "Free parking",
   "Equipped kitchen",
   "Washing machine",
-  "Beach access (700 m)",
+  "Beach access (600 m)",
   "Family friendly",
   "Long-term stays welcome",
 ] as const;

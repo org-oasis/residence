@@ -396,7 +396,7 @@ export const OPENED_IN = 2025;
 
 export const siteConfig = {
   name: "Résidence Oasis",
-  description: "Seven furnished apartments in Filfila, Skikda, 700 m from the beach.",
+  description: "Seven furnished apartments in Filfila, Skikda, 600 m from the beach.",
   logo: "/assets/logo.avif",
   logoOnly: "/assets/logo-only.avif",
   heroImage: "/assets/COMMON/00-background.avif",

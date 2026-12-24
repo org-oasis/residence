@@ -86,7 +86,7 @@ faq:
 
 <h2>Staying near a child-friendly beach in Filfila</h2>
 
-<p>Staying close to the sea reduces some of the risks tied to transporting tired young children and allows a quick return in case of heat exhaustion or an urgent need. Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc district of Filfila, within walking distance of Larbi Ben M'hidi beach.</p>
+<p>Staying close to the sea reduces some of the risks tied to transporting tired young children and allows a quick return in case of heat exhaustion or an urgent need. Résidence Oasis sits 600 m from the sea, in the Jeanne d'Arc district of Filfila, within walking distance of Larbi Ben M'hidi beach.</p>
 
 <p>For a family with several children, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to organise beach trips without clutter, dry gear, and keep an eye on children playing outside. All the residence's <a href="/en/apartments">available studios and F2/F3 units</a> benefit from the same proximity to the coast.</p>
 

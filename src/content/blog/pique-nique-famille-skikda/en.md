@@ -34,7 +34,7 @@ faq:
 
 <h2>Filfila's beaches, the simplest picnic setting</h2>
 
-<p>For a family staying in Filfila, the beach remains the most immediate option: reachable on foot from most residences, 700 m from the sea, requiring no car trip to combine a swim and a picnic in the same outing.</p>
+<p>For a family staying in Filfila, the beach remains the most immediate option: reachable on foot from most residences, 600 m from the sea, requiring no car trip to combine a swim and a picnic in the same outing.</p>
 
 <h3>Larbi Ben M'hidi beach (Jeanne d'Arc side), plenty of room to settle in</h3>
 
@@ -125,7 +125,7 @@ faq:
 
 <h2>Where to stay to make family picnic outings easier</h2>
 
-<p>Staying close to both the beach and the forest makes organizing an impromptu picnic much easier. Résidence Oasis is located 700 m from the sea in the Jeanne d'Arc neighborhood of Filfila, letting you reach the beach on foot with the cooler and gear, while staying just minutes from Filfila forest and just under 30 minutes by car from the Stora - Carrière trail for more organized outings. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, with free parking convenient for families who prefer to drive their gear over.</p>
+<p>Staying close to both the beach and the forest makes organizing an impromptu picnic much easier. Résidence Oasis is located 600 m from the sea in the Jeanne d'Arc neighborhood of Filfila, letting you reach the beach on foot with the cooler and gear, while staying just minutes from Filfila forest and just under 30 minutes by car from the Stora - Carrière trail for more organized outings. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, with free parking convenient for families who prefer to drive their gear over.</p>
 
 <h2>Conclusion</h2>
 

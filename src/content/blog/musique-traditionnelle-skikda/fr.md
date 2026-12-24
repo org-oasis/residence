@@ -101,7 +101,7 @@ faq:
 
 <h2>Organiser son séjour pour profiter de la culture locale</h2>
 
-<p>Loger à Filfila, à 700 m de la mer, permet de rester proche des plages tout en gardant un accès facile au centre-ville de Skikda, à 20 km, où se concentrent la plupart des commerces d'artisanat et les éventuelles animations culturelles ponctuelles. La <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de séjour, à compléter par une sortie vers le centre-ville pour la dimension culturelle du voyage.</p>
+<p>Loger à Filfila, à 600 m de la mer, permet de rester proche des plages tout en gardant un accès facile au centre-ville de Skikda, à 20 km, où se concentrent la plupart des commerces d'artisanat et les éventuelles animations culturelles ponctuelles. La <a href="/fr/gallery">galerie photos de la résidence</a> donne un aperçu du cadre de séjour, à compléter par une sortie vers le centre-ville pour la dimension culturelle du voyage.</p>
 
 <h3>Réservation et modalités pratiques</h3>
 

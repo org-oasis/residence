@@ -56,7 +56,7 @@ faq:
 
 <h2>The beach: what is free and what is not</h2>
 
-<p>Access to public beaches is free. In June 2024, the local press reported a reminder from the provincial authorities: entry to the beaches authorised for swimming is not charged. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, 700 m from the Jeanne d'Arc district, is public and 7 km long.</p>
+<p>Access to public beaches is free. In June 2024, the local press reported a reminder from the provincial authorities: entry to the beaches authorised for swimming is not charged. <a href="/en/blog/plage-larbi-ben-mhidi">Larbi Ben M'hidi beach</a>, 600 m from the Jeanne d'Arc district, is public and 7 km long.</p>
 
 <p>Renting a parasol, a table or a parking space may, however, be charged. Ask for the price before settling in, as well as the ticket or the commune's permit. Laying your own towel on a public beach costs nothing. Private hotel beaches do charge, and their conditions should be asked at the entrance.</p>
 

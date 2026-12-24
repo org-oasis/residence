@@ -1,6 +1,6 @@
 ---
 title: "What Activities to Do in Skikda in Summer? 2026 Guide"
-description: "What to do in Skikda in summer: beach 700 m away, jet ski and paddle, Rusica Park, Stora and outings by car. Lifeguards, closed forests, summer prices."
+description: "What to do in Skikda in summer: beach 600 m away, jet ski and paddle, Rusica Park, Stora and outings by car. Lifeguards, closed forests, summer prices."
 heroAlt: "Slides and pools of the Rusica Park water park in Filfila, hills in the background"
 faq:
   - q: "What activities can you do in Skikda in summer?"
@@ -17,7 +17,7 @@ faq:
     a: "Not if access is closed. In 2026, the forests were closed to the public from 1 May to the end of October."
 ---
 
-<p><strong>Summer activities in Skikda</strong> centre on the sea. In Filfila, Larbi Ben M'hidi beach (Jeanne d'Arc side) is 700 m from Résidence Oasis. Jet skis, boats, paddle boards and kayaks are for rent on the beaches of Filfila. Rusica Park and its water park are 600 m away on foot. By car, Stora is 22 km away and the centre of Skikda 20 km.</p>
+<p><strong>Summer activities in Skikda</strong> centre on the sea. In Filfila, Larbi Ben M'hidi beach (Jeanne d'Arc side) is 600 m from Résidence Oasis. Jet skis, boats, paddle boards and kayaks are for rent on the beaches of Filfila. Rusica Park and its water park are 600 m away on foot. By car, Stora is 22 km away and the centre of Skikda 20 km.</p>
 
 <p>This article sorts these outings, says what is paid, and gives the summer rules to know: authorised beaches, lifeguard hours and closed forests.</p>
 
@@ -28,7 +28,7 @@ faq:
     <tr><th>Activity</th><th>Where</th><th>Price</th></tr>
   </thead>
   <tbody>
-    <tr><td>Swimming, sand games</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side), 700 m on foot</td><td>Free</td></tr>
+    <tr><td>Swimming, sand games</td><td>Larbi Ben M'hidi beach (Jeanne d'Arc side), 600 m on foot</td><td>Free</td></tr>
     <tr><td>Water park</td><td>Rusica Park, 600 m on foot</td><td>Paid, ask for the price</td></tr>
     <tr><td>Private beaches</td><td>Rusica Park at 600 m, Royal Tulip at 1 km</td><td>Paid, ask for the price</td></tr>
     <tr><td>Jet ski, boat, paddle board, kayak</td><td>Beaches of Filfila</td><td>Paid, ask on site</td></tr>

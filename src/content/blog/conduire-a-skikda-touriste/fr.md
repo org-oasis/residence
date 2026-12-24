@@ -25,7 +25,7 @@ faq:
   - q: "Combien de temps de route depuis l'aéroport de Constantine ou d'Annaba jusqu'à Filfila ?"
     a: "Comptez généralement une à deux heures de route depuis l'un ou l'autre aéroport, pour une centaine de kilomètres dans les deux cas : environ 100 km depuis Constantine, environ 100 km depuis Annaba. La durée réelle dépend du trafic, de la saison et de l'heure d'arrivée du vol, la circulation sur la côte rallongeant sensiblement le trajet en plein été."
   - q: "Faut-il absolument une voiture pour un séjour à Filfila ?"
-    a: "Non, pas pour un séjour centré sur la plage et le quartier Jeanne d'Arc, où l'essentiel se fait à pied depuis un hébergement situé à 700 m de la mer. La voiture devient en revanche un vrai atout pour explorer plus largement la wilaya, notamment Stora, Collo ou le cap Bougaroun, où les liaisons en transport collectif restent limitées."
+    a: "Non, pas pour un séjour centré sur la plage et le quartier Jeanne d'Arc, où l'essentiel se fait à pied depuis un hébergement situé à 600 m de la mer. La voiture devient en revanche un vrai atout pour explorer plus largement la wilaya, notamment Stora, Collo ou le cap Bougaroun, où les liaisons en transport collectif restent limitées."
 ---
 
 <p>Oui, <strong>conduire à Skikda</strong> reste accessible à un visiteur étranger habitué à la conduite en Europe ou ailleurs, moyennant quelques adaptations locales. Aucun aéroport ne dessert directement la ville de Skikda : le plus proche, celui de Constantine, se trouve à environ 100 km, ce qui implique un premier trajet en voiture ou en taxi dès l'arrivée pour rejoindre Filfila.</p>
@@ -79,7 +79,7 @@ faq:
 
 <h2>Faut-il vraiment une voiture pour un séjour à Filfila ?</h2>
 
-<p>Pas nécessairement. Pour un séjour centré sur la plage et le quartier Jeanne d'Arc, l'essentiel se fait à pied depuis un hébergement situé à 700 m de la mer, sans avoir besoin de conduire au quotidien. La voiture devient en revanche un atout réel pour explorer plus largement la wilaya de Skikda, notamment Stora, Collo ou le cap Bougaroun, où les liaisons en transport collectif restent limitées. L'article sur <a href="/fr/blog/se-deplacer-skikda-sans-voiture">se déplacer à Skikda sans voiture</a> détaille les alternatives disponibles pour les visiteurs qui préfèrent ne pas conduire.</p>
+<p>Pas nécessairement. Pour un séjour centré sur la plage et le quartier Jeanne d'Arc, l'essentiel se fait à pied depuis un hébergement situé à 600 m de la mer, sans avoir besoin de conduire au quotidien. La voiture devient en revanche un atout réel pour explorer plus largement la wilaya de Skikda, notamment Stora, Collo ou le cap Bougaroun, où les liaisons en transport collectif restent limitées. L'article sur <a href="/fr/blog/se-deplacer-skikda-sans-voiture">se déplacer à Skikda sans voiture</a> détaille les alternatives disponibles pour les visiteurs qui préfèrent ne pas conduire.</p>
 
 <table>
   <thead>
@@ -109,7 +109,7 @@ faq:
 
 <h2>Où loger pour limiter les trajets en voiture</h2>
 
-<p>Loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique pour limiter les trajets quotidiens en voiture. La Résidence Oasis se situe à 700 m de la mer, avec un stationnement gratuit dans la rue, juste en face, ce qui simplifie le stationnement pour ceux qui viennent en véhicule personnel ou en location. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour 3 personnes au F3 avec terrasse privative pour 8 personnes.</p>
+<p>Loger dans le quartier Jeanne d'Arc à Filfila reste la solution la plus pratique pour limiter les trajets quotidiens en voiture. La Résidence Oasis se situe à 600 m de la mer, avec un stationnement gratuit dans la rue, juste en face, ce qui simplifie le stationnement pour ceux qui viennent en véhicule personnel ou en location. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du studio pour 3 personnes au F3 avec terrasse privative pour 8 personnes.</p>
 
 <p>Les tarifs de base démarrent à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio et à partir de {{TIER_F2_EUR}} € / {{TIER_F2_DZD}} DA pour un F2, hors périodes de haute saison. Une remise de 10 % s'applique à partir de 7 nuits.</p>
 
@@ -139,4 +139,4 @@ faq:
 <p class="p2">Comptez <strong>une à deux heures</strong> depuis Constantine (environ 100 km) comme depuis Annaba (environ 100 km). Voir <a href="/fr/blog/quel-aeroport-pour-skikda">quel aéroport pour Skikda</a> pour le comparatif complet.</p>
 
 <h3 class="p1">Faut-il absolument une voiture pour un séjour à Filfila ?</h3>
-<p class="p2">Non, pas pour un séjour centré sur la plage, à <strong>700 m de la mer</strong> depuis la résidence. Elle devient utile pour explorer Stora, Collo ou le cap Bougaroun. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>
+<p class="p2">Non, pas pour un séjour centré sur la plage, à <strong>600 m de la mer</strong> depuis la résidence. Elle devient utile pour explorer Stora, Collo ou le cap Bougaroun. Voir <a href="/fr/contact">WhatsApp, Telegram et téléphone</a> pour organiser le séjour.</p>

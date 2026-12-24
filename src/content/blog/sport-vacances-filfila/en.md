@@ -55,7 +55,7 @@ faq:
 
 <h2>Is there a gym at Résidence Oasis?</h2>
 
-<p>No, Résidence Oasis does not offer an equipped indoor gym. This choice reflects the residence's positioning, centred on comfortable furnished apartments rather than indoor sports equipment that would see little use given the outdoor environment available year-round. Direct access to the coastline, 700 m from the sea, largely offsets the lack of an indoor gym for an active stay built around running, cycling, swimming and hiking.</p>
+<p>No, Résidence Oasis does not offer an equipped indoor gym. This choice reflects the residence's positioning, centred on comfortable furnished apartments rather than indoor sports equipment that would see little use given the outdoor environment available year-round. Direct access to the coastline, 600 m from the sea, largely offsets the lack of an indoor gym for an active stay built around running, cycling, swimming and hiking.</p>
 
 <h2>Summary table of sports activities in Filfila</h2>
 
@@ -86,7 +86,7 @@ faq:
 
 <h2>Where to stay to enjoy sports activities in Filfila</h2>
 
-<p>To combine running, cycling, swimming and hiking without depending on a vehicle day to day, staying 700 m from the sea in the Jeanne d'Arc district remains the most practical option. Résidence Oasis allows reaching the beach on foot for a morning outing, and trained cyclists can aim for Stora, about 22 km away by road. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to family stays.</p>
+<p>To combine running, cycling, swimming and hiking without depending on a vehicle day to day, staying 600 m from the sea in the Jeanne d'Arc district remains the most practical option. Résidence Oasis allows reaching the beach on foot for a morning outing, and trained cyclists can aim for Stora, about 22 km away by road. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from solo travellers to family stays.</p>
 
 <h3>Recovering after exercise</h3>
 

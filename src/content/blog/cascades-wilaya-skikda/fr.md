@@ -50,7 +50,7 @@ faq:
     <tr><th>Sortie</th><th>Depuis la résidence</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/fr/blog/plage-larbi-ben-mhidi">Plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), longue de 7 km</td><td>700 m, environ 10 min à pied</td></tr>
+    <tr><td><a href="/fr/blog/plage-larbi-ben-mhidi">Plage Larbi Ben M'hidi</a> (côté Jeanne d'Arc), longue de 7 km</td><td>600 m, environ 10 min à pied</td></tr>
     <tr><td>Stora</td><td>22 km, un peu moins de 30 min</td></tr>
     <tr><td><a href="/fr/blog/reserve-guerbes-senhadja">Guerbès</a></td><td>23 km, 30 min</td></tr>
     <tr><td><a href="/fr/blog/visiter-collo-depuis-skikda">Collo</a></td><td>85 km, 1 h 35</td></tr>

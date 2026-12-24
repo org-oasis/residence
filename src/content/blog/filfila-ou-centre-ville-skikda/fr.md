@@ -15,7 +15,7 @@ heroImage: "/assets/COMMON/02.avif"
 heroAlt: "Plage de sable près de Filfila, wilaya de Skikda"
 faq:
   - q: "Faut-il loger à Filfila ou au centre-ville de Skikda ?"
-    a: "À Filfila pour un séjour de plage, à 700 m de la mer. Au centre-ville pour un court passage, un travail ou plusieurs jours de démarches. Les deux secteurs sont à 25 minutes l'un de l'autre sans circulation."
+    a: "À Filfila pour un séjour de plage, à 600 m de la mer. Au centre-ville pour un court passage, un travail ou plusieurs jours de démarches. Les deux secteurs sont à 25 minutes l'un de l'autre sans circulation."
   - q: "Quelle est la distance entre Filfila et le centre-ville de Skikda ?"
     a: "Environ 20 km, soit 25 minutes en voiture ou en taxi sans circulation. Prévoir une marge en juillet et en août, surtout en fin de journée."
   - q: "Peut-on se baigner depuis le centre-ville de Skikda ?"
@@ -28,7 +28,7 @@ faq:
     a: "Loger à Filfila et réserver une demi-journée à la ville, en partant tôt. Regrouper visite, achats et démarches sur le même trajet évite les allers-retours."
 ---
 
-<p>Pour un séjour de plage, Filfila est le meilleur choix : la plage Larbi Ben M'hidi est à <strong>700 m</strong> du quartier Jeanne d'Arc, soit environ 10 minutes à pied. Le centre-ville de Skikda, à 20 km et 25 minutes sans circulation, convient mieux pour plusieurs jours de démarches ou de travail en ville.</p>
+<p>Pour un séjour de plage, Filfila est le meilleur choix : la plage Larbi Ben M'hidi est à <strong>600 m</strong> du quartier Jeanne d'Arc, soit environ 10 minutes à pied. Le centre-ville de Skikda, à 20 km et 25 minutes sans circulation, convient mieux pour plusieurs jours de démarches ou de travail en ville.</p>
 
 <p>Les deux secteurs se complètent plus qu'ils ne s'opposent. Cet article les compare sur la plage, les déplacements, le type de logement et le budget.</p>
 
@@ -49,7 +49,7 @@ faq:
     <tr><th>Critère</th><th>Filfila</th><th>Centre-ville de Skikda</th></tr>
   </thead>
   <tbody>
-    <tr><td>Plage</td><td>À 700 m à pied du quartier Jeanne d'Arc</td><td>Trajet nécessaire, vers Stora ou l'est</td></tr>
+    <tr><td>Plage</td><td>À 600 m à pied du quartier Jeanne d'Arc</td><td>Trajet nécessaire, vers Stora ou l'est</td></tr>
     <tr><td>Démarches et administrations</td><td>25 min de route</td><td>Sur place</td></tr>
     <tr><td>Patrimoine et marchés</td><td>Sortie d'une demi-journée</td><td>Accessibles à pied</td></tr>
     <tr><td>Stationnement</td><td>Plus facile, dans la rue</td><td>Difficile en fin de matinée</td></tr>
@@ -118,7 +118,7 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Faut-il loger à Filfila ou au centre-ville de Skikda ?</h3>
-<p class="p2">À <strong>Filfila</strong> pour un séjour de plage, à 700 m de la mer. Au centre-ville pour un court passage, un travail ou plusieurs jours de démarches. Les deux secteurs sont à 25 minutes l'un de l'autre sans circulation.</p>
+<p class="p2">À <strong>Filfila</strong> pour un séjour de plage, à 600 m de la mer. Au centre-ville pour un court passage, un travail ou plusieurs jours de démarches. Les deux secteurs sont à 25 minutes l'un de l'autre sans circulation.</p>
 
 <h3 class="p1">Quelle est la distance entre Filfila et le centre-ville de Skikda ?</h3>
 <p class="p2">Environ <strong>20 km</strong>, soit 25 minutes en voiture ou en taxi sans circulation. Prévoir une marge en juillet et en août, surtout en fin de journée.</p>

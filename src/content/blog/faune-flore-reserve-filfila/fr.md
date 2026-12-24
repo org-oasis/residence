@@ -110,7 +110,7 @@ faq:
 
 <h2>Loger entre la mer et la forêt</h2>
 
-<p>La Résidence Oasis est dans le quartier Jeanne d'Arc, à 700 m de la mer. La forêt et la zone humide se rejoignent en voiture. Les <a href="/fr/apartments">studios, F2 et F3</a> accueillent de 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
+<p>La Résidence Oasis est dans le quartier Jeanne d'Arc, à 600 m de la mer. La forêt et la zone humide se rejoignent en voiture. Les <a href="/fr/apartments">studios, F2 et F3</a> accueillent de 3 à 8 personnes, à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour le studio en basse saison. La réservation se fait par <a href="/fr/contact">WhatsApp, Telegram ou téléphone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

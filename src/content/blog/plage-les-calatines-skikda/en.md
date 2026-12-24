@@ -30,7 +30,7 @@ faq:
     <tr><th>Beach</th><th>From Filfila</th><th>Swimming on the 2023 list</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>700 m on foot</td><td>Authorised between the rescue posts</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side)</td><td>600 m on foot</td><td>Authorised between the rescue posts</td></tr>
     <tr><td>Les Calatines</td><td>About 31 km by road</td><td>Banned</td></tr>
     <tr><td>Grande Plage</td><td>About 33 km by road</td><td>Authorised</td></tr>
   </tbody>
@@ -72,7 +72,7 @@ faq:
 
 <h2>Where to stay</h2>
 
-<p>Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila. The <a href="/en/apartments">studios, F2 and F3 apartments</a> suit a couple as well as a family. You book by WhatsApp, Telegram or phone, with one night paid in advance by CCP transfer and no security deposit. A 10% discount applies from 7 nights. The <a href="/en/contact">contact and directions page</a> gives the route.</p>
+<p>Résidence Oasis is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila. The <a href="/en/apartments">studios, F2 and F3 apartments</a> suit a couple as well as a family. You book by WhatsApp, Telegram or phone, with one night paid in advance by CCP transfer and no security deposit. A 10% discount applies from 7 nights. The <a href="/en/contact">contact and directions page</a> gives the route.</p>
 
 <h2>Conclusion</h2>
 

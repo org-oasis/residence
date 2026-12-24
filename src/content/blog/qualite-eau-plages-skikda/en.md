@@ -25,7 +25,7 @@ faq:
   - q: "Should swimmers be cautious about the water after rain?"
     a: "Yes. After heavy rain, runoff can carry soil and waste to the sea, above all near the wadis. Wait until the water is clear again and ask at the rescue post."
   - q: "Where can I stay to walk to the beach?"
-    a: "Résidence Oasis is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, about 10 minutes on foot. See the contact page to ask for free dates."
+    a: "Résidence Oasis is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, about 10 minutes on foot. See the contact page to ask for free dates."
 ---
 
 <p>This article cannot guarantee the <strong>water quality at Skikda's beaches</strong>: we found no recent test results published online. Algerian law provides for regular analyses and for bathers to be informed. Before you swim, ask whether the beach is authorised this year, and stay away from waste-water outlets and river mouths.</p>
@@ -55,7 +55,7 @@ faq:
     <tr><th>Area</th><th>What is confirmed</th><th>What to do</th></tr>
   </thead>
   <tbody>
-    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side), 700 m from the residence</td><td>7 km sandy beach, with a waste-water outlet reported in 2023</td><td>Swim between the rescue posts, away from the outlet</td></tr>
+    <tr><td>Larbi Ben M'hidi (Jeanne d'Arc side), 600 m from the residence</td><td>7 km sandy beach, with a waste-water outlet reported in 2023</td><td>Swim between the rescue posts, away from the outlet</td></tr>
     <tr><td>Stora, 22 km away</td><td>Fishing port next to the beach</td><td>Stay away from the quays and the boats</td></tr>
     <tr><td>Wild beaches</td><td>No facilities, several beaches banned in 2023</td><td>Check the list before you leave</td></tr>
   </tbody>
@@ -94,7 +94,7 @@ faq:
 
 <h2>Staying in Filfila</h2>
 
-<p>Résidence Oasis is 700 m from the sea, in the Jeanne d'Arc district. The beach is about 10 minutes away on foot: you can go and look at the water and come back later. Other <a href="/en/attractions">beaches around the residence</a> are listed with their distances. The <a href="/en/apartments">apartments</a> sleep 3 to 8 people.</p>
+<p>Résidence Oasis is 600 m from the sea, in the Jeanne d'Arc district. The beach is about 10 minutes away on foot: you can go and look at the water and come back later. Other <a href="/en/attractions">beaches around the residence</a> are listed with their distances. The <a href="/en/apartments">apartments</a> sleep 3 to 8 people.</p>
 
 <h3>Booking</h3>
 
@@ -122,4 +122,4 @@ faq:
 <p class="p2">Yes. After <strong>heavy rain</strong>, runoff can carry soil and waste to the sea, above all near the wadis. Wait until the water is clear again and ask at the rescue post.</p>
 
 <h3 class="p1">Where can I stay to walk to the beach?</h3>
-<p class="p2"><strong>Résidence Oasis</strong> is 700 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, about 10 minutes on foot. See the <a href="/en/contact">contact page</a> to ask for free dates.</p>
+<p class="p2"><strong>Résidence Oasis</strong> is 600 m from Larbi Ben M'hidi beach (Jeanne d'Arc side), in Filfila, about 10 minutes on foot. See the <a href="/en/contact">contact page</a> to ask for free dates.</p>

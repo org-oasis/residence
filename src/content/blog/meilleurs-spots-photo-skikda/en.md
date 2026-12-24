@@ -108,7 +108,7 @@ faq:
 
 <h2>Where to stay to reach these spots easily</h2>
 
-<p>Résidence Oasis, <strong>700 m from the sea</strong> in the Jeanne d'Arc neighbourhood in Filfila, makes a practical base for photo outings across all these sites: the beach a few minutes' walk away for sunrise or sunset sessions, and free parking for longer trips to Stora, the town centre, Collo or Cap Bougaroun. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a studio for a solo traveller to an F3 with private terrace for an extended family.</p>
+<p>Résidence Oasis, <strong>600 m from the sea</strong> in the Jeanne d'Arc neighbourhood in Filfila, makes a practical base for photo outings across all these sites: the beach a few minutes' walk away for sunrise or sunset sessions, and free parking for longer trips to Stora, the town centre, Collo or Cap Bougaroun. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different group sizes, from a studio for a solo traveller to an F3 with private terrace for an extended family.</p>
 
 <p>Booking is done directly via WhatsApp, with a one-night deposit paid by CCP bank transfer, with the balance settled on arrival in dinars or euros, no security deposit required. A 10% discount automatically applies from 7 nights, which helps when planning a stay built around several of these outings. Full details are on the <a href="/en/contact">contact page and directions</a>.</p>
 

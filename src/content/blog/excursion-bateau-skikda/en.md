@@ -110,7 +110,7 @@ faq:
 
 <h2>Combining a boat excursion with a stay in Filfila</h2>
 
-<p>Staying in Filfila, 700 m from the sea, makes it easy to organise a boat excursion from Stora, reachable in about thirty minutes by car. After a morning at sea, resting in an air-conditioned apartment or enjoying the F2 with private jacuzzi rounds out the day nicely. For families, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to hang beach towels to dry and rest after a sea trip.</p>
+<p>Staying in Filfila, 600 m from the sea, makes it easy to organise a boat excursion from Stora, reachable in about thirty minutes by car. After a morning at sea, resting in an air-conditioned apartment or enjoying the F2 with private jacuzzi rounds out the day nicely. For families, the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> offers the space needed to hang beach towels to dry and rest after a sea trip.</p>
 
 <p>To combine the excursion with other water activities in the region, Larbi Ben M'hidi beach (Jeanne d'Arc side) and Stora beach remain easy landmarks to fit into a multi-day itinerary. The <a href="/en/gallery">residence photo gallery</a> gives a sense of how close the accommodation is to the coast.</p>
 

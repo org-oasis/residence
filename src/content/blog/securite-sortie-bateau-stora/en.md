@@ -92,7 +92,7 @@ faq:
 
 <p>The drive to the harbour is about 22 km and takes just under 30 minutes without traffic. Half a day works well: the sea in the morning, then <a href="/en/blog/plage-stora">Stora beach</a> or the coast road. To go further, the article on the <a href="/en/blog/grottes-marines-skikda">sea caves of Skikda</a> explains what can be seen in Collo.</p>
 
-<p>Résidence Oasis is in Filfila, 700 m from the sea. The <a href="/en/apartments">studio, F2 and F3 apartments</a> start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
+<p>Résidence Oasis is in Filfila, 600 m from the sea. The <a href="/en/apartments">studio, F2 and F3 apartments</a> start from {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA per night for the studio in low season. Booking is done by <a href="/en/contact">WhatsApp, Telegram or phone</a>.</p>
 
 <h2 class="p3">FAQ</h2>
 

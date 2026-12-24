@@ -111,7 +111,7 @@ faq:
 
 <h2>Où loger pour profiter de l'automne à Skikda</h2>
 
-<p>La Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, se situe à 700 m de la mer, un emplacement pratique pour combiner une marche matinale sur la plage et une excursion patrimoniale l'après-midi. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>La Résidence Oasis, dans le quartier Jeanne d'Arc à Filfila, se situe à 600 m de la mer, un emplacement pratique pour combiner une marche matinale sur la plage et une excursion patrimoniale l'après-midi. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <h3>Un format adapté selon le profil du séjour</h3>
 

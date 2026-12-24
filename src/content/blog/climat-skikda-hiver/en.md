@@ -17,7 +17,7 @@ faq:
     a: "It depends on the purpose of the stay. Autumn and spring offer an interesting balance between mild weather and, in autumn, a sea that is still mild but not supervised. Winter targets a stay without swimming, centred on calm, culture and the lowest rate of the year. None of these three seasons suits a traveller coming purely for the beach."
 ---
 
-<p>In winter, from December to February, Skikda has a mild but noticeably wetter Mediterranean climate than in summer: the wilaya moves out of its <strong>bathing season, which runs from June to November</strong>, into a period of calm, intermittent rain and the lowest rates of the year. Filfila, just 700 m from the sea, keeps its coastal charm even without an active beach.</p>
+<p>In winter, from December to February, Skikda has a mild but noticeably wetter Mediterranean climate than in summer: the wilaya moves out of its <strong>bathing season, which runs from June to November</strong>, into a period of calm, intermittent rain and the lowest rates of the year. Filfila, just 600 m from the sea, keeps its coastal charm even without an active beach.</p>
 
 <p>For a traveller torn between a classic summer stay and an off-season getaway, understanding what winter in Skikda really offers avoids disappointment: no swimwear lounging, no crowded beaches, but a more authentic, cheaper wilaya with a different set of activities to prioritise. This article covers the winter climate, the swimming question, what there is still to do on site, and the rates that apply during this time of year.</p>
 
@@ -68,7 +68,7 @@ faq:
 
 <h2>Where to stay in Skikda in winter</h2>
 
-<p>Filfila remains a practical base year-round, off-season included. Résidence Oasis is located <strong>700 m from the sea</strong>, in the Jeanne d'Arc district, with easy access to the area's amenities even when the beach is not the main purpose of the stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different needs, from a solo stay to an extended family, and the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> makes particular sense in winter, when cool evenings suit this kind of wellness equipment especially well.</p>
+<p>Filfila remains a practical base year-round, off-season included. Résidence Oasis is located <strong>600 m from the sea</strong>, in the Jeanne d'Arc district, with easy access to the area's amenities even when the beach is not the main purpose of the stay. The <a href="/en/apartments">available studios and F2/F3 units</a> cover different needs, from a solo stay to an extended family, and the <a href="/en/apartments/f2-jacuzzi-3">F2 with private jacuzzi</a> makes particular sense in winter, when cool evenings suit this kind of wellness equipment especially well.</p>
 
 <h3>Booking and terms</h3>
 
@@ -107,7 +107,7 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Winter in Skikda is not a dead season: it is a different window, without swimming, but rich in culture, nature and calm, at base rates all year round. For a traveller not looking for the beach but for a quiet stay between December and February, Filfila remains a comfortable base, 700 m from the sea, with simple WhatsApp booking and no deposit. To compare with other seasons or view the accommodation, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out the planning.</p>
+<p>Winter in Skikda is not a dead season: it is a different window, without swimming, but rich in culture, nature and calm, at base rates all year round. For a traveller not looking for the beach but for a quiet stay between December and February, Filfila remains a comfortable base, 600 m from the sea, with simple WhatsApp booking and no deposit. To compare with other seasons or view the accommodation, the <a href="/en/gallery">residence photo gallery</a> and <a href="/en/blog">more tips on the blog</a> usefully round out the planning.</p>
 
 <h2 class="p3">FAQ</h2>
 

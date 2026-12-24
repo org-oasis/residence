@@ -21,7 +21,7 @@ faq:
   - q: "Les plages de Skikda sont-elles surveillées en été ?"
     a: "Oui, sur les plages autorisées à la baignade, où la Protection civile installe ses postes en été. En 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h. Ailleurs, ou en dehors de ces heures, il ne faut pas compter sur un surveillant. Même près d'un poste, un adulte garde les enfants sous les yeux."
   - q: "À quelle distance des plages familiales se trouve la Résidence Oasis ?"
-    a: "La Résidence Oasis se trouve à 700 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), dans le quartier Jeanne d'Arc à Filfila, soit 8 à 10 minutes de marche, un peu plus avec de jeunes enfants."
+    a: "La Résidence Oasis se trouve à 600 m de la plage Larbi Ben M'hidi (côté Jeanne d'Arc), dans le quartier Jeanne d'Arc à Filfila, soit 8 à 10 minutes de marche, un peu plus avec de jeunes enfants."
   - q: "Quel équipement prévoir pour la plage avec de jeunes enfants ?"
     a: "Chapeau, crème solaire indice élevé, brassards ou bouée adaptée à l'âge, chaussures d'eau pour les zones rocheuses, parasol ou tente de plage et eau en quantité suffisante. Un sac étanche pour les affaires mouillées facilite le trajet retour vers l'appartement."
   - q: "Quelle est la meilleure période pour emmener des enfants à la plage à Skikda ?"
@@ -112,7 +112,7 @@ faq:
 
 <h2>Se loger près des plages familiales de Filfila</h2>
 
-<p>Loger à proximité immédiate de la mer simplifie considérablement l'organisation d'un séjour avec de jeunes enfants : moins de trajet en voiture avec du matériel de plage, possibilité de rentrer facilement pour une sieste, et flexibilité pour raccourcir une session si un enfant est fatigué. La Résidence Oasis, à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila, répond directement à ce besoin.</p>
+<p>Loger à proximité immédiate de la mer simplifie considérablement l'organisation d'un séjour avec de jeunes enfants : moins de trajet en voiture avec du matériel de plage, possibilité de rentrer facilement pour une sieste, et flexibilité pour raccourcir une session si un enfant est fatigué. La Résidence Oasis, à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila, répond directement à ce besoin.</p>
 
 <p>Pour une famille de 4 à 8 personnes, le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> offre l'espace nécessaire pour étendre les serviettes, sécher les affaires de plage et surveiller les enfants qui jouent en extérieur sans quitter le logement. La cuisine équipée permet aussi de préparer rapidement un repas ou un goûter entre deux sessions de baignade, un vrai atout pour rythmer la journée avec des enfants. L'ensemble des <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la résidence se trouve à la même distance de la mer, pour les familles plus réduites.</p>
 
@@ -138,7 +138,7 @@ faq:
 <p class="p2">Oui, sur les plages autorisées à la baignade, où la Protection civile installe ses postes <strong>en été</strong>. En 2023, ils étaient tenus du 17 juin au 30 septembre, de 9 h à 19 h. Ailleurs, ou en dehors de ces heures, il ne faut pas compter sur un surveillant.</p>
 
 <h3 class="p1">À quelle distance des plages familiales se trouve la Résidence Oasis ?</h3>
-<p class="p2">La Résidence Oasis se trouve à <strong>700 m de la plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), dans le quartier Jeanne d'Arc à Filfila, soit 8 à 10 minutes de marche, un peu plus avec de jeunes enfants. Voir le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> pour un séjour familial.</p>
+<p class="p2">La Résidence Oasis se trouve à <strong>600 m de la plage Larbi Ben M'hidi</strong> (côté Jeanne d'Arc), dans le quartier Jeanne d'Arc à Filfila, soit 8 à 10 minutes de marche, un peu plus avec de jeunes enfants. Voir le <a href="/fr/apartments/f3-terrasse-7">F3 avec terrasse privative</a> pour un séjour familial.</p>
 
 <h3 class="p1">Quel équipement prévoir pour la plage avec de jeunes enfants ?</h3>
 <p class="p2">Chapeau, <strong>crème solaire indice élevé</strong>, brassards ou bouée adaptée à l'âge, chaussures d'eau pour les zones rocheuses, parasol ou tente de plage et eau en quantité suffisante. Un sac étanche pour les affaires mouillées facilite le trajet retour.</p>

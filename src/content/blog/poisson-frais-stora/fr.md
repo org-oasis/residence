@@ -23,7 +23,7 @@ faq:
   - q: "Le poisson à Stora coûte-t-il cher ?"
     a: "Le tarif dépend de l'espèce et de la saison, la sardine et les petits poissons bleus restant nettement plus accessibles que le mérou ou les fruits de mer. Pour une idée précise des ordres de grandeur par type de restaurant à Skikda, consulter l'article dédié au budget repas reste la meilleure approche."
   - q: "Peut-on combiner Stora avec un séjour balnéaire à Filfila ?"
-    a: "Oui, c'est même la formule la plus courante : les vacanciers logés à Filfila, à 700 m de la mer, profitent des plages au quotidien et réservent une sortie ponctuelle vers Stora pour le déjeuner de poisson et l'ambiance du port de pêche."
+    a: "Oui, c'est même la formule la plus courante : les vacanciers logés à Filfila, à 600 m de la mer, profitent des plages au quotidien et réservent une sortie ponctuelle vers Stora pour le déjeuner de poisson et l'ambiance du port de pêche."
   - q: "Où loger pour rejoindre facilement Stora ?"
     a: "Le quartier Jeanne d'Arc à Filfila reste bien positionné, à environ 30 minutes de route du port de Stora et à 20 km du centre de Skikda. La Résidence Oasis y propose sept appartements, du studio au F3 avec terrasse, pour combiner plage quotidienne et sorties gastronomiques."
 ---
@@ -101,7 +101,7 @@ faq:
 
 <h2>Stora et Filfila : combiner poisson frais et plage</h2>
 
-<p>La formule la plus courante consiste à loger à Filfila, à 700 m de la mer, pour profiter des plages au quotidien, et à réserver une sortie ponctuelle vers <strong>Stora</strong> pour le déjeuner de poisson et l'ambiance du port. Le trajet se fait en environ 30 minutes de route depuis le quartier Jeanne d'Arc. Pour ceux qui veulent approfondir la visite du port lui-même, au-delà du seul repas, <a href="/fr/blog/plage-stora">la plage de Stora</a> détaille l'ambiance générale du site et les excursions en bateau proposées depuis le quai.</p>
+<p>La formule la plus courante consiste à loger à Filfila, à 600 m de la mer, pour profiter des plages au quotidien, et à réserver une sortie ponctuelle vers <strong>Stora</strong> pour le déjeuner de poisson et l'ambiance du port. Le trajet se fait en environ 30 minutes de route depuis le quartier Jeanne d'Arc. Pour ceux qui veulent approfondir la visite du port lui-même, au-delà du seul repas, <a href="/fr/blog/plage-stora">la plage de Stora</a> détaille l'ambiance générale du site et les excursions en bateau proposées depuis le quai.</p>
 
 <h3>Une demi-journée bien remplie</h3>
 
@@ -113,7 +113,7 @@ faq:
 
 <h2>Réserver un séjour près de la mer pour profiter du poisson frais de Stora</h2>
 
-<p>La Résidence Oasis, à Filfila, propose sept appartements meublés — du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes, en passant par les F2 4 personnes et le F2 avec jacuzzi — à 700 m de la mer et à une trentaine de minutes du port de Stora. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
+<p>La Résidence Oasis, à Filfila, propose sept appartements meublés — du studio 3 personnes au F3 avec terrasse jusqu'à 8 personnes, en passant par les F2 4 personnes et le F2 avec jacuzzi — à 600 m de la mer et à une trentaine de minutes du port de Stora. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> couvrent différentes tailles de groupe, du couple à la famille élargie.</p>
 
 <p>La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, solde à l'arrivée en dinars ou en euros, sans aucune caution demandée. Une remise de 10 % s'applique à partir de 7 nuits. Les tarifs de base démarrent à partir de {{TIER_STUDIO_EUR}} € / {{TIER_STUDIO_DZD}} DA la nuit pour un studio hors haute saison ; {{PRICING_TABLE}} détaille l'ensemble des formats et capacités. La <a href="/fr/contact">page contact et plan d'accès</a> reste le canal le plus rapide pour toute question avant de réserver.</p>
 
@@ -136,7 +136,7 @@ faq:
 <p class="p2">Le tarif dépend de l'espèce : la sardine reste nettement plus accessible qu'un mérou ou qu'un plateau de fruits de mer. Voir l'article sur le <a href="/fr/blog/prix-restaurant-skikda">budget repas à Skikda</a> pour des repères plus précis.</p>
 
 <h3 class="p1">Peut-on combiner Stora avec un séjour balnéaire à Filfila ?</h3>
-<p class="p2">Oui, c'est la formule la plus courante : loger à <strong>Filfila, à 700 m de la mer</strong>, pour la plage au quotidien, et réserver une sortie ponctuelle vers Stora pour le déjeuner de poisson.</p>
+<p class="p2">Oui, c'est la formule la plus courante : loger à <strong>Filfila, à 600 m de la mer</strong>, pour la plage au quotidien, et réserver une sortie ponctuelle vers Stora pour le déjeuner de poisson.</p>
 
 <h3 class="p1">Où loger pour rejoindre facilement Stora ?</h3>
 <p class="p2">Le quartier Jeanne d'Arc à Filfila, à environ 30 minutes de route du port de Stora et à 20 km du centre de Skikda. La <a href="/fr/apartments">studios et F2/F3 disponibles</a> de la Résidence Oasis couvrent du studio au F3 avec terrasse.</p>

@@ -12,7 +12,7 @@ faq:
   - q: "How long does it take to get from Filfila to Stora?"
     a: "About 22 km and just under 30 minutes without traffic. In June, that means leaving at around 4:15 am to be in place before the first colours."
   - q: "Can you see the sunrise from the residence?"
-    a: "You can watch the sky brighten, especially from the F3 terrace. A direct view of the sun on the horizon is not guaranteed. The beach is 700 m away, about 10 minutes on foot."
+    a: "You can watch the sky brighten, especially from the F3 terrace. A direct view of the sun on the horizon is not guaranteed. The beach is 600 m away, about 10 minutes on foot."
 ---
 
 <p>From Filfila beach, the <strong>sun rises over the sea</strong> only from late May to late July, between about 5:10 and 5:35 am. This coast faces north: for the rest of the year the sun comes up behind the Filfila hills. To watch it climb across the gulf in any season, go to Stora, about 22 km away.</p>
@@ -73,7 +73,7 @@ faq:
 
 <h2>From an apartment</h2>
 
-<p>The sea is 700 m from Résidence Oasis. Only the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has a terrace, on the 3rd floor. It is a good place to watch the sky brighten over a coffee, but a direct view of the sun leaving the horizon is not guaranteed. For that, the beach or Stora are the right choices.</p>
+<p>The sea is 600 m from Résidence Oasis. Only the <a href="/en/apartments/f3-terrasse-7">F3 with private terrace</a> has a terrace, on the 3rd floor. It is a good place to watch the sky brighten over a coffee, but a direct view of the sun leaving the horizon is not guaranteed. For that, the beach or Stora are the right choices.</p>
 
 <h2>Getting the outing and the photo right</h2>
 
@@ -119,4 +119,4 @@ faq:
 <p class="p2">About <strong>22 km and just under 30 minutes</strong> without traffic. In June, that means leaving at around 4:15 am to be in place before the first colours.</p>
 
 <h3 class="p1">Can you see the sunrise from the residence?</h3>
-<p class="p2">You can watch the sky brighten, especially from the <strong>F3 terrace</strong>. A direct view of the sun on the horizon is not guaranteed. The beach is 700 m away, about 10 minutes on foot.</p>
+<p class="p2">You can watch the sky brighten, especially from the <strong>F3 terrace</strong>. A direct view of the sun on the horizon is not guaranteed. The beach is 600 m away, about 10 minutes on foot.</p>

@@ -1,6 +1,6 @@
 ---
 title: "Peut-on télétravailler depuis la Résidence Oasis ?"
-description: "Télétravail à Filfila : Wi-Fi inclus dans les 7 logements, studio calme à 700 m de la mer, F3 avec terrasse pour un séjour prolongé, réservation directe."
+description: "Télétravail à Filfila : Wi-Fi inclus dans les 7 logements, studio calme à 600 m de la mer, F3 avec terrasse pour un séjour prolongé, réservation directe."
 datePublished: "2026-09-25"
 dateModified: "2026-12-22"
 cluster: "équipements"
@@ -15,7 +15,7 @@ heroImage: "/assets/1-STUDIO/01.avif"
 heroAlt: "Studio de la Résidence Oasis à Filfila, avec lit, banquette et table basse"
 faq:
   - q: "Peut-on télétravailler depuis la Résidence Oasis ?"
-    a: "Oui. Les 7 appartements de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour installer un ordinateur, à 700 m de la mer dans le quartier Jeanne d'Arc à Filfila. Le studio convient à une personne seule, le F2 à un couple, le F3 avec terrasse à une famille qui combine travail et école à distance sur plusieurs semaines."
+    a: "Oui. Les 7 appartements de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour installer un ordinateur, à 600 m de la mer dans le quartier Jeanne d'Arc à Filfila. Le studio convient à une personne seule, le F2 à un couple, le F3 avec terrasse à une famille qui combine travail et école à distance sur plusieurs semaines."
   - q: "Le Wi-Fi est-il inclus dans tous les logements ?"
     a: "Oui, le Wi-Fi fait partie des équipements communs à tous les logements de la résidence, au même titre que la climatisation, la télévision, le réfrigérateur et le lave-linge. Aucun supplément n'est facturé pour la connexion internet."
   - q: "Quel format choisir pour un séjour télétravail en solo ?"
@@ -28,13 +28,13 @@ faq:
     a: "La réservation se fait directement par WhatsApp, avec un acompte d'une nuit réglé par virement CCP pour confirmer les dates, puis un solde à l'arrivée en dinars ou en euros, sans caution demandée."
 ---
 
-<p>Oui, il est possible de télétravailler depuis la Résidence Oasis à Filfila : les <strong>7 appartements</strong> de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour poser un ordinateur, à <strong>700 m de la mer</strong>. Le studio convient à un télétravailleur seul, le F2 à un couple, le F3 avec terrasse à une famille qui combine travail à distance et vacances sur plusieurs semaines.</p>
+<p>Oui, il est possible de télétravailler depuis la Résidence Oasis à Filfila : les <strong>7 appartements</strong> de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour poser un ordinateur, à <strong>600 m de la mer</strong>. Le studio convient à un télétravailleur seul, le F2 à un couple, le F3 avec terrasse à une famille qui combine travail à distance et vacances sur plusieurs semaines.</p>
 
 <p>De plus en plus de voyageurs cherchent à prolonger un séjour à Skikda en travaillant quelques heures par jour depuis leur logement, avant ou après la plage. Cet article détaille ce qu'implique concrètement un séjour télétravail à Filfila : la qualité de la connexion, le format d'appartement le plus adapté selon votre situation, l'organisation d'une journée type, et les points pratiques à vérifier avant de réserver un séjour de plusieurs semaines.</p>
 
 <h2>Pourquoi Filfila se prête au télétravail</h2>
 
-<p>Filfila, quartier Jeanne d'Arc de la wilaya de Skikda, combine un cadre calme en dehors du pic de la haute saison estivale et une situation à 700 m de la mer, ce qui permet d'alterner facilement entre une session de travail et une pause à la plage. Le site reste à environ 20 km du centre-ville de Skikda, ce qui laisse un accès simple aux commerces et services sans subir l'agitation d'un centre urbain au quotidien.</p>
+<p>Filfila, quartier Jeanne d'Arc de la wilaya de Skikda, combine un cadre calme en dehors du pic de la haute saison estivale et une situation à 600 m de la mer, ce qui permet d'alterner facilement entre une session de travail et une pause à la plage. Le site reste à environ 20 km du centre-ville de Skikda, ce qui laisse un accès simple aux commerces et services sans subir l'agitation d'un centre urbain au quotidien.</p>
 
 <h3>Une connexion internet incluse dans chaque logement</h3>
 
@@ -62,7 +62,7 @@ faq:
 
 <h2>Organiser ses journées entre travail et pause plage</h2>
 
-<p>La proximité de la mer, à 700 m des logements, permet d'organiser une journée type qui combine travail concentré le matin et pause en fin d'après-midi, pendant la saison de baignade de juin à novembre, avec une eau qui atteint environ 26 °C en août. Beaucoup de télétravailleurs en séjour prolongé calent leurs plages horaires de réunions ou de travail concentré tôt le matin ou en fin de journée, pour profiter de la mer aux heures les plus agréables.</p>
+<p>La proximité de la mer, à 600 m des logements, permet d'organiser une journée type qui combine travail concentré le matin et pause en fin d'après-midi, pendant la saison de baignade de juin à novembre, avec une eau qui atteint environ 26 °C en août. Beaucoup de télétravailleurs en séjour prolongé calent leurs plages horaires de réunions ou de travail concentré tôt le matin ou en fin de journée, pour profiter de la mer aux heures les plus agréables.</p>
 
 <h3>Un climat qui reste vivable pour travailler toute l'année</h3>
 
@@ -100,12 +100,12 @@ faq:
 
 <h2>Conclusion</h2>
 
-<p>Télétravailler depuis la Résidence Oasis à Filfila est tout à fait possible : Wi-Fi inclus dans les 7 logements, climatisation, et un choix de formats allant du studio pour une personne seule au F3 avec terrasse pour une famille en séjour prolongé, le tout à 700 m de la mer. La remise de 10 % à partir de 7 nuits rend un séjour de plusieurs semaines plus accessible qu'une succession de courtes réservations. La <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser chaque format, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent le budget, les équipements et les activités locales.</p>
+<p>Télétravailler depuis la Résidence Oasis à Filfila est tout à fait possible : Wi-Fi inclus dans les 7 logements, climatisation, et un choix de formats allant du studio pour une personne seule au F3 avec terrasse pour une famille en séjour prolongé, le tout à 600 m de la mer. La remise de 10 % à partir de 7 nuits rend un séjour de plusieurs semaines plus accessible qu'une succession de courtes réservations. La <a href="/fr/gallery">galerie photos de la résidence</a> permet de visualiser chaque format, et <a href="/fr/blog">d'autres conseils sur le blog</a> détaillent le budget, les équipements et les activités locales.</p>
 
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Peut-on télétravailler depuis la Résidence Oasis ?</h3>
-<p class="p2">Oui. Les <strong>7 appartements</strong> de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour installer un ordinateur, à <strong>700 m de la mer</strong> dans le quartier Jeanne d'Arc à Filfila. Le studio convient à une personne seule, le F2 à un couple, le F3 avec terrasse à une famille en séjour prolongé.</p>
+<p class="p2">Oui. Les <strong>7 appartements</strong> de la résidence disposent tous du Wi-Fi, d'une climatisation et d'un espace pour installer un ordinateur, à <strong>600 m de la mer</strong> dans le quartier Jeanne d'Arc à Filfila. Le studio convient à une personne seule, le F2 à un couple, le F3 avec terrasse à une famille en séjour prolongé.</p>
 
 <h3 class="p1">Le Wi-Fi est-il inclus dans tous les logements ?</h3>
 <p class="p2">Oui, le Wi-Fi fait partie des <strong>équipements communs</strong> à tous les logements de la résidence, au même titre que la climatisation, la télévision et le lave-linge. Aucun supplément n'est facturé pour la connexion internet.</p>

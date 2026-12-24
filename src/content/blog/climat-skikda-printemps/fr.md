@@ -118,7 +118,7 @@ faq:
 
 <h2>Où loger pendant un séjour de printemps</h2>
 
-<p>La Résidence Oasis, à Filfila, se situe à 700 m de la mer, un emplacement pratique quelle que soit la saison. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> permettent d'adapter le format au profil du séjour, du couple en escapade au groupe d'amis venu découvrir la région hors affluence.</p>
+<p>La Résidence Oasis, à Filfila, se situe à 600 m de la mer, un emplacement pratique quelle que soit la saison. Les <a href="/fr/apartments">studios et F2/F3 disponibles</a> permettent d'adapter le format au profil du séjour, du couple en escapade au groupe d'amis venu découvrir la région hors affluence.</p>
 
 <p>Pour les soirées encore fraîches de mars et avril, le <a href="/fr/apartments/f2-jacuzzi-3">F2 avec jacuzzi privatif</a> prend tout son sens après une journée de marche sur le littoral, offrant un moment de détente bienvenu avant que la chaleur de l'été ne rende ce type d'équipement moins prioritaire.</p>
 

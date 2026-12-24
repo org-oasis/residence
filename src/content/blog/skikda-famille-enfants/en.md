@@ -4,9 +4,9 @@ description: "Skikda with children: calm beaches, Filfila accommodation, activit
 heroAlt: "Aerial view of the Filfila seafront, with Rusica Park and the coast road"
 faq:
   - q: "Is Skikda a good destination for a family holiday?"
-    a: "Yes. Skikda combines gently sloping beaches, a long swimming season (June to November), a water park in Filfila and furnished apartments with equipped kitchens, which makes life easier with children. The Filfila district, 700 m from the sea, concentrates most of the residences designed for family stays."
+    a: "Yes. Skikda combines gently sloping beaches, a long swimming season (June to November), a water park in Filfila and furnished apartments with equipped kitchens, which makes life easier with children. The Filfila district, 600 m from the sea, concentrates most of the residences designed for family stays."
   - q: "Which neighbourhood should you choose in Skikda for a family stay?"
-    a: "Filfila is the best fit: a quiet residential neighbourhood, 700 m from the beach, away from city-centre traffic. Central Skikda and Stora remain valid options but lean more urban, less compatible with naps and young children's schedules."
+    a: "Filfila is the best fit: a quiet residential neighbourhood, 600 m from the beach, away from city-centre traffic. Central Skikda and Stora remain valid options but lean more urban, less compatible with naps and young children's schedules."
   - q: "What activities can you do in Skikda with children?"
     a: "The beach remains the central activity, complemented by the Marina d'Or Water Park in Filfila for windy days or for variety. A boat excursion, a walk along the Stora seafront, or a trip to Cap Bougaroun suit slightly older children who can handle a longer ride."
   - q: "Are Skikda's beaches safe for young children?"
@@ -17,7 +17,7 @@ faq:
     a: "It's not essential for a stay centred on Filfila and its nearby beaches, which are within walking distance. A car becomes useful for varying outings (Stora, excursions, restaurants) and avoiding long drives with tired young children at the end of the day."
 ---
 
-<p>Yes, <strong>Skikda is well suited to families with children</strong>, provided you choose the right neighbourhood and know the options available locally. The province combines easily accessible, gently sloping beaches, a long swimming season from June to November, furnished accommodation with equipped kitchens, and a family water park in Filfila. The Filfila district, 700 m from the sea, concentrates most of the recent residences designed for a family pace rather than one-night stopovers.</p>
+<p>Yes, <strong>Skikda is well suited to families with children</strong>, provided you choose the right neighbourhood and know the options available locally. The province combines easily accessible, gently sloping beaches, a long swimming season from June to November, furnished accommodation with equipped kitchens, and a family water park in Filfila. The Filfila district, 600 m from the sea, concentrates most of the recent residences designed for a family pace rather than one-night stopovers.</p>
 
 <p>For Algerian families, the diaspora and French-speaking travellers still weighing the destination, this article details what makes Skikda welcoming for children, points to watch, the choice of neighbourhood and accommodation, activities suited to each age group, and the budget to plan for a relaxed stay.</p>
 
@@ -43,7 +43,7 @@ faq:
 
 <h3>Filfila, the best-suited option</h3>
 
-<p>Filfila is a residential neighbourhood east of Skikda, 700 m from the sea. Traffic stays limited, the calm evening atmosphere helps children's bedtime, and the concentration of recent furnished residences offers a choice of formats (studio, F2, F3) depending on family size. It is also the sector that hosts the Marina d'Or Water Park and several hotel complexes.</p>
+<p>Filfila is a residential neighbourhood east of Skikda, 600 m from the sea. Traffic stays limited, the calm evening atmosphere helps children's bedtime, and the concentration of recent furnished residences offers a choice of formats (studio, F2, F3) depending on family size. It is also the sector that hosts the Marina d'Or Water Park and several hotel complexes.</p>
 
 <h3>The city centre and Stora, less suited to children's pace</h3>
 
@@ -54,7 +54,7 @@ faq:
     <tr><th>Neighbourhood</th><th>Distance to sea</th><th>Atmosphere</th><th>Family-suited</th></tr>
   </thead>
   <tbody>
-    <tr><td>Filfila</td><td>700 m - 2 km</td><td>Calm, residential</td><td>Very suited</td></tr>
+    <tr><td>Filfila</td><td>600 m - 2 km</td><td>Calm, residential</td><td>Very suited</td></tr>
     <tr><td>Central Skikda</td><td>Variable</td><td>Lively, urban</td><td>Moderately suited</td></tr>
     <tr><td>Stora</td><td>Seafront</td><td>Touristy, lively evenings</td><td>Suited to teens</td></tr>
   </tbody>
@@ -164,10 +164,10 @@ faq:
 <h2 class="p3">FAQ</h2>
 
 <h3 class="p1">Is Skikda a good destination for a family holiday?</h3>
-<p class="p2">Yes. Skikda combines gently sloping beaches, a <strong>long swimming season</strong> (June to November), a water park in Filfila and furnished accommodation with equipped kitchens. The Filfila district, 700 m from the sea, concentrates most of the residences designed for family stays.</p>
+<p class="p2">Yes. Skikda combines gently sloping beaches, a <strong>long swimming season</strong> (June to November), a water park in Filfila and furnished accommodation with equipped kitchens. The Filfila district, 600 m from the sea, concentrates most of the residences designed for family stays.</p>
 
 <h3 class="p1">Which neighbourhood should you choose in Skikda for a family stay?</h3>
-<p class="p2"><strong>Filfila</strong> is the best fit: a quiet residential neighbourhood, 700 m from the beach, away from city-centre traffic. Central Skikda and Stora remain valid but lean more urban, less compatible with young children's schedules.</p>
+<p class="p2"><strong>Filfila</strong> is the best fit: a quiet residential neighbourhood, 600 m from the beach, away from city-centre traffic. Central Skikda and Stora remain valid but lean more urban, less compatible with young children's schedules.</p>
 
 <h3 class="p1">What activities can you do in Skikda with children?</h3>
 <p class="p2">The beach remains the central activity, complemented by the <strong>Marina d'Or Water Park</strong> in Filfila for windy days. A boat excursion, a walk along the Stora seafront, or a trip to Cap Bougaroun suit older children.</p>

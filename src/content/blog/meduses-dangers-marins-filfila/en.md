@@ -117,7 +117,7 @@ faq:
 
 <h2>Where to stay for worry-free swimming at Filfila</h2>
 
-<p>Résidence Oasis sits 700 m from the sea, in the Jeanne d'Arc district of Filfila, right next to beaches reachable on foot every day. The <a href="/en/apartments">available studios and F2/F3 units</a> suit a couple as well as an extended family, with free on-site parking that makes trips to other beaches in the province easier if needed. For any question before arrival, the team remains reachable via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
+<p>Résidence Oasis sits 600 m from the sea, in the Jeanne d'Arc district of Filfila, right next to beaches reachable on foot every day. The <a href="/en/apartments">available studios and F2/F3 units</a> suit a couple as well as an extended family, with free on-site parking that makes trips to other beaches in the province easier if needed. For any question before arrival, the team remains reachable via <a href="/en/contact">WhatsApp, Telegram and phone</a>.</p>
 
 <h3>Booking and practical arrangements</h3>
 
