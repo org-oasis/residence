@@ -6,7 +6,7 @@ faq:
   - q: "Are there beaches where swimming is banned in Skikda?"
     a: "Yes. Each summer an order of the wali lists the authorised beaches and the banned ones. The list published in July 2023 had 30 authorised and 43 banned beaches. It changes from year to year."
   - q: "Which beaches were banned?"
-    a: "In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Some may have changed status since: check the list for the current summer."
+    a: "In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Since then, Oued El Hdjar was authorised in 2025 and Cap de Fer in 2026, and others may have changed status: check the list for the current summer."
   - q: "Can you swim at Larbi Ben M'hidi beach?"
     a: "In 2023 swimming was authorised there between the civil protection posts, except within 150 m of the waste-water outlet. Swim inside the marked, supervised area, a walk from Filfila."
   - q: "How do you know if a beach is authorised this summer?"
@@ -51,7 +51,7 @@ faq:
 
 <h3>And since 2023</h3>
 
-<p>In June 2025 the press announced 36 supervised beaches in ten coastal communes, without the full list. Some beaches have therefore changed status. We have not found the 2026 list: do not rely on this table, or on any old article, to decide whether to swim.</p>
+<p>In June 2025 the press announced 36 supervised beaches in ten coastal communes, without the full list. Oued El Hdjar was authorised that year. In 2026 the press counted 39 authorised and supervised beaches, among them Cap de Fer, in El Marsa, new on the list. We have not found the full 2026 list: do not rely on this table, or on any old article, to decide whether to swim.</p>
 
 <h2>How to check before you swim</h2>
 
@@ -101,7 +101,7 @@ faq:
 <p class="p2">Yes. Each summer an order of the wali lists the authorised beaches and the banned ones. The list published in July 2023 had <strong>30 authorised and 43 banned beaches</strong>. It changes from year to year.</p>
 
 <h3 class="p1">Which beaches were banned?</h3>
-<p class="p2">In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Some may have changed status since: <strong>check the list for the current summer</strong>.</p>
+<p class="p2">In 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz no. 3 to 8 and Cap Bougaroun were among the banned beaches. Since then, Oued El Hdjar was authorised in 2025 and Cap de Fer in 2026, and others may have changed status: <strong>check the list for the current summer</strong>.</p>
 
 <h3 class="p1">Can you swim at Larbi Ben M'hidi beach?</h3>
 <p class="p2">In 2023 swimming was authorised there between the civil protection posts, except within 150 m of the waste-water outlet. Swim <strong>inside the marked, supervised area</strong>, a walk from Filfila.</p>

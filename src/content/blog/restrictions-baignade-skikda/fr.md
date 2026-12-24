@@ -2,7 +2,7 @@
 title: "Baignade interdite à Skikda : plages autorisées et règles"
 description: "Chaque été, un arrêté du wali fixe les plages de Skikda autorisées et interdites à la baignade. Ce que disaient les listes connues et comment vérifier."
 datePublished: "2026-08-11"
-dateModified: "2026-12-22"
+dateModified: "2026-12-24"
 cluster: "sécurité"
 funnel: "TOFU"
 keywords:
@@ -17,7 +17,7 @@ faq:
   - q: "Existe-t-il des plages interdites à la baignade à Skikda ?"
     a: "Oui. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. La liste publiée en juillet 2023 comptait 30 plages autorisées et 43 interdites. Elle change d'une année à l'autre."
   - q: "Quelles plages étaient interdites ?"
-    a: "En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Certaines ont pu changer de statut depuis : vérifiez la liste de l'été en cours."
+    a: "En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Depuis, Oued El Hdjar a été autorisée en 2025 et le cap de Fer en 2026, et d'autres ont pu changer de statut : vérifiez la liste de l'été en cours."
   - q: "Peut-on se baigner à la plage Larbi Ben M'hidi ?"
     a: "En 2023, la baignade y était autorisée entre les postes de la Protection civile, sauf à moins de 150 m du rejet d'eaux usées. Baignez-vous dans la zone balisée et surveillée, à pied depuis Filfila."
   - q: "Comment savoir si une plage est autorisée cet été ?"
@@ -62,7 +62,7 @@ faq:
 
 <h3>Et depuis 2023</h3>
 
-<p>En juin 2025, la presse a annoncé 36 plages surveillées dans dix communes côtières, sans donner leur liste complète. Des plages ont donc changé de statut. Nous n'avons pas trouvé la liste de 2026 : ne vous fiez ni à ce tableau ni à un ancien article pour décider de vous baigner.</p>
+<p>En juin 2025, la presse a annoncé 36 plages surveillées dans dix communes côtières, sans donner leur liste complète. Oued El Hdjar a été autorisée cette année-là. En 2026, la presse comptait 39 plages autorisées et surveillées, dont le cap de Fer, à El Marsa, nouveau sur la liste. Nous n'avons pas trouvé la liste complète de 2026 : ne vous fiez ni à ce tableau ni à un ancien article pour décider de vous baigner.</p>
 
 <h2>Comment vérifier avant de se baigner</h2>
 
@@ -112,7 +112,7 @@ faq:
 <p class="p2">Oui. Un arrêté du wali fixe chaque été les plages autorisées et les plages interdites. La liste publiée en juillet 2023 comptait <strong>30 plages autorisées et 43 interdites</strong>. Elle change d'une année à l'autre.</p>
 
 <h3 class="p1">Quelles plages étaient interdites ?</h3>
-<p class="p2">En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Certaines ont pu changer de statut depuis : <strong>vérifiez la liste de l'été en cours</strong>.</p>
+<p class="p2">En 2023, Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz n° 3 à 8 et le cap Bougaroun figuraient parmi les plages interdites. Depuis, Oued El Hdjar a été autorisée en 2025 et le cap de Fer en 2026, et d'autres ont pu changer de statut : <strong>vérifiez la liste de l'été en cours</strong>.</p>
 
 <h3 class="p1">Peut-on se baigner à la plage Larbi Ben M'hidi ?</h3>
 <p class="p2">En 2023, la baignade y était autorisée entre les postes de la Protection civile, sauf à moins de 150 m du rejet d'eaux usées. Baignez-vous <strong>dans la zone balisée et surveillée</strong>, à pied depuis Filfila.</p>

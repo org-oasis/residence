@@ -2,7 +2,7 @@
 title: "Quelles criques sauvages explorer près de Filfila ?"
 description: "Oued Saboune, Sophia et son épave, Guerbaz, Kef Fatma, cap de Fer : distances depuis Filfila, état des routes et plages où la baignade est interdite."
 datePublished: "2026-12-22"
-dateModified: "2026-12-22"
+dateModified: "2026-12-24"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -21,7 +21,7 @@ faq:
   - q: "Où se trouve l'épave du Sophia ?"
     a: "Sur la plage Sophia, à 19 km de Filfila, entre Oued Saboune et Guerbes. Ce cargo s'est échoué pendant une tempête en mars 2008. Ses restes rouillés se regardent depuis le sable, sans monter dessus."
   - q: "Faut-il un 4x4 pour rejoindre ces plages ?"
-    a: "Il est conseillé pour le cap de Fer, dont l'accès finit par une piste sinueuse et un peu de marche. Pour Guerbaz, Oued Tanji et Oued Bibi, la route est goudronnée."
+    a: "Pas pour le cap de Fer : depuis 2026, une route mène à la plage, avec beaucoup de virages. Pour Guerbaz, Oued Tanji et Oued Bibi, la route est goudronnée."
   - q: "Quelle est la meilleure saison pour y aller ?"
     a: "L'eau est agréable de juin à novembre, avec environ 26 °C en août. Il n'y a pas de surveillance garantie dans les criques, et aucun poste de secours n'est ouvert en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Le printemps et l'automne conviennent mieux à la marche et aux photos, avec moins de monde."
   - q: "Ces plages conviennent-elles aux jeunes enfants ?"
@@ -34,7 +34,7 @@ faq:
 
 <h2>Les plages sauvages autour de Filfila, distance et accès</h2>
 
-<p>Les distances sont comptées par la route depuis la résidence. La dernière colonne reprend la liste publiée par la presse en juillet 2023, la plus récente qui ait pu être retrouvée. Elle sert de repère, pas d'autorisation.</p>
+<p>Les distances sont comptées par la route depuis la résidence. La dernière colonne reprend la liste publiée par la presse en juillet 2023, la plus récente qui ait pu être retrouvée. Elle sert de repère, pas d'autorisation. Depuis, Oued El Hdjar a été autorisée en 2025 et le cap de Fer en 2026.</p>
 
 <table>
   <thead>
@@ -45,7 +45,7 @@ faq:
     <tr><td>Sophia</td><td>19 km</td><td>Est</td><td>Route très sinueuse</td><td>Non citée</td></tr>
     <tr><td>Guerbaz</td><td>21 km</td><td>Est</td><td>Route goudronnée</td><td>Guerbaz 1 et 2 autorisées, 3 à 8 interdites</td></tr>
     <tr><td>Kef Fatma</td><td>28 km</td><td>Est</td><td>État de la route à vérifier</td><td>Kef Fatma 1 autorisée</td></tr>
-    <tr><td>Cap de Fer</td><td>59 km</td><td>Est</td><td>Goudron, puis lacets et marche, 4x4 conseillé</td><td>Interdite au moins en partie</td></tr>
+    <tr><td>Cap de Fer</td><td>59 km</td><td>Est</td><td>Route très sinueuse, jusqu'à la plage depuis 2026</td><td>Interdite au moins en partie</td></tr>
     <tr><td>Oued Tanji</td><td>44 km</td><td>Ouest</td><td>Route goudronnée</td><td>Interdite</td></tr>
     <tr><td>Oued Bibi</td><td>47 km</td><td>Ouest</td><td>Route goudronnée</td><td>Autorisée</td></tr>
     <tr><td>Oued El Hdjar</td><td>56 km</td><td>Ouest</td><td>Goudron, puis 20 min de virages</td><td>Interdite</td></tr>
@@ -68,7 +68,7 @@ faq:
 
 <h3>Cap de Fer, une journée entière</h3>
 
-<p>À 59 km, le cap de Fer ferme le golfe de Skikda à l'est. Après le goudron, il reste une vingtaine de minutes très sinueuses et un peu de marche. Un 4x4 est conseillé. C'est une sortie de paysage, à préparer comme une randonnée.</p>
+<p>À 59 km, le cap de Fer ferme le golfe de Skikda à l'est. En 2026, la commune d'El Marsa a fait réaliser la route qui mène à la plage, avec un poste de la Protection civile et un de la Gendarmerie. La baignade y a été autorisée cet été-là : vérifiez la liste de l'année avant de partir. La route enchaîne les virages, donc mieux vaut y consacrer la journée.</p>
 
 <h2>À l'ouest : Oued Tanji, Oued Bibi et Oued El Hdjar</h2>
 
@@ -78,7 +78,7 @@ faq:
 
 <h2>Baignade autorisée ou interdite : comment vérifier</h2>
 
-<p>En Algérie, une plage n'est ouverte à la baignade que par un arrêté du wali. Dans la wilaya de Skikda, la liste de 2023 comptait 30 plages autorisées et 43 interdites. Elle bouge : un article de l'été 2024 présentait par exemple Oued Tanji comme autorisée. Le détail est dans l'article sur les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a>.</p>
+<p>En Algérie, une plage n'est ouverte à la baignade que par un arrêté du wali. Dans la wilaya de Skikda, la liste de 2023 comptait 30 plages autorisées et 43 interdites. Elle bouge : un article de l'été 2024 présentait par exemple Oued Tanji comme autorisée, et la presse comptait 39 plages autorisées en 2026. Le détail est dans l'article sur les <a href="/fr/blog/restrictions-baignade-skikda">restrictions de baignade à Skikda</a>.</p>
 
 <ul>
   <li>Demander la liste de la saison à la commune ou à la protection civile (<strong>14</strong>)</li>
@@ -116,7 +116,7 @@ faq:
 <p class="p2">Sur la plage Sophia, <strong>à 19 km de Filfila</strong>, entre Oued Saboune et Guerbes. Ce cargo s'est échoué pendant une tempête en mars 2008. Ses restes rouillés se regardent depuis le sable, sans monter dessus.</p>
 
 <h3 class="p1">Faut-il un 4x4 pour rejoindre ces plages ?</h3>
-<p class="p2">Il est conseillé pour le <strong>cap de Fer</strong>, dont l'accès finit par une piste sinueuse et un peu de marche. Pour Guerbaz, Oued Tanji et Oued Bibi, la route est goudronnée.</p>
+<p class="p2">Pas pour le <strong>cap de Fer</strong> : depuis 2026, une route mène à la plage, avec beaucoup de virages. Pour Guerbaz, Oued Tanji et Oued Bibi, la route est goudronnée.</p>
 
 <h3 class="p1">Quelle est la meilleure saison pour y aller ?</h3>
 <p class="p2">L'eau est agréable de <strong>juin à novembre</strong>, avec environ 26 °C en août. Il n'y a pas de surveillance garantie dans les criques, et aucun poste de secours n'est ouvert en octobre et novembre : on se baigne à ses risques, jamais seul, jamais par mer agitée, jamais avec des enfants en eau profonde. Urgence : 14 ou 1021. Le printemps et l'automne conviennent mieux à la marche et aux photos, avec moins de monde.</p>

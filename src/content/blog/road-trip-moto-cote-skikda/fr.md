@@ -2,7 +2,7 @@
 title: "Road trip moto à Skikda : quel itinéraire sur la côte ?"
 description: "Road trip moto depuis Filfila : Stora, Grande Plage, Chetaïbi, Collo et cap Bougaroun, avec distances mesurées, étapes, sécurité et stationnement."
 datePublished: "2026-12-22"
-dateModified: "2026-12-22"
+dateModified: "2026-12-24"
 cluster: "excursions"
 funnel: "TOFU"
 keywords:
@@ -17,7 +17,7 @@ faq:
   - q: "Peut-on faire un road trip moto sur la côte de Skikda ?"
     a: "Oui, en étoile depuis Filfila. Compter trois à quatre jours pour Stora et la Grande Plage à l'ouest, Chetaïbi à l'est, puis Collo et le cap Bougaroun. La route principale vers Collo passe par l'intérieur des terres, via Tamalous."
   - q: "Faut-il un type de moto particulier pour cet itinéraire ?"
-    a: "Une routière ou un trail suffit pour les étapes sur route. Les pistes, comme celle du Cap de Fer, sont conseillées en 4x4 avec une partie à pied, et déconseillées avec une moto chargée."
+    a: "Une routière ou un trail suffit pour les étapes sur route. Les pistes sont déconseillées avec une moto chargée. Pour le Cap de Fer, une route mène à la plage depuis 2026, avec beaucoup de virages."
   - q: "Où garer la moto pendant le séjour ?"
     a: "Dans la rue, en face de la résidence, gratuitement. Il n'y a ni gardien ni clôture : utiliser un antivol solide et une housse, et rentrer les bagages chaque soir."
   - q: "Quelle est la meilleure saison pour un road trip moto à Skikda ?"
@@ -73,7 +73,7 @@ faq:
 
 <h2>Quelle moto, quel équipement ?</h2>
 
-<p>Une routière ou un trail convient pour toutes les étapes du tableau, qui se font sur route. Les pistes sont une autre affaire : l'accès au Cap de Fer, à 59 km, est conseillé en 4x4 avec une partie à pied. Ne pas s'y engager seul avec une moto chargée.</p>
+<p>Une routière ou un trail convient pour toutes les étapes du tableau, qui se font sur route. Les pistes sont une autre affaire : ne pas s'y engager seul avec une moto chargée. Pour le Cap de Fer, à 59 km, la commune d'El Marsa a fait réaliser en 2026 une route jusqu'à la plage. Elle enchaîne les virages.</p>
 
 <ul>
   <li>Casque et gants obligatoires : le code de la route en vigueur depuis mai 2026 sanctionne leur absence</li>
@@ -122,7 +122,7 @@ faq:
 <p class="p2">Oui, en étoile depuis Filfila. Compter <strong>trois à quatre jours</strong> pour Stora et la Grande Plage à l'ouest, Chetaïbi à l'est, puis Collo et le cap Bougaroun. La route principale vers Collo passe par l'intérieur des terres, via Tamalous.</p>
 
 <h3 class="p1">Faut-il un type de moto particulier pour cet itinéraire ?</h3>
-<p class="p2">Une <strong>routière ou un trail</strong> suffit pour les étapes sur route. Les pistes, comme celle du Cap de Fer, sont conseillées en 4x4 avec une partie à pied, et déconseillées avec une moto chargée.</p>
+<p class="p2">Une <strong>routière ou un trail</strong> suffit pour les étapes sur route. Les pistes sont déconseillées avec une moto chargée. Pour le Cap de Fer, une route mène à la plage depuis 2026, avec beaucoup de virages.</p>
 
 <h3 class="p1">Où garer la moto pendant le séjour ?</h3>
 <p class="p2">Dans la <strong>rue, en face de la résidence</strong>, gratuitement. Il n'y a ni gardien ni clôture : utiliser un antivol solide et une housse, et rentrer les bagages chaque soir.</p>

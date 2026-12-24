@@ -10,7 +10,7 @@ faq:
   - q: "Where is the wreck of the Sophia?"
     a: "On Sophia beach, 19 km from Filfila, between Oued Saboune and Guerbes. This cargo ship ran aground during a storm in March 2008. Its rusty remains are best viewed from the sand, without climbing on them."
   - q: "Do you need a 4x4 to reach these beaches?"
-    a: "One is recommended for Cap de Fer, where the access ends with a winding stretch and a short walk. For Guerbaz, Oued Tanji and Oued Bibi, the road is paved."
+    a: "Not for Cap de Fer: since 2026 a road has led to the beach, with many bends. For Guerbaz, Oued Tanji and Oued Bibi, the road is paved."
   - q: "What is the best season to go?"
     a: "The water is pleasant from June to November, at about 26 °C in August. No supervision is guaranteed in the coves, and no rescue post is open in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Spring and autumn are better for walking and photos, with fewer people."
   - q: "Are these beaches suitable for young children?"
@@ -23,7 +23,7 @@ faq:
 
 <h2>Wild beaches around Filfila: distance and access</h2>
 
-<p>Distances are by road from the residence. The last column comes from the list published in the press in July 2023, the most recent one that could be found. Treat it as a guide, not as permission.</p>
+<p>Distances are by road from the residence. The last column comes from the list published in the press in July 2023, the most recent one that could be found. Treat it as a guide, not as permission. Since then, Oued El Hdjar was authorised in 2025 and Cap de Fer in 2026.</p>
 
 <table>
   <thead>
@@ -34,7 +34,7 @@ faq:
     <tr><td>Sophia</td><td>19 km</td><td>East</td><td>Very winding road</td><td>Not mentioned</td></tr>
     <tr><td>Guerbaz</td><td>21 km</td><td>East</td><td>Paved road</td><td>Guerbaz 1 and 2 allowed, 3 to 8 banned</td></tr>
     <tr><td>Kef Fatma</td><td>28 km</td><td>East</td><td>Road condition to be checked</td><td>Kef Fatma 1 allowed</td></tr>
-    <tr><td>Cap de Fer</td><td>59 km</td><td>East</td><td>Paved, then bends and a walk, 4x4 recommended</td><td>Banned at least in part</td></tr>
+    <tr><td>Cap de Fer</td><td>59 km</td><td>East</td><td>Very winding road, as far as the beach since 2026</td><td>Banned at least in part</td></tr>
     <tr><td>Oued Tanji</td><td>44 km</td><td>West</td><td>Paved road</td><td>Banned</td></tr>
     <tr><td>Oued Bibi</td><td>47 km</td><td>West</td><td>Paved road</td><td>Allowed</td></tr>
     <tr><td>Oued El Hdjar</td><td>56 km</td><td>West</td><td>Paved, then 20 min of bends</td><td>Banned</td></tr>
@@ -57,7 +57,7 @@ faq:
 
 <h3>Cap de Fer, a full day out</h3>
 
-<p>At 59 km, Cap de Fer closes the Gulf of Skikda to the east. After the paved road come about twenty very winding minutes and a short walk. A 4x4 is recommended. People come here for the scenery, and it should be prepared like a hike.</p>
+<p>At 59 km, Cap de Fer closes the Gulf of Skikda to the east. In 2026 the municipality of El Marsa had the road to the beach built, with a post of the civil protection service and one of the gendarmerie. Swimming was authorised there that summer: check this year's list before you go. One bend follows another, so it is best to set the whole day aside.</p>
 
 <h2>West: Oued Tanji, Oued Bibi and Oued El Hdjar</h2>
 
@@ -67,7 +67,7 @@ faq:
 
 <h2>Swimming allowed or banned: how to check</h2>
 
-<p>In Algeria, a beach is open for swimming only by order of the wali, the head of the province. In the Skikda region, the 2023 list had 30 authorised beaches and 43 banned ones. It changes: an article from summer 2024, for example, described Oued Tanji as authorised. Details are in the article on <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a>.</p>
+<p>In Algeria, a beach is open for swimming only by order of the wali, the head of the province. In the Skikda region, the 2023 list had 30 authorised beaches and 43 banned ones. It changes: an article from summer 2024, for example, described Oued Tanji as authorised, and the press counted 39 authorised beaches in 2026. Details are in the article on <a href="/en/blog/restrictions-baignade-skikda">swimming restrictions in Skikda</a>.</p>
 
 <ul>
   <li>Ask the municipality or the civil protection service (<strong>14</strong>) for the current season's list</li>
@@ -105,7 +105,7 @@ faq:
 <p class="p2">On Sophia beach, <strong>19 km from Filfila</strong>, between Oued Saboune and Guerbes. This cargo ship ran aground during a storm in March 2008. Its rusty remains are best viewed from the sand, without climbing on them.</p>
 
 <h3 class="p1">Do you need a 4x4 to reach these beaches?</h3>
-<p class="p2">One is recommended for <strong>Cap de Fer</strong>, where the access ends with a winding stretch and a short walk. For Guerbaz, Oued Tanji and Oued Bibi, the road is paved.</p>
+<p class="p2">Not for <strong>Cap de Fer</strong>: since 2026 a road has led to the beach, with many bends. For Guerbaz, Oued Tanji and Oued Bibi, the road is paved.</p>
 
 <h3 class="p1">What is the best season to go?</h3>
 <p class="p2">The water is pleasant from <strong>June to November</strong>, at about 26 °C in August. No supervision is guaranteed in the coves, and no rescue post is open in October and November: you swim at your own risk, never alone, never in a rough sea and never with children in deep water. Emergency: 14 or 1021. Spring and autumn are better for walking and photos, with fewer people.</p>

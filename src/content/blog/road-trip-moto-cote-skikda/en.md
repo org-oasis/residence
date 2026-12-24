@@ -6,7 +6,7 @@ faq:
   - q: "Can you do a motorcycle road trip on the Skikda coast?"
     a: "Yes, as day rides from Filfila. Allow three to four days for Stora and Grande Plage to the west, Chetaïbi to the east, then Collo and Cap Bougaroun. The main road to Collo runs inland, through Tamalous."
   - q: "Is a particular type of motorcycle needed for this route?"
-    a: "A road bike or an adventure bike is enough for the paved stages. For tracks such as the one to Cap de Fer, a 4x4 is advised with part of the way on foot, and a loaded motorbike is not."
+    a: "A road bike or an adventure bike is enough for the paved stages. Tracks are not advised on a loaded motorbike. For Cap de Fer, a road has led to the beach since 2026, with many bends."
   - q: "Where can the motorcycle be parked during the stay?"
     a: "On the street opposite the residence, free of charge. There is no attendant and no fence: use a strong lock and a cover, and take the luggage in every evening."
   - q: "What is the best season for a motorcycle road trip in Skikda?"
@@ -62,7 +62,7 @@ faq:
 
 <h2>Which motorbike, which equipment?</h2>
 
-<p>A road bike or an adventure bike suits every stage in the table, all on paved roads. Tracks are another matter: a 4x4 is advised to reach Cap de Fer, 59 km away, with part of the way on foot. Do not attempt it alone on a loaded motorbike.</p>
+<p>A road bike or an adventure bike suits every stage in the table, all on paved roads. Tracks are another matter: do not attempt one alone on a loaded motorbike. For Cap de Fer, 59 km away, the municipality of El Marsa had a road built as far as the beach in 2026. One bend follows another.</p>
 
 <ul>
   <li>Helmet and gloves compulsory: the highway code in force since May 2026 penalises riding without them</li>
@@ -111,7 +111,7 @@ faq:
 <p class="p2">Yes, as day rides from Filfila. Allow <strong>three to four days</strong> for Stora and Grande Plage to the west, Chetaïbi to the east, then Collo and Cap Bougaroun. The main road to Collo runs inland, through Tamalous.</p>
 
 <h3 class="p1">Is a particular type of motorcycle needed for this route?</h3>
-<p class="p2">A <strong>road bike or an adventure bike</strong> is enough for the paved stages. For tracks such as the one to Cap de Fer, a 4x4 is advised with part of the way on foot, and a loaded motorbike is not.</p>
+<p class="p2">A <strong>road bike or an adventure bike</strong> is enough for the paved stages. Tracks are not advised on a loaded motorbike. For Cap de Fer, a road has led to the beach since 2026, with many bends.</p>
 
 <h3 class="p1">Where can the motorcycle be parked during the stay?</h3>
 <p class="p2">On the <strong>street opposite the residence</strong>, free of charge. There is no attendant and no fence: use a strong lock and a cover, and take the luggage in every evening.</p>
