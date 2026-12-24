@@ -1,5 +1,11 @@
 import type { CSSProperties, ReactNode } from "react";
+import { Link } from "react-router";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
+
+interface LinkedChip {
+  label: string;
+  to: string;
+}
 
 interface PageHeroProps {
   title: ReactNode;
@@ -11,7 +17,7 @@ interface PageHeroProps {
   /** Long titles (articles) set a step smaller. */
   compact?: boolean;
   /** Short pills above the title: facts, never labels. */
-  chips?: readonly string[];
+  chips?: readonly (string | LinkedChip)[];
   actions?: ReactNode;
   id?: string;
 }
@@ -46,11 +52,19 @@ export default function PageHero({ title, lead, image, imageAlt = "", compact = 
         <div className="phero__body">
           {chips && chips.length > 0 && (
             <ul className="chips enter-rise" style={step(0)}>
-              {chips.map((chip) => (
-                <li key={chip} className="chip chip--photo">
-                  {chip}
-                </li>
-              ))}
+              {chips.map((chip) =>
+                typeof chip === "string" ? (
+                  <li key={chip} className="chip chip--photo">
+                    {chip}
+                  </li>
+                ) : (
+                  <li key={chip.label}>
+                    <Link viewTransition to={chip.to} className="chip chip--photo chip--link">
+                      {chip.label}
+                    </Link>
+                  </li>
+                ),
+              )}
             </ul>
           )}
           <h1 id={id} className={compact ? "phero__title phero__title--compact enter-lift" : "phero__title enter-lift"} style={step(1)}>

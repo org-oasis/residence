@@ -33,6 +33,9 @@
   background: color-mix(in oklab, var(--color-palm) 30%, transparent);
   backdrop-filter: blur(8px);
 }
+.chip--link { text-decoration: underline; text-underline-offset: 0.2em; transition: background-color var(--dur-short); }
+.chip--link:hover { background: color-mix(in oklab, var(--color-palm) 55%, transparent); }
+.chip--link:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 
 .glass {
   border-radius: 1.25rem;

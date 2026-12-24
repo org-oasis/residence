@@ -39,6 +39,7 @@ const sampleSchemas = () => ({
     datePublished: "2026-07-01",
     dateModified: "2026-07-02",
     inLanguage: "fr",
+    authorUrl: `${SITE_URL}/fr/a-propos/`,
     keywords: ["stora", "plage"],
   }),
   Blog: buildBlogSchema(

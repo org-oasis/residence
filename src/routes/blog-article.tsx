@@ -17,6 +17,7 @@ import {
 } from "@/lib/i18n";
 import { articleTitle, buildMeta, HOME_CARD, photoShareImage, SITE_URL } from "@/lib/seo";
 import {
+  aboutPageUrl,
   buildArticleSchema,
   buildBreadcrumbList,
 } from "@/lib/jsonld";
@@ -61,6 +62,7 @@ export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
       datePublished: article.datePublished,
       dateModified: article.dateModified,
       inLanguage: { fr: "fr-FR", en: "en-US", ar: "ar-DZ" }[lang],
+      authorUrl: aboutPageUrl(lang),
       keywords: article.keywords,
     }),
   ];
@@ -92,6 +94,7 @@ export default function BlogArticle() {
           imageAlt={article.heroAlt || article.title}
           compact
           chips={[
+            { label: words.byline, to: loc("/a-propos") },
             clusterLabel(article.cluster, language),
             fill(t.kit.guides.minutes, { n: article.readingMinutes }),
             fill(words.published, { date: published }),

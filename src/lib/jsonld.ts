@@ -261,6 +261,8 @@ export interface ArticleSchemaInput {
   datePublished: string;
   dateModified: string;
   inLanguage: string;
+  /** The page that says who writes here. */
+  authorUrl: string;
   keywords?: string[];
 }
 
@@ -272,6 +274,7 @@ export function buildArticleSchema({
   datePublished,
   dateModified,
   inLanguage,
+  authorUrl,
   keywords = [],
 }: ArticleSchemaInput): JsonLd {
   return {
@@ -288,7 +291,7 @@ export function buildArticleSchema({
       "@type": "WebPage",
       "@id": ensureTrailingSlash(url),
     },
-    author: BUSINESS_REFERENCE,
+    author: { ...BUSINESS_REFERENCE, url: authorUrl },
     publisher: BUSINESS_REFERENCE,
   };
 }

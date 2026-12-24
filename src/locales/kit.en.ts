@@ -118,6 +118,7 @@ export const kitEn = {
   },
   /** The block that closes every blog article, and the dates above it. */
   article: {
+    byline: "By Résidence Oasis",
     published: "Published on {date}",
     updated: "Updated on {date}",
     title: "Coming to Skikda?",

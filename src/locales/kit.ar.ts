@@ -111,6 +111,7 @@ export const kitAr: typeof kitEn = {
     ],
   },
   article: {
+    byline: "إعداد إقامة الواحة",
     published: "نُشر في {date}",
     updated: "حُدّث في {date}",
     title: "هل تنوون زيارة سكيكدة؟",

@@ -110,6 +110,7 @@ export const kitFr: typeof kitEn = {
     ],
   },
   article: {
+    byline: "Par Résidence Oasis",
     published: "Publié le {date}",
     updated: "Mis à jour le {date}",
     title: "Vous venez à Skikda ?",

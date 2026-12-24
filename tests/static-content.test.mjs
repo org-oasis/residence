@@ -10,6 +10,7 @@ import Contact, { meta as contactMeta } from "../src/pages/Contact";
 import Gallery, { meta as galleryMeta } from "../src/pages/Gallery";
 import Legal, { meta as legalMeta } from "../src/pages/Legal";
 import Reglement from "../src/pages/Reglement";
+import BlogArticle, { loader as articleLoader, meta as articleMeta } from "../src/routes/blog-article";
 import LangLayout from "../src/routes/lang-layout";
 import { allApartments, galleryImages, siteConfig } from "../src/data/appData";
 import { BEACHES, RESORTS } from "../src/data/beaches";
@@ -20,11 +21,11 @@ import { dictFor } from "../src/lib/i18n";
 import { LOCALES } from "../src/lib/locales";
 import { SITE_URL } from "../src/lib/site-url";
 
-async function renderPage(lang, path, route, Component) {
+async function renderPage(lang, path, route, Component, loader) {
   const { query, dataRoutes } = createStaticHandler([{
     path: "/:lang",
     Component: LangLayout,
-    children: [{ path: route, Component }],
+    children: [{ path: route, Component, loader }],
   }]);
   const context = await query(new Request(`https://residence-oasis.com/${lang}/${path}/`));
   expect(context.statusCode).toBe(200);
@@ -213,6 +214,18 @@ for (const lang of LOCALES) {
     expect(page.links.some((href) => href.startsWith("https://wa.me/"))).toBe(true);
     expect(page.links).toContain(`/${lang}/blog/`);
     expect(page.mainText).not.toContain("@gmail");
+  });
+
+  test(`${lang}: an article names its author and leads to the about page`, async () => {
+    const slug = "surf-skikda";
+    const page = await renderPage(lang, `blog/${slug}`, "blog/:slug", BlogArticle, articleLoader);
+    expect(page.links).toContain(`/${lang}/a-propos/`);
+    expect(page.mainText).toContain(t.kit.article.byline);
+    const loaderData = await articleLoader({ params: { lang, slug } });
+    const article = articleMeta({ params: { lang, slug }, loaderData })
+      .map((tag) => tag["script:ld+json"])
+      .find((data) => data?.["@type"] === "Article");
+    expect(article.author.url).toBe(`${SITE_URL}/${lang}/a-propos/`);
   });
 
   test(`${lang}: the privacy policy exposes its localized body and dated revision`, async () => {
