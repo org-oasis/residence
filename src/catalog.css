@@ -97,8 +97,8 @@
 
 /* Guests, size and floor hold on one line of a phone. */
 @media (max-width: 26rem) {
-  .catalog-card__meta { justify-content: space-between; column-gap: 0.5rem; font-size: 0.8125rem; }
-  .catalog-card__meta > * { gap: 0.25rem; white-space: nowrap; }
+  .catalog-card__meta { justify-content: space-between; column-gap: 0.25rem; font-size: 0.8125rem; }
+  .catalog-card__meta > * { gap: 0.2rem; white-space: nowrap; }
 }
 @media (max-width: 22rem) {
   .catalog-more { padding-inline: 0.65rem; font-size: 0.8125rem; }

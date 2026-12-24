@@ -1,4 +1,5 @@
 import process from "node:process";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "@playwright/test";
 
 export default defineConfig({
@@ -16,7 +17,10 @@ export default defineConfig({
     reducedMotion: "reduce",
     actionTimeout: 7_500,
     timezoneId: "Africa/Algiers",
-    launchOptions: { executablePath: process.env.E2E_CHROMIUM_EXECUTABLE },
+    launchOptions: {
+      executablePath: process.env.E2E_CHROMIUM_EXECUTABLE,
+      env: { ...process.env, FONTCONFIG_FILE: fileURLToPath(new URL("tests/e2e/fonts.conf", import.meta.url)) },
+    },
   },
   webServer: {
     command: "node tests/e2e/static-server.mjs",
