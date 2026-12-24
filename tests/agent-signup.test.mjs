@@ -2,7 +2,7 @@ import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, setSystem
 import { SignJWT, UnsecuredJWT, decodeJwt } from "jose";
 import worker from "../infra/worker/index.js";
 import { JWT_BEARER, LIMITS, networkOf } from "../infra/worker/signup.js";
-import { SITE_URL } from "../src/lib/site-url.ts";
+import { AGENTS_URL, SITE_URL } from "../src/lib/site-url.ts";
 import { site } from "./agent-site.mjs";
 import { createFakeD1 } from "./fake-d1.mjs";
 
@@ -37,7 +37,7 @@ beforeEach(() => {
 });
 afterEach(() => setSystemTime());
 
-const call = (path, init, headers) => worker.fetch(new Request(`${SITE_URL}${path}`, { ...init, headers }), env);
+const call = (path, init, headers) => worker.fetch(new Request(`${AGENTS_URL}${path}`, { ...init, headers }), env);
 const identify = (body = { type: "anonymous" }, headers = {}) =>
   call("/agent/identity", { method: "POST", body: typeof body === "string" ? body : JSON.stringify(body) }, { "Content-Type": "application/json", ...headers });
 const form = (path, fields) => call(path, { method: "POST", body: new URLSearchParams(fields).toString() }, { "Content-Type": "application/x-www-form-urlencoded" });
@@ -119,7 +119,9 @@ describe("access tokens", () => {
     const response = await trade(assertion);
     expect(response.headers.get("Cache-Control")).toBe("no-store");
     expect(await response.json()).toMatchObject({ token_type: "Bearer", expires_in: 3600, scope: "tasks:read tasks:write" });
-    expect((await (await trade(assertion, { scope: "tasks:read", resource: `${SITE_URL}/a2a` })).json()).scope).toBe("tasks:read");
+    expect((await (await trade(assertion, { scope: "tasks:read", resource: `${AGENTS_URL}/a2a` })).json()).scope).toBe("tasks:read");
+    // The address that the main domain announces.
+    expect((await trade(assertion, { resource: SITE_URL })).status).toBe(200);
   });
 
   test("never outlive the sign-up", async () => {
@@ -145,7 +147,7 @@ describe("access tokens", () => {
   test("a forged credential opens nothing", async () => {
     const { assertion, token } = await signUp();
     const { sub, jti } = decodeJwt(token);
-    const forge = ({ key = KEY, alg = "HS256", typ = "at+jwt", issuer = SITE_URL, audience = SITE_URL, expires = "1h", subject = sub }) =>
+    const forge = ({ key = KEY, alg = "HS256", typ = "at+jwt", issuer = AGENTS_URL, audience = AGENTS_URL, expires = "1h", subject = sub }) =>
       new SignJWT({ scope: "tasks:read tasks:write" }).setProtectedHeader({ alg, typ }).setIssuer(issuer).setAudience(audience).setSubject(subject).setJti(jti)
         .setExpirationTime(expires).sign(new TextEncoder().encode(key));
     // The forge itself works: only what is changed below is refused.
@@ -154,7 +156,7 @@ describe("access tokens", () => {
       forge({ key: `${KEY}1` }), forge({ alg: "HS512", key: KEY.repeat(2) }), forge({ typ: "JWT" }), forge({ issuer: "https://elsewhere.test" }),
       forge({ audience: "https://elsewhere.test" }), forge({ expires: new Date(TODAY.getTime() - 1000) }), forge({ subject: "reg_unknown" }),
     ]);
-    const unsigned = new UnsecuredJWT({ scope: "tasks:read" }).setIssuer(SITE_URL).setAudience(SITE_URL).setSubject(sub).setJti(jti).setExpirationTime("1h").encode();
+    const unsigned = new UnsecuredJWT({ scope: "tasks:read" }).setIssuer(AGENTS_URL).setAudience(AGENTS_URL).setSubject(sub).setJti(jti).setExpirationTime("1h").encode();
     for (const wrong of [...forged, unsigned, assertion, `${token}x`, "not-a-token"]) {
       const response = await rpc("ListTasks", {}, wrong);
       expect([response.status, response.headers.get("WWW-Authenticate")]).toEqual([401, expect.stringContaining('error="invalid_token"')]);
@@ -389,7 +391,7 @@ describe("without a token", () => {
   test("saved tasks are closed, and the answer leads to the sign-up", async () => {
     for (const method of ["GetTask", "ListTasks", "CancelTask"]) {
       const response = await rpc(method, { id: "x" });
-      expect([response.status, response.headers.get("WWW-Authenticate")]).toEqual([401, expect.stringContaining(`resource_metadata="${SITE_URL}/.well-known/oauth-protected-resource"`)]);
+      expect([response.status, response.headers.get("WWW-Authenticate")]).toEqual([401, expect.stringContaining(`resource_metadata="${AGENTS_URL}/.well-known/oauth-protected-resource"`)]);
       expect((await response.json()).error).toMatchObject({ code: -32000, message: expect.stringContaining("/auth.md") });
     }
   });
@@ -412,7 +414,7 @@ describe("a Worker without its database, key or limiter", () => {
     const saved = await rpc("SendMessage", quote(STAY), token);
     expect([saved.status, saved.headers.get("Retry-After")]).toEqual([503, "60"]);
     expect((await rpc("SendMessage", quote(STAY))).status).toBe(200);
-    expect(await (await call("/fr/", {}, { Accept: "text/html" })).text()).toBe("<p>page</p>");
+    expect((await call("/.well-known/agent-card.json")).status).toBe(200);
     expect(JSON.stringify(logged.mock.calls)).not.toContain(KEY);
   });
 });
@@ -444,10 +446,10 @@ describe("published files", () => {
     const endpoints = [server.token_endpoint, server.revocation_endpoint, server.agent_auth.identity_endpoint];
     for (const url of endpoints) {
       expect(text).toContain(url);
-      expect((await call(url.slice(SITE_URL.length), { method: "POST", body: "" })).status).toBe(400);
+      expect((await call(url.slice(AGENTS_URL.length), { method: "POST", body: "" })).status).toBe(400);
     }
-    expect(server).toMatchObject({ issuer: SITE_URL, scopes_supported: resource.scopes_supported, agent_auth: { skill: `${SITE_URL}/auth.md`, identity_types_supported: ["anonymous"] } });
-    expect(resource.authorization_servers).toEqual([SITE_URL]);
+    expect(server).toMatchObject({ issuer: AGENTS_URL, scopes_supported: resource.scopes_supported, agent_auth: { skill: `${AGENTS_URL}/auth.md`, identity_types_supported: ["anonymous"] } });
+    expect(resource.authorization_servers).toEqual([AGENTS_URL]);
     expect(card.securitySchemes.savedTasks.httpAuthSecurityScheme.scheme).toBe("Bearer");
     // Optional: a requirement here would keep out agents that did not sign up.
     expect(card).not.toHaveProperty("securityRequirements");

@@ -1,4 +1,5 @@
 import type { Page } from "@playwright/test";
+import { AGENTS_URL } from "../../src/lib/site-url";
 import { expect, test } from "./fixtures";
 
 type Tool = { name: string; title: string; description: string; inputSchema: { type: string }; outputSchema: { type: string }; annotations: { readOnlyHint: boolean }; execute: (input: object, options?: object) => Promise<unknown> };
@@ -48,9 +49,9 @@ test("a tool asks the MCP server and gives its answer, or says what went wrong",
   await addApi(page, "chrome");
   let answer: object = { json: { jsonrpc: "2.0", id: 1, result: { content: [{ type: "text", text: "2 nights" }], structuredContent: { nights: 2 } } } };
   let asked: unknown;
-  await page.route("**/mcp", (route) => {
+  await page.route(`${AGENTS_URL}/mcp`, (route) => {
     asked = route.request().postDataJSON();
-    return route.fulfill(answer);
+    return route.fulfill({ ...answer, headers: { "Access-Control-Allow-Origin": "*" } });
   });
   await page.goto("/fr/");
   await expect.poll(() => offeredNames(page)).toEqual(NAMES);
@@ -61,11 +62,25 @@ test("a tool asks the MCP server and gives its answer, or says what went wrong",
 
   answer = { json: { jsonrpc: "2.0", id: 1, result: { content: [{ type: "text", text: "departure must be after arrival" }], isError: true } } };
   expect(await run(page, "estimate_stay", stay)).toEqual({ text: "departure must be after arrival", failed: true });
-  // Without the Worker, the static host answers with a page.
   for (const down of [{ status: 405, body: "<html></html>" }, { status: 200, body: "<html></html>" }, { json: { jsonrpc: "2.0", id: 1, error: { code: -32603, message: "x" } } }]) {
     answer = down;
     expect(await run(page, "search_site", { query: "plage" })).toEqual({ text: expect.stringContaining("/contact/"), failed: true });
   }
+  await page.route(`${AGENTS_URL}/mcp`, (route) => route.abort("timedout"));
+  expect(await run(page, "search_site", { query: "plage" })).toEqual({ text: expect.stringContaining("/contact/"), failed: true });
+});
+
+test("a tool says so when the MCP server does not answer in time", async ({ page }) => {
+  await addApi(page, "chrome");
+  // Ten times faster than for a visitor.
+  await page.addInitScript(() => {
+    const timeout = AbortSignal.timeout.bind(AbortSignal);
+    AbortSignal.timeout = (ms) => timeout(ms / 10);
+  });
+  await page.route(`${AGENTS_URL}/mcp`, () => {});
+  await page.goto("/fr/");
+  await expect.poll(() => offeredNames(page)).toEqual(NAMES);
+  expect(await run(page, "search_site", { query: "plage" })).toEqual({ text: expect.stringContaining("/contact/"), failed: true });
 });
 
 test("a browser without the API loads nothing for it", async ({ page }) => {

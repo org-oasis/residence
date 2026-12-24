@@ -7,7 +7,7 @@
  * message are not kept, because people write names and phone numbers in them.
  */
 import * as z from "zod";
-import { SITE_URL } from "../../src/lib/site-url.ts";
+import { AGENTS_URL } from "../../src/lib/site-url.ts";
 import { UNKNOWN_SKILL, addDetails, answerParts, asMessage, isMessage, readableParts, skillId, slugsOf, understand } from "./a2a-message.js";
 import { refuse, reply } from "./a2a-reply.js";
 import { BURST_SECONDS, DAY_MS, LIMITS, authenticate } from "./signup.js";
@@ -205,7 +205,7 @@ const METHODS = {
 /** Tells an agent where the sign-up is described (RFC 9728) and what went wrong (RFC 6750). */
 function challenge(kind, scope) {
   const error = { token: "invalid_token", scope: "insufficient_scope" }[kind];
-  const values = { resource_metadata: `${SITE_URL}/.well-known/oauth-protected-resource`, ...(error && { error }), ...(scope && { scope }) };
+  const values = { resource_metadata: `${AGENTS_URL}/.well-known/oauth-protected-resource`, ...(error && { error }), ...(scope && { scope }) };
   return { "WWW-Authenticate": `Bearer ${Object.entries(values).map(([name, value]) => `${name}="${value}"`).join(", ")}` };
 }
 

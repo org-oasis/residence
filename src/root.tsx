@@ -12,6 +12,7 @@ import {
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import { dictFor, dirFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { FIRST_LOAD_SCRIPT } from "@/lib/loading-screen";
+import { AGENT_LINKS } from "@/lib/agent-links";
 import { ANALYTICS_CONFIG, ANALYTICS_SCRIPT } from "@/lib/web-analytics";
 import "./index.css";
 
@@ -61,6 +62,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <link rel="icon" href="/favicon.ico" sizes="48x48" />
         <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        {AGENT_LINKS.map((link) => <link key={link.href} {...link} />)}
         {/* React emits the hero's matching responsive preload from the image's
             fetchPriority; an additional unresponsive preload downloads it twice. */}
         {/* The faces of the first screen, so the hero does not reflow on swap.

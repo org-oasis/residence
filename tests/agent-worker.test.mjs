@@ -1,13 +1,14 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
 import { chooseTool } from "../infra/worker/a2a-message.js";
+import { siteFiles } from "../infra/worker/discovery.js";
 import worker from "../infra/worker/index.js";
 import { searchPages } from "../infra/worker/search.js";
 import { createSiteLoader } from "../infra/worker/site.js";
 import { StayError, estimateStay } from "../infra/worker/stay.js";
 import { TOOLS } from "../infra/worker/tools.js";
-import { CONTENT_SIGNAL } from "../src/lib/content-signal.ts";
-import { SITE_URL } from "../src/lib/site-url.ts";
+import { AGENT_LINKS, CATALOGS } from "../src/lib/agent-links.ts";
+import { AGENTS_URL, SITE_URL } from "../src/lib/site-url.ts";
 import { site } from "./agent-site.mjs";
 
 const TODAY = Date.parse("2027-01-10T12:00:00Z");
@@ -19,7 +20,7 @@ beforeAll(() => {
 });
 afterAll(() => { globalThis.fetch = originalFetch; });
 
-const get = (path, init) => worker.fetch(new Request(`${SITE_URL}${path}`, init));
+const get = (path, init) => worker.fetch(new Request(`${AGENTS_URL}${path}`, init));
 const post = (path, body, headers = {}) =>
   get(path, {
     method: "POST",
@@ -100,18 +101,29 @@ describe("site data", () => {
 describe("catalogs", () => {
   const read = async (path) => (await get(path)).json();
 
-  test("every address they give on this site is answered by the Worker", async () => {
-    const files = await Promise.all([
-      "/.well-known/api-catalog", "/.well-known/ai-catalog.json", "/.well-known/agent-card.json",
-      "/.well-known/mcp/server-card.json", "/.well-known/agent-skills/index.json", "/.well-known/agent-readiness.json",
-    ].map(async (path) => (await get(path)).text()));
-    const own = new Set(files.join(" ").match(/(?:https:\/\/residence-oasis\.com)?\/(?:\.well-known\/[\w./-]+|mcp|a2a)(?=["?])/g).map((url) => url.replace(SITE_URL, "")));
-    expect(own.size).toBeGreaterThan(5);
-    for (const path of own) {
-      const response = await get(path === "/.well-known/search" ? `${path}?q=plage` : path);
-      // The pages of the site are HTML here: the Worker did not know the address.
-      expect([path, response.headers.get("Content-Type")?.startsWith("text/html") ?? false]).toEqual([path, false]);
-    }
+  test("every address they give is published by the site or answered by the Worker", async () => {
+    const published = await siteFiles();
+    const text = Object.values(published).join(" ");
+    const addressesAt = (origin) => new Set([...text.matchAll(new RegExp(`${origin}(/[\\w./-]*[\\w-])`, "g"))].map(([, path]) => path));
+
+    // The build makes the other files (scripts/generate-agent-files.mjs, scripts/generate-llms.mjs, public/).
+    const built = ["/llms.txt", "/agents.json", "/icon-512.png"];
+    const onSite = [...addressesAt(SITE_URL)];
+    expect(onSite.length).toBeGreaterThan(3);
+    expect(onSite.filter((path) => !(path in published) && !built.includes(path))).toEqual([]);
+
+    const atWorker = [...addressesAt(AGENTS_URL)];
+    expect(atWorker).toEqual(expect.arrayContaining(["/mcp", "/a2a", "/auth.md", "/.well-known/search", "/agent/identity"]));
+    for (const path of atWorker) expect([path, (await get(path)).status]).not.toEqual([path, 404]);
+  });
+
+  test("the site publishes every file that its pages link to, and no server that it is not", async () => {
+    const published = await siteFiles();
+    for (const { href } of AGENT_LINKS) if (href !== "/llms.txt") expect(published).toHaveProperty([href]);
+    expect(JSON.parse(published["/.well-known/oauth-protected-resource"])).toMatchObject({ resource: SITE_URL, authorization_servers: [AGENTS_URL] });
+    // Its issuer has to be the address it is read from (RFC 8414).
+    expect(published).not.toHaveProperty(["/.well-known/oauth-authorization-server"]);
+    expect((await read("/.well-known/oauth-authorization-server")).issuer).toBe(AGENTS_URL);
   });
 
   test("the skill has the fingerprint that its index publishes", async () => {
@@ -128,30 +140,17 @@ describe("catalogs", () => {
     expect(JSON.stringify([mcp, a2a])).not.toMatch(/@residence|mailto:/);
   });
 
-  test("an address the Worker does not know goes to the site, HEAD has no body", async () => {
-    expect(await (await get("/.well-known/acme-challenge/x")).text()).toBe("<p>page</p>");
-    const head = await get("/.well-known/agent-card.json", { method: "HEAD" });
+  test("an address the Worker does not know leads to the guide and the site, HEAD has no body", async () => {
+    const unknown = await get("/fr/contact/");
+    expect(unknown.status).toBe(404);
+    expect(await unknown.text()).toContain(`${AGENTS_URL}/auth.md`);
+    expect((await get(CATALOGS.a2a, { method: "DELETE" })).status).toBe(405);
+    const head = await get(CATALOGS.a2a, { method: "HEAD" });
     expect([head.status, await head.text()]).toEqual([200, ""]);
   });
-});
 
-describe("pages", () => {
-  test("announce their Markdown copy and the catalogs", async () => {
-    const link = (await get("/fr/contact/")).headers.get("Link");
-    expect(link).toContain('</fr/contact.md>; rel="alternate"; type="text/markdown"');
-    expect(link).toContain('rel="api-catalog"');
-  });
-
-  test("an address with thousands of slashes costs no time", async () => {
-    const start = performance.now();
-    await get(`/fr${"/".repeat(16_000)}x`);
-    expect(performance.now() - start).toBeLessThan(60);
-  });
-
-  test("a failure of the Worker leaves the page to the site", async () => {
-    let isPassedThrough = false;
-    await worker.fetch(new Request(`${SITE_URL}/fr/`), {}, { passThroughOnException() { isPassedThrough = true; } });
-    expect(isPassedThrough).toBe(true);
+  test("search engines are told to leave the copies out", async () => {
+    for (const path of ["/auth.md", CATALOGS.mcp, "/.well-known/search?q=plage"]) expect([path, (await get(path)).headers.get("X-Robots-Tag")]).toEqual([path, "noindex"]);
   });
 });
 
@@ -190,6 +189,16 @@ describe("MCP server", () => {
     expect((await post("/mcp", {}, { Origin: "https://evil.example" })).status).toBe(403);
     expect((await post("/a2a", {}, { Origin: "null" })).status).toBe(403);
     expect((await post("/mcp", "x".repeat(33 * 1024))).status).toBe(413);
+  });
+
+  test("a browser lets the pages of the site call it, and no other page", async () => {
+    const ask = (origin) => get("/mcp", { method: "OPTIONS", headers: { Origin: origin, "Access-Control-Request-Method": "POST", "Access-Control-Request-Headers": "content-type" } });
+    const allowed = await ask(SITE_URL);
+    expect([allowed.status, allowed.headers.get("Access-Control-Allow-Origin"), allowed.headers.get("Access-Control-Allow-Headers")]).toEqual([204, SITE_URL, "Content-Type"]);
+    const refused = await ask("https://evil.example");
+    expect([refused.status, refused.headers.get("Access-Control-Allow-Origin")]).toEqual([403, null]);
+    const answer = await post("/mcp", { jsonrpc: "2.0", id: 1, method: "tools/list" }, { Origin: SITE_URL });
+    expect([answer.status, answer.headers.get("Access-Control-Allow-Origin")]).toEqual([200, SITE_URL]);
   });
 
   test("stops reading a body of unknown length once it is too large", async () => {
@@ -262,13 +271,4 @@ describe("A2A agent", () => {
     const { result } = await send([{ data: {}, text: { toString: 1, valueOf: 1 } }, { text: "beaches" }]);
     expect(result.message.parts[0].text).toContain("/en/attractions/");
   });
-});
-
-test("Markdown carries the policy of robots.txt", async () => {
-  const before = globalThis.fetch;
-  globalThis.fetch = async () => new Response("# page", { headers: { "Content-Type": "text/plain" } });
-  const response = await get("/fr/", { headers: { Accept: "text/markdown" } });
-  globalThis.fetch = before;
-  expect(response.headers.get("Content-Signal")).toBe(CONTENT_SIGNAL);
-  expect(response.headers.get("Link")).toStartWith('</fr.md>; rel="alternate"; type="text/markdown", </fr/>; rel="canonical"');
 });

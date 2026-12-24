@@ -9,7 +9,7 @@
  * at once.
  */
 import { SignJWT, errors, jwtVerify } from "jose";
-import { SITE_URL } from "../../src/lib/site-url.ts";
+import { AGENTS_URL, SITE_URL } from "../../src/lib/site-url.ts";
 import { addSignUp, countUse, endSignUp, isSignedUp, revokeToken } from "./store.js";
 
 export const PATHS = { identity: "/agent/identity", token: "/oauth2/token", revoke: "/oauth2/revoke" };
@@ -33,10 +33,11 @@ const ALGORITHM = "HS256";
 /** 32 random bytes in base64. */
 const MIN_KEY_LENGTH = 43;
 const KINDS = {
-  assertion: { typ: "identity-assertion+jwt", audience: `${SITE_URL}${PATHS.token}` },
-  access: { typ: "at+jwt", audience: SITE_URL },
+  assertion: { typ: "identity-assertion+jwt", audience: `${AGENTS_URL}${PATHS.token}` },
+  access: { typ: "at+jwt", audience: AGENTS_URL },
 };
-const RESOURCES = [SITE_URL, `${SITE_URL}/`, `${SITE_URL}/a2a`];
+/** The main domain announces the sign-up too (signup-docs.js). */
+const RESOURCES = [AGENTS_URL, `${AGENTS_URL}/`, `${AGENTS_URL}/a2a`, SITE_URL, `${SITE_URL}/`];
 
 const NO_STORE = { "Cache-Control": "no-store", Pragma: "no-cache" };
 const refuse = (status, error, description, headers) =>
@@ -68,7 +69,7 @@ async function isBurst(limiter, request) {
 const sign = (kind, key, { id, signUp, expiresAt, claims = {} }) =>
   new SignJWT(claims)
     .setProtectedHeader({ alg: ALGORITHM, typ: KINDS[kind].typ })
-    .setIssuer(SITE_URL)
+    .setIssuer(AGENTS_URL)
     .setAudience(KINDS[kind].audience)
     .setSubject(signUp)
     .setJti(id)
@@ -83,7 +84,7 @@ async function read(kind, token, key) {
       algorithms: [ALGORITHM],
       typ: KINDS[kind].typ,
       audience: KINDS[kind].audience,
-      issuer: SITE_URL,
+      issuer: AGENTS_URL,
       requiredClaims: ["sub", "jti", "exp"],
     });
     return payload;
@@ -129,7 +130,7 @@ async function issueToken(request, { db, key }) {
   const { grant_type: grant, assertion, scope, resource } = (await formOf(request)) ?? {};
   if (!grant || !assertion) return refuse(400, "invalid_request", "Send a form with grant_type and assertion, each once.");
   if (grant !== JWT_BEARER) return refuse(400, "unsupported_grant_type", `Use ${JWT_BEARER}.`);
-  if (resource && !RESOURCES.includes(resource)) return refuse(400, "invalid_target", `The resource is ${SITE_URL}.`);
+  if (resource && !RESOURCES.includes(resource)) return refuse(400, "invalid_target", `The resource is ${AGENTS_URL}.`);
   const scopes = scope ? SCOPES.filter((known) => scope.split(" ").includes(known)) : SCOPES;
   if (!scopes.length || (scope && scope.split(" ").some((asked) => asked && !SCOPES.includes(asked)))) {
     return refuse(400, "invalid_scope", `Use one or both of: ${SCOPES.join(" ")}.`);
@@ -137,7 +138,7 @@ async function issueToken(request, { db, key }) {
 
   const claims = await read("assertion", assertion, key);
   if (!claims || !(await isSignedUp(db, claims.sub))) {
-    return refuse(400, "invalid_grant", `The sign-up is not valid, has expired or was ended. Sign up again: ${SITE_URL}/auth.md`);
+    return refuse(400, "invalid_grant", `The sign-up is not valid, has expired or was ended. Sign up again: ${AGENTS_URL}/auth.md`);
   }
   const { each, total } = LIMITS.tokensADay;
   const wait = await countUse(db, DAY_MS, { [`tokens:${claims.sub}`]: each, tokens: total });

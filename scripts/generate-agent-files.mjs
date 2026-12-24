@@ -1,13 +1,15 @@
-// Two files for AI agents, written at postbuild from the finished pages:
+// The files for AI agents, written at postbuild from the finished pages:
 //
 //   agents.json    the apartments, the prices and the list of pages. The
 //                  Cloudflare Worker (infra/worker) answers from it, so a new
 //                  price or article reaches agents without deploying the Worker.
 //   llms-full.txt  llms.txt followed by the full text of every French page that
 //                  is not an article: with the articles it would weigh 3.4 MB.
+//   .well-known/   the catalogs that lead to the Worker, and auth.md
+//                  (infra/worker/discovery.js).
 
-import { readFileSync, writeFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { allApartments, contactInfo, siteConfig } from "../src/data/appData.ts";
 import {
   DZD_PER_EUR,
@@ -21,6 +23,7 @@ import {
 import { dictFor } from "../src/lib/i18n.ts";
 import { LOCALES } from "../src/lib/locales.ts";
 import { SITE_URL } from "../src/lib/site-url.ts";
+import { siteFiles } from "../infra/worker/discovery.js";
 import { searchTextOf } from "../infra/worker/search.js";
 import { pageFacts } from "./page-markdown.mjs";
 import { sitemapRoutes } from "./sitemap-routes.mjs";
@@ -75,4 +78,10 @@ const fullText = pages
 const full = [readFileSync(join(BUILD, "llms.txt"), "utf8").trim(), ...fullText].join("\n\n---\n\n");
 writeFileSync(join(BUILD, "llms-full.txt"), `${full}\n`);
 
-console.log(`Generated agents.json (${pages.length} pages) and llms-full.txt (${fullText.length} pages) → build/client/`);
+const catalogs = Object.entries(await siteFiles());
+for (const [path, text] of catalogs) {
+  mkdirSync(dirname(join(BUILD, path)), { recursive: true });
+  writeFileSync(join(BUILD, path), text);
+}
+
+console.log(`Generated agents.json (${pages.length} pages), llms-full.txt (${fullText.length} pages) and ${catalogs.length} catalogs → build/client/`);

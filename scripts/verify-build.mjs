@@ -122,6 +122,8 @@ for (const path of ["/", ...paths]) {
 }
 
 for (const entry of files) {
+  // The upload takes hidden files because of the catalogs (.github/workflows).
+  if (/(?:^|\/)\./.test(entry) && !entry.startsWith(".well-known/")) fail(entry, "hidden file would be published");
   if (entry !== "index.html" && entry.endsWith("/index.html") && !paths.has(`/${entry.slice(0, -"index.html".length)}`)) {
     fail(entry, "prerendered page missing from sitemap");
   }
@@ -131,6 +133,7 @@ if (!/^User-agent: Googlebot$[^]*^Disallow: \/\*\.md\$$/m.test(readFileSync(join
   fail("robots.txt", "search engines may list the Markdown copies");
 }
 accessSync(join(build, "llms.txt"));
+accessSync(join(build, "auth.md"));
 accessSync(join(build, "llms-full.txt"));
 const agentPages = new Set(JSON.parse(readFileSync(join(build, "agents.json"), "utf8")).pages.map(({ path }) => path));
 for (const path of paths) if (!agentPages.has(path)) fail(path, "missing from agents.json");

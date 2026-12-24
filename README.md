@@ -67,11 +67,13 @@ After deployment, verify the production homepage, an apartment's availability, a
 
 The build publishes a Markdown copy of every page at its address with `.md` at the end, `llms.txt`, `llms-full.txt` (the text of every French page except the articles) and `agents.json` (apartments, prices and the list of pages). `robots.txt` states what AI services may do with the content; change it in `src/lib/content-signal.ts`.
 
-**Offline since 24 December 2026:** the Worker needs Cloudflare's proxy, which is off (see [Cloudflare](#cloudflare)). The rest of this section says how it worked.
+The build also publishes the catalogs that lead agents to the services below: the files under `/.well-known/` and `/auth.md`, written from [discovery.js](infra/worker/discovery.js). Every page links to them ([agent-links.ts](src/lib/agent-links.ts)). The upload to GitHub Pages leaves out folders that start with a dot, so [deploy.yml](.github/workflows/deploy.yml) asks for them.
 
-The [Cloudflare Worker](infra/worker/index.js) adds what GitHub Pages cannot serve: pages as Markdown for `Accept: text/markdown`, the catalogs under `/.well-known/`, a search, an MCP server at `/mcp` and an A2A agent at `/a2a`. Both answer from `agents.json`, so a new price needs no new deployment of the Worker. They only read public data, estimate prices and send the guest to WhatsApp, Telegram or the phone.
+The [Cloudflare Worker](infra/worker/index.js) at `https://agents.residence-oasis.com` adds what GitHub Pages cannot run: a search, an MCP server at `/mcp` and an A2A agent at `/a2a`. Both answer from `agents.json`, so a new price needs no new deployment of the Worker. They only read public data, estimate prices and send the guest to WhatsApp, Telegram or the phone.
 
-An agent can sign up without a name to have its A2A tasks saved, as `/auth.md` explains ([anonymous flow of auth.md](https://workos.com/auth-md)). The code is in [signup.js](infra/worker/signup.js) and [a2a-tasks.js](infra/worker/a2a-tasks.js). Sign-ups and tasks are in a Cloudflare D1 database in the European Union and are deleted after at most 30 days. Visitors never see any of this, and a sign-up gives no access to the site or to bookings. The privacy policy describes what is stored: change both together.
+The Worker has its own address because the main domain does not go through Cloudflare (see [Cloudflare](#cloudflare)). Its address does, so some networks do not reach it now and then. Visitors do not notice: only AI agents use it. The site cannot do three things without the proxy: send a page as Markdown for `Accept: text/markdown`, name the catalogs in a `Link` header, and give `/.well-known/api-catalog` and `/.well-known/oauth-protected-resource` their own content type.
+
+An agent can sign up without a name to have its A2A tasks saved, as [auth.md](https://agents.residence-oasis.com/auth.md) explains ([anonymous flow of auth.md](https://workos.com/auth-md)). The code is in [signup.js](infra/worker/signup.js) and [a2a-tasks.js](infra/worker/a2a-tasks.js). Sign-ups and tasks are in a Cloudflare D1 database in the European Union and are deleted after at most 30 days. Visitors never see any of this, and a sign-up gives no access to the site or to bookings. The privacy policy describes what is stored: change both together.
 
 In a browser with [WebMCP](https://developer.chrome.com/docs/ai/webmcp), each page also offers the tools of the MCP server to the visitor's own assistant ([browser-tools.ts](src/lib/browser-tools.ts)). Their descriptions are written into the build from [tools.js](infra/worker/tools.js), so publish the site and the Worker together after a change there. Other browsers load nothing for it. Chrome still keeps WebMCP behind a flag or an [origin trial](https://developer.chrome.com/origintrials/#/register_trial/4163014905550602241).
 
@@ -79,11 +81,11 @@ DNS says where the catalog and the two agents are ([DNS-AID](https://datatracker
 
 | Name | Type | Content |
 | --- | --- | --- |
-| `_index._agents` | SVCB | `1 residence-oasis.com. alpn="h3,h2" port=443` |
+| `_index._agents` | SVCB | `1 residence-oasis.com. alpn="h2" port=443` |
 | `_index._agents` | TXT | `"well-known=ai-catalog.json"` |
-| `mcp` | SVCB | `1 residence-oasis.com. alpn="h3,h2" port=443` |
+| `mcp` | SVCB | `1 agents.residence-oasis.com. alpn="h3,h2" port=443` |
 | `mcp` | TXT | `"proto=mcp" "path=/mcp"` |
-| `a2a` | SVCB | `1 residence-oasis.com. alpn="h3,h2" port=443` |
+| `a2a` | SVCB | `1 agents.residence-oasis.com. alpn="h3,h2" port=443` |
 | `a2a` | TXT | `"proto=a2a" "well-known=agent-card.json"` |
 | `_mcp._agents` | SVCB | `0 mcp.residence-oasis.com.` |
 | `_a2a._agents` | SVCB | `0 a2a.residence-oasis.com.` |
@@ -93,10 +95,10 @@ To put the Worker online, publish the site first, because the Worker needs `agen
 1. Sign in with `bunx wrangler login`.
 2. Create the tables: `bunx wrangler d1 migrations apply residence-oasis-agents --remote --config infra/wrangler.toml`. Run it again after each new file in `infra/migrations/`.
 3. Set the key that signs the tokens, the first time only: `openssl rand -base64 32 | bunx wrangler secret put AGENT_SIGNING_KEY --config infra/wrangler.toml`. A new key ends every sign-up.
-4. Run `bunx wrangler deploy --config infra/wrangler.toml`.
-5. In the Cloudflare dashboard, set each route of the Worker to **Fail open**. Above 100,000 requests a day, the pages are then served without the Worker instead of an error.
-6. In the redirect rule that sends `/` to a language, add `and not any(http.request.headers["accept"][*] contains "text/markdown")`. The redirect runs before the Worker, so without this an agent never gets the root page as Markdown.
-7. Check with `is-agent-ready audit https://residence-oasis.com/fr/ --level 5`. Add `--active --authorized residence-oasis.com` to also sign up, save a task and delete both.
+4. Run `bunx wrangler deploy --config infra/wrangler.toml`. The first time, Cloudflare also makes the DNS record and the certificate of `agents.residence-oasis.com`.
+5. Check with `is-agent-ready audit https://agents.residence-oasis.com --a2a --auth`. Add `--active --authorized agents.residence-oasis.com` to also sign up, save a task and delete both.
+
+After a change to the catalogs or the tools, publish the site and the Worker: both have them.
 
 To take it offline, run `bunx wrangler delete --config infra/wrangler.toml`. The site works without it. The database stays until you run `bunx wrangler d1 delete residence-oasis-agents`.
 
@@ -111,7 +113,7 @@ Cloudflare holds the DNS records and the visit statistics. Its proxy is off sinc
 | `www` | CNAME | `org-oasis.github.io` | off |
 
 - **Keep the proxy off.** GitHub renews the HTTPS certificate itself, and only when the domain points to it. Browsers that visited before remember HTTPS for 6 months, so without a valid certificate they show an error that nobody can skip.
-- **Rules:** the redirect, header and cache rules of the zone and the routes of the Worker do nothing while the proxy is off. `/` picks the language in the browser ([root-redirect.tsx](src/routes/root-redirect.tsx)), and GitHub sends `www` to the main domain.
+- **Rules:** the redirect, header and cache rules of the zone do nothing while the proxy is off. `/` picks the language in the browser ([root-redirect.tsx](src/routes/root-redirect.tsx)), and GitHub sends `www` to the main domain.
 - **Headers:** GitHub Pages sends none of `public/_headers`. The part a page can set itself is in [root.tsx](src/root.tsx). `robots.txt` keeps the Markdown copies out of Google and Bing.
 - **Web Analytics:** the pages carry the script ([web-analytics.ts](src/lib/web-analytics.ts)), and the privacy policy names it. Update the policy if you remove it.
 

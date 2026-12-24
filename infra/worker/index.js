@@ -1,21 +1,16 @@
 /**
- * What residence-oasis.com offers to AI agents, on top of the static site.
+ * What Résidence Oasis offers to AI agents, at agents.residence-oasis.com: a
+ * search, an MCP server (mcp.js), an A2A agent (a2a.js) and a sign-up for agents
+ * that want their A2A tasks saved (signup.js).
  *
- * GitHub Pages serves one version of each address, runs nothing, and its upload
- * leaves out folders that start with a dot. Cloudflare already proxies the
- * domain, so this Worker adds the rest: pages as Markdown for those who ask
- * (markdown.js), the catalogs under /.well-known/ (discovery.js), a search, an
- * MCP server (mcp.js), an A2A agent (a2a.js) and a sign-up for agents that want
- * their A2A tasks saved (signup.js).
- *
- * Everything that announces these services comes from here too. Without the
- * Worker the site works as before and announces nothing that is not there.
+ * It has its own address because GitHub Pages runs nothing, and because the main
+ * domain cannot go through Cloudflare (README, "Cloudflare"). The site publishes
+ * the catalogs that lead here (discovery.js) and works without this Worker.
  */
-import { SITE_URL } from "../../src/lib/site-url.ts";
+import { AGENTS_URL, SITE_URL } from "../../src/lib/site-url.ts";
 import { createA2aEndpoint } from "./a2a.js";
-import { DISCOVERY_LINKS, discoveryResponse } from "./discovery.js";
+import { SEARCH, discoveryResponse } from "./discovery.js";
 import { createMcpEndpoint } from "./mcp.js";
-import { pageResponse } from "./markdown.js";
 import { SIGN_UP_ENDPOINTS } from "./signup.js";
 import { createSiteLoader } from "./site.js";
 import { deleteExpired } from "./store.js";
@@ -26,10 +21,19 @@ const loadSite = createSiteLoader();
 const ENDPOINTS = { "/mcp": createMcpEndpoint(loadSite), "/a2a": createA2aEndpoint(loadSite), ...SIGN_UP_ENDPOINTS };
 const searchTool = TOOLS.find(({ name }) => name === "search_site");
 
-const plain = (status, text) => new Response(`${text}\n`, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
+const plain = (status, text, headers) =>
+  new Response(`${text}\n`, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store", ...headers } });
 
 /** Browsers name the page that calls. No page but our own has a reason to. */
-const isForeign = (request) => ![null, SITE_URL].includes(request.headers.get("Origin"));
+const isForeign = (request) => ![null, SITE_URL, AGENTS_URL].includes(request.headers.get("Origin"));
+
+/** The pages of the site call from another address (src/lib/agent-tools.ts), so a browser asks first. */
+const PREFLIGHT = { "Access-Control-Allow-Methods": "POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" };
+function forOurPages(response) {
+  const readable = new Response(response.body, response);
+  readable.headers.set("Access-Control-Allow-Origin", SITE_URL);
+  return readable;
+}
 
 /** The body, or null as soon as it is too large: its declared length may be missing or wrong. */
 async function readBody(request) {
@@ -46,35 +50,34 @@ async function readBody(request) {
 
 async function callEndpoint(handle, request, env) {
   if (isForeign(request)) return plain(403, "Calls from the pages of other sites are not accepted.");
+  if (request.method === "OPTIONS") return forOurPages(new Response(null, { status: 204, headers: PREFLIGHT }));
   if (request.method !== "POST") return handle(request, env);
   const body = await readBody(request);
   if (!body) return plain(413, "The request is too large.");
-  return handle(new Request(request.url, { method: "POST", headers: request.headers, body }), env);
+  return forOurPages(await handle(new Request(request.url, { method: "POST", headers: request.headers, body }), env));
 }
 
 async function searchResponse(url) {
   const query = url.searchParams.get("q")?.trim();
-  if (!query) return plain(400, `Add keywords: ${SITE_URL}/.well-known/search?q=plage`);
+  if (!query) return plain(400, `Add keywords: ${AGENTS_URL}${SEARCH}?q=plage`);
   const language = url.searchParams.get("lang") ?? undefined;
   const { failed, text, data } = await runTool(searchTool, { query, language }, loadSite);
   if (failed) return plain(400, text);
   return new Response(`# Search results\n\n${resultsAsMarkdown(data.results)}\n`, {
-    headers: { "Content-Type": "text/markdown; charset=utf-8", "Cache-Control": "public, max-age=600", "X-Content-Type-Options": "nosniff" },
+    headers: { "Content-Type": "text/markdown; charset=utf-8", "Cache-Control": "public, max-age=600", "X-Content-Type-Options": "nosniff", "X-Robots-Tag": "noindex" },
   });
 }
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     const endpoint = Object.hasOwn(ENDPOINTS, url.pathname) ? ENDPOINTS[url.pathname] : null;
     if (endpoint) return callEndpoint(endpoint, request, env);
-    // From here on, a failure of the Worker shows the site's own answer, not an error.
-    ctx?.passThroughOnException();
-    if (request.method !== "GET" && request.method !== "HEAD") return fetch(request);
+    if (request.method !== "GET" && request.method !== "HEAD") return plain(405, "Only GET works here.", { Allow: "GET, HEAD" });
 
-    const own = url.pathname === "/.well-known/search" ? await searchResponse(url) : await discoveryResponse(url.pathname);
-    if (own) return request.method === "HEAD" ? new Response(null, own) : own;
-    return pageResponse(request, DISCOVERY_LINKS);
+    const found = url.pathname === SEARCH ? await searchResponse(url) : await discoveryResponse(url.pathname);
+    const response = found ?? plain(404, `Nothing is here. This address is for AI agents: ${AGENTS_URL}/auth.md\nThe site is at ${SITE_URL}/`);
+    return request.method === "HEAD" ? new Response(null, response) : response;
   },
 
   /** Once a day (infra/wrangler.toml). */

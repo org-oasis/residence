@@ -2,26 +2,11 @@ name = "residence-oasis-agents"
 main = "worker/index.js"
 compatibility_date = "2026-12-01"
 
-# Reachable through the site only.
+# Reachable at its own address only. Cloudflare makes the DNS record and the
+# certificate of a custom domain itself.
 workers_dev = false
 preview_urls = false
-
-# Pages and agent addresses only: photos, scripts and fonts do not run the
-# Worker, which has 100,000 free requests a day. Without a star, a pattern does
-# not match an address with a query string.
-routes = [
-  { pattern = "residence-oasis.com/", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/index.md", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/fr*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/en*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/ar*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/.well-known/*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/mcp*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/a2a*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/auth.md*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/agent/identity*", zone_name = "residence-oasis.com" },
-  { pattern = "residence-oasis.com/oauth2/*", zone_name = "residence-oasis.com" },
-]
+routes = [{ pattern = "agents.residence-oasis.com", custom_domain = true }]
 
 # Deletes expired sign-ups and their tasks, at 03:17 UTC.
 [triggers]

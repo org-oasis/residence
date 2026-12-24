@@ -1,9 +1,9 @@
-import { SITE_URL } from "../../src/lib/site-url.ts";
+import { AGENTS_URL } from "../../src/lib/site-url.ts";
 
 export const A2A_VERSION = "1.0";
 const SPECIFICATION = "a2a-protocol.org";
-const THIS_SITE = new URL(SITE_URL).hostname;
-const SIGN_UP_STEPS = `Sign-up steps: ${SITE_URL}/auth.md`;
+const THIS_AGENT = new URL(AGENTS_URL).hostname;
+const SIGN_UP_STEPS = `Sign-up steps: ${AGENTS_URL}/auth.md`;
 
 /** Code and message, then the reason that the specification asks for in its own errors. */
 const ERRORS = {
@@ -34,7 +34,7 @@ export const reply = (id, body, { status = 200, headers } = {}) =>
 
 export function refuse(id, kind, headers) {
   const [code, message, reason, status] = ERRORS[kind];
-  const domain = status ? THIS_SITE : SPECIFICATION;
+  const domain = status ? THIS_AGENT : SPECIFICATION;
   const data = reason && [{ "@type": "type.googleapis.com/google.rpc.ErrorInfo", reason, domain }];
   return reply(id, { error: { code, message, ...(data && { data }) } }, { status, headers });
 }

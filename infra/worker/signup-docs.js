@@ -1,7 +1,8 @@
-import { SITE_URL } from "../../src/lib/site-url.ts";
+import { CATALOGS } from "../../src/lib/agent-links.ts";
+import { AGENTS_URL, SITE_URL } from "../../src/lib/site-url.ts";
 import { JWT_BEARER, LIMITS, PATHS, SCOPES, SIGN_UP_DAYS } from "./signup.js";
 
-const at = (path) => `${SITE_URL}${path}`;
+const at = (path) => `${AGENTS_URL}${path}`;
 const AUTH_GUIDE = "/auth.md";
 const RESOURCE = "/.well-known/oauth-protected-resource";
 const SERVER = "/.well-known/oauth-authorization-server";
@@ -17,20 +18,20 @@ export const SECURITY_SCHEMES = {
   },
 };
 
-/** RFC 9728 */
-const resource = {
-  resource: SITE_URL,
+/** RFC 9728: the file has to name the address it is read from. */
+const resource = (address) => ({
+  resource: address,
   resource_name: "Résidence Oasis",
-  resource_logo_uri: at("/icon-512.png"),
+  resource_logo_uri: `${SITE_URL}/icon-512.png`,
   resource_documentation: at(AUTH_GUIDE),
-  authorization_servers: [SITE_URL],
+  authorization_servers: [AGENTS_URL],
   scopes_supported: SCOPES,
   bearer_methods_supported: ["header"],
-};
+});
 
 /** RFC 8414, with the `agent_auth` part of https://workos.com/auth-md */
 const server = {
-  issuer: SITE_URL,
+  issuer: AGENTS_URL,
   token_endpoint: at(PATHS.token),
   token_endpoint_auth_methods_supported: ["none"],
   revocation_endpoint: at(PATHS.revoke),
@@ -38,7 +39,7 @@ const server = {
   response_types_supported: [],
   grant_types_supported: [JWT_BEARER],
   scopes_supported: SCOPES,
-  protected_resources: [SITE_URL],
+  protected_resources: [AGENTS_URL, SITE_URL],
   service_documentation: at(AUTH_GUIDE),
   agent_auth: {
     skill: at(AUTH_GUIDE),
@@ -65,7 +66,7 @@ A sign-up does not book anything and does not show whether dates are free. The r
 
 - Resource: \`${at(RESOURCE)}\`
 - Authorization server: \`${at(SERVER)}\`
-- Agent card: \`${at("/.well-known/agent-card.json")}\`
+- Agent card: \`${SITE_URL}${CATALOGS.a2a}\`
 
 ## 2. Sign up
 
@@ -140,12 +141,12 @@ Giving back an access token ends that token. Giving back the \`identity_assertio
 | \`rate_limited\` (429) | Wait for \`Retry-After\`. One network address has 5 sign-ups and 60 other requests a minute. There are ${signUpsAnHour} sign-ups an hour for everyone. Each day allows ${savesADay.each} saves, ${listsADay.each} lists and ${tokensADay.each} tokens for one sign-up, and ${savesADay.total}, ${listsADay.total} and ${tokensADay.total} for everyone |
 | \`temporarily_unavailable\` (503) | Use the agent without a token, or try again later |
 
-More about the residence: ${at("/llms.txt")}
+More about the residence: ${SITE_URL}/llms.txt
 `;
 
+const JSON_TYPE = "application/json; charset=utf-8";
+
 /** Address to `[type, content]`, for discovery.js. */
-export const SIGN_UP_FILES = {
-  [AUTH_GUIDE]: ["text/markdown; charset=utf-8", guide],
-  [RESOURCE]: ["application/json; charset=utf-8", JSON.stringify(resource)],
-  [SERVER]: ["application/json; charset=utf-8", JSON.stringify(server)],
-};
+export const SIGN_UP_GUIDE = { [AUTH_GUIDE]: ["text/markdown; charset=utf-8", guide] };
+export const SERVER_METADATA = { [SERVER]: [JSON_TYPE, JSON.stringify(server)] };
+export const resourceOf = (address) => ({ [RESOURCE]: [JSON_TYPE, JSON.stringify(resource(address))] });
