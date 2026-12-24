@@ -29,8 +29,12 @@ export const en = {
       description: "The page you requested does not exist. Return to the home page to explore our accommodations."
     },
     attractions: {
-      title: "Beaches and attractions near Filfila | Résidence Oasis",
-      description: "Jeanne d’Arc beach 700 m away on foot, Rusica Park and its water park, Marina d’Or and the Royal Tulip, and 12 more private or wild beaches."
+      title: "Beaches and attractions in Skikda, Filfila | Résidence Oasis",
+      description: "13 beaches, from Jeanne d’Arc 700 m away to Cap de Fer, Rusica Park, Marina d’Or, Stora harbour, the Roman theatre: distances and photos."
+    },
+    restaurants: {
+      title: "Restaurants in Skikda, Stora and Filfila | Résidence Oasis",
+      description: "42 places to eat in Skikda, Stora and Filfila: fish, grills, burgers, Algerian cooking. Distance from the residence, Google rating and phone."
     },
     reglement: {
       title: "House Rules | Résidence Oasis Skikda",
@@ -80,6 +84,7 @@ export const en = {
     gallery: "Gallery",
     contact: "Contact",
     attractions: "Attractions",
+    restaurants: "Restaurants",
     blog: "Blog",
     reglement: "Rules",
     about: "About us"
@@ -305,7 +310,7 @@ export const en = {
       jacuzzi: "Jacuzzi",
       terrace: "Terrace",
       rusicaPark: "Rusica Park",
-      aquapark: "Rusica Park, the water park",
+      marinaDor: "Marina d'Or, the water park",
       jeanneDarc: "Jeanne d'Arc beach",
     },
   },
@@ -449,7 +454,7 @@ export const en = {
         },
         {
           heading: "Intellectual Property",
-          body: "All site content (text, photos, logos, design) is the exclusive property of Résidence Oasis or its partners. Reproduction, representation or distribution without prior written authorization is prohibited. Third-party brands cited (Rusica Park, Royal Tulip, Airbnb, WhatsApp, Telegram) remain the property of their respective owners."
+          body: "All site content (text, photos, logos, design) is the exclusive property of Résidence Oasis or its partners. Reproduction, representation or distribution without prior written authorization is prohibited. This rule does not apply to the photos of places listed under “Photo credits”, which their authors publish under a free licence. Third-party brands cited (Rusica Park, Royal Tulip, Airbnb, WhatsApp, Telegram) remain the property of their respective owners."
         },
         {
           heading: "Liability",

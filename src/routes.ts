@@ -10,6 +10,7 @@ export default [
       { path: "apartments", file: "pages/Apartments.tsx" },
       { path: "apartments/:slug", file: "pages/ApartmentDetail.tsx" },
       { path: "attractions", file: "pages/Attractions.tsx" },
+      { path: "restaurants", file: "pages/Restaurants.tsx" },
       { path: "gallery", file: "pages/Gallery.tsx" },
       { path: "contact", file: "pages/Contact.tsx" },
       { path: "reglement", file: "pages/Reglement.tsx" },

@@ -111,11 +111,25 @@ For a place that is not listed, give no distance and no time.
 ### The sea and the forest
 
 - An order of the wali fixes the authorised and banned beaches each summer. The 2023 list, the latest one confirmed, bans swimming at Oued Saboune, Les Calatines, Oued Tanji, Oued El Hdjar, Guerbaz 3 to 8 and Cap Bougaroun, among others. An article that names one of them links to `/blog/restrictions-baignade-skikda`.
+- Since that list: Oued El Hdjar was authorised in 2025 (An-Nasr) and Cap de Fer, in El Marsa, in 2026 (El Massa), with a road to the beach built by the municipality and posts of the civil protection and the gendarmerie (Le Courrier d'Algérie, 13 July 2026). In 2026 there were 39 authorised, guarded beaches in the wilaya, but the full list was not found.
+- Sophia (Guerbaz), the beach with the wreck, has no lifeguards. Several people drowned there, and the wali closed it in summer 2022 (El Massa). Never suggest a swim there.
 - In 2023 lifeguards were on duty from 17 June to 30 September, 9:00 to 19:00. Outside these dates and hours nobody is on duty. Never call June to November the official or supervised season.
 - The sea is warm enough for a swim from June to November (owner), about 26 °C in August.
 - In 2026 the forests were closed to the public from 1 May to the end of October because of fires. Never suggest a walk, a picnic or a barbecue in the forest without this warning.
 - Jet skis, boats, paddle boards and kayaks are rented on the beaches of Filfila (owner). Prices, opening dates, operators, licence and age rules are not confirmed: tell guests to check on the spot.
 - Emergency: civil protection 14 or 1021, coast guard 1054, police 17, gendarmerie 1055.
+
+### Restaurants, monuments and nature (read in December 2026)
+
+- The restaurants are in `src/data/restaurants.ts`, with the source of each, and shown on `/restaurants`. The owner chose 25 of them from Google Maps on 24 December 2026: say nothing about their food beyond that file. Do not add a name from a directory, an app or a review site alone, unless the owner asks for it. The Google ratings are read by hand on Google Maps and shown with their date; read them all again at the same time, and never put them in the structured data. Give no prices, and hours only where the operator gives them. Nobody confirmed that Rusica Park and the Royal Tulip serve people who do not stay there: tell guests to call first.
+- Rusica Park and Marina d'Or each have a water park. Opening days and prices are not confirmed.
+- The confirmed places to see are in `src/data/sights.ts`, and their facts in `sights` of `src/locales/beaches-page.fr.ts`. The regional theatre and the railway station are protected; the town hall is not on the list. The Roman theatre reopened to visitors on 20 November 2026 (OGEBC).
+
+### Photographs of places
+
+Photos from Google, iStock or other sites are not free to copy. A photo that the owner did not take comes from Wikimedia Commons, under CC0, CC BY or CC BY-SA, shows exactly the place it illustrates, and is listed in `src/data/place-photos.ts` with its author and licence. The legal notice (`mentions-legales`) prints `PhotoCredits`, one list for the whole site. Size: 1000 by 563 pixels for a card, 2000 by 1125 for a hero or half a page, AVIF, in `public/assets/ATTRACTIONS/`, then `bun run images:gen`. Look at the photo at its real size first: never publish a blurred, noisy or stretched one. No picture is better than the wrong one.
+
+Of the owner's photos, `COMMON/01` and `COMMON/04` show Rusica Park, `COMMON/03` the water park of Marina d'Or, `COMMON/02` and `COMMON/05` the Jeanne d'Arc beach.
 
 ### Claims that were published by mistake
 

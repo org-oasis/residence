@@ -4,7 +4,7 @@ import { BLOG_ARTICLES } from "./src/lib/blog-data.generated";
 import { getBlogIndexPaths } from "./src/lib/blog-pagination";
 import { LOCALES } from "./src/lib/locales";
 
-const STATIC_PATHS = ["", "/apartments", "/attractions", "/gallery", "/contact", "/reglement", "/a-propos"];
+const STATIC_PATHS = ["", "/apartments", "/attractions", "/restaurants", "/gallery", "/contact", "/reglement", "/a-propos"];
 const LEGAL_SLUGS = ["mentions-legales", "confidentialite", "conditions"] as const;
 const LEGAL_PATHS = LEGAL_SLUGS.map((s) => `/legal/${s}`);
 const APT_PATHS = allApartments.map((a) => `/apartments/${a.slug}`);

@@ -29,8 +29,12 @@ export const fr = {
       description: "La page demandée n'existe pas. Retournez à l'accueil pour découvrir nos hébergements."
     },
     attractions: {
-      title: "Plages et attractions autour de Filfila | Résidence Oasis",
-      description: "Plage Jeanne d’Arc à 700 m à pied, Rusica Park et son parc aquatique, Marina d’Or et le Royal Tulip, 12 autres plages privées ou sauvages."
+      title: "Plages et attractions à Skikda et Filfila | Résidence Oasis",
+      description: "13 plages, de Jeanne d’Arc à 700 m au cap de Fer, Rusica Park, Marina d’Or, le port de Stora, le théâtre romain : distances et photos."
+    },
+    restaurants: {
+      title: "Restaurants à Skikda, Stora et Filfila | Résidence Oasis",
+      description: "42 adresses à Skikda, Stora et Filfila : poisson, grillades, burgers, cuisine algérienne. Distance depuis la résidence, note Google et téléphone."
     },
     reglement: {
       title: "Règlement intérieur | Résidence Oasis Skikda",
@@ -80,6 +84,7 @@ export const fr = {
     gallery: "Galerie",
     contact: "Contact",
     attractions: "Attractions",
+    restaurants: "Restaurants",
     blog: "Blog",
     reglement: "Règlement",
     about: "À propos"
@@ -305,7 +310,7 @@ export const fr = {
       jacuzzi: "Jacuzzi",
       terrace: "Terrasse",
       rusicaPark: "Rusica Park",
-      aquapark: "Rusica Park, le parc aquatique",
+      marinaDor: "Marina d'Or, le parc aquatique",
       jeanneDarc: "Plage Jeanne d'Arc",
     },
   },
@@ -449,7 +454,7 @@ export const fr = {
         },
         {
           heading: "Propriété intellectuelle",
-          body: "L'ensemble des contenus du site (textes, photographies, logos, design) est la propriété exclusive de la Résidence Oasis ou de ses partenaires. Toute reproduction, représentation ou diffusion sans autorisation écrite préalable est interdite. Les marques tierces citées (Rusica Park, Royal Tulip, Airbnb, WhatsApp, Telegram) restent la propriété de leurs détenteurs respectifs."
+          body: "L'ensemble des contenus du site (textes, photographies, logos, design) est la propriété exclusive de la Résidence Oasis ou de ses partenaires. Toute reproduction, représentation ou diffusion sans autorisation écrite préalable est interdite. Cette règle ne s'applique pas aux photos de lieux listées sous « Crédits photo », publiées par leurs auteurs sous licence libre. Les marques tierces citées (Rusica Park, Royal Tulip, Airbnb, WhatsApp, Telegram) restent la propriété de leurs détenteurs respectifs."
         },
         {
           heading: "Limitation de responsabilité",

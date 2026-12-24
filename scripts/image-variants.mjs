@@ -4,7 +4,7 @@ import { readFile, readdir, stat } from "node:fs/promises";
 import { join, parse, relative, resolve, sep } from "node:path";
 import sharp from "sharp";
 
-const VARIANT_WIDTHS = [480, 768];
+const VARIANT_WIDTHS = [480, 768, 1280];
 const THUMB_WIDTH = 288;
 const ENCODING = { quality: 60, effort: 6 };
 const SKIP_DIRS = new Set(["WIP"]);

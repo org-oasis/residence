@@ -12,6 +12,7 @@ import {
   tierForType,
   type TierKey,
 } from "@/data/pricing";
+import { licenceUrl, PLACE_PHOTOS, type PlacePhotoId } from "@/data/place-photos";
 import { DEFAULT_LANG, dictFor, type Lang } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/seo";
 
@@ -218,18 +219,21 @@ export interface BeachListInput {
   beaches: readonly { name: string; anchor: string }[];
   /** Hotels and leisure parks on the same coast, listed after the beaches. */
   resorts?: readonly { name: string; anchor: string }[];
+  /** Monuments, harbours, lighthouses and nature, listed last. */
+  sights?: readonly { name: string; anchor: string }[];
 }
 
 /**
  * The attractions page as a list: the beaches nearest first, then the
- * resorts. Each item points at its card on the page; no coordinates are
+ * resorts, then the other places to see. Each item points at its card on the page; no coordinates are
  * published, by the owner's choice.
  */
-export function buildBeachList({ name, pathname, beaches, resorts = [] }: BeachListInput): JsonLd {
+export function buildBeachList({ name, pathname, beaches, resorts = [], sights = [] }: BeachListInput): JsonLd {
   const url = `${SITE_URL}${pathname}`;
   const items = [
     ...beaches.map((beach) => ({ type: "Beach", ...beach })),
     ...resorts.map((resort) => ({ type: "Resort", ...resort })),
+    ...sights.map((sight) => ({ type: "TouristAttraction", ...sight })),
   ];
   return {
     "@context": "https://schema.org",
@@ -237,12 +241,84 @@ export function buildBeachList({ name, pathname, beaches, resorts = [] }: BeachL
     name,
     url,
     numberOfItems: items.length,
-    itemListOrder: "https://schema.org/ItemListOrderAscending",
     itemListElement: items.map((item, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
       item: { "@type": item.type, name: item.name, url: `${url}#${item.anchor}` },
     })),
+  };
+}
+
+export interface RestaurantListInput {
+  name: string;
+  /** The page's own path, with its language and trailing slash. */
+  pathname: string;
+  restaurants: readonly {
+    name: string;
+    anchor: string;
+    /** In the page's language; empty when the operator does not say. */
+    cuisines: readonly string[];
+    locality: string;
+    /** Street address. */
+    address?: string;
+    /** A café, a snack bar or an ice-cream counter. */
+    isLight?: boolean;
+    phone?: string;
+    /** Its own listing on Google Maps. */
+    map?: string;
+  }[];
+}
+
+/** The restaurants page as a list, nearest area first; each item points at its line on the page. */
+export function buildRestaurantList({ name, pathname, restaurants }: RestaurantListInput): JsonLd {
+  const url = `${SITE_URL}${pathname}`;
+  const { region, countryCode } = contactInfo.address;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    url,
+    numberOfItems: restaurants.length,
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    itemListElement: restaurants.map((restaurant, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      item: {
+        "@type": restaurant.isLight ? "FoodEstablishment" : "Restaurant",
+        name: restaurant.name,
+        url: `${url}#${restaurant.anchor}`,
+        ...(restaurant.cuisines.length > 0 && { servesCuisine: restaurant.cuisines }),
+        ...(restaurant.phone && { telephone: restaurant.phone }),
+        ...(restaurant.map && { hasMap: restaurant.map }),
+        address: {
+          "@type": "PostalAddress",
+          ...(restaurant.address && { streetAddress: restaurant.address }),
+          addressLocality: restaurant.locality,
+          addressRegion: region,
+          addressCountry: countryCode,
+        },
+      },
+    })),
+  };
+}
+
+/** The author and licence of each free photograph on a page, in the form Google Images reads. */
+export function buildPhotoCredits(ids: readonly PlacePhotoId[], words: Readonly<Record<PlacePhotoId, { alt: string }>>): JsonLd {
+  return {
+    "@context": "https://schema.org",
+    "@graph": ids.map((id) => {
+      const { src, author, licence, source } = PLACE_PHOTOS[id];
+      return {
+        "@type": "ImageObject",
+        contentUrl: `${SITE_URL}${src}`,
+        caption: words[id].alt,
+        creator: { "@type": id === "roman-theatre" ? "Organization" : "Person", name: author },
+        creditText: `${author} / Wikimedia Commons`,
+        copyrightNotice: author,
+        license: licenceUrl(licence),
+        acquireLicensePage: source,
+      };
+    }),
   };
 }
 

@@ -10,10 +10,16 @@ import Contact, { meta as contactMeta } from "../src/pages/Contact";
 import Gallery, { meta as galleryMeta } from "../src/pages/Gallery";
 import Legal, { meta as legalMeta } from "../src/pages/Legal";
 import Reglement from "../src/pages/Reglement";
+import Restaurants, { meta as restaurantsMeta } from "../src/pages/Restaurants";
 import BlogArticle, { loader as articleLoader, meta as articleMeta } from "../src/routes/blog-article";
 import LangLayout from "../src/routes/lang-layout";
 import { allApartments, galleryImages, siteConfig } from "../src/data/appData";
 import { BEACHES, RESORTS } from "../src/data/beaches";
+import { PLACE_PHOTOS } from "../src/data/place-photos";
+import { imageVariants } from "../src/lib/image-variants.generated";
+import { AREAS, RESTAURANTS, googleMapsLink } from "../src/data/restaurants";
+import { SIGHTS } from "../src/data/sights";
+import { restaurantCopy } from "../src/components/restaurants/useRestaurantCopy";
 import { beachCopy } from "../src/components/beaches/useBeachCopy";
 import { formatNumber } from "../src/components/home/format";
 import { peakRateDzd, rateDzd, tierForType } from "../src/data/pricing";
@@ -68,6 +74,7 @@ test("public pages resolve localized, self-canonical metadata for valid requests
     ["apartments/f2-jacuzzi-3", apartmentMeta, "f2-jacuzzi-3"],
     ["gallery", galleryMeta],
     ["attractions", attractionsMeta],
+    ["restaurants", restaurantsMeta],
     ["contact", contactMeta],
     ["a-propos", aboutMeta],
     ["legal/confidentialite", legalMeta, "confidentialite"],
@@ -174,11 +181,73 @@ for (const lang of LOCALES) {
       expect(text).toContain(copy.resorts.items[resort.id].name);
       expect(page.links).toContain(`#complexe-${resort.id}`);
     }
+    for (const sight of SIGHTS) {
+      expect(text).toContain(copy.sights.items[sight.id].name);
+      if (sight.guide) expect(page.links).toContain(`/${lang}/blog/${sight.guide}/`);
+    }
+    expect(page.links).toContain(`/${lang}/restaurants/`);
     expect(page.links).toContain(`/${lang}/blog/plage-larbi-ben-mhidi/`);
-    // The next-door beach and the Rusica Park card show real places: they need words.
-    for (const src of ["/assets/COMMON/05.avif", "/assets/COMMON/03.avif"]) {
+    // The next-door beach and the two parks show real places: they need words.
+    for (const src of ["/assets/COMMON/05.avif", "/assets/COMMON/04.avif", "/assets/COMMON/01.avif", "/assets/COMMON/03.avif"]) {
       expect(page.photos.some((photo) => photo.src === src && photo.alt?.trim())).toBe(true);
     }
+  });
+
+  test(`${lang}: the restaurants page names every address, its area and its phone before hydration`, async () => {
+    const page = await renderPage(lang, "restaurants", "restaurants", Restaurants);
+    const copy = restaurantCopy(lang);
+    const text = page.mainText.replaceAll("&#x27;", "'").replaceAll("&amp;", "&");
+    expect(page.headings[0]).toBe(copy.title);
+    for (const { name, phone } of RESTAURANTS) {
+      expect(text).toContain(name);
+      if (phone) expect(page.links).toContain(`tel:${phone.replaceAll(" ", "")}`);
+    }
+    for (const { google } of [...RESTAURANTS, ...AREAS]) {
+      if (google) expect(page.links.map((href) => href.replaceAll("&amp;", "&"))).toContain(googleMapsLink(google));
+    }
+    for (const { id, guide } of AREAS) {
+      expect(text).toContain(copy.areas[id].title);
+      if (guide) expect(page.links).toContain(`/${lang}/blog/${guide}/`);
+    }
+    expect(page.summaries).toBe(copy.faq.items.length);
+  });
+
+  test(`${lang}: every free photo shown is described, and credited in the legal notice with a link to its original`, async () => {
+    const legal = await renderPage(lang, "legal/mentions-legales", "legal/:slug", Legal);
+    const used = new Set();
+    const authorOf = new Map(Object.values(PLACE_PHOTOS).map((photo) => [photo.src, photo]));
+    // Every item of the page's list, and the free photos that search engines are told about.
+    const lists = { attractions: BEACHES.length + RESORTS.length + SIGHTS.length, restaurants: RESTAURANTS.length };
+    for (const [path, Component, meta] of [["attractions", Attractions, attractionsMeta], ["restaurants", Restaurants, restaurantsMeta]]) {
+      const data = meta({ params: { lang } }).flatMap((tag) => tag["script:ld+json"] ?? []);
+      expect(data.find((item) => item["@type"] === "ItemList")?.numberOfItems).toBe(lists[path]);
+      const credited = data.flatMap((item) => item["@graph"] ?? []).map((image) => image.contentUrl.replace(SITE_URL, ""));
+      const page = await renderPage(lang, path, path, Component);
+      const shown = page.photos.filter(({ src }) => src.startsWith("/assets/ATTRACTIONS/"));
+      expect(shown.length).toBeGreaterThan(0);
+      expect(credited.toSorted()).toEqual([...new Set(shown.map(({ src }) => src))].toSorted());
+      for (const { src, alt } of shown) {
+        const { author, source } = authorOf.get(src);
+        used.add(src);
+        expect(alt.trim().length).toBeGreaterThan(10);
+        expect(legal.mainText).toContain(author);
+        expect(legal.links).toContain(source);
+        expect(page.links).not.toContain(source);
+      }
+      expect(page.photos.filter(({ alt }) => alt === null)).toEqual([]);
+    }
+    expect([...used].toSorted()).toEqual([...authorOf.keys()].toSorted());
+
+    // The other legal pages do not repeat the list.
+    const terms = await renderPage(lang, "legal/conditions", "legal/:slug", Legal);
+    expect(terms.links.filter((href) => href.startsWith("https://commons.wikimedia.org/"))).toEqual([]);
+  });
+
+  test(`${lang}: the restaurants page shows large photos in high definition only`, async () => {
+    const page = await renderPage(lang, "restaurants", "restaurants", Restaurants);
+    const free = page.photos.filter(({ src }) => src.startsWith("/assets/ATTRACTIONS/"));
+    expect(free.length).toBeGreaterThan(2);
+    for (const { src } of free) expect(imageVariants[src][0]).toBeGreaterThanOrEqual(2000);
   });
 
   test(`${lang}: contact methods and native FAQs are useful without hydration`, async () => {
@@ -197,6 +266,7 @@ for (const lang of LOCALES) {
       ["apartments/f2-jacuzzi-3", "apartments/:slug", ApartmentDetail],
       ["gallery", "gallery", Gallery],
       ["attractions", "attractions", Attractions],
+      ["restaurants", "restaurants", Restaurants],
       ["contact", "contact", Contact],
       ["a-propos", "a-propos", About],
       ["reglement", "reglement", Reglement],
@@ -226,7 +296,7 @@ for (const lang of LOCALES) {
     const linksUnder = (title) => footer.find((column) => column.title === title)?.links;
     const pages = (...paths) => paths.map((path) => `/${lang}/${path}`);
     expect(linksUnder(t.footer.quickLinks)).toEqual(pages("", "apartments/", "gallery/", "contact/"));
-    expect(linksUnder(t.footer.usefulLinks)).toEqual(pages("attractions/", "blog/", "reglement/", "a-propos/"));
+    expect(linksUnder(t.footer.usefulLinks)).toEqual(pages("attractions/", "restaurants/", "blog/", "reglement/", "a-propos/"));
   });
 
   test(`${lang}: an article names its author and leads to the about page`, async () => {

@@ -53,7 +53,7 @@ export const landingFr: typeof landingEn = {
         label: "Après-midi",
         title: "Un après-midi au parc aquatique",
         text: "Direction les bassins et les toboggans. La résidence est entre Rusica Park et le Royal Tulip, près de Marina d’Or.",
-        alt: "Le parc aquatique de Rusica Park vu du ciel, les bassins et les toboggans",
+        alt: "Le parc aquatique de Marina d’Or vu du ciel, les bassins et les toboggans",
       },
       {
         label: "Soir",

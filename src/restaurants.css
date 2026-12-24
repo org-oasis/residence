@@ -1,0 +1,46 @@
+/*
+ * The restaurants page: each area lists its addresses like the lines of a
+ * menu, parted by a rule. The tips band and its icons come from beaches.css.
+ */
+
+.area { scroll-margin-block-start: 4rem; }
+.area__rating { margin-top: 1.1rem; }
+.area__guide { margin-top: 1.5rem; }
+
+.eateries {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+@media (min-width: 40rem) { .eateries { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .eateries { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.eatery {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding-block: 1.35rem;
+  border-top: 1px solid color-mix(in oklab, var(--color-palm) 22%, transparent);
+  scroll-margin-block-start: 6rem;
+}
+.eatery__name { font-family: var(--font-display); font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); font-weight: 600; line-height: 1.2; color: var(--color-palm); }
+.eatery__kinds { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.eatery__kinds li { padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8125rem; font-weight: 600; color: var(--color-palm); background: color-mix(in oklab, var(--color-sun) 34%, hsl(var(--card))); }
+.eatery__detail { font-size: 0.9375rem; line-height: 1.6; text-wrap: pretty; color: hsl(var(--muted-foreground)); }
+
+/* A place's rating on Google: five empty stars, and the same five clipped to the score over them. */
+.grating { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.5rem; min-height: 2.75rem; font-weight: 600; font-variant-numeric: tabular-nums; color: hsl(var(--foreground)); }
+.grating__site { flex: none; width: 1.1rem; height: 1.1rem; }
+.grating__stars { position: relative; flex: none; }
+.grating__row { display: flex; color: color-mix(in oklab, var(--color-palm) 20%, hsl(var(--background))); }
+.grating__row svg { flex: none; width: 1rem; height: 1rem; fill: currentColor; stroke: none; }
+.grating__row--full { position: absolute; inset-block: 0; inset-inline-start: 0; width: calc(var(--score) * 100%); overflow: clip; color: var(--color-sun); }
+.grating__none { font-weight: 500; color: hsl(var(--muted-foreground)); }
+.grating__link { color: var(--color-palm); text-decoration: underline; text-underline-offset: 0.2em; }
+.grating:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 0.25rem; }
+
+.eatery__phone { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-weight: 600; color: var(--color-palm); text-decoration: underline; text-underline-offset: 0.2em; }
+.eatery__phone svg { width: 1.1rem; height: 1.1rem; }
+.eatery__phone:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 0.25rem; }

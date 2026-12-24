@@ -27,6 +27,14 @@ export const BEACH_GUIDES = [
   "eviter-foule-plages-filfila",
 ] as const;
 
+/** The restaurants page's reading: how to choose, what it costs, fresh fish, halal food. */
+export const RESTAURANT_GUIDES = [
+  "meilleurs-restaurants-skikda",
+  "prix-restaurant-skikda",
+  "poisson-frais-stora",
+  "restaurants-halal-skikda",
+] as const;
+
 export const TIER_GUIDES: Record<TierKey, readonly string[]> = {
   studio: ["appartement-solo-skikda", "budget-couple-skikda", "se-deplacer-skikda-sans-voiture"],
   f2: ["appartement-skikda-famille-4-personnes", "f2-classique-ou-jacuzzi-skikda", "plages-enfants-skikda"],

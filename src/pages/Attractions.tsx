@@ -5,28 +5,42 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/kit/PageHero";
 import GuideRail from "@/components/kit/GuideRail";
 import IconBadge from "@/components/kit/IconBadge";
+import PlacePhoto from "@/components/kit/PlacePhoto";
+import { placePhotoCopy } from "@/components/kit/placePhotoCopy";
 import BookingClose from "@/components/home/BookingClose";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { ArrowRight, Car, ChevronDown, Waves as WavesIcon } from "@/components/icons";
 import { fill, formatNumber } from "@/components/home/format";
 import BeachCard from "@/components/beaches/BeachCard";
 import ResortCard from "@/components/beaches/ResortCard";
+import SightCard from "@/components/beaches/SightCard";
 import { formatKm } from "@/components/beaches/km";
 import CoastMap from "@/components/beaches/CoastMap";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { beachCopy, useBeachCopy } from "@/components/beaches/useBeachCopy";
 import { BEACHES, MAX_BEACH_KM, NEXT_DOOR_BEACH, RESORTS, beachAnchor, beachesBy, resortAnchor } from "@/data/beaches";
 import { BEACH_GUIDES } from "@/data/guides";
+import type { PlacePhotoId } from "@/data/place-photos";
+import { RESTAURANTS } from "@/data/restaurants";
+import { SIGHTS, sightAnchor } from "@/data/sights";
 import { loadGuides } from "@/lib/blog.server";
 import { dictFor, isLang, DEFAULT_LANG, useLocalizedHref, type Lang } from "@/lib/i18n";
-import { buildMeta } from "@/lib/seo";
-import { buildBeachList, buildBreadcrumbList } from "@/lib/jsonld";
+import { buildMeta, photoShareImage } from "@/lib/seo";
+import { buildBeachList, buildBreadcrumbList, buildPhotoCredits } from "@/lib/jsonld";
 import "@/beaches.css";
 
 const HERO_PHOTO = "/assets/COMMON/02.avif";
 const MIN_BEACH_KM = Math.min(...BEACHES.map((b) => b.km));
 /** The article that says where swimming is authorised or banned, and how to check. */
 const SWIM_RULES_GUIDE = "restrictions-baignade-skikda";
+/** The photograph beside the link to the restaurants. */
+const EAT_PHOTO: PlacePhotoId = "stora-beach";
+/** Every free photograph on this page, in reading order. */
+const PAGE_PHOTOS: readonly PlacePhotoId[] = [
+  ...(["east", "west"] as const).flatMap((side) => beachesBy("wild", side).flatMap(({ placePhoto }) => placePhoto ?? [])),
+  ...SIGHTS.map(({ photo }) => photo),
+  EAT_PHOTO,
+];
 
 /** Only the four guide cards are serialized. */
 export function loader({ params }: LoaderFunctionArgs) {
@@ -44,6 +58,8 @@ export const meta: MetaFunction = ({ params }) => {
     pathname: "/attractions",
     title: t.seo.attractions.title,
     description: t.seo.attractions.description,
+    image: photoShareImage(HERO_PHOTO),
+    imageAlt: t.landing.chapters.items[2].alt,
     jsonLd: [
       buildBreadcrumbList([
         { name: t.nav.home, url: `/${lang}` },
@@ -54,7 +70,9 @@ export const meta: MetaFunction = ({ params }) => {
         pathname: `/${lang}/attractions/`,
         beaches: ordered.map((beach) => ({ name: copy.items[beach.id], anchor: beachAnchor(beach.id) })),
         resorts: RESORTS.map((resort) => ({ name: copy.resorts.items[resort.id].name, anchor: resortAnchor(resort.id) })),
+        sights: SIGHTS.map((sight) => ({ name: copy.sights.items[sight.id].name, anchor: sightAnchor(sight.id) })),
       }),
+      buildPhotoCredits(PAGE_PHOTOS, placePhotoCopy(lang).photos),
     ],
   });
 };
@@ -166,13 +184,7 @@ export default function Attractions() {
             </div>
             <ul className="beach-grid beach-grid--four rv-stagger">
               {privateBeaches.map((beach, i) => (
-                <BeachCard
-                  key={beach.id}
-                  beach={beach}
-                  index={i % 4}
-                  heading="h3"
-                  photoAlt={beach.photo ? t.landing.chapters.items[1].alt : undefined}
-                />
+                <BeachCard key={beach.id} beach={beach} index={i % 4} heading="h3" />
               ))}
             </ul>
           </div>
@@ -226,6 +238,42 @@ export default function Attractions() {
                 );
               })}
             </ul>
+          </div>
+        </section>
+
+        {/* ---------- Beyond the beaches ---------- */}
+        <section className="kit-section" aria-labelledby="sights-title">
+          <div className="container">
+            <div className="section-head rv">
+              <h2 id="sights-title" className="h-section">
+                {b.sights.title}
+              </h2>
+              <p className="lead">{b.sights.lead}</p>
+            </div>
+            <ul className="beach-grid beach-grid--four rv-stagger">
+              {SIGHTS.map((sight, i) => (
+                <SightCard key={sight.id} sight={sight} index={i % 4} />
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* ---------- Where to eat ---------- */}
+        <section className="kit-section band-tint" aria-labelledby="eat-title">
+          <div className="container split">
+            <div className="rv">
+              <h2 id="eat-title" className="h-section">
+                {b.eat.title}
+              </h2>
+              <p className="lead">{fill(b.eat.text, { n: formatNumber(language, RESTAURANTS.length) })}</p>
+              <Link viewTransition to={loc("/restaurants")} className="text-link draw-underline next-door__link">
+                {b.eat.link}
+                <ArrowRight aria-hidden="true" />
+              </Link>
+            </div>
+            <figure className="split__media rv-photo">
+              <PlacePhoto id={EAT_PHOTO} sizes="(max-width: 56rem) 100vw, 55vw" />
+            </figure>
           </div>
         </section>
 

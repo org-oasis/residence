@@ -217,7 +217,7 @@ export const featuredApartments: ApartmentProps[] = [
 /** What a gallery photograph shows; the page names it in its own language (`t.gallery.subjects`). */
 export type GallerySubject =
   | "living" | "kitchen" | "bedroom" | "bathroom" | "toilet" | "jacuzzi" | "terrace"
-  | "rusicaPark" | "aquapark" | "jeanneDarc";
+  | "rusicaPark" | "marinaDor" | "jeanneDarc";
 
 export interface GalleryPhoto {
   id: number;
@@ -288,7 +288,7 @@ export const galleryImages: readonly GalleryPhoto[] = [
   // Common images
   { id: 91, src: '/assets/COMMON/01.avif', category: 'proximity', subject: 'rusicaPark' },
   { id: 92, src: '/assets/COMMON/02.avif', category: 'proximity', subject: 'jeanneDarc' },
-  { id: 93, src: '/assets/COMMON/03.avif', category: 'proximity', subject: 'aquapark' },
+  { id: 93, src: '/assets/COMMON/03.avif', category: 'proximity', subject: 'marinaDor' },
   { id: 94, src: '/assets/COMMON/04.avif', category: 'proximity', subject: 'rusicaPark' },
   { id: 95, src: '/assets/COMMON/05.avif', category: 'proximity', subject: 'jeanneDarc' },
 ];

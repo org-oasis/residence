@@ -168,7 +168,6 @@ const WIGGLE: Record<RoadKind, { from: number; amp: number; turns: number }> = {
   unknown: { from: 1, amp: 0, turns: 0 },
   pavedThenWinding: { from: 0.55, amp: 7, turns: 3 },
   veryWinding: { from: 0.1, amp: 10, turns: 5 },
-  pavedThenVeryWindingWalk: { from: 0.45, amp: 10, turns: 4 },
 };
 
 function roadTo(from: Point, to: Point, road: RoadKind): Point[] {

@@ -51,7 +51,7 @@ export const landingEn = {
         label: "Afternoon",
         title: "An afternoon at the water park",
         text: "Take the children to the pools and slides. The residence sits between Rusica Park and the Royal Tulip, close to Marina d’Or.",
-        alt: "Rusica Park water park from the air, pools and slides",
+        alt: "Marina d’Or water park from the air, pools and slides",
       },
       {
         label: "Evening",

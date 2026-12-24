@@ -2,6 +2,7 @@ import type { MetaFunction } from "react-router";
 import { useParams } from "react-router";
 import Navbar from "@/components/Navbar";
 import PageHero from "@/components/kit/PageHero";
+import PhotoCredits from "@/components/kit/PhotoCredits";
 import Footer from "@/components/Footer";
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -18,6 +19,9 @@ export const LEGAL_SLUGS = [
   "conditions",
 ] as const;
 export type LegalSlug = (typeof LEGAL_SLUGS)[number];
+
+/** The legal notice names the authors of the photographs that the residence did not take. */
+const CREDITS_SLUG: LegalSlug = "mentions-legales";
 
 const SLUG_TO_KEY: Record<LegalSlug, "mentionsLegales" | "confidentialite" | "conditions"> = {
   "mentions-legales": "mentionsLegales",
@@ -78,6 +82,7 @@ export default function Legal() {
                   </p>
                 </section>
               ))}
+              {slug === CREDITS_SLUG && <PhotoCredits />}
               <p className="text-xs text-muted-foreground mt-12">
                 {t.legal.lastUpdated}: {block.lastUpdated}
               </p>

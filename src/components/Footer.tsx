@@ -84,6 +84,7 @@ export default function Footer() {
             title={t.footer.usefulLinks}
             links={[
               { name: t.nav.attractions, path: loc("/attractions") },
+              { name: t.nav.restaurants, path: loc("/restaurants") },
               { name: t.nav.blog, path: loc("/blog") },
               { name: t.nav.reglement, path: loc("/reglement") },
               { name: t.nav.about, path: loc("/a-propos") },

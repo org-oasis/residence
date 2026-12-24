@@ -5,9 +5,11 @@
  * routing for the Royal Tulip. Every other beach carries its road distance on
  * OpenStreetMap car routing (re-measured Dec 2026), rounded to 0.1 km under
  * 10 km and to the kilometre beyond. No position is published, only how far
- * each beach is. Road notes come from the owner. Names and labels live in the
- * locale files under `beaches.items`.
+ * each beach is. Road notes come from the owner, except the Cap de Fer one: a
+ * road to that beach was built in 2026 (Le Courrier d'Algérie, 13 July 2026).
+ * Names and labels live in the locale files under `beaches.items`.
  */
+import type { PlacePhotoId } from "./place-photos";
 
 /** Private beaches charge an entry fee; the public town beach is free; wild ones have nothing. */
 export type BeachKind = "private" | "public" | "wild";
@@ -22,19 +24,15 @@ export type RoadKind =
   | "paved"
   | "pavedThenWinding"
   | "veryWinding"
-  | "pavedThenVeryWindingWalk"
   | "unknown";
 
-export type BeachExtra = "aquapark" | "pool" | "wreck" | "fourByFour" | "descent";
+export type BeachExtra = "aquapark" | "pool" | "wreck" | "descent";
 
 /** The little scene drawn on a card without a photograph. */
 export type BeachGlyph = "parasol" | "pool" | "wreck" | "cape" | "rocks" | "river";
 
-/** The scene drawn on a resort's card: its slides, or its hotel on the shore. */
+/** What marks a resort on the drawn coast: its slides, or its hotel. */
 export type ResortGlyph = "slides" | "hotel";
-
-/** Every scene a card can draw. */
-export type SceneGlyph = BeachGlyph | ResortGlyph;
 
 export type BeachId =
   | "jeanne-darc"
@@ -61,25 +59,27 @@ export interface Beach {
   road: RoadKind;
   extras: readonly BeachExtra[];
   glyph: BeachGlyph;
-  /** A real photograph of the place, when the site has one. */
+  /** The residence's own photograph of the place, when it has one. */
   photo?: string;
+  /** Otherwise a free photograph of the place, shown with its credit. */
+  placePhoto?: PlacePhotoId;
   /** A blog article about this beach, by slug. */
   guide?: string;
 }
 
 export const BEACHES: readonly Beach[] = [
-  { id: "rusica-park", kind: "private", side: "west", km: 0.6, travel: "foot", road: "fee", extras: ["aquapark"], glyph: "parasol", photo: "/assets/COMMON/03.avif", guide: "rusica-park-filfila" },
+  { id: "rusica-park", kind: "private", side: "west", km: 0.6, travel: "foot", road: "fee", extras: ["aquapark"], glyph: "parasol", photo: "/assets/COMMON/04.avif", guide: "rusica-park-filfila" },
   { id: "jeanne-darc", kind: "public", side: "west", km: 0.7, travel: "foot", road: "paved", extras: [], glyph: "parasol", photo: "/assets/COMMON/05.avif", guide: "plage-larbi-ben-mhidi" },
-  { id: "royal-tulip", kind: "private", side: "east", km: 1, travel: "foot", road: "fee", extras: [], glyph: "parasol" },
+  { id: "royal-tulip", kind: "private", side: "east", km: 1, travel: "foot", road: "fee", extras: [], glyph: "parasol", photo: "/assets/COMMON/03.avif" },
   { id: "belle-vue", kind: "private", side: "east", km: 2.6, travel: "road", road: "fee", extras: [], glyph: "parasol" },
   { id: "la-piscine", kind: "private", side: "west", km: 4.9, travel: "road", road: "fee", extras: ["pool"], glyph: "pool" },
-  { id: "oued-saboune", kind: "wild", side: "east", km: 15, travel: "road", road: "veryWinding", extras: ["descent"], glyph: "river" },
-  { id: "sophia", kind: "wild", side: "east", km: 19, travel: "road", road: "veryWinding", extras: ["wreck"], glyph: "wreck" },
+  { id: "oued-saboune", kind: "wild", side: "east", km: 15, travel: "road", road: "veryWinding", extras: ["descent"], glyph: "river", placePhoto: "oued-saboune" },
+  { id: "sophia", kind: "wild", side: "east", km: 19, travel: "road", road: "veryWinding", extras: ["wreck"], glyph: "wreck", placePhoto: "sophia" },
   { id: "guerbaz-1", kind: "wild", side: "east", km: 21, travel: "road", road: "paved", extras: [], glyph: "rocks" },
   { id: "kef-fatma", kind: "wild", side: "east", km: 28, travel: "road", road: "unknown", extras: [], glyph: "rocks" },
-  { id: "cap-de-fer", kind: "wild", side: "east", km: 59, travel: "road", road: "pavedThenVeryWindingWalk", extras: ["fourByFour"], glyph: "cape" },
+  { id: "cap-de-fer", kind: "wild", side: "east", km: 59, travel: "road", road: "veryWinding", extras: [], glyph: "cape", placePhoto: "cap-de-fer" },
   { id: "oued-tanji", kind: "wild", side: "west", km: 44, travel: "road", road: "paved", extras: [], glyph: "river" },
-  { id: "oued-bibi", kind: "wild", side: "west", km: 47, travel: "road", road: "paved", extras: [], glyph: "river" },
+  { id: "oued-bibi", kind: "wild", side: "west", km: 47, travel: "road", road: "paved", extras: [], glyph: "river", placePhoto: "oued-bibi" },
   { id: "oued-el-hdjar", kind: "wild", side: "west", km: 56, travel: "road", road: "pavedThenWinding", extras: [], glyph: "river" },
 ];
 
@@ -128,9 +128,10 @@ export interface Resort {
   /** Its private beach, listed with the other private beaches. */
   beach: BeachId;
   glyph: ResortGlyph;
+  /** The residence's own photograph of the place. */
+  photo: string;
   guide?: string;
 }
-
 
 /** A resort is as far as its own beach, counted the same way. */
 function reachOf(id: BeachId): Pick<Beach, "km" | "travel"> {
@@ -140,12 +141,13 @@ function reachOf(id: BeachId): Pick<Beach, "km" | "travel"> {
 
 /**
  * The two resorts beside the residence, each behind its own private beach:
- * Rusica Park (hotel and water park) and Marina d'Or (the Royal Tulip hotel).
+ * Rusica Park and Marina d'Or (the Royal Tulip), both with a hotel and a water
+ * park.
  * They take their beach's distance, so the map and the cards never disagree.
  */
 export const RESORTS: readonly Resort[] = [
-  { id: "rusica-park", side: "west", ...reachOf("rusica-park"), features: ["hotel", "aquapark", "privateBeach"], beach: "rusica-park", glyph: "slides", guide: "rusica-park-filfila" },
-  { id: "marina-dor", side: "east", ...reachOf("royal-tulip"), features: ["hotel", "privateBeach"], beach: "royal-tulip", glyph: "hotel" },
+  { id: "rusica-park", side: "west", ...reachOf("rusica-park"), features: ["hotel", "aquapark", "privateBeach"], beach: "rusica-park", glyph: "slides", photo: "/assets/COMMON/01.avif", guide: "rusica-park-filfila" },
+  { id: "marina-dor", side: "east", ...reachOf("royal-tulip"), features: ["hotel", "aquapark", "privateBeach"], beach: "royal-tulip", glyph: "hotel", photo: "/assets/COMMON/03.avif", guide: "marina-dor-water-park-filfila" },
 ];
 
 export const resortAnchor = (id: ResortId): string => `complexe-${id}`;

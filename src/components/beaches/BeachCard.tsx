@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import { Link } from "react-router";
 import { ArrowRight } from "@/components/icons";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
+import PlacePhoto from "@/components/kit/PlacePhoto";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { beachAnchor, beachReach, type Beach } from "@/data/beaches";
 import { useLocalizedHref } from "@/lib/i18n";
@@ -10,13 +11,14 @@ import { useBeachCopy } from "./useBeachCopy";
 import BeachScene from "./BeachScene";
 import RoadLine from "./RoadLine";
 
+const PHOTO_SIZES = "(max-width: 40rem) 100vw, (max-width: 80rem) 50vw, 25vw";
+
 interface BeachCardProps {
   beach: Beach;
   /** Position in its row, for the stagger of the reveal. */
   index: number;
   /** The card's heading level follows the section around it. */
   heading: "h3" | "h4";
-  photoAlt?: string;
 }
 
 /**
@@ -25,7 +27,7 @@ interface BeachCardProps {
  * road, a
  * meter of that distance, and the road as the owner describes it.
  */
-export default function BeachCard({ beach, index, heading: Heading, photoAlt }: BeachCardProps) {
+export default function BeachCard({ beach, index, heading: Heading }: BeachCardProps) {
   const { language } = useLanguage();
   const loc = useLocalizedHref();
   const b = useBeachCopy();
@@ -36,12 +38,9 @@ export default function BeachCard({ beach, index, heading: Heading, photoAlt }: 
       <article id={beachAnchor(beach.id)} className="beach" data-kind={beach.kind}>
         <div className="beach__visual">
           {beach.photo ? (
-            <ResponsiveImage
-              src={beach.photo}
-              alt={photoAlt ?? ""}
-              sizes="(max-width: 40rem) 100vw, (max-width: 80rem) 50vw, 25vw"
-              loading="lazy"
-            />
+            <ResponsiveImage src={beach.photo} alt={b.photoAlts[beach.id] ?? ""} sizes={PHOTO_SIZES} loading="lazy" />
+          ) : beach.placePhoto ? (
+            <PlacePhoto id={beach.placePhoto} sizes={PHOTO_SIZES} />
           ) : (
             <BeachScene glyph={beach.glyph} variant={index} />
           )}

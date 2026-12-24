@@ -699,6 +699,15 @@ header[data-on-photo] {
 [data-sea][data-live] .sea-anim > * { animation-play-state: running; }
 .split__more { margin-top: 1.5rem; }
 
+/* ---------- Photo credits: the authors and licences of the free photographs ---------- */
+
+.credits { color: hsl(var(--muted-foreground)); }
+.credits h2 { color: hsl(var(--foreground)); }
+.credits ul { display: grid; gap: 0.6rem; margin-top: 0.9rem; font-size: 0.9375rem; line-height: 1.55; }
+.credits a { text-decoration: underline; text-underline-offset: 0.2em; }
+.credits a[rel~="license"] { white-space: nowrap; }
+.credits a:hover { color: hsl(var(--foreground)); }
+
 /* ---------- Shorelines: where the ground changes, the next block rises as a wave ----------
    No markup: a block that starts a new ground draws two layers over the end of
    the block above, two swells of lagoon behind and its own colour in front, so

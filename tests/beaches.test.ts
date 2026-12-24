@@ -9,7 +9,7 @@ import { buildBeachList } from "../src/lib/jsonld.ts";
 import { LOCALES } from "../src/lib/locales.ts";
 
 /** What a beach may carry: how far it is and how it looks, never where it is. */
-const BEACH_FIELDS = new Set(["id", "kind", "side", "km", "travel", "road", "extras", "glyph", "photo", "guide"]);
+const BEACH_FIELDS = new Set(["id", "kind", "side", "km", "travel", "road", "extras", "glyph", "photo", "placePhoto", "guide"]);
 
 describe("beach data", () => {
   test("publishes the distance from the residence and no position", () => {
@@ -153,11 +153,13 @@ describe("resorts", () => {
 
 describe("swimming bans", () => {
   test("the page warns, in every language, that swimming is banned on some wild beaches", () => {
+    const sophia = { fr: "Sophia", en: "Sophia", ar: "صوفيا" };
     for (const lang of LOCALES) {
       const { swim } = beachCopy(lang).wild;
-      // The year of the list, and the civil protection number to check the current one.
-      expect(swim.text).toContain("2023");
-      expect(swim.text).toContain("14");
+      // The years of the lists, and the civil protection numbers to check the current one.
+      for (const fact of ["2023", "2025", "2026", "14", "1021"]) expect(swim.text).toContain(fact);
+      // Sophia is unguarded and people drowned there: the warning names it.
+      expect(swim.text).toContain(sophia[lang]);
       expect(swim.link.length).toBeGreaterThan(0);
     }
   });

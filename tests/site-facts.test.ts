@@ -4,6 +4,9 @@ import { join } from "node:path";
 
 import { contactInfo, googleReviews, siteConfig, testimonials } from "../src/data/appData.ts";
 import { dictFor, LOCALES, type Lang } from "../src/lib/i18n.ts";
+import { beachCopy } from "../src/components/beaches/useBeachCopy.ts";
+import { placePhotoCopy } from "../src/components/kit/placePhotoCopy.ts";
+import { restaurantCopy } from "../src/components/restaurants/useRestaurantCopy.ts";
 import { HOME_FAQ } from "../src/routes/root-redirect-faq.ts";
 
 /** Every string of a dictionary, with the path that leads to it. */
@@ -20,6 +23,8 @@ const llms = readFileSync(join(import.meta.dir, "../scripts/generate-llms.mjs"),
 
 const TEXTS: Array<[string, string]> = [
   ...LOCALES.flatMap((lang) => strings(dictFor(lang), lang)),
+  // The words some pages load for themselves.
+  ...LOCALES.flatMap((lang) => [beachCopy(lang), placePhotoCopy(lang), restaurantCopy(lang)].flatMap((copy) => strings(copy, `${lang}.page`))),
   ...strings(contactInfo, "contactInfo"),
   ...strings(siteConfig, "siteConfig"),
   ...strings(HOME_FAQ, "rootFaq"),

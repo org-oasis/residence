@@ -1,12 +1,12 @@
 import type { CSSProperties } from "react";
 import { Link } from "react-router";
 import { ArrowRight } from "@/components/icons";
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { beachAnchor, beachReach, resortAnchor, type Resort } from "@/data/beaches";
 import { useLocalizedHref } from "@/lib/i18n";
 import { formatKm } from "./km";
 import { useBeachCopy } from "./useBeachCopy";
-import BeachScene from "./BeachScene";
 
 interface ResortCardProps {
   resort: Resort;
@@ -14,13 +14,12 @@ interface ResortCardProps {
   index: number;
 }
 
-/** Scene variants that keep the sun clear of the drawn hotel and slides. */
-const VARIANTS = [0, 2] as const;
+const PHOTO_SIZES = "(max-width: 40rem) 100vw, 50vw";
 
 /**
- * One resort: its hotel or water park drawn in the logo's colours, its name
- * and what it offers, how far it is, and links to its own beach card
- * and, where there is one, its guide.
+ * One resort: the residence's photo of it, its name and what it offers, how
+ * far it is, and links to its own beach card and, where there is one, its
+ * guide.
  */
 export default function ResortCard({ resort, index }: ResortCardProps) {
   const { language } = useLanguage();
@@ -32,7 +31,7 @@ export default function ResortCard({ resort, index }: ResortCardProps) {
     <li style={{ "--i": index } as CSSProperties}>
       <article id={resortAnchor(resort.id)} className="beach" data-kind="resort">
         <div className="beach__visual">
-          <BeachScene glyph={resort.glyph} variant={VARIANTS[index % VARIANTS.length]} />
+          <ResponsiveImage src={resort.photo} alt={item.alt} sizes={PHOTO_SIZES} loading="lazy" />
           <span className="beach__kind">{b.resorts.kind}</span>
         </div>
         <div className="beach__body">
