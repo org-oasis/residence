@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { createStaticHandler, createStaticRouter, StaticRouterProvider } from "react-router";
+import About, { meta as aboutMeta } from "../src/pages/About";
 import ApartmentDetail, { meta as apartmentMeta } from "../src/pages/ApartmentDetail";
 import Apartments, { meta as apartmentsMeta } from "../src/pages/Apartments";
 import Attractions, { meta as attractionsMeta } from "../src/pages/Attractions";
@@ -10,7 +11,7 @@ import Gallery, { meta as galleryMeta } from "../src/pages/Gallery";
 import Legal, { meta as legalMeta } from "../src/pages/Legal";
 import Reglement from "../src/pages/Reglement";
 import LangLayout from "../src/routes/lang-layout";
-import { allApartments, galleryImages } from "../src/data/appData";
+import { allApartments, galleryImages, siteConfig } from "../src/data/appData";
 import { BEACHES, RESORTS } from "../src/data/beaches";
 import { beachCopy } from "../src/components/beaches/useBeachCopy";
 import { formatNumber } from "../src/components/home/format";
@@ -62,6 +63,7 @@ test("public pages resolve localized, self-canonical metadata for valid requests
     ["gallery", galleryMeta],
     ["attractions", attractionsMeta],
     ["contact", contactMeta],
+    ["a-propos", aboutMeta],
     ["legal/confidentialite", legalMeta, "confidentialite"],
   ];
   for (const [path, meta, slug] of pages) {
@@ -190,6 +192,7 @@ for (const lang of LOCALES) {
       ["gallery", "gallery", Gallery],
       ["attractions", "attractions", Attractions],
       ["contact", "contact", Contact],
+      ["a-propos", "a-propos", About],
       ["reglement", "reglement", Reglement],
       ["legal/confidentialite", "legal/:slug", Legal],
     ];
@@ -197,6 +200,19 @@ for (const lang of LOCALES) {
       const page = await renderPage(lang, path, route, Component);
       expect({ path, photos: page.heroPhotos.length }).toEqual({ path, photos: 1 });
     }
+  });
+
+  test(`${lang}: the about page says who runs the residence, since when and how the guides are checked`, async () => {
+    const page = await renderPage(lang, "a-propos", "a-propos", About);
+    expect(page.headings[0]).toBe(t.about.title);
+    for (const fact of [RESIDENCE[lang], "Sid-Ali", "2025", t.about.sections.guides.body]) {
+      expect(page.mainText.replaceAll("&#x27;", "'")).toContain(fact);
+    }
+    // The owner chose the logo as their picture.
+    expect(page.photos.some(({ src, alt }) => src === siteConfig.logo && alt?.trim())).toBe(true);
+    expect(page.links.some((href) => href.startsWith("https://wa.me/"))).toBe(true);
+    expect(page.links).toContain(`/${lang}/blog/`);
+    expect(page.mainText).not.toContain("@gmail");
   });
 
   test(`${lang}: the privacy policy exposes its localized body and dated revision`, async () => {

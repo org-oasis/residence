@@ -5,7 +5,7 @@
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { allApartments, contactInfo, siteConfig } from "../src/data/appData.ts";
+import { allApartments, contactInfo, OPENED_IN, siteConfig } from "../src/data/appData.ts";
 import { BEACHES } from "../src/data/beaches.ts";
 import { BLOG_ARTICLES } from "../src/lib/blog-data.generated.ts";
 import { SITE_URL as SITE } from "../src/lib/site-url.ts";
@@ -100,6 +100,7 @@ Capacités disponibles : ${capacities.join(", ")} personnes par appartement (+ j
 - [Galerie photos](${SITE}/fr/gallery/) : images des appartements, de la terrasse, du jacuzzi et des plages proches
 - [Blog](${SITE}/fr/blog/) : guides pratiques sur Skikda, réservation, tarifs, règles de vie
 - [Règlement intérieur](${SITE}/fr/reglement/) : horaires, tabac, animaux, calme, documents requis
+- [À propos](${SITE}/fr/a-propos/) : qui gère la résidence, ouverte depuis ${OPENED_IN}, et comment les guides du blog sont relus
 - [Contact](${SITE}/fr/contact/) : adresse, WhatsApp, Telegram, téléphone, plan d'accès
 
 ## Appartements individuels

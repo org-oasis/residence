@@ -10,6 +10,7 @@ const STATIC_PATHS = [
   "/gallery",
   "/contact",
   "/reglement",
+  "/a-propos",
   ...allApartments.map(({ slug }) => `/apartments/${slug}`),
   "/legal/mentions-legales",
   "/legal/confidentialite",

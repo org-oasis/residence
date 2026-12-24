@@ -13,6 +13,7 @@ export default [
       { path: "gallery", file: "pages/Gallery.tsx" },
       { path: "contact", file: "pages/Contact.tsx" },
       { path: "reglement", file: "pages/Reglement.tsx" },
+      { path: "a-propos", file: "pages/About.tsx" },
       { path: "blog", file: "routes/blog-index.tsx" },
       { path: "blog/page/:page", file: "routes/blog-index.tsx", id: "blog-page" },
       { path: "blog/:slug", file: "routes/blog-article.tsx" },

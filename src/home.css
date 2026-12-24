@@ -72,6 +72,9 @@
 .text-link:hover svg { transform: translateX(3px); }
 [dir="rtl"] .text-link svg { transform: scaleX(-1); }
 [dir="rtl"] .text-link:hover svg { transform: scaleX(-1) translateX(3px); }
+/* A channel icon (WhatsApp, Telegram, phone) is no arrow: it never flips or slides. */
+[dir] .text-link--channel svg,
+[dir] .text-link--channel:hover svg { transform: none; }
 
 /* ---------- Hero ---------- */
 

@@ -39,8 +39,8 @@ describe("fitTitle", () => {
   test("every page and article fits the space a result page gives it", () => {
     const pages = LOCALES.flatMap((lang) => {
       const { seo } = dictFor(lang);
-      const { home, apartments, gallery, contact, attractions, reglement, blog } = seo;
-      return [home, apartments, gallery, contact, attractions, reglement, blog, ...Object.values(seo.legal)].map(
+      const { home, apartments, gallery, contact, attractions, reglement, about, blog } = seo;
+      return [home, apartments, gallery, contact, attractions, reglement, about, blog, ...Object.values(seo.legal)].map(
         ({ title, description }) => ({ id: `${lang}: ${title}`, title, description }),
       );
     });

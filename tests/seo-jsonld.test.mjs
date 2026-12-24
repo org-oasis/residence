@@ -3,6 +3,7 @@ import { describe, expect, test } from "bun:test";
 import { allApartments, siteConfig } from "../src/data/appData.ts";
 import { LOCALES } from "../src/lib/i18n.ts";
 import {
+  buildAboutPage,
   buildApartmentSchema,
   buildArticleSchema,
   buildBlogSchema,
@@ -207,6 +208,14 @@ describe("JSON-LD builders", () => {
     for (const reference of [schemas.WebSite.publisher, schemas.Article.author, schemas.Article.publisher, schemas.Blog.publisher]) {
       expect(reference["@id"]).toBe(id);
     }
+  });
+
+  test("the about page describes the business and the year it opened", () => {
+    const page = buildAboutPage("fr", "À propos");
+    expect(page["@type"]).toBe("AboutPage");
+    expect(page.url).toBe(`${SITE_URL}/fr/a-propos/`);
+    expect(page.mainEntity["@id"]).toBe(`${SITE_URL}#lodging`);
+    expect(page.mainEntity.foundingDate).toBe("2025");
   });
 
   test("the markup claims no opening hours and does not count seasons as offers", () => {

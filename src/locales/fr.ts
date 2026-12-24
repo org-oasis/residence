@@ -1,4 +1,4 @@
-import { PRICE_DZD_MIN } from "../data/appData";
+import { OPENED_IN, PRICE_DZD_MIN } from "../data/appData";
 import { landingFr } from "./landing.fr";
 import { kitFr } from "./kit.fr";
 import { beachesFr } from "./beaches.fr";
@@ -35,6 +35,10 @@ export const fr = {
     reglement: {
       title: "Règlement intérieur | Résidence Oasis Skikda",
       description: "Règlement intérieur de la Résidence Oasis : horaires, tabac, animaux, calme, événements, documents requis et règles de vie commune."
+    },
+    about: {
+      title: "À propos de la résidence | Résidence Oasis Skikda",
+      description: `Qui gère la Résidence Oasis à Filfila, près de Skikda : sept appartements meublés, ouverts depuis ${OPENED_IN}, et comment nos guides sont relus.`
     },
     blog: {
       name: "Blog Skikda : guides, plages et bons plans",
@@ -77,7 +81,8 @@ export const fr = {
     contact: "Contact",
     attractions: "Attractions",
     blog: "Blog",
-    reglement: "Règlement"
+    reglement: "Règlement",
+    about: "À propos"
   },
   reglement: {
     title: "Règlement intérieur",
@@ -116,6 +121,38 @@ export const fr = {
       neighbourhood: {
         title: "Respect du voisinage et des parties communes",
         body: "Les couloirs, escaliers, parking et espaces extérieurs sont à partager dans le respect mutuel. Aucune nuisance, aucun dépôt d'objets personnels et aucune activité commerciale ne sont tolérés dans les parties communes."
+      }
+    }
+  },
+  about: {
+    title: "À propos de la Résidence Oasis",
+    subtitle: `Sept appartements meublés à Filfila, ouverts aux voyageurs depuis ${OPENED_IN}.`,
+    logoAlt: "Logo de la Résidence Oasis",
+    host: {
+      name: "Sid-Ali",
+      role: "Copropriétaire de la Résidence Oasis",
+      text: "Pour réserver ou poser une question, vous parlez directement avec un propriétaire, par WhatsApp, Telegram ou téléphone. Il confirme les dates, donne le prix total et convient avec vous de l'heure d'arrivée."
+    },
+    sections: {
+      residence: {
+        title: "La résidence",
+        body: "Sept appartements meublés à louer à la nuit, du 1er au 3e étage : un studio, cinq F2 dont un avec jacuzzi et sauna, et un F3 avec terrasse privative. Il n'y a pas d'ascenseur.",
+        link: "Voir les appartements"
+      },
+      place: {
+        title: "Où nous sommes",
+        body: "À Filfila, à 700 m de la plage Larbi Ben M'hidi, l'ancienne plage Jeanne d'Arc. Rusica Park est à 600 m et le centre de Skikda à 20 km. Les 200 à 300 derniers mètres de route ne sont pas goudronnés.",
+        link: "Voir les plages"
+      },
+      guides: {
+        title: "Comment nos guides sont faits",
+        body: "Nos guides sur Skikda et Filfila s'appuient sur ce que nous savons de la résidence et sur des sources publiques. Une personne de la résidence relit chaque guide avant sa mise en ligne. Nous retirons ce qui ne se confirme pas.",
+        link: "Lire les guides"
+      },
+      corrections: {
+        title: "Une erreur dans un guide ?",
+        body: "Dites-le-nous par WhatsApp, Telegram ou téléphone. Nous vérifions et nous corrigeons le texte.",
+        link: "Nous contacter"
       }
     }
   },

@@ -40,6 +40,7 @@ If a guest needs the information and it cannot be confirmed, say so plainly: "to
 
 ### The residence (owner)
 
+- The residence has welcomed guests since 2025. Sid-Ali is one of its owners.
 - Seven apartments in the Jeanne d'Arc district of Filfila, wilaya of Skikda, 700 m from the sea. Sizes, floors, capacities and equipment are in `src/data/appData.ts`. Only name equipment that is listed there for that apartment.
 - The apartments are on floors 1 to 3. None is on the ground floor. There is no lift. The staircase has a handrail. The number of steps, the door widths and the bathroom layout are not known: tell guests to ask.
 - Only the F3 (3rd floor) has a private terrace. Its wall is of normal height. Never call it safe for children, and never write "compliant".

@@ -391,6 +391,9 @@ export const googleReviews: { rating: number; count: number | null; url: string 
 };
 
 // Site configuration
+/** The year the residence welcomed its first guests (owner). */
+export const OPENED_IN = 2025;
+
 export const siteConfig = {
   name: "Résidence Oasis",
   description: "Seven furnished apartments in Filfila, Skikda, 700 m from the beach.",

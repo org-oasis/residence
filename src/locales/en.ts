@@ -1,4 +1,4 @@
-import { PRICE_EUR_MIN } from "../data/appData";
+import { OPENED_IN, PRICE_EUR_MIN } from "../data/appData";
 import { landingEn } from "./landing.en";
 import { kitEn } from "./kit.en";
 import { beachesEn } from "./beaches.en";
@@ -35,6 +35,10 @@ export const en = {
     reglement: {
       title: "House Rules | Résidence Oasis Skikda",
       description: "House rules at Résidence Oasis: check-in times, smoking, pets, quiet hours, events, required documents and shared-space conduct."
+    },
+    about: {
+      title: "About us | Résidence Oasis Skikda",
+      description: `Who runs Résidence Oasis in Filfila, near Skikda: seven furnished apartments, open since ${OPENED_IN}, and how our local guides are checked.`
     },
     blog: {
       name: "Skikda travel blog: guides, beaches and tips",
@@ -77,7 +81,8 @@ export const en = {
     contact: "Contact",
     attractions: "Attractions",
     blog: "Blog",
-    reglement: "Rules"
+    reglement: "Rules",
+    about: "About us"
   },
   reglement: {
     title: "House Rules",
@@ -116,6 +121,38 @@ export const en = {
       neighbourhood: {
         title: "Respect for neighbours and common areas",
         body: "Corridors, stairs, parking and outdoor spaces are shared with mutual respect. No nuisance, no personal items left outside, and no commercial activity is tolerated in the common areas."
+      }
+    }
+  },
+  about: {
+    title: "About Résidence Oasis",
+    subtitle: `Seven furnished apartments in Filfila, open to guests since ${OPENED_IN}.`,
+    logoAlt: "Résidence Oasis logo",
+    host: {
+      name: "Sid-Ali",
+      role: "Co-owner of Résidence Oasis",
+      text: "To book or ask a question, you speak directly with an owner on WhatsApp, Telegram or by phone. They confirm the dates, give you the total price and agree the arrival time with you."
+    },
+    sections: {
+      residence: {
+        title: "The residence",
+        body: "Seven furnished apartments to rent by the night, on floors 1 to 3: a studio, five F2, one of them with a jacuzzi and sauna, and an F3 with a private terrace. There is no lift.",
+        link: "See the apartments"
+      },
+      place: {
+        title: "Where we are",
+        body: "In Filfila, 700 m from Larbi Ben M'hidi beach, formerly Jeanne d'Arc. Rusica Park is 600 m away and the centre of Skikda 20 km away. The last 200 to 300 metres of the road are not paved.",
+        link: "See the beaches"
+      },
+      guides: {
+        title: "How our guides are made",
+        body: "Our guides to Skikda and Filfila rely on what we know about the residence and on public sources. Someone from the residence reads each guide before it goes online. We remove anything that cannot be confirmed.",
+        link: "Read the guides"
+      },
+      corrections: {
+        title: "Found a mistake in a guide?",
+        body: "Tell us on WhatsApp, Telegram or by phone. We check it and correct the text.",
+        link: "Contact us"
       }
     }
   },

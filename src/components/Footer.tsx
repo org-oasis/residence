@@ -54,6 +54,7 @@ export default function Footer() {
                 { name: t.nav.gallery, path: loc("/gallery") },
                 { name: t.nav.blog, path: loc("/blog") },
                 { name: t.nav.reglement, path: loc("/reglement") },
+                { name: t.nav.about, path: loc("/a-propos") },
                 { name: t.nav.contact, path: loc("/contact") },
               ].map((link) => (
                 <li key={link.name}>

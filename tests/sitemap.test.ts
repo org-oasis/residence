@@ -25,7 +25,7 @@ describe("sitemap dates", () => {
   });
 
   test("other pages have no known date, and give none", () => {
-    for (const path of ["/fr", "/en/apartments", "/ar/attractions", "/fr/apartments/f2-jacuzzi-3", "/fr/legal/conditions"]) {
+    for (const path of ["/fr", "/en/apartments", "/ar/attractions", "/fr/apartments/f2-jacuzzi-3", "/fr/legal/conditions", "/fr/a-propos"]) {
       expect(routes.some((route) => route.path === path)).toBe(true);
       expect(lastmodOf(path)).toBeUndefined();
     }

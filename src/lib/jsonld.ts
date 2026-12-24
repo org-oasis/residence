@@ -4,6 +4,7 @@ import {
   allApartments,
   contactInfo,
   googleMapsUrl,
+  OPENED_IN,
   siteConfig,
 } from "@/data/appData";
 import {
@@ -192,6 +193,21 @@ export function buildBreadcrumbList(items: BreadcrumbItem[]): JsonLd {
         item.url.startsWith("http") ? item.url : `${SITE_URL}${item.url}`,
       ),
     })),
+  };
+}
+
+/** The page that says who runs the residence and since when. */
+export function aboutPageUrl(lang: Lang): string {
+  return `${SITE_URL}/${lang}/a-propos/`;
+}
+
+export function buildAboutPage(lang: Lang, name: string): JsonLd {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name,
+    url: aboutPageUrl(lang),
+    mainEntity: { ...BUSINESS_REFERENCE, foundingDate: String(OPENED_IN) },
   };
 }
 
