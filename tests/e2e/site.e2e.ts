@@ -116,19 +116,14 @@ test("the mobile menu stays closed after resizing through its desktop breakpoint
   await expect(menu).toBeHidden();
 });
 
-test("the header has no glass at the top of a page and gets it once scrolled", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
+test("the header is blurred glass at the top of a page as well as once scrolled", async ({ page }) => {
   await page.goto("/fr/contact/", { waitUntil: "networkidle" });
-  const header = page.getByRole("banner");
-  const glass = () => header.evaluate((bar) => getComputedStyle(bar, "::before").opacity);
-  await expect.poll(glass).toBe("0");
-  // The open menu needs its ground, even at the top.
-  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
-  await expect.poll(glass).toBe("1");
-  await page.getByRole("button", { name: "Fermer le menu" }).click();
-  await expect.poll(glass).toBe("0");
+  const glass = () =>
+    page.getByRole("banner").evaluate((bar) => {
+      const { backdropFilter, opacity } = getComputedStyle(bar, "::before");
+      return `${backdropFilter.includes("blur(")} ${opacity}`;
+    });
+  await expect.poll(glass).toBe("true 1");
   await page.evaluate(() => window.scrollTo(0, 120));
-  await expect.poll(glass).toBe("1");
-  await page.evaluate(() => window.scrollTo(0, 0));
-  await expect.poll(glass).toBe("0");
+  await expect.poll(glass).toBe("true 1");
 });

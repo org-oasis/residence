@@ -14,8 +14,8 @@
   [role="dialog"], .oasis-dialog-overlay { animation: none !important; }
 }
 
-/* The header's glass, once the page is scrolled: see-through white over a strong
-   blur, dark text and logo. Change the look with these three values:
+/* The header's glass: see-through white over a strong blur, dark text and logo.
+   Change the look with these three values:
    --nav-white: 0% is clear, 100% is solid white. Lower is harder to read on photos.
    --nav-blur: higher is softer.
    --nav-colour: strength of the colours that show through, 1 is natural. */
@@ -24,7 +24,7 @@
 .nav-panel { --nav-white: 75%; }
 /* Painted by a layer behind the bar, because a filter on the bar itself would
    keep the phone menu inside it from blurring the page. */
-.nav-bar::before, .nav-bar::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transition: opacity 300ms ease-out; }
+.nav-bar::before { content: ""; position: absolute; inset: 0; z-index: -1; }
 .nav-bar::before, .nav-panel { background: rgb(255 255 255 / var(--nav-white)); backdrop-filter: saturate(var(--nav-colour)) blur(var(--nav-blur)); }
 @supports not (backdrop-filter: blur(1px)) { .nav-bar::before, .nav-panel { background: rgb(255 255 255 / 0.95); } }
 /* The logo in the bar, in teal. Below 22rem there is only room for the emblem,
@@ -32,17 +32,6 @@
 .nav-logo { height: 2.75rem; aspect-ratio: 558 / 217; color: var(--color-palm); }
 @media (max-width: 22rem) { .nav-logo { aspect-ratio: 202 / 217; } }
 @media (min-width: 48rem) { .nav-logo { height: 3.25rem; margin-block: -0.25rem; } }
-/* At the top of a page there is no glass: the bar takes the photo or the colour
-   behind it, with light text and logo. A soft shade keeps them readable on a
-   bright sky. Without scripts nothing tells the bar to change, so it stays glass. */
-.nav-bar::after { bottom: -60%; opacity: 0; background: linear-gradient(to bottom, rgb(10 29 32 / 0.65), rgb(10 29 32 / 0.6) 52%, transparent); }
-.nav-bar :is(a, button, .nav-logo) { transition: color 300ms ease-out, background-color 150ms ease-out; }
-@media (scripting: enabled) {
-  .nav-bar[data-top] { --primary: 49 100% 96%; color: var(--color-shell); }
-  .nav-bar[data-top]::before { opacity: 0; }
-  .nav-bar[data-top]::after { opacity: 1; }
-  .nav-bar[data-top] .nav-logo { color: var(--color-shell); }
-}
 
 /* Native links remain available before hydration and have stable tap targets. */
 .language-links { display: flex; gap: 0.125rem; align-items: center; }

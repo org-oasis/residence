@@ -103,6 +103,8 @@
   background:
     linear-gradient(180deg, transparent 63%, rgb(10 29 32 / 0.91)),
     linear-gradient(var(--hero-shade-direction), rgb(10 29 32 / 0.82) 4%, rgb(10 29 32 / var(--hero-shade-mid)) 42%, transparent 92%);
+  /* Thin under the header's glass, whose logo and links are dark. */
+  mask-image: linear-gradient(to bottom, rgb(0 0 0 / 0.25) 3rem, #000 8rem);
 }
 [dir="rtl"] .hero__scrim { --hero-shade-direction: 270deg; }
 @media (40rem < width < 64rem) {
