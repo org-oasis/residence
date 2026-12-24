@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Link, useLocation } from "react-router";
 import { Menu, X } from "@/components/icons";
 import { cn } from "@/lib/utils";
@@ -17,11 +17,22 @@ const menuAriaLabels = {
 /** Scroll distance (px) under which the bar never hides, and the jitter it ignores. */
 const HIDE_AFTER = 160;
 const SCROLL_JITTER = 8;
+/** Scroll distance (px) that still counts as the top of the page. */
+const TOP = 10;
+
+function subscribeScroll(onChange: () => void): () => void {
+  window.addEventListener("scroll", onChange, { passive: true });
+  return () => window.removeEventListener("scroll", onChange);
+}
+const isAtTop = () => window.scrollY < TOP;
+const isAtTopOnServer = () => true;
 
 /**
- * Site header: light frosted glass on every page (.nav-bar), so the page shows
- * through blurred and the logo is always the dark one. It slides away while
- * reading down and comes back on the way up or on keyboard focus.
+ * Site header. At the top of a page it has no ground of its own: light links and
+ * logo on the page's photo or colour (`data-top`), so every page must open on a
+ * dark ground. Once scrolled it is see-through white glass with dark links
+ * (.nav-bar). It slides away while reading down and comes back on the way up or
+ * on keyboard focus.
  */
 export default function Navbar() {
   const { t, language } = useLanguage();
@@ -35,6 +46,7 @@ export default function Navbar() {
   }
   const menuButton = useRef<HTMLButtonElement>(null);
   const [hidden, setHidden] = useState(false);
+  const atTop = useSyncExternalStore(subscribeScroll, isAtTop, isAtTopOnServer);
 
   useEffect(() => {
     // Match the md breakpoint used by the desktop and mobile menu styles.
@@ -82,6 +94,7 @@ export default function Navbar() {
       "nav-bar fixed inset-x-0 top-0 z-50 py-2 text-foreground transition-[translate] duration-300 ease-out md:py-3",
       hidden && !mobileMenuOpen ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0",
     )}
+    data-top={atTop && !mobileMenuOpen ? "" : undefined}
     dir={language === "ar" ? "rtl" : "ltr"}>
       {/* No flex-row-reverse here: the header already carries dir="rtl", so the
           flex axis is flipped by the document direction. Reversing on top of it
@@ -113,7 +126,7 @@ export default function Navbar() {
               variant="ghost"
               size="icon"
               onClick={() => setMobileMenuOpen((open) => !open)}
-              className="size-11 rounded-full"
+              className="size-11 rounded-full hover:bg-current/10 hover:text-current"
               aria-label={mobileMenuOpen ? menuAriaLabels[language].close : menuAriaLabels[language].open}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-navigation"
@@ -126,7 +139,7 @@ export default function Navbar() {
         {/* Phone menu: in the same landmark as the bar, and scrolling on its
             own when a short (landscape) screen cannot hold every link. */}
         <div id="mobile-navigation" hidden={!mobileMenuOpen}
-          className="absolute inset-x-0 top-full z-40 max-h-[calc(100svh-4.5rem)] overflow-y-auto overscroll-contain border-t border-border bg-card text-card-foreground shadow-lg md:hidden">
+          className="nav-panel absolute inset-x-0 top-full z-40 max-h-[calc(100svh-4.5rem)] overflow-y-auto overscroll-contain border-t border-foreground/10 md:hidden">
           <ul className="container space-y-2 py-4">
             {navLinks.map(link => (
               <li key={link.name}>

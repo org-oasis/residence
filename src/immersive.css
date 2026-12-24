@@ -824,7 +824,7 @@ main > :is(.ticker:not(:last-child), :has(+ .ticker)) { --shore-below: var(--sho
 }
 .pdp-hero__bg { position: absolute; inset: -2rem; z-index: 0; width: calc(100% + 4rem); height: calc(100% + 4rem); object-fit: cover; filter: blur(22px) saturate(1.15); }
 .pdp-hero__scrim { position: absolute; inset: 0; z-index: 0; background:
-  linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 70%, transparent) 0%, transparent 9rem),
+  linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 70%, transparent) 0%, transparent 11rem),
   linear-gradient(var(--pdp-shade, 90deg), color-mix(in oklab, var(--color-palm) 92%, black) 0%, color-mix(in oklab, var(--color-palm) 78%, transparent) 45%, color-mix(in oklab, var(--color-palm) 55%, transparent) 100%); }
 [dir="rtl"] .pdp-hero__scrim { --pdp-shade: 270deg; }
 @media (max-width: 64rem) { .pdp-hero__scrim { --pdp-shade: 0deg; } [dir="rtl"] .pdp-hero__scrim { --pdp-shade: 0deg; } }
