@@ -40,3 +40,16 @@ describe("fonts", () => {
     expect([...letters].filter((letter) => !isCovered(letter))).toEqual([]);
   });
 });
+
+describe("the logo in the bar", () => {
+  test("is a vector without a ground, whose palm and name take the colour around it", () => {
+    const logo = read("public/assets/logo.svg");
+    const component = read("src/components/Logo.tsx");
+    expect(logo).toContain('viewBox="0 0 558 217"');
+    expect(component).toContain('"0 0 558 217"');
+    expect(component).toContain("/assets/logo.svg#logo");
+    expect(logo).toContain('id="logo"');
+    expect(logo).toContain('fill="currentColor"');
+    expect(logo).not.toContain("<rect");
+  });
+});

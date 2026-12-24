@@ -48,7 +48,7 @@ export default function Reglement() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
-      <Navbar overlay />
+      <Navbar />
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero image={HERO_PHOTO} title={t.reglement.title} lead={t.reglement.subtitle} />
 

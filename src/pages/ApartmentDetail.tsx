@@ -159,7 +159,7 @@ export default function ApartmentDetail() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
-      <Navbar overlay />
+      <Navbar />
 
       <main id="main-content" tabIndex={-1} className="flex-1">
         {/* ---------- Buy panel beside the photographs ----------

@@ -53,7 +53,7 @@ export default function Index() {
   const { t } = useLanguage();
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
-      <Navbar overlay />
+      <Navbar />
       <main id="main-content" tabIndex={-1} className="home flex-1">
         <HomeHero />
         <Ticker />

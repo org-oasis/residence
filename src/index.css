@@ -14,6 +14,16 @@
   [role="dialog"], .oasis-dialog-overlay { animation: none !important; }
 }
 
+/* The header's glass: whatever passes under it shows through blurred, and light
+   enough for the dark logo and links. Without blur it is nearly solid. */
+.nav-bar { background: hsl(var(--background) / 0.6); backdrop-filter: blur(18px) saturate(1.6); border-bottom: 1px solid hsl(var(--background) / 0.4); }
+@supports not (backdrop-filter: blur(1px)) { .nav-bar { background: hsl(var(--background) / 0.95); } }
+/* The logo in the bar, in teal. Below 22rem there is only room for the emblem,
+   the first 202 of its 558 units. */
+.nav-logo { height: 2.75rem; aspect-ratio: 558 / 217; color: var(--color-palm); }
+@media (max-width: 22rem) { .nav-logo { aspect-ratio: 202 / 217; } }
+@media (min-width: 48rem) { .nav-logo { height: 3.25rem; margin-block: -0.25rem; } }
+
 /* Native links remain available before hydration and have stable tap targets. */
 .language-links { display: flex; gap: 0.125rem; align-items: center; }
 .language-links a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.25rem; border-radius: 0.5rem; font-size: 0.8125rem; font-weight: 500; text-underline-offset: 0.35em; }

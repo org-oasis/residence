@@ -1,23 +1,12 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router";
 import { Menu, X } from "@/components/icons";
 import { cn } from "@/lib/utils";
 import LanguageSelector from "./LanguageSelector";
+import Logo from "./Logo";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
-
-/** Scroll subscription wired into useSyncExternalStore. Module-scope so identity is stable across renders. */
-function subscribeScroll(onChange: () => void): () => void {
-  window.addEventListener("scroll", onChange, { passive: true });
-  return () => window.removeEventListener("scroll", onChange);
-}
-function getScrollSnapshot(): boolean {
-  return window.scrollY > 20;
-}
-function getServerSnapshot(): boolean {
-  return false;
-}
 
 const menuAriaLabels = {
   fr: { open: "Ouvrir le menu", close: "Fermer le menu" },
@@ -30,12 +19,11 @@ const HIDE_AFTER = 160;
 const SCROLL_JITTER = 8;
 
 /**
- * Site header. `overlay` is for a page that opens on a full-bleed photograph
- * (the home page): the bar starts transparent with light text over the photo,
- * then turns solid once the page scrolls. On every page the bar slides away
- * while reading down and comes back on the way up or on keyboard focus.
+ * Site header: light frosted glass on every page (.nav-bar), so the page shows
+ * through blurred and the logo is always the dark one. It slides away while
+ * reading down and comes back on the way up or on keyboard focus.
  */
-export default function Navbar({ overlay = false }: { overlay?: boolean }) {
+export default function Navbar() {
   const { t, language } = useLanguage();
   const loc = useLocalizedHref();
   const { key: locationKey } = useLocation();
@@ -46,12 +34,7 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
     setMobileMenuOpen(false);
   }
   const menuButton = useRef<HTMLButtonElement>(null);
-  // React's official pattern for subscribing to a browser API (window scroll position).
-  // Handles SSR, hydration, and scroll restoration timing without any setTimeout/RAF hack.
-  // https://react.dev/reference/react/useSyncExternalStore#subscribing-to-a-browser-api
-  const scrolled = useSyncExternalStore(subscribeScroll, getScrollSnapshot, getServerSnapshot);
   const [hidden, setHidden] = useState(false);
-  const onPhoto = overlay && !scrolled && !mobileMenuOpen;
 
   useEffect(() => {
     // Match the md breakpoint used by the desktop and mobile menu styles.
@@ -96,12 +79,9 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
 
   return <header
     className={cn(
-      "fixed inset-x-0 top-0 z-50 py-3 transition-[background-color,box-shadow,translate,color] duration-300 ease-out md:py-4",
-      scrolled || mobileMenuOpen ? "bg-background/85 backdrop-blur-lg shadow-sm" : "bg-transparent",
-      onPhoto ? "text-shell" : "text-foreground",
+      "nav-bar fixed inset-x-0 top-0 z-50 py-2 text-foreground transition-[translate] duration-300 ease-out md:py-3",
       hidden && !mobileMenuOpen ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0",
     )}
-    data-on-photo={onPhoto ? "" : undefined}
     dir={language === "ar" ? "rtl" : "ltr"}>
       {/* No flex-row-reverse here: the header already carries dir="rtl", so the
           flex axis is flipped by the document direction. Reversing on top of it
@@ -110,13 +90,7 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
         {/* Zone de début (gauche en LTR, droite en RTL) : logo, équilibre la zone de fin via flex-1 */}
         <div className="flex items-center flex-1">
           <Link viewTransition to={loc("/")} className="flex items-center">
-            <img
-              src="/assets/logo.avif"
-              alt="Résidence Oasis"
-              width={40}
-              height={40}
-              className="h-10 w-10 rounded-full"
-            />
+            <Logo className="nav-logo" />
           </Link>
         </div>
 
@@ -124,10 +98,7 @@ export default function Navbar({ overlay = false }: { overlay?: boolean }) {
         {/* gap-* is direction-agnostic, unlike space-x-* which needs space-x-reverse in RTL */}
         <ul className="hidden md:flex items-center justify-center gap-8">
           {navLinks.map(link => <li key={link.name} className="relative">
-              <Link viewTransition to={link.path} className={cn(
-                "font-medium transition-colors after:absolute after:-bottom-1 after:inset-x-0 after:h-0.5 after:origin-[var(--underline-from)] after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100 [--underline-from:left] rtl:[--underline-from:right]",
-                onPhoto ? "hover:text-sun after:bg-sun" : "hover:text-primary after:bg-primary",
-              )}>
+              <Link viewTransition to={link.path} className="font-medium transition-colors hover:text-primary after:absolute after:-bottom-1 after:inset-x-0 after:h-0.5 after:origin-[var(--underline-from)] after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100 [--underline-from:left] rtl:[--underline-from:right] after:bg-primary">
                 {link.name}
               </Link>
             </li>)}

@@ -101,7 +101,7 @@
   --hero-shade-direction: 90deg;
   --hero-shade-mid: 0.60;
   background:
-    linear-gradient(180deg, rgb(10 29 32 / 0.65), transparent 25%, transparent 63%, rgb(10 29 32 / 0.91)),
+    linear-gradient(180deg, transparent 63%, rgb(10 29 32 / 0.91)),
     linear-gradient(var(--hero-shade-direction), rgb(10 29 32 / 0.82) 4%, rgb(10 29 32 / var(--hero-shade-mid)) 42%, transparent 92%);
 }
 [dir="rtl"] .hero__scrim { --hero-shade-direction: 270deg; }
@@ -144,7 +144,7 @@ a.fact:focus-visible { outline: 2px solid var(--color-sun); outline-offset: 4px;
   .hero__img { object-position: 54% center; }
   .hero__scrim {
     background: linear-gradient(180deg,
-      rgb(10 29 32 / 0.63), rgb(10 29 32 / 0.12) 28%,
+      rgb(10 29 32 / 0.12) 28%,
       rgb(10 29 32 / 0.75) 53%, rgb(10 29 32 / 0.95) 100%);
   }
   .hero__content { padding-block-start: 7rem; }

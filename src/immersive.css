@@ -495,22 +495,12 @@
 .faq details[open] .faq__icon { transform: rotate(45deg); }
 .faq details > p { padding: 0 1.4rem 1.25rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
 
-/* ---------- Header over a photograph ---------- */
-/* The bar's own shade, so its shell-coloured links read on any photograph,
-   bright sky included. It also gives contrast checkers a ground to stop at:
-   they measure a fixed bar against the middle of the document otherwise. */
-header[data-on-photo] {
-  background-image: linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 55%, transparent), transparent);
-}
-
 /* ---------- Inner page hero ---------- */
 
 .phero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: min(78svh, 46rem); padding-top: 7rem; padding-bottom: clamp(4.5rem, 9vw, 7rem); color: var(--color-shell); overflow: clip; }
 .phero__img { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
-/* Two shades: the deep one under the words, a lighter one under the bar, so the
-   shell-coloured navigation reads on a bright ceiling or sky. */
+/* The deep shade under the words. */
 .phero__scrim { position: absolute; inset: 0; z-index: 0; background:
-  linear-gradient(to bottom, color-mix(in oklab, var(--color-palm) 62%, transparent) 0%, transparent 9rem),
   linear-gradient(to top, color-mix(in oklab, var(--color-palm) 88%, black) 0%, color-mix(in oklab, var(--color-palm) 55%, transparent) 45%, rgb(0 0 0 / 0.15) 100%); }
 .phero--plain { min-height: auto; padding-top: 9rem; padding-bottom: clamp(3.5rem, 7vw, 5rem); background: var(--color-palm); }
 .phero__body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.1rem; max-width: 46rem; }

@@ -87,7 +87,7 @@ export default function BlogArticle() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
       <span className="read-progress" aria-hidden="true" />
-      <Navbar overlay={Boolean(article.heroImage)} />
+      <Navbar />
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           image={article.heroImage || undefined}

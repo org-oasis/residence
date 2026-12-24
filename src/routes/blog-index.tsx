@@ -79,7 +79,7 @@ export default function BlogIndex() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip">
-      <Navbar overlay />
+      <Navbar />
       <main id="main-content" tabIndex={-1} className="flex-1">
         <PageHero
           title={page === 1 ? t.blog.title : `${t.blog.title} — ${pageLabel}`}
