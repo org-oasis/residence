@@ -437,7 +437,7 @@ export const ar = {
     mentionsLegales: {
       title: "البيانات القانونية",
       subtitle: "معلومات عن ناشر الموقع وخدمة الاستضافة.",
-      lastUpdated: "10 ماي 2026",
+      lastUpdated: "24 ديسمبر 2026",
       sections: [
         {
           heading: "ناشر الموقع",
@@ -445,7 +445,7 @@ export const ar = {
         },
         {
           heading: "الاستضافة",
-          body: "موقع residence-oasis.com مستضاف على GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA)، مع وكيل CDN مقدم من Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA)."
+          body: "موقع residence-oasis.com مستضاف على GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA)، مع خدمة DNS وإحصاءات الزيارات المقدمة من Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA)."
         },
         {
           heading: "الملكية الفكرية",

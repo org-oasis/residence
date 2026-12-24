@@ -52,11 +52,17 @@ const AI_BOTS = [
   "Amazonbot",
 ];
 
-// One group for all of them: a crawler reads only the group that names it, so
-// the content policy has to stand in the same one.
-const robots = `${["*", ...AI_BOTS].map((ua) => `User-agent: ${ua}`).join("\n")}
-Content-Signal: ${CONTENT_SIGNAL}
-Allow: /
+// Search engines that would list the Markdown copies next to the pages they
+// repeat. GitHub Pages cannot send them a noindex header.
+const SEARCH_BOTS = ["Googlebot", "Bingbot"];
+
+// A crawler reads only the group that names it, so the content policy has to
+// stand in each one.
+const group = (agents, rules) => [...agents.map((ua) => `User-agent: ${ua}`), `Content-Signal: ${CONTENT_SIGNAL}`, ...rules].join("\n");
+
+const robots = `${group(["*", ...AI_BOTS], ["Allow: /"])}
+
+${group(SEARCH_BOTS, ["Allow: /", "Disallow: /*.md$"])}
 
 Sitemap: ${HOSTNAME}/sitemap.xml
 `;

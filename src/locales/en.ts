@@ -437,7 +437,7 @@ export const en = {
     mentionsLegales: {
       title: "Legal Notice",
       subtitle: "Information about the site's publisher and host.",
-      lastUpdated: "May 10, 2026",
+      lastUpdated: "December 24, 2026",
       sections: [
         {
           heading: "Publisher",
@@ -445,7 +445,7 @@ export const en = {
         },
         {
           heading: "Hosting",
-          body: "The residence-oasis.com site is hosted by GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA), with CDN proxy provided by Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA)."
+          body: "The residence-oasis.com site is hosted by GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA), with DNS and visit statistics provided by Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA)."
         },
         {
           heading: "Intellectual Property",

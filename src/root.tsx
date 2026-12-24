@@ -12,6 +12,7 @@ import {
 import RouteFailurePage, { routeFailureMeta } from "@/components/RouteFailurePage";
 import { dictFor, dirFor, isLang, DEFAULT_LANG, type Lang } from "@/lib/i18n";
 import { FIRST_LOAD_SCRIPT } from "@/lib/loading-screen";
+import { ANALYTICS_CONFIG, ANALYTICS_SCRIPT } from "@/lib/web-analytics";
 import "./index.css";
 
 /** Fonts the first screen paints with, by script, in the order they are needed. */
@@ -51,6 +52,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
           name="viewport"
           content="width=device-width, initial-scale=1.0"
         />
+        {/* GitHub Pages sends no security header: this is the part a page can set itself. */}
+        <meta httpEquiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'" />
         {routeLanguage && <script dangerouslySetInnerHTML={{ __html: FIRST_LOAD_SCRIPT }} />}
         <meta name="author" content="Résidence Oasis" />
         <meta name="theme-color" content="#125665" />
@@ -76,6 +79,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </>
         ) : <Meta />}
         <Links />
+        {import.meta.env.PROD && <script type="module" src={ANALYTICS_SCRIPT} data-cf-beacon={ANALYTICS_CONFIG} />}
       </head>
       <body>
         {/* Parked off-screen rather than hidden so screen readers still announce it;

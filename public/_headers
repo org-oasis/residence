@@ -1,14 +1,11 @@
-# Reference copy of the response headers used in production.
-#
-# GitHub Pages (the host) ignores this file. The headers are added by Cloudflare,
-# in the rules "Security headers" and "Hashed JS and CSS: browser cache 1 year".
-# Changing this file changes nothing online: change the rule too, and keep both
-# in step. Netlify and Cloudflare Pages would read this file directly.
+# The response headers the site would send from a host that reads this file, such
+# as Netlify or Cloudflare Pages. GitHub Pages ignores it, so today these headers
+# are not sent (README, "Cloudflare").
 #
 # The Content-Security-Policy has no script-src or default-src on purpose. Every
 # prerendered page starts React from inline scripts, so `script-src 'self'` stops
-# the whole site from running. Cloudflare also injects its Web Analytics script
-# from static.cloudflareinsights.com. Test any stricter policy in a browser first.
+# the whole site from running, and the visit statistics load a script from
+# static.cloudflareinsights.com. Test any stricter policy in a browser first.
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN

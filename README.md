@@ -67,6 +67,8 @@ After deployment, verify the production homepage, an apartment's availability, a
 
 The build publishes a Markdown copy of every page at its address with `.md` at the end, `llms.txt`, `llms-full.txt` (the text of every French page except the articles) and `agents.json` (apartments, prices and the list of pages). `robots.txt` states what AI services may do with the content; change it in `src/lib/content-signal.ts`.
 
+**Offline since 24 December 2026:** the Worker needs Cloudflare's proxy, which is off (see [Cloudflare](#cloudflare)). The rest of this section says how it worked.
+
 The [Cloudflare Worker](infra/worker/index.js) adds what GitHub Pages cannot serve: pages as Markdown for `Accept: text/markdown`, the catalogs under `/.well-known/`, a search, an MCP server at `/mcp` and an A2A agent at `/a2a`. Both answer from `agents.json`, so a new price needs no new deployment of the Worker. They only read public data, estimate prices and send the guest to WhatsApp, Telegram or the phone.
 
 An agent can sign up without a name to have its A2A tasks saved, as `/auth.md` explains ([anonymous flow of auth.md](https://workos.com/auth-md)). The code is in [signup.js](infra/worker/signup.js) and [a2a-tasks.js](infra/worker/a2a-tasks.js). Sign-ups and tasks are in a Cloudflare D1 database in the European Union and are deleted after at most 30 days. Visitors never see any of this, and a sign-up gives no access to the site or to bookings. The privacy policy describes what is stored: change both together.
@@ -100,13 +102,18 @@ To take it offline, run `bunx wrangler delete --config infra/wrangler.toml`. The
 
 ### Cloudflare
 
-GitHub Pages does not apply `public/_headers`. Cloudflare adds the headers and caches the files, so change these settings in its dashboard and then check the real response:
+Cloudflare holds the DNS records and the visit statistics. Its proxy is off since 24 December 2026: the domain points straight to GitHub Pages. On the Free plan the proxy gave some visitors addresses (`188.114.96.5`, `.96.7`, `.97.5`, `.97.7`) that networks in Algeria, Spain and Turkey do not reach, so the site timed out for them now and then.
 
-- **Transform Rules:** security headers on the main domain, and a one-year browser cache for JS and CSS in `/assets/`. `public/_headers` is the reference copy.
-- **Cache Rules:** Cloudflare keeps images in `/assets/` for 1 day and JS and CSS for 30 days. A photo replaced under the same name can take about a day to appear; purge the Cloudflare cache to speed it up.
-- **Redirect Rules:** `/` goes to `/fr/`, `/en/` or `/ar/` with a 302, by the language of the browser. `www` goes to the main domain with a 301. Its DNS record is a placeholder (`192.0.2.1`) and must stay proxied.
-- **SSL/TLS:** the mode must stay on **Full**. **Full (strict)** takes the site offline, because the GitHub Pages certificate does not cover the domain. HTTPS is forced, the minimum version is TLS 1.2, and HSTS lasts 30 days without subdomains.
-- **Web Analytics:** enabled, and named in the privacy policy. Update the policy if you turn it off.
+| Name | Type | Content | Proxy |
+| --- | --- | --- | --- |
+| `residence-oasis.com` | A | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` | off |
+| `residence-oasis.com` | AAAA | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` | off |
+| `www` | CNAME | `org-oasis.github.io` | off |
+
+- **Keep the proxy off.** GitHub renews the HTTPS certificate itself, and only when the domain points to it. Browsers that visited before remember HTTPS for 6 months, so without a valid certificate they show an error that nobody can skip.
+- **Rules:** the redirect, header and cache rules of the zone and the routes of the Worker do nothing while the proxy is off. `/` picks the language in the browser ([root-redirect.tsx](src/routes/root-redirect.tsx)), and GitHub sends `www` to the main domain.
+- **Headers:** GitHub Pages sends none of `public/_headers`. The part a page can set itself is in [root.tsx](src/root.tsx). `robots.txt` keeps the Markdown copies out of Google and Bing.
+- **Web Analytics:** the pages carry the script ([web-analytics.ts](src/lib/web-analytics.ts)), and the privacy policy names it. Update the policy if you remove it.
 
 ## License
 

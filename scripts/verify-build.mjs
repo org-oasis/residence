@@ -3,6 +3,7 @@ import { accessSync, readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { LOCALES } from "../src/lib/locales.ts";
 import { SITE_URL } from "../src/lib/site-url.ts";
+import { ANALYTICS_SCRIPT } from "../src/lib/web-analytics.ts";
 
 const build = resolve(process.argv[2] ?? join(import.meta.dirname, "../build/client"));
 
@@ -116,6 +117,7 @@ for (const path of ["/", ...paths]) {
   if (/^\/(fr|en|ar)\/blog\//.test(path) && !files.has(`${path.slice(1)}_.data`)) {
     fail(path, "missing React Router data file for client navigation");
   }
+  if (!page.links.includes(ANALYTICS_SCRIPT)) fail(path, "missing the visit statistics script");
   verifyReferences(page, path);
 }
 
@@ -125,7 +127,9 @@ for (const entry of files) {
   }
 }
 
-accessSync(join(build, "robots.txt"));
+if (!/^User-agent: Googlebot$[^]*^Disallow: \/\*\.md\$$/m.test(readFileSync(join(build, "robots.txt"), "utf8"))) {
+  fail("robots.txt", "search engines may list the Markdown copies");
+}
 accessSync(join(build, "llms.txt"));
 accessSync(join(build, "llms-full.txt"));
 const agentPages = new Set(JSON.parse(readFileSync(join(build, "agents.json"), "utf8")).pages.map(({ path }) => path));
