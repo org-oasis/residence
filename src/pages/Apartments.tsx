@@ -19,7 +19,7 @@ import { APARTMENTS_CARD, buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
 import "@/catalog.css";
 
-const HERO_PHOTO = "/assets/7-F3/04.avif";
+const HERO_PHOTO = "/assets/1-STUDIO/01.avif";
 const TYPES = ["all", "Studio", "F2", "F3"] as const;
 
 export const meta: MetaFunction = ({ params }) => {

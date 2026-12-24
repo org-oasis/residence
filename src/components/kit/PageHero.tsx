@@ -22,6 +22,9 @@ interface PageHeroProps {
   id?: string;
 }
 
+/** An apartment photo carries the logo in its top corner: shown from its foot, the crop leaves that corner out. */
+const isApartmentPhoto = (src: string): boolean => /^\/assets\/\d-/.test(src);
+
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
 /**
@@ -37,7 +40,7 @@ export default function PageHero({ title, lead, image, imageAlt = "", compact = 
       {image && (
         <>
           <ResponsiveImage
-            className="phero__img enter-settle"
+            className={isApartmentPhoto(image) ? "phero__img phero__img--foot enter-settle" : "phero__img enter-settle"}
             src={image}
             sizes="100vw"
             alt={imageAlt}

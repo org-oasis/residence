@@ -11,8 +11,8 @@ keywords:
   - couple weekend skikda
   - f2 jacuzzi couple
   - wedding anniversary idea algeria
-heroImage: "/assets/3-F2/03.avif"
-heroAlt: "Jacuzzi lit in blue in the F2 no. 3 at Résidence Oasis in Filfila"
+heroImage: "/assets/3-F2/01.avif"
+heroAlt: "Private jacuzzi of the F2 no. 3 at Résidence Oasis in Filfila, near Skikda"
 faq:
   - q: "Can you celebrate a wedding anniversary at Résidence Oasis?"
     a: "A reception with guests is possible only with the owner's prior agreement, requested before booking. For two, it is an ordinary couple's stay, with no special agreement. If the answer is no, the reception is held in a function room or a restaurant."

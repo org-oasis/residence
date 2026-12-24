@@ -50,7 +50,7 @@ const articlePhotos = [...new Set(BLOG_ARTICLES.map(({ heroImage }) => heroImage
 
 await Promise.all([
   writeCard("/assets/COMMON/05.avif", HOME_CARD, [logo]),
-  writeCard("/assets/3-F2/06.avif", APARTMENTS_CARD, [logo]),
+  writeCard("/assets/1-STUDIO/01.avif", APARTMENTS_CARD, [logo]),
   ...allApartments.map(({ image, slug }) => writeCard(image, apartmentShareImage(slug))),
   ...articlePhotos.map((photo) => writeCard(photo, photoShareImage(photo))),
 ]);

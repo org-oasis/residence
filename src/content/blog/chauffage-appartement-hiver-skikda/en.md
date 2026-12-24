@@ -11,8 +11,8 @@ keywords:
   - winter rental filfila
   - winter stay skikda
   - skikda winter temperature
-heroImage: "/assets/2-F2/02.avif"
-heroAlt: "Living room of F2 no. 2 with reversible air conditioning, at Résidence Oasis in Filfila"
+heroImage: "/assets/2-F2/01.avif"
+heroAlt: "Living room with fitted kitchen in an F2 at Résidence Oasis in Filfila"
 faq:
   - q: "Are the apartments at Résidence Oasis heated in winter?"
     a: "Yes. All seven apartments have reversible air conditioning that blows warm air. There is no central heating. To find out which rooms have a unit, ask before booking."

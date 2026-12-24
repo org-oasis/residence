@@ -10,8 +10,8 @@ describe("apartment image delivery", () => {
   test("srcset describes the jacuzzi photo's actual renditions", async () => {
     const source = "/assets/3-F2/01.avif";
     const html = renderToStaticMarkup(<ResponsiveImage src={source} alt="Jacuzzi" sizes="90vw" />);
-    expect(html).toContain('width="520"');
-    expect(html).toContain('height="693"');
+    expect(html).toContain('width="1440"');
+    expect(html).toContain('height="1920"');
     const set = html.match(/srcSet="([^"]+)"/)?.[1];
     expect(set).toBeDefined();
     const originalBytes = (await stat(`public${source}`)).size;

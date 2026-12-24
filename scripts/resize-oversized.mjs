@@ -9,7 +9,6 @@ const PUB = resolve(ROOT, "public");
 const JOBS = [
   { src: "assets/COMMON/01-background.avif", width: 280 },
   { src: "assets/COMMON/02-background.avif", width: 400 },
-  { src: "assets/3-F2/01.avif", width: 520 },
   { src: "assets/logo.avif", width: 128 },
 ];
 

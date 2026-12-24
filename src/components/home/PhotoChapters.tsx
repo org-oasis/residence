@@ -8,7 +8,7 @@ const CHAPTER_PHOTOS = [
   "/assets/COMMON/05.avif",
   "/assets/COMMON/03.avif",
   "/assets/COMMON/02.avif",
-  "/assets/2-F2/02.avif",
+  "/assets/2-F2/01.avif",
 ] as const;
 
 function ChapterPhoto({ src, alt, unavailable, reuseHeroSource }: {

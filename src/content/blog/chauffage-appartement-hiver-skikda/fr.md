@@ -11,8 +11,8 @@ keywords:
   - location hiver filfila
   - séjour hiver skikda
   - température skikda hiver
-heroImage: "/assets/2-F2/02.avif"
-heroAlt: "Séjour du F2 n° 2 avec climatisation réversible, à la Résidence Oasis de Filfila"
+heroImage: "/assets/2-F2/01.avif"
+heroAlt: "Séjour avec cuisine équipée d'un F2 de la Résidence Oasis à Filfila"
 faq:
   - q: "Les appartements de la Résidence Oasis sont-ils chauffés en hiver ?"
     a: "Oui. Les sept appartements ont une climatisation réversible qui souffle de l'air chaud. Il n'y a pas de chauffage central. Pour savoir quelles pièces ont une unité, il faut le demander avant de réserver."

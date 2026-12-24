@@ -11,8 +11,8 @@ keywords:
   - week-end en couple skikda
   - f2 jacuzzi couple
   - idée anniversaire de mariage algérie
-heroImage: "/assets/3-F2/03.avif"
-heroAlt: "Jacuzzi éclairé en bleu dans le F2 n° 3 de la Résidence Oasis à Filfila"
+heroImage: "/assets/3-F2/01.avif"
+heroAlt: "Jacuzzi privatif du F2 n° 3 de la Résidence Oasis à Filfila, près de Skikda"
 faq:
   - q: "Peut-on fêter un anniversaire de mariage à la Résidence Oasis ?"
     a: "Une réception avec des invités n'est possible qu'avec l'accord préalable du propriétaire, à demander avant de réserver. À deux, c'est un séjour de couple ordinaire, sans accord particulier. En cas de refus, la réception se tient dans une salle ou un restaurant."

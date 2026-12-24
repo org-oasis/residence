@@ -499,6 +499,7 @@
 
 .phero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: min(78svh, 46rem); padding-top: 7rem; padding-bottom: clamp(4.5rem, 9vw, 7rem); color: var(--color-shell); overflow: clip; }
 .phero__img { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
+.phero__img--foot { object-position: center bottom; }
 /* The deep shade under the words. */
 .phero__scrim { position: absolute; inset: 0; z-index: 0; background:
   linear-gradient(to top, color-mix(in oklab, var(--color-palm) 88%, black) 0%, color-mix(in oklab, var(--color-palm) 55%, transparent) 45%, rgb(0 0 0 / 0.15) 100%); }

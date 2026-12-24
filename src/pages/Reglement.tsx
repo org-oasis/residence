@@ -11,7 +11,7 @@ import { buildMeta } from "@/lib/seo";
 import { buildBreadcrumbList } from "@/lib/jsonld";
 
 /** Hero photograph: A bright living room of the residence: the rules keep it that way. */
-const HERO_PHOTO = "/assets/2-F2/01.avif";
+const HERO_PHOTO = "/assets/5-F2/06.avif";
 
 const DECOS: readonly BadgeDeco[] = ["rings", "dots", "rays"];
 

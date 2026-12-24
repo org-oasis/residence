@@ -11,7 +11,7 @@ keywords:
   - huile olive skikda
   - filfila produits locaux
   - terroir algerien skikda
-heroImage: "/assets/2-F2/02.avif"
+heroImage: "/assets/2-F2/01.avif"
 heroAlt: "Séjour et cuisine équipée d'un F2 de la Résidence Oasis à Filfila, près de Skikda"
 faq:
   - q: "Où trouver du miel local près de Skikda ?"

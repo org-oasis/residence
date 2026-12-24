@@ -37,7 +37,7 @@ export const allApartments: ApartmentProps[] = [
       "/assets/1-STUDIO/01.avif",
       "/assets/1-STUDIO/02.avif",
       "/assets/1-STUDIO/03.avif",
-      "/assets/1-STUDIO/04.avif"
+      "/assets/1-STUDIO/04.avif",
     ],
     floor: 1,
     type: "Studio",
@@ -61,7 +61,10 @@ export const allApartments: ApartmentProps[] = [
       "/assets/2-F2/01.avif",
       "/assets/2-F2/02.avif",
       "/assets/2-F2/03.avif",
-      "/assets/2-F2/04.avif"
+      "/assets/2-F2/04.avif",
+      "/assets/2-F2/05.avif",
+      "/assets/2-F2/06.avif",
+      "/assets/2-F2/07.avif",
     ],
     floor: 1,
     type: "F2",
@@ -85,9 +88,13 @@ export const allApartments: ApartmentProps[] = [
       "/assets/3-F2/01.avif",
       "/assets/3-F2/02.avif",
       "/assets/3-F2/03.avif",
-      "/assets/3-F2/04.avif",
+      "/assets/3-F2/06.avif",
       "/assets/3-F2/05.avif",
-      "/assets/3-F2/06.avif"
+      "/assets/3-F2/04.avif",
+      "/assets/3-F2/07.avif",
+      "/assets/3-F2/08.avif",
+      "/assets/3-F2/09.avif",
+      "/assets/3-F2/10.avif",
     ],
     floor: 1,
     type: "F2-jacuzzi",
@@ -109,12 +116,11 @@ export const allApartments: ApartmentProps[] = [
     image: "/assets/4-F2/01.avif",
     images: [
       "/assets/4-F2/01.avif",
-      "/assets/4-F2/07.avif",
-      "/assets/4-F2/08.avif",
-      "/assets/4-F2/09.avif",
-      "/assets/4-F2/10.avif",
-      "/assets/4-F2/11.avif",
-      "/assets/4-F2/12.avif",
+      "/assets/4-F2/02.avif",
+      "/assets/4-F2/03.avif",
+      "/assets/4-F2/04.avif",
+      "/assets/4-F2/05.avif",
+      "/assets/4-F2/06.avif",
     ],
     floor: 2,
     type: "F2",
@@ -137,12 +143,14 @@ export const allApartments: ApartmentProps[] = [
     image: "/assets/5-F2/06.avif",
     images: [
       "/assets/5-F2/06.avif",
-      "/assets/5-F2/02.avif",
       "/assets/5-F2/04.avif",
+      "/assets/5-F2/02.avif",
+      "/assets/5-F2/08.avif",
       "/assets/5-F2/05.avif",
-      "/assets/5-F2/07.avif",
       "/assets/5-F2/01.avif",
-      "/assets/5-F2/03.avif"
+      "/assets/5-F2/03.avif",
+      "/assets/5-F2/09.avif",
+      "/assets/5-F2/07.avif",
     ],
     floor: 2,
     type: "F2",
@@ -164,11 +172,9 @@ export const allApartments: ApartmentProps[] = [
     image: "/assets/6-F2/01.avif",
     images: [
       "/assets/6-F2/01.avif",
-      "/assets/6-F2/02.avif",
       "/assets/6-F2/03.avif",
+      "/assets/6-F2/02.avif",
       "/assets/6-F2/04.avif",
-      "/assets/6-F2/05.avif",
-      "/assets/6-F2/06.avif"
     ],
     floor: 2,
     type: "F2",
@@ -190,13 +196,18 @@ export const allApartments: ApartmentProps[] = [
     image: "/assets/7-F3/01.avif",
     images: [
       "/assets/7-F3/01.avif",
-      "/assets/7-F3/02.avif",
-      "/assets/7-F3/03.avif",
       "/assets/7-F3/04.avif",
-      "/assets/7-F3/05.avif",
+      "/assets/7-F3/09.avif",
       "/assets/7-F3/06.avif",
+      "/assets/7-F3/03.avif",
+      "/assets/7-F3/11.avif",
+      "/assets/7-F3/10.avif",
+      "/assets/7-F3/02.avif",
+      "/assets/7-F3/12.avif",
+      "/assets/7-F3/05.avif",
+      "/assets/7-F3/08.avif",
       "/assets/7-F3/07.avif",
-      "/assets/7-F3/08.avif"
+      "/assets/7-F3/13.avif",
     ],
     floor: 3,
     type: "F3",
@@ -216,7 +227,8 @@ export const featuredApartments: ApartmentProps[] = [
 
 /** What a gallery photograph shows; the page names it in its own language (`t.gallery.subjects`). */
 export type GallerySubject =
-  | "living" | "kitchen" | "bedroom" | "bathroom" | "toilet" | "jacuzzi" | "terrace"
+  | "living" | "dining" | "kitchen" | "bedroom" | "bathroom" | "toilet" | "jacuzzi" | "terrace"
+  | "television" | "coffeeMachine" | "airConditioner"
   | "rusicaPark" | "marinaDor" | "jeanneDarc";
 
 export interface GalleryPhoto {
@@ -229,61 +241,72 @@ export interface GalleryPhoto {
 }
 
 export const galleryImages: readonly GalleryPhoto[] = [
-  // Studio images
-  { id: 1, src: '/assets/1-STUDIO/01.avif', category: 'apartments', subject: 'living', apartment: '1' },
-  { id: 2, src: '/assets/1-STUDIO/02.avif', category: 'apartments', subject: 'kitchen', apartment: '1' },
-  { id: 3, src: '/assets/1-STUDIO/03.avif', category: 'apartments', subject: 'bathroom', apartment: '1' },
-  { id: 4, src: '/assets/1-STUDIO/04.avif', category: 'apartments', subject: 'bedroom', apartment: '1' },
+  // Studio Deluxe (Apartment 1)
+  { id: 101, src: '/assets/1-STUDIO/01.avif', category: 'apartments', subject: 'living', apartment: '1' },
+  { id: 102, src: '/assets/1-STUDIO/02.avif', category: 'apartments', subject: 'kitchen', apartment: '1' },
+  { id: 103, src: '/assets/1-STUDIO/03.avif', category: 'apartments', subject: 'bathroom', apartment: '1' },
+  { id: 104, src: '/assets/1-STUDIO/04.avif', category: 'apartments', subject: 'coffeeMachine', apartment: '1' },
 
-  // F2 Double Classique images (Apartment 2)
-  { id: 21, src: '/assets/2-F2/01.avif', category: 'apartments', subject: 'living', apartment: '2' },
-  { id: 22, src: '/assets/2-F2/02.avif', category: 'apartments', subject: 'living', apartment: '2' },
-  { id: 23, src: '/assets/2-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '2' },
-  { id: 24, src: '/assets/2-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '2' },
+  // F2 Double Classique (Apartment 2)
+  { id: 201, src: '/assets/2-F2/01.avif', category: 'apartments', subject: 'living', apartment: '2' },
+  { id: 202, src: '/assets/2-F2/02.avif', category: 'apartments', subject: 'kitchen', apartment: '2' },
+  { id: 203, src: '/assets/2-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '2' },
+  { id: 204, src: '/assets/2-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '2' },
+  { id: 205, src: '/assets/2-F2/05.avif', category: 'apartments', subject: 'television', apartment: '2' },
+  { id: 206, src: '/assets/2-F2/06.avif', category: 'apartments', subject: 'coffeeMachine', apartment: '2' },
+  { id: 207, src: '/assets/2-F2/07.avif', category: 'apartments', subject: 'airConditioner', apartment: '2' },
 
-  // F2 Suite Jacuzzi images (Apartment 3)
-  { id: 31, src: '/assets/3-F2/01.avif', category: 'apartments', subject: 'jacuzzi', apartment: '3' },
-  { id: 32, src: '/assets/3-F2/02.avif', category: 'apartments', subject: 'bedroom', apartment: '3' },
-  { id: 33, src: '/assets/3-F2/03.avif', category: 'apartments', subject: 'jacuzzi', apartment: '3' },
-  { id: 34, src: '/assets/3-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '3' },
-  { id: 35, src: '/assets/3-F2/05.avif', category: 'apartments', subject: 'kitchen', apartment: '3' },
-  { id: 36, src: '/assets/3-F2/06.avif', category: 'apartments', subject: 'living', apartment: '3' },
+  // F2 Suite Jacuzzi (Apartment 3)
+  { id: 301, src: '/assets/3-F2/01.avif', category: 'apartments', subject: 'jacuzzi', apartment: '3' },
+  { id: 302, src: '/assets/3-F2/02.avif', category: 'apartments', subject: 'bedroom', apartment: '3' },
+  { id: 303, src: '/assets/3-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '3' },
+  { id: 306, src: '/assets/3-F2/06.avif', category: 'apartments', subject: 'living', apartment: '3' },
+  { id: 305, src: '/assets/3-F2/05.avif', category: 'apartments', subject: 'kitchen', apartment: '3' },
+  { id: 304, src: '/assets/3-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '3' },
+  { id: 307, src: '/assets/3-F2/07.avif', category: 'apartments', subject: 'bedroom', apartment: '3' },
+  { id: 308, src: '/assets/3-F2/08.avif', category: 'apartments', subject: 'television', apartment: '3' },
+  { id: 309, src: '/assets/3-F2/09.avif', category: 'apartments', subject: 'coffeeMachine', apartment: '3' },
+  { id: 310, src: '/assets/3-F2/10.avif', category: 'apartments', subject: 'airConditioner', apartment: '3' },
 
-  // F2 Double Classique images (Apartment 5)
-  { id: 41, src: '/assets/5-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
-  { id: 42, src: '/assets/5-F2/02.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
-  { id: 43, src: '/assets/5-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
-  { id: 44, src: '/assets/5-F2/04.avif', category: 'apartments', subject: 'living', apartment: '5' },
-  { id: 45, src: '/assets/5-F2/05.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
-  { id: 46, src: '/assets/5-F2/06.avif', category: 'apartments', subject: 'living', apartment: '5' },
-  { id: 47, src: '/assets/5-F2/07.avif', category: 'apartments', subject: 'bathroom', apartment: '5' },
+  // F2 Moderne (Apartment 4)
+  { id: 401, src: '/assets/4-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '4' },
+  { id: 402, src: '/assets/4-F2/02.avif', category: 'apartments', subject: 'living', apartment: '4' },
+  { id: 403, src: '/assets/4-F2/03.avif', category: 'apartments', subject: 'kitchen', apartment: '4' },
+  { id: 404, src: '/assets/4-F2/04.avif', category: 'apartments', subject: 'kitchen', apartment: '4' },
+  { id: 405, src: '/assets/4-F2/05.avif', category: 'apartments', subject: 'bathroom', apartment: '4' },
+  { id: 406, src: '/assets/4-F2/06.avif', category: 'apartments', subject: 'bathroom', apartment: '4' },
 
-  // F2 Double Classique images (Apartment 4)
-  { id: 51, src: '/assets/4-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '4' },
-  { id: 52, src: '/assets/4-F2/07.avif', category: 'apartments', subject: 'living', apartment: '4' },
-  { id: 53, src: '/assets/4-F2/08.avif', category: 'apartments', subject: 'kitchen', apartment: '4' },
-  { id: 54, src: '/assets/4-F2/09.avif', category: 'apartments', subject: 'kitchen', apartment: '4' },
-  { id: 55, src: '/assets/4-F2/10.avif', category: 'apartments', subject: 'bedroom', apartment: '4' },
-  { id: 56, src: '/assets/4-F2/11.avif', category: 'apartments', subject: 'bathroom', apartment: '4' },
-  { id: 57, src: '/assets/4-F2/12.avif', category: 'apartments', subject: 'bathroom', apartment: '4' },
+  // F2 Moderne (Apartment 5)
+  { id: 506, src: '/assets/5-F2/06.avif', category: 'apartments', subject: 'living', apartment: '5' },
+  { id: 504, src: '/assets/5-F2/04.avif', category: 'apartments', subject: 'living', apartment: '5' },
+  { id: 502, src: '/assets/5-F2/02.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
+  { id: 508, src: '/assets/5-F2/08.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
+  { id: 505, src: '/assets/5-F2/05.avif', category: 'apartments', subject: 'kitchen', apartment: '5' },
+  { id: 501, src: '/assets/5-F2/01.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
+  { id: 503, src: '/assets/5-F2/03.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
+  { id: 509, src: '/assets/5-F2/09.avif', category: 'apartments', subject: 'bedroom', apartment: '5' },
+  { id: 507, src: '/assets/5-F2/07.avif', category: 'apartments', subject: 'bathroom', apartment: '5' },
 
-  // F2 Deluxe Double images (Apartment 6)
-  { id: 61, src: '/assets/6-F2/01.avif', category: 'apartments', subject: 'kitchen', apartment: '6' },
-  { id: 62, src: '/assets/6-F2/02.avif', category: 'apartments', subject: 'bedroom', apartment: '6' },
-  { id: 63, src: '/assets/6-F2/03.avif', category: 'apartments', subject: 'living', apartment: '6' },
-  { id: 64, src: '/assets/6-F2/04.avif', category: 'apartments', subject: 'bedroom', apartment: '6' },
-  { id: 65, src: '/assets/6-F2/05.avif', category: 'apartments', subject: 'living', apartment: '6' },
-  { id: 66, src: '/assets/6-F2/06.avif', category: 'apartments', subject: 'bathroom', apartment: '6' },
+  // F2 Deluxe Double (Apartment 6)
+  { id: 601, src: '/assets/6-F2/01.avif', category: 'apartments', subject: 'kitchen', apartment: '6' },
+  { id: 603, src: '/assets/6-F2/03.avif', category: 'apartments', subject: 'living', apartment: '6' },
+  { id: 602, src: '/assets/6-F2/02.avif', category: 'apartments', subject: 'bedroom', apartment: '6' },
+  { id: 604, src: '/assets/6-F2/04.avif', category: 'apartments', subject: 'bathroom', apartment: '6' },
 
   // F3 Deluxe Suite Private Terrace (Apartment 7)
-  { id: 71, src: '/assets/7-F3/01.avif', category: 'apartments', subject: 'kitchen', apartment: '7' },
-  { id: 72, src: '/assets/7-F3/02.avif', category: 'apartments', subject: 'living', apartment: '7' },
-  { id: 73, src: '/assets/7-F3/03.avif', category: 'apartments', subject: 'bedroom', apartment: '7' },
-  { id: 74, src: '/assets/7-F3/04.avif', category: 'apartments', subject: 'living', apartment: '7' },
-  { id: 75, src: '/assets/7-F3/05.avif', category: 'apartments', subject: 'toilet', apartment: '7' },
-  { id: 76, src: '/assets/7-F3/06.avif', category: 'apartments', subject: 'living', apartment: '7' },
-  { id: 77, src: '/assets/7-F3/07.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
-  { id: 78, src: '/assets/7-F3/08.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
+  { id: 701, src: '/assets/7-F3/01.avif', category: 'apartments', subject: 'kitchen', apartment: '7' },
+  { id: 704, src: '/assets/7-F3/04.avif', category: 'apartments', subject: 'dining', apartment: '7' },
+  { id: 709, src: '/assets/7-F3/09.avif', category: 'apartments', subject: 'dining', apartment: '7' },
+  { id: 706, src: '/assets/7-F3/06.avif', category: 'apartments', subject: 'living', apartment: '7' },
+  { id: 703, src: '/assets/7-F3/03.avif', category: 'apartments', subject: 'bedroom', apartment: '7' },
+  { id: 711, src: '/assets/7-F3/11.avif', category: 'apartments', subject: 'bedroom', apartment: '7' },
+  { id: 710, src: '/assets/7-F3/10.avif', category: 'apartments', subject: 'bedroom', apartment: '7' },
+  { id: 702, src: '/assets/7-F3/02.avif', category: 'apartments', subject: 'bedroom', apartment: '7' },
+  { id: 712, src: '/assets/7-F3/12.avif', category: 'apartments', subject: 'bathroom', apartment: '7' },
+  { id: 705, src: '/assets/7-F3/05.avif', category: 'apartments', subject: 'toilet', apartment: '7' },
+  { id: 708, src: '/assets/7-F3/08.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
+  { id: 707, src: '/assets/7-F3/07.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
+  { id: 713, src: '/assets/7-F3/13.avif', category: 'apartments', subject: 'terrace', apartment: '7' },
 
   // Common images
   { id: 91, src: '/assets/COMMON/01.avif', category: 'proximity', subject: 'rusicaPark' },
