@@ -32,7 +32,7 @@ async function renderPage(lang, path, route, Component, loader) {
   const router = createStaticRouter(dataRoutes, context);
   const html = renderToStaticMarkup(h(StaticRouterProvider, { router, context, hydrate: false }));
 
-  const page = { headings: [], links: [], fallbackLinks: [], photos: [], summaries: 0, mainText: "", heroPhotos: [] };
+  const page = { headings: [], links: [], fallbackLinks: [], photos: [], summaries: 0, mainText: "", heroPhotos: [], footer: [] };
   let noscript = "";
   new HTMLRewriter()
     .on("main#main-content", { text({ text }) { page.mainText += text; } })
@@ -45,6 +45,11 @@ async function renderPage(lang, path, route, Component, loader) {
     .on("main img[src]", { element(el) {
       page.photos.push({ src: el.getAttribute("src"), alt: el.getAttribute("alt") });
     } })
+    .on("footer h2", {
+      element() { page.footer.push({ title: "", links: [] }); },
+      text({ text }) { page.footer.at(-1).title += text; },
+    })
+    .on("footer div > ul a[href]", { element(el) { page.footer.at(-1).links.push(el.getAttribute("href")); } })
     .on("main details > summary", { element() { page.summaries++; } })
     .on("main > .phero > img[src]", { element(el) { page.heroPhotos.push(el.getAttribute("src")); } })
     .on("main > .pdp-hero > img[src]", { element(el) { page.heroPhotos.push(el.getAttribute("src")); } })
@@ -214,6 +219,14 @@ for (const lang of LOCALES) {
     expect(page.links.some((href) => href.startsWith("https://wa.me/"))).toBe(true);
     expect(page.links).toContain(`/${lang}/blog/`);
     expect(page.mainText).not.toContain("@gmail");
+  });
+
+  test(`${lang}: the footer splits the pages between quick links and useful links`, async () => {
+    const { footer } = await renderPage(lang, "a-propos", "a-propos", About);
+    const linksUnder = (title) => footer.find((column) => column.title === title)?.links;
+    const pages = (...paths) => paths.map((path) => `/${lang}/${path}`);
+    expect(linksUnder(t.footer.quickLinks)).toEqual(pages("", "apartments/", "gallery/", "contact/"));
+    expect(linksUnder(t.footer.usefulLinks)).toEqual(pages("attractions/", "blog/", "reglement/", "a-propos/"));
   });
 
   test(`${lang}: an article names its author and leads to the about page`, async () => {

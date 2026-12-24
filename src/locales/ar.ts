@@ -174,6 +174,7 @@ export const ar = {
   footer: {
     description: "سبع شقق مفروشة في فلفلة، على بعد 700 متر من الشاطئ.",
     quickLinks: "روابط سريعة",
+    usefulLinks: "روابط مفيدة",
     contact: "اتصل بنا",
     allRights: "جميع الحقوق محفوظة."
   },

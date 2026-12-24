@@ -174,6 +174,7 @@ export const en = {
   footer: {
     description: "Seven furnished apartments in Filfila, 700 m from the beach.",
     quickLinks: "Quick Links",
+    usefulLinks: "Useful Links",
     contact: "Contact",
     allRights: "All rights reserved."
   },

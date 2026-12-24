@@ -12,6 +12,32 @@ const noSubscription = () => () => {};
 const visitorYear = () => new Date().getFullYear();
 const builtYear = () => BUILD_YEAR;
 
+interface FooterLinksProps {
+  title: string;
+  links: readonly { name: string; path: string }[];
+}
+
+function FooterLinks({ title, links }: FooterLinksProps) {
+  return (
+    <div>
+      <h2 className="text-xl font-bold mb-4">{title}</h2>
+      <ul className="space-y-2 pointer-coarse:space-y-0">
+        {links.map((link) => (
+          <li key={link.path}>
+            <Link
+              viewTransition
+              to={link.path}
+              className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
+            >
+              {link.name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function Footer() {
   const { t } = useLanguage();
   const loc = useLocalizedHref();
@@ -22,8 +48,8 @@ export default function Footer() {
   return (
     <footer className="bg-card text-card-foreground pt-16 pb-8 border-t bbar-room">
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-          <div>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-8 mb-12">
+          <div className="col-span-2 lg:col-span-1">
             <h2 className="text-xl font-bold mb-4">{siteConfig.name}</h2>
             <p className="text-muted-foreground mb-4">
               {t.footer.description}
@@ -44,32 +70,27 @@ export default function Footer() {
             </div>
           </div>
 
-          <div>
-            <h2 className="text-xl font-bold mb-4">{t.footer.quickLinks}</h2>
-            <ul className="space-y-2 pointer-coarse:space-y-0">
-              {[
-                { name: t.nav.home, path: loc("/") },
-                { name: t.nav.apartments, path: loc("/apartments") },
-                { name: t.nav.attractions, path: loc("/attractions") },
-                { name: t.nav.gallery, path: loc("/gallery") },
-                { name: t.nav.blog, path: loc("/blog") },
-                { name: t.nav.reglement, path: loc("/reglement") },
-                { name: t.nav.about, path: loc("/a-propos") },
-                { name: t.nav.contact, path: loc("/contact") },
-              ].map((link) => (
-                <li key={link.name}>
-                  <Link viewTransition
-                    to={link.path}
-                    className="inline-flex items-center text-muted-foreground hover:text-primary transition-colors pointer-coarse:min-h-11"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <FooterLinks
+            title={t.footer.quickLinks}
+            links={[
+              { name: t.nav.home, path: loc("/") },
+              { name: t.nav.apartments, path: loc("/apartments") },
+              { name: t.nav.gallery, path: loc("/gallery") },
+              { name: t.nav.contact, path: loc("/contact") },
+            ]}
+          />
 
-          <div>
+          <FooterLinks
+            title={t.footer.usefulLinks}
+            links={[
+              { name: t.nav.attractions, path: loc("/attractions") },
+              { name: t.nav.blog, path: loc("/blog") },
+              { name: t.nav.reglement, path: loc("/reglement") },
+              { name: t.nav.about, path: loc("/a-propos") },
+            ]}
+          />
+
+          <div className="col-span-2 lg:col-span-1">
             <h2 className="text-xl font-bold mb-4">{t.footer.contact}</h2>
             <ul className="space-y-3 pointer-coarse:space-y-1">
               <li className="flex items-start">

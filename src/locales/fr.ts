@@ -174,6 +174,7 @@ export const fr = {
   footer: {
     description: "Sept appartements meublés à Filfila, à 700 m de la plage.",
     quickLinks: "Liens Rapides",
+    usefulLinks: "Liens Utiles",
     contact: "Contact",
     allRights: "Tous droits réservés."
   },
