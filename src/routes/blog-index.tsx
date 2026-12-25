@@ -36,6 +36,8 @@ export function loader({ params }: LoaderFunctionArgs) {
   return data;
 }
 
+export { shouldRevalidate } from "@/lib/revalidate";
+
 export const meta: MetaFunction<typeof loader> = ({ params, loaderData }) => {
   if (!loaderData) return [];
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;

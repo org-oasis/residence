@@ -66,6 +66,8 @@ export function loader({ params }: LoaderFunctionArgs) {
   return { guides: apartment ? loadGuides(lang, TIER_GUIDES[tierForType(apartment.type)]) : [] };
 }
 
+export { shouldRevalidate } from "@/lib/revalidate";
+
 export const meta: MetaFunction = ({ params }) => {
   const lang: Lang = isLang(params.lang) ? params.lang : DEFAULT_LANG;
   const t = dictFor(lang);

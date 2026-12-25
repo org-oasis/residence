@@ -1,3 +1,4 @@
+import type { Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
 
 const apartment = "/fr/apartments/f2-jacuzzi-3/";
@@ -31,6 +32,41 @@ test("blog pagination and locale links work in the static deployment", async ({ 
   await expect(page).toHaveURL(/\/en\/blog\/page\/2\/$/);
   expect(errors).toEqual([]);
 });
+
+/** Pages whose loader sends articles: the route parameter `lang` belongs to their parent. */
+const PAGES_WITH_ARTICLES = [
+  "/",
+  "/attractions/",
+  "/restaurants/",
+  "/blog/",
+  "/blog/page/2/",
+  "/blog/acompte-reservation-virement-ccp/",
+  "/apartments/f2-jacuzzi-3/",
+];
+
+/** What the loader of a page put on it: the title of the tab and every article link. */
+const articlesOn = async (page: Page) => ({
+  title: await page.title(),
+  heading: await page.getByRole("heading", { level: 1 }).innerText(),
+  links: await page.locator('main a[href*="/blog/"]').evaluateAll((links) => links.map((link) => [link.getAttribute("href"), link.textContent])),
+});
+
+for (const path of PAGES_WITH_ARTICLES) {
+  test(`${path} shows its articles in the new language after each switch`, async ({ page, context }) => {
+    await page.goto(`/fr${path}`, { waitUntil: "networkidle" });
+    for (const lang of ["ar", "en", "fr"]) {
+      const direct = await context.newPage();
+      await direct.goto(`/${lang}${path}`);
+      const expected = await articlesOn(direct);
+      await direct.close();
+      expect(expected.links.length).toBeGreaterThan(0);
+
+      await page.locator(`header a[hreflang="${lang}"]`).click();
+      await expect(page).toHaveURL(new RegExp(`/${lang}${path}$`));
+      await expect.poll(() => articlesOn(page)).toEqual(expected);
+    }
+  });
+}
 
 test("a failed blog data request gives readers a localized recovery page", async ({ page }) => {
   await page.goto("/en/blog/", { waitUntil: "networkidle" });
