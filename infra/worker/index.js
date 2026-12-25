@@ -4,7 +4,7 @@
  * that want their A2A tasks saved (signup.js).
  *
  * It has its own address because GitHub Pages runs nothing, and because the main
- * domain cannot go through Cloudflare (README, "Cloudflare"). The site publishes
+ * domain cannot go through Cloudflare. The site publishes
  * the catalogs that lead here (discovery.js) and works without this Worker.
  */
 import { AGENTS_URL, SITE_URL } from "../../src/lib/site-url.ts";
