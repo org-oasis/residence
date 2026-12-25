@@ -3,7 +3,7 @@ import { ArrowRight, Star } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { googleReviews, testimonials } from "@/data/appData";
 import { googlePlaceEnabled, loadGooglePlace, useGooglePlace, type GoogleReview } from "@/lib/google-place";
-import { fill, formatNumber } from "./format";
+import { fill, formatRating } from "./format";
 
 const noSubscription = () => () => {};
 const inBrowser = () => true;
@@ -85,7 +85,7 @@ export default function HomeReviews() {
             note: translated ? r.translated : undefined,
           };
         });
-  const rating = formatNumber(language, live?.rating ?? googleReviews.rating, { minimumFractionDigits: 1 });
+  const rating = formatRating(language, live?.rating ?? googleReviews.rating);
   const repeats = Math.max(1, Math.ceil(MIN_CARDS_PER_HALF / Math.max(cards.length, 1)));
 
   const card = (review: ReviewCard, key: string) => (

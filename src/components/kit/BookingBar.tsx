@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, Shield, Star } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { allApartments, googleReviews, PRICE_DZD_MIN, siteConfig } from "@/data/appData";
-import { DZD_UNIT, fill, formatNumber } from "@/components/home/format";
+import { DZD_UNIT, fill, formatNumber, formatRating } from "@/components/home/format";
 import { fullNameOf, nameOf, thumbOf } from "./apartment";
 import BookingCta from "./BookingCta";
 import { whatsappHref } from "./contact-links";
@@ -60,7 +60,7 @@ export default function BookingBar() {
             <small>{siteConfig.name}</small>
             <strong>
               <Star className="bbar__star" aria-hidden="true" />
-              {fill(t.kit.detail.rating, { rating: formatNumber(language, googleRating, { minimumFractionDigits: 1 }) })}
+              {fill(t.kit.detail.rating, { rating: formatRating(language, googleRating) })}
             </strong>
             {/* On a phone the button loses its price: the rate stands here instead of the rating. */}
             <span className="bbar__rate">{fill(t.kit.bar.offSeason, { price: priceText })}</span>

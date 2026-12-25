@@ -1,26 +1,26 @@
-import type { ApartmentProps } from "@/components/ApartmentCard";
+import type { Apartment } from "@/data/appData";
 import type { useLanguage } from "@/contexts/LanguageContext";
 import { fill } from "@/components/home/format";
 
 type Dict = ReturnType<typeof useLanguage>["t"];
 
 /** The apartment's name in the page's language. */
-export function nameOf(t: Dict, apartment: ApartmentProps): string {
+export function nameOf(t: Dict, apartment: Apartment): string {
   return t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] || apartment.name;
 }
 
 /** "Appartement N°3": the label the photos and the messages use. */
-export function labelOf(t: Dict, apartment: Pick<ApartmentProps, "id">): string {
+export function labelOf(t: Dict, apartment: Pick<Apartment, "id">): string {
   return fill(t.apartmentNumber.label, { id: apartment.id });
 }
 
 /** "N°3" alone, beside a name. */
-export function numberOf(t: Dict, apartment: Pick<ApartmentProps, "id">): string {
+export function numberOf(t: Dict, apartment: Pick<Apartment, "id">): string {
   return fill(t.apartmentNumber.number, { id: apartment.id });
 }
 
 /** "F2 Double Classique N°4": three apartments share a name, so headings carry the number too. */
-export function fullNameOf(t: Dict, apartment: ApartmentProps): string {
+export function fullNameOf(t: Dict, apartment: Apartment): string {
   return `${nameOf(t, apartment)} ${numberOf(t, apartment)}`;
 }
 

@@ -1,5 +1,4 @@
-import type { ApartmentProps } from "@/components/ApartmentCard";
-import { allApartments } from "./appData";
+import { allApartments, type Apartment } from "./appData";
 
 type Pair = readonly [string, string];
 
@@ -30,7 +29,7 @@ function slugNumber(slug: string): number {
 }
 
 /** The two apartments shown at the end of an article. */
-export function apartmentsForArticle(slug: string): ApartmentProps[] {
+export function apartmentsForArticle(slug: string): Apartment[] {
   const topic = BY_TOPIC.find(([pattern]) => pattern.test(slug));
   const pair = topic ? topic[1] : ROTATION[slugNumber(slug) % ROTATION.length];
   return pair.flatMap((id) => byId.get(id) ?? []);

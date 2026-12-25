@@ -7,7 +7,7 @@ import { useLocalizedHref } from "@/lib/i18n";
 import { whatsappHref } from "@/components/kit/contact-links";
 import { googleReviews, PRICE_DZD_MIN } from "@/data/appData";
 import { useGoogleRating } from "@/lib/google-place";
-import { DZD_UNIT, formatNumber } from "./format";
+import { DZD_UNIT, formatNumber, formatRating } from "./format";
 
 const HERO_PHOTO = "/assets/COMMON/05.avif";
 // Object-fit covers a tall frame with a 1000 × 563 photo. Account for the
@@ -76,7 +76,7 @@ export default function HomeHero() {
             >
               <span className="fact__value">
                 <Star className="fact__star" aria-hidden="true" />
-                <bdi>{formatNumber(language, googleRating, { minimumFractionDigits: 1 })}</bdi>
+                <bdi>{formatRating(language, googleRating)}</bdi>
               </span>
               <span className="fact__label">{h.ratingLabel}</span>
             </a>

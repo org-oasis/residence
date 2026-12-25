@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import { Google, Star } from "@/components/icons";
-import { formatNumber } from "@/components/home/format";
+import { formatRating } from "@/components/home/format";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { googleMapsLink, type GoogleListing } from "@/data/restaurants";
 import { useRestaurantCopy } from "./useRestaurantCopy";
@@ -34,7 +34,7 @@ export default function GoogleRating({ listing, name }: GoogleRatingProps) {
         <Row className="grating__row grating__row--full" />
       </span>
       <span>
-        <bdi>{formatNumber(language, listing.rating, { minimumFractionDigits: 1 })}</bdi>
+        <bdi>{formatRating(language, listing.rating)}</bdi>
         <span className="sr-only"> {google.outOf}</span>
       </span>
       {listing.isHotel && <span className="grating__note">{google.hotel}</span>}

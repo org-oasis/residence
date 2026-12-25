@@ -1,8 +1,8 @@
-import { useState, type CSSProperties } from "react";
+import { useState, type CSSProperties, type ReactNode } from "react";
 import { Link } from "react-router";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { allApartments, galleryImages, type GalleryPhoto } from "@/data/appData";
 import PageHero from "@/components/kit/PageHero";
@@ -36,6 +36,27 @@ export const meta: MetaFunction = ({ params }) => {
 const CATEGORIES: readonly GalleryCategory[] = ["all", "apartments", "proximity"];
 /** Jeanne d'Arc beach at sunset, as the gallery files it. */
 const HERO_PHOTO = "/assets/COMMON/02-background.avif";
+
+function FilterButton({ pressed, onClick, children, compact = false }: {
+  pressed: boolean;
+  onClick: () => void;
+  children: ReactNode;
+  compact?: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={pressed}
+      className={clsx(
+        compact ? "min-h-11 px-4 rounded-full transition-colors text-sm border" : "min-h-11 px-6 rounded-full transition-colors border",
+        pressed ? "bg-primary text-primary-foreground shadow-lg border-primary" : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
+      )}
+    >
+      {children}
+    </button>
+  );
+}
 
 export default function Gallery() {
   const { t, language } = useLanguage();
@@ -94,53 +115,26 @@ export default function Gallery() {
           <div className="container">
             <div className="flex flex-wrap justify-center gap-2 mb-8">
               {CATEGORIES.map((category) => (
-                <button
-                  key={category}
-                  type="button"
-                  onClick={() => selectCategory(category)}
-                  aria-pressed={activeCategory === category}
-                  className={cn(
-                    "min-h-11 px-6 rounded-full transition-colors border",
-                    activeCategory === category
-                      ? "bg-primary text-primary-foreground shadow-lg border-primary"
-                      : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
-                  )}
-                >
+                <FilterButton key={category} pressed={activeCategory === category} onClick={() => selectCategory(category)}>
                   {t.gallery.filters[category]}
-                </button>
+                </FilterButton>
               ))}
             </div>
 
             {activeCategory === "apartments" && (
               <div className="flex flex-wrap justify-center gap-2 mb-8">
-                <button
-                  type="button"
-                  onClick={() => selectApartment("all")}
-                  aria-pressed={activeApartment === null || activeApartment === "all"}
-                  className={cn(
-                    "min-h-11 px-4 rounded-full transition-colors text-sm border",
-                    activeApartment === null || activeApartment === "all"
-                      ? "bg-primary text-primary-foreground shadow-lg border-primary"
-                      : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
-                  )}
-                >
+                <FilterButton compact pressed={activeApartment === "all"} onClick={() => selectApartment("all")}>
                   {t.gallery.filters.allApartments}
-                </button>
+                </FilterButton>
                 {allApartments.map((apartment) => (
-                  <button
+                  <FilterButton
                     key={apartment.id}
-                    type="button"
+                    compact
+                    pressed={activeApartment === apartment.id}
                     onClick={() => selectApartment(apartment.id)}
-                    aria-pressed={activeApartment === apartment.id}
-                    className={cn(
-                      "min-h-11 px-4 rounded-full transition-colors text-sm border",
-                      activeApartment === apartment.id
-                        ? "bg-primary text-primary-foreground shadow-lg border-primary"
-                        : "bg-muted/50 hover:bg-muted text-muted-foreground border-border",
-                    )}
                   >
                     {apartment.type} ({numberOf(t, apartment)})
-                  </button>
+                  </FilterButton>
                 ))}
               </div>
             )}

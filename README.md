@@ -41,7 +41,7 @@ bun run test:e2e
 
 The root page leads to `/fr/`. The `/fr/`, `/en/`, and `/ar/` sites each include apartment listings and details, a gallery, contact and house rules, legal pages, and a paginated blog. Every public page receives localized metadata, a canonical URL, reciprocal language alternates and an appropriate share image. Articles are rendered from `src/content/blog/`. A sitemap and Markdown copies are generated during the build.
 
-- Add each new public route to `react-router.config.ts` so it is included in the static build. Update the sitemap generator when adding a new page type.
+- Register new public paths in `scripts/sitemap-routes.mjs`. Prerendering, the sitemap and `agents.json` share that list.
 - Edit rates and capacities in `src/data/pricing.ts`. The apartment pages, price filters, structured data and generated blog tables use that data.
 - After you add or replace a photo in `public/assets/`, run `bun run images:gen` and commit the smaller copies with `scripts/image-fingerprints.json`. Without them, every deployment encodes the photo again.
 - Read `WRITING.md` before you add or change an article. It lists the confirmed facts and what must never be written.

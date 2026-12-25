@@ -1,4 +1,4 @@
-import { fill, formatNumber } from "@/components/home/format";
+import { fill, formatDistance, formatNumber } from "@/components/home/format";
 import type { Lang } from "@/lib/locales";
 
 /** The two templates a distance is written with: "{n} km" and "{n} m". */
@@ -13,5 +13,5 @@ export interface DistanceUnits {
  */
 export function formatKm(lang: Lang, km: number, units: DistanceUnits): string {
   if (km < 1) return fill(units.m, { n: formatNumber(lang, Math.round(km * 1000)) });
-  return fill(units.km, { n: formatNumber(lang, km, { maximumFractionDigits: 1 }) });
+  return fill(units.km, { n: formatDistance(lang, km) });
 }

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router";
 import { Menu, X } from "@/components/icons";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 import LanguageSelector from "./LanguageSelector";
 import Logo from "./Logo";
 import { Button } from "@/components/ui/button";
@@ -78,7 +78,7 @@ export default function Navbar() {
   ];
 
   return <header
-    className={cn(
+    className={clsx(
       "nav-bar fixed inset-x-0 top-0 z-50 py-2 text-foreground transition-[translate] duration-300 ease-out md:py-3",
       hidden && !mobileMenuOpen ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0",
     )}
@@ -110,10 +110,8 @@ export default function Navbar() {
           <div className="md:hidden">
             <Button
               ref={menuButton}
-              variant="ghost"
-              size="icon"
+              variant="menu"
               onClick={() => setMobileMenuOpen((open) => !open)}
-              className="size-11 rounded-full hover:bg-foreground/10 hover:text-current"
               aria-label={mobileMenuOpen ? menuAriaLabels[language].close : menuAriaLabels[language].open}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-navigation"

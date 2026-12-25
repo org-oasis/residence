@@ -11,7 +11,7 @@ import {
   unfoldIcsLines,
 } from "../scripts/sync-airbnb.mjs";
 import {
-  expandBookingsToDates,
+  getBookingDays,
   getCalendarStartMonth,
   groupBookingsIntoStays,
   parseIsoDate,
@@ -29,6 +29,9 @@ const booking = (start, end, source = null, id = `${start}_${end}_${source}`) =>
   end_date: end,
   source,
 });
+
+const expandBookingsToDates = (rows, from, until) =>
+  Array.from(getBookingDays(rows, from, until).booked, parseIsoDate);
 
 /**
  * The pills the calendar draws: one per reservation, clipped to the visible floor.
@@ -63,6 +66,19 @@ const visibleBookings = (rows, todayIso) => {
 };
 
 describe("three full months of calendar history", () => {
+  test("keeps the true edges of clipped stays and single nights across a clock change", () => {
+    const rows = [
+      booking("2026-10-22", "2026-10-24"),
+      booking("2026-10-25", "2026-10-25"),
+      booking("2026-10-26", "2026-10-28"),
+    ];
+    const days = getBookingDays(rows, new Date(2026, 9, 24, 18), new Date(2026, 9, 26, 6));
+    expect([...days.booked]).toEqual(["2026-10-24", "2026-10-25", "2026-10-26"]);
+    expect([...days.bookingStart]).toEqual(["2026-10-26"]);
+    expect([...days.bookingEnd]).toEqual(["2026-10-24"]);
+    expect([...days.bookingStandalone]).toEqual(["2026-10-25"]);
+  });
+
   test("does not expand booked nights past the last month users can reach", () => {
     const floor = parseIsoDate("2026-07-01");
     const ceiling = parseIsoDate("2026-10-02");
@@ -253,6 +269,12 @@ describe("iCal -> booking rows", () => {
 });
 
 describe("occupied-day expansion", () => {
+  test("keeps the last night when a time zone skips midnight during a stay", () => {
+    // America/Santiago starts 6 September 2026 at 01:00 and the 7th at 00:00.
+    const days = getBookingDays([booking("2026-09-05", "2026-09-07")]);
+    expect([...days.booked]).toEqual(["2026-09-05", "2026-09-06", "2026-09-07"]);
+  });
+
   test("de-duplicates days claimed by two overlapping bookings", () => {
     const days = expandBookingsToDates([
       booking("2026-08-02", "2026-08-04"),
@@ -459,8 +481,8 @@ describe("every apartment feed agrees with what the calendar paints", () => {
     test(`apartment ${apt}: occupied stretches are ordered and separated by a free day`, () => {
       const runs = splitContiguousRuns(expandBookingsToDates(rows, parseIsoDate(TODAY)));
       for (let i = 1; i < runs.length; i += 1) {
-        const gapDays = (runs[i].start.getTime() - runs[i - 1].end.getTime()) / 86400000;
-        expect(gapDays).toBeGreaterThan(1);
+        const nextDay = shiftIsoDate(toIsoDate(runs[i - 1].end), 1);
+        expect(toIsoDate(runs[i].start) > nextDay).toBe(true);
       }
       for (const run of runs) expect(run.end.getTime() >= run.start.getTime()).toBe(true);
     });
@@ -472,13 +494,10 @@ describe("every apartment feed agrees with what the calendar paints", () => {
       for (let i = 1; i < pills.length; i += 1) {
         expect(pills[i].start.getTime()).toBeGreaterThan(pills[i - 1].end.getTime());
       }
-      const covered = new Set();
-      for (const pill of pills) {
-        for (let t = pill.start.getTime(); t <= pill.end.getTime(); t += 86400000) {
-          covered.add(toIsoDate(new Date(t)));
-        }
+      for (const day of painted) {
+        const date = parseIsoDate(day);
+        expect(pills.some(({ start, end }) => start <= date && date <= end)).toBe(true);
       }
-      for (const day of painted) expect(covered.has(day)).toBe(true);
     });
 
     test(`apartment ${apt}: every Airbnb reservation keeps its own pill`, () => {

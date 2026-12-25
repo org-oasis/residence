@@ -2,10 +2,9 @@ import { addDays, differenceInCalendarDays, parseISO, startOfDay } from "date-fn
 import type { Booking } from "./types";
 
 export function toIsoDate(date: Date): string {
-  const d = startOfDay(date);
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
   return `${y}-${m}-${day}`;
 }
 
@@ -18,34 +17,32 @@ export function getCalendarStartMonth(today: Date): Date {
   return new Date(today.getFullYear(), today.getMonth() - 3, 1);
 }
 
-/**
- * Every day covered by at least one booking, de-duplicated: Airbnb exports
- * reservations and "not available" blocks as separate events that can overlap,
- * so the same day may be claimed by several bookings.
- *
- * `from` clips the result to the visible history window. Past occupied dates
- * can still be displayed while remaining unavailable for selection.
- */
-export function expandBookingsToDates(bookings: Booking[], from?: Date, until?: Date): Date[] {
-  const seen = new Set<string>();
-  const out: Date[] = [];
+/** Index local days once for DayPicker. A stay clipped by the window keeps its square edge. */
+export function getBookingDays(bookings: Booking[], from?: Date, until?: Date) {
+  const booked = new Set<string>();
+  const bookingStart = new Set<string>();
+  const bookingEnd = new Set<string>();
+  const bookingStandalone = new Set<string>();
   const floor = from ? startOfDay(from) : null;
   const ceiling = until ? startOfDay(until) : null;
-  for (const booking of bookings) {
-    const bookingStart = parseIsoDate(booking.start_date);
-    const bookingEnd = parseIsoDate(booking.end_date);
-    const start = floor && bookingStart < floor ? floor : bookingStart;
-    const end = ceiling && bookingEnd > ceiling ? ceiling : bookingEnd;
+  for (const stay of groupBookingsIntoStays(bookings)) {
+    const start = floor && stay.start < floor ? floor : stay.start;
+    const end = ceiling && stay.end > ceiling ? ceiling : stay.end;
+    if (start > end) continue;
+
+    // Count calendar days: in some time zones a day can start at 01:00.
     const span = differenceInCalendarDays(end, start);
-    for (let i = 0; i <= span; i += 1) {
-      const day = addDays(start, i);
-      const key = toIsoDate(day);
-      if (seen.has(key)) continue;
-      seen.add(key);
-      out.push(day);
+    for (let offset = 0; offset <= span; offset++) {
+      booked.add(toIsoDate(addDays(start, offset)));
+    }
+    if (stay.start.getTime() === stay.end.getTime()) {
+      bookingStandalone.add(toIsoDate(stay.start));
+    } else {
+      if (!floor || stay.start >= floor) bookingStart.add(toIsoDate(stay.start));
+      if (!ceiling || stay.end <= ceiling) bookingEnd.add(toIsoDate(stay.end));
     }
   }
-  return out;
+  return { booked, bookingStart, bookingEnd, bookingStandalone };
 }
 
 export function isIsoDate(value: unknown): value is string {

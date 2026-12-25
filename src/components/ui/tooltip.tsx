@@ -1,7 +1,7 @@
 import * as React from "react"
 import * as TooltipPrimitive from "@radix-ui/react-tooltip"
 
-import { cn } from "@/lib/utils"
+import { clsx } from "clsx"
 
 interface TooltipButtonProps extends Omit<React.ComponentPropsWithoutRef<"button">, "content" | "type"> {
   /** The words the button reveals. */
@@ -45,7 +45,7 @@ export function TooltipButton({ content, contentClassName, children, onClick, on
         <TooltipPrimitive.Content
           sideOffset={4}
           collisionPadding={8}
-          className={cn(
+          className={clsx(
             "z-50 overflow-hidden rounded-md border bg-popover px-3 py-1.5 text-xs text-popover-foreground shadow-md animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95",
             contentClassName
           )}

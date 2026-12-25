@@ -27,16 +27,15 @@ function newestArticleDate(lang) {
 }
 
 /**
- * Every indexable page with the date its content last changed. Only the blog
- * keeps such dates; the other pages carry none, because a date that moves with
- * the code teaches Google to ignore them all.
+ * Canonical paths for prerendering, the sitemap and agents.json. Only the blog
+ * tracks content dates. Using the build date would make lastmod unreliable.
  */
 export function sitemapRoutes() {
-  const pages = LOCALES.flatMap((lang) => STATIC_PATHS.map((path) => ({ path: `/${lang}${path}` })));
+  const pages = LOCALES.flatMap((lang) => STATIC_PATHS.map((path) => ({ path: `/${lang}${path}/` })));
   const newest = new Map(LOCALES.map((lang) => [lang, newestArticleDate(lang)]));
-  const lists = getBlogIndexPaths(BLOG_ARTICLES).map(({ lang, path }) => ({ path, lastmod: newest.get(lang) }));
+  const lists = getBlogIndexPaths(BLOG_ARTICLES).map(({ lang, path }) => ({ path: `${path}/`, lastmod: newest.get(lang) }));
   const articles = BLOG_ARTICLES.map(({ lang, slug, dateModified, datePublished }) => ({
-    path: `/${lang}/blog/${slug}`,
+    path: `/${lang}/blog/${slug}/`,
     lastmod: dateModified || datePublished,
   }));
   return [...pages, ...lists, ...articles];

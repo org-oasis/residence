@@ -97,6 +97,24 @@ test("a calendar deep link hydrates cleanly and keeps its query and fragment whe
   expect(hydrationErrors).toEqual([]);
 });
 
+test("switching gallery categories clears the selected apartment", async ({ page }) => {
+  await page.goto("/en/gallery/", { waitUntil: "networkidle" });
+  const main = page.getByRole("main");
+  const photos = main.locator('button[aria-haspopup="dialog"]');
+  const apartments = main.getByRole("button", { name: "Apartments", exact: true });
+  await apartments.click();
+  const total = await photos.count();
+  const studio = main.getByRole("button", { name: "Studio (N°1)", exact: true });
+  await studio.click();
+  await expect(studio).toHaveAttribute("aria-pressed", "true");
+  await expect(photos).toHaveCount(4);
+  await main.getByRole("button", { name: "Nearby", exact: true }).click();
+  await expect(studio).toHaveCount(0);
+  await apartments.click();
+  await expect(main.getByRole("button", { name: "All Apartments" })).toHaveAttribute("aria-pressed", "true");
+  await expect(photos).toHaveCount(total);
+});
+
 test("the apartment gallery keeps keyboard focus and follows RTL arrows", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(apartment.replace("/fr/", "/ar/"));

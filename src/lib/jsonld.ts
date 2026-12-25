@@ -1,7 +1,7 @@
-import type { ApartmentProps } from "@/components/ApartmentCard";
 import { fullNameOf } from "@/components/kit/apartment";
 import {
   allApartments,
+  type Apartment,
   contactInfo,
   googleMapsUrl,
   OPENED_IN,
@@ -320,7 +320,7 @@ export function buildPhotoCredits(ids: readonly PlacePhotoId[], words: Readonly<
 }
 
 export interface ApartmentSchemaInput {
-  apartment: ApartmentProps;
+  apartment: Apartment;
   pathname: string;
   name: string;
   description: string;

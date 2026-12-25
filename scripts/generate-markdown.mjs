@@ -8,35 +8,23 @@
 // Two files per page — "/a/b.md" and "/a/b/index.md" — because agents probe both
 // shapes when appending .md to a trailing-slash URL. Output is git-ignored.
 
-import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync } from "node:fs";
-import { dirname, join, relative } from "node:path";
-import { fileURLToPath } from "node:url";
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
+import { join, relative } from "node:path";
 import { pageToMarkdown } from "./page-markdown.mjs";
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const ROOT = join(__dirname, "..");
-const BUILD = join(ROOT, "build", "client");
-function walk(dir, found = []) {
-  for (const entry of readdirSync(dir)) {
-    const full = join(dir, entry);
-    if (statSync(full).isDirectory()) walk(full, found);
-    else if (entry === "index.html") found.push(full);
-  }
-  return found;
-}
-
-const pages = walk(BUILD).map((file) => {
-  const dir = dirname(file);
-  const segments = relative(BUILD, dir).split(/[\\/]/).filter(Boolean);
-  const urlPath = segments.length ? `/${segments.join("/")}/` : "/";
-  return { file, dir, urlPath };
-});
+const BUILD = join(import.meta.dirname, "../build/client");
+const pages = readdirSync(BUILD, { recursive: true, withFileTypes: true })
+  .filter((entry) => entry.name === "index.html" && entry.isFile())
+  .map(({ parentPath: dir }) => {
+    const path = relative(BUILD, dir).replaceAll("\\", "/");
+    return { dir, urlPath: path ? `/${path}/` : "/" };
+  });
 const pagePaths = new Set(pages.map(({ urlPath }) => urlPath));
 let written = 0;
 let thin = 0;
 
-for (const { file, dir, urlPath } of pages) {
-  const html = readFileSync(file, "utf8");
+for (const { dir, urlPath } of pages) {
+  const html = readFileSync(join(dir, "index.html"), "utf8");
   const md = pageToMarkdown(html, urlPath, pagePaths);
 
   // A page whose <main> yielded almost nothing means the extractor missed the
@@ -47,10 +35,8 @@ for (const { file, dir, urlPath } of pages) {
   written += 1;
 
   // Sibling form: /fr/blog/plage-stora.md next to /fr/blog/plage-stora/.
-  if (relative(BUILD, dir)) {
-    const sibling = `${dir}.md`;
-    mkdirSync(dirname(sibling), { recursive: true });
-    writeFileSync(sibling, md);
+  if (urlPath !== "/") {
+    writeFileSync(`${dir}.md`, md);
     written += 1;
   }
 }

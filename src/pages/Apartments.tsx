@@ -121,7 +121,7 @@ export default function Apartments() {
                 aria-label={type === "all" ? copy.all : undefined}
                 aria-pressed={type === typeFilter}
                 onClick={() => {
-                  if (type !== typeFilter) change(() => filters.setTypeFilter(type));
+                  if (type !== typeFilter) change(() => filters.update({ typeFilter: type }));
                 }}
               >
                 {type === "all" ? copy.allShort : t.apartmentTypes[type]}
@@ -135,7 +135,7 @@ export default function Apartments() {
                 {labels.floor}
                 <select value={floorFilter} onChange={(event) => {
                   const value = event.currentTarget.value;
-                  change(() => filters.setFloorFilter(value));
+                  change(() => filters.update({ floorFilter: value }));
                 }}>
                   {floorOptions.map((floor) => (
                     <option key={floor} value={floor}>
@@ -148,7 +148,7 @@ export default function Apartments() {
                 {labels.minCapacity}
                 <select value={capacityMin} onChange={(event) => {
                   const value = event.currentTarget.value;
-                  change(() => filters.setCapacityMin(value));
+                  change(() => filters.update({ capacityMin: value }));
                 }}>
                   <option value="any">{labels.allCapacities}</option>
                   {[2, 4, 6].map((value) => (
@@ -168,7 +168,7 @@ export default function Apartments() {
                   value={priceMax}
                   onChange={(event) => {
                     const value = event.currentTarget.valueAsNumber;
-                    change(() => filters.setPriceMax(value));
+                    change(() => filters.update({ priceMax: value }));
                   }}
                 />
               </label>

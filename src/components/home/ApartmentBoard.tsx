@@ -3,7 +3,7 @@ import { Link, useViewTransitionState } from "react-router";
 import { ArrowRight } from "@/components/icons";
 import { NumberTicker } from "@/components/motion/NumberTicker";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
-import { thumbOf } from "@/components/kit/apartment";
+import { nameOf, thumbOf } from "@/components/kit/apartment";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref, type Lang } from "@/lib/i18n";
 import { allApartments } from "@/data/appData";
@@ -102,8 +102,7 @@ export default function ApartmentBoard() {
 
           <ol className="board__list" aria-label={b.label}>
             {allApartments.map((apartment, i) => {
-              const name =
-                t.apartmentNames[apartment.name as keyof typeof t.apartmentNames] ?? apartment.name;
+              const name = nameOf(t, apartment);
               const amount = currency === "dzd" ? apartment.pricedz : apartment.priceeur;
               const unit = currency === "dzd" ? DZD_UNIT[language] : "€";
               return (

@@ -1,6 +1,6 @@
 import { Whatsapp } from "@/components/icons";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 
 interface BookingCtaProps {
   /** The WhatsApp link, its first message already written. */
@@ -14,7 +14,7 @@ interface BookingCtaProps {
 export default function BookingCta({ href, price, className }: BookingCtaProps) {
   const { bar } = useLanguage().t.kit;
   return (
-    <a className={cn("btn-split", className)} href={href} target="_blank" rel="noopener noreferrer">
+    <a className={clsx("btn-split", className)} href={href} target="_blank" rel="noopener noreferrer">
       <span className="btn-split__do">
         <Whatsapp aria-hidden="true" />
         <span className="lbl-long">{bar.bookOn}</span>

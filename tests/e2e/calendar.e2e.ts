@@ -21,11 +21,17 @@ test("availability loads on scroll and exposes three full months of read-only bo
   page, serveBookingRequests,
 }) => {
   const requests: URL[] = [];
+  const upcoming = {
+    ...historicalBooking,
+    id: "70df18a4-a87c-438c-b01e-873582818761",
+    start_date: "2026-12-21",
+    end_date: "2026-12-23",
+  };
   serveBookingRequests(async (route, url) => {
     expect(route.request().method()).toBe("GET");
     expect(url.pathname).toBe("/rest/v1/bookings");
     requests.push(url);
-    await bookingResponse(route, [historicalBooking]);
+    await bookingResponse(route, [historicalBooking, upcoming]);
   });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.clock.setFixedTime(clock);
@@ -45,6 +51,16 @@ test("availability loads on scroll and exposes three full months of read-only bo
   expect(requests[0].searchParams.get("end_date")).toBe("gte.2026-09-01");
   expect(requests[0].searchParams.get("apartment_id")).toBe("eq.3");
   expect(requests[0].searchParams.get("select")).not.toMatch(/\bnote\b/);
+  // Past days are disabled regardless of occupancy. Check the booking rule independently.
+  const day = (date: string) => page.locator(`[data-day="${date}"]`);
+  for (const date of [upcoming.start_date, "2026-12-22", upcoming.end_date]) {
+    await expect(day(date)).toHaveClass(/rdp-booked-public/);
+    await expect(day(date)).toHaveAttribute("data-disabled", "true");
+  }
+  await expect(day(upcoming.start_date)).toHaveClass(/rdp-booking-start/);
+  await expect(day(upcoming.end_date)).toHaveClass(/rdp-booking-end/);
+  await expect(day("2026-12-24")).not.toHaveClass(/rdp-booked-public/);
+  await expect(day("2026-12-24")).not.toHaveAttribute("data-disabled", "true");
   for (let i = 0; i < 3; i++) {
     // DayPicker keeps an aria-hidden copy of the outgoing navigation during animation.
     await expect(previous).toHaveCount(1);

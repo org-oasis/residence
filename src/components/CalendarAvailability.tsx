@@ -9,14 +9,11 @@ import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { Button } from "@/components/ui/button";
 import { calendarConfigured } from "@/services/supabase";
 import { useBookings } from "./calendar/useBookings";
-import {
-  expandBookingsToDates,
-  getCalendarStartMonth,
-  groupBookingsIntoStays,
-  toIsoDate,
-} from "./calendar/utils";
+import { getBookingDays, getCalendarStartMonth, toIsoDate } from "./calendar/utils";
 
 const localeMap = { fr, en: enUS, ar } as const;
+
+const matchesDay = (days: ReadonlySet<string>) => (date: Date) => days.has(toIsoDate(date));
 
 interface CalendarAvailabilityProps {
   apartmentId: string;
@@ -55,27 +52,15 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
     today: toIsoDate(today),
   });
 
-  const unavailableDates = useMemo(
-    () => expandBookingsToDates(bookings, startMonth, maxDate),
-    [bookings, startMonth, maxDate],
-  );
-
-  // A stay overlapping the visible floor retains its square leading edge.
   const modifiers = useMemo(() => {
-    const bookingStart: Date[] = [];
-    const bookingEnd: Date[] = [];
-    const bookingStandalone: Date[] = [];
-    for (const stay of groupBookingsIntoStays(bookings)) {
-      if (stay.end < startMonth || stay.start > maxDate) continue;
-      if (stay.start >= startMonth && stay.end <= maxDate && isSameDay(stay.start, stay.end)) {
-        bookingStandalone.push(stay.start);
-      } else {
-        if (stay.start >= startMonth) bookingStart.push(stay.start);
-        if (stay.end <= maxDate) bookingEnd.push(stay.end);
-      }
-    }
-    return { booked: unavailableDates, bookingStart, bookingEnd, bookingStandalone };
-  }, [bookings, maxDate, startMonth, unavailableDates]);
+    const days = getBookingDays(bookings, startMonth, maxDate);
+    return {
+      booked: matchesDay(days.booked),
+      bookingStart: matchesDay(days.bookingStart),
+      bookingEnd: matchesDay(days.bookingEnd),
+      bookingStandalone: matchesDay(days.bookingStandalone),
+    };
+  }, [bookings, startMonth, maxDate]);
 
   const locale = localeMap[language];
   const labelBookedDay = (label: string, booked?: boolean) => booked ? `${label}, ${t.apartments.unavailable}` : label;
@@ -91,7 +76,7 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
   };
 
   const sharedProps = {
-    disabled: [{ before: today }, ...unavailableDates],
+    disabled: [{ before: today }, modifiers.booked],
     modifiers,
     modifiersClassNames: {
       booked: "rdp-booked-public",

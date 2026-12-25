@@ -13,14 +13,18 @@ export const NUMBER_LOCALE: Record<Lang, string> = {
 /** How the dinar is written on each page. */
 export const DZD_UNIT: Record<Lang, string> = { fr: "DA", en: "DA", ar: "دج" };
 
-/** Creating a formatter costs far more than using it, and most calls take no options. */
-const plainFormatters: Partial<Record<Lang, Intl.NumberFormat>> = {};
-
-export function formatNumber(lang: Lang, value: number, options?: Intl.NumberFormatOptions): string {
-  if (options) return new Intl.NumberFormat(NUMBER_LOCALE[lang], options).format(value);
-  plainFormatters[lang] ??= new Intl.NumberFormat(NUMBER_LOCALE[lang]);
-  return plainFormatters[lang].format(value);
+/** Reuse one formatter per language and precision across all cards on the page. */
+function numberFormatter(options?: Intl.NumberFormatOptions) {
+  const formats: Partial<Record<Lang, Intl.NumberFormat>> = {};
+  return (lang: Lang, value: number) => {
+    formats[lang] ??= new Intl.NumberFormat(NUMBER_LOCALE[lang], options);
+    return formats[lang].format(value);
+  };
 }
+
+export const formatNumber = numberFormatter();
+export const formatRating = numberFormatter({ minimumFractionDigits: 1 });
+export const formatDistance = numberFormatter({ maximumFractionDigits: 1 });
 
 /** Whole euros as each language writes them. */
 export function formatEuro(lang: Lang, value: number): string {

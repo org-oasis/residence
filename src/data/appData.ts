@@ -1,4 +1,3 @@
-import { ApartmentProps } from "@/components/ApartmentCard";
 import { TIERS } from "./pricing";
 
 /**
@@ -21,8 +20,32 @@ export const COMMON_FEATURES = [
   "Parking",
 ] as const;
 
-// Apartment data
-export const allApartments: ApartmentProps[] = [
+export interface Apartment {
+  id: string;
+  slug: string;
+  name: string;
+  description: string;
+  priceeur: number;
+  pricedz: number;
+  capacity: number;
+  /** Beds of any size, sofas made up as beds included, as the Airbnb listing counts them. */
+  beds: number;
+  size: number;
+  image: string;
+  images: string[];
+  floor: number;
+  type: string;
+  features: string[];
+  airbnbLink?: string;
+  /**
+   * What the Airbnb listing shows, read by hand in December 2026. Never put
+   * it in the structured data: these are another site's reviews.
+   */
+  airbnbRating?: number;
+  contactPhone?: string;
+}
+
+export const allApartments: Apartment[] = [
   {
     id: "1",
     name: "apartment1_name",
@@ -219,12 +242,6 @@ export const allApartments: ApartmentProps[] = [
   },
 ];
 
-// Featured apartments (for homepage)
-export const featuredApartments: ApartmentProps[] = [
-  allApartments[2], // F2 Suite Jacuzzi
-  allApartments[6], // F3 Deluxe Suite Private Terrace
-];
-
 /** What a gallery photograph shows; the page names it in its own language (`t.gallery.subjects`). */
 export type GallerySubject =
   | "living" | "dining" | "kitchen" | "bedroom" | "bathroom" | "toilet" | "jacuzzi" | "terrace"
@@ -386,7 +403,7 @@ export const contactInfo = {
 };
 
 // Lookup helpers
-export function getApartmentBySlug(slug: string): ApartmentProps | undefined {
+export function getApartmentBySlug(slug: string): Apartment | undefined {
   return allApartments.find((a) => a.slug === slug);
 }
 

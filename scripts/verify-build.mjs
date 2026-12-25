@@ -113,8 +113,13 @@ for (const path of ["/", ...paths]) {
     }
   }
   if (page.alternates.length !== LOCALES.length + 1) fail(path, "duplicate or unexpected language alternates");
-  if (!files.has(`${path.slice(1)}index.md`)) fail(path, "missing Markdown twin");
-  if (/^\/(fr|en|ar)\/blog\//.test(path) && !files.has(`${path.slice(1)}_.data`)) {
+  if (!files.has(`${path.slice(1)}index.md`)) fail(path, "missing index.md");
+  if (path !== "/" && !files.has(`${path.slice(1, -1)}.md`)) fail(path, "missing sibling Markdown file");
+  const [section, slug] = segments;
+  const hasLoader = path !== "/" && (
+    !section || ["attractions", "restaurants", "blog"].includes(section) || (section === "apartments" && slug)
+  );
+  if (hasLoader && !files.has(`${path.slice(1)}_.data`)) {
     fail(path, "missing React Router data file for client navigation");
   }
   if (!page.links.includes(ANALYTICS_SCRIPT)) fail(path, "missing the visit statistics script");
@@ -142,5 +147,5 @@ if (issues.size) {
   if (issues.size > 30) console.error(`… ${issues.size - 30} more issues`);
   process.exitCode = 1;
 } else {
-  console.log(`Verified ${paths.size} sitemap pages and the root page, including metadata, local links and blog data files.`);
+  console.log(`Verified ${paths.size} sitemap pages and the root page, including metadata, local links, Markdown and route data.`);
 }

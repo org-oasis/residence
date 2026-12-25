@@ -1,11 +1,10 @@
 import type { ReactElement } from "react";
 import { Airbnb, Google, Star, type IconProps } from "@/components/icons";
-import { fill, formatNumber } from "@/components/home/format";
+import { fill, formatRating } from "@/components/home/format";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { googleReviews } from "@/data/appData";
+import { googleReviews, type Apartment } from "@/data/appData";
 import { useGoogleRating } from "@/lib/google-place";
-import { cn } from "@/lib/utils";
-import type { ApartmentProps } from "@/components/ApartmentCard";
+import { clsx } from "clsx";
 
 const STARS = [0, 1, 2, 3, 4] as const;
 
@@ -34,26 +33,26 @@ function RatingLink({ site, icon: Icon, href, value, label, compact }: {
  * icons name the sites, for a card.
  */
 export default function Ratings({ apartment, compact = false }: {
-  apartment: Pick<ApartmentProps, "airbnbLink" | "airbnbRating">;
+  apartment: Pick<Apartment, "airbnbLink" | "airbnbRating">;
   compact?: boolean;
 }) {
   const { t, language } = useLanguage();
   const googleRating = useGoogleRating(googleReviews.rating);
   const d = t.kit.detail;
-  const figure = (rating: number) => formatNumber(language, rating, { minimumFractionDigits: 1 });
-  const google = figure(googleRating);
+  const google = formatRating(language, googleRating);
   const { airbnbLink, airbnbRating } = apartment;
+  const airbnb = airbnbRating === undefined ? null : formatRating(language, airbnbRating);
 
   return (
-    <div className={cn("ratings", compact && "ratings--compact")}>
+    <div className={clsx("ratings", compact && "ratings--compact")}>
       <RatingLink site="google" icon={Google} href={googleReviews.url} value={google} label={fill(d.rating, { rating: google })} compact={compact} />
-      {airbnbLink && airbnbRating !== undefined && (
+      {airbnbLink && airbnb && (
         <RatingLink
           site="airbnb"
           icon={Airbnb}
           href={airbnbLink}
-          value={figure(airbnbRating)}
-          label={fill(d.airbnbRating, { rating: figure(airbnbRating) })}
+          value={airbnb}
+          label={fill(d.airbnbRating, { rating: airbnb })}
           compact={compact}
         />
       )}

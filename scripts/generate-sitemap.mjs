@@ -7,16 +7,10 @@ import { sitemapRoutes } from "./sitemap-routes.mjs";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const routes = sitemapRoutes();
-
-// Always emit URLs with a trailing slash — matches the prerendered file layout
-// (`<lang>/<path>/index.html`) and avoids the GitHub Pages 301 (no-slash → with-slash)
-// that Search Console flags as "Erreur liée à des redirections".
-const withTrailingSlash = (path) => (path.endsWith("/") ? path : `${path}/`);
-
 const urlset = routes
   .map(
     ({ path, lastmod }) => `  <url>
-    <loc>${HOSTNAME}${withTrailingSlash(path)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ""}
+    <loc>${HOSTNAME}${path}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ""}
   </url>`,
   )
   .join("\n");

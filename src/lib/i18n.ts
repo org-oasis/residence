@@ -33,8 +33,7 @@ export function dirFor(lang: Lang): "rtl" | "ltr" {
  */
 export function localizedHref(lang: Lang, path: string): string {
   const clean = path.startsWith("/") ? path : `/${path}`;
-  const withSlash = clean === "/" ? "/" : clean.endsWith("/") ? clean : `${clean}/`;
-  return withSlash === "/" ? `/${lang}/` : `/${lang}${withSlash}`;
+  return `/${lang}${clean.endsWith("/") ? clean : `${clean}/`}`;
 }
 
 export function useLang(): Lang {

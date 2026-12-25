@@ -1,5 +1,5 @@
 import type { MetaDescriptor } from "react-router";
-import { LOCALES, ogLocaleFor, type Lang } from "@/lib/i18n";
+import { DEFAULT_LANG, LOCALES, localizedHref, ogLocaleFor, type Lang } from "@/lib/i18n";
 import { SITE_URL } from "./site-url";
 
 export { SITE_URL } from "./site-url";
@@ -75,17 +75,7 @@ export interface SeoInput {
 }
 
 function buildLocalizedUrl(lang: Lang, pathname: string): string {
-  // Normalise input then always append a single trailing slash. Matches the
-  // prerendered file layout (`/<lang>/<path>/index.html`) and avoids both the
-  // GitHub Pages 301 (no-slash → with-slash) and accidental `//` double-slashes.
-  let clean = pathname.trim();
-  if (clean === "" || clean === "/") {
-    clean = "";
-  } else {
-    if (!clean.startsWith("/")) clean = `/${clean}`;
-    if (clean.endsWith("/")) clean = clean.slice(0, -1);
-  }
-  return `${SITE_URL}/${lang}${clean}/`;
+  return `${SITE_URL}${localizedHref(lang, pathname.trim())}`;
 }
 
 export function buildMeta({
@@ -144,7 +134,7 @@ export function buildMeta({
     tagName: "link",
     rel: "alternate",
     hrefLang: "x-default",
-    href: buildLocalizedUrl("fr", pathname),
+    href: buildLocalizedUrl(DEFAULT_LANG, pathname),
   });
 
   for (const data of jsonLd) {

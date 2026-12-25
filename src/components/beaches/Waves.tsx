@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 
 /** Back to front: a long slow swell, a shorter one, the foam line meeting the next ground. */
 const LAYERS = ["back", "mid", "front"] as const;
@@ -13,7 +13,7 @@ const LAYERS = ["back", "mid", "front"] as const;
  */
 export default function Waves({ className }: { className?: string }) {
   return (
-    <div className={cn("waves waves--scroll", className)} aria-hidden="true">
+    <div className={clsx("waves waves--scroll", className)} aria-hidden="true">
       {LAYERS.map((name) => (
         <span key={name} className={`waves__layer waves__layer--${name}`} />
       ))}

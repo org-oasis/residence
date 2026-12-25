@@ -2,6 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter, Route, Routes } from "react-router";
 import Ratings from "../src/components/kit/Ratings";
+import { formatRating } from "../src/components/home/format";
 import { allApartments, googleReviews } from "../src/data/appData";
 
 const [first] = allApartments;
@@ -15,6 +16,13 @@ function render(lang: string, compact = false) {
 }
 
 describe("ratings", () => {
+  test("keeps one decimal for whole ratings and preserves hundredths across languages", () => {
+    expect(formatRating("fr", 5)).toBe("5,0");
+    expect(formatRating("en", 4.72)).toBe("4.72");
+    expect(formatRating("ar", 5)).toBe("5,0");
+    expect(formatRating("fr", 4.72)).toBe("4,72");
+  });
+
   test.each([
     ["fr", "4,7 sur Google", "4,72 sur Airbnb"],
     ["en", "4.7 on Google", "4.72 on Airbnb"],

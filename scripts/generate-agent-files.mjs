@@ -58,7 +58,7 @@ const pricing = {
 const pages = sitemapRoutes().map(({ path }) => {
   const html = readFileSync(join(BUILD, path, "index.html"), "utf8");
   const { heading: title, description } = pageFacts(html);
-  return { path: `${path}/`, lang: path.split("/")[1], title, description, search: searchTextOf({ title, description }) };
+  return { path, lang: path.split("/")[1], title, description, search: searchTextOf({ title, description }) };
 });
 
 const contact = {
