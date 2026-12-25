@@ -1,0 +1,31 @@
+[Unit]
+Description=Copy the booked dates of Résidence Oasis from Airbnb
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=residence-calendar
+# The private Airbnb addresses, readable by root only.
+EnvironmentFile=/etc/residence-calendar.env
+ExecStart=/opt/residence-calendar/bun --no-env-file /opt/residence-calendar/sync-calendar.mjs /var/lib/residence-calendar
+TimeoutStartSec=5min
+UMask=0022
+StateDirectory=residence-calendar
+StateDirectoryMode=0755
+
+# It needs the network and its own folder, nothing else of this server.
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectControlGroups=yes
+ProtectHome=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectProc=invisible
+ProtectSystem=strict
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictSUIDSGID=yes
+InaccessiblePaths=-/srv -/opt/kiln-intelligence -/run/docker.sock
+MemoryMax=512M

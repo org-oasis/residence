@@ -4,7 +4,7 @@
  *
  * Usage:
  *   import { log } from "@/lib/logger";
- *   log.warn("Supabase: missing env var");
+ *   log.warn("Calendar file unavailable");
  *   log.error(err, { context: "calendar.booking" });
  */
 

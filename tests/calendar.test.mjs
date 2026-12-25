@@ -9,7 +9,7 @@ import {
   parseIcs,
   shiftIsoDate,
   unfoldIcsLines,
-} from "../scripts/sync-airbnb.mjs";
+} from "../scripts/airbnb-feed.mjs";
 import {
   getBookingDays,
   getCalendarStartMonth,

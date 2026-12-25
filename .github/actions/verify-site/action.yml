@@ -2,12 +2,6 @@ name: Verify and build the site
 description: Run the quality checks and browser tests against the static production build.
 
 inputs:
-  supabase-url:
-    description: Public Supabase project URL used by the built calendar.
-    required: true
-  supabase-publishable-key:
-    description: Publishable client key, or a synthetic key for pull requests.
-    required: true
   google-maps-api-key:
     description: Optional browser key for the live Google reviews (referrer-restricted, Places API (New) only).
     required: false
@@ -49,16 +43,10 @@ runs:
 
     - name: Build the static site
       run: |
-        if [[ -z "$VITE_SUPABASE_URL" || -z "$VITE_SUPABASE_PUBLISHABLE_KEY" ]]; then
-          echo '::error::The calendar build requires the public Supabase URL and publishable key.'
-          exit 1
-        fi
         bun run build:app
         bun run postbuild
       shell: bash
       env:
-        VITE_SUPABASE_URL: ${{ inputs.supabase-url }}
-        VITE_SUPABASE_PUBLISHABLE_KEY: ${{ inputs.supabase-publishable-key }}
         VITE_GOOGLE_MAPS_API_KEY: ${{ inputs.google-maps-api-key }}
         VITE_GOOGLE_PLACE_ID: ${{ inputs.google-place-id }}
 

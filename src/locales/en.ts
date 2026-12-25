@@ -473,7 +473,7 @@ export const en = {
     confidentialite: {
       title: "Privacy Policy",
       subtitle: "Data collected, purposes, retention and your rights.",
-      lastUpdated: "December 23, 2026",
+      lastUpdated: "December 25, 2026",
       sections: [
         {
           heading: "Data Collected",
@@ -485,7 +485,7 @@ export const en = {
         },
         {
           heading: "Cookies and Trackers",
-          body: "The site sets no advertising cookies and uses neither Google Analytics nor Meta Pixel. Visits are measured with Cloudflare Web Analytics: a small Cloudflare script counts page views and measures how fast pages load. According to Cloudflare, it uses no cookies or localStorage, and does not try to recognise visitors by their IP address or browser. The language you choose is kept in your browser's localStorage. The map on the Contact page and the reviews shown on the home page come from Google: when they load, your browser contacts Google, which receives your IP address and may set its own cookies. The availability calendar is read from our data host, Supabase."
+          body: "The site sets no advertising cookies and uses neither Google Analytics nor Meta Pixel. Visits are measured with Cloudflare Web Analytics: a small Cloudflare script counts page views and measures how fast pages load. According to Cloudflare, it uses no cookies or localStorage, and does not try to recognise visitors by their IP address or browser. The language you choose is kept in your browser's localStorage. The map on the Contact page and the reviews shown on the home page come from Google: when they load, your browser contacts Google, which receives your IP address and may set its own cookies. The availability calendar is read from our own server, hosted in France by OVHcloud, which receives your IP address to answer you and does not record it."
         },
         {
           heading: "AI Assistants",

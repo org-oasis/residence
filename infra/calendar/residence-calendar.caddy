@@ -1,0 +1,19 @@
+# The booked dates of Résidence Oasis, read by the calendars of residence-oasis.com.
+# Only the seven files are served. There is no access log, as the privacy policy says.
+calendar.residence-oasis.com {
+	root * /var/lib/residence-calendar
+	header {
+		-Server
+		X-Robots-Tag noindex
+		X-Content-Type-Options nosniff
+	}
+	@dates path_regexp ^/[1-7]\.json$
+	handle @dates {
+		header Access-Control-Allow-Origin *
+		header Cache-Control no-cache
+		file_server
+	}
+	handle {
+		respond 404
+	}
+}

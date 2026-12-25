@@ -1,22 +1,9 @@
-#!/usr/bin/env bun
 /**
- * Sync Airbnb iCal calendars into the Supabase `bookings` table.
- *
- * Fetch and validate each configured Airbnb iCal export, then upsert by
- * external_uid. Only reservations that have yet to start can be removed as
- * cancellations. Existing reservations are preserved when a feed is
- * incomplete or unexpectedly empty, and manual rows are always left alone.
- *
- * Required env:
- *   SUPABASE_URL         (falls back to VITE_SUPABASE_URL)
- *   SUPABASE_SECRET_KEY  sb_secret_... — server-side only, never in the client
- *   AIRBNB_*_CALENDAR    iCal export URLs; missing ones are skipped
- *
- * Usage: bun scripts/sync-airbnb.mjs [--dry-run]
+ * Reads the Airbnb calendar of each apartment: which feeds exist, how to fetch
+ * one, and how its events become booked dates. A feed that is incomplete or
+ * invalid throws, so a broken answer is never read as a canceled stay.
  */
-import { createClient } from "@supabase/supabase-js";
-
-const CALENDARS = [
+export const CALENDARS = [
   { envVar: "AIRBNB_STUDIO_1_CALENDAR", apartmentId: "1" },
   { envVar: "AIRBNB_F2_2_CALENDAR", apartmentId: "2" },
   { envVar: "AIRBNB_F2_3_CALENDAR", apartmentId: "3" },
@@ -170,94 +157,4 @@ export async function fetchIcs(url) {
   } catch {
     throw new Error(signal.aborted ? "iCal request timed out" : "could not read iCal feed");
   }
-}
-
-export async function syncApartment(supabase, apartmentId, icsText, todayIso, dryRun) {
-  const rows = buildRows(apartmentId, parseIcs(icsText, { requireCalendar: true }), todayIso);
-  const keptUids = new Set(rows.map((row) => row.external_uid));
-
-  const { data: existing, error: selectError } = await supabase
-    .from("bookings")
-    .select("id, external_uid, start_date, end_date")
-    .eq("apartment_id", apartmentId)
-    .like("source", "airbnb%")
-    .gte("end_date", todayIso);
-  if (selectError) throw new Error(`select failed: ${selectError.message}`);
-
-  const staleIds = (existing ?? [])
-    .filter((row) => row.start_date > todayIso && row.external_uid && !keptUids.has(row.external_uid))
-    .map((row) => row.id);
-  if (rows.length === 0 && staleIds.length > 0) {
-    throw new Error("empty iCal snapshot with future reservations on record; verify the feed before clearing them");
-  }
-
-  console.log(
-    `  apartment ${apartmentId}: ${rows.length} busy range(s) in feed, ` +
-      `${staleIds.length} stale row(s) to remove`,
-  );
-  if (dryRun) {
-    for (const row of rows) console.log(`    keep ${row.start_date} → ${row.end_date}`);
-    return;
-  }
-
-  if (rows.length > 0) {
-    const { error: upsertError } = await supabase
-      .from("bookings")
-      .upsert(rows, { onConflict: "external_uid" });
-    if (upsertError) throw new Error(`upsert failed: ${upsertError.message}`);
-  }
-  if (staleIds.length > 0) {
-    const { error: deleteError } = await supabase
-      .from("bookings")
-      .delete()
-      .eq("apartment_id", apartmentId)
-      .like("source", "airbnb%")
-      .gt("start_date", todayIso)
-      .in("id", staleIds);
-    if (deleteError) throw new Error(`delete failed: ${deleteError.message}`);
-  }
-}
-
-async function main() {
-  const dryRun = process.argv.includes("--dry-run");
-  const url = process.env.SUPABASE_URL ?? process.env.VITE_SUPABASE_URL;
-  const secretKey = process.env.SUPABASE_SECRET_KEY;
-  if (!url || !secretKey) {
-    console.error("Missing SUPABASE_URL (or VITE_SUPABASE_URL) / SUPABASE_SECRET_KEY.");
-    process.exit(1);
-  }
-  if (!CALENDARS.some(({ envVar }) => process.env[envVar]?.trim())) {
-    console.error("No Airbnb calendars are configured.");
-    process.exit(1);
-  }
-
-  const supabase = createClient(url, secretKey, { auth: { persistSession: false } });
-  const todayIso = residenceDate();
-  const failures = [];
-  let synced = 0;
-
-  for (const { envVar, apartmentId } of CALENDARS) {
-    const icalUrl = process.env[envVar]?.trim();
-    if (!icalUrl) {
-      console.log(`- ${envVar} not set, skipping apartment ${apartmentId}`);
-      continue;
-    }
-    console.log(`- syncing apartment ${apartmentId} (${envVar})${dryRun ? " [dry-run]" : ""}`);
-    try {
-      const icsText = await fetchIcs(icalUrl);
-      await syncApartment(supabase, apartmentId, icsText, todayIso, dryRun);
-      synced += 1;
-    } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      console.error(`  FAILED apartment ${apartmentId}: ${message}`);
-      failures.push(apartmentId);
-    }
-  }
-
-  console.log(`Done: ${synced} calendar(s) synced, ${failures.length} failure(s).`);
-  if (failures.length > 0) process.exit(1);
-}
-
-if (import.meta.main) {
-  await main();
 }

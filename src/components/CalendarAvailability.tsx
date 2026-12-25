@@ -7,7 +7,6 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocalizedHref } from "@/lib/i18n";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { Button } from "@/components/ui/button";
-import { calendarConfigured } from "@/services/supabase";
 import { useBookings } from "./calendar/useBookings";
 import { getBookingDays, getCalendarStartMonth, toIsoDate } from "./calendar/utils";
 
@@ -45,12 +44,7 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
 
   const startMonth = useMemo(() => getCalendarStartMonth(today), [today]);
   const maxDate = useMemo(() => new Date(today.getFullYear() + 2, 11, 31), [today]);
-  const { bookings, loading, error, refresh } = useBookings({
-    apartmentId,
-    from: toIsoDate(startMonth),
-    through: toIsoDate(maxDate),
-    today: toIsoDate(today),
-  });
+  const { bookings, loading, error, refresh } = useBookings(apartmentId, toIsoDate(today));
 
   const modifiers = useMemo(() => {
     const days = getBookingDays(bookings, startMonth, maxDate);
@@ -118,10 +112,10 @@ export default function CalendarAvailability({ apartmentId, apartmentName }: Cal
         ) : error ? (
           <div className="space-y-3 py-10 text-center">
             <p role="alert"><a className="text-link underline" href={loc("/contact")}>{t.apartments.calendarLoadError}</a></p>
-            {calendarConfigured && <Button type="button" variant="outline" onClick={() => {
+            <Button type="button" variant="outline" onClick={() => {
               grid.current?.focus({ preventScroll: true });
               refresh();
-            }}>{t.apartments.calendar.retry}</Button>}
+            }}>{t.apartments.calendar.retry}</Button>
           </div>
         ) : (
           <DayPicker {...sharedProps} />

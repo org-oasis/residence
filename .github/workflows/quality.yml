@@ -19,8 +19,3 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/verify-site
-        with:
-          # Playwright intercepts every booking/auth request. A .test address
-          # keeps the artifact suitable for fork PRs without real credentials.
-          supabase-url: https://residence-calendar.example.test
-          supabase-publishable-key: sb_publishable_test_fixture

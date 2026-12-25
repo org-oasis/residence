@@ -38,7 +38,6 @@ export default defineConfig(({ mode }) => {
         "@daypicker/react",
         "@daypicker/react/locale",
         "@radix-ui/react-dialog",
-        "@supabase/supabase-js",
         "clsx",
         "date-fns",
       ],

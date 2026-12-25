@@ -1,20 +1,17 @@
 import type { Route } from "@playwright/test";
-import { expect, test } from "./fixtures";
+import { CALENDAR_FILE, expect, test } from "./fixtures";
 
 const apartment = "/en/apartments/f2-jacuzzi-3/";
 const clock = new Date("2026-12-19T12:00:00Z");
 const historicalBooking = {
-  id: "72053785-bbb3-4f7b-aee2-cd0f1cc7e28a",
-  apartment_id: "3",
-  source: "synthetic",
+  id: "72053785bbb34f7b",
   start_date: "2026-09-05",
   end_date: "2026-09-07",
-  created_at: "2026-09-01T00:00:00Z",
 };
 const cors = { "Access-Control-Allow-Origin": "*" };
 
-async function bookingResponse(route: Route, rows: unknown, status = 200) {
-  await route.fulfill({ json: rows, status, headers: cors });
+async function bookingResponse(route: Route, bookings: unknown[]) {
+  await route.fulfill({ json: { apartment_id: "3", updated_at: clock.toISOString(), bookings }, headers: cors });
 }
 
 test("availability loads on scroll and exposes three full months of read-only booking history", async ({
@@ -23,13 +20,12 @@ test("availability loads on scroll and exposes three full months of read-only bo
   const requests: URL[] = [];
   const upcoming = {
     ...historicalBooking,
-    id: "70df18a4-a87c-438c-b01e-873582818761",
+    id: "70df18a4a87c438c",
     start_date: "2026-12-21",
     end_date: "2026-12-23",
   };
   serveBookingRequests(async (route, url) => {
     expect(route.request().method()).toBe("GET");
-    expect(url.pathname).toBe("/rest/v1/bookings");
     requests.push(url);
     await bookingResponse(route, [historicalBooking, upcoming]);
   });
@@ -48,9 +44,7 @@ test("availability loads on scroll and exposes three full months of read-only bo
   const previous = page.getByRole("button", { name: "Go to the Previous Month" });
   await expect(previous).toBeEnabled();
   await expect.poll(() => requests.length).toBe(1);
-  expect(requests[0].searchParams.get("end_date")).toBe("gte.2026-09-01");
-  expect(requests[0].searchParams.get("apartment_id")).toBe("eq.3");
-  expect(requests[0].searchParams.get("select")).not.toMatch(/\bnote\b/);
+  expect(CALENDAR_FILE.exec(requests[0].href)?.[1]).toBe("3");
   // Past days are disabled regardless of occupancy. Check the booking rule independently.
   const day = (date: string) => page.locator(`[data-day="${date}"]`);
   for (const date of [upcoming.start_date, "2026-12-22", upcoming.end_date]) {
@@ -75,10 +69,9 @@ test("availability loads on scroll and exposes three full months of read-only bo
 
 test("failed availability hides the date grid and recovers through retry", async ({ page, serveBookingRequests }) => {
   let available = false;
-  serveBookingRequests(async (route, url) => {
-    expect(route.request().method()).toBe("GET");
-    expect(url.pathname).toBe("/rest/v1/bookings");
-    await bookingResponse(route, available ? [historicalBooking] : { message: "Synthetic backend failure" }, available ? 200 : 400);
+  serveBookingRequests(async (route) => {
+    if (available) return bookingResponse(route, [historicalBooking]);
+    await route.fulfill({ status: 404, body: "Synthetic backend failure", headers: cors });
   });
   await page.clock.setFixedTime(clock);
   await page.goto(`${apartment}#apt-calendar`);
@@ -95,8 +88,8 @@ test("failed availability hides the date grid and recovers through retry", async
 test("listing availability opens from the keyboard and returns focus to the card", async ({ page }) => {
   const requests: string[] = [];
   page.on("request", (request) => {
-    const path = new URL(request.url()).pathname;
-    if (path === "/rest/v1/bookings" || /\/CalendarAvailability-.*\.js$/.test(path)) requests.push(path);
+    const url = request.url();
+    if (CALENDAR_FILE.test(url) || /\/CalendarAvailability-.*\.js$/.test(url)) requests.push(url);
   });
   await page.goto("/en/apartments/", { waitUntil: "networkidle" });
   const opener = page.getByRole("button", { name: "Availability", exact: true }).first();
@@ -109,7 +102,7 @@ test("listing availability opens from the keyboard and returns focus to the card
   await page.keyboard.press("Escape");
   await expect(dialog).toHaveCount(0);
   await expect(opener).toBeFocused();
-  expect(requests.filter((path) => path === "/rest/v1/bookings")).toHaveLength(1);
+  expect(requests.filter((url) => CALENDAR_FILE.test(url))).toHaveLength(1);
 });
 
 test("guests see availability only, with nothing to sign in to or edit", async ({ page }) => {
